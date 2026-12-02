@@ -122,6 +122,8 @@ class Downloads(unittest.TestCase):
                 self.assertIsNone(z.testzip())
                 self.assertIn('START-HERE.html', names)
                 self.assertIn('brand/instructor-gate.js', names)
+                hidden = sorted(n for n in names if any(part.startswith('.') or part == '__pycache__' for part in n.split('/')))
+                self.assertEqual(hidden, [], 'tool caches and hidden files must not ship in a download')
                 self.assert_archive_current(z, slug)
                 self.assert_offline_complete(z)
                 for name in names:

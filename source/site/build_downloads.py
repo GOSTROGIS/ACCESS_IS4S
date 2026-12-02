@@ -55,6 +55,7 @@ def bank_for(gen_id, order):
 def selected_files(slug):
     paths = {p for p in (REPO / f'skills/{slug}').rglob('*')
              if p.is_file() and '__pycache__' not in p.parts
+             and not any(part.startswith('.') for part in p.relative_to(REPO).parts)
              and not (slug == 'numeracy' and p.suffix.lower() == '.pdf')}
     own = f'skills/{slug}/'
     order = practice_skills()
