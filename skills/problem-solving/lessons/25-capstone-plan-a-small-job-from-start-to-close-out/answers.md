@@ -313,7 +313,7 @@ Peer check: each learner rates themselves and each crewmate on the four lines of
 
 ### Task 17 (level 2-3)
 
-A Job-ready five-minute talk covers: the ramp is finished and passed inspection (the job), CR-01 for $2,910.00 plus GST and one day (what changed and why), the five items on the list and their dates (May 28 and June 4), the certificate on June 2, the lien date July 17 (a Saturday) and the holdback of $3,866.00 plus GST after July 27, and one thing to look after the ramp (sweep leaves off the non-slip surface in the fall). The close is one clear action: "Please have Rosa sign the acceptance form at the walk on June 4."
+A Job-ready five-minute talk covers: the ramp is finished and passed inspection (the job), CR-01 for $2,910.00 plus GST and one day (what changed and why), the five items on the list and their dates (May 28 and June 4), the certificate on June 2, the lien date July 17 (a Saturday) and the holdback of $3,866.00 plus GST after July 27, and one thing to look after the ramp (sweep leaves off the non-slip surface in the fall). The close is one clear action: "Please have Rosa sign the acceptance form at the walk on June 4." On time, the talk ends inside five minutes and uses at least two and a half of them.
 
 ## Check yourself
 

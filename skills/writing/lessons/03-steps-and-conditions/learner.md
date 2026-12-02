@@ -242,7 +242,7 @@ ______________________________________________
 
 ## Write the steps for a task you know
 
-You already know how to do jobs that a new helper does not. Writing those steps down is how a crew passes on what it knows. Pick one short task from your own trade that you have done many times, for example changing a grinder disc, snapping a chalk line on a slab or checking a stepladder before you climb it. Pick a task you have done yourself, not one you have only watched.
+You already know how to do jobs that a new helper does not. Writing those steps down is how a crew passes on what it knows. Pick one short task from your own trade that you have done many times. For example, change a grinder disc, snap a chalk line on a slab or check a stepladder before you climb it. Pick a task you have done yourself, not one you have only watched.
 
 ### What your steps need
 

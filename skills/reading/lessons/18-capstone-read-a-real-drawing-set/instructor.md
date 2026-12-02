@@ -93,7 +93,7 @@ Optional block, not part of the 120-minute session plan. Run it as its own 60-mi
 | E4 | Go over question 9 (the swapped titles on P-6) and question 6 (the callout that leads to the detail). Ask: "If P-6 is reissued tomorrow with the titles fixed, which of your answers would you check again?" | E4 Discuss and fix their own references. | Task 12, answers.md | 10 min |
 | | | | **Total** | **60 min** |
 
-### Notes for the extension
+### Notes for this extension
 
 - **The reference is the point.** A right answer with no reference is unfinished, and the rubric scores it that way. A learner who wrote "A-901" for door 401 should add the row.
 - **Copy exactly.** Accept 2'-6" or 2' 6", but not "30 inches" or "2.5 feet" in the answer column. The task is to copy what the sheet says. Converting comes after.

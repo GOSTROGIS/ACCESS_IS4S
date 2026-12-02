@@ -1,6 +1,6 @@
 ---
 title: Measure the right thing with leading and lagging signs
-summary: Tell signs that count what already went wrong from signs that count what is being done to prevent it, test a measure with five checks, spot four ways numbers mislead, and flag a weekly number that moves too far.
+summary: Tell signs that count what already went wrong from signs that count what is being done to prevent it. Test a measure with five checks, spot four ways numbers mislead, and flag a weekly number that moves too far.
 level: 2-3
 time: 60 min
 components: Identify the issue to address; Analyze the issue; Evaluate the effectiveness of the solution or decision

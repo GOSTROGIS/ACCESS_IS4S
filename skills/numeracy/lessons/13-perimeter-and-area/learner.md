@@ -218,7 +218,7 @@ b) Check part a with the rule.
 c) Find the inside perimeter both ways.  
 d) A helper writes 38 200 − 4 × 200 = 37 400 mm for the inside perimeter. What did the helper find, and what is the mistake?
 
-**Task 9** (level 2-3). An L-shaped garage fits in a rectangle 9 600 mm by 7 200 mm, with a corner cut out that is 3 600 mm along the 9 600 mm wall and 2 400 mm along the 7 200 mm wall. The walls are 150 mm thick and the drywall is 2 400 mm high (job data).
+**Task 9** (level 2-3). An L-shaped garage fits in a rectangle 9 600 mm by 7 200 mm. A corner is cut out of it, 3 600 mm along the 9 600 mm wall and 2 400 mm along the 7 200 mm wall. The walls are 150 mm thick and the drywall is 2 400 mm high (job data).
 
 a) A helper adds 2 × 2 400 to 2 × (9 600 + 7 200) for the corner. Find the outside perimeter correctly, by walking around, and explain the helper's mistake.  
 b) Count the outside corners and the inside corners. Use the count to find the inside perimeter.  

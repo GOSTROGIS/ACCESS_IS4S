@@ -78,7 +78,9 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E3 | Assign Task 6. Read two foreman sentences aloud. | E3 Complete Task 6. | Learner page, calculator | 8 min |
 | | | | **Total** | **20 min** |
 
-**Sources for the added sections.** No laws, rates or official figures are stated. The grid method for cut and fill (depth at each station, weights of 1, 2, 3 and 4, a quarter of one square's area) is general estimating practice. Its shape follows the instructor's own spreadsheet for a BCIT construction operations estimating assignment, used for method only, with new numbers. Granite Ridge Excavating, both pads and all elevations are made up for practice. All results were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+No laws, rates or official figures are stated. The grid method for cut and fill (depth at each station, weights of 1, 2, 3 and 4, a quarter of one square's area) is general estimating practice. Its shape follows the instructor's own spreadsheet for a BCIT construction operations estimating assignment, used for method only, with new numbers. Granite Ridge Excavating, both pads and all elevations are made up for practice. All results were checked in Python on 2026-11-09.
 
 ## How this is marked
 

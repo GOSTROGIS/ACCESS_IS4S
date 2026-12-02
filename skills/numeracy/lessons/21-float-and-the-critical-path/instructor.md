@@ -2,7 +2,7 @@
 
 **Session:** Numeracy lesson 21 of 46. **Total length:** 150 minutes, taught as a 90-minute core session and a 60-minute scheduling lab.
 
-**Before the session:** learners need a calculator and their garage and washroom passes from lesson 20 (the tables on the learner page repeat them). Print the parkade float chart and the two-zone framing chart, or project them. This lesson closes the first part of the Numeracy scheduling set (lessons 18 to 21). Lessons 36, 42 and 43 come back to scheduling. Problem Solving lesson 10 (recover a late schedule) uses the washroom network from Task 2, so keep learners' Task 2 work for that session.
+**Before the session:** learners need a calculator and their garage and washroom passes from lesson 20 (the tables on the learner page repeat them). Print the parkade float chart and the two-zone framing chart, or project them. This lesson closes the first part of the Numeracy scheduling set (lessons 17 to 21). Lessons 36, 42 and 43 come back to scheduling. Problem Solving lesson 10 (recover a late schedule) uses the washroom network from Task 2, so keep learners' Task 2 work for that session.
 
 ## Opening (5 min)
 
@@ -99,4 +99,6 @@ It goes with the section "Dates you cannot move" at the end of the learner page.
 | E3 | Assign Task 13. Show that each crash day raises the critical path float by 1 until it reaches 0. | E3 Complete Task 13. | Crash table, garage network | 9 min |
 | | | | **Total** | **20 min** |
 
-**Sources for the added sections.** The inspection day, the steel delivery day and the owner's date are made up for practice. The floats after each crash day were computed with a Python script on the lesson's garage network and checked on 2026-11-09. Start-no-earlier-than and finish-no-later-than constraints are general scheduling practice, described in ACCESS's own words.
+### Sources for the added sections
+
+The inspection day, the steel delivery day and the owner's date are made up for practice. The floats after each crash day were computed with a Python script on the lesson's garage network and checked on 2026-11-09. Start-no-earlier-than and finish-no-later-than constraints are general scheduling practice, described in ACCESS's own words.

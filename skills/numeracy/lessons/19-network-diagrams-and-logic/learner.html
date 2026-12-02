@@ -878,7 +878,7 @@ d) Activity 48 is a milestone with a duration of 0. Why is it useful?</p>
 <h2>Find the logic errors</h2>
 <p>A network with a logic error still prints, and the dates still look real. That is the danger. Three errors to check for every time:</p>
 <ul>
-<li><strong>An open end.</strong> An activity with no successor that is not the last activity of the job. If it runs late, nothing after it moves, so the schedule <strong>hides the delay</strong>.</li>
+<li><strong>An open end.</strong> An activity with no successor when later work should wait for it, so a link is missing. A job can have more than one real ending activity, like the shingles and the overhead door on the garage (step 4 above). Those are meant to end the job and are not open ends. If an open end runs late, no activity after it moves, so the schedule <strong>hides the delay</strong> until it pushes past the finish.</li>
 <li><strong>A loop.</strong> A waits for B and B waits for A, maybe through other activities. The passes <strong>cannot be calculated</strong>.</li>
 <li><strong>Work typed as a lag.</strong> A lag is waiting time that needs nobody, such as concrete curing. An inspection, a test or a delivery is real work by real people. Typed as a lag, it <strong>hides a crew and an inspector</strong>: nobody books the inspector, and if the inspection slips the schedule cannot show why.</li>
 </ul>

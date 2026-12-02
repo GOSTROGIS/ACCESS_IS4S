@@ -232,4 +232,4 @@ ______________________________________________
 
 ## How your work is checked
 
-Your written updates in Tasks 7, 8 and 9 are checked with the [site document rubric](../../../rubrics/site-document.html), and Task 7 again once you add the three lines in Task 11. Your spoken update in Task 10 is checked with the [short talk rubric](../../../rubrics/short-talk.html). Read both before you start, and score your own update on them first.
+Your written updates in Tasks 7, 8 and 9 are checked with the [site document rubric](../../../rubrics/site-document.html). Task 7 is checked again once you add the three lines in Task 11. Your spoken update in Task 10 is checked with the [short talk rubric](../../../rubrics/short-talk.html). Read both before you start, and score your own update on them first.

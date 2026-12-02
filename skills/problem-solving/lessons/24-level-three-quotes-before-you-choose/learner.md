@@ -28,7 +28,7 @@ Two more rules:
 
 ### Then score what price does not show
 
-A low price from a sub with a poor safety record or no past work is a risk. After levelling, use the weighted table from [lesson 6](../06-weigh-options-and-decide/learner.html): drop any quote that fails a must, then score the rest from 1 (poor) to 5 (best) on what matters, multiply each score by its weight, and add (BEDMAS: multiply first, then add).
+A low price from a sub with a poor safety record or no past work is a risk. After levelling, use the weighted table from [lesson 6](../06-weigh-options-and-decide/learner.html). Drop any quote that fails a must. Score the rest from 1 (poor) to 5 (best) on what matters. Multiply each score by its weight, then add (BEDMAS: multiply first, then add).
 
 ### The job
 

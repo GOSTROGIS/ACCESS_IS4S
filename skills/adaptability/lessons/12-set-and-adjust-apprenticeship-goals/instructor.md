@@ -81,7 +81,7 @@ During this session we covered:
 - Adaptability components "Set or adjust your goals and expectations", "Plan and prioritize" and "Persist and persevere": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Leah, Jordan, Mia, Ben, Andre, Sumas Ridge Homes Ltd. and all hours, savings and dates are fictional and written for this lesson.
 
-## Extension: Keep a proof folder (10 min)
+## Extension: keep a proof folder (10 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
 
@@ -97,7 +97,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 - Do not tell learners that a sponsor, SkilledTradesBC or an employer will accept a particular kind of evidence. The proof folder is the learner's own record for their goals.
 - Remind learners that a photo of work on a client's site may need the boss's okay first.
 
-## Extension: Track one habit for a week (15 min)
+## Extension: track one habit for a week (15 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers Task 12 (level 1 to 2) in the section "Track one habit for a week, and close the loop": a seven-day log of one job habit, then five sentences: what went well, one miss, the pattern, the change, and how it will be checked. Set it up at the end of this lesson or at the start of the next session (E3). Learners log for seven days in the shop or on the job. Run E4 in the session after the seventh day. Steps E1 and E2 are the proof folder block above, so this block starts at E3.
 
@@ -107,7 +107,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E4 | After the seventh day. Ask for one honest miss, and remind learners they choose which one to share. Walk round and ask "How will you check it?" | Complete Task 12b. One or two learners read their change aloud. | Completed logs | 10 min |
 | **Total** | | | | **15 min** |
 
-## Extension: The program bookend (35 min)
+## Extension: the program bookend (35 min)
 
 Optional block, not part of the 90-minute session plan. Run it in two parts: E5 in week 1 of the program, even though this lesson comes later, and E6 in the last week of the program. It covers Task 13 (level 2), the program bookend. Part a, a goal card, is written in week 1 of the program. Keep the cards in each learner's proof folder or your files. Part b, in the last week, turns the same three goals into dated next steps for the first 90 days after the program, each with a helper named, with each learner's card in front of them.
 

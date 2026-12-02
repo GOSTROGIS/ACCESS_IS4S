@@ -10,7 +10,7 @@ components: Plan the writing task; Use written words and phrases so you can achi
 
 ## Why this matters on the job
 
-Customers say what they want in everyday words: "nice", "sturdy", "big enough", "as soon as you can". The crew hears one thing and the customer means another. At the end of the job nobody can say whether the work is done, and the last payment waits. A needs list fixes that. Each line says one thing, with a number or a clear yes or no, so the crew knows what to build and the customer knows what they are getting. In Reading lesson 19, [Read a scope of work](../../../reading/lessons/19-read-a-scope-of-work/learner.html), you read the finished document. This lesson is the writer's side.
+Customers say what they want in everyday words: "nice", "sturdy", "big enough", "as soon as you can". The crew hears one thing and the customer means another. At the end of the job nobody can say whether the work is done, and the last payment waits. A needs list fixes that. Each line says one thing, with a number or a clear yes or no. Then the crew knows what to build and the customer knows what they are getting. In Reading lesson 19, [Read a scope of work](../../../reading/lessons/19-read-a-scope-of-work/learner.html), you read the finished document. This lesson is the writer's side.
 
 ## Key ideas
 
@@ -27,7 +27,7 @@ Sort the customer's wishes into four kinds before you write.
 
 The third kind is easy to miss. It does not change what you build. It changes how and when you build it.
 
-If a line comes from the code, a bylaw, a permit, the lease or the contract, it is a rule, even when it only lasts while the work goes on.
+A line may come from the code, a bylaw, a permit, the lease or the contract. Then it is a rule, even when it only lasts while the work goes on.
 
 ### 2. The checkable-line test
 
@@ -103,7 +103,7 @@ f) The rack holds 200 kg. ___
 ______________________________________________
 
 **Task 2** (level 2)
-Sort these lines from the hall job into the four kinds: **D** (what it must do or hold), **H** (how well or under what conditions), **W** (only while the work is going on), **R** (rule that limits the wishes).
+Sort these lines from the hall job into the four kinds. **D** is what it must do or hold. **H** is how well or under what conditions. **W** is only while the work is going on. **R** is a rule that limits the wishes.
 
 a) The stage lights switch on from a panel by the side door. ___
 b) The fire exit stays clear at all times during the work. ___
@@ -168,7 +168,7 @@ ______________________________________________
 
 > Put a better guard on the tail pulley so nobody gets hurt. Make it easy to take off for cleaning, but not too easy. Should be done fast.
 
-The plant's guarding spec for this job (sheet G-2) says: mesh openings no bigger than 12 mm, the guard covers the pulley and the belt for 1 m back from the pulley on both sides, and a guard may be removed only with a tool. The plant shutdown is Saturday, May 8.
+The plant's guarding spec for this job (sheet G-2) says three things. Mesh openings are no bigger than 12 mm. The guard covers the pulley and the belt for 1 m back from the pulley on both sides. A guard may be removed only with a tool. The plant shutdown is Saturday, May 8.
 
 Write four checkable lines, one need per line. Say how each one will be proven.
 
@@ -190,7 +190,7 @@ ______________________________________________
 
 ## Practice online
 
-Check needs lines with new items and numbers each time: decide whether each line is checkable, sort lines into the four kinds, and match each line to the way it will be proven.
+Check needs lines with new items and numbers each time. Decide whether each line is checkable and sort lines into the four kinds. Match each line to the way it will be proven.
 
 <div class="practice" data-gen="writing-vague-or-checkable" data-count="4" data-level="2"></div>
 

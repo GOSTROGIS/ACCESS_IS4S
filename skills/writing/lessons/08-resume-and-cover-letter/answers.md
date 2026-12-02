@@ -99,8 +99,8 @@ The posting says "You have:" before the four required items, and "Forklift exper
 b) Sample for Marnie Paul (Task 4):
 
 - Reliable attendance: "Has not missed a shift in two years at the hardware store."
-- Read a tape measure: "Measured and marked stock in high school metalwork."
-- Hand and power tool skills: "Used hand and power tools in high school metalwork."
+- Read a tape measure: her profile does not prove it. The closest fact is high school metalwork. Add a line only if it is true, such as "Measured and cut stock in high school metalwork", or show it at the interview.
+- Hand and power tool skills: the same. "Took metalwork in high school" is a start. Name the tools only if she really used them.
 - Steel-toed boots: not a résumé line. Say it in the cover letter or at the interview.
 - Forklift experience (asset): "Drove a forklift in the hardware store yard after training, two years part time."
 

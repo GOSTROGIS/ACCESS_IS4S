@@ -10,21 +10,21 @@ components: Identify opportunities for you to innovate; Develop your ideas; Appl
 
 ## Lessons this draws on
 
-- [Problem solving 1, define the problem before you fix it](../../../problem-solving/lessons/01-define-the-problem/learner.html): the one-sentence problem statement, and what a problem causes and costs
-- [Problem solving 3, observe and record what you see](../../../problem-solving/lessons/03-observe-and-record-detail/learner.html): write what you see, not what you think
-- [Problem solving 13, find the biggest problem first](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html): the tally sheet, the Pareto table, asking why until you reach something you can fix, and Plan, Do, Check, Act
-- [Problem solving 5, troubleshoot a fault](../../../problem-solving/lessons/05-troubleshoot-a-fault/learner.html): the is and is not table
-- [Problem solving 6, weigh your options and decide](../../../problem-solving/lessons/06-weigh-options-and-decide/learner.html): the weighted decision table
+- [Problem-solving lesson 1, define the problem before you fix it](../../../problem-solving/lessons/01-define-the-problem/learner.html): the one-sentence problem statement, and what a problem causes and costs
+- [Problem-solving lesson 3, observe and record what you see](../../../problem-solving/lessons/03-observe-and-record-detail/learner.html): write what you see, not what you think
+- [Problem-solving lesson 13, find the biggest problem first](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html): the tally sheet, the Pareto table, asking why until you reach something you can fix, and Plan, Do, Check, Act
+- [Problem-solving lesson 5, troubleshoot a fault](../../../problem-solving/lessons/05-troubleshoot-a-fault/learner.html): the is and is not table
+- [Problem-solving lesson 6, weigh your options and decide](../../../problem-solving/lessons/06-weigh-options-and-decide/learner.html): the weighted decision table
 - [Creativity and Innovation 7, pitching an improvement](../07-pitching-an-improvement/learner.html): the six-part pitch, forces for and against, and the one-line pitch
 - [Creativity and Innovation 11, measure an improvement](../11-measure-an-improvement/learner.html): a fair test with numbers
 - [Numeracy 25, payback and break-even](../../../numeracy/lessons/25-payback-and-break-even/learner.html): payback with a running cost
 - [Writing 10, write a site memo and a short report](../../../writing/lessons/10-site-memo-and-short-report/learner.html): the memo heading, the point first, and the memo that recommends
 - [Digital 10, make and give a short presentation](../../../digital/lessons/10-short-presentation/learner.html): slides, the practice round and the 2-1-2-1 card
-- [Problem solving 8, check whether the fix worked](../../../problem-solving/lessons/08-check-whether-it-worked/learner.html): success checks decided before the test, and rates, not counts
+- [Problem-solving lesson 8, check whether the fix worked](../../../problem-solving/lessons/08-check-whether-it-worked/learner.html): success checks decided before the test, and rates, not counts
 
 ## Why this matters on the job
 
-Every shop has a small thing that goes wrong over and over: a cut that comes out wrong, a van that leaves late, a door that sticks, tools that go missing. Most people complain about it and carry on. The person who counts it, finds the main cause, prices a fix and asks for a small trial is the person a foreman remembers. This capstone asks you to do that once, on a real problem, from start to finish.
+Every shop has a small thing that goes wrong over and over. A cut comes out wrong, a van leaves late, a door sticks, or tools go missing. Most people complain about it and carry on. The person who counts it, finds the main cause, prices a fix and asks for a small trial is the person a foreman remembers. This capstone asks you to do that once, on a real problem, from start to finish.
 
 ## The job
 
@@ -69,9 +69,9 @@ All through this lesson you will see one model job file. Kim (a fictional pre-ap
 
 ### What you do
 
-1. **Write the problem statement.** One sentence: what is wrong, where, what done looks like, and the limits (time, money, rules). Leave the fix out ([Problem solving 1](../../../problem-solving/lessons/01-define-the-problem/learner.html)).
+1. **Write the problem statement.** One sentence: what is wrong, where, what done looks like, and the limits (time, money, rules). Leave the fix out ([Problem-solving lesson 1](../../../problem-solving/lessons/01-define-the-problem/learner.html)).
 2. **Say what it causes and what it costs, with a number.** Count it once now, even for one day, and work out the cost. Cost = hours lost each time × times a week × people stopped × hour rate. Add any material lost.
-3. **Design a tally sheet before you count.** Decide the kinds you will count, what counts as one, which days, and who records. Add a row for how many times the job was done in all, so you can work out a rate later ([Problem solving 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html)). Write what you see, not what you think ([Problem solving 3](../../../problem-solving/lessons/03-observe-and-record-detail/learner.html)).
+3. **Design a tally sheet before you count.** Decide the kinds you will count, what counts as one, which days, and who records. Add a row for how many times the job was done in all, so you can work out a rate later ([Problem-solving lesson 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html)). Write what you see, not what you think ([Problem-solving lesson 3](../../../problem-solving/lessons/03-observe-and-record-detail/learner.html)).
 4. **Write a short problem memo with no fix.** Memo heading, then the point first: what is wrong and what you are asking for. Give the facts and the cost, then numbered actions with who and by when ([Writing 10](../../../writing/lessons/10-site-memo-and-short-report/learner.html)).
 
 ### Worked example: Kim's stage 1
@@ -111,7 +111,7 @@ Recorder: Kim. Days: Tuesday, November 17, to Monday, November 23. Wrong pieces 
 >
 > Pieces cut at the chop saw station are coming out the wrong length. I am asking to count every wrong piece for one week, from Tuesday, November 17, to Monday, November 23, and report back on Tuesday, November 24.
 >
-> On Monday, November 16, I checked 64 pieces cut for the framing practice. 9 were wrong: 5 too long and recut, 4 too short and thrown out. Each one takes about 6 minutes to find and recut. If every day is like Monday, that is about 45 wrong pieces and $180.00 of lost time a week at the class rate of $40.00 an hour, plus the lumber. I do not know the cause yet, so this memo does not suggest a fix. I will only count and measure pieces. I will not touch the saw or its settings.
+> On Monday, November 16, I checked 64 pieces cut for the framing practice. 9 were wrong: 5 too long and recut, 4 too short and thrown out. Each one takes about 6 minutes to find and recut. If every day is like Monday, that is about 45 wrong pieces a week. At the class rate of $40.00 an hour, that is $180.00 of lost time a week, plus the lumber. I do not know the cause yet, so this memo does not suggest a fix. I will only count and measure pieces. I will not touch the saw or its settings.
 >
 > 1. Instructor: approve the tally sheet (attached) and a marked bin beside the bench by 8:30 am Tuesday, November 17.
 > 2. Everyone who cuts: put any wrong piece in the marked bin with a note of what was wrong, November 17 to 23.
@@ -155,10 +155,10 @@ Pick the method that fits your problem and your data. Say why in one sentence.
 
 | Your problem looks like this | Use | From |
 |---|---|---|
-| Many problems of different kinds, and you counted each kind | A Pareto table, then ask why on the biggest bar | [Problem solving 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html) |
-| One problem that keeps coming back | Ask why until you reach something the shop can fix, then check it backwards with "so" | [Problem solving 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html) |
-| It happens in some places or at some times, but not others | The is and is not table | [Problem solving 5](../../../problem-solving/lessons/05-troubleshoot-a-fault/learner.html) |
-| You know the cause and must choose between fixes on several things that matter | A weighted decision table | [Problem solving 6](../../../problem-solving/lessons/06-weigh-options-and-decide/learner.html) |
+| Many problems of different kinds, and you counted each kind | A Pareto table, then ask why on the biggest bar | [Problem-solving lesson 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html) |
+| One problem that keeps coming back | Ask why until you reach something the shop can fix, then check it backwards with "so" | [Problem-solving lesson 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html) |
+| It happens in some places or at some times, but not others | The is and is not table | [Problem-solving lesson 5](../../../problem-solving/lessons/05-troubleshoot-a-fault/learner.html) |
+| You know the cause and must choose between fixes on several things that matter | A weighted decision table | [Problem-solving lesson 6](../../../problem-solving/lessons/06-weigh-options-and-decide/learner.html) |
 | The fix is clear, but people may push back | Forces for and against, with weights | [Creativity and Innovation 7](../07-pitching-an-improvement/learner.html) |
 
 ### Two options, costed
@@ -227,7 +227,7 @@ Rate: 40 ÷ 320 × 100 = 12.5%, one piece in eight.
 
 Root the shop can fix: the chop saw station has no stop that locks in place. Check backwards: "No fixed stop, **so** the block is clamped on fresh, **so** one clamp works loose, **so** a bumped block slides, **so** pieces come out the wrong length."
 
-**Option A, a stop table:** a plywood table beside the saw, the same height as the saw table, with a stop block that locks with two toggle clamps and a stick-on tape along its fence. It stands on its own and is not attached to the saw.
+**Option A, a stop table:** a plywood table beside the saw, the same height as the saw table. Its stop block locks with two toggle clamps, and a stick-on tape runs along its fence. It stands on its own and is not attached to the saw.
 
 - Cost to start: toggle clamps $36.00 + stick-on tape $24.00 + plywood and 2x4 from the offcut rack $0.00 = $60.00 of materials. Building it takes 2 hours. $60.00 + 2 × $40.00 = **$140.00**
 - Kim's guess: stop-block faults drop from 18 to 2, and slipped pieces drop from 6 to 2, because the table holds the long end. That is 16 + 4 = **20 fewer** wrong pieces a week.
@@ -236,7 +236,7 @@ Root the shop can fix: the chop saw station has no stop that locks in place. Che
 - Over the 6 weeks of framing practice left: 6 × $100.00 − $140.00 = **$460.00**
 - Risk: the table narrows the walkway beside the saw. Reduce it: build it to fit inside the station's floor lines, and have the instructor check it before first use.
 
-**Option B, a story stick and a first-piece check:** before cutting a batch, the cutter cuts one piece and a second person checks it against a stick marked with every length on the cut list.
+**Option B, a story stick and a first-piece check:** before cutting a batch, the cutter cuts one piece. A second person checks it against a stick marked with every length on the cut list.
 
 - Cost to start: 0.5 hours to make the stick from scrap. 0.5 × $40.00 = **$20.00**
 - Running cost: about 15 batches a week × 2 minutes = 30 minutes = 0.5 hours a week. 0.5 × $40.00 = **$20.00 a week**
@@ -245,7 +245,7 @@ Root the shop can fix: the chop saw station has no stop that locks in place. Che
 - Over 6 weeks: 6 × $35.00 − $20.00 = **$190.00**
 - Risk: the checker gets busy and the check is skipped. Reduce it: a box on the cut list sheet that the checker initials.
 
-Option B pays back faster, but option A deals with the biggest bar, saves more over the six weeks ($460.00 against $190.00) and meets the "halve it" goal on paper: 40 − 20 = 20 wrong pieces. Kim recommends option A.
+Option B pays back faster. Option A deals with the biggest bar and saves more over the six weeks ($460.00 against $190.00). It also meets the "halve it" goal on paper: 40 − 20 = 20 wrong pieces. Kim recommends option A.
 
 **Recommendation memo:**
 
@@ -258,7 +258,7 @@ Option B pays back faster, but option A deals with the biggest bar, saves more o
 >
 > **What it adds.** From November 17 to 23, 40 of the 320 pieces cut were the wrong length (12.5%). 18 of the 40 were cut with the stop block out of place, and 6 more slipped. The stop table's block locks with two clamps, so a board cannot knock it, and the table holds the long end so the piece cannot slip. Those two kinds were 24 of the 40 wrong pieces, 60%.
 >
-> **The money.** Wrong pieces cost $200.00 a week now: 40 × 0.1 hours × $40.00 = $160.00 of time, plus 16 thrown-out pieces × $2.50 = $40.00 of lumber. That is $5.00 a piece. The table costs $60.00 + 2 × $40.00 = $140.00. If it cuts 20 wrong pieces a week (my estimate), it saves 20 × $5.00 = $100.00 a week and pays back in $140.00 ÷ $100.00 = 1.4 weeks. Over the 6 weeks of framing practice left, it saves 6 × $100.00 − $140.00 = $460.00. A story stick with a first-piece check would pay back in about 3 shop days, but it would save only $190.00 over six weeks, because it does not stop a bumped block.
+> **The money.** Wrong pieces cost $200.00 a week now: 40 × 0.1 hours × $40.00 = $160.00 of time, plus 16 thrown-out pieces × $2.50 = $40.00 of lumber. That is $5.00 a piece. The table costs $60.00 + 2 × $40.00 = $140.00. If it cuts 20 wrong pieces a week (my estimate), it saves 20 × $5.00 = $100.00 a week and pays back in $140.00 ÷ $100.00 = 1.4 weeks. Over the 6 weeks of framing practice left, it saves 6 × $100.00 − $140.00 = $460.00. A story stick with a first-piece check would pay back in about 3 shop days. But it would save only $190.00 over six weeks, because it does not stop a bumped block.
 >
 > **Risks.**
 > 1. The table narrows the walkway. I will build it to fit inside the station's floor lines, and you check it before first use.
@@ -302,9 +302,9 @@ ______________________________________________
 
 ### The test plan
 
-Decide what success looks like **before** the test ([Problem solving 8](../../../problem-solving/lessons/08-check-whether-it-worked/learner.html)). Write the plan as Plan, Do, Check, Act ([Problem solving 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html)):
+Decide what success looks like **before** the test ([Problem-solving lesson 8](../../../problem-solving/lessons/08-check-whether-it-worked/learner.html)). Write the plan as Plan, Do, Check, Act ([Problem-solving lesson 13](../../../problem-solving/lessons/13-find-the-biggest-problem-first/learner.html)):
 
-- **Plan:** the one change you will try, what you expect, and how you will count it (the same tally sheet and the same rule for what counts as one).
+- **Plan:** the one change you will try, what you expect, and how you will count it. Use the same tally sheet and the same rule for what counts as one.
 - **Do:** the start and end dates, and who does what. Test under real conditions, for a full week if you can.
 - **Check:** compare rates, not counts. Watch for side effects. Name the follow-up week.
 - **Act:** the date you decide, and what happens if it worked and if it did not.
@@ -386,4 +386,4 @@ Practise the methods from each stage with new numbers every time.
 
 ## How your work is checked
 
-Your job file is marked with the [capstone rubric](../../../rubrics/capstone.html): how you worked at the three check-ins, each piece, and the job as a whole. The problem memo, the recommendation memo and the test plan are checked with the [site document rubric](../../../rubrics/site-document.html), your method, costs and payback with the [math working rubric](../../../rubrics/math-working.html), and your pitch with the [short talk rubric](../../../rubrics/short-talk.html). Use the "Check your own work first" questions on each page before every check-in.
+Your job file is marked with the [capstone rubric](../../../rubrics/capstone.html): how you worked at the three check-ins, each piece, and the job as a whole. The problem memo, the recommendation memo and the test plan are checked with the [site document rubric](../../../rubrics/site-document.html). Your method, costs and payback are checked with the [math working rubric](../../../rubrics/math-working.html). Your pitch is checked with the [short talk rubric](../../../rubrics/short-talk.html). Use the "Check your own work first" questions on each page before every check-in.

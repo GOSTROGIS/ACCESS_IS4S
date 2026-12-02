@@ -221,7 +221,7 @@ a) Make two lists from the posting. Copy the posting's own words.
 | ______ | |
 | ______ | |
 
-b) Next to each item, write the line on your résumé that proves it. If no line proves it, write what you could add, or where else you will show it.
+b) Next to each item, write the line on your résumé that proves it. If no line proves it, write a true fact you could add, or where else you will show it (cover letter or interview). Never add something you do not have.
 
 ______________________________________________
 

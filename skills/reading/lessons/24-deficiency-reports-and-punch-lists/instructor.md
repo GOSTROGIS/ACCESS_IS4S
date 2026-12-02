@@ -97,7 +97,7 @@ The three planted faults:
 | E5 | Reveal the three faults. Each pair counts how many the checklist they used caught, and gives the writers the feedback in Task 10 d). Learners score their own checklist against the five things on the learner page. | E5 Check the faults found, give feedback, self-score. | answers.md | 15 min |
 | | | | **Total** | **90 min** |
 
-### Notes for the extension
+### Notes for this extension
 
 - **Job data, not a rule.** Every height, size and material in Document F is the fictional job's drawing and specification. The lesson does not state any code requirement for grab bar blocking, outlet heights or vapour barriers. If learners ask, real heights come from the job's drawings, and the designer answers questions about them.
 - **The field test is about the checklist.** A pair whose checklist missed a fault is not marked down for their inspection skills. The field test row scores the checklist the inspecting pair used, so give the score back to the pair who wrote it.

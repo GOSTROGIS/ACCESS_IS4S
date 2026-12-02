@@ -203,7 +203,7 @@ Hands-on parts in class use tools that are unplugged, with your instructor watch
 
 **What you hand in and do**
 
-1. **A half-page proposal** to the shop foreman: the topic, why it matters in this shop, two learning goals, what the new hires will do with their hands, and the source.
+1. **A half-page proposal** to the shop foreman. Give the topic, why it matters in this shop and two learning goals. Say what the new hires will do with their hands, and name the source.
 2. **A time plan** in minutes that adds up to 15.
 3. **A one-page handout** a new hire would keep at their bench.
 4. **Three to five slides, or a flip chart.** [Digital lesson 10](../../../digital/lessons/10-short-presentation/learner.html) covers slides.

@@ -79,7 +79,7 @@ a.
 
 b. Splice (147), motor (120), guard (72), belt drift (48). The crew inspects the **belt splice** first.
 
-c. Sums: belt 4 + 6 + 2 = 12, motor 8 + 3 + 5 = 16, splice 7 + 3 + 7 = 17, guard 9 + 2 + 4 = 15. Adding gives the same order here, but the gaps shrink to 1 point. With other ratings the order can flip: a way of failing rated 9, 9, 1 adds to 19 but multiplies to only 81, while 5, 5, 5 adds to 15 and multiplies to 125. Use the lesson's method, multiplying, every time.
+c. Sums: belt 4 + 6 + 2 = 12, motor 8 + 3 + 5 = 16, splice 7 + 3 + 7 = 17, guard 9 + 2 + 4 = 15. Adding, the new worker would still put the **belt splice** first (17). Adding gives the same order here, but the gaps shrink to 1 point. With other ratings the order can flip: a way of failing rated 9, 9, 1 adds to 19 but multiplies to only 81, while 5, 5, 5 adds to 15 and multiplies to 125. Use the lesson's method, multiplying, every time.
 
 d. Report it to a supervisor right away (section 3.10). If it cannot be fixed at once, the conveyor is taken out of service and tagged so nobody uses it by mistake (section 12.10). Any repair follows the lockout procedure. A safety problem is not saved for the inspection round.
 

@@ -131,7 +131,8 @@ When a learner misses a check-in for a reason ACCESS accepts, such as illness, m
 - Start timing at the first word. Questions from the group after the close do not count against Time.
 - "Any questions?" on its own is Getting there on Check and close, even if the group asks good questions.
 - A learner who reads from a card but whose group can follow every point is Getting there on Voice and delivery, not Not yet.
-- Time uses the talk's set time. Over by up to half the time again, or between half the time and the full time, is Getting there. More than half as long again, or under half the time, is Not yet. On a 2-minute talk that is up to 3 minutes, or from 1 minute up, for Getting there.
+- A talk carried by a communication device, text on a screen or an interpreter from prepared text is not "read word for word". Judge only whether the group follows it.
+- Time uses the talk's set time. Inside the time and at least half of it is Job-ready. Over by up to half the time again is Getting there. More than half as long again, or under half the time, is Not yet. On a 2-minute talk: 1 to 2 minutes is Job-ready, over 2 and up to 3 minutes is Getting there, under 1 minute or over 3 minutes is Not yet.
 
 **Math working**
 
@@ -148,6 +149,7 @@ When a learner misses a check-in for a reason ACCESS accepts, such as illness, m
 **Site sketch and layout**
 
 - Part 1 is yes or no. A north arrow drawn the wrong way is a no.
+- Leave out a Part 1 point that the task does not ask for, such as Routes on a set-out sketch. The highest score drops by 1.
 - Neatness is not marked. The test is whether someone who was not there can read it.
 
 **Find it and cite it**

@@ -10,7 +10,7 @@ components: Identify the mathematical information; Make connections between rela
 
 ## Why this matters on the job
 
-Money leaves a construction company in two big streams: suppliers who sell it material, and subcontractors who do part of the work. A site super or office helper who checks an invoice before it is paid catches the discount the company was promised, the cash discount it can still take, and the claim with a wrong number or a missing document. A mistake that is paid is much harder to get back than one that is held.
+Money leaves a construction company in two big streams: suppliers who sell it material, and subcontractors who do part of the work. A site super or office helper can check an invoice before it is paid. That check catches the discount the company was promised and the cash discount it can still take. It also catches a claim with a wrong number or a missing document. A mistake that is paid is much harder to get back than one that is held.
 
 This lesson follows on from [lesson 23](../23-progress-claims-invoices-holdback-and-gst/learner.html) (progress claims, holdback and GST). Checking a packing slip against a purchase order is in [Problem-solving lesson 3](../../../problem-solving/lessons/03-observe-and-record-detail/learner.html), and writing the email is in [Writing lesson 6](../../../writing/lessons/06-texts-and-emails/learner.html).
 

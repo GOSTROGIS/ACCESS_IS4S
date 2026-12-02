@@ -32,14 +32,14 @@ b) The garage floor is higher than the curb, so water on the driveway runs **awa
 
 ### Task 4 (level 2-3)
 
-| Point | BS | HI | FS | Elevation |
-|---|---|---|---|---|
-| BM | 0.612 | 101.512 | | 100.900 |
-| TP1 | 1.260 | 101.750 | 1.022 | 100.490 |
-| A | | | 1.240 | 100.510 |
-| B | | | 1.045 | 100.705 |
-| C | | | 1.085 | 100.665 |
-| D | | | 1.280 | 100.470 |
+| Point | BS | HI | IS | FS | Elevation |
+|---|---|---|---|---|---|
+| BM | 0.612 | 101.512 | | | 100.900 |
+| TP1 | 1.260 | 101.750 | | 1.022 | 100.490 |
+| A | | | 1.240 | | 100.510 |
+| B | | | 1.045 | | 100.705 |
+| C | | | 1.085 | | 100.665 |
+| D | | | | 1.280 | 100.470 |
 
 Working:
 
@@ -50,7 +50,7 @@ Working:
 
 **Arithmetic check along BM, TP1, D.** Sum of BS = 0.612 + 1.260 = 1.872. Sum of FS on TP1 and D = 1.022 + 1.280 = 2.302. 1.872 − 2.302 = **−0.430**. D − BM = 100.470 − 100.900 = **−0.430**. They match.
 
-Side shots worked a second time: for example, B: 101.750 − 1.045 = 100.705, and back again, 100.705 + 1.045 = 101.750, the HI. All three agree.
+Intermediate sights worked a second time: for example, B: 101.750 − 1.045 = 100.705, and back again, 100.705 + 1.045 = 101.750, the HI. All three agree.
 
 ### Task 5 (level 2)
 
@@ -98,7 +98,7 @@ Model assumption log:
 | The BM nail has not moved since the drawing was made. | The whole level book hangs on it. | Close the level run back on the BM, or check a second BM, before setting the pad. |
 | CP1 is the true lot corner pin. | The pad is 2.0 m from the east lot line on the plan. | Measure from a second lot pin, or ask the surveyor, before the corner stakes are set. |
 
-For the Site sketch and layout rubric, Part 1 (all six points) and two lines of Part 2 apply: Fixed limits kept (the pad stays 2.0 m inside the east lot line and 8.0 m from the front lot line) and Assumption log. Leave the other Part 2 lines out.
+For the Site sketch and layout rubric, Part 1 (five points: Routes does not apply, because the set-out sketch has no routes) and two lines of Part 2 apply: Fixed limits kept (the pad stays 2.0 m inside the east lot line and 8.0 m from the front lot line) and Assumption log. Leave the other Part 2 lines out.
 
 ## Stage 3: take-off and price
 
@@ -170,7 +170,7 @@ Price sheet, 48 Juniper Row garage foundation, sheet 2 of 2. Quantities from she
 | **Total the owner pays** | $11,344.08 + $567.20 | **$11,911.28** |
 
 - Profit: $11,344.08 − $9,453.40 = **$1,890.68**
-- Margin: $1,890.68 ÷ $11,344.08 × 100 = **16.67%** (the 20% markup is a 16.67% margin, as in lesson 22)
+- Margin: $1,890.68 ÷ $11,344.08 × 100 = **16.67%** (the 20% markup is a 16.67% margin, as in [lesson 22](../22-markup-margin-and-pricing-a-job/learner.html))
 - Sense check: $11,344.08 ÷ 10.5 m³ is about $1,080 for each cubic metre of concrete placed. Labour is about half the direct cost, which fits a small pour with a lot of forming.
 
 What it means: "The owner pays $11,911.28 with GST for the foundation as drawn. The GST goes to the Canada Revenue Agency, so the company's price for the work is $11,344.08."
@@ -179,7 +179,7 @@ What it means: "The owner pays $11,911.28 with GST for the foundation as drawn. 
 
 a) Trench volume = 20.2 × 1.0 × 1.15 = **23.23 m³**. Hours = 23.23 ÷ 6 = 3.87, rounded up to the next half hour = **4.0 hours**.
 
-b) Owning and operating cost, with the tracks taken off the price (lesson 26):
+b) Owning and operating cost, with the tracks taken off the price ([lesson 26](../26-what-a-machine-or-crew-costs-per-hour/learner.html)):
 
 1. Salvage: $64,000.00 × 0.30 = $19,200.00
 2. Depreciation: ($64,000.00 − $2,400.00 − $19,200.00) ÷ 5,000 = $42,400.00 ÷ 5,000 = $8.48 an hour
@@ -233,7 +233,7 @@ Points a good memo covers: the price and what it covers in the first two lines, 
 
 ### Task 13 (level 2-3)
 
-A Job-ready stand-up, about three minutes:
+A Job-ready stand-up, finished inside three minutes and using at least half of that time:
 
 1. "This is the Juniper Row garage. The lot falls 3% to the street, so the back of the pad is in cut and the heights matter."
 2. "From the setup at HI 101.750: A is cut 10, B cut 205, C cut 165, D fill 30. Set the pad stakes to a rod reading of 1.250, the top of footing to 2.200 and the top of wall to 1.000."

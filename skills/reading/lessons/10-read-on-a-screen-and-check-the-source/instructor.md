@@ -73,7 +73,7 @@ Total time: 5 + 3 + 5 + 52 + 6 + 4 = 75 minutes.
 - The BC Building Code 2024 PDF does not include all updates made after it was published, and users must also check revisions, bulletins and other updates. Province of British Columbia, "BC Building Code 2024", https://www2.gov.bc.ca/gov/content/industry/construction-industry/building-codes-standards/bc-codes/2024-bc-codes, checked 2026-11-06.
 - Search results 2, 3 and 4 and the search summary in Document B are fictional and were written for this lesson. The addresses safetyanswers-bc.example, tradestalk-forum.example and worksafebc-update.example are invented examples. Do not visit them.
 
-## Extension: Check a green claim (10 min)
+## Extension: check a green claim (10 min)
 
 Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It adds Task 8 and Document C to the learner page.
 

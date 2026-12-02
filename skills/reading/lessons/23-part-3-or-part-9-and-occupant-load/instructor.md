@@ -100,7 +100,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E4 | Go over the answers. Learners who finish early start the Practice online block. | E4 Check answers, then try the practice questions. | answers.md, Practice online | 3 min |
 | | | | **Total** | **25 min** |
 
-### Notes for the extension
+### Notes for this extension
 
 - **Part 3 only.** Article 3.4.3.2. is in Part 3. Part 9 buildings size their exits in Section 9.9 (Subsection 9.9.3. Dimensions of Means of Egress). Task 7's building is Part 9, so Task 10 uses the Part 3 hall from Task 8 and a Part 3 school instead.
 - **How many exits.** Learners are told how many exits are required. The number comes from Subsection 3.4.2. and is the designer's call. Revision 3 replaced Sentence 3.4.2.1.(1), so do not teach the exit count from an older PDF.

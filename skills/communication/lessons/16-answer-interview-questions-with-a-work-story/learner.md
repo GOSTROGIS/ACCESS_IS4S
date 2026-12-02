@@ -12,7 +12,7 @@ All people and companies in this lesson are fictional.
 
 ## Why this matters on the job
 
-A résumé and a cover letter get you to the interview. The interview gets you the job. Most shops ask the same few kinds of question, and many of them start with "Tell me about a time when..." A helper who answers with a short, true story about something they did sounds like someone who will show up and do the work. A helper who answers "I'm a hard worker" sounds like everyone else. You can get ready for these questions before you walk in.
+A résumé and a cover letter get you to the interview. The interview gets you the job. Most shops ask the same few kinds of question, and many of them start with "Tell me about a time when..." Answer with a short, true story about something you did. A helper who does that sounds like someone who will show up and do the work. A helper who answers "I'm a hard worker" sounds like everyone else. You can get ready for these questions before you walk in.
 
 ## Key ideas
 
@@ -21,7 +21,7 @@ A résumé and a cover letter get you to the interview. The interview gets you t
 In [Writing lesson 8](../../../writing/lessons/08-resume-and-cover-letter/learner.html) you wrote a résumé and cover letter for Fraser Bend Fabrication, posting FBF-26-14, a shop helper job. Here is what Fraser Bend does next. Many shops follow steps like these.
 
 1. **Screen the résumés.** Someone reads every résumé against the posting: reliable attendance, reading a tape measure, hand and power tools, steel-toed boots. A résumé that shows these goes on the short list.
-2. **A short phone call.** About ten minutes. They check that you can work Monday to Friday, 7:00 am to 3:30 pm, and start on December 1, and they ask one or two questions. Answer the phone with your name, or call back the same day.
+2. **A short phone call.** About ten minutes. They check that you can work Monday to Friday, 7:00 am to 3:30 pm, and start on December 1. They ask one or two questions. Answer the phone with your name, or call back the same day.
 3. **The interview.** About 30 minutes at the shop, with the shop foreman and one other person. Every person they interview gets the same questions, and they score each answer on a rating form. That way they compare people fairly.
 4. **The reference check.** They call one or two people you named. Ask your references first, and tell them about the job.
 5. **The offer.** A call or an email with the start date and the pay. Ask any question you still have before you say yes.
@@ -87,11 +87,11 @@ Some questions are not stories: "Why do you want this job?" or "What do you know
 
 ### Your questions for them
 
-Near the end you will hear: "What questions do you have for us?" Have two ready. [Adaptability lesson 13](../../../adaptability/lessons/13-is-this-a-good-shop-to-apprentice-with/learner.html) shows how to check whether a shop will support you, with questions like "Who would I be working with day to day?" [Adaptability lesson 7](../../../adaptability/lessons/07-apprenticeship-path/learner.html) maps the apprenticeship path, so you can ask how the shop helps a helper move into an apprenticeship.
+Near the end you will hear: "What questions do you have for us?" Have two ready. [Adaptability lesson 13](../../../adaptability/lessons/13-is-this-a-good-shop-to-apprentice-with/learner.html) shows how to check whether a shop will support you, with questions like "Who would I be working with day to day?" [Adaptability lesson 7](../../../adaptability/lessons/07-apprenticeship-path/learner.html) maps the apprenticeship path. Use it to ask how the shop helps a helper move into an apprenticeship.
 
 ### Questions that have nothing to do with the job
 
-BC's *Human Rights Code* says an employer must not refuse to employ a person because of their Indigenous identity, race, colour, ancestry, place of origin, political belief, religion, marital status, family status, physical or mental disability, sex, sexual orientation, gender identity or expression, or age. It also covers a criminal conviction that is unrelated to the job. There is one narrow exception: a real requirement of the job, which the law calls a bona fide occupational requirement.
+BC's *Human Rights Code* lists reasons an employer must not use to refuse to employ a person. They are Indigenous identity, race, colour, ancestry, place of origin, political belief, religion, marital status, family status, physical or mental disability, sex, sexual orientation, gender identity or expression, or age. It also covers a criminal conviction that is unrelated to the job. There is one narrow exception: a real requirement of the job, which the law calls a bona fide occupational requirement.
 
 A question about any of these tells the employer nothing about whether you can do the work. Some interviewers ask to make small talk. Some ask without thinking. In one example from BC's Office of the Human Rights Commissioner, an interviewer asked a job seeker if she was married and had children. The Office says that if the decision not to hire her was based even partly on her answers about her family, it would be discrimination.
 
@@ -211,4 +211,4 @@ Put a work story in order, sort sentences into the four parts, and pick the best
 
 ## How your work is checked
 
-Your Task 7 mock interview is checked on five things: you answer the question you were asked, you give a real example with a clear action, you say the result or what you learned, you keep each answer to about one minute, and the interviewer can follow every part of your answer. Each is scored on the four levels used across this site, from Not yet to Stands out. The [rubrics page](../../../rubrics/index.html) explains the levels.
+Your Task 7 mock interview is checked on five things. You answer the question you were asked. You give a real example with a clear action. You say the result or what you learned. You keep each answer to about one minute. The interviewer can follow every part of your answer. Each is scored on the four levels used across this site, from Not yet to Stands out. The [rubrics page](../../../rubrics/index.html) explains the levels.

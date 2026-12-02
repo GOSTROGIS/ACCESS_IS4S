@@ -91,7 +91,7 @@ Collect the policy-rule references and claim-by-claim résumé check. Any résum
 - Anthropic. *How do I change my model improvement privacy settings?* (Anthropic Privacy Center): Settings > Privacy, Help improve our AI models. https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*: Digital components 2, 3, 4 and 5, including online forms for job applications. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: Try a new tool small (20 min)
+## Extension: try a new tool small (20 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "Try a new tool small before the whole crew uses it" section at the end of the learner page.
 

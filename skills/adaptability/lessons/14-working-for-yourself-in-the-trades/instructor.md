@@ -93,7 +93,7 @@ During this session we covered:
 - Adaptability components "Plan and prioritize", "Demonstrate responsibility" and "Set or adjust your goals and expectations": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Dana, Northside Mobile Welding, Kim, Ray, Lee and all sales figures, invoices and the 25% set-aside plan are fictional and written for this lesson.
 
-## Extension: How much risk can you carry, and a SWOT (20 min)
+## Extension: how much risk can you carry, and a SWOT (20 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It can also run as a second short session.
 

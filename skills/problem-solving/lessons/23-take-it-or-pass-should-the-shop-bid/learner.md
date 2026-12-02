@@ -1,6 +1,6 @@
 ---
 title: Should the shop bid or pass
-summary: Check three invitations to bid against the shop's musts (can we build it, do we have the people that month, will it pay, can we carry the risk), score the ones that pass, and recommend one to bid, one to pass and one to bid later.
+summary: Check three invitations to bid against the shop's musts: can we build it, do we have the people that month, will it pay, can we carry the risk. Score the ones that pass, and recommend one to bid, one to pass and one to bid later.
 level: 3
 time: 90 min
 components: Identify the issue to address; Gather information to help you address the issue; Analyze the issue; Develop multiple routes of action; Address the issue

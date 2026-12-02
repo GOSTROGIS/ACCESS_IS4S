@@ -182,12 +182,12 @@ Some owners call these an RFQ and an RFP. Outside construction, "RFI" can also m
 
 **Task 9** (level 1 to 2)
 Is each one a **request for a quote**, a **request for a proposal**, or a **construction RFI**?
-a) "Please price 12 steel pipe guard posts, primed, as shown on A-301 Detail 4, delivered to site by April 2."
+a) "Please price 12 steel pipe guard posts, primed, as shown on the guard detail, delivered to site by April 2."
 b) "Water pools at the loading door every time it rains. Tell us how you would fix it, how long it would take and what it would cost."
 c) "A-101 shows the tool counter 600 mm deep. Detail 2 on A-301 shows it 650 mm. Which depth is correct?"
 d) "Send us your price for 40 sheets of 19 mm plywood, delivered Tuesday."
 e) "The owner wants the tool library open during the work. Send us a plan for phasing the work, with a schedule and a price."
-f) "Spec 09 91 00 says the painter primes all bare steel. Spec 05 50 00 says the fabricator shop primes the guard. Who primes the guard?"
+f) "Spec 05 50 00 says the fabricator shop primes the guard. Spec 09 91 00 says the painter primes bare steel on site. Who touches up any bare or damaged spots on the guard after it is installed?"
 
 ## Fair bidding
 

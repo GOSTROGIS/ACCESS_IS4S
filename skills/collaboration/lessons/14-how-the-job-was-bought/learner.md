@@ -234,7 +234,7 @@ Put the life of a job in order, and put the steps around a gate in order, with a
 
 Task 3 above said a bid bond protects the owner if the low bidder will not sign. Here is how much it pays.
 
-On the standard Canadian bid bond form (CCDC 220), if the bidder whose bid was accepted does not sign the contract and give the bonds the owner asked for, the bidder and its surety pay the owner **the difference between that bid and the price the owner signs with someone else**, if that price is higher. They never pay **more than the bond amount**. The owner also has to take reasonable steps to keep that extra cost down.
+Look at the standard Canadian bid bond form (CCDC 220). Say the bidder whose bid was accepted does not sign the contract or give the bonds the owner asked for. Then the bidder and its surety pay the owner **the difference between that bid and the price the owner signs with someone else**, if that price is higher. They never pay **more than the bond amount**. The owner also has to take reasonable steps to keep that extra cost down.
 
 So the surety pays the **smaller** of two numbers:
 

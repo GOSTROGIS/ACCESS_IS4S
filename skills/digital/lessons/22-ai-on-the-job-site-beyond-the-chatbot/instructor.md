@@ -74,7 +74,7 @@ Time check: 3 + 2 + 3 + 55 + 6 + 6 = 75 min.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 3, 5 and 6 (component 6 names "specialized electronic equipment at work" as an example). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.
 - The four AI jobs, the rule, the two questions and all job examples are written by ACCESS from general site practice. No WorkSafeBC position on monitoring tools is stated in this lesson.
 
-## Extension: Check an AI-made schedule (45 min)
+## Extension: check an AI-made schedule (45 min)
 
 Optional block, not part of the 75-minute session plan. Run it as its own 45-minute session after this lesson. It covers the learner page section "Check an AI-made schedule": Task 7 (level 2-3), a 12-line bathroom schedule written by ACCESS to look like a chatbot answer, with four planted faults, then a "More practice online" set with `numeracy-network-errors` from the numeracy bank. The schedule, the job and Riverbend Builders are fictional.
 

@@ -3,12 +3,19 @@
 Run after rebuilding the site: python3 source/site/build_downloads.py
 Only the standard library is required. Archives retain the repository layout,
 so tool scripts, lesson navigation and shared images continue to work offline.
+Each archive also carries the practice engine, every practice bank its pages
+load and the rubric pages its own pages link to, at the paths the pages use.
 Links to material outside the selected skill open the published website.
+To check a build without touching the repository, write the archives to
+another folder: python3 source/site/build_downloads.py --out DIR
+(this skips the download links in the site pages).
 """
+import argparse
 import html
 import posixpath
 from pathlib import Path
 import re
+import sys
 from urllib.parse import quote, unquote, urlsplit
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
@@ -21,15 +28,41 @@ SKILLS = [('reading', 'Reading'), ('writing', 'Writing'), ('numeracy', 'Numeracy
 START, END = '<!-- section-downloads:start -->', '<!-- section-downloads:end -->'
 # data-src can hold an embedded template ID, not a URL. Match exact attributes.
 ATTR = re.compile(r'''(?<![\w-])(href|src|poster|action)=(['"])(.*?)\2''', re.I)
+# Practice blocks name their generator. brand/practice.js loads the bank for
+# that generator from brand/practice/<skill>.js, next to itself.
+GEN = re.compile(r'''(?<![\w-])data-gen=(['"])([^'"]+)\1''')
+RUBRICS = 'skills/rubrics/'
+
+
+def practice_skills():
+    """The engine's own skill list, in the order brand/practice.js matches it."""
+    engine = REPO / 'brand/practice.js'
+    if engine.is_file():
+        found = re.search(r'var SKILLS = \[([^\]]*)\]', engine.read_text(encoding='utf-8'))
+        if found:
+            return re.findall(r"'([^']+)'", found[1])
+    return [slug for slug, _ in SKILLS]
+
+
+def bank_for(gen_id, order):
+    """Repository path of the bank that registers gen_id, as the engine finds it."""
+    for skill in order:
+        if gen_id.startswith(skill + '-'):
+            return f'brand/practice/{skill}.js'
+    return 'brand/practice/' + gen_id.split('-')[0] + '.js'
 
 
 def selected_files(slug):
     paths = {p for p in (REPO / f'skills/{slug}').rglob('*')
              if p.is_file() and '__pycache__' not in p.parts
              and not (slug == 'numeracy' and p.suffix.lower() == '.pdf')}
+    own = f'skills/{slug}/'
+    order = practice_skills()
     pending = list(paths)
     # Include only shared assets actually referenced by this skill, recursively.
     # Quoted paths cover HTML attributes, CSS url() and script-loaded assets.
+    # A rubric page comes in only when a page of this skill links to it. Links
+    # from a rubric page to other rubric pages open the published website.
     while pending:
         p = pending.pop()
         if p.suffix not in {'.html', '.css', '.js', '.svg'}:
@@ -37,17 +70,26 @@ def selected_files(slug):
         text = p.read_text(encoding='utf-8')
         refs = re.findall(r"[\"']([^\"'<>\n]+)[\"']", text)
         refs += re.findall(r'url\(\s*([^\s)]+)\s*\)', text)
+        from_own = p.relative_to(REPO).as_posix().startswith(own)
+        found = []
         for ref in refs:
             try:
                 u = urlsplit(html.unescape(ref.strip("\"'")))
                 if u.scheme or u.netloc or not u.path or len(u.path) > 240:
                     continue
                 candidate = (p.parent / unquote(u.path)).resolve()
-                rel = candidate.relative_to(REPO)
+                rel = candidate.relative_to(REPO).as_posix()
             except ValueError:
                 continue
-            if (rel.as_posix().startswith(('brand/', 'textbook/assets/'))
-                    and candidate.is_file() and candidate not in paths):
+            rubric = rel.startswith(RUBRICS)
+            if (rel.startswith(('brand/', 'textbook/assets/'))
+                    or (rubric and candidate.suffix != '.html')
+                    or (rubric and from_own)):
+                found.append(candidate)
+        if p.suffix == '.html':
+            found += [REPO / bank_for(m[2], order) for m in GEN.finditer(text)]
+        for candidate in found:
+            if candidate.is_file() and candidate not in paths:
                 paths.add(candidate)
                 pending.append(candidate)
     return sorted(paths, key=lambda candidate: candidate.relative_to(REPO).as_posix())
@@ -90,10 +132,10 @@ def inject(path, block):
     path.write_text(text, encoding='utf-8')
 
 
-def archive(slug, label):
+def archive(slug, label, out=None):
     files = selected_files(slug)
     included = {p.relative_to(REPO).as_posix() for p in files}
-    target = REPO / 'downloads' / f'ACCESS-IS4S-{slug}.zip'
+    target = (out or REPO / 'downloads') / f'ACCESS-IS4S-{slug}.zip'
     pdf_note = ' The large Numeracy PDF books require internet access; their web editions are included offline.' if slug == 'numeracy' else ''
     with ZipFile(target, 'w', compression=ZIP_DEFLATED, compresslevel=9) as z:
         def write(name, data):
@@ -102,7 +144,7 @@ def archive(slug, label):
             info.external_attr = 0o100644 << 16
             z.writestr(info, data)
         write('START-HERE.html', f'<!doctype html><html lang="en"><meta charset="utf-8"><title>{html.escape(label)} | ACCESS IS4S</title><h1>{html.escape(label)}</h1><p><a href="skills/{slug}/index.html">Open this skill section</a></p><p>Extract the entire ZIP before opening. Links to other sections require internet access. Instructor pages keep their instructor-code prompt.</p></html>')
-        write('README.txt', f'ACCESS IS4S: {label}\n\nExtract the entire ZIP, then open START-HERE.html.\nThis pack contains the selected skill, chapters, lessons, tools and shared assets.\nLinks to other sections and external services require internet access.{pdf_note} Some browser features may require a local web server rather than file://.\nInstructor pages retain the existing instructor-code prompt. This is not access control: the public repository and offline files include instructor material.\nBrowser-saved progress is not included or transferred. Download a new pack for updates.\nSource: {SITE}skills/{slug}/\n')
+        write('README.txt', f'ACCESS IS4S: {label}\n\nExtract the entire ZIP, then open START-HERE.html.\nThis pack contains the selected skill, chapters, lessons, tools and shared assets.\nIt also holds the practice questions and the rubric pages that its lessons use.\nLinks to other sections and external services require internet access.{pdf_note} Some browser features may require a local web server rather than file://.\nInstructor pages retain the existing instructor-code prompt. This is not access control: the public repository and offline files include instructor material.\nBrowser-saved progress is not included or transferred. Download a new pack for updates.\nSource: {SITE}skills/{slug}/\n')
         for p in files:
             rel = p.relative_to(REPO)
             data = p.read_bytes()
@@ -112,7 +154,18 @@ def archive(slug, label):
     return target
 
 
-def main():
+def main(argv=()):
+    # build_pages.py calls main() with no arguments. Only the command line passes argv.
+    parser = argparse.ArgumentParser(description='Build the nine section downloads.')
+    parser.add_argument('--out', type=Path, help='write the archives to this folder only, '
+                        'without adding download links to the site pages')
+    out = parser.parse_args(list(argv)).out
+    if out:
+        out.mkdir(parents=True, exist_ok=True)
+        for slug, label in SKILLS:
+            path = archive(slug, label, out.resolve())
+            print(f'{path}: {path.stat().st_size / 1048576:.1f} MB')
+        return
     (REPO / 'downloads').mkdir(exist_ok=True)
     items = []
     for slug, label in SKILLS:
@@ -132,4 +185,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    main(sys.argv[1:])

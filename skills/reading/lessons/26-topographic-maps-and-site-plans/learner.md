@@ -262,6 +262,6 @@ _______________________________________________
 
 ## Practice online
 
-Work with map and site plan scales, with new numbers each time: ground distance from a map length, map length from a ground distance, and the largest scale that fits a site on a sheet.
+Work with map and site plan scales, with new numbers each time. Find a ground distance from a map length and a map length from a ground distance. Find the largest scale that fits a site on a sheet.
 
 <div class="practice" data-gen="reading-map-scale" data-count="4" data-level="1-3"></div>

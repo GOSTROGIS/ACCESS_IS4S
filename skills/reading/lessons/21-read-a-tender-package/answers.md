@@ -85,7 +85,7 @@ b) **Request for a proposal.** They give a problem and ask how you would fix it,
 c) **Construction RFI.** A question about two drawings that disagree.
 d) **Request for a quote.** An exact item, size, quantity and day.
 e) **Request for a proposal.** They want your plan and schedule, not just a price.
-f) **Construction RFI.** A question about two spec sections that disagree.
+f) **Construction RFI.** A written question about who does part of the work where two spec sections meet, the same handover question as Task 8. It goes to the design team. It is not a request for a price.
 
 ## Task 10 (level 2)
 

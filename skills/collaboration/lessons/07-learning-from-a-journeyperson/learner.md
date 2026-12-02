@@ -174,7 +174,7 @@ ______________________________________________
 
 Some of what a crew knows is **written down**: the drawings, the specifications, the company's safe work procedures, the building code, the manufacturer's instructions. Anyone can look it up.
 
-A lot of it is **in someone's hands and head**: how a good weld sounds, how tight is tight enough on a fitting you can feel, where the old pipes hide in a building the crew has worked in for years, which supplier's studs are always crooked. Nobody wrote it down. It lives in the people.
+A lot of it is **in someone's hands and head**. It is how a good weld sounds, and how tight is tight enough on a fitting you can feel. It is where the old pipes hide in a building the crew has worked in for years, and which supplier's studs are always crooked. Nobody wrote it down. It lives in the people.
 
 When a journeyperson retires or moves to another company, everything in their head leaves with them, unless someone has learned it and written down what can be written.
 

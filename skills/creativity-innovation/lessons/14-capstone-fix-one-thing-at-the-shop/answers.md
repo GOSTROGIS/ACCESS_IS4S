@@ -175,7 +175,7 @@ Kim's three-minute pitch, with times:
 
 Total 20 + 45 + 45 + 30 + 20 = 160 seconds, inside three minutes with room for a question.
 
-The self-score and the 2-1-2-1 card are the learner's own. A good card is specific: "2 things I learned: the stop block was 45% of the wrong cuts, and payback is not the only number. 1 thing I wanted more of: a photo of the clamp. 2 things to try: show the tally sheet itself, slow down on the money slide. 1 thing that worked best: the $200 heading."
+The self-score and the 2-1-2-1 card are the learner's own. A good card is specific: "2 things I learned: the stop block was 45% of the wrong cuts, and payback is not the only number. 1 thing I wanted more of: a photo of the clamp. 2 things to try: show the tally sheet itself, say the payback number again at the end. 1 thing that worked best: the $200 heading."
 
 ## Check yourself
 

@@ -74,12 +74,6 @@ It goes with the section "What idling costs" at the end of the learner page. It 
 | E3 | Assign Task 10. Ask: "What else does a carpool save?" (wear on the truck, parking on site) | E3 Complete Task 10. | Learner page | 5 min |
 | | | | **Total** | **15 min** |
 
-**Sources for the added sections.**
-
-- Natural Resources Canada, "Factors that affect fuel efficiency", https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/factors-affect-fuel-efficiency, checked 2026-11-09: "Ten minutes of idling burns 0.25 to 0.50 litres of fuel and emits 600 to 1,200 grams of CO₂, depending on the vehicle and conditions", and "a CO₂ emissions factor of 2.3 kg/L of gasoline".
-- Natural Resources Canada, *AutoSmart for students*, https://natural-resources.canada.ca/sites/nrcan/files/energy/pdf/AutoSmart_Students-ENG.pdf, checked 2026-11-09: "A vehicle produces about 2.3 kg of CO2 for every litre of gasoline it burns" and "For every litre of diesel it consumes, a vehicle produces about 2.7 kg of CO2."
-- Granite Ridge Excavating, the pickup's 2.4 L an hour, the excavator's 4.0 L an hour, 14 L per 100 km, the idle minutes, the distances and the fuel prices are made up for practice (job data). All results were checked in Python on 2026-11-09.
-
 ## Added in November 2026
 
 The section "Two more things an estimator checks", with Tasks 11 and 12 and two practice blocks, was added at the end of the learner page. It takes 25 minutes and runs as the optional extension below, not part of the 90-minute plan. Part 1 (the tire or track set) fits after step 1.3 in a longer session. Part 2 (production in an hour) fits after Task 6.
@@ -96,7 +90,15 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E4 | Assign Task 12. Discuss part d): why the company's own working-hour figure matters. | E4 Complete Task 12. | Learner page | 6 min |
 | | | | **Total** | **25 min** |
 
-**Sources for the added sections.** No laws, rates or official figures are stated. Taking the tire or track set off the price before depreciation is an ACCESS method point, so the same set is not costed twice. The cycle-time method (push, return and fixed time, passes an hour, production) follows an ACCESS review of BCIT construction management coursework on equipment, used for method only, with no course numbers. The 50-minute working hour is job data for a fictional company, not a handbook figure. Every machine, distance, speed, load and cost is made up for practice. All results were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+What idling costs:
+
+- Natural Resources Canada, "Factors that affect fuel efficiency", https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/factors-affect-fuel-efficiency, checked 2026-11-09: "Ten minutes of idling burns 0.25 to 0.50 litres of fuel and emits 600 to 1,200 grams of CO₂, depending on the vehicle and conditions", and "a CO₂ emissions factor of 2.3 kg/L of gasoline".
+- Natural Resources Canada, *AutoSmart for students*, https://natural-resources.canada.ca/sites/nrcan/files/energy/pdf/AutoSmart_Students-ENG.pdf, checked 2026-11-09: "A vehicle produces about 2.3 kg of CO2 for every litre of gasoline it burns" and "For every litre of diesel it consumes, a vehicle produces about 2.7 kg of CO2."
+- Granite Ridge Excavating, the pickup's 2.4 L an hour, the excavator's 4.0 L an hour, 14 L per 100 km, the idle minutes, the distances and the fuel prices are made up for practice (job data). All results were checked in Python on 2026-11-09.
+
+Two more things an estimator checks: no laws, rates or official figures are stated in this section. Taking the tire or track set off the price before depreciation is an ACCESS method point, so the same set is not costed twice. The cycle-time method (push, return and fixed time, passes an hour, production) follows an ACCESS review of BCIT construction management coursework on equipment, used for method only, with no course numbers. The 50-minute working hour is job data for a fictional company, not a handbook figure. Every machine, distance, speed, load and cost is made up for practice. All results were checked in Python on 2026-11-09.
 
 ## How this is marked
 

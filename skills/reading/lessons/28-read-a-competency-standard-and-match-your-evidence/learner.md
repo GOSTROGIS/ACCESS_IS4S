@@ -10,7 +10,7 @@ components: Identify the information; Make connections between different parts o
 
 ## Why this matters on the job
 
-Every apprenticeship has a written list of what a worker in the trade must know and be able to do. In BC, your trade's program outline and record book list the competencies, and a journeyperson signs them off as you show you can do them. Red Seal trades also have a national standard. If you can read one of these documents, you know what you are working toward, and you can collect proof as you go instead of trying to remember it all at the end. This lesson uses a short standard written by ACCESS for a fictional job, then points you to the real one for your trade.
+Every apprenticeship has a written list of what a worker in the trade must know and be able to do. In BC, your trade's program outline and record book list the competencies, and a journeyperson signs them off as you show you can do them. Red Seal trades also have a national standard. If you can read one of these documents, you know what you are working toward. You can collect proof as you go instead of trying to remember it all at the end. This lesson uses a short standard written by ACCESS for a fictional job, then points you to the real one for your trade.
 
 ## Key ideas
 

@@ -188,13 +188,13 @@ The occupant load is not only a number on a sign. In a **Part 3** building it al
 | A stair whose steps **rise not more than 180 mm** and **run not less than 280 mm** | 8 mm |
 | Any other stair (and steeper ramps) | 9.2 mm |
 
-A new stair in a Part 3 building, outside a dwelling unit and other than a fire escape, must have steps that rise 125 mm to 180 mm and run at least 280 mm (Sentences 3.4.6.8.(1) and (2)). So the 9.2 mm rate is mostly for existing stairs in older buildings.
+Look at a new stair in a Part 3 building, outside a dwelling unit and other than a fire escape. Its steps must rise 125 mm to 180 mm and run at least 280 mm (Sentences 3.4.6.8.(1) and (2)). So the 9.2 mm rate is mostly for existing stairs in older buildings.
 
 The answer is the **aggregate** width, the width all the exits from that floor area give together. Care, treatment and detention occupancies use a bigger number (Sentence (2)), so check the Sentence for your occupancy.
 
 **2. No exit counts for more than half.** Sentence 3.4.3.2.(7) says that if more than one exit is required, every exit counts for **not more than one half** of the required width. This is half even when there are three exits, not a third. How many exits a floor needs is the designer's call (Subsection 3.4.2.), so take it from the drawings.
 
-**3. Then check the minimum.** Sentence 3.4.3.2.(8) sends you to **Table 3.4.3.2.-A** (and Table 3.4.3.2.-B for Group B, Divisions 2 and 3, treatment and care). For Group A, Group B Division 1 and Groups C, D, E and F it gives minimum widths: 1 100 mm for exit corridors, passageways and ramps, 850 mm for doorways, and 900 mm or 1 100 mm for stairs, depending on how many storeys the stair serves (read the Notes under the table). **Use the larger** of the calculated width and the table width.
+**3. Then check the minimum.** Sentence 3.4.3.2.(8) sends you to **Table 3.4.3.2.-A** (and Table 3.4.3.2.-B for Group B, Divisions 2 and 3, treatment and care). For Group A, Group B Division 1 and Groups C, D, E and F it gives minimum widths. Exit corridors, passageways and ramps need 1 100 mm. Doorways need 850 mm. Stairs need 900 mm or 1 100 mm, depending on how many storeys the stair serves (read the Notes under the table). **Use the larger** of the calculated width and the table width.
 
 In this lesson, round a width with a decimal **up** to the next whole millimetre, so it is never less than the Code number.
 

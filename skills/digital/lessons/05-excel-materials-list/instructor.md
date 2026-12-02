@@ -83,7 +83,7 @@ Save the completed baseline before creating v2. Reopen both workbooks and check 
 - Microsoft Support. *Overview of formulas in Excel*: relative references adjust when a formula is copied or filled. https://support.microsoft.com/en-US/Excel/get-started/overview-of-formulas-in-excel, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital component 2 (Excel named as an example tool). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: A job-cost history sheet (25 min)
+## Extension: a job-cost history sheet (25 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers the "A job-cost history sheet" section of the learner page, Tasks 9 to 11. It is the spreadsheet side of [Numeracy lesson 38](../../../numeracy/lessons/38-ballpark-budget-or-firm-price-estimate-ranges/learner.html), which teaches the correction factor itself.
 
@@ -94,7 +94,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E3 | Show **Insert** on a row number. Point out that the new row sits just below the SUM range, so the totals miss it until the ranges are changed to rows 2 to 6. The factor formula moves to C8 by itself. Ask what the factor means for the next estimate, and when it would not fit. | Complete Task 11 and save. | Excel | 10 min |
 | **Total** | | | | **25 min** |
 
-## Extension: Record what is in the yard (150 min)
+## Extension: record what is in the yard (150 min)
 
 Optional project, not part of the 90-minute session plan. Run it as two sessions of 75 minutes, after this lesson or later in the course. It covers the section "Record what is in the yard (project, two sessions)": Task 12 (level 2-3), a practice online set (`digital-point-line-or-area`) and the "How your work is checked" section. Riverbend Civil is a fictional company, and the yard plan on the learner page is drawn by ACCESS. The task structure (six kinds of site item, each recorded as a point, line or area for the map scale) is adapted from an ACCESS instructor's own GIS course assignment, with its street, photos and text left out.
 
@@ -126,9 +126,9 @@ Task 12 uses the recorded-values sheet on the [scoring guide page](../../../rubr
 
 | Line | Not yet (1) | Getting there (2) | Job-ready (3) | Stands out (4) |
 |---|---|---|---|---|
-| Point, line or area | Most items are the wrong shape, or no shape is given | Right for most items, or right with no reason | Right for every item at 1:200, each with a reason | Also says which items would change at a small scale such as 1:5 000 |
+| Point, line or area | Most items are the wrong shape, or no shape is given | Right for most items, or right with no reason | Right for every item at 1:200, each with a reason. Near a size limit, either fair shape is right when the reason uses the size guide | Also says which items would change at a small scale such as 1:5 000 |
 | Five details | Fewer than half of the details are filled in | Most details are there, or sizes have no units | All five details on every row, sizes with units | Sizes are measured, not guessed, and the "looked after by" entry says where it came from |
 | Condition and check frequency | Missing, or the same for every item | Given, but some do not match the photo or sketch | Each condition matches the photo or sketch, each frequency fits how the item is used | The landlord sentence names the right first item and says why |
-| Sheet that sorts, named right | The sheet does not sort (merged cells or blank rows), or the file is named like "Book1" | Sorts, but the name is missing the date or version | Sorts by condition with every row kept together, named the Lesson 1 way, photo names match the IDs | Also sorts by a second column (such as kind of item) with no extra help |
+| Sheet that sorts, named right | The sheet does not sort (merged cells or blank rows), or the file is named like "Book1" | Sorts, but the name is missing the date or version | Sorts by condition with every row kept together, named with the date and a version number, as in Digital lesson 1, Task 5, photo names match the IDs | Also sorts by a second column (such as kind of item) with no extra help |
 
 Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

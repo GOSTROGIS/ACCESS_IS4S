@@ -39,7 +39,7 @@ Facilitation notes:
 
 - The crew size, minimum margin, risk limit, weights and scoring bands are fictional job data. Each shop sets its own.
 - The "is it legal for us" must is given as passed in this lesson. On a real bid, the invitation lists what the bidder must hold, and the estimator checks it ([Reading lesson 21](../../../reading/lessons/21-read-a-tender-package/learner.html)).
-- This is lesson 23 of 25 in the Problem Solving set. Ask learners which three Problem Solving lessons they expect to use most on the job, and why.
+- This is lesson 23 of 25 in the Problem Solving set. Ask learners which earlier lesson helped most with the bid decision, and why.
 
 ## Post-assessment (5 min)
 

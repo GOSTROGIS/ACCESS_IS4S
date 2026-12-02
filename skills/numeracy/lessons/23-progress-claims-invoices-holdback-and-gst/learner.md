@@ -144,7 +144,7 @@ A certificate of completion does not wait until every last screw is in. In the *
 
 **What the test is for.** When a contractor or sub asks, the payment certifier must decide within 10 days whether the contract is completed, and if it is, issue a certificate of completion (section 7 (3)).
 
-**The clocks start at the certificate, not at the test.** The 45-day time to file a lien (section 20 (1)) and the holdback period (section 8 (1), 55 days today, see the Key ideas) both count from the day the certificate is **issued**, not from the day the work passes the 3-2-1 test. If no certificate is issued, section 20 (2) runs the 45 days from the day the head contract is completed, abandoned or terminated.
+**The clocks start at the certificate, not at the test.** Two clocks count from the day the certificate is **issued**, not from the day the work passes the 3-2-1 test. One is the 45-day time to file a lien (section 20 (1)). The other is the holdback period (section 8 (1), 55 days today, see the Key ideas). If no certificate is issued, section 20 (2) runs the 45 days from the day the head contract is completed, abandoned or terminated.
 
 ### Worked example
 

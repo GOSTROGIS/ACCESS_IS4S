@@ -28,7 +28,9 @@ Use this rubric for any short talk to a group: a toolbox talk, a stand-up, a pit
 | **What you show** | Nothing is shown, or the slides are full of sentences. | Something is shown, but it is hard to see or off the point. | A real item, a photo or a slide that helps the point. Pictures are credited. | What is shown makes the point faster than words could. |
 | **Voice and delivery** | The group cannot hear or follow it. | The group follows most of it, but asks for parts again, or it is read word for word. | Everyone can hear and follow it, spoken, signed or shown on a screen as the group agreed. Notes are prompts, not a script. | Checks that the group is following, and shows it again or explains it another way when it is lost. |
 | **Check and close** | No check and no action. | Asks only "Any questions?", or the action is vague. | Asks a question that needs more than a yes, then ends with one clear action. | The action says who, what and by when. A wrong answer to the check is put right before the close. |
-| **Time** | More than half as long again as the time, or under half of it. | Up to half as long again, or between half the time and the time. | Inside the time. | Inside the time, with room for a question. |
+| **Time** | More than half as long again as the time, or under half of it. | Over the time, by up to half as long again. | Inside the time, and at least half of it. | Inside the time and at least half of it, with room for a question. |
+
+A talk carried by a communication device, text on a screen or an interpreter from prepared text is not marked down as "read word for word". The check is whether the group can follow it.
 
 ## Floor rule
 
@@ -82,4 +84,4 @@ Answer yes or no after your practice round.
 5. Could everyone hear and follow you, without you reading a script?
 6. Did you ask a question that needs more than a yes?
 7. Did you end with one clear action?
-8. Did you finish inside the time?
+8. Did you finish inside the time, and use at least half of it?

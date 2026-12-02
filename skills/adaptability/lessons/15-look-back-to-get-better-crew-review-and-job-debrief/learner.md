@@ -12,7 +12,7 @@ All people, companies and jobs in this lesson are fictional.
 
 ## Why this matters on the job
 
-Every crew has a week where the same thing goes wrong twice: tools left in the rain, a forklift nobody booked, a drawing that was out of date. Good crews do not just complain about it at lunch. They stop for a few minutes, look back, pick one or two things to change, and check the next week whether it worked. At the end of a job they write down what they learned so the next job starts ahead. This lesson shows you both habits.
+Every crew has a week where the same thing goes wrong twice. Tools are left in the rain, nobody booked the forklift, or a drawing was out of date. Good crews do not just complain about it at lunch. They stop for a few minutes, look back, pick one or two things to change, and check the next week whether it worked. At the end of a job they write down what they learned so the next job starts ahead. This lesson shows you both habits.
 
 ## Key ideas
 
@@ -43,7 +43,7 @@ Some notes will be about mistakes, maybe your own. That is the point. A crew can
 5. **Give each try an owner and a measure.** The owner is one person who makes sure it happens. The measure is a number you can check next Friday.
 6. **Check** the tries at the start of next week's review. Did they work?
 
-A try with no check next week is only a wish. A try that works becomes a crew ground rule, the short list in Collaboration lesson 15 ([A new crew's rough start with ground rules and conflict styles](../../../collaboration/lessons/15-new-crew-ground-rules-and-conflict-styles/learner.html)). A try that does not work is still useful: you learned something, so plan the next try.
+A try with no check next week is only a wish. A try that works becomes a crew ground rule. Ground rules are the short list in Collaboration lesson 15 ([A new crew's rough start with ground rules and conflict styles](../../../collaboration/lessons/15-new-crew-ground-rules-and-conflict-styles/learner.html)). A try that does not work is still useful: you learned something, so plan the next try.
 
 ### Part B. The end-of-job debrief
 

@@ -62,7 +62,7 @@ During this session we covered:
 - Average and percent improvement with BEDMAS follow the method already used in Creativity and Innovation lesson 6 of this program.
 - Ridgeline Framing Ltd., Priya, Jordan, the strut and pipe nipple jobs, all times, lengths, prices and the $45 an hour labour figure are fictional and written for this lesson. The labour figure is for practice only and is not a BC wage rate.
 
-## Extension: Gains you can count, gains you cannot, and downsides (20 min)
+## Extension: gains you can count, gains you cannot, and downsides (20 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a section on sorting what a change does, Tasks 11 to 13 and a practice online set.
 

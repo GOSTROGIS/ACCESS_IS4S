@@ -61,7 +61,7 @@ During this session we covered:
 - Joint health and safety committee needed at a workplace with 20 or more workers, worker health and safety representative at a workplace with more than 9 but fewer than 20 workers, and the committee's role in dealing with workers' health and safety concerns and making recommendations: WorkSafeBC, "Joint health & safety committees and worker health & safety representatives", https://www.worksafebc.com/en/health-safety/create-manage/joint-health-safety-committees, checked 2026-11-06.
 - Ridgeline Framing Ltd. and Coldwater Mechanical, their sites and all numbers in the examples are fictional and written for this lesson.
 
-## Extension: Can the next person fix it? (20 min)
+## Extension: can the next person fix it? (20 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a section on designing for service, Tasks 6 to 8 and a practice online set.
 

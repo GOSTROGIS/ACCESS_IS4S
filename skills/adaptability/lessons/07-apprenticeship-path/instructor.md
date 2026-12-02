@@ -92,7 +92,7 @@ During this session we covered:
 - Brainstorm and sorting of occupations by training, and short, mid and long-term goals: adapted from the ACCESS ESAF lessons named in the learner page front matter.
 - BTech in Construction Management, Option D entry (Red Seal, Math 11 or BLDT 1011 at 60%, Construction Operations Associate Certificate at a 67% GPA, one year of construction work beyond apprenticeship hours, English Studies 12 at 73%, pre-entry assessment), checked November 2026: BCIT, Construction Management, Bachelor of Technology, https://www.bcit.ca/programs/construction-management-bachelor-of-technology-full-time-part-time-8800btech/
 
-## Extension: Learn from people already in the trade (40 min)
+## Extension: learn from people already in the trade (40 min)
 
 Optional block, not part of the 90-minute session plan. The tour, fair or talk itself happens outside class. Run steps E1 and E2 in a session before the event, and E3 and E4 in the first session after it. If no tour or fair is booked this intake, run Task 7 on its own with E2 and E4 (20 minutes).
 

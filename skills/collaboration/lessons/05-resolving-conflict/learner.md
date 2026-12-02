@@ -249,7 +249,7 @@ ______________________________________________
 
 Not every conflict is about a tool or a person. Some start with a piece of paper that has not shown up.
 
-Cedar Flats (a fictional builder) is the general contractor at Kestrel Ridge Townhouses. Rosa is its site super. Ridgeview Mechanical is the plumbing sub. Dale is Ridgeview's lead hand. Tom runs the drywall crew, which is booked to board the bathroom walls in units 3 and 4 on Thursday at 7:00.
+Cedar Flats (a fictional builder) is the general contractor at Kestrel Ridge Townhouses (fictional). Rosa is its site super. Ridgeview Mechanical (fictional) is the plumbing sub. Dale is Ridgeview's lead hand. Tom runs the drywall crew, which is booked to board the bathroom walls in units 3 and 4 on Thursday at 7:00.
 
 Ridgeview pressure-tested the water lines in units 3 and 4 on Monday. Dale says the lines held. But the signed test sheets are not in the site file yet. **Cedar Flats' rule on this job:** no wall with plumbing in it gets covered until the signed test sheet is in the site file. Once the drywall is on, nobody can see the pipes again without cutting the wall open.
 

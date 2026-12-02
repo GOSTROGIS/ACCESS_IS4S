@@ -24,7 +24,7 @@ components: Identify the task that will require you to use numeracy; Identify th
 
 ## Why this matters on the job
 
-Before a foundation crew pours a footing, someone has read the lot plan, carried the heights from the benchmark, checked that the corners are square, measured every item on the drawings and turned it into a price the owner can say yes to. On a small job that is often one person. If a height is wrong, the garage floor sits too low and water runs in. If the corners are out, the walls will not fit the slab. If the take-off is short, the company pays for the second truck. This capstone takes you through the whole job, one stage at a time, with the same numbers all the way through.
+Before a foundation crew pours a footing, someone has read the lot plan and carried the heights from the benchmark. They have checked that the corners are square, measured every item on the drawings and turned it into a price the owner can say yes to. On a small job that is often one person. If a height is wrong, the garage floor sits too low and water runs in. If the corners are out, the walls will not fit the slab. If the take-off is short, the company pays for the second truck. This capstone takes you through the whole job, one stage at a time, with the same numbers all the way through.
 
 ## The job
 
@@ -235,18 +235,18 @@ ______________________________________________
 
 ## Stage 2: levels and square (session 2)
 
-**Task 4** (level 2-3). The crew carried the height from the BM with one turning point. From the second setup they took a foresight on each corner. Copy the level book and fill in every HI and elevation.
+**Task 4** (level 2-3). The crew carried the height from the BM with one turning point. From the second setup they took an intermediate sight (IS) on corners A, B and C and a foresight on D, the last point. Copy the level book and fill in every HI and elevation.
 
-| Point | BS | HI | FS | Elevation |
-|---|---|---|---|---|
-| BM | 0.612 | | | 100.900 |
-| TP1 | 1.260 | | 1.022 | |
-| A | | | 1.240 | |
-| B | | | 1.045 | |
-| C | | | 1.085 | |
-| D | | | 1.280 | |
+| Point | BS | HI | IS | FS | Elevation |
+|---|---|---|---|---|---|
+| BM | 0.612 | | | | 100.900 |
+| TP1 | 1.260 | | | 1.022 | |
+| A | | | 1.240 | | |
+| B | | | 1.045 | | |
+| C | | | 1.085 | | |
+| D | | | | 1.280 | |
 
-Then do the arithmetic check along the chain BM, TP1, D: add the backsights, add the foresights on TP1 and on D (the last point), and compare with D − BM. A, B and C are side shots from the same HI. They are not in the chain, so check each of them by working it a second time.
+Then do the arithmetic check along the chain BM, TP1, D: add the backsights, add the foresights on TP1 and on D (the last point), and compare with D − BM. A, B and C are intermediate sights from the same HI, as in [lesson 31](../31-builders-level-and-elevations/learner.html). They do not carry the run, so they are not in the check. Check each of them by working it a second time.
 
 ______________________________________________
 
@@ -267,7 +267,7 @@ d) The crew sets corner A from CP1. Find the distance and the azimuth from CP1 t
 
 ______________________________________________
 
-**Task 7** (level 2). Draw the set-out sketch on graph paper, one square to 1 m. Show the four corners with their names, coordinates and cut or fill, the BM and TP1, the distances from the pad to the east lot line and the front lot line, the design diagonal, a north arrow, the scale, the title (job and date) and your name. Under it, write an assumption log with two lines: what you assumed, why, and how it will be checked.
+**Task 7** (level 2). Draw the set-out sketch on graph paper, one square to 1 m. Show the four corners with their names, coordinates and cut or fill. Show the BM and TP1, and the distances from the pad to the east lot line and the front lot line. Add the design diagonal, a north arrow, the scale, the title (job and date) and your name. Under it, write an assumption log with two lines: what you assumed, why, and how it will be checked.
 
 ______________________________________________
 
@@ -281,7 +281,7 @@ c) Work out the outside perimeter and the centreline perimeter, and write them a
 
 ______________________________________________
 
-**Task 9** (level 2-3). Make the quantity sheet: the header (job, estimator, checker, sheet 1 of 2), then one line each for footing concrete, wall concrete, wall forms, slab concrete, gravel, poly with its 10% for laps (job data), and the footing bars (cross bars, long bars with laps, total length and mass). Then work out the order for each item from the job data. Trade sheets with a partner and initial theirs as the checker.
+**Task 9** (level 2-3). Make the quantity sheet. Start with the header (job, estimator, checker, sheet 1 of 2). Then write one line each for footing concrete, wall concrete, wall forms, slab concrete, gravel and poly with its 10% for laps (job data). Add the footing bars: cross bars, long bars with laps, total length and mass. Then work out the order for each item from the job data. Trade sheets with a partner and initial theirs as the checker.
 
 ______________________________________________
 
@@ -311,7 +311,7 @@ ______________________________________________
 
 ## Stage 4: tell the owner and the crew (session 4)
 
-**Task 12** (level 2-3). Write a one-page cover memo to Pat Brandt that goes with your price. Use the memo heading (To, From, Date, Subject). Put the price and what it covers in the first two lines. Then list the scope, your assumptions (at least three, each one a fact from the drawings or this page), the exclusions (what the owner must arrange or buy from someone else), how long the price is good for, and the next step with a date.
+**Task 12** (level 2-3). Write a one-page cover memo to Pat Brandt that goes with your price. Use the memo heading (To, From, Date, Subject). Put the price and what it covers in the first two lines. Then list the scope and your assumptions (at least three, each one a fact from the drawings or this page). List the exclusions, what the owner must arrange or buy from someone else. Say how long the price is good for, and give the next step with a date.
 
 ______________________________________________
 
@@ -355,4 +355,4 @@ Work a level book, find grades, find the distance and azimuth between two points
 
 ## How your work is checked
 
-The capstone is marked with the [Capstone rubric](../../../rubrics/capstone.html): how you worked at the check-ins, each piece of the job file, and the job as a whole. Tasks 2 to 6 and 8 to 11 are checked with the [Math working rubric](../../../rubrics/math-working.html), and the take-off and price also get its take-off rows (Scope list, Prelims and dimension check, Quantity sheet, Waste and order units, Checked). The set-out sketch is checked with the [Site sketch and layout rubric](../../../rubrics/site-sketch.html), the cover memo with the [Site document rubric](../../../rubrics/site-document.html) and the stand-up with the [Short talk rubric](../../../rubrics/short-talk.html).
+The capstone is marked with the [Capstone rubric](../../../rubrics/capstone.html): how you worked at the check-ins, each piece of the job file, and the job as a whole. Tasks 2 to 6 and 8 to 11 are checked with the [Math working rubric](../../../rubrics/math-working.html). The take-off and price also get its take-off rows: Scope list, Prelims and dimension check, Quantity sheet, Waste and order units, Checked. The set-out sketch is checked with the [Site sketch and layout rubric](../../../rubrics/site-sketch.html), the cover memo with the [Site document rubric](../../../rubrics/site-document.html) and the stand-up with the [Short talk rubric](../../../rubrics/short-talk.html).

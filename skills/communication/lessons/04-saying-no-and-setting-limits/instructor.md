@@ -81,4 +81,6 @@ Optional block, not part of the 70-minute session plan. Run it if time allows or
 | E3 | Run two items of the practice online on the screen. | Sort the statements out loud. | Screen | 2 min |
 | | | | **Total** | **15 min** |
 
-Sources for the added sections: the ideas of positions, interests and a fallback are general negotiation vocabulary. The wording, the worked example, Ravi, Stonebridge Builders, the $800 backcharge and the outlets job are written by ACCESS and fictional.
+### Sources for the added sections
+
+The ideas of positions, interests and a fallback are general negotiation vocabulary. The wording, the worked example, Ravi, Stonebridge Builders, the $800 backcharge and the outlets job are written by ACCESS and fictional.

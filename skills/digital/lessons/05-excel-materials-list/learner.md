@@ -164,7 +164,7 @@ New estimate × correction factor = corrected estimate. If Riverbend's factor is
 
 ______________________________________________________________
 
-**Task 11** (level 2) This lesson's job is now finished. Insert a row above row 6 (right-click the row 6 number, then **Insert**) and add it: job R-318, item `Interior walls, framing and drywall`, estimated 40 hours, actual 42 hours. Copy the ratio formula into the new row. The totals are now in row 7. Click C7 and D7 and change each SUM so it covers rows 2 to 6, for example `=SUM(C2:C6)`. (a) What is the new correction factor? (b) The next job is estimated at 30 hours. In an empty cell, multiply it by the factor cell. What is the corrected estimate?
+**Task 11** (level 2) This lesson's job is now finished. Insert a row above row 6 (right-click the row 6 number, then **Insert**). Add the job to it: job R-318, item `Interior walls, framing and drywall`, estimated 40 hours, actual 42 hours. Copy the ratio formula into the new row. The totals are now in row 7. Click C7 and D7 and change each SUM so it covers rows 2 to 6, for example `=SUM(C2:C6)`. (a) What is the new correction factor? (b) The next job is estimated at 30 hours. In an empty cell, multiply it by the factor cell. What is the corrected estimate?
 
 ______________________________________________________________
 
@@ -289,7 +289,7 @@ If you cannot walk a real yard, use this plan. Count the grid squares for sizes.
 a) Set up a workbook named like `yard-record_riverbend-civil_2026-11-09_v1.xlsx` (use the date you start). On the first row put these headings: `ID`, `Item`, `Recorded as`, `Made of`, `Size`, `Condition 1-4`, `Date checked`, `Looked after by`, `Photo or sketch`, `Why this way`, `Check how often`.
 b) Add one row for each kind of item: fence line, gate, light pole, catch basin, parking stall area and fire hydrant. Where there are several of one kind, give each its own ID, such as LP-1, LP-2.
 c) Take a photo or draw a sketch of each item. Name each file with its ID, such as `CB-1.jpg`, and write the file name in the `Photo or sketch` column.
-d) Keep the table sortable: one header row, no merged cells, no blank rows (Lesson 4). Select a cell in the table, then **Data** > **Sort**. Sort by `Condition 1-4`, order **Largest to Smallest**. The items that need work now come to the top.
+d) Keep the table sortable: one header row, no merged cells, no blank rows ([Digital lesson 4](../04-word-table-pdf/learner.html)). Select a cell in the table, then **Data** > **Sort**. Sort by `Condition 1-4`, order **Largest to Smallest**. The items that need work now come to the top.
 e) Under the table, write two sentences for the landlord: which item needs work first, and why.
 
 ______________________________________________________________
@@ -302,4 +302,4 @@ Decide whether a site item is a point, a line or an area at the map's scale. New
 
 ## How your work is checked
 
-Task 12 is checked on four lines: each item recorded as the right point, line or area for the map scale, all five details filled in, a sensible condition and check frequency, and a sheet that sorts and is named the way [Lesson 1](../01-files-and-folders/learner.html) teaches. Your instructor also ticks the values you recorded on a recorded-values sheet. The four levels (Not yet, Getting there, Job-ready, Stands out) are explained on the [rubrics page](../../../rubrics/index.html).
+Task 12 is checked on four lines. Each item is recorded as the right point, line or area for the map scale. All five details are filled in. The condition and check frequency make sense. The sheet sorts and is named the way [Lesson 1](../01-files-and-folders/learner.html) teaches. Your instructor also ticks the values you recorded on a recorded-values sheet. The four levels (Not yet, Getting there, Job-ready, Stands out) are explained on the [rubrics page](../../../rubrics/index.html).

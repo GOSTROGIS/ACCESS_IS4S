@@ -85,7 +85,7 @@ Action plan: offer to lead, or help lead, one real toolbox talk or the opening o
 
 Task 9, "Run a 15-minute crew session", was added at the end of the learner page, with its answers at the end of the answers page and a practice block, `communication-feedback-to-criterion`, that sorts observer notes into the six parts of the talk rubric. Task 9 is an optional project over three class sessions of about 90 minutes each, run after this lesson. Pairs plan, build and deliver a 15-minute session for new hires at a fictional shop, with a proposal, a time plan, a handout and slides or a flip chart. It does not change the 100-minute plan above. It uses the five-part talk from this lesson and the slides from [Digital lesson 10](../../../digital/lessons/10-short-presentation/instructor.html).
 
-## Extension: Run a 15-minute crew session (270 min)
+## Extension: run a 15-minute crew session (270 min)
 
 Optional project, not part of the 100-minute session plan. Run it as three sessions of about 90 minutes, after this lesson or later in the course.
 
@@ -102,14 +102,14 @@ Optional project, not part of the 100-minute session plan. Run it as three sessi
 | E9 | Debrief: what made a hands-on part work. Collect the packages. | Fill in a record of the session, hand in the package. | Learner page | 15 min |
 | | | | **Total** | **270 min** |
 
-Notes for the extension:
+### Notes for this extension
 
 - E8 fits three pairs in 75 minutes. With more pairs, run two rooms or move some sessions to the next class.
 - The lesson states no new safety rules. Learners take every fact from the named source. Do not let learners present a fact from memory. If a fact is not in the source, it comes out.
 - Hands-on parts in class use unplugged tools only, with you watching. No grinder is run in class for this task.
 - The cut list and drawing are fictional job data you supply. Fraser Bend Fabrication is fictional.
 
-Sources for the added sections:
+### Sources for the added sections
 
 - WorkSafeBC, Ladder Safety Series, "Inspecting a Ladder," https://www.worksafebc.com/en/resources/health-safety/ladder-safety-series/ladder-safety-series/inspecting-a-ladder, checked 2026-11-09. Words relied on: "Checklist for inspecting a ladder." and "Asset type: Safety Talk Ladder Safety: LS 2012-04". The learner page names this talk as the source. It quotes none of its content.
 - WorkSafeBC toolbox meeting guides collection (other topics, if a pair asks), https://www.worksafebc.com/toolbox-meeting-guides, already cited above, checked 2026-11-06.

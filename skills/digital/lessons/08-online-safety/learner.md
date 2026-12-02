@@ -136,12 +136,12 @@ On a job, that can look like this:
 ### The rule: call back on a number you already have
 
 1. **Do not act on the call, voice message or video.** Do not give a code, a password or money.
-2. **Hang up and call the person back** on a number you already have: the one saved in your phone, on the crew list or the company's phone list. Not the number that called you, and not one given in the message.
+2. **Hang up and call the person back** on a number you already have. Use the one saved in your phone, on the crew list or the company's phone list. Not the number that called you, and not one given in the message.
 3. **Do not trust the name or number on your screen.** The Anti-Fraud Centre says caller ID can be faked.
 4. **Talk to someone you trust** before sending money or sharing anything sensitive: your supervisor or the office.
 5. **Report it** the same way as any scam: to your supervisor, and to the Canadian Anti-Fraud Centre.
 
-Warning signs the Centre lists include pressure to act right now, being told to keep it secret, a request for money, codes or banking details, and someone you know suddenly contacting you from a new number or account.
+The Centre lists warning signs. They include pressure to act right now, being told to keep it secret, and a request for money, codes or banking details. Another sign is someone you know suddenly contacting you from a new number or account.
 
 **Task 7** (level 2) Decide what to do with each message. Write your steps and the reason.
 

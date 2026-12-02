@@ -64,7 +64,7 @@ During this session we covered:
 - Creativity and innovation component 2 "Identify opportunities for you to innovate" (challenge norms, habits and preconceptions where appropriate), component 1 "Use your imagination and curiosity" and component 6 "Facilitate a creative and innovative environment for yourself and others": Government of Canada, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Coastline Electrical Contractors, the Harbour Road clinic, Lena, Mike and all tallies, times and costs are fictional and written for this lesson.
 
-## Extension: Where the time goes (20 min)
+## Extension: where the time goes (20 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a section on value-add time, Tasks 11 to 13 and a practice online set.
 

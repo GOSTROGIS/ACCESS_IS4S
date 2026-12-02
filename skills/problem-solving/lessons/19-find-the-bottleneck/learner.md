@@ -1,6 +1,6 @@
 ---
 title: Find the bottleneck
-summary: Find the slowest step in a line of work, test where a helper really speeds things up, count the time lost when one person juggles jobs, spot a shortage of ticketed workers, and choose which waiting job to do first.
+summary: Find the slowest step in a line of work and test where a helper really speeds things up. Count the time lost when one person juggles jobs, spot a shortage of ticketed workers, and choose which waiting job to do first.
 level: 2-3
 time: 90 min
 components: Analyze the issue; Develop multiple routes of action; Address the issue

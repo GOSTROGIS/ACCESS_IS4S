@@ -73,4 +73,6 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 | E2 | Assign Task 7. Take answers for b) and e) and ask how each would be caught. | E2 Complete Task 7. | Learner page | 6 min |
 | | | | **Total** | **10 min** |
 
-**Sources for the added sections.** No laws, rates or official figures are stated. The three kinds of measuring mistake are general measurement practice, described in ACCESS's own words. The topic follows an ACCESS review of a BCIT GIS course module on measurement error, used for the topic only, with no wording or examples taken. The stories and readings are made up for practice. The averages were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+No laws, rates or official figures are stated. The three kinds of measuring mistake are general measurement practice, described in ACCESS's own words. The topic follows an ACCESS review of a BCIT GIS course module on measurement error, used for the topic only, with no wording or examples taken. The stories and readings are made up for practice. The averages were checked in Python on 2026-11-09.

@@ -209,4 +209,4 @@ ______________________________________________
 
 ## How your work is checked
 
-Your written no (Task 2 part b and the reply in Task 3) and your request letter (Task 5) are checked with the [Site document rubric](../../../rubrics/site-document.html). For the reply to Marco in Task 3, your instructor also uses its **Email or text** add-on row: the subject line names the topic and the action, one topic per message, and anything off topic goes in a separate message.
+Your written no (Task 2 part b and the reply in Task 3) and your request letter (Task 5) are checked with the [Site document rubric](../../../rubrics/site-document.html). For the reply to Marco in Task 3, your instructor also uses its **Email or text** add-on row. The subject line names the topic and the action. Each message has one topic, and anything off topic goes in a separate message.

@@ -567,7 +567,9 @@
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
   /* A point inside BC: inland ranges so every point falls in the province. */
   function bcPoint(R) {
-    var lat = R.int(49, 58), lon = lat <= 52 ? R.int(116, 122) : R.int(121, 127);
+    var lat = R.int(49, 58);
+    /* Keep every point west of the BC-Alberta boundary: the divide runs near 115.7 W at 51 N, 117.2 W at 52 N and 118.7 W at 53 N, then 120 W (BC Geographical Names pass points). */
+    var lon = lat <= 50 ? R.int(116, 122) : lat <= 51 ? R.int(118, 122) : lat <= 52 ? R.int(119, 122) : R.int(121, 127);
     return { lat: { d: lat, m: R.int(1, 58), s: R.int(1, 58) }, lon: { d: lon, m: R.int(1, 58), s: R.int(1, 58) } };
   }
   function dmsText(p) { return p.lat.d + '°' + pad2(p.lat.m) + '′' + pad2(p.lat.s) + '″N ' + p.lon.d + '°' + pad2(p.lon.m) + '′' + pad2(p.lon.s) + '″W'; }
@@ -662,9 +664,10 @@
     { t: 'Concrete curb, 60 m long', L: 60, W: 0.15, k: [1, 1], l1: true },
     { t: 'Buried water main, 140 m long', L: 140, W: 0.2, k: [1, 1], l1: true },
     { t: 'Parking lot, 40 m × 30 m', L: 40, W: 30, k: [2, 2], l1: true },
-    { t: 'Shop slab, 25 m × 15 m', L: 25, W: 15, k: [2, 2], l1: true },
+    { t: 'Shop slab, 25 m × 15 m', L: 25, W: 15, k: [2, [2, 0]] },
     { t: 'Laydown area, 40 m × 30 m', L: 40, W: 30, k: [2, 2], l1: true },
-    { t: 'Office building, 24 m × 15 m', L: 24, W: 15, k: [2, 2], l1: true },
+    { t: 'Office building, 24 m × 15 m', L: 24, W: 15, k: [2, [2, 0]] },
+    { t: 'Gravel storage yard, 60 m × 45 m', L: 60, W: 45, k: [2, 2], l1: true },
     { t: 'Catch basin grate, 0.6 m square', L: 0.6, W: 0.6, k: [[0, 2], 0] },
     { t: 'Rolling gate, 6 m wide', L: 6, W: 0.1, k: [1, [0, 1]] },
     { t: 'Sidewalk, 2 m wide and 80 m long', L: 80, W: 2, k: [[2, 1], 1] },

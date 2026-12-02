@@ -66,7 +66,7 @@ During this session we covered:
 - Creativity and innovation component 3, "Generate ideas that are novel to yourself or others" (deviate from existing processes, ask questions even when there is no obvious answer, combine unrelated attributes, work with uncertainty), component 4, "Develop your ideas" (reverse ideas and approaches, expand on ideas), and component 6 (lightheartedness, a playful approach, sharing tools, information and ideas): Government of Canada, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 - North Arm Fabrication, its plates, sizes and times are fictional and written for this lesson.
 
-## Extension: Quiet ideas first, then group them, then keep two alive (25 min)
+## Extension: quiet ideas first, then group them, then keep two alive (25 min)
 
 Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a quiet round section, Tasks 8 to 10 and a practice online set.
 

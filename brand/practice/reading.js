@@ -637,7 +637,7 @@
   var QB = ['Request for a quote', 'Request for a proposal', 'Construction RFI'];
   /* b: 0 quote, 1 proposal, 2 construction RFI. l: 1 plain, 2 harder. */
   var QR = [
-    { t: 'Please price 12 primed steel pipe guard posts as shown on Detail 4, delivered by April 2.', b: 0, l: 1 },
+    { t: 'Please price 12 primed steel pipe guard posts as shown on the guard detail, delivered by April 2.', b: 0, l: 1 },
     { t: 'Send us your price for 40 sheets of 19 mm plywood, delivered Tuesday.', b: 0, l: 1 },
     { t: 'Price 30 m of 100 mm PVC drain pipe and 10 couplings, picked up at your yard.', b: 0, l: 1 },
     { t: 'What is your price to supply and install 6 interior doors from the door schedule on A-601?', b: 0, l: 1 },
@@ -654,7 +654,7 @@
     { t: 'The mezzanine needs a guard. Show us how you would build it, how long it would take and the price.', b: 1, l: 2 },
     { t: 'Tell us how you would cut the noise from the rooftop units, with a schedule and a price for your approach.', b: 1, l: 2 },
     { t: 'A-101 shows the counter 600 mm deep, but Detail 2 on A-301 shows 650 mm. Which depth is correct?', b: 2, l: 1 },
-    { t: 'The spec says the painter primes all bare steel, but another section says the shop primes the guard. Who primes the guard?', b: 2, l: 1 },
+    { t: 'The shop primes the guard and the painter primes bare steel on site. Who touches up bare or damaged spots on the guard after it is installed?', b: 2, l: 1 },
     { t: 'M-201 and A-301 show the pipe sleeve in different places in the same wall. Which location is correct?', b: 2, l: 1 },
     { t: 'The door schedule lists door D4, but D4 is not on the floor plan. Where does it go?', b: 2, l: 1 },
     { t: 'The structural plan shows a beam where the mechanical plan shows the duct passing through. Can the duct go under the beam?', b: 2, l: 2 },

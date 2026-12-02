@@ -451,7 +451,7 @@
   }
   function sizingOrder(R) {
     var s = sizingCards(R), sorted = s.cards.slice().sort(function (a, b) { return a.h - b.h; }), fb = [];
-    for (var k = 0; k + 1 < sorted.length; k++) fb.push({ pair: [k, k + 1], hint: q(sorted[k].t) + ' (' + sorted[k].h + ' h) is smaller than ' + q(sorted[k + 1].t) + ' (' + sorted[k + 1].h + ' h), a gap of ' + (sorted[k + 1].h - sorted[k].h) + ' crew-hours. Put it first.' });
+    for (var k = 0; k + 1 < sorted.length; k++) fb.push({ pair: [k, k + 1], hint: q(sorted[k].t) + ' (' + sorted[k].h + ' h) is smaller than ' + q(sorted[k + 1].t) + ' (' + sorted[k + 1].h + ' h), a gap of ' + (sorted[k + 1].h - sorted[k].h) + ' ' + U.plural(sorted[k + 1].h - sorted[k].h, 'crew-hour', 'crew-hours') + '. Put it first.' });
     return {
       type: 'order',
       prompt: '<p>' + s.job.co + ' (fictional) is sizing ' + s.job.job + '. Here are the crew-hours each task took on the last job like it:</p>' +
@@ -467,7 +467,7 @@
     var s = sizingCards(R), fb = [];
     s.cards.forEach(function (c, i) {
       var b = bandOf(c.h);
-      [b - 1, b + 1].forEach(function (w) { if (w >= 0 && w < 5) fb.push({ card: i, bucket: w, hint: q(c.t) + ' took ' + c.h + ' crew-hours. ' + BANDS[b][0] + ' is ' + (b === 0 ? 'up to 4' : b === 4 ? 'more than 32' : BANDS[b][1] + ' to ' + BANDS[b][2]) + ' crew-hours.' }); });
+      [b - 1, b + 1].forEach(function (w) { if (w >= 0 && w < 5) fb.push({ card: i, bucket: w, hint: q(c.t) + ' took ' + c.h + ' ' + U.plural(c.h, 'crew-hour', 'crew-hours') + '. ' + BANDS[b][0] + ' is ' + (b === 0 ? 'up to 4' : b === 4 ? 'more than 32' : BANDS[b][1] + ' to ' + BANDS[b][2]) + ' crew-hours.' }); });
     });
     return {
       type: 'classify',
@@ -1024,7 +1024,7 @@
         R.shuffle(IF_BANK).forEach(function (x) { if (pick.length < n && !seen[x[1]]) { seen[x[1]] = 1; pick.push(x); } });
       } while (pick.some(function (x) { return x[3] === 'tile'; }) && seen['Tile setter']);
       var fb = [];
-      pick.forEach(function (x, i) { pick.forEach(function (_, j) { if (i !== j) fb.push({ left: i, right: j, hint: q(x[0]) + ' comes from the ' + x[1].toLowerCase() + ': ' + x[2] + '.' }); }); });
+      pick.forEach(function (x, i) { pick.forEach(function (_, j) { if (i !== j) fb.push({ left: i, right: j, hint: q(x[0]) + ' comes from the ' + (x[1] === 'HVAC crew' ? x[1] : x[1].toLowerCase()) + ': ' + x[2] + '.' }); }); });
       return {
         type: 'match',
         prompt: '<p>An interface is a place where one trade’s work has to be there before another trade can do theirs. Match each one to the trade that must provide it.</p>',

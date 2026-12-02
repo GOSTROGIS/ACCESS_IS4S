@@ -293,6 +293,6 @@ ______________________________________________
 
 ## Practice online
 
-Decide which risks are yours to decide, which you push up before you commit, and which you stop and report now, with new limits and new risk cards each time.
+Decide which risks are yours to decide, which you push up before you commit, and which you stop and report now. You get new limits and new risk cards each time.
 
 <div class="practice" data-gen="collaboration-approve-or-escalate" data-form="risk-limit" data-count="4" data-level="2-3"></div>

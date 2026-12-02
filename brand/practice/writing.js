@@ -585,7 +585,7 @@
       order.forEach(function (kind, i) { if (i !== ans) fb.push({ choice: i, hint: why[kind] }); });
       return {
         type: 'choice',
-        prompt: '<p>A lead hand has four versions of the procedure <b>' + p.title.toLowerCase() + '</b> (' + p.trade + '). The reader is <b>' + rd.who + '</b>.</p>' +
+        prompt: '<p>A lead hand has four versions of the procedure <b>' + lower1(p.title) + '</b> (' + p.trade + '). The reader is <b>' + rd.who + '</b>.</p>' +
           order.map(function (kind, i) { return '<p><b>Version ' + (i + 1) + '</b></p>' + listHtml(vers[kind]); }).join(''),
         legend: 'Which version should this reader get?',
         options: order.map(function (_, i) { return 'Version ' + (i + 1); }),
@@ -1213,7 +1213,7 @@
   /* ---------------- could a trade start from this action line? (form action of writing-vague-or-checkable) ---------------- */
   /* ok: a line that names what, where, how much and which material or finish. bad: a short version, with what it leaves out. */
   var ACTLINES = [
-    { ok: 'Patch the 300 mm dent in the corner bead beside door 104, prime it, then apply two coats of the eggshell on the colour schedule.', bad: [['Paint the wall.', 'which wall, and what finish?'], ['Fix the corner bead.', 'which corner, how big a dent, and what finish after?']] },
+    { ok: 'Patch the dent in the corner bead beside door 104, about 300 mm long (measure it before you cut), prime it, then apply two coats of the eggshell on the colour schedule.', bad: [['Paint the wall.', 'which wall, and what finish?'], ['Fix the corner bead.', 'which corner, how big a dent, and what finish after?']] },
     { ok: 'Sand the four patches on the meeting room east wall smooth, then apply one coat of primer.', bad: [['Sand the patches.', 'which patches, on which wall, and what comes after?'], ['Prime the meeting room.', 'which walls, and which primer?']] },
     { ok: 'Caulk the 2.4 m gap between the reception counter and the north wall with white paintable caulk.', bad: [['Caulk the counter.', 'which gap, how long, and with what caulk?']] },
     { ok: 'Replace the cracked 600 mm by 600 mm ceiling tile above the washroom door with a matching tile from the spare box.', bad: [['Replace the ceiling tile.', 'which tile, and with what?']] },

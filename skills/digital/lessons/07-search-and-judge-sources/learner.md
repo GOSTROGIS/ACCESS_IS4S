@@ -155,4 +155,4 @@ If the page says one thing and a summary says another, the official page wins.
 
 ## How your work is checked
 
-Task 7 is checked with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html): the answer, where you found it (the page address and the date checked), and the units and wording copied exactly. Read the rubric's yes or no questions and check your table before you hand it in.
+Task 7 is checked with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html). It checks the answer and where you found it (the page address and the date checked). It also checks that the units and wording are copied exactly. Read the rubric's yes or no questions and check your table before you hand it in.

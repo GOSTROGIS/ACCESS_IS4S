@@ -100,7 +100,7 @@ Notes:
 - Keep it on the paperwork, not on Dale as a person. A good Rosa line is firm about the time and polite to Dale.
 - If learners ask whether Rosa could just trust Dale: she can believe him and still need the sheet. The sheet is the record that the test was done, for the owner and for anyone who opens that wall later.
 
-Sources for the added sections:
+### Sources for the added sections
 
 - The scenario structure (a sub's lead hand is late with quality paperwork the general contractor needs before a hold point) follows an ACCESS review of BCIT construction management coursework. The text, people and companies are new ACCESS material.
 - Cedar Flats, Kestrel Ridge Townhouses, Ridgeview Mechanical, Rosa, Dale and Tom are fictional. The test times, units and the site file rule are job data written for this lesson.

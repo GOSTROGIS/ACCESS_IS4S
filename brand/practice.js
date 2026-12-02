@@ -432,6 +432,8 @@
       /* the lesson text may break a word anywhere; in a practice table that would split a number, so a table that
          does not fit scrolls instead */
       '.practice .table-wrap th,.practice .table-wrap td{overflow-wrap:break-word}' +
+      /* on a phone, tighter cells and narrower answer boxes let most tables fit without scrolling; boxes keep their 44 px height */
+      '@media (max-width:480px){.practice .table-wrap th,.practice .table-wrap td{padding-left:6px;padding-right:6px}.practice .table-wrap input[type=text]{width:5em;padding-left:6px;padding-right:6px}}' +
       '.practice .table-wrap[tabindex]:focus-visible,.practice .figure-art[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:2px}' +
       '.px-scroll{margin:6px 0 4px;font-size:15px;color:var(--slate)}' +
       '.px-scroll[hidden]{display:none}' +

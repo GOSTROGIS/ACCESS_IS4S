@@ -10,7 +10,7 @@ components: Identify the information; Make connections between different parts o
 
 ## Why this matters on the job
 
-A shop table fills up with prints fast. Some are current, some are old, and some belong to another job. A fitter who cuts steel from an old revision can waste a day of work and a stack of material. Before you measure, cut or set anything, you check that the print in your hand is the current one and that it is issued for the work you are doing. [Reading lesson 16](../16-title-blocks-sheet-sets-and-the-drawing-index/learner.html) showed you the title block and the revision block. This lesson adds the drawing log and the transmittal, the two documents that tell you which print is current.
+A shop table fills up with prints fast. Some are current, some are old, and some belong to another job. A fitter who cuts steel from an old revision can waste a day of work and a stack of material. Before you measure, cut or set anything, check that the print in your hand is the current one. Check that it is issued for the work you are doing. [Reading lesson 16](../16-title-blocks-sheet-sets-and-the-drawing-index/learner.html) showed you the title block and the revision block. This lesson adds the drawing log and the transmittal, the two documents that tell you which print is current.
 
 ## Key ideas
 
@@ -29,7 +29,7 @@ A shop table fills up with prints fast. Some are current, some are old, and some
 
 **6. Superseded prints.** When a new revision comes in, the old one is **superseded** (replaced). Take it off the table, or stamp it SUPERSEDED so nobody builds from it by mistake.
 
-**7. The redline and the as-built.** If something is built differently from the current print, with the approval of the person in charge, the fitter marks the change in red on a print: a cloud, the dimension as built, the reason, the date and initials. This redline goes back to the office so the record drawings (the **as-builts**) show what was really built.
+**7. The redline and the as-built.** Sometimes something is built differently from the current print, with the approval of the person in charge. Then the fitter marks the change in red on a print: a cloud, the dimension as built, the reason, the date and initials. This redline goes back to the office so the record drawings (the **as-builts**) show what was really built.
 
 **8. When two current sheets disagree.** Do not guess and do not pick the one you like. Ask in writing with an RFI, as in [Communication lesson 12](../../../communication/lessons/12-ask-a-good-rfi-question/learner.html).
 
@@ -136,7 +136,7 @@ c) Which prints in Document D does this transmittal make superseded?
 d) What must K. Ferreira do with the old prints and with the transmittal?
 
 **Task 6** (level 2)
-The drafter is issuing revision 1 of R-102 on 2026-11-06. The change: the bottom end of the Stair 1 handrail changes from a return into the wall to a return down to a post, because the wall there is now glass. Write the new line for the revision block in Document B's format.
+The drafter is issuing revision 1 of R-102 on 2026-11-06. The change: the bottom end of the Stair 1 handrail changes from a return into the wall to a return down to a post. The wall there is now glass. Write the new line for the revision block in Document B's format.
 
 _______________________________________________
 

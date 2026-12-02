@@ -85,7 +85,7 @@ During this session we covered:
 - Adaptability components "Set or adjust your goals and expectations", "Persist and persevere" and "Seek self-improvement": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Jesse, Alder Creek Mechanical, Stonefield Fabrication, Bayview Electric, Maria and all wages and scores are fictional and written for this lesson.
 
-## Extension: Is the business healthy? (10 min)
+## Extension: is the business healthy? (10 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
 

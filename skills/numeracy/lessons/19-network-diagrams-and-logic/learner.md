@@ -514,7 +514,7 @@ ______________________________________________
 
 A network with a logic error still prints, and the dates still look real. That is the danger. Three errors to check for every time:
 
-- **An open end.** An activity with no successor that is not the last activity of the job. If it runs late, nothing after it moves, so the schedule **hides the delay**.
+- **An open end.** An activity with no successor when later work should wait for it, so a link is missing. A job can have more than one real ending activity, like the shingles and the overhead door on the garage (step 4 above). Those are meant to end the job and are not open ends. If an open end runs late, no activity after it moves, so the schedule **hides the delay** until it pushes past the finish.
 - **A loop.** A waits for B and B waits for A, maybe through other activities. The passes **cannot be calculated**.
 - **Work typed as a lag.** A lag is waiting time that needs nobody, such as concrete curing. An inspection, a test or a delivery is real work by real people. Typed as a lag, it **hides a crew and an inspector**: nobody books the inspector, and if the inspection slips the schedule cannot show why.
 

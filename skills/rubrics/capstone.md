@@ -28,8 +28,8 @@ Each capstone has check-in dates. At each one you show your instructor where the
 
 | What is checked | Not yet (1) | Getting there (2) | Job-ready (3) | Stands out (4) |
 |---|---|---|---|---|
-| **Check-in dates met** | Most stages were not ready on their check-in date. | Some stages were ready on the date, or came late. | Each stage was ready on its check-in date. | Each stage was ready on the date, with your questions written down. |
-| **Draft brought to each check-in** | No draft at most check-ins. | A draft at some check-ins, or only part of one. | A draft at every check-in. | A draft at every check-in, with the parts you were unsure of marked. |
+| **Check-in dates met** | Fewer than half the stages were ready on their check-in date. | At least half the stages were ready on the date, and the rest came late. | Each stage was ready on its check-in date. | Each stage was ready on the date, with your questions written down. |
+| **Draft brought to each check-in** | A draft at fewer than half the check-ins. | A draft at half or more of the check-ins, or only part of one. | A draft at every check-in. | A draft at every check-in, with the parts you were unsure of marked. |
 | **Feedback used** | The feedback was not used. | Some feedback was used, with no word on the rest. | Each piece of feedback was used, or you said why not. | You also noted what changed after each check-in. |
 
 ## The whole job

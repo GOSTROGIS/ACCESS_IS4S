@@ -227,7 +227,7 @@ Risks the crew raised:
 
 Ask Dale to approve the next step by Wednesday, November 4. A 4-week trial would run from Monday, November 9, to Friday, December 4, and you would report back by Friday, December 11.
 
-Before you write, work out the saving per week, the payback in weeks, and how much the shop saves during the 4-week trial compared with the rental cost. Show your math.
+Before you write, work out the saving per week and the payback in weeks. Then work out how much the shop saves during the 4-week trial compared with the rental cost. Show your math.
 
 ______________________________________________
 
@@ -241,4 +241,4 @@ ______________________________________________
 
 ## How your work is checked
 
-Tasks 3, 4 and 5 are checked with the [Site document rubric](../../../rubrics/site-document.html). For the short report in Task 4, your instructor also uses its **Report** add-on row: the reader learns what the report is about in the first lines, what you found is kept apart from what you recommend, and each next step says who does it and by when. Use the questions at the end of the rubric page before you hand in.
+Tasks 3, 4 and 5 are checked with the [Site document rubric](../../../rubrics/site-document.html). For the short report in Task 4, your instructor also uses its **Report** add-on row. The reader learns what the report is about in the first lines. What you found is kept apart from what you recommend. Each next step says who does it and by when. Use the questions at the end of the rubric page before you hand in.

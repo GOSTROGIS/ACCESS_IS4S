@@ -89,4 +89,6 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 | E3 | Run two items of the practice online on the screen. | Decide out loud and give the reason. | Screen | 2 min |
 | | | | **Total** | **15 min** |
 
-Sources for the added sections: the $500 and half-day limits and the 1.5 overtime rate are this fictional company's rules, written as job data. The lesson does not state any law on overtime or approval limits. Ana, Grant and Riverbend Mechanical are fictional, as in the rest of the lesson. Collaboration lesson 19 teaches the full approval ladder.
+### Sources for the added sections
+
+The $500 and half-day limits and the 1.5 overtime rate are this fictional company's rules, written as job data. The lesson does not state any law on overtime or approval limits. Ana, Grant and Riverbend Mechanical are fictional, as in the rest of the lesson. Collaboration lesson 19 teaches the full approval ladder.

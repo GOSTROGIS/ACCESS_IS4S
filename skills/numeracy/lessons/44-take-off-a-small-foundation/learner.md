@@ -267,7 +267,7 @@ ______________________________________________
 
 ______________________________________________
 
-**Task 9** (level 3). Set up the first lines of a quantity sheet for Cedar Flats: the header (job, estimator, checker, sheet 1 of 2), the scope list, the two perimeters, and one line each for footing concrete, wall concrete and wall forms with number, dimensions, quantity and unit. Trade sheets with a partner and initial theirs as the checker.
+**Task 9** (level 3). Set up the first lines of a quantity sheet for Cedar Flats. Write the header (job, estimator, checker, sheet 1 of 2), the scope list and the two perimeters. Then write one line each for footing concrete, wall concrete and wall forms, with number, dimensions, quantity and unit. Trade sheets with a partner and initial theirs as the checker.
 
 ______________________________________________
 

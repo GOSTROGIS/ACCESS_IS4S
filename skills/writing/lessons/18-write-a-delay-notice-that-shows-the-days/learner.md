@@ -133,10 +133,10 @@ ______________________________________________
 ______________________________________________
 
 **Task 3** (level 2 to 3)
-Start again from the plan, with no stair delay. On Wednesday, April 7 (day 3), the steel supplier, **Westline Steel Supply** (fictional), emails Ken at 9:40 am: the steel will arrive at the end of day 7, Tuesday, April 13, instead of the end of day 5, Friday, April 9.
+Start again from the plan, with no stair delay. On Wednesday, April 7 (day 3), the steel supplier, **Westline Steel Supply** (fictional), emails Ken at 9:40 am. The steel will arrive at the end of day 7, Tuesday, April 13. It was due at the end of day 5, Friday, April 9.
 
 a) How many working days late is the steel? Does the finish move, and by how many days? What is the new finish date?
-b) Write Ken's delay notice to Leo Brandt. Use the six parts from key idea 3. Steel is Northshore's own supply, so say what Northshore is doing about it: Ken has asked Westline to send part of the order by the end of day 5, and he will report on Friday, April 9, whether any days can be won back.
+b) Write Ken's delay notice to Leo Brandt. Use the six parts from key idea 3. Steel is Northshore's own supply, so say what Northshore is doing about it. Ken has asked Westline to send part of the order by the end of day 5. He will report on Friday, April 9, whether any days can be won back.
 
 ______________________________________________
 
@@ -185,4 +185,4 @@ Work out how many days the finish moves when one activity is late, with a new ne
 
 ## How your work is checked
 
-Ken's delay notice in Task 3 part b, and your three sentences to the customer in Task 4 part d, are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Delay notice** add-on row: the days are shown and they add up, and the cause and the date of the notice are stated.
+Ken's delay notice in Task 3 part b, and your three sentences to the customer in Task 4 part d, are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Delay notice** add-on row. The days are shown and they add up. The cause and the date of the notice are stated.

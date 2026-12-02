@@ -74,4 +74,6 @@ It goes with the section "Find the logic errors" at the end of the learner page.
 | E2 | Assign Task 7 in pairs. Take one error from each pair and agree the fix as a group. | E2 Complete Task 7. | Learner page | 10 min |
 | | | | **Total** | **15 min** |
 
-**Sources for the added sections.** The washroom table is made up for practice. Open ends, loops and inspections hidden as lags are general scheduling checks, described in ACCESS's own words.
+### Sources for the added sections
+
+The washroom table is made up for practice. Open ends, loops and inspections hidden as lags are general scheduling checks, described in ACCESS's own words.

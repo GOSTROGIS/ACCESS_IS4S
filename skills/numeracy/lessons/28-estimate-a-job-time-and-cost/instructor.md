@@ -77,12 +77,14 @@ It goes with the section "What a real estimate sheet holds" at the end of the le
 | E4 | Assign Task 10 as a unit-rate check. | E4 Complete Task 10. | Learner page | 5 min |
 | | | | **Total** | **25 min** |
 
-**Sources for the added sections.** No laws, rates or official figures are stated. The basis-of-estimate items, a WBS roll-up and crew efficiency are general estimating practice, described in ACCESS's own words. R. Thomas, every amount, the efficiency table and the drywall rate are made up for practice. All results were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+No laws, rates or official figures are stated. The basis-of-estimate items, a WBS roll-up and crew efficiency are general estimating practice, described in ACCESS's own words. R. Thomas, every amount, the efficiency table and the drywall rate are made up for practice. All results were checked in Python on 2026-11-09.
 
 ## How this is marked
 
 - Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
 - Tasks marked: 4 and 6.
-- Add-on row: Scope list (what the pump estimate covers and leaves out, such as the old piping the contingency is for). Score the contingency under Rounding: taken from the company's rule and applied once, at the end.
+- Add-on row: Scope list (what the pump estimate covers and leaves out, such as the old piping the contingency is for). Score the contingency percent under Answer (it must be the company's rule), and when it is added under Rounding (once, at the end).
 - Task line: on Task 6, the message must give the estimated cost, what the contingency is for and the time. A message that leaves out the cost is held at Getting there in the "What it means" row.
 - Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

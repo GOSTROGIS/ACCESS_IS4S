@@ -12,7 +12,7 @@ All people, companies and numbers in this lesson are fictional.
 
 ## Why this matters on the job
 
-Shops and sites change how they work all the time: a new app for timesheets, a new way to log welds, a new safety form, a new boss. Some people dig in and fight it. Some go quiet and keep doing it the old way. The crews that do well know that pushing back at first is normal, say clearly what they need, and help each other get to the point where the new way is just how things are done. You are going through a big change right now, moving from this program into an apprenticeship. The same ideas apply.
+Shops and sites change how they work all the time. It might be a new app for timesheets, a new way to log welds, a new safety form or a new boss. Some people dig in and fight it. Some go quiet and keep doing it the old way. The crews that do well know that pushing back at first is normal. They say clearly what they need. They help each other get to the point where the new way is just how things are done. You are going through a big change right now, moving from this program into an apprenticeship. The same ideas apply.
 
 This lesson is about people getting used to a new way of working. Changing what gets built on a job, with a change request, is a different thing. That is Writing lesson 11 ([Write a change request before you build it](../../../writing/lessons/11-write-a-change-request/learner.html)).
 
@@ -82,7 +82,7 @@ Being the person who tries the new tool first and shows others is one of the fas
 
 ### What you need to get through a change
 
-Most people need three things: **information** (what is changing and why), **practice time** (a chance to get it wrong where it does not matter), and **someone to ask**. Know which one you need, and ask for it.
+Most people need three things. They need **information** (what is changing and why), **practice time** (a chance to get it wrong where it does not matter), and **someone to ask**. Know which one you need, and ask for it.
 
 ## Part B. Leading a change: the announcement
 
@@ -178,7 +178,7 @@ c. "Starting Monday? I didn't even know this was coming." ______
 d. "I showed the new guy how to do it this morning." ______
 
 **Task 3** (level 2)
-For each person, write what they might lose in the tablet change (standing on the crew, a skill they are proud of, or control over their work), and one thing that could help them.
+For each person, write what they might lose in the tablet change. It might be standing on the crew, a skill they are proud of, or control over their work. Then write one thing that could help them.
 
 a. Ray, the 22-year welder whose paper travellers are the shop's example.
 
@@ -295,7 +295,7 @@ ______________________________________________
 
 ## Practice online
 
-Sort changes by size, match what people say to the four stages, add up forces for and against, find the missing part of an announcement, and work readiness and adoption numbers. You get new questions every time.
+Sort changes by size and match what people say to the four stages. Add up forces for and against, find the missing part of an announcement, and work readiness and adoption numbers. You get new questions every time.
 
 <div class="practice" data-gen="adaptability-change-size-sort" data-count="2" data-level="2"></div>
 

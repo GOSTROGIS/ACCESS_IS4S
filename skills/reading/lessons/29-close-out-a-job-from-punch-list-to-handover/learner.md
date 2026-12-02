@@ -10,9 +10,9 @@ components: Identify the information; Make connections between different parts o
 
 ## Why this matters on the job
 
-The last week of a job is mostly reading. The crew works through the punch list, checks its own work, hands over the manuals and the as-built drawings, walks the job with the owner's rep, and gets a form signed. Until that form is signed, the warranty has not started and the holdback cannot be released. On handover day there is pressure to say "it's done" when it is not. Reading the documents carefully lets you say what is finished, what can wait on a written list, and what must stop the handover.
+The last week of a job is mostly reading. The crew works through the punch list and checks its own work. It hands over the manuals and the as-built drawings, walks the job with the owner's rep, and gets a form signed. Until that form is signed, the warranty has not started and the holdback cannot be released. On handover day there is pressure to say "it's done" when it is not. Reading the documents carefully lets you say what is finished, what can wait on a written list, and what must stop the handover.
 
-This lesson builds on [Reading lesson 24, Deficiency reports and punch lists](../24-deficiency-reports-and-punch-lists/learner.html), [Reading lesson 25, Follow a commissioning procedure](../25-follow-a-commissioning-procedure/learner.html) and [Reading lesson 20, What is in a construction contract](../20-what-is-in-a-construction-contract/learner.html).
+This lesson builds on three earlier Reading lessons. They are [Reading lesson 24, Deficiency reports and punch lists](../24-deficiency-reports-and-punch-lists/learner.html), [Reading lesson 25, Follow a commissioning procedure](../25-follow-a-commissioning-procedure/learner.html) and [Reading lesson 20, What is in a construction contract](../20-what-is-in-a-construction-contract/learner.html).
 
 ## Key ideas
 
@@ -33,7 +33,7 @@ This lesson builds on [Reading lesson 24, Deficiency reports and punch lists](..
 
 Only acceptance starts the warranty in this lesson's documents. Your own check is still needed first: it is how you know the work is ready to be accepted. [Problem-solving lesson 8](../../../problem-solving/lessons/08-check-whether-it-worked/learner.html) is about checking whether a fix worked.
 
-**4. Go or no-go at handover.** On handover day, the crew reads a readiness checklist. In this lesson's company, an item is **critical** if it is about safety, if the owner cannot run the system safely on day one without it, or if a test the law or the contract needs is not done. Everything else is **non-critical**. There are three answers:
+**4. Go or no-go at handover.** On handover day, the crew reads a readiness checklist. In this lesson's company, an item is **critical** if it is about safety or if the owner cannot run the system safely on day one without it. It is also critical if a test the law or the contract needs is not done. Everything else is **non-critical**. There are three answers:
 - **Go:** every item is done.
 - **Go with a written list:** every critical item is done. The open non-critical items go on a written list, each with a date, signed by both sides.
 - **No-go:** any critical item is open. The handover waits until it is done.
@@ -42,7 +42,7 @@ A no-go is a professional answer. It is not a failure.
 
 **5. Go fever.** When the owner is waiting, the crew is tired and the truck is booked for the next job, people talk themselves past a red flag. "It's only ten minutes." "We'll fix it after." Read the checklist, not the mood.
 
-**6. The right to refuse unsafe work in BC.** Section 3.12 of the Occupational Health and Safety Regulation says a person must not carry out a work process or operate equipment if they have reasonable cause to believe it would create an undue hazard to the health and safety of any person. A worker who refuses must immediately report the unsafe condition to their supervisor or employer, who must investigate right away. Section 3.13 says a worker who follows section 3.12 must not be subject to prohibited action, such as being disciplined or losing shifts for it.
+**6. The right to refuse unsafe work in BC.** Section 3.12 of the Occupational Health and Safety Regulation is about unsafe work. A person must not carry out a work process or operate equipment if they have reasonable cause to believe it would create an undue hazard. That means an undue hazard to the health and safety of any person. A worker who refuses must immediately report the unsafe condition to their supervisor or employer, who must investigate right away. Section 3.13 says a worker who follows section 3.12 must not be subject to prohibited action, such as being disciplined or losing shifts for it.
 
 **7. What the owner needs after you leave.** The owner's staff have to run and look after the system with no crew on site. They need the manual, a sheet with the settings as you left them, training, and the warranty dates.
 

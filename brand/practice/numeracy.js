@@ -214,12 +214,13 @@
   function cut(x, dp) { var f = Math.pow(10, dp || 0), v = Math.floor(U.clean(Math.abs(x) * f) + 1e-9) / f; return x < 0 ? -v : v; }
   function nd(x, dp) { return Math.abs(U.clean(x) - rnd(x, dp)) > 1e-9 ? trim(cut(x, dp), dp) + '…' : trim(x, dp); }
   /* money with cents, or more digits and … when the value runs on */
-  function m4(x) { return Math.abs(U.clean(x) - r2(x)) < 1e-9 ? U.money(x) : '$' + nd(x, 2); }
+  function m4(x) { return Math.abs(U.clean(x) - r2(x)) < 1e-9 ? U.money(x) : U.money(cut(x, 2)) + '…'; }
   /* "an 8%", "an 11%", "an 18%", "an 80%": the article for a number said aloud */
   function an(x) { var s = String(x); return s.charAt(0) === '8' || s === '11' || s === '18' ? 'an' : 'a'; }
   /* a percent with exactly one decimal place, minus sign as −: 17.0%, −4.5% */
   function pct1(x) { return U.fmt(x, 1) + '%'; }
-  function lc(s) { return s.charAt(0).toLowerCase() + s.slice(1); }
+  /* Lower-case the first letter, but keep an acronym such as GST or PO as written. */
+  function lc(s) { return /^[A-Z][A-Z]/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
   function sum(a) { return a.reduce(function (s, v) { return s + v; }, 0); }
   function tbl(head, rows, caption) { return U.table(head, rows, caption); }
@@ -250,7 +251,10 @@
     'numeracy-contract-type-cost': function (it) { return it.type === 'table' ? 3 : 2; },
     'numeracy-scurve-read': function (it) { return it.prompt.indexOf('<svg') >= 0 ? 3 : 0; },
     'numeracy-cost-of-quality': function (it) { return it.type === 'table' ? 3 : 2; },
-    'numeracy-roi-payback-bcr': function (it, level, o) { return o.form === 'double-count' ? 3 : 0; }
+    'numeracy-roi-payback-bcr': function (it, level, o) { return o.form === 'double-count' ? 3 : 0; },
+    'numeracy-wbs-rollup': function (it) { return it.type === 'choice' ? 2 : 1; },
+    'numeracy-life-cycle-cost': function (it) { return it.label === 'Difference' || it.label === 'Years' ? 3 : 2; },
+    'numeracy-pay-to-reduce-risk': function (it, level, o) { return (o.form || (level === 2 ? 'standby' : 'reduce')) === 'reduce' && it.label !== 'Expected cost, risk it' ? 3 : 2; }
   };
   function reg(id, title, levels, forms, make) {
     P.register({ id: id, skill: 'numeracy', title: title, level: levels[0], levels: levels, forms: forms || undefined, make: function (R, level, o) {
@@ -458,7 +462,7 @@
 
   /* numeracy-round-early-estimate: an early number rounds up to a sensible step */
   reg('numeracy-round-early-estimate', 'Round an early estimate up', [1, 2], null, function (R, level) {
-    var step = level === 1 ? R.pick([100, 1000]) : R.pick([100, 500, 1000]), sc = step * 100;
+    var step = level === 1 ? R.pick([100, 1000]) : R.pick([100, 500, 500, 1000]), sc = step * 100;
     var rem = R.chance(0.7) ? R.int(1, sc / 2 - 1) : R.int(sc / 2 + 1, sc - 1);
     var k = R.int(Math.ceil(300000 / sc), Math.floor(9000000 / sc) - 1), cents = k * sc + rem, total = cents / 100;
     var up = (k + 1) * step, j = R.pick(RANGEJOB);
@@ -470,7 +474,7 @@
     [100, 500, 1000].forEach(function (s2) { if (s2 !== step) fb.push({ value: ceil(total / s2) * s2, hint: 'Check the step: this company rounds this estimate up to the next $' + fmt(step, 0) + '.' }); });
     return money({
       prompt: '<p>The take-off for ' + j[1] + ' by ' + j[0] + ' (fictional) adds up to <b>' + U.money(total) + '</b>. The drawings are not finished yet, so this company rounds the number <b>up</b> to the next $' + fmt(step, 0) + ' before it goes to the owner.</p><p>What number goes to the owner?</p>',
-      label: 'Rounded estimate', answer: up, tol: 0,
+      label: 'Rounded estimate', answer: up, tol: 0, level: step === 500 ? 2 : 1,
       steps: [['How many steps of $' + fmt(step, 0) + '?', U.money(total) + ' ÷ ' + fmt(step, 0) + ' = ' + nd(total / step, 2)], ['Round the number of steps up.', (k + 1) + ' steps'], ['Multiply back.', (k + 1) + ' × $' + fmt(step, 0) + ' = ' + dol(up)]],
       answerText: dol(up), feedback: fb
     });
@@ -953,8 +957,8 @@
         '<p>Total the hours for each cost code' + (level === 2 ? ', and find each code\'s hours as a percent of its budgeted hours (one decimal place)' : '') + '.</p>',
       caption: 'Hours by cost code', head: ['Code', 'Budget (h)', 'Used (h)'].concat(level === 2 ? ['% of budget'] : []), rows: rows,
       steps: codes.map(function (c, i) {
-        var parts = lines.filter(function (l) { return l[1] === c[0]; }).map(function (l) { return l[0] + ' ' + l[2].filter(Boolean).join(' + '); });
-        return [c[0] + ' ' + c[1], parts.join(', ') + ' = ' + tot[i] + ' h' + (level === 2 ? ', and ' + tot[i] + ' ÷ ' + bud[i] + ' × 100 = ' + pct(tot[i] / bud[i] * 100) : '')];
+        var parts = lines.filter(function (l) { return l[1] === c[0]; }).map(function (l) { return l[0] + ' (' + l[2].filter(Boolean).join(' + ') + ')'; });
+        return [c[0] + ' ' + c[1], parts.join(' + ') + ' = ' + tot[i] + ' h' + (level === 2 ? ', and ' + tot[i] + ' ÷ ' + bud[i] + ' × 100 = ' + pct(tot[i] / bud[i] * 100) : '')];
       }),
       answerText: codes.map(function (c, i) { return c[0] + ': ' + tot[i] + ' h' + (level === 2 ? ' (' + pct1(tot[i] / bud[i] * 100) + ')' : ''); }).join(', '),
       feedback: fb
@@ -1157,6 +1161,8 @@
         if (i < c) a = Math.round(ev[i] * R.dec(0.75, 0.88, 2) / 100) * 100;
         else if (i === c) a = ev[i] + gap + m + R.int(0, 3) * 100;
         else a = Math.round(ev[i] * R.dec(1.0, 1.2, 2) / 100) * 100;
+        /* Week 1 points sit too close together to read, so AC is kept below EV there and the prompt says so. */
+        if (i === 0 && c > 0) a = Math.min(a, ev[0] - 100);
         ac.push(a); gap += ev[i] - a;
       }
     }
@@ -1194,7 +1200,9 @@
     return '<div class="figure-art" style="overflow-x:auto" tabindex="0" role="region" aria-label="S-curve chart">' + s + '</svg></div>';
   }
   function clearChart(D) {
-    var m = D.BAC * 0.04, last = D.cross >= 0 ? D.cross : D.k - 1;
+    var m = D.BAC * 0.04, last = D.cross >= 0 ? D.cross : D.k - 1, st = niceStep(D.BAC * 1.05), top = Math.ceil(D.BAC * 1.05 / st) * st;
+    /* The EV squares and AC triangles need 9 drawing units between them (236 units of height) so they do not overlap. */
+    m = Math.max(m, 9 * top / 236);
     if (D.half > 0 && D.BAC / 2 - D.cpv[D.half - 1] < m) return false;
     if (D.cpv[D.half] - D.BAC / 2 < m) return false;
     for (var i = 1; i <= last; i++) if (Math.abs(D.cac[i] - D.cev[i]) < m) return false;
@@ -1217,7 +1225,7 @@
       var pr = intro + scurveSvg(D);
       if (askC === 'half') return plain({ prompt: pr + '<p>In which week does the planned value line first pass the dashed half-of-budget line?</p>', label: 'Week', answer: D.half + 1, steps: [halfSt], answerText: 'Week ' + (D.half + 1),
         feedback: [{ value: D.half, hint: 'Off by one week. Find the first week whose point is above the dashed line.' }, { value: D.half + 2, hint: 'Off by one week. The line passes half earlier.' }, { value: Math.ceil(D.nW / 2), hint: 'Half the budget is not always spent at half the time. Read where the PV line meets the dashed line.' }] });
-      return choice({ prompt: pr + '<p>In which week does the actual cost line first go above the earned value line?</p>', legend: 'First week AC is above EV', options: crossOpts, answer: crossAns, steps: [cross], answerText: crossOpts[crossAns] + '.',
+      return choice({ prompt: pr + '<p>At the end of week 1 the actual cost is below the earned value, but the two points sit almost on top of each other. In which week does the actual cost line first go above the earned value line?</p>', legend: 'First week AC is above EV', options: crossOpts, answer: crossAns, steps: [cross], answerText: crossOpts[crossAns] + '.',
         feedback: crossOpts.map(function (_, i) { return { choice: i, hint: 'Look again at each week\'s points. Cost is over budget where the AC line (triangles) sits above the EV line (squares). The PV line does not decide cost.' }; }) });
     }
     var rows = [];
@@ -1471,7 +1479,7 @@
   reg('numeracy-negative-float', 'Negative float from an owner\'s finish date', [2], null, function (R) {
     var calc = R.int(20, 60), dlt = R.int(3, 8) * (R.chance(0.7) ? -1 : 1), req = calc + dlt, fl = req - calc, rec = Math.max(0, -fl), ask = R.pick(['float', 'recover']);
     var co = R.pick(NETCOS);
-    var intro = '<p>' + co + ' (fictional) ran the forward pass: the job finishes on <b>day ' + calc + '</b>. The owner\'s move-in date needs it finished by <b>day ' + req + '</b>. The backward pass starts from the owner\'s date.</p>';
+    var intro = '<p>' + co + ' (fictional) ran the forward pass: the job finishes on <b>day ' + calc + '</b>. The owner\'s move-in date needs it finished by <b>day ' + req + '</b>. The backward pass starts from the owner\'s date. Use the owner\'s date as the upper limit on every LF.</p>';
     var st = [['Float on the critical path = required finish − calculated finish.', req + ' − ' + calc + ' = ' + U.fmt(fl, 0)], ['Days to recover.', fl < 0 ? 'The float is ' + U.fmt(fl, 0) + ', so the crew must recover ' + rec + ' days.' : 'The float is not negative, so nothing needs recovering.']];
     if (ask === 'float') return days({ prompt: intro + '<p>What is the total float on the critical path? Write a minus number if it is negative.</p>', label: 'Float', answer: fl, steps: st.slice(0, 1), answerText: U.fmt(fl, 0) + ' days',
       feedback: [{ value: -fl, hint: 'Required finish − calculated finish, in that order. When the owner\'s date is earlier, the float is negative.' }, { value: 0, hint: 'The critical path has zero float only when the backward pass starts from the calculated finish. Here it starts from the owner\'s date.' }] });
@@ -1528,10 +1536,10 @@
     { name: 'washroom rough-in', rows: [['A', 'Lay out fixture locations', 1, []], ['B', 'Cut floor openings', 1, ['A']], ['C', 'Install drain and vent pipe', 3, ['B']], ['D', 'Plumbing rough-in inspection', 1, ['C']], ['E', 'Install water lines', 2, ['B']], ['F', 'Pressure test the water lines', 1, ['E']], ['G', 'Close in the walls', 2, ['D', 'F']], ['H', 'Set fixtures', 2, ['G']]], insp: 'D' },
     { name: 'steel handrail', rows: [['A', 'Field measure', 1, []], ['B', 'Shop drawings', 2, ['A']], ['C', 'Order steel', 3, ['B']], ['D', 'Fabricate sections', 4, ['C']], ['E', 'Shop weld inspection', 1, ['D']], ['F', 'Prime and deliver', 1, ['E']], ['G', 'Set anchors on site', 1, ['B']], ['H', 'Install the handrail', 2, ['F', 'G']], ['I', 'Final walk-through', 1, ['H']]], insp: 'E' }
   ];
-  var ERRTYPES = ['An open end: an activity with no successor', 'A loop: two activities wait for each other', 'An inspection typed as a lag'];
-  var ERRWHY = ['An open end hides delay: if that activity runs late, the finish date does not move, so nobody sees it.', 'A loop cannot be calculated: each activity waits for the other, so the schedule never gets a date.',
-    'Work typed as a lag hides a crew and an inspector: nobody books the inspection, and its time cannot be tracked.'];
-  var ERRLOOK = ['Look for an activity that is not the finish and that no other row lists as a predecessor.', 'Look for two rows that each list the other as a predecessor.', 'Look for a lag such as FS+1 with a note about an inspection, where the inspection is not its own row.'];
+  var ERRTYPES = ['An open end: a missing successor', 'A loop: two activities wait for each other', 'An inspection typed as a lag'];
+  var ERRWHY = ['An open end hides delay: nothing waits for it, so if it runs late no later activity moves, and nobody sees it until it pushes past the finish.', 'A loop cannot be calculated: each activity waits for the other, so the schedule never gets a date.',
+    'Work typed as a lag hides a crew and an inspector. The finish date can be wrong: a late or failed inspection cannot move it, because nobody books or tracks an inspection hidden in a lag.'];
+  var ERRLOOK = ['Look for an activity that later work should wait for, but that no other row lists as a predecessor. The job\'s last activity is meant to have no successor.', 'Look for two rows that each list the other as a predecessor.', 'Look for a lag such as FS+1 with a note about an inspection, where the inspection is not its own row.'];
   reg('numeracy-network-errors', 'Find the logic error', [2], ['type', 'row'], function (R, level, o) {
     var base = R.pick(BASENETS), rows = base.rows.map(function (r) { return { id: r[0], name: r[1], d: r[2], p: r[3].slice(), note: '' }; });
     var form = o.form || R.pick(['type', 'row']), et = form === 'row' ? R.pick([0, 2]) : R.int(0, 2), bad;
@@ -1555,7 +1563,7 @@
     if (form === 'row') {
       var opts = rows.map(function (r) { return r.id + ' ' + r.name; }), ans = rows.map(function (r) { return r.id; }).indexOf(bad), fb = [];
       opts.forEach(function (_, i) { if (i !== ans) fb.push({ choice: i, hint: ERRLOOK[et] + ' Row ' + rows[i].id + ' is fine.' }); });
-      return choice({ prompt: intro + '<p>The error is <b>' + lc(ERRTYPES[et]) + '</b>. Which row is it in?</p>', legend: 'Which row?', options: opts, answer: ans, steps: st, answerText: 'Row ' + bad + '. ' + ERRWHY[et], feedback: fb });
+      return choice({ prompt: intro + '<p>The error is <b>' + lc(ERRTYPES[et]) + '</b>.' + (et === 0 ? ' It is an activity with no successor that later work should wait for, not the job\'s finishing activity.' : '') + ' Which row is it in?</p>', legend: 'Which row?', options: opts, answer: ans, steps: st, answerText: 'Row ' + bad + '. ' + ERRWHY[et], feedback: fb });
     }
     var fbt = [];
     ERRTYPES.forEach(function (_, i) { if (i !== et) fbt.push({ choice: i, hint: ERRLOOK[i] + ' That is not in this table.' }); });
@@ -1608,7 +1616,7 @@
   ];
   var BINNAME = { wood: 'Clean wood bin', metal: 'Metal bin', drywall: 'Drywall bin', cardboard: 'Cardboard bin' };
   reg('numeracy-sort-site-waste', 'Sort the site waste', [1, 2], null, function (R, level) {
-    var bins = R.sample(['wood', 'metal', 'drywall', 'cardboard'], level === 1 ? R.int(3, 4) : R.int(2, 4)).sort();
+    var bins = R.sample(['wood', 'metal', 'drywall', 'cardboard'], level === 1 ? R.int(3, 4) : 2).sort();
     var reuse = R.sample(WASTE.filter(function (w) { return w.s === 'reuse'; }), R.int(1, 2)), haz = R.sample(WASTE.filter(function (w) { return w.s === 'haz'; }), R.int(1, 2));
     var rest = R.sample(WASTE.filter(function (w) { return w.s !== 'reuse' && w.s !== 'haz'; }), 8 - reuse.length - haz.length), items = R.shuffle(reuse.concat(haz, rest));
     var buckets = ['Reuse on this job'].concat(bins.map(function (b) { return BINNAME[b]; })).concat(['Ask the super: no bin for it this week', 'Keep separate: follow the SDS or the site procedure', 'Garbage bin']);
@@ -1786,7 +1794,7 @@
       H = R.int(5, 20); ba = ceil(H / na); bb = ceil(H / nb); La = Pa * ba + Ma * H; Lb = Pb * bb + Mb * H;
     } while ((La === Lb || Pa >= Pb || Ma <= Mb || (level === 2 && (na >= H))) && ++t < 200);
     var cheaper = La < Lb ? 0 : 1, both = na >= H && nb >= H, cross = (Pb - Pa) / (Ma - Mb);
-    var ask = level === 2 ? R.pick(['lccA', 'lccB', 'choice']) : R.pick(both ? ['diff', 'cross', 'choice'] : ['lccA', 'diff', 'choice']);
+    var ask = level === 2 ? R.pick(['lccA', 'lccB', 'choice']) : R.pick(both ? ['diff', 'cross', 'choice'] : ['diff', 'diff', 'choice']);
     var intro = '<p>Riverbend Decks (fictional) is choosing ' + c.what + ' and plans to keep using ' + c.it + ' for <b>' + H + ' years</b>. Prices, lives and running costs are made up for practice. No discounting: a dollar is a dollar in any year.</p>' +
       tbl(['Option', 'Price', 'Lasts', 'Per year'], [[cap(c.a), dol(Pa), na + ' ' + plural(na, 'year', 'years'), dol(Ma)], [cap(c.b), dol(Pb), nb + ' ' + plural(nb, 'year', 'years'), dol(Mb)]]);
     var st = [['Buys of the ' + c.a + ' = ' + H + ' ÷ ' + na + ', rounded up.', nd(H / na, 2) + ' → ' + ba], ['Buys of the ' + c.b + ' = ' + H + ' ÷ ' + nb + ', rounded up.', nd(H / nb, 2) + ' → ' + bb],
@@ -1906,6 +1914,8 @@
   function sum(a) { return a.reduce(function (s, v) { return s + v; }, 0); }
   function tbl(head, rows, caption) { return U.table(head, rows, caption); }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+  /* Lower-case the first letter, but keep an acronym such as GST or PO as written. */
+  function lc(s) { return /^[A-Z][A-Z]/.test(s) ? s : s.charAt(0).toLowerCase() + s.slice(1); }
   function $cell(v, tol) { return { answer: r2(v), dp: 2, tol: tol == null ? 0.01 : tol, unit: '$', units: ['$'] }; }
   function ncell(v, dp, tol, unit, units) { var c = { answer: v, dp: dp, tol: tol }; if (unit) { c.unit = unit; c.units = units || [unit]; } return c; }
   function money(o) { o.type = 'number'; o.answer = r2(o.answer); o.dp = 2; o.tol = o.tol == null ? 0.01 : o.tol; o.unit = '$'; o.units = ['$']; return o; }
@@ -2063,7 +2073,7 @@
         ['Wall thickness in metres.', o.t + ' mm ÷ 1000 = ' + trim(tm, 3) + ' m'],
         ['Centreline = outside perimeter − 4 × wall thickness. This works for any outline with only square corners.', f3(o.Pout) + ' − 4 × ' + trim(tm, 3) + ' = ' + f3(o.Pout) + ' − ' + trim(4 * tm, 3) + ' = ' + f3(cl) + ' m']],
       answerText: 'Outside ' + f3(o.Pout) + ' m, centreline ' + f3(cl) + ' m',
-      feedback: [{ cell: 0, value: 2 * (o.L + o.W), hint: 'Each recess adds its depth twice, once on each side of the notch. Add 2 × the recess depths.' },
+      feedback: [{ cell: 0, value: 2 * (o.L + o.W), hint: 'Each recess adds its depth twice, once going in and once coming out. Add 2 × the recess depths.' },
         { cell: 1, value: 2 * (o.L + o.W) - 4 * tm, hint: 'Start from the full outside perimeter, with the recesses counted.' },
         { cell: 1, value: o.Pout - 8 * tm, hint: 'Take off 4 × the wall thickness, not 8 ×. Each outside corner takes off one thickness and each inside corner of a recess adds one back, so any outline with only square corners nets 4.' },
         { cell: 1, value: o.Pout, hint: 'That is the outside perimeter. The centreline runs through the middle of the wall: take off 4 × the thickness.' },
@@ -2263,10 +2273,10 @@
         steps: st.concat([['Rod reading needed = HI − design elevation.', f3(HI) + ' − ' + f3(des) + ' = ' + f3(rodR)]]), answerText: f3(rodR) + ' m',
         feedback: [{ value: rnd(des - HI, 3), hint: 'Rod reading = HI − design, in that order. A rod reading is never a minus number.' }, { value: rnd(BM - des, 3), hint: 'Use the HI, the benchmark plus the backsight, not the benchmark alone.' }, { value: rnd(HI + des, 3), hint: 'Subtract the design elevation from the HI: rod reading = HI − design.' }] });
       var opts = ['Cut ' + mm + ' mm', 'Fill ' + mm + ' mm', 'At design height'], ans = dif > 0 ? 0 : 1;
-      return { type: 'choice', level: 2, prompt: intro + '<p>The foresight on a stake at one corner reads <b>' + f3(FS) + '</b>. Is that corner cut or fill, and by how much?</p>', legend: 'Cut or fill at the stake', options: opts, answer: ans,
-        steps: st.concat([['Ground = HI − FS.', f3(HI) + ' − ' + f3(FS) + ' = ' + f3(gr)], ['Ground − design. Plus is cut, minus is fill.', f3(gr) + ' − ' + f3(des) + ' = ' + sgn3(dif) + ', so ' + opts[ans].toLowerCase()]]),
+      return { type: 'choice', level: 2, prompt: intro + '<p>The rod reading on a stake at one corner, from the same setup, is <b>' + f3(FS) + '</b>. Is that corner cut or fill, and by how much?</p>', legend: 'Cut or fill at the stake', options: opts, answer: ans,
+        steps: st.concat([['Ground = HI − rod reading.', f3(HI) + ' − ' + f3(FS) + ' = ' + f3(gr)], ['Ground − design. Plus is cut, minus is fill.', f3(gr) + ' − ' + f3(des) + ' = ' + sgn3(dif) + ', so ' + opts[ans].toLowerCase()]]),
         answerText: opts[ans] + ' (ground ' + f3(gr) + ', design ' + f3(des) + ')',
-        feedback: [{ choice: 1 - ans, hint: 'Ground − design = ' + sgn3(dif) + '. Plus means the ground is too high, so dig it down (cut). Minus means build it up (fill).' }, { choice: 2, hint: 'Work out the ground elevation, HI − FS, and compare it with the design.' }] };
+        feedback: [{ choice: 1 - ans, hint: 'Ground − design = ' + sgn3(dif) + '. Plus means the ground is too high, so dig it down (cut). Minus means build it up (fill).' }, { choice: 2, hint: 'A rod reading is subtracted: ground elevation = HI − reading. Work it out and compare it with the design.' }] };
     }
     var n = level === 3 ? R.int(3, 4) : 2, bs = [], fs = [], tt = 0;
     do { bs = []; fs = []; for (var i = 0; i < n; i++) { bs.push(R.dec(0.5, 3.5, 3)); fs.push(R.dec(0.5, 3.5, 3)); } } while (bs.some(function (b, k) { return Math.abs(b - fs[k]) < 0.05; }) && ++tt < 100);
@@ -2592,7 +2602,7 @@
     if (!plant.length) fb.push({ missing: payI, hint: 'Every check passes, so this invoice can be paid as it is.' });
     return { type: 'multi', level: level, prompt: rule + card + '<p>Which problems does this invoice have? Select every problem, or "Pay as it is" if there are none.</p>', legend: 'Problems with the invoice', options: opts, answer: ans,
       steps: why.slice(0, level === 2 ? 6 : 7).map(function (w, k) { return [PROBS[k] + '?', w + (has(k) ? '. Problem.' : '. OK.')]; }).concat([['Decision.', plant.length ? 'Hold the invoice and ask for a corrected one.' : 'Pay as it is.']]),
-      answerText: plant.length ? 'Hold: ' + plant.map(function (k) { return PROBS[k].charAt(0).toLowerCase() + PROBS[k].slice(1); }).join(', ') : 'Pay as it is', feedback: fb };
+      answerText: plant.length ? 'Hold: ' + plant.map(function (k) { return lc(PROBS[k]); }).join(', ') : 'Pay as it is', feedback: fb };
   });
 
   /* ============ Numeracy 22: markup and margin ============ */
@@ -2623,7 +2633,7 @@
   /* What the loan is for, with a believable price range for each (made-up numbers) */
   var LOANFOR = [['a tool kit', 1500, 6000], ['a welder', 2000, 8000], ['a used trailer', 5000, 18000], ['a compressor and nailers', 1500, 5000]];
   reg('numeracy-simple-interest', 'Simple interest on a loan for tools', [1, 2], ['interest', 'total', 'rate'], function (R, level, o) {
-    var form = o.form || R.pick(['interest', 'total', 'rate']), loan = R.pick(LOANFOR), Pp = R.step(loan[1], loan[2], 100), r = R.step(3, 12, 0.5), mo = level === 1 ? R.pick([6, 12, 18, 24, 36]) : R.int(3, 36);
+    var form = o.form || R.pick(['interest', 'total', 'rate']), loan = R.pick(LOANFOR), Pp = R.step(loan[1], loan[2], 100), r = R.step(3, 12, 0.5), mo = level === 1 ? R.pick([6, 12, 18, 24, 36]) : R.pick([3, 4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]);
     var I = Pp * r / 100 * mo / 12, lend = R.pick(['A tool supplier', 'A family member', 'An equipment dealer', 'A credit union']), what = loan[0];
     var odd = mo % 3 !== 0, tR = rnd(mo / 12, 2), IR = Pp * r / 100 * tR;
     var intro = '<p>' + lend + ' (fictional) lends a worker <b>' + dc(Pp) + '</b> for ' + what + ' at simple interest' + (form === 'rate' ? '' : ' of <b>' + trim(r, 1) + '% a year</b>') + ' for <b>' + mo + ' months</b>.' + (odd && form !== 'rate' ? ' Keep the time in years unrounded (months ÷ 12).' : '') + '</p>';

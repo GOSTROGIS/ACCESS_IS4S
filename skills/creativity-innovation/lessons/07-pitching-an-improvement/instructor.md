@@ -64,7 +64,7 @@ During this session we covered:
 - Joint health and safety committee needed at a BC workplace with 20 or more workers, worker health and safety representative at a workplace with more than 9 but fewer than 20 workers, and their duty to consider and deal with complaints about workers' health and safety and make recommendations to the employer: WorkSafeBC, "Joint health & safety committees and worker health & safety representatives", https://www.worksafebc.com/en/health-safety/create-manage/joint-health-safety-committees, checked 2026-11-06.
 - Ridgeline Framing Ltd., Jordan, Dana, Priya, the supervisor cards and all numbers are fictional and written for this lesson.
 
-## Extension: For and against, plan for the push-back (20 min)
+## Extension: for and against, plan for the push-back (20 min)
 
 Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. Before learners give their pitches is a good time for it. It covers the learner page section "For and against: plan for the push-back", Tasks 7 to 9, and the first practice online set near the end of the page.
 
@@ -81,7 +81,7 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 - **Coaching tip.** Learners may lower a weight just to make the net look good. Ask: "What would you do so the crew agrees the force is smaller?" The new weight has to come from an action, not from wishing.
 - The same scoring comes back in [Adaptability lesson 16](../../../adaptability/lessons/16-when-the-way-we-work-changes/learner.html), where a crew weighs the forces for and against a change it is going through.
 
-## Extension: Say it in one line first (15 min)
+## Extension: say it in one line first (15 min)
 
 Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. The best place for it is between steps 2.3 and 2.4, so learners open their Task 3 pitch with the line. It also works at the start of the next session as a warm-up. It covers the learner page section "Say it in one line first", with Task 10 and the "More practice online" set. Learners fit their idea into one sentence (for who, who needs it, what the idea is, what it does, what it replaces, how it is different) before they give the six-part pitch. Task 10 asks for the line for a drywall screw cart, then for the learner's own idea, read aloud to a partner.
 
@@ -107,8 +107,8 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 
 Use the [short talk rubric](../../../rubrics/short-talk.html) for Task 3 (the two-minute pitch) and Task 10 c (the one-line pitch read aloud). The scoring guide is on the [rubric instructor page](../../../rubrics/instructor.html). No add-on row applies.
 
-- **Task 3**: the time is 2 minutes or less. The six parts of the pitch are the Content line: each part is right, the problem has a number, and the parts build to one clear ask. The ask, and how calmly the learner answers the supervisor's questions, are the Check and close line. Score What you show only when the learner shows a sketch, a photo or a test result. If the role play had nothing to show, leave What you show out: it does not apply.
-- **Task 10 c**: score Opening, Content, Voice and delivery, and Time. The time is about 20 seconds. Leave What you show and Check and close out: they do not apply, since a one-line pitch has neither.
+- **Task 3**: the time is 2 minutes or less. The six parts of the pitch are the Content line: each part is right, the problem has a number, and the parts build to one clear ask. The ask, and whether each of the supervisor's questions gets a straight answer or an honest "I don't know yet, I'll find out", are the Check and close line. Do not score how calm the learner looks or sounds. Score What you show only when the learner shows a sketch, a photo or a test result. If the role play had nothing to show, leave What you show out: it does not apply.
+- **Task 10 c**: score Opening, Content, Voice and delivery, and Time. The set time is 20 seconds. Leave What you show and Check and close out: they do not apply, since a one-line pitch has neither.
 - Have learners score themselves on the rubric before you do, then compare.
 
 Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

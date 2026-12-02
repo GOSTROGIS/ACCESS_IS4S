@@ -283,4 +283,4 @@ Turn crew-hours into days with an efficiency table, roll up an estimate by WBS a
 
 ## How your work is checked
 
-Tasks 4 and 6 are checked with the [Math working rubric](../../../rubrics/math-working.html), with one of its take-off rows added: Scope list. Your contingency is checked on the Rounding line: taken from the company's rule and added once, at the end. Score yourself on the rubric before you hand your work in.
+Tasks 4 and 6 are checked with the [Math working rubric](../../../rubrics/math-working.html), with one of its take-off rows added: Scope list. Your contingency must use the company's rule (checked on the Answer line) and be added once, at the end (checked on the Rounding line). Score yourself on the rubric before you hand your work in.

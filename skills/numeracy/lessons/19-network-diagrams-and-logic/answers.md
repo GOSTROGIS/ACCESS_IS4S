@@ -308,4 +308,4 @@ An overlap: the successor starts before the predecessor finishes. It is written 
 2. **Loop: 6 Tape and tile waits for 7 Set fixtures, and 7 waits for 6.** The passes **cannot be calculated**. Fix: remove 7 from the predecessors of 6. Tiling comes before the fixtures are set.
 3. **Work typed as a lag: the plumbing inspection is hidden in "FS+2" on 5.** An inspection needs an inspector to be booked and can fail. As a lag it **hides a crew and an inspector**, and a failed or late inspection cannot show on the schedule. Fix: add an activity "Plumbing inspection" (and an electrical inspection if one is needed) with 2 as its predecessor and 5 as its successor.
 
-After the fixes: 1 and 4 both start the job, 8 ends it, every activity except the last has a successor, and there is no loop.
+After the fixes: 1 and 4 both start the job, only 8 has no successor and it is meant to end the job, every activity with work after it now has a successor, and there is no loop.

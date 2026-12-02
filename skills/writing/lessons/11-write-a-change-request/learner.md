@@ -197,7 +197,7 @@ Who may sign a change depends on its size. Your company's approval ladder says w
 
 ### Why the budget comes first
 
-In Numeracy lesson 29, [Is the job on budget?](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html), CPI = EV ÷ AC. If the crew builds a change but nobody adds it to the budget, the money spent on it shows up in the actual cost, but the work does not show up as earned. The job looks over budget when it is not.
+In Numeracy lesson 29, [Is the job on budget?](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html), CPI = EV ÷ AC. Say the crew builds a change but nobody adds it to the budget. The money spent on it shows up in the actual cost, but the work does not show up as earned. The job looks over budget when it is not.
 
 ### Worked example: closing CR-01
 
@@ -235,7 +235,7 @@ c) Which CPI tells the truth about the job? Why?
 ______________________________________________
 
 **Task 8** (level 2)
-Here is the change log for the Unit 104 fit-out at Brightwater Plaza. The original contract value is $64,000.
+Here is the change log for the Unit 210 fit-out at Brightwater Plaza (fictional). The original contract value is $64,000.
 
 | CR | Raised | Decided | Amount | Status |
 |---|---|---|---|---|

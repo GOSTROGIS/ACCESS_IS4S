@@ -80,4 +80,6 @@ It goes with the section "The weekly status update" at the end of the learner pa
 | E3 | Assign Task 9 and take answers. | E3 Complete Task 9. | Learner page | 4 min |
 | | | | **Total** | **20 min** |
 
-**Sources for the added sections.** The reporting threshold and the garage status figures are made up for practice. Forecast finishes and variances were computed with a Python script and checked on 2026-11-09. Updating a schedule with remaining duration, comparing it with a saved baseline, and changing the baseline only after an approved change are general scheduling practice, described in ACCESS's own words.
+### Sources for the added sections
+
+The reporting threshold and the garage status figures are made up for practice. Forecast finishes and variances were computed with a Python script and checked on 2026-11-09. Updating a schedule with remaining duration, comparing it with a saved baseline, and changing the baseline only after an approved change are general scheduling practice, described in ACCESS's own words.

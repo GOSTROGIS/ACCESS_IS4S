@@ -206,7 +206,7 @@ c) Write a conclusion that states the causes without blaming Dev or anyone else.
 
 d) Write at least three numbered recommendations, each with who and by when.
 
-e) Draw Figure 1, a labelled sketch of aisle 6: the rack, the bent upright, the forklift's path, the four lights (mark the two that are out) and where Mo was standing. Give it a number and a title, and point to it in your text.
+e) Draw Figure 1, a labelled sketch of aisle 6. Show the rack, the bent upright and the forklift's path. Show the four lights (mark the two that are out) and where Mo was standing. Give it a number and a title, and point to it in your text.
 
 f) Last, write the summary, and put it at the top.
 
@@ -230,4 +230,4 @@ Match sentences from a report to the part they belong in, with a new report each
 
 ## How your work is checked
 
-Tasks 3 and 6 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Report** add-on row: the summary comes first, what you found is kept apart from what it means, each recommendation says who does it and by when, and each figure has a number and a title and is pointed to in the text. Use the questions at the end of the rubric page before you hand in.
+Tasks 3 and 6 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Report** add-on row. The summary comes first. What you found is kept apart from what it means. Each recommendation says who does it and by when. Each figure has a number and a title and is pointed to in the text. Use the questions at the end of the rubric page before you hand in.

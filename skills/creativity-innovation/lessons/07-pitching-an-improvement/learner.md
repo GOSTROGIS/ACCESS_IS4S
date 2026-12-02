@@ -126,7 +126,7 @@ ______________________________________________
 
 ## For and against: plan for the push-back
 
-Before you pitch, think about why people might say no. Every change has **forces for** it (what pushes it forward) and **forces against** it (what holds it back): cost, "we've always done it this way", a training day, noise, extra work for someone. If you know the forces against before you pitch, you can plan for them.
+Before you pitch, think about why people might say no. Every change has **forces for** it (what pushes it forward) and **forces against** it (what holds it back). Forces against can be cost, "we've always done it this way", a training day, noise, or extra work for someone. If you know the forces against before you pitch, you can plan for them.
 
 **How to score the forces:**
 

@@ -141,7 +141,7 @@ Crew A's after half:
 
 ## Task 8 (level 2-3)
 
-A good talk is inside eight minutes, has every crew member speak, covers the five parts with an example or a number from the job file, opens with the topic and why it matters, and closes with a question to the other crew and one clear action.
+A good talk is inside eight minutes and uses at least four of them, has every crew member speak, covers the five parts with an example or a number from the job file, opens with the topic and why it matters, and closes with a question to the other crew and one clear action.
 
 Crew A's talk plan:
 

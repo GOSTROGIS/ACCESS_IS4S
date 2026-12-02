@@ -325,7 +325,7 @@ The fair test gives you the time saved. But a change usually does more than save
 - **Gains that are hard to count**: real, but not a number as written. "Less frustration." "The shop feels safer."
 - **Downsides**: what the change costs or makes harder, even if it is still worth it. "Takes 10 minutes at the end of each day." "The board cost $450."
 
-**Find a number that moves with a hard-to-count gain.** "The crew is less frustrated" cannot be measured as written. Pick something you can count that goes up or down with it: how many times a day someone asks "who has the …?", how many callbacks a month, how many tools are missing at the end of the week. That number stands in for the gain.
+**Find a number that moves with a hard-to-count gain.** "The crew is less frustrated" cannot be measured as written. Pick something you can count that goes up or down with it. Count how many times a day someone asks "who has the …?", how many callbacks come in a month, or how many tools are missing at the end of the week. That number stands in for the gain.
 
 **Measure three times.** Before the change, just after it, and again a month later. Some gains fade once the change is no longer new. The month-later number tells you if the change stuck.
 

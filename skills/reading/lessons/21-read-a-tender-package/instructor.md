@@ -83,7 +83,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E4 | Go over the answers. | E4 Check answers. | answers.md | 3 min |
 | | | | **Total** | **15 min** |
 
-### Notes for the extension
+### Notes for this extension
 
 - **Teach the behaviour.** The "Fair bidding" section names no law on purpose. The point is what a worker does: refuse, and tell the boss. If learners ask whether it is illegal: the federal Competition Bureau says bid-rigging is a criminal offence under the *Competition Act* (see Sources). Questions about a real case go to the company's lawyer or the Competition Bureau, not the crew.
 - **Task 9 (c) and (f)** are the questions from Tasks 5 and 8 in this lesson. Learners should see that an RFI is something they send, not something they price.

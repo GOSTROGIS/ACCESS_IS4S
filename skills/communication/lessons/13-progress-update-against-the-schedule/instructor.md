@@ -86,7 +86,9 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E3 | Set Task 12 and take two answers. | Write the handrail cost line. | Learner page | 3 min |
 | | | | **Total** | **15 min** |
 
-Sources for the added sections: the unit counts, the duplex budget, costs and forecast, the garage panel counts and costs, and the complaints are fictional job data, written for practice and checked by script. The handrail figures come from Numeracy lesson 29, worked example 2. Numeracy lesson 36 teaches counting finished units and forecasting the finish day.
+### Sources for the added sections
+
+The unit counts, the duplex budget, costs and forecast, the garage panel counts and costs, and the complaints are fictional job data, written for practice and checked by script. The handrail figures come from Numeracy lesson 29, worked example 2. Numeracy lesson 36 teaches counting finished units and forecasting the finish day.
 
 ## How this is marked
 

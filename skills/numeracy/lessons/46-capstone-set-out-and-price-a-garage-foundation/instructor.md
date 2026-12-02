@@ -44,11 +44,11 @@ Each session ends with a check-in. Meet each learner (or pair) for one to two mi
 
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|
-| 2.1 | Recap the level book from lesson 31. If a level is set up, show a backsight on a fixed point and a foresight on a stake. Explain side shots: they come off the same HI, so the arithmetic check runs along the chain BM, TP1 and the last point only. | 2.1 Read a backsight and a foresight, or follow on the board. | Level, tripod and rod if available, board | 10 min |
+| 2.1 | Recap the level book from lesson 31. If a level is set up, show a backsight on a fixed point, an intermediate sight on a stake and a foresight on the last point. Explain intermediate sights (lesson 31 calls them IS, some crews say side shots): they come off the same HI, so the arithmetic check runs along the chain BM, TP1 and the last point only. | 2.1 Read a backsight, an intermediate sight and a foresight, or follow on the board. | Level, tripod and rod if available, board | 10 min |
 | 2.2 | Assign Task 4. Remind learners to add the backsight first, then take off the foresight (BEDMAS). | 2.2 Complete Task 4 and its check. | Learner page, calculator | 20 min |
 | 2.3 | Assign Task 5. Ask: "A big rod reading means the point is high or low?" | 2.3 Complete Task 5. | Task 4 results | 15 min |
 | 2.4 | Recap diagonals (lesson 15) and the inverse (lesson 34). Assign Task 6. | 2.4 Complete Task 6. | Coordinates table, calculator | 20 min |
-| 2.5 | Assign Task 7. Show the Site sketch and layout rubric, Part 1 and the two Part 2 lines that apply. | 2.5 Draw the set-out sketch and the assumption log. | Graph paper, [Site sketch rubric](../../../rubrics/site-sketch.html) | 15 min |
+| 2.5 | Assign Task 7. Show the Site sketch and layout rubric: Part 1 without the Routes point, and the two Part 2 lines that apply. | 2.5 Draw the set-out sketch and the assumption log. | Graph paper, [Site sketch rubric](../../../rubrics/site-sketch.html) | 15 min |
 | 2.6 | Check-in 2: look at Tasks 4 to 7. | 2.6 Show the stage, note the feedback. | Job file, class list | 10 min |
 
 ### Session 3: take-off and price (90 min)
@@ -83,7 +83,7 @@ During this capstone we covered:
 
 - reading a lot plan: grid, north, scale, benchmark, control point and spot elevations
 - grade along the lot and the fall of a driveway
-- a level book with a turning point and side shots, its check, cut and fill and rod readings
+- a level book with a turning point and intermediate sights, its check, cut and fill and rod readings
 - squareness from coordinates and from measured diagonals, and the distance and azimuth to a corner
 - a set-out sketch with an assumption log
 - the take-off from the scope list to the order, and the price with overhead, markup, margin and GST
@@ -96,7 +96,7 @@ Total time: 5 + 2 + 3 + 340 + 5 + 5 = 360 minutes.
 
 ### Notes for the instructor
 
-- **Side shots and the check.** Lesson 31's arithmetic check adds every backsight and foresight along a chain. Corners A, B and C are side shots from the second setup, so they are left out of the sums. The check runs BM, TP1, D. Accept a learner who checks each side shot by adding its foresight back to its elevation to get the HI.
+- **Intermediate sights and the check.** Lesson 31's arithmetic check adds the backsights and the foresights that carry the run through turning points to its final point. Corners A, B and C are intermediate sights from the second setup, so they are left out of the sums. The check runs BM, TP1, D. Accept a learner who checks each intermediate sight by adding its reading back to its elevation to get the HI.
 - **The pad is in cut at the back.** B is cut 205 mm and C is cut 165 mm. Good learners link this to Task 2: water from up the lot runs to the back wall. The capstone does not state a code rule on grading. Accept "ask how the drawings lead water around the garage".
 - **The driveway grade** is 6.0% and is not checked against any rule in this capstone. Lesson 32's Building Code table is about ramps, not driveways.
 - **Rounding.** Concrete, gravel, forms and the poly roll are rounded up once, at the end. The bar mass is kept to one decimal, as in lesson 44. Money is kept to the cent on every line.
@@ -122,7 +122,7 @@ The capstone is marked out of 100. **How you worked** is worth 30 marks: the thr
 |---|---|---|---:|---:|
 | Take-off and price | 8 to 11 | [Math working](../../../rubrics/math-working.html), with the take-off add-on rows | 40 | 24 |
 | Levels, grade and squareness | 2 to 6 | [Math working](../../../rubrics/math-working.html) | 20 | 12 |
-| Set-out sketch | 7 | [Site sketch and layout](../../../rubrics/site-sketch.html), Part 1 and the Fixed limits kept and Assumption log lines of Part 2 | 10 | 6 |
+| Set-out sketch | 7 | [Site sketch and layout](../../../rubrics/site-sketch.html), Part 1 without the Routes point, and the Fixed limits kept and Assumption log lines of Part 2 | 10 | 6 |
 | Cover memo | 12 | [Site document](../../../rubrics/site-document.html) | 15 | 9 |
 | Stand-up | 13 | [Short talk](../../../rubrics/short-talk.html) | 15 | 9 |
 | **Total** | | | **100** | **60** |
@@ -130,6 +130,6 @@ The capstone is marked out of 100. **How you worked** is worth 30 marks: the thr
 - **Take-off add-on rows:** Scope list (Task 8 a), Prelims and dimension check (Task 8 b and c, the perimeters worked once and reused), Quantity sheet (Task 9 layout), Waste and order units (Task 9 orders), Checked (the partner's initials on Task 9). "What it means" applies to Task 10.
 - **For this capstone:** a learner who uses the outside perimeter for concrete or forms has the method wrong (Not yet on Answer for the take-off), even if the arithmetic is right. A learner who adds A, B and C into the arithmetic check has a check that cannot pass: that is Getting there on Sense check, once the chain check is shown.
 - **Same job throughout:** check that the pad height 100.500, the cut and fill, the concrete orders and the price match between the sheets, the memo and the stand-up.
-- **The stand-up** is scored on the Short talk lines only. Do not mark eye contact, standing still, accent or speaking at one pace.
+- **The stand-up** is scored on the Short talk lines only. Do not score eye contact, facing the group, stillness, accent or pace. A stand-up given from prepared text through a device, a screen or an interpreter is not marked down as read word for word.
 
 Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

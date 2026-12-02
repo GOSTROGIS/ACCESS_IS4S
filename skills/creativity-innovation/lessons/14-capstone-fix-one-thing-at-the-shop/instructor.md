@@ -2,7 +2,7 @@
 
 Session 14 of 14 in the Creativity and Innovation lessons. Total length 270 minutes: three 90-minute sessions over two weeks, with a week of counting between sessions 1 and 2.
 
-**Before the capstone.** Decide the class hour rate for people's time and tell learners on day one. The model uses $40.00 an hour. It is a capstone figure for comparing costs, not a wage for any trade. Book a room with a screen for session 3, and devices for slides (PowerPoint as in Digital 10, or paper slides if there are no devices). Have a short list of problems you would approve at the shop, in case a learner cannot find one. Learners need the memo heading and the "memo that recommends" order from Writing 10, and the Pareto table and why chain from Problem solving 13. If your class has not done those lessons, add 10 minutes to stage 2 to teach them from the learner page.
+**Before the capstone.** Decide the class hour rate for people's time and tell learners on day one. The model uses $40.00 an hour. It is a capstone figure for comparing costs, not a wage for any trade. Book a room with a screen for session 3, and devices for slides (PowerPoint as in Digital 10, or paper slides if there are no devices). Have a short list of problems you would approve at the shop, in case a learner cannot find one. Learners need the memo heading and the "memo that recommends" order from Writing 10, and the Pareto table and why chain from Problem-solving lesson 13. If your class has not done those lessons, add 10 minutes to stage 2 to teach them from the learner page.
 
 ## Opening (5 min, step 1.1)
 
@@ -136,7 +136,7 @@ With this line the method piece is out of 36 (Math working 28 with "What it mean
 - **Problem memo.** No add-on row. The ask is approval to count, so the Actions line looks for an owner and a date on each step. A memo that suggests a fix is Getting there on Point first, because the stage asks for the problem only.
 - **Recommendation memo.** No add-on row. Right form means the five parts in order. Its numbers must match the costing piece exactly. A wrong key number holds it at Getting there (the floor rule).
 - **Costing.** A guess for "how many fewer" that is not labelled is Getting there on Sense check. "What it means" is the sentence that picks an option and says why.
-- **Pitch.** The time is three minutes or less. Content is the three slides' points: the problem with data, the fix and the money, and the test. The source named out loud is where the counts came from. The ask is the Check and close line. Do not score eye contact, stillness, accent or one pace.
+- **Pitch.** The time is three minutes or less. Content is the three slides' points: the problem with data, the fix and the money, and the test. The source named out loud is where the counts came from. The ask is the Check and close line. Do not score eye contact, facing the group, stillness, accent or pace.
 - **Test plan.** Facts, not guesses: success is a rate and is decided before the test. Actions: the start, end, follow-up and decision dates each have an owner. A plan that changes two things at once is Getting there on Reader can act.
 - **How you worked.** Score the three check-ins on the capstone rubric. A learner who misses one for a reason ACCESS accepts is Not observed for that check-in.
 - **The whole job.** Same job throughout: the counts from the tally, the cost per problem and the dates carry forward unchanged into the recommendation memo, the slides and the test plan. Specific to this job: the fix deals with the cause the learner's own data found.

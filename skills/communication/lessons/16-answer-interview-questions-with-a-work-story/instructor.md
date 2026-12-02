@@ -82,9 +82,9 @@ This rubric is used for this lesson only. It marks the Task 7 mock interview. Us
 | About one minute (×1) | Under 20 seconds, or over two minutes | 20 to 39 seconds, or 91 seconds to two minutes | 40 to 90 seconds | 50 to 70 seconds, with the action as the longest part |
 | Clear to the listener (×1) | The interviewer cannot hear or follow it, or every word is read | The interviewer follows most of it but asks for a part again | The interviewer follows every part, spoken, signed or typed as agreed, notes are prompts only | Also checks the interviewer has what they need before moving on |
 
-Score each answer the learner gives on the card, then give the learner the line where they did best and the one line to work on next.
+Score the three answers together: for each line, give the level that at least two of the three answers reached. Then give the learner the line where they did best and the one line to work on next.
 
-Do not score eye contact, facing, stillness, accent or pace. Score whether the interviewer got the answer.
+Do not score eye contact, facing, stillness, accent or pace. Score whether the interviewer got the answer. An answer carried by a communication device, text on a screen or an interpreter from prepared text is not "every word is read". Judge only whether the interviewer follows it.
 
 Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.
 

@@ -10,7 +10,7 @@ components: Develop your ideas; Apply your ideas
 
 ## Why this matters on the job
 
-On a job with many units that are the same, such as 48 apartment suites, 30 handrail sections or 36 washrooms, a mistake in one detail is a mistake 48 times. A **mock-up** is one unit built first, with the real materials and the real crew, so the client can see it before the rest are built. If a detail is wrong, the crew fixes it once, on one unit. Crews that build a good mock-up save money, and they stop arguing later about what "done" looks like.
+Some jobs have many units that are the same, such as 48 apartment suites, 30 handrail sections or 36 washrooms. On a job with 48 suites, a mistake in one detail is a mistake 48 times. A **mock-up** is one unit built first, with the real materials and the real crew, so the client can see it before the rest are built. If a detail is wrong, the crew fixes it once, on one unit. Crews that build a good mock-up save money, and they stop arguing later about what "done" looks like.
 
 ## Key ideas
 
@@ -39,7 +39,7 @@ A like is not an approval. Only what the client approves goes on the "done" list
 
 **Update the "done" list.** The done list is what every unit after the mock-up must meet. It is the acceptance criteria for the job ([Reading 19](../../../reading/lessons/19-read-a-scope-of-work/learner.html)). Add each approved detail to it, so every crew member builds to the same standard.
 
-**Watch for scope changes.** If the client asks at the review for something that is not in the contract, such as a different tile or an extra outlet, it is not a fix. It is a change to the job. Write a change request before anyone builds it ([Writing 11](../../../writing/lessons/11-write-a-change-request/learner.html)).
+**Watch for scope changes.** At the review, the client may ask for something that is not in the contract, such as a different tile or an extra outlet. That is not a fix. It is a change to the job. Write a change request before anyone builds it ([Writing 11](../../../writing/lessons/11-write-a-change-request/learner.html)).
 
 **What the mock-up saves.** If a problem is found late, every unit already installed needs rework. If it is found at the mock-up, only the mock-up needs rework.
 
@@ -74,7 +74,7 @@ The owner also asks for a dimmer switch in every bedroom. That is not in the con
 
 **Change list.** Move the niche up 100 mm (tile setter, before the review on Thursday). Recut the baseboard at the door casing (finish carpenter, Wednesday). The owner checks both on Thursday and approves them.
 
-**Done list.** The crew adds to the done list for every suite: shower niche 100 mm higher than the drawing shows, baseboard tight to the casing, paint and outlet positions as in suite 101.
+**Done list.** The crew adds three lines to the done list for every suite. Shower niche 100 mm higher than the drawing shows. Baseboard tight to the casing. Paint and outlet positions as in suite 101.
 
 **What it saved.** Say the niche problem had been found after 20 suites were tiled, and each fix costs $350. The mock-up suite cost $1,500 more than a normal suite to set up and review.
 

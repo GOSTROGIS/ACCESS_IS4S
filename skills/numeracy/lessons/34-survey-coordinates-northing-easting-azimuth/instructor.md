@@ -82,7 +82,9 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E3 | Learners write Task 6 d). Read two answers aloud. | E3 Write and share Task 6 d). | Learner page | 5 min |
 | | | | **Total** | **20 min** |
 
-**Sources for the added sections.** No laws, code figures or official rules are stated. The 8 m limit is the fictional shop's own rule (job data). No fire code or WorkSafeBC rule on extinguisher distance is quoted. If learners ask for the real rule, say it comes from the code and the authority that applies to the building, and the shop's fire safety plan. The task shape follows an ACCESS review of a BCIT GIS course exercise on distance to the nearest facility, used for the idea only, with no wording, data or places taken. Fraser Bend Fabrication, the shop and all coordinates are made up for practice. All distances were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+No laws, code figures or official rules are stated. The 8 m limit is the fictional shop's own rule (job data). No fire code or WorkSafeBC rule on extinguisher distance is quoted. If learners ask for the real rule, say it comes from the code and the authority that applies to the building, and the shop's fire safety plan. The task shape follows an ACCESS review of a BCIT GIS course exercise on distance to the nearest facility, used for the idea only, with no wording, data or places taken. Fraser Bend Fabrication, the shop and all coordinates are made up for practice. All distances were checked in Python on 2026-11-09.
 
 ## How this is marked
 

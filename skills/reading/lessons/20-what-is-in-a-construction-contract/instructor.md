@@ -94,7 +94,7 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 | E5 | Set Task 10 (e) for learners working at level 3. Go over all answers. | E5 Do Task 10 (e). Check answers. | answers.md | 5 min |
 | | | | **Total** | **25 min** |
 
-### Notes for the extension
+### Notes for this extension
 
 - **Dispute steps.** The six steps are written in plain words. The names negotiation, mediation and arbitration are the three steps CCDC gives for its standard contracts (see Sources). Every contract sets its own steps and time limits, and Document A itself has no dispute section (Task 8 (b)). Tell learners to read their own contract.
 - **Task 9 (a).** Section 9 lets Kestrel Point clean up and deduct the cost only after giving 24 hours' written notice. If no notice was given, Cedar Line has a fair point to raise, in writing, with its proof.

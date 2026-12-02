@@ -196,7 +196,7 @@ A shop can score well on the five areas and still be in trouble as a business. I
 
 One sign on its own may mean little. Two or three signs of trouble together are a reason to ask questions and to keep your proof folder up to date ([lesson 12](../12-set-and-adjust-apprenticeship-goals/learner.html)).
 
-**Late pay is a warning sign.** In BC, the Employment Standards Act says an employer must pay all wages earned in a pay period at least twice a month and within 8 days after the end of the pay period (section 17). A few kinds of pay, such as vacation pay, follow other rules.
+**Late pay is a warning sign.** In BC, the Employment Standards Act says an employer must pay all wages earned in a pay period at least twice a month. The pay must come within 8 days after the end of the pay period (section 17). A few kinds of pay, such as vacation pay, follow other rules.
 
 **Task 9** (level 2)
 

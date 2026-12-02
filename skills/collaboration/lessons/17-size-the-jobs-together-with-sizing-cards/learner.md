@@ -35,7 +35,7 @@ For each task:
 3. The person with the **lowest** card and the person with the **highest** card explain why. They often know something the others do not.
 4. Everyone picks again.
 
-**When has the crew agreed?** This crew's rule: the crew has agreed when all the cards show the same number, or show only two numbers that sit **next to each other on the scale** (3 and 5 are next to each other, 3 and 8 are not). Then the crew picks one of the two numbers and moves on. If the cards are still spread out, the lowest and highest explain again.
+**When has the crew agreed?** This crew's rule: the crew has agreed when all the cards show the same number. It has also agreed when the cards show only two numbers that sit **next to each other on the scale**. 3 and 5 are next to each other, 3 and 8 are not. Then the crew picks one of the two numbers and moves on. If the cards are still spread out, the lowest and highest explain again.
 
 Do not just take the middle card or the average. The point of the vote is to hear the people who see the job differently.
 

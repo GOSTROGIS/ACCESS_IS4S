@@ -86,4 +86,4 @@ New row:
 |---|---|---|---|
 | C | 2026-11-06 | Added a lead hand check before any weld is ground | D. Thomas |
 
-The file name now carries `revC`, for example `handrail-shop-procedure_revC_2026-11-06`. The row goes under revision B, and the letter moves on from B to C.
+The file name now carries `revC`, for example `handrail-shop-procedure_revC_2026-11-06`. The row goes under revision B, and the letter moves on from B to C. Save a copy as revC first, then add the row, so revB stays unchanged.

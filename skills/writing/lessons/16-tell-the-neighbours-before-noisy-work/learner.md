@@ -59,7 +59,7 @@ Sometimes a neighbour texts or knocks on the trailer door. Use the same habits a
 
 ### Worked example
 
-**Stonebridge Builders** (a fictional company) is building a new house at 27 Kestrel Ridge Lane (a fictional street) in Vancouver. Next week the crew has three noisy jobs: a concrete pour on Tuesday, a crane lift on Wednesday, and two days of concrete saw cutting on Thursday and Friday.
+**Stonebridge Builders** (a fictional company) is building a new house at 27 Kestrel Ridge Lane (a fictional street) in Vancouver. Next week the crew has three noisy jobs. There is a concrete pour on Tuesday and a crane lift on Wednesday. Then there are two days of concrete saw cutting on Thursday and Friday.
 
 A labourer hung this door-hanger on the houses next door:
 

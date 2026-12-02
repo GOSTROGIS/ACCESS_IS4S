@@ -30,7 +30,7 @@ components: Identify the issue to address; Gather information to help you addres
 
 ## Why this matters on the job
 
-A small job goes wrong in small ways: nobody wrote down what was left out, the railings arrive after the inspector, the hall users find the front door blocked with no warning, a rotten board turns into an argument about money, and the holdback sits unpaid because nobody asked for the certificate. Each lesson you have done fixes one of these. This capstone puts them together on one job, so you see how the job sheet feeds the schedule, the schedule feeds the risks, and the risks feed the change, the close-out and the money.
+A small job goes wrong in small ways. Nobody wrote down what was left out. The railings arrive after the inspector. The hall users find the front door blocked with no warning. A rotten board turns into an argument about money. The holdback sits unpaid because nobody asked for the certificate. Each lesson you have done fixes one of these. This capstone puts them together on one job, so you see how the job sheet feeds the schedule, the schedule feeds the risks, and the risks feed the change, the close-out and the money.
 
 ## The job
 
@@ -38,7 +38,7 @@ A small job goes wrong in small ways: nobody wrote down what was left out, the r
 
 This is what the hall committee asked for and what the contract says (all job data):
 
-> **The work.** Take out the old ramp and landing, which are soft in places and slippery when wet. Build a new landing 1.8 m by 1.8 m at the front door and a new ramp that rises 0.80 m, as shown on the drawing: two sloped runs of 4.8 m, each at 1 in 12, with a level rest landing 1.5 m long and as wide as the ramp between them (9.6 m of sloped ramp in all). The ramp ends on the hall's level front walk. Pressure-treated frame on concrete piers. Decking with a non-slip surface. Galvanized steel guards and handrails on both sides, powder-coated black, by a railing sub. Riverbend gets the city building permit and books the inspection. Riverbend takes the old ramp away.
+> **The work.** Take out the old ramp and landing, which are soft in places and slippery when wet. Build a new landing 1.8 m by 1.8 m at the front door. Build a new ramp that rises 0.80 m, as shown on the drawing. It has two sloped runs of 4.8 m, each at 1 in 12. Between them is a level rest landing 1.5 m long and as wide as the ramp. That is 9.6 m of sloped ramp in all. The ramp ends on the hall's level front walk. Pressure-treated frame on concrete piers. Decking with a non-slip surface. Galvanized steel guards and handrails on both sides, powder-coated black, by a railing sub. Riverbend gets the city building permit and books the inspection. Riverbend takes the old ramp away.
 >
 > **Left out.** Painting the hall's front wall (hall volunteers will do it). New lights at the front door (the hall's electrician). Any work inside the hall.
 >
@@ -232,7 +232,7 @@ ______________________________________________
 
 ______________________________________________
 
-**Task 17** (level 2-3). Give a five-minute talk to the hall committee as a crew. Cover the finished job, what changed and why (CR-01, with the cost and the days), what is left on the deficiency list and when it will be done, the holdback and certificate dates, and one thing the hall should do to look after the ramp. End with one clear action for the committee.
+**Task 17** (level 2-3). Give a five-minute talk to the hall committee as a crew. Cover the finished job, and what changed and why (CR-01, with the cost and the days). Say what is left on the deficiency list and when it will be done. Give the holdback and certificate dates, and one thing the hall should do to look after the ramp. End with one clear action for the committee.
 
 ## Check yourself
 
@@ -264,4 +264,4 @@ Sort a job into a WBS, run the forward and backward pass, score risks, level quo
 
 ## How your work is checked
 
-The capstone is marked with the [Capstone rubric](../../../rubrics/capstone.html): how your crew worked at the check-ins, each piece of the job file, and the job as a whole. Written pieces (the job sheet, the risk register and who-to-tell plan, the notice, the email, the progress update, the change request and the letter) are checked with the [Site document rubric](../../../rubrics/site-document.html), with the Notice to neighbours or users row for Task 8 and the Email or text row for Task 10. The schedule, the estimate, the levelling and the change and close-out money are checked with the [Math working rubric](../../../rubrics/math-working.html). The crew's work, with the peer check, is checked with the [Crew work rubric](../../../rubrics/crew-work.html), and the talk to the committee with the [Short talk rubric](../../../rubrics/short-talk.html).
+The capstone is marked with the [Capstone rubric](../../../rubrics/capstone.html): how your crew worked at the check-ins, each piece of the job file, and the job as a whole. Written pieces are checked with the [Site document rubric](../../../rubrics/site-document.html). They are the job sheet, the risk register and who-to-tell plan, the notice, the email, the progress update, the change request and the letter. The notice in Task 8 also gets the Notice to neighbours or users row, and the email in Task 10 gets the Email or text row. The schedule, the estimate, the levelling and the change and close-out money are checked with the [Math working rubric](../../../rubrics/math-working.html). The crew's work, with the peer check, is checked with the [Crew work rubric](../../../rubrics/crew-work.html), and the talk to the committee with the [Short talk rubric](../../../rubrics/short-talk.html).

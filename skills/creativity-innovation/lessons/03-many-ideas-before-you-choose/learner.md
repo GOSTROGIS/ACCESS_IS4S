@@ -209,7 +209,7 @@ In an open idea round, the loudest people often talk the most. Quieter crew memb
 
 ### Worked example
 
-Northshore Pipe and Steel (a fictional company) keeps losing small fittings on a piping job. Five crew members run a quiet round on the question "How might we stop losing small fittings on the job?" They write 15 notes, then add 5 more when they pass and add.
+Northshore Pipe and Steel (a fictional company) keeps losing small fittings on a piping job. Five crew members run a quiet round. The question is "How might we stop losing small fittings on the job?" They write 15 notes, then add 5 more when they pass and add.
 
 They group the notes into three piles:
 
@@ -231,7 +231,7 @@ Five people with three dots each is 5 × 3 = 15 dots. The vote:
 
 Check: 6 + 4 + 2 + 2 + 1 = 15 dots. The top two are kits (6) and trays with lids (4). For one week, one crew kits its fittings and the other crew uses lidded trays. Both crews count how many fittings they have to reorder. Then the group chooses.
 
-**Task 8** (level 1) In a group of 4 to 6, run a quiet round on this question, or one of your own: "How might we stop running out of grinder discs in the shop?" Write three ideas in three minutes without talking, then pass and add one idea to someone else's notes.
+**Task 8** (level 1) In a group of 4 to 6, run a quiet round on this question, or one of your own: "How might we stop running out of grinder discs in the shop?" Write three ideas in three minutes without talking. Then pass and add one idea to someone else's notes.
 
 **Task 9** (level 2) A crew on a mid-rise waits for the material hoist every morning. Sort these nine ideas into three piles and give each pile a short name.
 
@@ -255,7 +255,7 @@ Check: 6 + 4 + 2 + 2 + 1 = 15 dots. The top two are kits (6) and trays with lids
 
 a) How many dots are there in all?
 
-b) The vote is: stage material the day before 7, hoist sign-up sheet 5, split start times 3, load carts the night before 2, ask the operator for a schedule 1. Check that the dots add up. Which two ideas do you keep alive?
+b) Here is the vote. Stage material the day before 7, hoist sign-up sheet 5, split start times 3. Load carts the night before 2, ask the operator for a schedule 1. Check that the dots add up. Which two ideas do you keep alive?
 
 c) Plan a quick test for each of the two ideas: what the crew does, for how long, and what you count.
 

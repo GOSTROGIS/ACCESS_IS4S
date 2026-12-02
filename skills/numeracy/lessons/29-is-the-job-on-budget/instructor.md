@@ -76,4 +76,6 @@ It goes with the section "Money still needed, and which forecast" at the end of 
 | E2 | Assign Task 7. Read two range sentences aloud. | E2 Complete Task 7. | Learner page | 7 min |
 | | | | **Total** | **10 min** |
 
-**Sources for the added sections.** The formulas follow this lesson's sources. U.S. Department of Energy, "Earned Value Management System Basics" (EVMS Gold Card), https://www.energy.gov/sites/prod/files/2017/09/f37/DOE%20EVMS%20Gold%20Card.pdf, checked 2026-11-09: "EAC = Estimate at Completion = ACWP + Estimate to Complete (ETC)" and "EAC = BAC / CPIcum". The one-time forecast AC + (BAC − EV) is general earned value practice, described in ACCESS's own words. All results were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+The formulas follow this lesson's sources. U.S. Department of Energy, "Earned Value Management System Basics" (EVMS Gold Card), https://www.energy.gov/sites/prod/files/2017/09/f37/DOE%20EVMS%20Gold%20Card.pdf, checked 2026-11-09: "EAC = Estimate at Completion = ACWP + Estimate to Complete (ETC)" and "EAC = BAC / CPIcum". The one-time forecast AC + (BAC − EV) is general earned value practice, described in ACCESS's own words. All results were checked in Python on 2026-11-09.

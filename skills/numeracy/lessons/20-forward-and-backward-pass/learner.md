@@ -767,12 +767,13 @@ The checks in the key ideas say that no TF is negative. That is true when the ba
 Sometimes the owner sets the date instead: the tenant moves in on a fixed day, or the school opens on a fixed day. If that **required finish** is earlier than the calculated finish, start the backward pass from the owner's date:
 
 - The activities with no successors get **LF = the required finish**, not the calculated project duration.
+- In rule 3 of the backward pass, the upper limit on every LF is now the required finish, not the calculated project duration. No LF is later than the owner's date.
 - Everything else in the backward pass works the same way: LS = LF − Dur, and at a burst take the smallest.
 - TF = LS − ES as before. Now the critical path has **negative float**.
 
 Float on the critical path = required finish − calculated finish. A float of −3 means the job is 3 days too long. Those 3 days are the **recovery needed**: the crew has to win back 3 days, by crashing ([lesson 21](../21-float-and-the-critical-path/learner.html)), by overlapping work, or by agreeing a new date with the owner. Activities that had some float have less now, and some may also turn negative.
 
-If the required finish is later than the calculated finish, every activity gains the same amount of float, and the critical path shows a plus float instead of 0.
+If the required finish is later than the calculated finish, every activity gains the same amount of float, and the critical path shows a plus float instead of 0. Start the backward pass from the owner's date in this case too, with that date as the upper limit on every LF.
 
 **Task 7** (level 2-3). The garage job (Tasks 2 and 3) has a calculated finish of 20 working days. The owner's tenant needs it at the end of day 17.
 

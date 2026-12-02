@@ -227,7 +227,7 @@ A good checklist line can be checked by anyone. "Blocking OK" cannot. "Grab bar 
 > | Insulation and vapour barrier | Every stud bay filled with batts. 6 mil poly on the warm side, joints lapped over a stud and sealed. A poly hood over the outlet box, sealed to the wall poly. No tears. |
 
 **Task 10** (level 2-3)
-a) With a partner, write a one-page before-you-cover-it checklist for wall W-2. Every line names one thing to check, what "yes" looks like (yes or no, or a measured number with its limit), and how to check it: look, measure or test. Put the lines in the order you would walk the wall. Add a line at the bottom that says what happens on a "no": who you tell, that covering stops, and where it is written down.
+a) With a partner, write a one-page before-you-cover-it checklist for wall W-2. Every line names one thing to check and what "yes" looks like (yes or no, or a measured number with its limit). It also says how to check it: look, measure or test. Put the lines in the order you would walk the wall. Add a line at the bottom that says what happens on a "no": who you tell, that covering stops, and where it is written down.
 b) Swap checklists with another pair. Use their checklist to inspect the mock-up wall or the photo set your instructor shows you. It has three faults. Tick or cross each line as you go.
 c) For each fault you find, write a deficiency report on the form in Document B. Use DR-030, DR-031 and so on.
 d) Give the checklist back to the pair who wrote it. Tell them one line that worked well and one line you could not check.
@@ -240,4 +240,4 @@ _______________________________________________
 
 ## How your work is checked
 
-Task 10 is checked on five things: your checklist covers everything every trade will hide, each line can be checked, the lines are in a sensible order on one page, it says what happens on a "no", and how many of the three faults your inspection caught. Your deficiency reports should have every part of Document B. Check your own checklist against those five things before you swap.
+Task 10 is checked on five things. Your checklist covers everything every trade will hide. Each line can be checked. The lines are in a sensible order on one page. It says what happens on a "no". The fifth is how many of the three faults your inspection caught. Your deficiency reports should have every part of Document B. Check your own checklist against those five things before you swap.

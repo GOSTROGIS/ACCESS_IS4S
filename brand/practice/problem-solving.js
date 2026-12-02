@@ -1515,7 +1515,7 @@
     { r: 'The rented scissor lift breaks down and stops the ceiling work.', d: 'Share: the rental agreement makes the rental company replace a broken lift within four hours.', res: ['Work could still stop for up to four hours.', 'A second breakdown the same week could still stop work again.'], sec: ['The agreement with the fast-replacement clause costs more each week.', 'The replacement lift may be a model the crew has not used.'], gone: 'Waiting days for a repair with no lift on site.' },
     { r: 'Apprentices cut the stair stringers wrong and waste lumber.', d: 'Reduce: the lead hand cuts and checks one stringer as a pattern.', res: ['A traced line could still be cut on the wrong side.', 'A crooked board could still give a stringer that does not match.'], sec: ['The lead hand is off the framing for an hour to make the pattern.', 'If the pattern has a mistake, every stringer copies it.'], gone: 'Each apprentice working out the rise and run on their own.' },
     { r: 'Copper prices jump before the job’s wire is bought.', d: 'Share: the wholesaler holds today’s price in writing for 60 days.', res: ['If the job runs past 60 days, the price could still jump.', 'Extra wire needed later could still cost more.'], sec: ['The company must buy from this wholesaler even if another has a better deal.', 'A deposit may be needed to hold the price.'], gone: 'A price jump on the wire ordered in the next 60 days.' },
-    { r: 'Insulators crush the gas line in the attic.', d: 'Avoid: run the gas line along the outside wall instead.', res: ['The short part of the line inside the house could still be hit during finishing.', 'A drywaller could still drive a screw into the line where it runs inside the wall to the furnace.'], sec: ['The longer outside run costs more pipe and labour.', 'A ladder or a mower could hit the new line on the outside wall.'], gone: 'Insulators stepping on the line in the attic.' }
+    { r: 'Insulators crush the gas line in the attic.', d: 'Reduce: mark the line’s route on the attic joists and screw a protective plate over it where people walk.', res: ['An insulator could still step on a part of the line the plates do not cover.', 'Insulation blown over the marks could hide the route before the last trade is in.'], sec: ['The plates and marking add half a day of labour.', 'A screw for a plate could nick the line if it is set carelessly.'], gone: 'Insulators walking the attic with no idea where the line runs.' }
   ];
   P.register({
     id: 'problem-solving-residual-secondary',
@@ -2331,6 +2331,7 @@
   /* ---------------- take it or pass (lesson 23) ---------------- */
   var BIDJ = ['Community centre handrail', 'Warehouse mezzanine', 'Strata balcony repair', 'Clinic ramp railing'];
   var BID_B = ['Bid', 'Bid later (move the start)', 'Pass'];
+  function pctTxt(m) { return (m < 0 ? '\u2212' + (-m) : String(m)) + '%'; }
   function mScore(m) { return m >= 20 ? 5 : m >= 15 ? 4 : 3; }
   function tScore(km) { return km <= 50 ? 5 : km <= 150 ? 3 : 1; }
   function bidScore(j) { return 30 * j.fit + 30 * mScore(j.m) + 20 * j.v + 20 * tScore(j.km); }
@@ -2381,7 +2382,7 @@
     /* One row per fact and one column per job (A, B, C, D, named in a key line), so the table fits a phone. */
     var L = x.js.map(function (_, i) { return 'ABCD'.charAt(i); });
     var facts = [['Start week', function (j) { return String(j.s + 1); }], ['Weeks', function (j) { return String(j.d); }], ['Crew a week', function (j) { return String(j.n); }],
-      ['Ticketed a week', function (j) { return String(j.t); }], ['Distance', function (j) { return j.km + ' km'; }], ['Margin', function (j) { return j.m + '%'; }],
+      ['Ticketed a week', function (j) { return String(j.t); }], ['Distance', function (j) { return j.km + ' km'; }], ['Margin', function (j) { return pctTxt(j.m); }],
       ['Highest risk score', function (j) { return String(j.r); }], ['Fit', function (j) { return String(j.fit); }], ['Value beyond money', function (j) { return String(j.v); }]];
     var jt = '<p>' + x.js.map(function (j, i) { return '<b>' + L[i] + '</b> = ' + j.nm; }).join(', ') + '.</p>' +
       U.table(['Job'].concat(L), facts.map(function (f) { return [f[0]].concat(x.js.map(f[1])); }), 'Fit and value are scored 1 to 5');
@@ -2393,7 +2394,7 @@
   function bidSteps(x) {
     var st = [];
     x.js.forEach(function (j) {
-      if (j.mustFail) st.push([j.nm, j.m < 10 ? 'Margin ' + j.m + '% is below the 10% minimum: pass.' : 'Highest risk score ' + j.r + ' is more than 6: pass.']);
+      if (j.mustFail) st.push([j.nm, j.m < 10 ? 'Margin ' + pctTxt(j.m) + ' is below the 10% minimum: pass.' : 'Highest risk score ' + j.r + ' is more than 6: pass.']);
       else if (j.tag === 1) st.push([j.nm, 'Margin and risk pass, but in week ' + (j.cap.w + 1) + ' the booked work plus this job needs more ' + (j.cap.kind === 'ticket' ? 'ticketed workers' : 'workers') + ' than the shop has. Starting ' + j.shift + ' ' + U.plural(j.shift, 'week', 'weeks') + ' later fits, together with ' + x.top.nm + ': bid later.']);
       else st.push([j.nm, 'Passes every must. Score: 30 × ' + j.fit + ' + 30 × ' + mScore(j.m) + ' + 20 × ' + j.v + ' + 20 × ' + tScore(j.km) + ' = ' + bidScore(j) + '.']);
     });
@@ -2403,7 +2404,7 @@
   function bidSort(R, x) {
     var cards = R.shuffle(x.js).map(function (j) {
       var no = {};
-      if (j.mustFail) [0, 1].forEach(function (w) { no[w] = j.m < 10 ? q(j.nm) + ': its margin of ' + j.m + '% is below the 10% minimum. A big job below the minimum still loses money, so pass.' : q(j.nm) + ': its highest risk score of ' + j.r + ' is more than 6, so pass.'; });
+      if (j.mustFail) [0, 1].forEach(function (w) { no[w] = j.m < 10 ? q(j.nm) + ': its margin of ' + pctTxt(j.m) + ' is below the 10% minimum. A big job below the minimum still loses money, so pass.' : q(j.nm) + ': its highest risk score of ' + j.r + ' is more than 6, so pass.'; });
       else if (j.b === 1) { no[0] = j.cap.kind === 'ticket' ? q(j.nm) + ': in week ' + (j.cap.w + 1) + ', the booked work plus this job needs more ticketed workers than the shop has. Check the ticketed workers, not just the crew.' : q(j.nm) + ': in week ' + (j.cap.w + 1) + ', the booked work plus this job needs more workers than the shop has.'; no[2] = q(j.nm) + ' fails only on people, and it fits if it starts ' + j.shift + ' ' + U.plural(j.shift, 'week', 'weeks') + ' later, together with ' + q(x.top.nm) + '. Offer a later start instead of passing.'; }
       else if (j.b === 0) [1, 2].forEach(function (w) { no[w] = q(j.nm) + ' passes every must and has the top score, ' + bidScore(j) + ', so bid it.'; });
       else [0, 1].forEach(function (w) { no[w] = q(j.nm) + ' passes every must, but it scores ' + bidScore(j) + ', less than ' + bidScore(x.top) + ' for ' + q(x.top.nm) + '. The shop bids the top job and passes on this one.'; });
@@ -2412,7 +2413,7 @@
     return sortItem({ prompt: bidIntro(x) + '<p>Check the musts, score the jobs that pass, then decide with the rule above. Sort each job.</p>', legend: 'Bid, bid later or pass?', buckets: BID_B, cards: cards, post: bidSteps(x) });
   }
   function bidNumber(R, x) {
-    var j = R.pick(x.js.filter(function (y) { return !y.mustFail; })), s = bidScore(j);
+    var j = R.pick(x.full), s = bidScore(j);
     return {
       type: 'number', prompt: bidIntro(x) + '<p>Work out the score for <b>' + j.nm + '</b> (job ' + 'ABCD'.charAt(x.js.indexOf(j)) + ').</p>',
       answer: s, dp: 0, tol: 0,
@@ -2592,7 +2593,7 @@
     for (k = 0; k < 2; k++) {
       d = dims[k]; set = iiSet(d[1], c[d[0]]);
       extra = set.filter(function (i) { return d[2].indexOf(i) < 0; });
-      if (extra.length) return q(c.t) + ' would also cause ' + x.s.fault + ' ' + d[1].pre + ' ' + d[1].v[extra[0]] + ', but the log shows none there.';
+      if (extra.length) return q(c.t) + ' would also cause ' + x.s.fault + ' ' + d[1].pre + ' ' + d[1].v[extra[0]] + ', and the log shows none there.';
     }
     for (k = 0; k < 2; k++) {
       d = dims[k]; set = iiSet(d[1], c[d[0]]);
@@ -2643,7 +2644,7 @@
     ev.forEach(function (e, i) {
       if (e.k === 'after') fb.push({ choice: i, hint: 'That change came on ' + e.d + ', after the first ' + x.s.one + ' on ' + DAYS[S] + '. A change that came after the problem started cannot be its cause.' });
       else if (e.k === 'before') fb.push({ choice: i, hint: 'That change came the week before, but nothing failed until ' + DAYS[S] + '. A change that came days earlier does not explain why it started on ' + DAYS[S] + '.' });
-      else if (e.k === 'side') fb.push({ choice: i, hint: 'The timing fits, but ' + iiMiss(x, e.c).charAt(0).toLowerCase() + iiMiss(x, e.c).slice(1) });
+      else if (e.k === 'side') fb.push({ choice: i, hint: 'The timing fits. But ' + iiMiss(x, e.c) });
     });
     return {
       type: 'choice', level: 3,

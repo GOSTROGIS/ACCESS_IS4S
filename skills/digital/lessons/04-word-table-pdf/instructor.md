@@ -73,7 +73,7 @@ Retain the fictional Word/PDF pair and compare the first page, table and final l
 - Microsoft Support. *Improve accessibility with the Accessibility Checker*: **Review** > **Check Accessibility**. https://support.microsoft.com/en-us/accessibility/office-accessibility/improve-accessibility-with-the-accessibility-checker, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*: the nine skills and their components, used in Task 2. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: Measure on a PDF drawing (40 min)
+## Extension: measure on a PDF drawing (40 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the learner page section "Measure on a PDF drawing", with Task 7 (level 2, set the scale, measure three fence runs and order panels) and Task 8 (level 3, stretch task, why a plan printed with Fit gives wrong ruler lengths), then a practice block with the reading bank's `reading-map-scale` generator. The practice PDF, [site-plan-practice.pdf](site-plan-practice.pdf), sits beside this lesson. ACCESS drew it at a true 1:200 on Letter paper: 1 m on the ground is 5 mm on the sheet, the scale bar is 50 mm for 10 m, fence A is 180 mm, B 120 mm and C 132.5 mm. The topic (measuring on a PDF drawing) comes from a BCIT GIS lab, used for the topic only. The BCIT practice drawing is not used.
 

@@ -81,7 +81,7 @@ Save the completed baseline before creating v2. Inspect formulas and chart range
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2 and 3. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - All totals, peaks and OVER days in the answers were checked by running the workbook formulas, 2026-11-08.
 
-## Extension: A skills matrix, and the names of the two moves (20 min)
+## Extension: a skills matrix, and the names of the two moves (20 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "A skills matrix, and the names of the two moves" section at the end of the learner page, in the same workbook.
 

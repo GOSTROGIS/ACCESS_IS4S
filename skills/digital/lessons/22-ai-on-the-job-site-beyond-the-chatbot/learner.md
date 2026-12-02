@@ -18,7 +18,7 @@ Lessons [11](../11-how-ai-chatbots-work/learner.html) to [16](../16-choosing-and
 
 ### AI you may meet on a job
 
-- A **camera system** at the gate or on a pole flags a person with no hard hat, or someone inside the swing zone of a crane or pump boom.
+- A **camera system** at the gate or on a pole flags a person with no hard hat. It can also flag someone inside the swing zone of a crane or pump boom.
 - A **tablet app** looks at progress photos and counts the electrical boxes or anchors installed on a floor.
 - A **telematics system** on a loader reads pressures and temperatures over weeks and warns that a hydraulic pump may fail soon.
 - A **scheduling tool** looks at past deliveries and the supplier's record and warns that a crane delivery will probably be late.
@@ -40,7 +40,7 @@ Two tools are easy to mix up. A telematics warning **predicts**: it looks at num
 
 ### How these tools learn, and why they miss things
 
-These tools are not given rules one by one. They are trained on many examples that people have labelled: thousands of photos marked "hard hat" or "no hard hat", or years of pump readings marked "failed a week later". The tool learns the patterns in those examples. So it is good at what looks like its examples and weak at what it never saw. A camera trained on daytime photos of white and yellow hard hats can miss a person at night, in heavy rain, wearing a hard hat in an unusual colour, or on a different kind of site.
+These tools are not given rules one by one. They are trained on many examples that people have labelled. There may be thousands of photos marked "hard hat" or "no hard hat", or years of pump readings marked "failed a week later". The tool learns the patterns in those examples. So it is good at what looks like its examples and weak at what it never saw. Say a camera was trained on daytime photos of white and yellow hard hats. It can miss a person at night or in heavy rain. It can miss a hard hat in an unusual colour, or a person on a different kind of site.
 
 ### The rule for every type
 
@@ -68,16 +68,16 @@ Quorvale Mechanical (fictional) uses an app that counts installed electrical box
 Cameras and AI note-takers record people. In BC, most private-sector employers follow the *Personal Information Protection Act* (PIPA). Government offices and other public bodies follow a different BC law.
 
 - **Your employer must tell you first.** An employer may collect information about you without your consent when it is reasonable for managing your job. Before it does, it must tell you that it will collect it and why (PIPA section 13).
-- **Video of workers is held to a high bar.** The Office of the Information and Privacy Commissioner for BC (OIPC) says the threshold for using video surveillance on employees is high, and that "a video camera cannot – and should not – replace adequate employee supervision."
-- **You can ask questions.** A good set: What is recorded? Why? Who can see it? How long is it kept? Who do I ask about it? When an organization collects information from you, it must, if you ask, give you the title and contact of a person who can answer your questions about it (section 10).
+- **Video of workers is held to a high bar.** The Office of the Information and Privacy Commissioner for BC (OIPC) says the threshold for using video surveillance on employees is high. It also says "a video camera cannot – and should not – replace adequate employee supervision."
+- **You can ask questions.** A good set: What is recorded? Why? Who can see it? How long is it kept? Who do I ask about it? When an organization collects information from you, you can ask who to talk to about it. It must then give you the title and contact of a person who can answer your questions (section 10).
 - **You can ask for your own information.** Make the request in writing. The employer must give you your personal information, how it has been used, and who it has been given to, with some exceptions (sections 23 and 27). It must not charge you a fee for your employee information (section 32).
-- **It should not be kept forever.** An organization must destroy personal information once the reason for collecting it is no longer served and it is no longer needed for legal or business reasons (section 35).
+- **It should not be kept forever.** An organization must destroy personal information once the reason for collecting it is no longer served. That applies once it is also no longer needed for legal or business reasons (section 35).
 
 If you run an AI note-taker in a meeting yourself, tell everyone before it starts, and follow your employer's AI policy ([Lesson 16](../16-choosing-and-using-ai-at-work/learner.html)).
 
 ## Practice
 
-**Task 1** (level 2) Sort each tool into one of the four jobs: writes or draws new things, predicts what will happen, recognizes things in photos and sound, runs a machine or a step by itself.
+**Task 1** (level 2) Sort each tool into one of the four jobs. It writes or draws new things, predicts what will happen, recognizes things in photos and sound, or runs a machine or a step by itself.
 
 - a. An app turns the foreman's voice note into typed text. ______
 - b. A tool reads past job costs and warns that this job will likely run over budget. ______
@@ -86,7 +86,7 @@ If you run an AI note-taker in a meeting yourself, tell everyone before it start
 - e. A chatbot writes a first draft of a site safety notice. ______
 - f. A telematics system warns that a compactor's engine may overheat next week. ______
 
-**Task 2** (level 2) For each AI output, write what happens next: **act now, then check**, **draft, a person checks before use**, **a qualified person must verify before anyone relies on it**, or **do not use: privacy or policy problem**.
+**Task 2** (level 2) For each AI output, write what happens next. Pick one of the four answers: **act now, then check**, **draft, a person checks before use**, **a qualified person must verify before anyone relies on it**, or **do not use: privacy or policy problem**.
 
 - a. The exclusion-zone camera sounds an alarm: person inside the pump boom's swing zone. ______
 - b. A chatbot gives a torque value for the anchor bolts on a column base plate. ______
@@ -126,7 +126,7 @@ A chatbot will write a job schedule in seconds, and it will look tidy and sure o
 Riverbend Builders (fictional) is redoing the main bathroom in a townhouse. Here is what the crew knows that the chatbot was never told:
 
 - **The permit**: the city must issue the building permit before any work starts.
-- **The city's inspection list for this job**: the plumbing and electrical rough-in must be inspected before the walls are closed in, and there is a final inspection at the end.
+- **The city's inspection list for this job**: the plumbing and electrical rough-in must be inspected before the walls are closed in. There is a final inspection at the end.
 - **The membrane's instructions** (the product on this job): let the waterproofing membrane cure at least 24 hours before setting tile.
 - **The tile setter's rate on this job**: about 8 m² of tile a day. The job has 30 m² of wall and floor tile.
 
@@ -169,6 +169,6 @@ Sort site AI tools into the four jobs, then decide what happens next with each A
 
 ## More practice online
 
-Find the logic error in a schedule's list of what comes before what. New jobs every time.
+Find the logic error in a schedule's list of what comes before what. New jobs every time. The three errors are an open end (a missing successor: an activity with no successor that is not the finish), a loop, and an inspection typed as a lag (a waiting time between two activities). A job may have several real ending activities, and those are not open ends. [Numeracy lesson 19](../../../numeracy/lessons/19-network-diagrams-and-logic/learner.html) teaches them in the section Find the logic errors.
 
 <div class="practice" data-gen="numeracy-network-errors" data-count="3" data-level="2"></div>

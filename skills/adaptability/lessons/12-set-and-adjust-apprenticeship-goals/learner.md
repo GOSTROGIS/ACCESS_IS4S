@@ -327,7 +327,7 @@ ______________________________________________
 
 Big goals are built from small habits that you do every day. A one-week log shows you where you really are, not where you think you are.
 
-**Log one habit for seven days.** Pick one habit, such as being at your station ready at start time, putting your PPE on before you enter the shop, or putting the tools back on the shadow board at the end of the day. Each day, write the date, yes or no, and one short note.
+**Log one habit for seven days.** Pick one habit. It could be being at your station ready at start time, putting your PPE on before you enter the shop, or putting the tools back on the shadow board at the end of the day. Each day, write the date, yes or no, and one short note.
 
 **Close the loop in five sentences:** what went well, one miss, the pattern, the change, and how you will check it.
 

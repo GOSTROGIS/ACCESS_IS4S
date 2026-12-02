@@ -85,7 +85,7 @@ Save the completed baseline before creating v2. Reopen the workbook and inspect 
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2 and 3 (Excel named as an example tool). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - All loan payments, totals and interest in the answers were worked out with the PMT formula and checked by running the workbook formulas, 2026-11-08.
 
-## Extension: Test a formula with numbers you already know (25 min)
+## Extension: test a formula with numbers you already know (25 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers the learner page section "Test a formula with numbers you already know": Task 10 (level 2), a four-row test table for the grade formula from [Lesson 21](../21-run-and-change-a-python-script/learner.html), checked with IF. If learners have not done Lesson 21 yet, write the grade formula on the board: grade (%) = (end − start) ÷ distance × 100.
 

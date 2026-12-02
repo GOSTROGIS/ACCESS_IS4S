@@ -86,7 +86,7 @@ There are three ways to get news to people:
 Pick the way that fits the news:
 
 - Less than an hour away, or about safety: speak to them or call them now, and make sure they heard. **Urgent safety news is never pull.** People may not look in time.
-- A planned shutoff, a lane closure or early noise for people who live or work there: a written notice, sent ahead of time, so everyone gets the same words.
+- A planned shutoff, a lane closure or early noise for people who live or work there: a written notice, sent ahead of time. Everyone gets the same words.
 - A change for the crew: say it at the huddle, where they can ask questions.
 - Routine updates people check when they need them: pull is fine.
 
@@ -110,17 +110,17 @@ Each one on the list may need a person told, or a plan to stop it.
 
 ### Something found in the ground
 
-This is always handled the same way. In BC, archaeological sites and burial places of historical or archaeological value are protected under the Heritage Conservation Act, whether anyone knew about them or not, and they must not be dug in or altered without a permit. If a dig turns up what could be bones, stone tools or other artifacts:
+This is always handled the same way. In BC, archaeological sites and burial places of historical or archaeological value are protected under the Heritage Conservation Act, whether anyone knew about them or not. They must not be dug in or altered without a permit. If a dig turns up what could be bones, stone tools or other artifacts:
 
 1. **Stop work** in that area.
 2. **Do not touch, move or take anything,** and keep people back.
-3. **Report it.** The Province asks anyone who finds a possible artifact to contact the BC Archaeology Branch (250-953-3334), and anyone who finds possible human remains to contact the Branch right away. The Branch tells the coroner and the police. Most companies have their own chance-find procedure: you tell your supervisor right away, and the supervisor or employer calls the Branch. Follow your company's procedure. If no supervisor can be reached, or the find could be human remains and nobody has called yet, call the Archaeology Branch yourself.
+3. **Report it.** The Province asks anyone who finds a possible artifact to contact the BC Archaeology Branch (250-953-3334). It asks anyone who finds possible human remains to contact the Branch right away. The Branch tells the coroner and the police. Most companies have their own chance-find procedure: you tell your supervisor right away, and the supervisor or employer calls the Branch. Follow your company's procedure. If no supervisor can be reached, or the find could be human remains and nobody has called yet, call the Archaeology Branch yourself.
 
 ### Worked example: a riser repair in an apartment building
 
 Northshore Pipe and Steel (fictional) is replacing a leaking cold-water riser in Alder Court (fictional), a four-storey apartment building. The water to one stack of suites, and to the café on the ground floor, will be off on Tuesday from 9:00 to 12:00. The sprinkler riser is in the same shaft. On this job, the building's fire safety plan says the fire department is told before anyone works in that shaft. There is an occupied house next door and an elementary school across the street.
 
-**Part A, the list.** Owner, building manager, tenants on the riser stack, the café, the fire department, the plumbing inspector, the school, the neighbour in the house next door, Northshore's superintendent, the pipe supplier, and the crew's families.
+**Part A, the list.** Owner, building manager, tenants on the riser stack, the café and the fire department. The plumbing inspector, the school and the neighbour in the house next door. Northshore's superintendent, the pipe supplier, and the crew's families.
 
 **Part B, the grid.**
 
@@ -147,7 +147,7 @@ If the work runs late on Tuesday, the tenants get a call or a knock on the door 
 
 **Part D.** The café owner has concerns: she thinks she will lose her lunch rush. The job needs her on board before Tuesday. Action: a walk-through this week, and the crew fills two 20 L water containers for her before 9:00.
 
-**Part E.** People: three hours without water, the van in the lane. Land and water: the water drained from the riser goes to the building drain, not the lane catch basin, and the old copper goes to the scrap bin for recycling. Money: if the new section leaks, ceilings below get wet. The crew pressure-tests before anyone leaves.
+**Part E.** People: three hours without water, the van in the lane. Land and water: the water drained from the riser goes to the building drain, not the lane catch basin. The old copper goes to the scrap bin for recycling. Money: if the new section leaks, ceilings below get wet. The crew pressure-tests before anyone leaves.
 
 ## Practice
 
@@ -243,7 +243,7 @@ ______________________________________________
 
 ## Practice online
 
-Sort the people on four jobs onto the grid, pick the best way to get news to them, and sort what a job does into people, land and water, and money. The last grid questions ask who you call first when something happens.
+Sort the people on four jobs onto the grid and pick the best way to get news to them. Sort what a job does into people, land and water, and money. The last grid questions ask who you call first when something happens.
 
 <div class="practice" data-gen="communication-stakeholder-grid" data-count="4" data-level="2-3"></div>
 

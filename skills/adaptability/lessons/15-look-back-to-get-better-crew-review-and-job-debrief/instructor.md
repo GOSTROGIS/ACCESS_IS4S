@@ -77,7 +77,7 @@ During this session we covered:
 - The weekly look-back and the end-of-job lessons-learned record are general project and crew practices. Every sentence, table, note and number in this lesson was written fresh by ACCESS for this lesson.
 - Stonebridge Builders, Coastline Steel Works, Quorvale Mechanical, Mel, Dave, Jordan, Jesse, Kim and all notes, votes and days are fictional and written for this lesson.
 
-## Extension: Look back on your own work (15 min)
+## Extension: look back on your own work (15 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers Task 8 (level 1 to 2) in the section "Look back on your own work": a four-box look back on the learner's own job, task or hard week: what happened, how it felt, what it means for me, what I will do next time. It fits after step 3.1.
 
@@ -87,7 +87,7 @@ Optional block, not part of the 60-minute session plan. Run it if time allows or
 | E2 | Set Task 8. Walk round and ask for a day, a number or a role in box 1, and a way to check in box 4. | Complete Task 8 on their own. | Learner page | 10 min |
 | **Total** | | | | **15 min** |
 
-## Extension: Advice to the next intake (20 min)
+## Extension: advice to the next intake (20 min)
 
 Optional block, not part of the 60-minute session plan. Run it in the last week of the program. It covers Task 9 (level 2, optional, end of program): a short email to a learner starting the next intake: what the writer learned, three tips each tied to a named lesson, and an offer to help through ACCESS staff.
 

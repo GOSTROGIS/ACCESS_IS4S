@@ -250,7 +250,7 @@ Quorvale Mechanical (fictional) tries its approved AI assistant for daily report
 
 Divide minutes by 60 to get hours. Do not forget the training time in month one. Month one is positive even with training, and the reports had no more mistakes than before, so Inlet keeps the tool.
 
-**Task 7** (level 3) A fab shop trials an AI tool for writing up weld inspection notes. Practice numbers: 15 minutes saved per use, 4 uses per person per week, 3 people, 4 weeks a month, wage cost $45 an hour, tool cost $40 per person per month, 3 hours of training per person in month one. Work out the hours saved a month, the net gain in month one, the net gain each later month and the return on the tool cost. Then say keep, trial longer or drop, and why.
+**Task 7** (level 3) A fab shop trials an AI tool for writing up weld inspection notes. Practice numbers: 15 minutes saved per use, 4 uses per person per week, 3 people, 4 weeks a month. Wage cost $45 an hour, tool cost $40 per person per month, 3 hours of training per person in month one. Work out the hours saved a month, the net gain in month one, the net gain each later month and the return on the tool cost. Then say keep, trial longer or drop, and why.
 
 ______________________________________________________________
 

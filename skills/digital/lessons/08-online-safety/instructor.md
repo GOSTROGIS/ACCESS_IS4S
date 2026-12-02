@@ -80,7 +80,7 @@ Collect only fictional examples and the learner’s verification/reporting steps
 - Canadian Anti-Fraud Centre. *Report fraud and cybercrime*: report online at reportcyberandfraud.canada.ca or by phone at 1-888-495-8501, contact local police if you are a victim. https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital component 5. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: Fakes made with AI (15 min)
+## Extension: fakes made with AI (15 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "Fakes made with AI" section at the end of the learner page and builds on the vishing part of the main lesson.
 

@@ -208,7 +208,7 @@ Ask two questions about each item: **Is it inside me or outside me?** and **Does
 
 A housing boom is not a strength. It is outside you, so it is an opportunity. A skill you do not have yet is not a threat. It is inside you, so it is a weakness, and you can fix it.
 
-The best goals use a strength to grab an opportunity. Dana's strength is a mobile welding truck, and her opportunity is the new housing development, so her goal could be: "By June, quote railings and gates for three builders in the new development."
+The best goals use a strength to grab an opportunity. Dana's strength is a mobile welding truck, and her opportunity is the new housing development. So her goal could be: "By June, quote railings and gates for three builders in the new development."
 
 **Task 9** (level 2)
 A drywall finisher quotes a basement at a fixed price of $2,400, which includes $400 of material. He plans 25 hours. His hourly rate would be $65 plus material.

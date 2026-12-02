@@ -145,7 +145,7 @@ The four-question crew debrief and the weekly crew review are in [Adaptability l
 > "What worried me? The truck on the lawn. I thought my sprinkler line was under there."
 > "Call you again? Yes, I'd call you for the fence next spring. The deck is beautiful."
 
-The crew also counted at cleanup: 14 offcuts of 2 × 6 longer than 600 mm went to the bin, two partly used tubes of construction adhesive dried out because the caps were lost, and a full trailer of packaging and pallets went to the landfill.
+The crew also counted at cleanup. The bin got 14 offcuts of 2 × 6 longer than 600 mm. Two partly used tubes of construction adhesive dried out because the caps were lost. A full trailer of packaging and pallets went to the landfill.
 
 - a. Add one **Change** line and one **Try next time** line to the Task 6 record from the client's answers.
 - b. Write the waste line for the record. Turn each waste into an action.

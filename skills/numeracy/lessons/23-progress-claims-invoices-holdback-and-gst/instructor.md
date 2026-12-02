@@ -79,7 +79,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 | E4 | Assign Task 8. Read two answers to part d) aloud. | E4 Complete Task 8. | Learner page | 5 min |
 | | | | **Total** | **20 min** |
 
-**Sources for the added sections.**
+### Sources for the added sections
 
 - *Builders Lien Act*, SBC 1997, c. 45, https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/97045_01, checked 2026-11-09:
   - section 1 (1): "completed", "if used with reference to a contract or subcontract in respect of an improvement, means substantially completed or performed, not necessarily totally completed or performed"

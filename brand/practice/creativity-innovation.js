@@ -606,9 +606,9 @@
   function layoutTable(Ls, e) {
     var names = Ls.map(function (_, i) { return LETTERS.charAt(i); });
     var rows = [
-      ['Clear space in front of the ' + e.part].concat(Ls.map(function (L) { return L.clear + ' mm'; })),
-      ['Isolation valves'].concat(Ls.map(function (L) { return L.valves ? 'Both sides' : 'One side'; })),
-      ['Union or flange on each side'].concat(Ls.map(function (L) { return L.union ? 'Yes' : 'No'; })),
+      ['Clear space at the ' + e.part].concat(Ls.map(function (L) { return L.clear + ' mm'; })),
+      ['Valves'].concat(Ls.map(function (L) { return L.valves ? 'Both sides' : 'One side'; })),
+      ['Unions or flanges'].concat(Ls.map(function (L) { return L.union ? 'Yes' : 'No'; })),
       ['Boxed in behind a wall?'].concat(Ls.map(function (L) { return L.enclosed ? 'Yes' : 'No'; })),
       ['Access panel'].concat(Ls.map(function (L) { return L.enclosed ? (L.panel ? 'Yes' : 'No') : 'Not needed'; }))
     ];

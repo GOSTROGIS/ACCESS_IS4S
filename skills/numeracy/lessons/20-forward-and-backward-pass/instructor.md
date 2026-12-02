@@ -74,8 +74,10 @@ The key ideas on the learner page say "No TF is negative." That sentence is righ
 
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|
-| E1 | Teach the backward pass from a required finish. Work activity 12 on the board: LF 17, LS 15, TF 15 − 18 = −3. | E1 Follow the board working. | Learner page, garage network | 5 min |
+| E1 | Teach the backward pass from a required finish, with the owner's date as the upper limit on every LF in rule 3. Work activity 12 on the board: LF 17, LS 15, TF 15 − 18 = −3. | E1 Follow the board working. | Learner page, garage network | 5 min |
 | E2 | Assign Task 7. Check the burst at 11 (take the smallest LS of 12 and 13). Discuss part d): the trusses now have 0 float, so once the 3 days are recovered they become critical. | E2 Complete Task 7. | Garage network | 10 min |
 | | | | **Total** | **15 min** |
 
-**Sources for the added sections.** The required finish is made up for practice. LF, LS and TF from day 17 were computed with a Python script on the lesson's own garage network and checked on 2026-11-09. Negative float from an imposed finish is general scheduling practice, described in ACCESS's own words.
+### Sources for the added sections
+
+The required finish is made up for practice. LF, LS and TF from day 17 were computed with a Python script on the lesson's own garage network and checked on 2026-11-09. Negative float from an imposed finish is general scheduling practice, described in ACCESS's own words.

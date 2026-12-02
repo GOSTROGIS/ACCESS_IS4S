@@ -198,9 +198,9 @@ Key idea 5 says every step starts with a verb. A verb is a start, not the finish
 - **How much**: a size, a length or a count
 - **Which material or finish**: the paint, caulk, tile or part to use
 
-"Paint the wall" starts with a verb, but the painter has to ask which wall, how many coats and what paint. "Patch the 300 mm dent in the corner bead beside door 104, prime, two coats of the eggshell on the colour schedule" answers all four. In the same way, "Clean up the floor" leaves the trade asking where and with what, but "Scrape the dried mud off the four floor tiles in front of the washroom sink with a plastic scraper" does not.
+"Paint the wall" starts with a verb, but the painter has to ask which wall, how many coats and what paint. "Patch the dent in the corner bead beside door 104, about 300 mm long (measure it before you cut), prime, two coats of the eggshell on the colour schedule" answers all four. In the same way, "Clean up the floor" leaves the trade asking where and with what. "Scrape the dried mud off the four floor tiles in front of the washroom sink with a plastic scraper" does not.
 
-If you do not know one of the four, find it before you send the report: look at your notes and photos, the drawings or the colour schedule. If you still cannot find it, say so in the line and name who will confirm it.
+If you do not know one of the four, find it before you send the report. Look at your notes and photos, the drawings or the colour schedule. If you still cannot find it, say so in the line and name who will confirm it.
 
 **Task 6** (level 2)
 These action lines come from site visit reports for Unit 104 at Brightwater Plaza (fictional).
@@ -208,7 +208,7 @@ These action lines come from site visit reports for Unit 104 at Brightwater Plaz
 a) Mark each line **S** (a painter or other trade could start) or **C** (they would have to call you).
 
 1. Paint the wall. ___
-2. Patch the 300 mm dent in the corner bead beside door 104, prime, two coats of the eggshell on the colour schedule. ___
+2. Patch the dent in the corner bead beside door 104, about 300 mm long (measure it before you cut), prime, two coats of the eggshell on the colour schedule. ___
 3. Fix the trim. ___
 4. Caulk the 2.4 m gap between the reception counter and the north wall with white paintable caulk. ___
 5. Touch up the hallway. ___
@@ -230,4 +230,4 @@ Decide whether a trade could start from each action line, with new lines each ti
 
 ## How your work is checked
 
-Tasks 3 and 4 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Site visit** add-on row: one wide and one close photo or sketch of each area, each with something of known size in view, and each hazard located and reported. The four checks above (what, where, how much, which material or finish) are what the rubric means by "Reader can act without asking".
+Tasks 3 and 4 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Site visit** add-on row. Each area has one wide and one close photo or sketch, each with something of known size in view. Each hazard is located and reported. The four checks above (what, where, how much, which material or finish) are what the rubric means by "Reader can act without asking".

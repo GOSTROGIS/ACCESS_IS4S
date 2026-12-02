@@ -115,7 +115,7 @@ The practice PDF below does not turn on measuring in the free Reader. Use Acroba
 
 ### Printing changes the scale
 
-A PDF drawing is only at its scale on paper when it prints at **Actual size**. A print setting that shrinks the page to fit the paper (in Acrobat, **Fit**) makes everything smaller, and the scale written on the sheet is no longer true. The scale bar shrinks with the drawing, so it still works. A ruler set to the written scale does not.
+A PDF drawing is only at its scale on paper when it prints at **Actual size**. A print setting that shrinks the page to fit the paper (in Acrobat, **Fit**) makes everything smaller. Then the scale written on the sheet is no longer true. The scale bar shrinks with the drawing, so it still works. A ruler set to the written scale does not.
 
 ### The practice plan
 

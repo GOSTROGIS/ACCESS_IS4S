@@ -73,4 +73,6 @@ It goes with the section "Cheapest to buy or cheapest to own, and the return on 
 | E3 | Assign Task 11 in pairs. Discuss honest counting: count each benefit once and list benefits with no honest dollar value in words. | E3 Complete Task 11. | Learner page | 8 min |
 | | | | **Total** | **25 min** |
 
-**Sources for the added sections.** No laws, rates or official figures are stated. Every price, life, running cost, saving and program amount is made up for practice. Life-cycle cost without discounting, return on investment and the benefit-cost ratio are general business math, described in ACCESS's own words. All results were checked in Python on 2026-11-09.
+### Sources for the added sections
+
+No laws, rates or official figures are stated. Every price, life, running cost, saving and program amount is made up for practice. Life-cycle cost without discounting, return on investment and the benefit-cost ratio are general business math, described in ACCESS's own words. All results were checked in Python on 2026-11-09.

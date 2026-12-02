@@ -8,7 +8,7 @@ Welcome learners. Write two words, one under the other, on the flip chart: **NEW
 
 Debrief: we often assume a problem must be harder than it is, and we skip reading the instruction exactly. On a job, the same habit sends people off to fix a problem nobody asked them to fix. (This hook comes from the ACCESS ESAF Thinking Skills file it replaces.)
 
-Background for the instructor: in May 2021 the Government of Canada replaced its older skills framework with the Skills for Success model. Thinking Skills, which included critical thinking and decision making, became Problem Solving. This is the first of sixteen Problem Solving lessons.
+Background for the instructor: in May 2021 the Government of Canada replaced its older skills framework with the Skills for Success model. Thinking Skills, which included critical thinking and decision making, became Problem Solving. This is the first of twenty-five Problem Solving lessons.
 
 ## Objective (2 min)
 

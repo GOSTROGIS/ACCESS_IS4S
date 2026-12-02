@@ -159,7 +159,7 @@ ______________________________________________
 
 ______________________________________________
 
-**Task 9** (level 3) **Write the follow-up.** Write the same-day summary for your Task 6 interview. Keep it under 100 words, list what you heard, name anything still to decide and who decides it, and ask the foreman to reply if you missed anything.
+**Task 9** (level 3) **Write the follow-up.** Write the same-day summary for your Task 6 interview. Keep it under 100 words and list what you heard. Name anything still to decide and who decides it. Ask the foreman to reply if you missed anything.
 
 ______________________________________________
 

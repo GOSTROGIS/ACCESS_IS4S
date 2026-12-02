@@ -61,6 +61,7 @@ During this session we covered:
 ## Sources
 
 - Government of Canada, "Skill components and proficiency levels," Problem solving components 1 (identify the goals and objectives you need to achieve), 3 (think critically about the issue using the information gathered), 4 (create multiple options for action) and 5 (use thinking strategies to choose the best course of action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09
+- Must, should, could and won't (this time) is the MoSCoW prioritisation method, first described by Dai Clegg and later used in the DSDM project framework. Expected, more is better and pleasant surprise are Noriaki Kano's three kinds of quality (must-be, one-dimensional and attractive), from Kano, Seraku, Takahashi and Tsuji (1984), 'Attractive quality and must-be quality'. Both ideas are taught here in ACCESS's own words, with ACCESS's own examples.
 
 This lesson states no rules or regulations. The Alder Bay community hall, its committee and grant, Stonebridge Builders, Coastline Steel Works, every item, cost and order are fictional job data for practice.
 

@@ -99,7 +99,7 @@ Location: ____________________________________________
 
 ## Current or superseded?
 
-On a job, drawings, forms and price lists change. Each change makes a new **revision**. The newest one is **current**. Every older one is **superseded**: it was right once, and now it is not. Building from a superseded drawing means rework. [Reading 27](../../../reading/lessons/27-is-this-the-current-drawing/learner.html) shows how to read the revision block on a drawing. This section is about keeping the files straight.
+On a job, drawings, forms and price lists change. Each change makes a new **revision**. The newest one is **current**. Every older one is **superseded**: it was right once, and now it is not. Building from a superseded drawing means rework. [Reading 27](../../../reading/lessons/27-is-this-the-current-drawing/learner.html) shows how to read the revision block on a drawing. This section is about keeping the files straight. Your own files use `v1`, `v2` as in Task 5. On a job, the company's rule decides, and many companies use revision letters, as below.
 
 ### A job folder with Current and Superseded
 
@@ -137,7 +137,7 @@ A form or procedure the company writes itself carries a small table at the end, 
 | A | 2026-09-30 | First issue | J. Morin |
 | B | 2026-10-14 | Added the grinding step before priming | J. Morin |
 
-Add a row every time you change the document, and change the revision letter in the file name to match.
+Before you change the document, save a copy with the next revision letter in its name, as in Task 5. Then add a row to the table in the new copy. The old revision stays as it was.
 
 ### Keep a second copy off the laptop
 
@@ -157,7 +157,7 @@ Stays: ______________________  Move: ______________________
 - `handrail detail NEW (2).pdf`, which is revision A of sheet A-305, issued 2 November 2026 ______________________
 - `A-201 rev D 11-06-26.pdf`, which is revision D of sheet A-201, issued 6 November 2026 ______________________
 
-**Task 9** (level 1) The shop procedure with the revision history table above changes again on 2026-11-06: Dev Thomas adds a check by the lead hand before any weld is ground. Write the new row of the table and the revision letter the file name should now carry.
+**Task 9** (level 1) The shop procedure with the revision history table above changes again on 2026-11-06. Dev Thomas adds a check by the lead hand before any weld is ground. Write the new row of the table and the revision letter the file name should now carry.
 
 ______________________________________________________________
 

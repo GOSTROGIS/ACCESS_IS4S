@@ -231,10 +231,10 @@ ______________________________________________
 
 ## Practice online
 
-Sort the facts from a site talk into the email, a separate message or leave out, and put the parts of an email in order, with a new talk each time.
+Sort the facts from a site talk into the email, a separate message or leave out. Then put the parts of an email in order. You get a new talk each time.
 
 <div class="practice" data-gen="writing-email-build" data-count="4" data-level="1-2"></div>
 
 ## How your work is checked
 
-Tasks 3 to 7 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Email or text** add-on row: the subject line names the topic and the action, one topic per message, and anything off topic goes in a separate message. Use the questions at the end of the rubric page to check your emails before you hand them in.
+Tasks 3 to 7 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Email or text** add-on row. The subject line names the topic and the action. Each message has one topic, and anything off topic goes in a separate message. Use the questions at the end of the rubric page to check your emails before you hand them in.

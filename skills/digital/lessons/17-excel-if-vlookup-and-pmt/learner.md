@@ -150,7 +150,7 @@ Put the answer you worked out by hand beside Excel's answer, and let an IF formu
 
 The test elevations do not need to be real. Start at 0 so the arithmetic is easy to check in your head.
 
-**Task 10** (level 2) This uses the grade formula from [Lesson 21](../21-run-and-change-a-python-script/learner.html), Task 8: grade (%) = (end elevation − start elevation) ÷ horizontal distance × 100.
+**Task 10** (level 2) This uses the percent grade formula from [Numeracy lesson 32](../../../numeracy/lessons/32-percent-grade-on-site/learner.html): grade (%) = (end elevation − start elevation) ÷ horizontal distance × 100. [Digital lesson 21](../21-run-and-change-a-python-script/learner.html) runs the same formula in a Python script.
 
 Add a new sheet to your workbook and name it `Grade test`. Type this table into A1 to F5:
 

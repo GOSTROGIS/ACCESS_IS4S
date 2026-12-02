@@ -78,7 +78,7 @@ During this session we covered:
 - Practice testing and explaining steps out loud as study methods: see the sources in Adaptability lesson 6 (Dunlosky and others, 2013).
 - Salal Creek Mechanical Ltd., the PX-20 press tool and its manual, Dana, Ray, Sam, Jesse, Kim and all times are fictional and written for this lesson.
 
-## Extension: Three stages of learning a skill (10 min)
+## Extension: three stages of learning a skill (10 min)
 
 Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
 

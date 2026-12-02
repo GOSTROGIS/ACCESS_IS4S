@@ -222,7 +222,7 @@ a. Keep the three-line check for five shifts, or five days in this program.
 
 b. Read your five notes. What came up more than once?
 
-c. Plan one learning action of each kind for next month: one on the job (or in this program's shop), one in school or class, and one on your own. Write when you will do each one.
+c. Plan one learning action of each kind for next month. Plan one on the job (or in this program's shop), one in school or class, and one on your own. Write when you will do each one.
 
 ______________________________________________
 

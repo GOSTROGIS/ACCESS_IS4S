@@ -83,7 +83,7 @@ During this session we covered:
 - Conversion used in Task 4: the yard is 9 144/10 000 metre and the inch is 1/36 yard, so 1 inch = 25.4 mm exactly: Weights and Measures Act (R.S.C., 1985, c. W-6), Schedule II, Canadian Units of Measurement, https://laws-lois.justice.gc.ca/eng/acts/W-6/section-sched468720.html, checked 2026-11-06.
 - Hands-up voting activity and the idea of practising learning in other ways: adapted from the ACCESS ESAF lesson "learning styles lesson ik".
 
-## Extension: Learn during the work, three ways (10 min)
+## Extension: learn during the work, three ways (10 min)
 
 Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
 

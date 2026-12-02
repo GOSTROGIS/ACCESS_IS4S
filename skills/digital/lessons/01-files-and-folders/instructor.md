@@ -77,7 +77,7 @@ Observe the learner reopen both files and compare their contents, not only their
 - Microsoft Windows. *File Explorer* tips: search from File Explorer Home, Ctrl + T for a new tab. https://www.microsoft.com/en-us/windows/tips/file-explorer, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 1 and 3. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: Current or superseded? (20 min)
+## Extension: current or superseded? (20 min)
 
 Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "Current or superseded?" section at the end of the learner page and ties into [Reading lesson 27](../../../reading/lessons/27-is-this-the-current-drawing/learner.html).
 

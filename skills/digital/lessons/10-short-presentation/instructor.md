@@ -8,7 +8,7 @@ ACCESS Indigenous Skills4Success · Digital · Lesson plan
 
 ## Opening (3 min)
 
-Welcome learners to the last Digital session in this set. Hook: ask who has sat through a toolbox talk where someone read a wall of slides word for word. Then ask what the best safety talk they ever heard looked like. Usually: short, a real example, and someone who knew the tool. Today each learner builds four slides about a tool or part from their own trade and talks about it for two minutes.
+Welcome learners to the last session of the first Digital set (lessons 1 to 10). Hook: ask who has sat through a toolbox talk where someone read a wall of slides word for word. Then ask what the best safety talk they ever heard looked like. Usually: short, a real example, and someone who knew the tool. Today each learner builds four slides about a tool or part from their own trade and talks about it for two minutes.
 
 ## Objective (2 min)
 
@@ -83,7 +83,7 @@ Reopen the final presentation and inspect slide text, notes and source details. 
 - Google. *Refine Google searches*: the `site:` operator. https://support.google.com/websearch/answer/2466433, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2, 3 and 6. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 
-## Extension: Practise, then present (45 min)
+## Extension: practise, then present (45 min)
 
 Optional block, not part of the 75-minute session plan. Run it as its own 45-minute session, best the next session, so learners can fix their slides between the practice round and the marked talk. It covers the learner page section "Practise, then present": Task 8 (level 2), a practice round with a partner, the marked two-to-three-minute talk, a self-score on the short-talk rubric before the instructor's score, and a 2-1-2-1 card for one classmate. Then a practice online set (`digital-slide-fix`) and a short "How your work is checked" section.
 

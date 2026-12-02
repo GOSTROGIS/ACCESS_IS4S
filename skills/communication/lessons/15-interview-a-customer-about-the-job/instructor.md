@@ -36,7 +36,7 @@ By the end of the session, learners will be able to:
 | 3.3 | Teach the hard parts. Set Tasks 7 and 8 and take two answers for each. | Plan for two people who disagree and a product request. | Learner page | 8 min |
 | 3.4 | Set Task 9 and read two summaries aloud. Set Task 10 as take-home if time runs short. | Write the follow-up, start the board form. | Learner page | 7 min |
 | 4.1 | Post-assessment. | Answer. | None | 5 min |
-| 4.2 | Summary, review of the Communication series and action plan. | Name one habit from the series they will keep using. | None | 3 min |
+| 4.2 | Summary and action plan. | Name one question they will ask a customer this week. | None | 3 min |
 | | | | **Total** | **75 min** |
 
 ## Post-assessment (5 min, step 4.1)
@@ -57,7 +57,7 @@ During this session we covered:
 - the hard parts: no decision-maker, two people who disagree, a product instead of a need
 - confirming with a read-back and a written summary
 
-This is the second-last session of the Communication series. Hand back any goal sheets and ask each learner to name one habit from the first fifteen sessions they will keep using.
+This is the second-last session of the Communication series. Lesson 16 closes the series. Ask each learner to name one question they will ask a customer this week.
 
 Next session: lesson 16 practises answering job interview questions with a short work story.
 

@@ -65,7 +65,7 @@ Answers depend on the partner's report. A good check ticks only the lines that a
 a)
 
 1. C. Which wall, how many coats, what paint?
-2. S. It says what (patch, prime, two coats), where (the corner bead beside door 104), how much (a 300 mm dent) and which finish (the eggshell on the colour schedule).
+2. S. It says what (patch, prime, two coats), where (the corner bead beside door 104), how much (the dent, about 300 mm, to measure) and which finish (the eggshell on the colour schedule).
 3. C. Which trim, where, what is wrong with it, and what finish?
 4. S. What (caulk), where (between the reception counter and the north wall), how much (2.4 m) and which material (white paintable caulk).
 5. C. Which wall or spots, how many, and what paint?

@@ -77,7 +77,7 @@ Collect one source note with page title, URL, date accessed and the exact claim 
 - Province of British Columbia. Ergonomics page for BC Public Service employees, on the gov.bc.ca domain. http://www2.gov.bc.ca/gov/content/careers-myhr/all-employees/health-safety-and-sick-leave-resources/workplace/planning/ergonomics, checked 2026-11-06.
 - City of Vancouver. *Data and maps*, on the vancouver.ca domain. https://vancouver.ca/your-government/data-and-maps.aspx, checked 2026-11-06.
 
-## Extension: Find it on the official page (45 min)
+## Extension: find it on the official page (45 min)
 
 Optional block, not part of the 60-minute session plan. Run it as its own 45-minute session after this lesson, or in place of steps 3.1 and 3.2 in a session where Tasks 5 and 6 were done earlier. It covers the learner page section "Find it on the official page": Task 7 (level 1-2), five questions answered only from official BC pages, each with the web address and the date checked, then a short "How your work is checked" section. The official-page pattern comes from BCIT construction management assignments, used for the idea only. No answers from those assignments are used.
 
