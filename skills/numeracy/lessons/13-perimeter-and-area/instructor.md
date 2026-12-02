@@ -70,11 +70,11 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|
-| E1 | Teach bump-outs and recesses with the worked example plan. Walk around the outside together, ticking each wall. Show the rule as the check. Spot the mistake: adding the width of the bump-out. | E1 Follow along and tick each wall on the plan. | Learner page, worked example steps 1 to 3 | 6 min |
-| E2 | Assign Task 7. Ask: "Why 2 thicknesses off the length, and not 1?" | E2 Complete Task 7. | Learner page | 5 min |
+| E1 | Teach bump-outs and recesses with the worked example plan. Walk around the outside together, ticking each wall. Show the rule as the check. Spot the mistake: adding the width of the bump-out. | E1 Follow along and tick each wall on the plan. | Learner page, worked example steps 1 to 3 | 5 min |
+| E2 | Assign Task 7. Ask: "Why 2 thicknesses off the length, and not 1?" | E2 Complete Task 7. | Learner page | 4 min |
 | E3 | Teach the inside perimeter both ways. Sketch one outside corner and one inside corner of a wall on the board to show 2 thicknesses lost and 2 gained. Ask: "How many thicknesses come off for the centreline? For the inside face?" | E3 Work steps 4 to 6 of the worked example. | Learner page, whiteboard | 7 min |
 | E4 | Assign Task 8. Take answers for d). | E4 Complete Task 8. | Learner page | 6 min |
-| E5 | Assign Task 9. Ask why the L shape adds nothing for the cut-out corner. | E5 Complete Task 9, then the practice online if time allows. | Learner page, practice online | 6 min |
+| E5 | Assign Task 9. Ask why the L shape adds nothing for the cut-out corner. | E5 Complete Task 9. | Learner page | 8 min |
 | | | | **Total** | **30 min** |
 
 **Sources for the added sections.** No laws, codes, rates or official figures are stated. The topic follows an ACCESS review of a BCIT building technology course's worksheets on inside wall perimeters of buildings with parts that come out and go in. The worksheets were not opened, so no wording, figures or examples were taken. The buildings, wall thicknesses, door sizes and drywall height are job data made up for practice. The perimeter rules (outside = 2 × (L + W) + 2 × the bump-out and recess depths, a corner notch adds nothing, inside = outside − 8 wall thicknesses, centreline = outside − 4 wall thicknesses) were checked in Python with polygon geometry on 3 000 random square-cornered outlines, and every answer in Tasks 7 to 9 was recomputed the same way, on 2026-12-02.

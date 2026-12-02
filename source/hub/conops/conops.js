@@ -264,10 +264,15 @@
     var pts = [[x0, y0], [x0 + w, y0], [x0 + w, yb], [xb, yb], [xb, yb + f * rk], [xa, yb + f * rk], [xa, yb], [x0, yb]];
     var q = [[x0 + d, y0 + d], [x0 + w - d, y0 + d], [x0 + w - d, yb - d], [xb - f * d, yb - d], [xb - f * d, yb + f * rk - d], [xa + f * d, yb + f * rk - d], [xa + f * d, yb - d], [x0 + d, yb - d]];
     function pl(a, cls) { return '<polygon points="' + a.map(function (p) { return p.join(','); }).join(' ') + '" class="' + cls + '"/>'; }
-    var yl = bump ? yb + rk / 2 + 6 : yb + 22, yd = bump ? yb + rk + 34 : yb + 40;
+    var yl = bump ? yb + rk / 2 + 6 : yb + 22, yd = bump ? yb + rk + 34 : yb + 40, lbl = nm + ' ' + trim(r, 2) + ' m';
+    /* about 9 units a character at this text size: if the label would run off the left edge, put the arrow and label on the right */
+    function depthMark() {
+      var right = xa - 18 - lbl.length * 9 < 4, ax = right ? xb + 12 : xa - 12;
+      return ln(ax, bump ? yb : yb - rk, ax, bump ? yb + rk : yb, 'dim', ' marker-start="url(#arw)" marker-end="url(#arw)"') + t(right ? xb + 18 : xa - 18, yl, lbl, 's', right ? 'start' : 'end');
+    }
     return svg(600, 300, 'Building outline ' + trim(L, 2) + ' m by ' + trim(W, 2) + ' m with one ' + nm + ' in the front wall, and the inside face of the wall drawn inside it',
       pl(pts, 'shape') + pl(q, 'wall') + dimH(x0, x0 + w, y0 - 20, trim(L, 2) + ' m') + dimV(x0 + w + 24, y0, yb, trim(W, 2) + ' m') +
-      ln(xa - 12, bump ? yb : yb - rk, xa - 12, bump ? yb + rk : yb, 'dim', ' marker-start="url(#arw)" marker-end="url(#arw)"') + t(xa - 18, yl, nm + ' ' + trim(r, 2) + ' m', 's', 'end') +
+      depthMark() +
       dimH(xa, xb, yd, trim(rw, 2) + ' m') + t(300, 294, 'wall ' + tmm + ' mm thick, inside face drawn (not to scale)', 's'));
   }
   function figForms(h) {
@@ -476,7 +481,7 @@
       ] },
 
     /* ===== Part C: estimating ===== */
-    { key: 'perimeter', sec: 'est', title: 'Perimeters: outside, centreline, inside and the dimension check', short: 'Measure the outline once, reuse it everywhere',
+    { key: 'perimeter', sec: 'est', title: 'Perimeters outside, on the centreline and inside, and the dimension check', short: 'Measure the outline once, reuse it everywhere',
       why: '<b>On the job:</b> a foundation take-off starts with the outline. First check the dimensions: the strings of dimensions on opposite sides of the plan must add to the same overall length. Then work the outside perimeter once and reuse it. On an outline with square corners, a recess does not change the length of the wall it sits in, it only adds its two side walls, so the outside perimeter is 2 × (length + width) + 2 × the recess depth. Footings and walls are measured on their centreline. Going round on the centreline loses half a wall thickness on each side of every outside corner and gains the same at every inside corner. An outline with only square corners always has 4 more outside corners than inside corners, so the centreline perimeter is the outside perimeter less 4 wall thicknesses, however many recesses it has. A bump-out works the same way as a recess: it adds its two side walls, 2 × its depth. Baseboard and drywall run on the inside face of the walls. The inside face loses a full wall thickness on each side of every outside corner and gains the same at every inside corner, so the inside perimeter is the outside perimeter less 8 wall thicknesses.',
       ex: { task: 2, p: { L: 11.6, W: 7.2, r: 1, rw: 3, t: 200 } },
       tasks: [

@@ -101,7 +101,7 @@ c) How many 1.2 m by 2.4 m sheets would cover the net area?
 
 ## Perimeter inside and outside the walls
 
-Building plans give sizes to the **outside** of the walls. Materials on the outside face of the walls, like sheathing and siding, follow the outside perimeter. Materials on the inside face, like drywall and baseboard, follow the **inside perimeter**, which is shorter.
+The plans in this section give sizes to the **outside** of the walls. On a real plan, check where each dimension is measured from before you use it. Materials on the outside face of the walls, like sheathing and siding, follow the outside perimeter. Materials on the inside face, like drywall and baseboard, follow the **inside perimeter**, which is shorter.
 
 Many buildings are not plain rectangles. A part can come out of a wall, like a bay or an entry. That is a **bump-out**. A part can go into a wall, like a covered entry. That is a **recess**. This section shows how to find both perimeters when a building has them.
 
@@ -127,7 +127,7 @@ P_in = 2 × (inside length + inside width) + 2 × (sum of the depths)
 
 P_in = P_out − 8 × wall thickness
 
-The shortcut works for any outline with only square corners, bump-outs and recesses included. At each outside corner the inside face loses 2 wall thicknesses. At each inside corner it gains 2 back. An outline with only square corners always has 4 more outside corners than inside corners, and 4 × 2 = 8.
+The shortcut works for any outline with only square corners, bump-outs and recesses included. At each outside corner the inside face loses 2 wall thicknesses. At each inside corner it gains 2 back. An outline with only square corners always has 4 more outside corners than inside corners, and 4 × 2 = 8. This needs the same wall thickness all the way round. If one part has thinner or thicker walls, or two bump-outs touch, walk around the inside face instead.
 
 The same corner count gives the centreline perimeter in [lesson 44](../44-take-off-a-small-foundation/learner.html): the outside perimeter less 4 wall thicknesses. Going in from the outside face, the centreline is 4 thicknesses less and the inside face is 8 thicknesses less.
 
@@ -218,7 +218,7 @@ b) Check part a with the rule.
 c) Find the inside perimeter both ways.  
 d) A helper writes 38 200 − 4 × 200 = 37 400 mm for the inside perimeter. What did the helper find, and what is the mistake?
 
-**Task 9** (level 2-3). An L-shaped garage fits in a rectangle 9 600 mm by 7 200 mm, with a corner 3 600 mm by 2 400 mm cut out. The walls are 150 mm thick and the drywall is 2 400 mm high (job data).
+**Task 9** (level 2-3). An L-shaped garage fits in a rectangle 9 600 mm by 7 200 mm, with a corner cut out that is 3 600 mm along the 9 600 mm wall and 2 400 mm along the 7 200 mm wall. The walls are 150 mm thick and the drywall is 2 400 mm high (job data).
 
 a) A helper adds 2 × 2 400 to 2 × (9 600 + 7 200) for the corner. Find the outside perimeter correctly, by walking around, and explain the helper's mistake.  
 b) Count the outside corners and the inside corners. Use the count to find the inside perimeter.  

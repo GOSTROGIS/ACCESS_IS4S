@@ -2795,7 +2795,7 @@
   function perimSvg(o) {
     var out = perimRing(o.L, o.W, o.feats, o.notch, 0), inn = perimRing(o.L, o.W, o.feats, o.notch, o.t);
     var maxX = Math.max.apply(null, out.map(function (p) { return p[0]; })), maxY = Math.max.apply(null, out.map(function (p) { return p[1]; }));
-    var ml = 46, mt = 40, aw = 280, ah = 170, s = Math.min(aw / maxX, ah / maxY), VW = 360, VH = rnd(mt + maxY * s + 40, 0);
+    var east = o.feats.some(function (f) { return f.side === 'E'; }), ml = 46, mt = 40, aw = east ? 180 : 280, ah = 170, s = Math.min(aw / maxX, ah / maxY), VW = 360, VH = rnd(mt + maxY * s + 40, 0);
     function X(v) { return rnd(ml + v * s, 1); }
     function Y(v) { return rnd(mt + v * s, 1); }
     function poly(p) { return p.map(function (q) { return X(q[0]) + ',' + Y(q[1]); }).join(' '); }
@@ -2811,10 +2811,10 @@
     o.feats.forEach(function (f) {
       var lbl = (f.kind === 'bump' ? 'bump-out ' : 'recess ') + mm(f.d) + ' deep';
       if (f.side === 'S') g += '<text x="' + X(f.at + f.w / 2) + '" y="' + rnd(Y(o.W + (f.kind === 'bump' ? f.d : 0)) + 17, 1) + '" font-size="13" text-anchor="middle" fill="#a3271d">' + lbl + '</text>';
-      else if (f.side === 'N') g += '<text x="' + X(f.at + f.w / 2) + '" y="' + rnd(Y(f.d) + 18, 1) + '" font-size="13" text-anchor="middle" fill="#a3271d">' + lbl + '</text>';
-      else g += '<text x="' + rnd(X(o.L - (f.kind === 'recess' ? f.d : 0)) - 10, 1) + '" y="' + rnd(Y(f.at + f.w / 2) + 4, 1) + '" font-size="13" text-anchor="end" fill="#a3271d">' + lbl + '</text>';
+      else if (f.side === 'N') g += '<text x="' + rnd(Math.max(X(f.at + f.w / 2), ml + 6 + lbl.length * 3.6), 1) + '" y="' + rnd(Y(f.d) + 18, 1) + '" font-size="13" text-anchor="middle" fill="#a3271d">' + lbl + '</text>';
+      else g += '<text x="' + rnd(X(o.L + (f.kind === 'bump' ? f.d : 0)) + 6, 1) + '" y="' + rnd(Y(f.at + f.w / 2) + 4, 1) + '" font-size="13" text-anchor="start" fill="#a3271d">' + lbl + '</text>';
     });
-    if (o.notch) g += '<text x="' + X(o.L - o.notch.a / 2) + '" y="' + rnd(Y(o.notch.b) + 18, 1) + '" font-size="13" text-anchor="middle" fill="#a3271d">corner notch</text>';
+    if (o.notch) g += '<text x="' + rnd(X(o.L - o.notch.a) - 6, 1) + '" y="' + rnd(Y(o.notch.b / 2) + 4, 1) + '" font-size="13" text-anchor="end" fill="#a3271d">corner notch</text>';
     return '<div class="figure-art" style="overflow-x:auto" tabindex="0" role="region" aria-label="Building plan">' + g + '</svg></div>';
   }
   /* level 1: plain rectangle. level 2: one bump-out or recess. level 3: two on different walls, or a corner notch and one more. */
@@ -2877,8 +2877,9 @@
       steps.push(['Baseboard = inside perimeter − door openings.', trim(Pi, 3) + ' − ' + (n > 1 ? n + ' × ' + trim(dw / 1000, 3) : trim(dw / 1000, 3)) + ' = ' + trim(B, 3) + ' m']);
       var fb = [[P - open, 'Baseboard runs on the inside face of the walls. Use the inside perimeter: outside − 8 × wall thickness.'], [Pi, 'Take out the door ' + plural(n, 'opening', 'openings') + '. There is no baseboard across a door.'],
         [P - 4 * tm - open, 'Outside − 4 thicknesses is the centreline. The inside face is 8 thicknesses less than the outside.'], [Pi - dw / 1000, 'There are ' + n + ' door openings. Take out each one.'],
-        [rect - 8 * tm - open, 'Add 2 × the depth of each bump-out and recess before you take off the walls.']];
-      var it = plain({ prompt: intro + '<p>Baseboard runs along the inside face of the outside walls, except across <b>' + n + ' door ' + plural(n, 'opening', 'openings') + '</b>, each <b>' + dw + ' mm</b> wide. How many metres of baseboard are needed? Give the answer in metres to 3 decimal places.</p>',
+        [rect - 8 * tm - open, 'Add 2 × the depth of each bump-out and recess before you take off the walls.'],
+        [P, 'Use the inside face, then take out the doors.'], [P - 4 * tm, 'That is the centreline with no doors taken out. Use the inside face, 8 thicknesses off, then take out each door.']];
+      var it = plain({ prompt: intro + '<p>Baseboard runs along the inside face of the outside walls, except across <b>' + n + ' door ' + plural(n, 'opening', 'openings') + '</b>' + (n > 1 ? ', each' : '') + ' <b>' + dw + ' mm</b> wide. How many metres of baseboard are needed? Give the answer in metres to 3 decimal places.</p>',
         label: 'Baseboard', answer: B, dp: 3, tol: 0.002, unit: 'm', units: ['m'], unitName: 'metres', steps: steps, answerText: trim(B, 3) + ' m',
         feedback: fb.filter(function (f) { return off(f[0], B); }).map(function (f) { return { value: f[0], tol: 0.002, hint: f[1] }; }).concat(off(B * 1000, B) ? [{ value: B * 1000, tol: 1, hint: 'That looks like millimetres. Give the answer in metres: divide by 1000.' }] : []) });
       it.level = level;
@@ -2889,10 +2890,12 @@
     add(0, rect, P, 'Each bump-out or recess adds its two side walls. Add 2 × each depth to 2 × (L + W).');
     add(0, P + Wsum, P, 'Do not add the width of a bump-out or recess. Its width is already in the length of the main wall.');
     if (o.notch) add(0, P + 2 * o.notch.b / 1000, P, 'A notch cut out of a corner adds nothing. Its two walls replace the two pieces of wall that were cut away.');
+    add(0, P - D, P, 'Each bump-out or recess has two side walls. Add 2 × its depth, not 1 ×.');
+    if (o.notch) add(0, P + 2 * o.notch.a / 1000, P, 'A notch cut out of a corner adds nothing. Its two walls replace the two pieces of wall that were cut away.');
     add(0, P * 1000, P, 'That looks like millimetres. Give the answer in metres: divide by 1000.');
     add(1, P - 4 * tm, Pi, 'Outside − 4 thicknesses is the centreline, the middle of the wall. The inside face is 8 thicknesses less than the outside.');
     add(1, P, Pi, 'That is the outside perimeter. The inside face is shorter: take off 8 × the wall thickness.');
-    add(1, Pi - 4 * tm * o.feats.length, Pi, 'The depths of the bump-outs and recesses stay the same on the inside. Each side wall loses a thickness at one end and gains it back at the other.');
+    add(1, Pi - 4 * tm * o.feats.length, Pi, 'Each inside corner gains back 2 wall thicknesses, so the depths of the bump-outs and recesses stay the same on the inside. In all, take off 8 thicknesses: 2 at each outside corner, less 2 back at each inside corner.');
     add(1, rect - 8 * tm, Pi, 'Start from the full outside perimeter, with 2 × each depth added, then take off 8 thicknesses.');
     add(1, Pi * 1000, Pi, 'That looks like millimetres. Give the answer in metres: divide by 1000.');
     return { type: 'table', level: level,
