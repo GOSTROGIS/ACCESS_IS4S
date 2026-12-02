@@ -67,7 +67,7 @@ Name who was there, because the investigators need to talk to them. But describe
 
 ### 6. Hiding it is the real danger
 
-This story is based on a real event that an ACCESS instructor saw as a maintenance technician in a machine shop. The names and some details are changed.
+This story is based on a real event in a machine shop. The names and some details are changed.
 
 > A press operator was setting up a stamping press. The top limit switch kept stopping the machine, so he wedged it closed to keep running. He told no one, because he was afraid of being written up. The press drove the top die past where it should stop. The bolts holding its support pulled out of their threads and the die dropped. Nobody was under it. That was the near miss.
 >

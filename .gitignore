@@ -2,3 +2,6 @@
 # Python bytecode caches
 __pycache__/
 *.pyc
+
+# design-token plugin cache, rewritten on every edit
+.tokenize/

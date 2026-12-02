@@ -64,7 +64,7 @@ Next session: lesson 45 checks a supplier's invoice and a sub's invoice before t
 
 - 15M bar mass, 1.570 kg/m: "Canadian Bar Diameters" table, row "15M | 1.570 | 16.0", https://www.irebar.com/Canada_BarDiameters.html, checked 2026-11-09. The same masses (CSA G30.18 bars, from the RSIC / IAAC Standards Practice Manual) are listed in the Numeracy Hub Construction Operations sources.
 - Gravel depth, poly lap, bar spacing, cover, lap length, bar length, waste and supplier steps are job data from the fictional drawing notes and suppliers. No code or standard value is stated for any of them.
-- The method (scope checklist, dimension check on both sides, outside and centreline perimeters, quantities from the centreline, slab sundries, bars by spacing, the quantity sheet layout) follows the instructor's own estimating assignments from a BCIT construction operations course, used for method only. No course drawing, dimensions or wording were used. The two buildings and all numbers are new ACCESS material.
+- The method (scope checklist, dimension check on both sides, outside and centreline perimeters, quantities from the centreline, slab sundries, bars by spacing, the quantity sheet layout) follows estimating assignments from a BCIT construction operations course, used for method only. No course drawing, dimensions or wording were used. The two buildings and all numbers are new ACCESS material.
 - Riverbend Decks and Cedar Flats Builders are fictional. Every quantity, order and check was computed in Python on 2026-11-09.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.
 

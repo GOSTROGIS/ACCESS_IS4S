@@ -96,7 +96,7 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 
 ## Extension: record what is in the yard (150 min)
 
-Optional project, not part of the 90-minute session plan. Run it as two sessions of 75 minutes, after this lesson or later in the course. It covers the section "Record what is in the yard (project, two sessions)": Task 12 (level 2-3), a practice online set (`digital-point-line-or-area`) and the "How your work is checked" section. Riverbend Civil is a fictional company, and the yard plan on the learner page is drawn by ACCESS. The task structure (six kinds of site item, each recorded as a point, line or area for the map scale) is adapted from an ACCESS instructor's own GIS course assignment, with its street, photos and text left out.
+Optional project, not part of the 90-minute session plan. Run it as two sessions of 75 minutes, after this lesson or later in the course. It covers the section "Record what is in the yard (project, two sessions)": Task 12 (level 2-3), a practice online set (`digital-point-line-or-area`) and the "How your work is checked" section. Riverbend Civil is a fictional company, and the yard plan on the learner page is drawn by ACCESS. The task structure (six kinds of site item, each recorded as a point, line or area for the map scale) is adapted from a GIS course assignment, with its street, photos and text left out.
 
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|

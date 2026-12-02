@@ -64,7 +64,7 @@ During this session we covered:
 
 - Government of Canada, Skill components and proficiency levels, Writing components 1 to 6 (component 5 names memo boards as a workplace format) and Writing level 3 (write to inform, explain or request information): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens): https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
-- The memo layout (heading block, problem first, numbered required actions, a sign-off step and a reason tied to neighbours) and the short report layout (purpose, findings with specific numbers, recommendation) are adapted from an ACCESS instructor's own technical-writing coursework, rewritten for fictional employers.
+- The memo layout (heading block, problem first, numbered required actions, a sign-off step and a reason tied to neighbours) and the short report layout (purpose, findings with specific numbers, recommendation) are adapted from technical-writing coursework, rewritten for fictional employers.
 - Tidewater Builders, the Harbour Lane townhouses, Pine Lane, Fraser Bend Fabrication, all names, prices and quantities are fictional. This lesson has no older ESAF version.
 
 ## Added in November 2026
@@ -73,7 +73,7 @@ Task 5, "A memo that recommends", was added at the end of the learner page. Lear
 
 ### Sources for the added sections
 
-- The section order (recommendation, what it adds, benefits and money, costs and risks, how to proceed) and the idea of starting small with a trial follow the structure of an ACCESS instructor's own GIS coursework memo, used for structure only. None of its subject matter or wording is used.
+- The section order (recommendation, what it adds, benefits and money, costs and risks, how to proceed) and the idea of starting small with a trial follow the structure of a GIS coursework memo, used for structure only. None of its subject matter or wording is used.
 - The payback formula is the one already taught in Numeracy lesson 25. The prices, rental, hours and labour rate are this fictional shop's own numbers, labelled as such in the task. No outside fact is stated, so none needed checking. Learners are told to follow the maker's manual for checking the laser, and no maker's figure is given.
 
 ## Extension: a memo that recommends (45 min)

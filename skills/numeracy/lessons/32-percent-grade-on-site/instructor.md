@@ -65,7 +65,7 @@ Next session: lesson 33 finds values between the rows of a chart.
   - Article 9.14.6.1, Sentence (1): "The building shall be located or the building site graded so that water will not accumulate at or near the building." Page 9-117.
 - Weights and Measures Act, R.S.C. 1985, c. W-6, https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html, checked 2026-11-08: Schedule I, hectare = 10⁴ square metres. Schedule II, yard = 9,144/10,000 metre and acre = 4,840 square yards, so 1 acre = 4,840 × 0.9144² = 4,046.8564224 m².
 - The drain and path grades, elevations and lots are made up for practice. They are not code minimums for drains.
-- Topic and method (rise over run, percent and degrees from two elevations) adapted from the instructor's own slope scripts written for a GIS programming course. No course wording or values were used.
+- Topic and method (rise over run, percent and degrees from two elevations) adapted from slope scripts written for a GIS programming course. No course wording or values were used.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 
 ## How this is marked

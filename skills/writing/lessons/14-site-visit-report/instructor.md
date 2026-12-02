@@ -69,7 +69,7 @@ During this session we covered:
 
 - Government of Canada, Skill components and proficiency levels, Writing components 1 to 6 (component 5: headings, numbered lists, tables and images to organize and present information) and Writing level 3 (give directions, inform): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens): https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
-- The report skeleton (cover with a photo, distribution list with To and CC, summary, location and conditions, one section per area with a photo, a short paragraph and a numbered work sequence ending in recording the materials used) is adapted from an ACCESS instructor's own site visit report coursework. Only the structure is used. The scenario and all content are new.
+- The report skeleton (cover with a photo, distribution list with To and CC, summary, location and conditions, one section per area with a photo, a short paragraph and a numbered work sequence ending in recording the materials used) is adapted from site visit report coursework. Only the structure is used. The scenario and all content are new.
 - Lakeview Painting, Brightwater Plaza, Fraser Bend Fabrication and all names are fictional. This lesson has no older ESAF version.
 
 ## Added in November 2026

@@ -45,7 +45,7 @@ Total: 5 + 5 + 10 + 12 + 15 + 12 + 15 + 10 + 4 + 2 = 90 minutes.
 
 ### Notes for the instructor
 
-- The five areas and four levels are adapted from the Apprentice Retention Self-Check, the instructor's own employer self-assessment workbook. The workbook is written for employers. This lesson turns it around so the learner does the checking.
+- The five areas and four levels are adapted from the Apprentice Retention Self-Check, an employer self-assessment workbook. The workbook is written for employers. This lesson turns it around so the learner does the checking.
 - Some learners have been harassed, mocked or pushed out of a job. Do not ask anyone to share their own story. Keep the examples fictional. If a learner says they are being harassed now, talk with them privately after class and connect them with ACCESS staff. WorkSafeBC's Prevention Information Line is 1.888.621.7233.
 - The scores in Task 3 have one model answer, but accept a score one level off if the learner's reason fits the description.
 - Washrooms and changing areas are in the checklist as signs of a supportive shop. This lesson does not state a legal rule about them. If learners ask, say the OHS Regulation has requirements for washroom facilities and point them to worksafebc.com.
@@ -81,7 +81,7 @@ During this session we covered:
 - SkilledTradesBC, "Sponsor Employers" (sponsor ensures proper equipment, that the apprentice knows which certified journeyperson supervises their work-based training, and training across the full scope of the trade, and reports hours ideally every three to six months): https://skilledtradesbc.ca/sponsor-employers, checked 2026-11-08
 - SkilledTradesBC, "Start an Apprenticeship" (only sponsors are able to report hours): https://skilledtradesbc.ca/start-an-apprenticeship, checked 2026-11-08
 - SkilledTradesBC, Apprenticeship Agreement Policy, section 1.4 (sponsor must release the apprentice to the extent reasonably possible to attend technical training): https://skilledtradesbc.ca/media/2948/download, checked 2026-11-08
-- Apprentice Retention Self-Check, Self-Assessment Workbook, version 1.2, September 2026 (five practice areas, four maturity levels Reactive, Foundational, Established and Leading, the average-of-five score, the bands 1.0-1.7, 1.8-2.4, 2.5-3.2 and 3.3-4.0, and the rule that a serious harassment or safety gap comes first): the instructor's own work, adapted here for learners.
+- Apprentice Retention Self-Check, Self-Assessment Workbook, version 1.2, September 2026 (five practice areas, four maturity levels Reactive, Foundational, Established and Leading, the average-of-five score, the bands 1.0-1.7, 1.8-2.4, 2.5-3.2 and 3.3-4.0, and the rule that a serious harassment or safety gap comes first): adapted here for learners.
 - Adaptability components "Set or adjust your goals and expectations", "Persist and persevere" and "Seek self-improvement": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Jesse, Alder Creek Mechanical, Stonefield Fabrication, Bayview Electric, Maria and all wages and scores are fictional and written for this lesson.
 

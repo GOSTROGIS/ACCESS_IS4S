@@ -64,7 +64,7 @@ Next session: lesson 35 sorts site waste and measures how much stays out of the 
 - National Wildfire Coordinating Group, Firefighter Math, "6.2 Azimuths", https://www.nwcg.gov/course/ffm/location/62-azimuths, checked 2026-11-08: "An azimuth is the direction measured in degrees clockwise from north on an azimuth circle", with 90° east, 180° south and 270° west.
 - Weights and Measures Act, R.S.C. 1985, c. W-6, Schedule I, https://laws-lois.justice.gc.ca/eng/acts/W-6/FullText.html, checked 2026-11-08: degree of arc = π/180 radian, minute of arc = π/10,800 radian and second of arc = π/648,000 radian, so 1° = 60' and 1' = 60".
 - All coordinates, control points and the garage slab are made up for practice.
-- Topic and conventions (azimuth clockwise from north, labelled coordinates, ΔE = distance × sin(azimuth) and ΔN = distance × cos(azimuth)) adapted from the instructor's own worked solutions for a surveying course. No course questions or values were used.
+- Topic and conventions (azimuth clockwise from north, labelled coordinates, ΔE = distance × sin(azimuth) and ΔN = distance × cos(azimuth)) adapted from worked solutions for a surveying course. No course questions or values were used.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 
 ## Added in November 2026

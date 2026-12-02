@@ -9,7 +9,7 @@ Open these pages on the projector and check them again on the day:
 - BC Laws, Workers Compensation Act, Part 2, Division 10 (sections 68 to 73): https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/19001_02
 - WorkSafeBC, Health and safety assistance (Prevention Information Line and the online form for reporting unsafe work): https://www.worksafebc.com/en/contact-us/departments-and-services/health-safety-prevention
 
-The story in key idea 6 ends with a serious injury. It is told by an ACCESS instructor from their own work as a maintenance technician, with the names and the company removed. Tell learners it is a real event before you read it. Some learners may have been hurt at work or seen someone hurt. Invite them to share only if they want to, and do not ask for details of anyone's injury. Keep the discussion on what was written, or not written, at each point.
+The story in key idea 6 ends with a serious injury. It is based on a real event in a machine shop, with the names and the company removed. Tell learners it is a real event before you read it. Some learners may have been hurt at work or seen someone hurt. Invite them to share only if they want to, and do not ask for details of anyone's injury. Keep the discussion on what was written, or not written, at each point.
 
 This lesson follows [Report a workplace injury in BC](../05-injury-report/learner.html). If learners have not done lesson 05, spend two extra minutes in step 2.2 on writing in time order, past tense and active voice.
 
@@ -78,7 +78,7 @@ During this session we covered:
 - WorkSafeBC, OHS Regulation Part 4, section 4.12 Circumvention of safeguards: https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-04-general-conditions (checked 2026-11-08)
 - WorkSafeBC, OHS Regulation Part 12, section 12.10 Identifying unsafe equipment: https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-12-tools-machinery-and-equipment (checked 2026-11-08)
 - WorkSafeBC, Health and safety assistance (Prevention Information Line 604.276.3100 Lower Mainland, 1.888.621.7233 toll-free, reports of unsafe work conditions 24 hours a day, 7 days a week, anonymous reports accepted, online form): https://www.worksafebc.com/en/contact-us/departments-and-services/health-safety-prevention (checked 2026-11-08)
-- The press story in key idea 6 is an ACCESS instructor's own account of a workplace event, retold with the employer, people and technical figures removed.
+- The press story in key idea 6 is a real workplace event, retold with the employer, people and technical figures removed.
 - Fraser Bend Fabrication, Salmonberry Framing, the Harbour Lane townhouses and all names in the practice cases are fictional. This lesson has no older ESAF version.
 
 ## Added in November 2026

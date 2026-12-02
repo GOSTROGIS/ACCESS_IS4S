@@ -68,7 +68,7 @@ During this session we covered:
 
 - Government of Canada, Skill components and proficiency levels, Writing components 1, 2, 4 (formal and informal tone, persuasive techniques, supporting evidence), 5 and 6, and Writing level 3 (write to request information, express opinions): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens), used for the letter dates: https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
-- The five-part written no (thanks, reasons, the no, an alternative, a goodwill close), the reader-analysis questions and the request letter paragraph plan (the request, the background, the options or evidence, the close with a call to act) are adapted from an ACCESS instructor's own business-communication coursework. The scenarios and all wording are new.
+- The five-part written no (thanks, reasons, the no, an alternative, a goodwill close), the reader-analysis questions and the request letter paragraph plan (the request, the background, the options or evidence, the close with a call to act) are adapted from business-communication coursework. The scenarios and all wording are new.
 - Alder Creek Decks, Fraser Bend Fabrication, Westline Steel Supply, Coastal Spark Electric, the course, the fee and all names are fictional. This lesson has no older ESAF version.
 
 ## How this is marked
