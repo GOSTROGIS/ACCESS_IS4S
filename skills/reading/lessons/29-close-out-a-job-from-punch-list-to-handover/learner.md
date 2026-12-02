@@ -62,7 +62,7 @@ All documents in this lesson are fictional. They were written for this lesson.
 
 **Document A: The close-out checklist**
 
-> **Inlet Mechanical Ltd. (fictional company) · Close-out checklist · RTU-1 rooftop unit, Seabreeze Dental Clinic (fictional) · Updated 2026-11-09**
+> **Quorvale Mechanical Ltd. (fictional company) · Close-out checklist · RTU-1 rooftop unit, Seabreeze Dental Clinic (fictional) · Updated 2026-11-09**
 >
 > | # | Item | Status |
 > |---|---|---|
@@ -77,7 +77,7 @@ All documents in this lesson are fictional. They were written for this lesson.
 > | 9 | Spare filter set for the building manager | On order |
 > | 10 | Acceptance form signed | Not yet. See Document F. |
 
-**Document B: The punch list for Inlet Mechanical**
+**Document B: The punch list for Quorvale Mechanical**
 
 > **Stonebridge Builders (fictional company) · Punch list · Walk-through 2026-11-03 · Roof and mechanical**
 >
@@ -91,8 +91,8 @@ All documents in this lesson are fictional. They were written for this lesson.
 
 **Document C: The warranty letter**
 
-> **Inlet Mechanical Ltd. (fictional company) · Warranty, RTU-1**
-> Inlet Mechanical will repair, at no charge, any fault in its installation of RTU-1 that is reported within **one year from the date the general contractor accepts the work**, as written on the signed acceptance form. The unit manufacturer's own warranty is described in section 6 of the O&M manual. Warranty start date: ____________
+> **Quorvale Mechanical Ltd. (fictional company) · Warranty, RTU-1**
+> Quorvale Mechanical will repair, at no charge, any fault in its installation of RTU-1 that is reported within **one year from the date the general contractor accepts the work**, as written on the signed acceptance form. The unit manufacturer's own warranty is described in section 6 of the O&M manual. Warranty start date: ____________
 
 **Document D: The as-built note**
 
@@ -100,7 +100,7 @@ All documents in this lesson are fictional. They were written for this lesson.
 
 **Document E: The O&M manual cover page**
 
-> **Operation and Maintenance Manual · RTU-1 rooftop unit · Seabreeze Dental Clinic (fictional) · Installed by Inlet Mechanical Ltd. (fictional)**
+> **Operation and Maintenance Manual · RTU-1 rooftop unit · Seabreeze Dental Clinic (fictional) · Installed by Quorvale Mechanical Ltd. (fictional)**
 >
 > Contents:
 > 1. Contacts for service and warranty
@@ -114,7 +114,7 @@ All documents in this lesson are fictional. They were written for this lesson.
 **Document F: The acceptance form**
 
 > **Stonebridge Builders (fictional company) · Subcontract work acceptance**
-> **Subcontractor:** Inlet Mechanical Ltd. **Work:** Supply and install RTU-1
+> **Subcontractor:** Quorvale Mechanical Ltd. **Work:** Supply and install RTU-1
 >
 > Before this form is signed, Stonebridge needs: every punch-list item closed or listed below with a date, the signed test records, 3 copies of the O&M manual, the as-built redlines, and the owner's staff trained.
 >
@@ -125,12 +125,12 @@ All documents in this lesson are fictional. They were written for this lesson.
 
 **Document G: An email about the holdback**
 
-> **From:** Accounts, Stonebridge Builders (fictional) **To:** Office, Inlet Mechanical (fictional)
+> **From:** Accounts, Stonebridge Builders (fictional) **To:** Office, Quorvale Mechanical (fictional)
 > We release subcontract holdback after a certificate of completion is issued and the holdback period under the *Builders Lien Act* has ended, as long as no liens have been filed. We will confirm the date once your work is accepted.
 
 **Document H: The readiness checklist on handover day, 2026-11-12, at 9:45**
 
-> **Inlet Mechanical Ltd. (fictional company) · Handover readiness · RTU-1 · Handover meeting at 10:00**
+> **Quorvale Mechanical Ltd. (fictional company) · Handover readiness · RTU-1 · Handover meeting at 10:00**
 >
 > | # | Item | Critical? | Status |
 > |---|---|---|---|
@@ -166,17 +166,17 @@ Order: ___ ___ ___ ___ ___ ___
 
 **Task 3** (level 2)
 Is each one **checked by us**, **accepted by the owner**, or **neither yet**?
-a) L. Brandt signed Inlet's own final check on 2026-11-06.
+a) L. Brandt signed Quorvale's own final check on 2026-11-06.
 b) The building manager looked at the unit from the roof hatch and said, "Looks good to me."
 c) R. Gill signed the acceptance form with the date.
-d) The gas line held its pressure test, and the record is signed by Inlet's gas fitter.
+d) The gas line held its pressure test, and the record is signed by Quorvale's gas fitter.
 e) The owner's staff training is booked for Thursday.
 f) The owner's rep wrote "accepted" and the date beside punch item P-5.
 
 **Task 4** (level 2)
 Use Documents C and G.
 a) The unit was started up on 2026-11-05. Does the warranty start that day? Why or why not?
-b) Can Inlet ask for its holdback today, 2026-11-09? What has to happen first?
+b) Can Quorvale ask for its holdback today, 2026-11-09? What has to happen first?
 
 **Task 5** (level 3)
 Use Document H. It is 9:45 on handover day.

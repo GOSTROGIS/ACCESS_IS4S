@@ -75,7 +75,7 @@ During this session we covered:
 
 - Adaptability components "Seek self-improvement", "Plan and prioritize" and "Demonstrate responsibility": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.
 - The weekly look-back and the end-of-job lessons-learned record are general project and crew practices. Every sentence, table, note and number in this lesson was written fresh by ACCESS for this lesson.
-- Stonebridge Builders, Coastline Steel Works, Inlet Mechanical, Mel, Dave, Jordan, Jesse, Kim and all notes, votes and days are fictional and written for this lesson.
+- Stonebridge Builders, Coastline Steel Works, Quorvale Mechanical, Mel, Dave, Jordan, Jesse, Kim and all notes, votes and days are fictional and written for this lesson.
 
 ## Extension: Look back on your own work (15 min)
 

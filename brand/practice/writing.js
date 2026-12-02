@@ -382,7 +382,7 @@
     { co: 'Stonebridge Builders', job: 'detached garage', acts: [
       ['A', 'Dig and pour the footings', [], [3, 5]], ['B', 'Order and receive the roof trusses', [], [6, 12]], ['C', 'Pour the slab', ['A'], [2, 3]],
       ['D', 'Frame the walls', ['C'], [3, 5]], ['E', 'Set the roof trusses', ['D', 'B'], [1, 2]], ['F', 'Roof and shingles', ['E'], [2, 4]]] },
-    { co: 'Inlet Mechanical', job: 'pump replacement', acts: [
+    { co: 'Quorvale Mechanical', job: 'pump replacement', acts: [
       ['A', 'Order and receive the new pump', [], [5, 10]], ['B', 'Build the pump base', [], [2, 4]], ['C', 'Shut down and drain the old pump', ['B'], [1, 2]],
       ['D', 'Remove the old pump', ['C'], [1, 1]], ['E', 'Set and align the new pump', ['A', 'D'], [2, 3]], ['F', 'Pipe and test', ['E'], [1, 2]], ['G', 'Start up and hand over', ['F'], [1, 1]]] }
   ];
@@ -450,7 +450,7 @@
       ['Area under the load barricaded', 'The area under the load is barricaded.', 'The barricades are still on the truck.']],
       rows: [[[0, null, null], 'Stop. Go over the lift plan with the crew first.'], [[1, 0, null], 'Wait. Check the wind again in 30 minutes.'],
         [[1, 1, 0], 'Put up the barricades, then make the lift.'], [[1, 1, 1], 'Make the lift.']] },
-    { co: 'Inlet Mechanical', title: 'Hot work outside the shop', c: [
+    { co: 'Quorvale Mechanical', title: 'Hot work outside the shop', c: [
       ['Signed hot work permit', 'The hot work permit is signed.', 'The hot work permit is not signed yet.'],
       ['Anything that can burn moved or covered', 'Everything that can burn has been moved away or covered.', 'There are cardboard boxes stacked beside the work.'],
       ['Fire watch person assigned', 'A fire watch person has been named for the job.', 'Nobody has been named as fire watch.'],
@@ -809,7 +809,7 @@
       { f: function (d) { return 'Bay 3 is closed for the crane inspection on ' + d + '.'; }, day: 12 },
       { o: 0, task: 'send the shop drawings for sign-off', due: 10 }],
       fake: ['The team agreed to buy a new plasma table.', 'The team agreed to start a night shift next week.'] },
-    { name: 'Pump changeout coordination, Inlet Mechanical', day: 18, people: ['Hana Sato', 'Ravi Mehta', 'Ben Fisher', 'Leah Wong'], items: [
+    { name: 'Pump changeout coordination, Quorvale Mechanical', day: 18, people: ['Hana Sato', 'Ravi Mehta', 'Ben Fisher', 'Leah Wong'], items: [
       { f: function (d) { return 'The plant shuts down line 2 on ' + d + '.'; }, day: 21 },
       { o: 1, task: 'confirm the new pump delivery', due: 19 },
       { o: 2, task: 'build the pump base', due: 20 },
@@ -999,8 +999,8 @@
       inF: ['The drywall for Unit 3 arrives Monday at 9:00 am.', 'The boarding crew starts in Unit 3 on Tuesday at 7:30 am.', 'The sheets go on the second floor, stacked flat against the north wall.', 'Bring your own screw guns. The site has extra batteries.', 'Tell Ana by Monday at noon who is coming.'],
       sepF: ['The site fence gets a new gate on Thursday.', 'The first aid kit moved to the trailer door.'],
       outF: ['Ana is tired of trades leaving coffee cups in the units.', 'The last drywall supplier was cheaper.', 'The owner of Unit 3 drives a red truck.'] },
-    { site: 'Tidewater Supply', talk: 'Yard lead Kim Ortiz and the branch manager', writer: 'Kim', reader: 'the yard drivers', topic: 'Monday’s yard closure', need: 'to plan their pickups',
-      mail: ['Subject: Yard closed Monday, pickups move to Tuesday from 7:00 am', 'Hi drivers,', 'The yard is closed to pickups all day Monday so the racks can be checked.', 'Monday pickups move to Tuesday, from 7:00 am. Use the south gate.', 'Call the front counter at 604-555-0190 by Friday to change a pickup time.', 'Thanks for your patience,', 'Kim Ortiz, Yard Lead, Tidewater Supply'],
+    { site: 'Kelmorrow Supply', talk: 'Yard lead Kim Ortiz and the branch manager', writer: 'Kim', reader: 'the yard drivers', topic: 'Monday’s yard closure', need: 'to plan their pickups',
+      mail: ['Subject: Yard closed Monday, pickups move to Tuesday from 7:00 am', 'Hi drivers,', 'The yard is closed to pickups all day Monday so the racks can be checked.', 'Monday pickups move to Tuesday, from 7:00 am. Use the south gate.', 'Call the front counter at 604-555-0190 by Friday to change a pickup time.', 'Thanks for your patience,', 'Kim Ortiz, Yard Lead, Kelmorrow Supply'],
       inF: ['The yard is closed to pickups all day Monday for the rack check.', 'Monday pickups move to Tuesday, starting at 7:00 am.', 'On Tuesday, use the south gate. The north gate stays shut.', 'Call the front counter at 604-555-0190 to change a pickup time.', 'Bring your pickup slips on Tuesday. Nothing leaves without one.'],
       sepF: ['The staff barbecue is Friday at noon.', 'New yard vests are in the lunchroom.'],
       outF: ['Kim thinks the racks should have been checked years ago.', 'A customer’s truck had a flat tire last week.', 'The front counter got a new coffee machine.'] }
@@ -1073,7 +1073,7 @@
 
   /* ---------------- job posting: required or nice to have ---------------- */
   var POSTJOBS = [['Fraser Bend Fabrication', 'Shop helper'], ['Riverbend Decks', 'Deck builder’s helper'], ['Granite Ridge Excavating', 'Construction labourer'],
-    ['Tidewater Supply', 'Yard worker'], ['Cedar Flats', 'Framing labourer'], ['Coastline Steel Works', 'Welder’s helper']];
+    ['Kelmorrow Supply', 'Yard worker'], ['Cedar Flats', 'Framing labourer'], ['Coastline Steel Works', 'Welder’s helper']];
   /* [item, plural, nice]: nice is 1 when a shop might list it as nice to have. The rest are always required. */
   var POSTITEMS = [['steel-toed boots', 1, 0], ['a valid driver’s licence', 0, 1], ['a first aid certificate', 0, 1], ['forklift experience', 0, 1],
     ['basic hand and power tool skills', 1, 0], ['the ability to read a tape measure', 0, 0], ['reliable attendance', 0, 0], ['your own way to get to the job site', 0, 1],

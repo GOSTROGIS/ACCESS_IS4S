@@ -126,7 +126,7 @@ These ratings are a crew's judgment, not a rule. The manufacturer's manual and t
 
 ### Worked example: a sump pump
 
-Inlet Mechanical (fictional) looks after a sump pump in a parking garage. The crew lists three ways it could fail:
+Quorvale Mechanical (fictional) looks after a sump pump in a parking garage. The crew lists three ways it could fail:
 
 | Way it could fail | How bad | How often | Hard to spot | Priority number |
 |---|---:|---:|---:|---:|
@@ -179,7 +179,7 @@ Then:
 
 ### Worked example: leaking joints
 
-Inlet Mechanical (fictional) is installing copper water lines in a four-storey building with press-fit joints. On Friday's pressure test, joints leak.
+Quorvale Mechanical (fictional) is installing copper water lines in a four-storey building with press-fit joints. On Friday's pressure test, joints leak.
 
 | Question | Is | Is not |
 |---|---|---|

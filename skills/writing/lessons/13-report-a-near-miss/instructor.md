@@ -88,7 +88,7 @@ Task 6, "Turn a story into a report", was added at the end of the learner page, 
 ### Sources for the added sections
 
 - The task shape (rebuild a narrative incident account as a report with a summary, findings, conclusion, recommendations and a figure) follows the pattern of an incident report question in a BCIT business communication exam, used for pattern only. The exam's case and wording are not used.
-- Tidewater Supply, its yard, its spotter rule and every name are fictional. The spotter rule is this yard's own rule, labelled as such in the task. The case has a minor injury that needed no medical treatment, so it fits the near-miss meaning in key idea 1 (Workers Compensation Act, section 69, already listed in the Sources above). No new outside fact is stated.
+- Kelmorrow Supply, its yard, its spotter rule and every name are fictional. The spotter rule is this yard's own rule, labelled as such in the task. The case has a minor injury that needed no medical treatment, so it fits the near-miss meaning in key idea 1 (Workers Compensation Act, section 69, already listed in the Sources above). No new outside fact is stated.
 
 ## Extension: turn a story into a report (45 min)
 

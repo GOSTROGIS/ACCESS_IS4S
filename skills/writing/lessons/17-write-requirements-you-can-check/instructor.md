@@ -68,4 +68,4 @@ During this session we covered:
 
 - Government of Canada, Skill components and proficiency levels, Writing components 2, 3, 5 and 6, and Writing level 3 (write to give directions and to document): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-09)
 - Writing requirements that can be checked, and proving each one by looking, measuring, operating or testing, are common topics in business analysis and quality control. The four kinds of line, the checkable-line test, the word list and every example are written new by ACCESS for trade jobs.
-- No building code, bylaw or WorkSafeBC figure is stated. Every number is the fictional job's own spec. Stonebridge Builders, Harbourview Community Hall, Inlet Mechanical, the plant, sheet G-2 and all names are fictional. This lesson has no older ESAF version.
+- No building code, bylaw or WorkSafeBC figure is stated. Every number is the fictional job's own spec. Stonebridge Builders, Harbourview Community Hall, Quorvale Mechanical, the plant, sheet G-2 and all names are fictional. This lesson has no older ESAF version.

@@ -2,7 +2,7 @@
 
 **Session:** Numeracy lesson 38 of 46. **Total length:** 90 minutes.
 
-**Before the session:** learners need a calculator with a power key (xʸ or ^) and their notes from lesson 28. For the optional dice activity in Task 7, bring a few dice if you want learners to roll their own trials. The ten rolled trials on the learner page work without dice. Every percent band, check band, escalation rate and location factor in this lesson is a fictional company's own number (job data). Do not present them as industry bands. Each company sets its bands from its own job-cost records. Riverbend Decks, Coastline Steel Works and Inlet Mechanical are fictional.
+**Before the session:** learners need a calculator with a power key (xʸ or ^) and their notes from lesson 28. For the optional dice activity in Task 7, bring a few dice if you want learners to roll their own trials. The ten rolled trials on the learner page work without dice. Every percent band, check band, escalation rate and location factor in this lesson is a fictional company's own number (job data). Do not present them as industry bands. Each company sets its bands from its own job-cost records. Riverbend Decks, Coastline Steel Works and Quorvale Mechanical are fictional.
 
 ## Opening (5 min)
 
@@ -62,6 +62,6 @@ Next session: lesson 39 prices one job under five types of contract and shows wh
 
 - BCcampus, *Managing Project Costs, Risks, Quality and Procurement*, "2.3 Project Estimating Process", https://pressbooks.bccampus.ca/projectcostsrisksqualityprocurement/chapter/2-3-project-estimating-process, checked 2026-11-09: the PERT formula "E = (O + 4*M + P) / 6", in which "the most likely estimate receives a multiplier of 4 while the overall divisor is increased to 6", and "The Standard Deviation of the PERT distribution is calculated using the formula: Standard Deviation = (P – O) / 6". The lesson calls (P − O) ÷ 6 the "spread" so the word is plain for learners.
 - Riverbend Decks' bands (−20% and +40%, −10% and +20%, −5% and +8%), the ±15% and ±10% quote check bands, the 4% and 3% escalation rates and the 1.08 and 0.95 location factors are made up for practice (job data). They are not industry bands or published indexes.
-- Riverbend Decks, Coastline Steel Works, Inlet Mechanical, every estimate, past-job hour count, quote and old price, and the ten dice trials, are made up for practice.
+- Riverbend Decks, Coastline Steel Works, Quorvale Mechanical, every estimate, past-job hour count, quote and old price, and the ten dice trials, are made up for practice.
 - Every range, rounded number, correction factor, percent difference, escalated price, trial total and PERT figure was computed with a Python script and checked on 2026-11-09.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.

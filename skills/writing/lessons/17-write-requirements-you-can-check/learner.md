@@ -164,7 +164,7 @@ ______________________________________________
 ______________________________________________
 
 **Task 6** (level 3)
-**Inlet Mechanical** (a fictional company) is asked to guard the tail pulley of a conveyor at a plant. The plant's maintenance lead emails:
+**Quorvale Mechanical** (a fictional company) is asked to guard the tail pulley of a conveyor at a plant. The plant's maintenance lead emails:
 
 > Put a better guard on the tail pulley so nobody gets hurt. Make it easy to take off for cleaning, but not too easy. Should be done fast.
 

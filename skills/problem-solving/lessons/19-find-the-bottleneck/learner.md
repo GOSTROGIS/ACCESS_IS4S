@@ -87,7 +87,7 @@ A helper who makes the grinder 50 percent faster changes nothing: the line still
 - b. Batches of 4: same question.
 - c. Give one reason, other than speed, that smaller batches help.
 
-**Task 4** (level 3) Dana, a pipefitter at Inlet Mechanical (fictional), has three small jobs to finish, each needing 3 hours of work. Every switch from one job to another costs 15 minutes to put tools away and set up again.
+**Task 4** (level 3) Dana, a pipefitter at Quorvale Mechanical (fictional), has three small jobs to finish, each needing 3 hours of work. Every switch from one job to another costs 15 minutes to put tools away and set up again.
 
 - a. One job at a time: when is the first job done? When are all three done?
 - b. Rotating every hour (job 1, job 2, job 3, job 1 and so on): how many switches are there? When is the first job done? When are all three done?

@@ -156,7 +156,7 @@ The strongest force against is the habit, "We've always kept our own tools" (4).
 
 New total against = 11 − 4 + 2 = 9. New net = 11 − 9 = 2. Now she pitches, and she names the personal kit in her pitch before anyone has to ask.
 
-**Task 7** (level 2) Inlet Mechanical (a fictional company) is thinking about switching from paper timesheets to an app on a tablet in each truck. The crew scores the forces:
+**Task 7** (level 2) Quorvale Mechanical (a fictional company) is thinking about switching from paper timesheets to an app on a tablet in each truck. The crew scores the forces:
 
 | Forces for | Weight | Forces against | Weight |
 |---|---|---|---|

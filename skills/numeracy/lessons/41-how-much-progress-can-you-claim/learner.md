@@ -61,7 +61,7 @@ Crews track hours more than dollars. [Lesson 29](../29-is-the-job-on-budget/lear
 
 ### Worked example 1: one method for each kind of work
 
-Inlet Mechanical (fictional) uses these methods on a plant job. All budgets are made up for practice.
+Quorvale Mechanical (fictional) uses these methods on a plant job. All budgets are made up for practice.
 
 1. **0/100.** "Hang 4 access doors", budget $1,200, started but not finished: **$0**.
 2. **50/50.** "Set a rooftop unit curb", two weeks, budget $6,000, started: $6,000 × 0.5 = **$3,000**.

@@ -119,7 +119,7 @@ d) Painter time costs $45.00 an hour (made up). What is the labour cost of one c
 
 ______________________________________________
 
-**Task 4** (level 2-3). Inlet Mechanical (fictional) is estimating the replacement of a sump pump in a commercial building. All prices are made up for practice.
+**Task 4** (level 2-3). Quorvale Mechanical (fictional) is estimating the replacement of a sump pump in a commercial building. All prices are made up for practice.
 
 | Line | Details |
 |---|---|
@@ -256,7 +256,7 @@ c) A learner adds all nine packages and the three printed subtotals together. Wh
 
 ______________________________________________
 
-**Task 9** (level 2). Inlet Mechanical's crew-hour estimate for a boiler change is 120 crew-hours, on 10-hour days. Use Coastline's efficiency table.
+**Task 9** (level 2). Quorvale Mechanical's crew-hour estimate for a boiler change is 120 crew-hours, on 10-hour days. Use Coastline's efficiency table.
 
 a) Find the working days for crews of 1 to 5.  
 b) Without the efficiency loss, a crew of 4 would need 120 ÷ 40 = 3 days. How many does it really need?

@@ -161,7 +161,7 @@ d) Draw the burn-up chart for days 0 to 10 on graph paper: the scope line, the f
 
 ______________________________________________
 
-**Task 4** (level 2). Inlet Mechanical (fictional) starts its punch list with 90 open items. It closes 14, 10, 12, 9 and 15 items on the first 5 days. Handover is in 2 working days.
+**Task 4** (level 2). Quorvale Mechanical (fictional) starts its punch list with 90 open items. It closes 14, 10, 12, 9 and 15 items on the first 5 days. Handover is in 2 working days.
 
 a) How many items are left?  
 b) What is the average closed per day?  

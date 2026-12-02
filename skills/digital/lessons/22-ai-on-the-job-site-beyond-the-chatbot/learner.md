@@ -57,7 +57,7 @@ These tools are not given rules one by one. They are trained on many examples th
 
 ### Worked example: a box count from photos
 
-Inlet Mechanical (fictional) uses an app that counts installed electrical boxes from progress photos. The count goes into the monthly progress claim. For level 2 the app says **46 boxes**. The electrician's own count, from the drawing and a walk of the floor, is **52 boxes**.
+Quorvale Mechanical (fictional) uses an app that counts installed electrical boxes from progress photos. The count goes into the monthly progress claim. For level 2 the app says **46 boxes**. The electrician's own count, from the drawing and a walk of the floor, is **52 boxes**.
 
 - **Why did it count 46?** The photos were taken late in the day with poor light. Six boxes sit behind insulation batts in the north wall.
 - **What could it miss?** Boxes behind material, boxes in dark corners, and box types it was not trained on, such as a weatherproof box.

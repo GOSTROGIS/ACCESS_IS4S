@@ -129,7 +129,7 @@ ______________________________________________
 
 ______________________________________________
 
-**Task 4** (level 2) Inlet Mechanical (a fictional company) is plumbing 36 washrooms. On this job the shower valve was set too low for the tile layout. Fixing it costs $280 a washroom. Show your work.
+**Task 4** (level 2) Quorvale Mechanical (a fictional company) is plumbing 36 washrooms. On this job the shower valve was set too low for the tile layout. Fixing it costs $280 a washroom. Show your work.
 
 a) The problem is found after 20 washrooms are done. What does the rework cost?
 

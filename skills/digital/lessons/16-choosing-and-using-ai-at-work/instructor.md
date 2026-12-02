@@ -98,7 +98,7 @@ Optional block, not part of the 60-minute session plan. Run it if time allows or
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|
 | E1 | Go through the five trial steps. Ask why counting mistakes matters as much as timing. Point to the [Problem-solving lesson 12](../../../problem-solving/lessons/12-rate-job-risks-in-a-risk-register/learner.html) and [Numeracy lesson 28](../../../numeracy/lessons/28-estimate-a-job-time-and-cost/learner.html) links: an AI draft is a first draft. | Name one task in their trade they would trial. | Learner page | 4 min |
-| E2 | Work the Inlet Mechanical table on the board, step by step, using BEDMAS. Point out the ÷ 60 and the training in month one. | Complete Task 7. | Whiteboard, calculator | 8 min |
+| E2 | Work the Quorvale Mechanical table on the board, step by step, using BEDMAS. Point out the ÷ 60 and the training in month one. | Complete Task 7. | Whiteboard, calculator | 8 min |
 | E3 | Circulate. Check that each plan has a measure and a keep, change or drop rule. | Complete Task 8, then one practice online question. | Learner page, learner devices | 8 min |
 | **Total** | | | | **20 min** |
 

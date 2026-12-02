@@ -67,7 +67,7 @@ On the radio, say the fact and ask for a fix. Leave out who is to blame.
 
 ## Worked example: drywall ready to board
 
-Tallgrass Builders is the general contractor (GC) on a small office fit-out. Mina, the superintendent, calls a pull-plan session for the milestone **"Drywall ready to board, Friday of week 2"**. In the room are the lead hands for framing (Tallgrass's own crew), HVAC (Coast Air Sheet Metal), plumbing (Inlet Mechanical) and electrical (Northline Electric). Mina speaks for the city inspector, who cannot be there.
+Tallgrass Builders is the general contractor (GC) on a small office fit-out. Mina, the superintendent, calls a pull-plan session for the milestone **"Drywall ready to board, Friday of week 2"**. In the room are the lead hands for framing (Tallgrass's own crew), HVAC (Coast Air Sheet Metal), plumbing (Quorvale Mechanical) and electrical (Northline Electric). Mina speaks for the city inspector, who cannot be there.
 
 Working backward from the milestone, the notes go up in this order:
 

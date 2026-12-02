@@ -10,7 +10,7 @@ Compare what Document F needs with the status in Documents A and B:
 
 Already done for Document F: the other four punch items, the signed test records (start-up and gas pressure test) and the as-built redlines.
 
-The spare filter set is on Inlet's own checklist but not on Document F's list. It still has to be handed over, and it can go on the written list with a date.
+The spare filter set is on Quorvale's own checklist but not on Document F's list. It still has to be handed over, and it can go on the written list with a date.
 
 ## Task 2 (level 2)
 
@@ -20,10 +20,10 @@ Finish the punch items (D), then your own final check (B), so the owner's walk-t
 
 ## Task 3 (level 2)
 
-a) **Checked by us.** It is Inlet's own check.
+a) **Checked by us.** It is Quorvale's own check.
 b) **Neither yet.** Spoken, not signed, and not a check by the crew.
 c) **Accepted by the owner.** A signature with a date on the acceptance form.
-d) **Checked by us.** Inlet's own test, signed by Inlet's gas fitter.
+d) **Checked by us.** Quorvale's own test, signed by Quorvale's gas fitter.
 e) **Neither yet.** It is booked, not done.
 f) **Accepted by the owner** for that one item. It is not acceptance of the whole job.
 

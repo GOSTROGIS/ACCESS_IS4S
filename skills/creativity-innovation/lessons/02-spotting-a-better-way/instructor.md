@@ -67,7 +67,7 @@ Optional block, not part of the 60-minute session plan. Run it if time allows or
 
 | Step | Instructor activities | Learner activities | Resources | Time |
 |---|---|---|---|---|
-| E1 | Teach the five service checks: clearance, isolation valves on both sides, a union or flange on each side, an access panel, a labelled junction box. Walk through the two Inlet Mechanical layouts and the check table. Stress that the 600 mm is job data from a fictional manual, and the real number always comes from the manual for the unit. | Follow along. Say which layout looks neater and which one can be fixed. | Learner page, a real pump or valve manual if available | 7 min |
+| E1 | Teach the five service checks: clearance, isolation valves on both sides, a union or flange on each side, an access panel, a labelled junction box. Walk through the two Quorvale Mechanical layouts and the check table. Stress that the 600 mm is job data from a fictional manual, and the real number always comes from the manual for the unit. | Follow along. Say which layout looks neater and which one can be fixed. | Learner page, a real pump or valve manual if available | 7 min |
 | E2 | Set Task 6. | List the work needed to reach the motor in Layout A. | Learner page | 3 min |
 | E3 | Set Task 7. Ask two learners to show their improved sketch. | Sketch or list the changes to Layout A. | Learner page, grid paper | 6 min |
 | E4 | Set Task 8. Learners who finish start the practice online. | Write two questions for the lead hand. Start the practice online. | Learner page, devices if available | 4 min |
@@ -75,4 +75,4 @@ Optional block, not part of the 60-minute session plan. Run it if time allows or
 
 ### Sources for the added sections
 
-- Inlet Mechanical, the pump layouts and the 600 mm clearance are fictional and written for this lesson. The clearance is job data from a fictional manual, not a code requirement.
+- Quorvale Mechanical, the pump layouts and the 600 mm clearance are fictional and written for this lesson. The clearance is job data from a fictional manual, not a code requirement.

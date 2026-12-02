@@ -26,7 +26,7 @@
     { co: 'Coastline Steel Works', change: 'a shared tool crib with a sign-out board in the fabrication shop',
       fors: ['Less time hunting for clamps and grinders', 'Fewer tools lost each month', 'Tools get checked for damage when they come back', 'New apprentices can find tools on day one', 'Less money spent replacing tools'],
       against: ['Cost of the shelving and the board', '“We’ve always kept our own tools”', 'Half a day to set up and show everyone', 'Someone has to check the board each day', 'Worry about waiting at the crib'] },
-    { co: 'Inlet Mechanical', change: 'an app on a tablet in each truck for daily timesheets',
+    { co: 'Quorvale Mechanical', change: 'an app on a tablet in each truck for daily timesheets',
       fors: ['No more paper sheets lost in the truck', 'Payroll gets the hours the same day', 'Photos can go with the job notes', 'Fewer mistakes reading handwriting', 'The office stops phoning crews for missing hours'],
       against: ['Cost of the tablets and cases', 'A training day for every crew', 'Poor cell signal in basements', '“Paper works fine for us”', 'Some crew members are not used to tablets'] },
     { co: 'Northshore Pipe and Steel', change: 'a magnetic shadow board for hand tools in the pipe shop',
@@ -214,7 +214,7 @@
         { name: 'Storage and handling', why: 'how forms are moved and stored', ideas: ['Stack panels flat on dunnage', 'A rack in the trailer for the panels', 'Carry panels, do not drag them', 'Store ties and clamps in labelled bins', 'Cover the stack when it rains'] }
       ],
       both: [['Mark damaged panels with paint when they come off', 'Stripping method', 'Storage and handling']] },
-    { co: 'Inlet Mechanical', q: 'How might we cut down on trips back to the supplier for missing parts?',
+    { co: 'Quorvale Mechanical', q: 'How might we cut down on trips back to the supplier for missing parts?',
       groups: [
         { name: 'Plan the parts list', why: 'working out what the job needs before it starts', ideas: ['Make a parts list from the drawings before the job', 'A standard parts list for each kind of job', 'The lead hand checks the list the day before', 'Note on the list what was missing last time', 'Photograph the old fixture before ordering the new one'] },
         { name: 'Stock the truck', why: 'what is kept in the truck and how it is restocked', ideas: ['A minimum stock list taped inside the truck', 'Restock the truck every Friday', 'Labelled bins in the truck for common fittings', 'Keep two of every common fitting in the truck', 'Swap out empty bins at the shop each morning'] },
@@ -271,7 +271,7 @@
       count: ['Saves about 60 minutes of walking a day for the crew', 'Fewer boxes of screws bought each month', 'Trips to the sea-can drop from 6 to 2 a person'],
       hard: [['The crew likes it more', 'Crew members who vote to keep the box after the trial'], ['The site feels safer near the slab edge', 'Trips past the open slab edge in one morning'], ['Less rushing at the end of the day', 'Minutes past quitting time that the crew is still cleaning up']],
       down: ['Takes 10 minutes at the end of each day to roll it back and lock it up', 'If it is parked badly, it blocks part of the walkway', 'Someone has to restock it every morning'] },
-    { co: 'Inlet Mechanical', change: 'a short check sheet the crew fills in before leaving every job',
+    { co: 'Quorvale Mechanical', change: 'a short check sheet the crew fills in before leaving every job',
       count: ['Callbacks drop from 12 to 6 a month', 'Fewer hours billed to fix the crew’s own mistakes', 'Saves two truck trips a week'],
       hard: [['Customers trust the company more', 'Customers who book the company again within a year'], ['The crew feels prouder of the work', 'Jobs signed off on the first visit by the customer'], ['Less stress at the end of the day', 'Phone calls from the office after 4:00 about unfinished work']],
       down: ['Adds about 5 minutes to the end of every job', 'The sheet has to be printed and kept in each truck', 'Someone in the office has to file the sheets'] },
@@ -380,7 +380,7 @@
       ['Walk to the lumber rack', 'nva', 3, 10], ['Search for the stair gauges', 'nva', 3, 10], ['Lay out and cut the stringers', 'va', 15, 40],
       ['Wait for the forklift to move the lumber', 'nva', 5, 20], ['Cut the treads', 'va', 8, 20], ['Assemble the stairs', 'va', 15, 35],
       ['Check the rise and run against the drawing', 'insp', 5, 10], ['Move the stairs to the loading area', 'nva', 3, 10] ] },
-    { co: 'Inlet Mechanical', job: 'a prefabricated water heater connection kit', steps: [
+    { co: 'Quorvale Mechanical', job: 'a prefabricated water heater connection kit', steps: [
       ['Walk to the truck for the pipe cutter', 'nva', 3, 10], ['Cut the copper pipe', 'va', 5, 15], ['Look for the right fittings', 'nva', 3, 12],
       ['Clean and flux the joints', 'va', 5, 15], ['Solder the joints', 'va', 15, 35], ['Wait for a free bench', 'nva', 5, 15],
       ['Pressure test and inspect the kit', 'insp', 5, 15], ['Carry the kit to the truck', 'nva', 2, 8] ] }
@@ -482,7 +482,7 @@
     { co: 'Stonebridge Builders', many: 'suites', one: 'suite', mock: 'one finished mock-up suite', defect: 'the baseboard does not meet the door casing cleanly' },
     { co: 'Stonebridge Builders', many: 'windows', one: 'window', mock: 'one mock-up window with a water test', defect: 'the sill flashing is lapped the wrong way' },
     { co: 'Coastline Steel Works', many: 'railing sections', one: 'railing section', mock: 'one installed mock-up railing section', defect: 'the post base plate hits the stair nosing' },
-    { co: 'Inlet Mechanical', many: 'washrooms', one: 'washroom', mock: 'one fully plumbed mock-up washroom', defect: 'the shower valve is set too low for the tile layout' }
+    { co: 'Quorvale Mechanical', many: 'washrooms', one: 'washroom', mock: 'one fully plumbed mock-up washroom', defect: 'the shower valve is set too low for the tile layout' }
   ];
   function mockNums(R) {
     var N = R.int(12, 60);
@@ -567,8 +567,8 @@
 
   /* ---------------- can the next trade service it? ---------------- */
   var EQUIP = [
-    { co: 'Inlet Mechanical', unit: 'hot water recirculation pump', part: 'motor' },
-    { co: 'Inlet Mechanical', unit: 'heating circulator pump', part: 'motor' },
+    { co: 'Quorvale Mechanical', unit: 'hot water recirculation pump', part: 'motor' },
+    { co: 'Quorvale Mechanical', unit: 'heating circulator pump', part: 'motor' },
     { co: 'Northshore Pipe and Steel', unit: 'booster pump', part: 'pump' },
     { co: 'Northshore Pipe and Steel', unit: 'chilled water pump', part: 'motor' }
   ];
@@ -717,15 +717,15 @@
       'that carries every height from floor to floor.',
       'Unlike measuring each opening with a tape,',
       'it gives the same heights on every floor.'] },
-    { where: 'Tidewater Supply', idea: 'a colour code for pipe lengths', parts: [
-      'For the yard staff at Tidewater Supply,',
+    { where: 'Kelmorrow Supply', idea: 'a colour code for pipe lengths', parts: [
+      'For the yard staff at Kelmorrow Supply,',
       'who search the rack for the right length of pipe,',
       'a colour code is a painted band on each pipe end',
       'that shows the length from across the yard.',
       'Unlike reading the tag on every pipe,',
       'it lets you spot the right length from the forklift.'] },
-    { where: 'Inlet Mechanical', idea: 'a bin rack for the van', parts: [
-      'For the plumbers at Inlet Mechanical,',
+    { where: 'Quorvale Mechanical', idea: 'a bin rack for the van', parts: [
+      'For the plumbers at Quorvale Mechanical,',
       'who lose small fittings in the bottom of the van,',
       'a bin rack is a shelf unit for the van',
       'that gives every fitting its own labelled spot.',

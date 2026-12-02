@@ -99,7 +99,7 @@ Optional block, not part of the 75-minute session plan. Run it if time allows or
 
 ### Sources for the added sections
 
-- Coastline Steel Works, Inlet Mechanical, the tool crib and tablet examples and all weights are fictional and written for this lesson.
+- Coastline Steel Works, Quorvale Mechanical, the tool crib and tablet examples and all weights are fictional and written for this lesson.
 - The one-line pattern (for who, who needs it, the idea is a kind of thing that gives a benefit, unlike the current way it is different) follows the common positioning statement template from Geoffrey Moore, *Crossing the Chasm* (first published 1991), checked 2026-11-09. Its use here also follows an ACCESS review of BCIT technology management coursework, for structure only. The wording, steps, checks and examples are new ACCESS material. No outside facts, figures or rules are stated.
 - Fraser Bend Fabrication, Cedar Flats Builders, Sam, the bit board and the screw cart are fictional and written for this lesson.
 

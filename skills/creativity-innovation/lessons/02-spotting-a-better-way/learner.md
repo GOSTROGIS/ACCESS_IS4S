@@ -170,7 +170,7 @@ A better way is not only faster to build. It is also easier to fix later. Every 
 
 ### Worked example
 
-Inlet Mechanical (a fictional company) is installing a hot water recirculation pump in a small apartment building. On this job the pump manual asks for 600 mm of clear space in front of the motor. (That figure is job data from this fictional manual. Always read the real manual for the unit you install.) Two layouts were sketched:
+Quorvale Mechanical (a fictional company) is installing a hot water recirculation pump in a small apartment building. On this job the pump manual asks for 600 mm of clear space in front of the motor. (That figure is job data from this fictional manual. Always read the real manual for the unit you install.) Two layouts were sketched:
 
 <div class="figure-art">
 <svg viewBox="0 0 720 330" width="100%" role="img" aria-labelledby="cr02-f2-title" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">

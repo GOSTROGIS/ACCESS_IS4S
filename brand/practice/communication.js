@@ -88,12 +88,12 @@
         ['A pail of floor stripper tipped over near the storm drain in the lane.', 'env'],
         ['An owner walked into the wet floor area and slipped. She says she is fine.', 'safety']
       ] },
-    { co: 'Inlet Mechanical', job: 'is upgrading two washrooms in an elementary school over the summer. A day camp uses the gym down the hall.',
+    { co: 'Quorvale Mechanical', job: 'is upgrading two washrooms in an elementary school over the summer. A day camp uses the gym down the hall.',
       contact: 'The principal', reg: 'The plumbing inspector', aff: 'Each family at the day camp, one at a time',
       people: [
         ['School district facilities office', 'Pays the invoice and can stop the job.', 'Needs the washrooms open in September.', 1, 1],
         ['Principal', 'Decides which doors the crew uses.', 'Wants it ready for the first day of school.', 1, 1],
-        ['Inlet’s superintendent', 'Can change the crew and the dates.', 'Runs the job day to day.', 1, 1],
+        ['Quorvale’s superintendent', 'Can change the crew and the dates.', 'Runs the job day to day.', 1, 1],
         ['Day camp leaders', 'Can only complain to the principal.', 'Use the hallway next to the work every day.', 0, 1],
         ['Summer custodian', 'Cannot change the job.', 'Cleans around the crew every day.', 0, 1],
         ['Neighbour across the lane', 'Can only complain, loudly.', 'Hates the waste bin by her fence.', 0, 1, 'loud'],

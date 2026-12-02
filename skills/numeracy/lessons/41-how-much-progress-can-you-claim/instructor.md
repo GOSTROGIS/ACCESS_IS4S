@@ -58,6 +58,6 @@ Next session: lesson 42 plots planned value, earned value and actual cost on an 
 
 - This lesson states no laws, rates or official figures. The progress methods (0/100, 50/50, weighted milestones, units complete, percent complete), apportioned and time-based (level-of-effort) work, cost codes and earned value in hours are general project-control practice, explained in ACCESS's own words on fictional jobs.
 - The earned value formulas follow lesson 29's sources: eCampusOntario, *Essentials of Project Management*, "10.5 Earned Value Analysis", https://ecampusontario.pressbooks.pub/essentialsofprojectmanagement/chapter/10-5-earned-value-analysis/, checked 2026-11-08, "CPI = EV ÷ AC", and Adrienne Watt, *Project Management*, "12. Budget Planning", https://ecampusontario.pressbooks.pub/projectmanagement/chapter/chapter-12-budget-planning-project-management/, checked 2026-11-08, "SPI = EV/PV".
-- Inlet Mechanical, Coastline Steel Works, the framing crew and its workers, every budget, weight, share, time-sheet entry and budgeted hour are made up for practice.
+- Quorvale Mechanical, Coastline Steel Works, the framing crew and its workers, every budget, weight, share, time-sheet entry and budgeted hour are made up for practice.
 - Every claim, total, percent and index was computed with a Python script and checked on 2026-11-09.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.

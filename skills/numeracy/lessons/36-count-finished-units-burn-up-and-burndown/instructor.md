@@ -58,5 +58,5 @@ Next session: lesson 37 puts a dollar figure on quality, from prevention to the 
 ## Sources
 
 - This lesson states no laws, rates or official figures. Burn-up and burndown charts are general project practice, explained here in ACCESS's own words on fictional jobs.
-- Stonebridge Builders, Coastline Steel Works, Inlet Mechanical, every daily count, scope and handover date are made up for practice. Every average, count left and finish day was computed with a Python script and checked on 2026-11-09.
+- Stonebridge Builders, Coastline Steel Works, Quorvale Mechanical, every daily count, scope and handover date are made up for practice. Every average, count left and finish day was computed with a Python script and checked on 2026-11-09.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09.

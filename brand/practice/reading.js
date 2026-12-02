@@ -27,7 +27,7 @@
       sheets: [['R-101', 'Stair 1 handrail, plan'], ['R-102', 'Stair 1 handrail, elevations'], ['R-103', 'Stair 2 guard, elevations'], ['R-104', 'Ramp handrail, plan and elevation'], ['R-105', 'Loading dock guard, plan'], ['R-106', 'Mezzanine guard, plan'], ['R-501', 'Handrail details'], ['R-502', 'Post base plate details'], ['R-503', 'Wall bracket details'], ['R-504', 'Guard infill details']] },
     { co: 'Riverbend Decks', job: 'a backyard deck', build: 'Construction',
       sheets: [['A-101', 'Deck framing plan'], ['A-102', 'Decking layout'], ['A-201', 'Deck elevations'], ['A-301', 'Stair section'], ['A-302', 'Privacy screen section'], ['A-501', 'Railing details'], ['A-502', 'Ledger details'], ['A-601', 'Hardware schedule'], ['S-101', 'Footing plan'], ['S-501', 'Footing details']] },
-    { co: 'Inlet Mechanical', job: 'a boiler room upgrade', build: 'Construction',
+    { co: 'Quorvale Mechanical', job: 'a boiler room upgrade', build: 'Construction',
       sheets: [['M-001', 'Legend and general notes'], ['M-101', 'Boiler room piping plan'], ['M-102', 'Boiler room ventilation plan'], ['M-201', 'Piping sections'], ['M-301', 'Piping schematic'], ['M-501', 'Pump details'], ['M-502', 'Hanger and support details'], ['M-601', 'Equipment schedule'], ['M-602', 'Valve schedule'], ['E-101', 'Boiler room power plan']] },
     { co: 'Coastline Steel Works', job: 'a conveyor access platform', build: 'Fabrication',
       sheets: [['P-001', 'General notes'], ['P-101', 'Platform framing plan'], ['P-102', 'Platform elevations'], ['P-103', 'Access ladder elevation'], ['P-104', 'Handrail layout'], ['P-501', 'Beam connection details'], ['P-502', 'Column base details'], ['P-503', 'Ladder details'], ['P-504', 'Grating details'], ['P-601', 'Bolt schedule']] }
@@ -269,7 +269,7 @@
   /* Every job is a subcontract under a general contractor, as in the lesson. */
   var CJOBS = [
     { co: 'Coastline Steel Works', job: 'a steel stair handrail at a clinic', thing: 'handrail' },
-    { co: 'Inlet Mechanical', job: 'a rooftop unit install at a dental clinic', thing: 'rooftop unit' },
+    { co: 'Quorvale Mechanical', job: 'a rooftop unit install at a dental clinic', thing: 'rooftop unit' },
     { co: 'Northshore Pipe and Steel', job: 'the ramp handrails at a community hall', thing: 'ramp handrails' },
     { co: 'Riverbend Decks', job: 'the back decks on a row of townhouses', thing: 'decks' }
   ];
@@ -380,7 +380,7 @@
 
   /* Six handovers, each with eight checklist items. c: critical under this company's rule. */
   var HAND = [
-    { co: 'Inlet Mechanical', job: 'a rooftop unit at a dental clinic', items: [
+    { co: 'Quorvale Mechanical', job: 'a rooftop unit at a dental clinic', items: [
       ['Start-up run passed, readings signed', 1], ['Gas line pressure test record signed', 1], ['Fan belt guard and access panels back on', 1], ['Owner’s maintenance staff trained', 1],
       ['Third printed copy of the manual', 0], ['Spare filter set handed over', 0], ['Touch-up paint on the duct support', 0], ['Final photos for the job file', 0]] },
     { co: 'Coastline Steel Works', job: 'a steel stair and handrail', items: [
@@ -479,7 +479,7 @@
   /* ---------------- disputes and a local hiring clause (Reading lesson 20) ---------------- */
   var DISPUTES = [
     { a: 'Kestrel Point Builders', b: 'Cedar Line Framing', what: 'a $600 backcharge for clean-up' },
-    { a: 'Stonebridge Builders', b: 'Inlet Mechanical', what: 'payment for an extra gas line run' },
+    { a: 'Stonebridge Builders', b: 'Quorvale Mechanical', what: 'payment for an extra gas line run' },
     { a: 'Riverbend Decks', b: 'a lumber supplier', what: 'a load of warped decking boards' },
     { a: 'Coastline Steel Works', b: 'a general contractor', what: 'the cost of a two-day delay waiting for a crane' },
     { a: 'Lakeview Concrete Forming', b: 'a general contractor', what: 'an extra pour that was never written up' }
@@ -527,7 +527,7 @@
     make: function (R) { return disputeSteps(R); }
   });
 
-  var HIRE_CO = [['Stonebridge Builders', 'Lakeview Concrete Forming', 'a community centre'], ['Kestrel Point Builders', 'Cedar Line Framing', 'a row of townhouses'], ['Stonebridge Builders', 'Inlet Mechanical', 'a public works yard'], ['Kestrel Point Builders', 'Coastline Steel Works', 'a school gym']];
+  var HIRE_CO = [['Stonebridge Builders', 'Lakeview Concrete Forming', 'a community centre'], ['Kestrel Point Builders', 'Cedar Line Framing', 'a row of townhouses'], ['Stonebridge Builders', 'Quorvale Mechanical', 'a public works yard'], ['Kestrel Point Builders', 'Coastline Steel Works', 'a school gym']];
   function hireData(R, want) {
     var d;
     for (;;) {

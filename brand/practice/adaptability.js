@@ -142,15 +142,15 @@
   var RJOBS = [
     { co: 'Stonebridge Builders', work: 'duplex framing', measure: 'nights the lumber stack was covered, out of 5', n: 'two' },
     { co: 'Coastline Steel Works', work: 'handrail orders in the shop', measure: 'times the shop ran out of grinder discs', n: 'two' },
-    { co: 'Inlet Mechanical', work: 'boiler room piping', measure: 'minutes spent waiting for the pipe threader', n: 'three' },
+    { co: 'Quorvale Mechanical', work: 'boiler room piping', measure: 'minutes spent waiting for the pipe threader', n: 'three' },
     { co: 'Lakeview Concrete Forming', work: 'wall forms on level 2', measure: 'form ties found missing at the pre-pour check', n: 'three' },
     { co: 'Riverbend Decks', work: 'two backyard decks', measure: 'deliveries checked against the packing slip, out of all deliveries', n: 'two' },
     { co: 'Northshore Pipe and Steel', work: 'pipe spools for the pump room', measure: 'spools that left the shop with their tag on, out of all spools', n: 'two' },
     { co: 'Stonebridge Builders', work: 'drywall on the third floor', measure: 'mornings the crew waited for the hoist', n: 'three' },
     { co: 'Coastline Steel Works', work: 'steel stairs for the clinic', measure: 'stringers that had to be cut twice', n: 'two' },
-    { co: 'Inlet Mechanical', work: 'washroom rough-ins', measure: 'trips back to the supplier', n: 'three' }
+    { co: 'Quorvale Mechanical', work: 'washroom rough-ins', measure: 'trips back to the supplier', n: 'three' }
   ];
-  var RCREWS1 = ['Stonebridge Builders', 'Coastline Steel Works', 'Inlet Mechanical', 'Lakeview Concrete Forming', 'Riverbend Decks', 'Northshore Pipe and Steel'];
+  var RCREWS1 = ['Stonebridge Builders', 'Coastline Steel Works', 'Quorvale Mechanical', 'Lakeview Concrete Forming', 'Riverbend Decks', 'Northshore Pipe and Steel'];
   function stepsFor(R, level) {
     if (level === 1) return { job: null, co: R.pick(RCREWS1), items: STEPS1.slice() };
     var j = R.pick(RJOBS);
@@ -307,7 +307,7 @@
     return t + ' ' + STAGE_SIGN[c.b] + ', so it fits ' + STAGES[c.b].toLowerCase() + '.';
   }
   var CURVE_CO = 'Northshore Pipe and Steel (fictional) has moved its weld records from paper to a tablet app.';
-  var CURVE_ORDER_CO = [CURVE_CO, 'Stonebridge Builders (fictional) has moved its timesheets from paper to a phone app.', 'Inlet Mechanical (fictional) has moved its daily reports from a notebook to a tablet app.', 'Coastline Steel Works (fictional) has moved its hazard cards from paper to a tablet app.', 'Lakeview Concrete Forming (fictional) has moved its pre-pour checklist from paper to a tablet app.'];
+  var CURVE_ORDER_CO = [CURVE_CO, 'Stonebridge Builders (fictional) has moved its timesheets from paper to a phone app.', 'Quorvale Mechanical (fictional) has moved its daily reports from a notebook to a tablet app.', 'Coastline Steel Works (fictional) has moved its hazard cards from paper to a tablet app.', 'Lakeview Concrete Forming (fictional) has moved its pre-pour checklist from paper to a tablet app.'];
   /* Level 1 uses plain quotes only. Level 2 always deals a trying-out quote that also complains, which is the harder call. */
   function curveBank(level) {
     return QUOTES.map(function (list, k) {
@@ -469,7 +469,7 @@
     { co: 'Northshore Pipe and Steel', what: 'filled in their hazard card on the tablet' },
     { co: 'Stonebridge Builders', what: 'put their timesheet in the phone app' },
     { co: 'Coastline Steel Works', what: 'used the new tool sign-out board' },
-    { co: 'Inlet Mechanical', what: 'logged their daily report in the app' },
+    { co: 'Quorvale Mechanical', what: 'logged their daily report in the app' },
     { co: 'Lakeview Concrete Forming', what: 'used the new pre-pour checklist' }
   ];
   function adoptData(R) {
@@ -570,7 +570,7 @@
     { co: 'Coastline Steel Works', s: ['Starting Monday, every power tool gets signed out on the board by the crib.', 'We lost two grinders and a mag drill last month, and nobody knew who had them.', 'You write your name and the time when you take a tool, and wipe it off when you bring it back.', 'The board goes up Friday, and we use it from Monday.', 'I will walk each of you through it the first time you take a tool.', 'If the board slows you down, tell me what is in the way and we will fix it.'] },
     { co: 'Lakeview Concrete Forming', s: ['For every crane lift on this job, we use radio channel 4 only.', 'Last week two crews talked over each other on channel 2 during a lift.', 'Riggers and the signal person switch to channel 4 before the first lift of the day.', 'This starts tomorrow at 7:00.', 'I have marked channel 4 on every radio, and there is a card on each radio with the steps.', 'Any questions, ask me before the first lift.'] },
     { co: 'Riverbend Decks', s: ['From now on, the last 15 minutes of each shift is clean-up for everyone.', 'Offcuts and screws on the lawn have cost us two callbacks this month.', 'You clean your own area and put your tools back in the trailer before you leave.', 'It starts today at 3:15.', 'There is a rake, a magnet sweeper and bins on every job now.', 'If 15 minutes is not enough on a job, tell me and we will look at it.'] },
-    { co: 'Inlet Mechanical', s: ['On new copper water lines, we switch from soldering to press fittings.', 'Pressing needs no open flame, so we stop needing hot work permits on those lines.', 'You learn the press tool and mark every pipe for depth before you press.', 'The first job with press fittings starts on the 15th.', 'Each of you gets a morning on the bench with the press tool and a journeyperson before the 15th.', 'Bring your questions to Friday’s toolbox talk, or call me.'] },
+    { co: 'Quorvale Mechanical', s: ['On new copper water lines, we switch from soldering to press fittings.', 'Pressing needs no open flame, so we stop needing hot work permits on those lines.', 'You learn the press tool and mark every pipe for depth before you press.', 'The first job with press fittings starts on the 15th.', 'Each of you gets a morning on the bench with the press tool and a journeyperson before the 15th.', 'Bring your questions to Friday’s toolbox talk, or call me.'] },
     { co: 'Coastline Steel Works', s: ['From Monday, scrap steel goes in three bins: plate, pipe, and mixed.', 'Sorted scrap sells for more, and the money goes to the shop’s safety boots fund.', 'You drop each offcut in the right bin instead of the one big bin.', 'The bins arrive Friday, and sorting starts Monday.', 'Each bin has a sign with photos of what goes in it.', 'If you are not sure where a piece goes, ask me or the shop lead.'] },
     { co: 'Stonebridge Builders', s: ['At the Kestrel Ridge lot, the daily log goes in the app, not the notebook.', 'The notebook gets left in the truck, and the office needs the log the same day.', 'You fill in the same weather, crew and work lines, plus one photo.', 'The notebook stops at the end of this week.', 'The lead hand will sit with each of you for your first log.', 'Questions go to the lead hand, or to the office line.'] }
   ];

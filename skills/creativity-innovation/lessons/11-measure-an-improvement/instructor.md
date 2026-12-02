@@ -76,4 +76,4 @@ Optional block, not part of the 90-minute session plan. Run it if time allows or
 
 ### Sources for the added sections
 
-- Northshore Pipe and Steel, Ridgeline Framing, Inlet Mechanical and all minutes, counts, costs and callbacks are fictional and written for this lesson.
+- Northshore Pipe and Steel, Ridgeline Framing, Quorvale Mechanical and all minutes, counts, costs and callbacks are fictional and written for this lesson.

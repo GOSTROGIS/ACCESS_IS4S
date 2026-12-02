@@ -37,7 +37,7 @@ To keep the numbers simple, the practice invoices in this lesson leave out provi
 
 ### Worked example: a lumber invoice
 
-Tidewater Supply (a fictional lumber yard) sends Riverbend Decks (a fictional contractor) an invoice dated Wednesday, March 3, 2027. The list price of the order is $4,800.00. Riverbend's contractor discount on lumber is 25%, and this month the yard takes a further 10% off. Terms are 2/10, n/30.
+Kelmorrow Supply (a fictional lumber yard) sends Riverbend Decks (a fictional contractor) an invoice dated Wednesday, March 3, 2027. The list price of the order is $4,800.00. Riverbend's contractor discount on lumber is 25%, and this month the yard takes a further 10% off. Terms are 2/10, n/30.
 
 1. Net price: $4,800.00 × 0.75 × 0.90 = $3,240.00
 2. GST: $3,240.00 × 0.05 = $162.00. Invoice total: $3,240.00 + $162.00 = $3,402.00

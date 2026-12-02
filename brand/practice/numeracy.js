@@ -14,8 +14,8 @@
     { co: 'Cedar Flats Builders', task: 'Hang drywall in a basement suite', m: [24, 60] },
     { co: 'Cedar Flats Builders', task: 'Insulate and vapour-barrier a basement', m: [12, 28] },
     { co: 'Cedar Flats Builders', task: 'Install the kitchen cabinets in a new house', m: [8, 20] },
-    { co: 'Inlet Mechanical', task: 'Rough in the plumbing for a washroom', m: [10, 24] },
-    { co: 'Inlet Mechanical', task: 'Replace a sump pump and its piping', m: [6, 14] },
+    { co: 'Quorvale Mechanical', task: 'Rough in the plumbing for a washroom', m: [10, 24] },
+    { co: 'Quorvale Mechanical', task: 'Replace a sump pump and its piping', m: [6, 14] },
     { co: 'Tidewater Electric', task: 'Pull wire and set boxes for a small renovation', m: [12, 30] },
     { co: 'Coastline Steel Works', task: 'Weld and grind 10 handrail sections', m: [20, 40] },
     { co: 'Coastline Steel Works', task: 'Fabricate a pair of steel stair stringers', m: [10, 24] }
@@ -26,11 +26,11 @@
     { co: 'Cedar Flats Builders', task: 'Form and pour the basement walls', m: [5, 10] },
     { co: 'Cedar Flats Builders', task: 'Tape, mud and sand the drywall in a house', m: [4, 8] },
     { co: 'Riverbend Decks', task: 'Get roof trusses delivered after the order goes in', m: [8, 15] },
-    { co: 'Inlet Mechanical', task: 'Install the heating system in a new house', m: [4, 9] }
+    { co: 'Quorvale Mechanical', task: 'Install the heating system in a new house', m: [4, 9] }
   ];
   var JOBS3 = [
     { co: 'Cedar Flats Builders', job: 'a detached garage', acts: ['Footings and slab', 'Frame the walls and set the trusses', 'Roofing and siding'] },
-    { co: 'Inlet Mechanical', job: 'a washroom renovation', acts: ['Demolition', 'Rough-in plumbing', 'Tile and fixtures'] },
+    { co: 'Quorvale Mechanical', job: 'a washroom renovation', acts: ['Demolition', 'Rough-in plumbing', 'Tile and fixtures'] },
     { co: 'Coastline Steel Works', job: 'a steel handrail', acts: ['Shop fabrication', 'Prime and deliver', 'Install on site'] }
   ];
   var UNIT = { h: { unit: 'h', units: ['h'], unitName: 'crew-hours', word: 'crew-hours' }, days: { unit: 'days', units: ['days'], unitName: 'working days', word: 'working days' } };
@@ -267,7 +267,7 @@
     { co: 'Cedar Flats Builders', task: 'hang drywall board in a new house', unit: 'm²', per: 'm² per worker-hour', q: [200, 2000], r: [4, 10] },
     { co: 'Salal Fencing', task: 'build a board fence around a school yard', unit: 'm', per: 'metres per worker-hour', q: [50, 400], r: [2, 6] },
     { co: 'Tidewater Electric', task: 'drill and set concrete anchors for a cable tray', unit: 'anchors', per: 'anchors per worker-hour', q: [50, 600], r: [8, 15] },
-    { co: 'Inlet Mechanical', task: 'hang pipe hangers in a parkade', unit: 'hangers', per: 'hangers per worker-hour', q: [50, 500], r: [4, 12] }
+    { co: 'Quorvale Mechanical', task: 'hang pipe hangers in a parkade', unit: 'hangers', per: 'hangers per worker-hour', q: [50, 500], r: [4, 12] }
   ];
   function prodItem(R, level, form) {
     var j = R.pick(PROD), Q, Rt, t = 0;
@@ -310,7 +310,7 @@
   /* numeracy-crew-days: a bigger crew is not proportionally faster (this company's efficiency table) */
   var CREWJOB = [
     ['Cedar Flats Builders', 'frame the walls of a two-storey house'], ['Riverbend Decks', 'build a large wraparound deck'],
-    ['Coastline Steel Works', 'install a steel mezzanine railing'], ['Inlet Mechanical', 'rough in the plumbing for a six-unit row house'],
+    ['Coastline Steel Works', 'install a steel mezzanine railing'], ['Quorvale Mechanical', 'rough in the plumbing for a six-unit row house'],
     ['Lakeview Concrete Forming', 'form the walls of a basement']
   ];
   reg('numeracy-crew-days', 'Crew size, efficiency and working days', [2], null, function (R) {
@@ -349,7 +349,7 @@
       ['Shop fabrication', [['Cut and fit the tube', 8, 24, 600, 2000], ['Weld the sections', 16, 40, 1200, 3500], ['Grind the welds', 6, 16, 400, 1200], ['Prime the sections', 4, 10, 300, 900]]],
       ['Site install', [['Deliver to site', 2, 4, 200, 500], ['Drill and set anchors', 4, 10, 300, 900], ['Bolt up the sections', 6, 16, 500, 1400], ['Touch-up paint', 2, 6, 150, 450]]],
       ['Close-out', [['Inspection', 1, 3, 150, 450], ['As-built note', 1, 2, 100, 250], ['Handover to the owner', 1, 2, 100, 250], ['Site cleanup', 2, 4, 100, 350]]]] },
-    { co: 'Inlet Mechanical', job: 'a washroom rough-in', parents: [
+    { co: 'Quorvale Mechanical', job: 'a washroom rough-in', parents: [
       ['Drainage', [['Drain and vent piping', 8, 20, 800, 2500], ['Floor drain', 2, 5, 200, 600], ['Clean-out', 1, 3, 100, 350], ['Drain test', 1, 3, 100, 300]]],
       ['Water supply', [['Hot and cold lines', 6, 14, 600, 1800], ['Shut-off valves', 1, 4, 150, 450], ['Hose bibb', 1, 2, 100, 250], ['Pressure test', 1, 3, 100, 300]]],
       ['Fixtures and close-out', [['Set the fixtures', 6, 14, 700, 2500], ['Final inspection', 1, 2, 150, 400], ['Cleanup', 2, 4, 100, 300], ['Owner walk-through', 1, 2, 100, 200]]]] },
@@ -420,11 +420,11 @@
     'Riverbend Decks': RIVERBANDS,
     'Cedar Flats Builders': { ballpark: [30, 60], budget: [15, 35], firm: [5, 15] },
     'Coastline Steel Works': { ballpark: [35, 60], budget: [20, 35], firm: [10, 20] },
-    'Inlet Mechanical': { ballpark: [30, 65], budget: [20, 40], firm: [5, 20] },
+    'Quorvale Mechanical': { ballpark: [30, 65], budget: [20, 40], firm: [5, 20] },
     'Lakeview Concrete Forming': { ballpark: [35, 70], budget: [15, 40], firm: [5, 15] }
   };
   var RANGEJOB = [['Riverbend Decks', 'a deck with stairs'], ['Cedar Flats Builders', 'a detached garage'], ['Coastline Steel Works', 'a steel stair and landing'],
-    ['Inlet Mechanical', 'a boiler room upgrade'], ['Lakeview Concrete Forming', 'a basement foundation']];
+    ['Quorvale Mechanical', 'a boiler room upgrade'], ['Lakeview Concrete Forming', 'a basement foundation']];
   reg('numeracy-estimate-range', 'Write an estimate as a range', [2], null, function (R) {
     var stage = R.pick(['ballpark', 'budget', 'firm']), b = BANDS[stage], pr = R.pick(b.pairs), j = R.pick(RANGEJOB);
     pr = COBANDS[j[0]][stage];
@@ -851,7 +851,7 @@
 
   /* ============ Numeracy 41: how much progress can you claim ============ */
   var MILESTONES = [
-    { co: 'Inlet Mechanical', what: 'a run of pipe spools', ms: ['Cut', 'Fit', 'Weld', 'Test', 'Paint'] },
+    { co: 'Quorvale Mechanical', what: 'a run of pipe spools', ms: ['Cut', 'Fit', 'Weld', 'Test', 'Paint'] },
     { co: 'Coastline Steel Works', what: 'a stair and landing', ms: ['Cut and drill', 'Fit up', 'Weld', 'Grind and prime', 'Install'] },
     { co: 'Northshore Pipe and Steel', what: 'a pipe rack', ms: ['Cut', 'Fit', 'Weld', 'Inspect'] }
   ];
@@ -868,14 +868,14 @@
       budget = isH ? R.int(10, 200) : R.step(1000, 20000, 100);
       var status = R.pick(['started', 'started', 'finished', 'not started']);
       earned = status === 'finished' ? budget : status === 'not started' ? 0 : method === '50/50' ? budget / 2 : 0;
-      prompt = '<p>Inlet Mechanical (fictional) claims progress on a ' + (method === '0/100' ? 'small task that fits inside one week' : 'two-week task') + ' with the <b>' + method + '</b> rule: ' +
+      prompt = '<p>Quorvale Mechanical (fictional) claims progress on a ' + (method === '0/100' ? 'small task that fits inside one week' : 'two-week task') + ' with the <b>' + method + '</b> rule: ' +
         (method === '0/100' ? 'nothing until it is finished, then 100%.' : '50% when it starts, the other 50% when it finishes.') + ' The task\'s budget is <b>' + f(budget) + '</b>.</p>' +
         '<p>Status today: <b>' + (status === 'started' ? 'started, about two-thirds done' : status) + '</b>. How much progress can be claimed?</p>';
       st = [['Rule ' + method + '.', method === '0/100' ? '0 until finished, the full budget when finished.' : 'Half when started, the full budget when finished.'], ['Status: ' + status + '.', f(earned)]];
       if (status === 'started' && method === '0/100') fb.push({ value: budget / 2, hint: 'Under 0/100 there is no half credit. Nothing is claimed until the task is finished.' }, { value: budget * 2 / 3, hint: 'Under 0/100 a task is claimed only when it is finished, however far along it looks.' });
       if (status === 'started' && method === '50/50') fb.push({ value: budget * 2 / 3, hint: 'Under 50/50 a started task earns exactly half, however far along it looks.' }, { value: 0, hint: 'Under 50/50 the first half is claimed when the task starts.' });
     } else if (method === 'weighted') {
-      var M = R.pick(MILESTONES), w = M.co === 'Inlet Mechanical' ? [10, 20, 40, 15, 15] : weights(R, M.ms.length), done = R.int(1, M.ms.length - 1);
+      var M = R.pick(MILESTONES), w = M.co === 'Quorvale Mechanical' ? [10, 20, 40, 15, 15] : weights(R, M.ms.length), done = R.int(1, M.ms.length - 1);
       budget = isH ? 20 * R.int(1, 10) : R.step(1000, 20000, 100);
       var wd = sum(w.slice(0, done)); earned = budget * wd / 100;
       prompt = '<p>' + M.co + ' (fictional) claims progress on ' + M.what + ' with weighted milestones the company sets:</p>' +
@@ -917,7 +917,7 @@
 
   /* numeracy-cost-code-hours: add a week of time sheets by cost code */
   var CODESETS = [
-    { co: 'Inlet Mechanical', codes: [['210', 'Underground drain'], ['220', 'Water lines'], ['230', 'Vents'], ['240', 'Fixtures'], ['250', 'Testing']] },
+    { co: 'Quorvale Mechanical', codes: [['210', 'Underground drain'], ['220', 'Water lines'], ['230', 'Vents'], ['240', 'Fixtures'], ['250', 'Testing']] },
     { co: 'Coastline Steel Works', codes: [['310', 'Cut and fit'], ['320', 'Weld'], ['330', 'Grind and prime'], ['340', 'Site install'], ['350', 'Inspection']] },
     { co: 'Cedar Flats Builders', codes: [['410', 'Wall framing'], ['420', 'Roof framing'], ['430', 'Sheathing'], ['440', 'Windows and doors'], ['450', 'Cleanup']] }
   ];
@@ -967,7 +967,7 @@
     do { N = R.int(6, 20); hpu = R.int(4, 12); pl = R.int(2, N); dn = Math.max(1, Math.min(N, pl + R.int(-3, 2))); ah = Math.round(dn * hpu * R.dec(0.8, 1.3, 2)); } while ((ah === dn * hpu || dn === pl) && ++t < 50);
     var EV = dn * hpu, PV = pl * hpu, cpi = EV / ah, spi = EV / PV, BAC = N * hpu, fc = BAC / cpi;
     var ask = level === 2 ? R.pick(['ev', 'cpi', 'spi']) : R.pick(['cpi', 'fc', 'fc']);
-    var intro = '<p>Inlet Mechanical (fictional) is installing <b>' + N + ' identical pump skids</b>, budgeted at <b>' + hpu + ' labour hours each</b>. The schedule says ' + pl + ' should be done by now. The crew has finished <b>' + dn + '</b> and booked <b>' + ah + ' hours</b> so far.</p>';
+    var intro = '<p>Quorvale Mechanical (fictional) is installing <b>' + N + ' identical pump skids</b>, budgeted at <b>' + hpu + ' labour hours each</b>. The schedule says ' + pl + ' should be done by now. The crew has finished <b>' + dn + '</b> and booked <b>' + ah + ' hours</b> so far.</p>';
     var st = [['EV(h) = units done × hours per unit.', dn + ' × ' + hpu + ' = ' + EV + ' h'], ['PV(h) = units planned × hours per unit.', pl + ' × ' + hpu + ' = ' + PV + ' h'],
       ['CPI = EV(h) ÷ actual hours.', EV + ' ÷ ' + ah + ' = ' + nd(cpi, 3)], ['SPI = EV(h) ÷ PV(h).', EV + ' ÷ ' + PV + ' = ' + nd(spi, 3)],
       ['Forecast hours = budget hours ÷ CPI.', N + ' × ' + hpu + ' = ' + BAC + ' h, and ' + BAC + ' ÷ ' + nd(cpi, 3) + ' = ' + n(fc, 1) + ' h']];
@@ -1130,7 +1130,7 @@
     var E, lim, tc, t = 0;
     do { E = evSet(R); lim = R.pick([1.05, 1.1, 1.15]); tc = (E.BAC - E.EV) / (E.BAC - E.AC); } while (Math.abs(tc - lim) < 0.015 && ++t < 100);
     var need = tc > lim, ask = R.pick(['num', 'choice']);
-    var intro = '<p>Inlet Mechanical (fictional) is part way through a boiler room job.</p><p class="px-given">BAC ' + dol(E.BAC) + ', EV ' + dol(E.EV) + ', AC ' + dol(E.AC) + '</p>' +
+    var intro = '<p>Quorvale Mechanical (fictional) is part way through a boiler room job.</p><p class="px-given">BAC ' + dol(E.BAC) + ', EV ' + dol(E.EV) + ', AC ' + dol(E.AC) + '</p>' +
       '<p>This company\'s rule: if the to-complete index is above <b>' + n(lim) + '</b>, the foreman asks for a change request instead of promising to catch up.</p>';
     var st = [['Work left = BAC − EV.', dol(E.BAC) + ' − ' + dol(E.EV) + ' = ' + dol(E.BAC - E.EV)], ['Money left = BAC − AC.', dol(E.BAC) + ' − ' + dol(E.AC) + ' = ' + dol(E.BAC - E.AC)],
       ['TCPI = work left ÷ money left.', dol(E.BAC - E.EV) + ' ÷ ' + dol(E.BAC - E.AC) + ' = ' + nd(tc, 3)],
@@ -1335,11 +1335,11 @@
     { co: 'Cedar Flats Builders', acts: [['Excavate and form footings', 1, 3, []], ['Pour footings and slab', 1, 3, [0]], ['Order roof trusses', 4, 10, [0]], ['Frame the walls', 2, 5, [1]], ['Set the trusses', 1, 2, [3, 2]], ['Roofing and siding', 3, 6, [4]]] },
     { co: 'Cedar Flats Builders', acts: [['Excavate and form footings', 1, 3, []], ['Pour footings and slab', 1, 3, [0]], ['Order roof trusses', 1, 1, [0]], ['Truss delivery', 4, 10, [2]], ['Frame the walls', 2, 5, [1]], ['Set the trusses', 1, 2, [4, 3]], ['Roofing and siding', 3, 6, [5]]] },
     { co: 'Cedar Flats Builders', acts: [['Excavate and form footings', 1, 3, []], ['Pour footings and slab', 1, 3, [0]], ['Order roof trusses', 1, 1, [0]], ['Truss delivery', 4, 10, [2]], ['Frame the walls', 2, 5, [1]], ['Set the trusses', 1, 2, [4, 3]], ['Install doors and windows', 1, 2, [4]], ['Roofing and siding', 3, 6, [5]], ['Final inspection', 1, 1, [6, 7]]] },
-    { co: 'Inlet Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 3, 10, [0]], ['Rough-in plumbing', 2, 4, [1]], ['Close in the walls', 2, 4, [3]], ['Set fixtures', 1, 3, [4, 2]]] },
-    { co: 'Inlet Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 1, 1, [0]], ['Fixture delivery', 3, 9, [2]], ['Rough-in plumbing', 2, 4, [1]], ['Inspection of rough-ins', 1, 1, [4]], ['Drywall and paint', 3, 5, [5]], ['Set fixtures', 1, 3, [6, 3]]] },
-    { co: 'Inlet Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 1, 1, [0]], ['Fixture delivery', 3, 9, [2]], ['Rough-in plumbing', 2, 4, [1]], ['Rough-in electrical', 1, 3, [1]], ['Inspection of rough-ins', 1, 1, [4, 5]], ['Drywall and paint', 3, 5, [6]], ['Set fixtures', 1, 3, [7, 3]]] }
+    { co: 'Quorvale Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 3, 10, [0]], ['Rough-in plumbing', 2, 4, [1]], ['Close in the walls', 2, 4, [3]], ['Set fixtures', 1, 3, [4, 2]]] },
+    { co: 'Quorvale Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 1, 1, [0]], ['Fixture delivery', 3, 9, [2]], ['Rough-in plumbing', 2, 4, [1]], ['Inspection of rough-ins', 1, 1, [4]], ['Drywall and paint', 3, 5, [5]], ['Set fixtures', 1, 3, [6, 3]]] },
+    { co: 'Quorvale Mechanical', acts: [['Lay out the washroom', 1, 1, []], ['Demolition', 1, 3, [0]], ['Order fixtures', 1, 1, [0]], ['Fixture delivery', 3, 9, [2]], ['Rough-in plumbing', 2, 4, [1]], ['Rough-in electrical', 1, 3, [1]], ['Inspection of rough-ins', 1, 1, [4, 5]], ['Drywall and paint', 3, 5, [6]], ['Set fixtures', 1, 3, [7, 3]]] }
   ];
-  var NETCOS = ['Riverbend Decks', 'Cedar Flats Builders', 'Inlet Mechanical'];
+  var NETCOS = ['Riverbend Decks', 'Cedar Flats Builders', 'Quorvale Mechanical'];
   /* small: the six-activity networks (level 2). Otherwise the bigger networks, which have an order and delivery chain. */
   function makeNet(R, small) {
     var job = R.pick(NETTPL.filter(function (j) { return small ? j.acts.length === 6 : j.acts.length > 6; })), A, t = 0;
@@ -2501,7 +2501,7 @@
     } while (claim < 5000 && ++t < 100);
     var co = R.step(1000, 8000, 500), prev = sum(lines.map(function (l) { return l.v * l.pv / 100; })), todate = sum(lines.map(function (l) { return l.v * l.now / 100; })) + co;
     var cl = todate - prev, hb = cl * 0.1, net = cl - hb, gst = net * 0.05, due = net + gst;
-    var trade = sov[0] === 'Floor framing' ? 'framing' : sov[0] === 'Footings' ? 'concrete' : 'plumbing', subName = trade === 'framing' ? 'Coastline Framing (fictional)' : trade === 'plumbing' ? 'Inlet Mechanical (fictional)' : 'A concrete subcontractor (fictional)';
+    var trade = sov[0] === 'Floor framing' ? 'framing' : sov[0] === 'Footings' ? 'concrete' : 'plumbing', subName = trade === 'framing' ? 'Coastline Framing (fictional)' : trade === 'plumbing' ? 'Quorvale Mechanical (fictional)' : 'A concrete subcontractor (fictional)';
     var given = tbl(['Line', 'Value', 'Done, last month → now'], lines.map(function (l) { return [l.nm, dol(l.v), l.pv + '% → ' + l.now + '%']; }).concat([['CO-1 (approved)', dol(co), '0% → 100%']]));
     return { type: 'table', level: 2, prompt: '<p>' + subName + ' has a ' + trade + ' subcontract with Northbank Builders (fictional). Here is the schedule of values for this month\'s claim. Change order CO-1 was approved and the work was done this month.</p>' + given +
         '<p>Fill in the claim, to the cent. Holdback is 10% of this month\'s claim. GST is 5% of the claim less holdback.</p>',
@@ -2546,7 +2546,7 @@
     var after1 = list * (1 - d1 / 100), net = after1 * (1 - d2 / 100);
     var inv = Date.UTC(2027, R.int(0, 11), R.int(1, 28)), off = R.pick([R.int(3, win - 1), win, win + 1, R.int(win + 2, 25)]), pay = inv + off * DAY, inside = off <= win;
     var due = inside ? r2(net * (1 - cd / 100)) : r2(net), item = R.pick(YARDITEMS), last = inv + win * DAY;
-    var intro = '<p>Tidewater Supply (fictional) sells Riverbend Decks (fictional) ' + item + '. The list price is <b>' + dc(list) + '</b>. Riverbend\'s contractor discount on this product line is <b>' + d1 + '%</b>' + (two ? ', and Tidewater gives a further <b>' + d2 + '%</b> on this order' : '') +
+    var intro = '<p>Kelmorrow Supply (fictional) sells Riverbend Decks (fictional) ' + item + '. The list price is <b>' + dc(list) + '</b>. Riverbend\'s contractor discount on this product line is <b>' + d1 + '%</b>' + (two ? ', and Tidewater gives a further <b>' + d2 + '%</b> on this order' : '') +
       '. The invoice is dated <b>' + dateText(inv) + '</b> with terms <b>' + cd + '/' + win + ', n/30</b>: ' + cd + '% off if paid within ' + win + ' days, the full amount due in 30 days. All amounts are before GST.</p>';
     var nSteps = [['Price after the first discount = list × (1 − ' + d1 + '%).', dc(list) + ' × ' + trim(1 - d1 / 100, 2) + ' = ' + dc(after1)]];
     if (two) nSteps.push(['The second discount comes off the already-reduced price.', dc(after1) + ' × ' + trim(1 - d2 / 100, 2) + ' = ' + dc(net)]);
@@ -2557,7 +2557,7 @@
     var fbDue = inside ? [{ value: net, hint: 'Paid on day ' + off + ', inside the ' + win + ' days, so take the ' + cd + '% off.' }] : [{ value: net * (1 - cd / 100), hint: off === win + 1 ? 'Count again. Day 1 is the day after the invoice date, so this payment is on day ' + off + ', one day late for the discount.' : 'The payment is on day ' + off + ', after the ' + win + '-day window. No cash discount.' }];
     if (two) fbDue.push({ value: list * (1 - (d1 + d2) / 100) * (inside ? 1 - cd / 100 : 1), hint: 'Do not add the trade discounts. The second comes off the already-reduced price.' });
     if (form === 'due') return money({ level: two ? 3 : 2, prompt: intro + '<p>Riverbend pays on <b>' + dateText(pay) + '</b>. How much does it pay?</p>', label: 'Amount paid', answer: due, steps: nSteps.concat(dSteps), answerText: dc(due), feedback: fbDue });
-    return { type: 'table', level: 3, prompt: intro + '<p>Riverbend pays on <b>' + dateText(pay) + '</b>. Fill in the table, to the cent. Write 0 for the cash discount if none applies.</p>', caption: 'Invoice from Tidewater Supply', head: ['Line', 'Amount'],
+    return { type: 'table', level: 3, prompt: intro + '<p>Riverbend pays on <b>' + dateText(pay) + '</b>. Fill in the table, to the cent. Write 0 for the cash discount if none applies.</p>', caption: 'Invoice from Kelmorrow Supply', head: ['Line', 'Amount'],
       rows: [['After the ' + d1 + '% discount', $cell(after1)], ['Net price', $cell(net)], ['Cash discount', $cell(net - due)], ['Amount paid', $cell(due)]], steps: nSteps.concat(dSteps).concat([['Cash discount = net − amount paid.', dc(net) + ' − ' + dc(due) + ' = ' + dc(net - due)]]),
       answerText: 'After first discount ' + dc(after1) + ', net ' + dc(net) + ', cash discount ' + dc(net - due) + ', paid ' + dc(due),
       feedback: [{ cell: 1, value: list * (1 - (d1 + d2) / 100), hint: 'Do not add the two discounts. The second comes off the already-reduced price.' }].concat(inside ? [{ cell: 2, value: 0, hint: 'Paid on day ' + off + ', inside the window, so the ' + cd + '% applies.' }] : [{ cell: 2, value: r2(net * cd / 100), hint: off === win + 1 ? 'Day 1 is the day after the invoice date, so this is day ' + off + ', one day late.' : 'Paid after the window, so no cash discount.' }]) };

@@ -143,7 +143,7 @@ d) A learner rounds a) to $8,500. What is wrong with that for an early estimate?
 
 ______________________________________________
 
-**Task 4** (level 2-3). Inlet Mechanical (fictional) has five past jobs of the same kind.
+**Task 4** (level 2-3). Quorvale Mechanical (fictional) has five past jobs of the same kind.
 
 | Job | Estimated hours | Actual hours |
 |---|---:|---:|

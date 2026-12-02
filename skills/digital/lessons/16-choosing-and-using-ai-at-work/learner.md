@@ -233,7 +233,7 @@ The same goes for using AI on bigger jobs. An AI draft of a risk list ([Problem-
 
 ### Does it pay? A worked example
 
-Inlet Mechanical (fictional) tries its approved AI assistant for daily reports. All numbers are practice numbers for this company.
+Quorvale Mechanical (fictional) tries its approved AI assistant for daily reports. All numbers are practice numbers for this company.
 
 - Each report takes 12 minutes less. Each of the 2 people writes 5 reports a week. Count 4 weeks in a month.
 - Wage cost is $40 an hour. The tool costs $40 per person per month. Each person needs 2 hours of training in the first month.

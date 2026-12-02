@@ -62,4 +62,4 @@ During this session we covered:
 
 - Government of Canada, "Skill components and proficiency levels," Problem solving components 3 (break down the issue into smaller parts, identify possible cause-and-effect linkages), 4 (create multiple options for action, consider the short- and long-term implications of different options) and 5 (use thinking strategies to choose the best course of action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09
 
-This lesson states no rules or regulations and names no ticket. Northshore Pipe and Steel, Inlet Mechanical, Coastline Steel Works, all station rates, shift lengths, switch times, crew plans and waiting costs are fictional job data for practice.
+This lesson states no rules or regulations and names no ticket. Northshore Pipe and Steel, Quorvale Mechanical, Coastline Steel Works, all station rates, shift lengths, switch times, crew plans and waiting costs are fictional job data for practice.

@@ -191,7 +191,7 @@
 
   /* ---------------- does a tool trial pay? ---------------- */
   var TRIALS = [
-    { co: 'Inlet Mechanical', task: 'writing the daily site report' },
+    { co: 'Quorvale Mechanical', task: 'writing the daily site report' },
     { co: 'Coastline Steel Works', task: 'writing up weld inspection notes' },
     { co: 'Stonebridge Builders', task: 'drafting material takeoffs from drawings' },
     { co: 'Lakeview Concrete Forming', task: 'writing the pour log' },

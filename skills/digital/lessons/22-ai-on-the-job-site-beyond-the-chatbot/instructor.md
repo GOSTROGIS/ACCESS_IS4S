@@ -65,7 +65,7 @@ Time check: 3 + 2 + 3 + 55 + 6 + 6 = 75 min.
 - Some learners may already have been recorded at work and feel strongly about it. Keep the talk on what the law says and what a worker can ask. If a learner has a specific complaint, point them privately to oipc.bc.ca and, if they have one, their union.
 - The grade-control example says "some excavators". Systems differ: some only show the operator where the bucket is, others move it. If an operator in the room knows a system, let them explain it.
 - Task 2 and the practice set treat any torque, structural, electrical, gas, legal or money figure from AI as something a qualified person must verify. [Lesson 11](../11-how-ai-chatbots-work/learner.html)'s check-it loop is the same idea.
-- The tool examples (Inlet Mechanical, the box-count app, the loader warning, the pump truck story in the opening) are fictional.
+- The tool examples (Quorvale Mechanical, the box-count app, the loader warning, the pump truck story in the opening) are fictional.
 
 ## Sources
 
