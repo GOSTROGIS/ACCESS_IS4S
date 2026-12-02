@@ -6,7 +6,7 @@ Learning materials for ACCESS Indigenous Skills4Success, organized by the nine S
 
 ## IS4S Skills for Success
 
-Each skill has its own folder with a skill page, the learner chapter, the teaching chapter and answer guidance from the nine-skills books, plus any tools for that skill.
+Each skill has its own folder with a skill page, the learner chapter, the teaching chapter and answer guidance from the Skills for Success books, plus any tools for that skill.
 
 | # | Skill | Chapters | Tools |
 |---|---|---|---|
@@ -32,15 +32,21 @@ skills/
   reading/  writing/  numeracy/  digital/  problem-solving/
   communication/  collaboration/  adaptability/  creativity-innovation/
     index.html             skill page
-    learner.*  teaching.*  answers.*    chapters from the nine-skills books
+    learner.*  teaching.*  answers.*    chapters from the Skills for Success books
   numeracy/  hub/  shape-canvas/  calculators/  books/
   digital/   ai-literacy/  practice-desk/
-textbook/                  full nine-skills books, shared chapters, figures and research
+textbook/                  full Skills for Success books, shared chapters, figures and research
 programs/
   carpentry/intake-142/    Carpentry Foundation cohort at KPU
   carpentry/bcbc-part-9/   BC Building Code Part 9 plates
 source/                    build scripts and tests (not part of the website)
 ```
+
+## Download an individual section
+
+Use **Download individual sections** on the home page, or **Download this section** on any skill page. Each ZIP contains that skill’s chapters, lessons and tools, including instructor material and required shared assets. Extract the entire ZIP and open `START-HERE.html`. Links to other sections open the live website and need internet access. The Numeracy pack includes the complete web books; its large PDF books remain separate online downloads. Some interactive browser features may need a local web server. Browser-saved progress is not included. Instructor prompts remain, but these public files are not secure access control.
+
+Rebuild the packages after changing materials with `python3 source/site/build_downloads.py`. The normal `source/site/build_pages.py` build also regenerates them.
 
 ## Get the latest version
 
@@ -86,8 +92,14 @@ The [Exercise Book web edition](skills/numeracy/books/ACCESS-Trades-Numeracy-Exe
 
 ## Updating the site
 
-- **Nine-skills books.** They are written and built in [GOSTROGIS/Business](https://github.com/GOSTROGIS/Business/tree/main/curriculum/skills-for-success). After a rebuild there, clone Business and run `python3 source/textbook/sync.py /path/to/Business`. It copies the books here, splits the chapters into the skill folders and rewrites every link. `source/textbook/SOURCE.json` records the Business commit. Build, validation and research records stay in Business, so only the curriculum is published here.
+- **Skills for Success books.** They are written and built in [GOSTROGIS/Business](https://github.com/GOSTROGIS/Business/tree/main/curriculum/skills-for-success). After a rebuild there, clone Business and run `python3 source/textbook/sync.py /path/to/Business`. It copies the books here, splits the chapters into the skill folders and rewrites every link. `source/textbook/SOURCE.json` records the Business commit. Build, validation and research records stay in Business, so only the curriculum is published here.
 - **Hub and skill pages.** Run `python3 source/site/build_pages.py` after a sync or after adding decks. Titles and introductions come from the chapters, and deck lists from the folders.
 - **Construction Operations tab.** Edit the files in `source/hub/conops/`, then run `python3 source/hub/conops/inject.py` to rebuild the tab inside the Numeracy Hub. The tab is not in the exam builder yet: its tasks can be practised on the tab, but the exam builder does not draw questions from it.
 - **Links.** `python3 source/check-links.py` reports any relative link that points at a missing file.
 - **Old addresses.** `404.html` holds the list of moved folders. GitHub Pages shows it for any missing address, and it forwards old links (pages, PDFs and plates) to their new place.
+
+## Local coding assistant
+
+Run [Open Ollama Tools.cmd](Open%20Ollama%20Tools.cmd) from a Windows checkout to open a developer chat with this repository selected. The launcher looks for the shared Ollama Tools installation alongside your repository collection. For a different location, set `OLLAMA_TOOLS_DIR` to the folder containing `Start Ollama Tools.cmd`.
+
+The companion runs with the [Ollama](https://ollama.com/) model runtime on your computer.

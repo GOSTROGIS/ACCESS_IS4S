@@ -6,6 +6,7 @@
 <title>Look up prices, flag a budget and check a loan in Excel · Learner · Digital</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script defer src="../../../../brand/student-guide.js"></script>
 </head>
 <body>
 <header class="site-head">
@@ -63,6 +64,7 @@
 <h3>PMT: the payment on a loan</h3>
 <p><code>=PMT(rate per payment, number of payments, amount borrowed)</code></p>
 <ul>
+<li>For this practice loan, assume a fixed nominal annual rate divided by 12, equal payments at the end of each month, no fees and no balance remaining after the last payment. Real loan terms may differ.</li>
 <li>Keep the units the same. For monthly payments, divide the yearly rate by 12 and multiply the years by 12.</li>
 <li>PMT shows the payment as a negative number, because it is money going out. Put a minus sign in front, <code>=-PMT(...)</code>, to show it as a positive number.</li>
 <li>PMT includes principal and interest. It does not include taxes or fees.</li>
@@ -80,7 +82,7 @@
 <hr />
 <p><strong>Task 3</strong> (level 2) The budget for this order is in E8. In E9, enter an IF formula that shows <code>Over budget</code> or <code>OK</code>. What does it show? By how much is the order over or under?</p>
 <hr />
-<p><strong>Task 4</strong> (level 2) The foreman says one box of deck screws is enough. Change the quantity in B4 from 2 to 1. Write the new total and what E9 shows now. Save as <code>v2</code>.</p>
+<p><strong>Task 4</strong> (level 2) The foreman says one box of deck screws is enough. Save a copy as <code>v2</code> before editing and confirm it is open. Change the quantity in B4 from 2 to 1. Write the new total and what E9 shows now. Save as <code>v2</code>.</p>
 <hr />
 <p><strong>Task 5</strong> (level 2) In F2, enter <code>=IF(B2&gt;10,"Bulk","")</code> and copy it down to F6. Which rows say Bulk? Why does row 2, with exactly 10 pieces, not say Bulk? How would you change the formula so that 10 counts as bulk?</p>
 <hr />
@@ -91,7 +93,7 @@
 <p><strong>Task 8</strong> (level 3) On the <strong>Loan</strong> sheet, a small contractor is checking a truck loan: $30,000 at a practice rate of 6% a year for 5 years, paid monthly. In B5 enter <code>=-PMT(B3/12,B4*12,B2)</code>. In B6 find the total of all payments, and in B7 the interest paid. Write all three.</p>
 <hr />
 <p><strong>Task 9</strong> (level 3) Change B4 to 4 years, then to 3 years. Fill in the table. Which loan costs less in total? Which has the lower monthly payment? Write one sentence about which you would choose for a new business with a tight monthly budget, and why.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 1: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>Years</th>
@@ -143,7 +145,7 @@
 <p>The test elevations do not need to be real. Start at 0 so the arithmetic is easy to check in your head.</p>
 <p><strong>Task 10</strong> (level 2) This uses the grade formula from <a href="../21-run-and-change-a-python-script/learner.html">Lesson 21</a>, Task 8: grade (%) = (end elevation − start elevation) ÷ horizontal distance × 100.</p>
 <p>Add a new sheet to your workbook and name it <code>Grade test</code>. Type this table into A1 to F5:</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 2: Make a test table. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <td></td>

@@ -1,5 +1,7 @@
 # Perimeter and area with openings and cut-outs
 
+Sheet and stock counts below use the lesson's net-quantity assumptions. They are minimum estimates, not verified cutting layouts or complete purchase orders.
+
 ## Task 1 (level 1)
 
 a) P = 2 × (12,200 + 8,500) = 2 × 20,700 = **41,400 mm**
@@ -80,4 +82,4 @@ d) 37 400 mm is the **centreline** perimeter, the line down the middle of the wa
 
 a) Walking around: 9 600 + (7 200 − 2 400) + 3 600 + 2 400 + (9 600 − 3 600) + 7 200 = 9 600 + 4 800 + 3 600 + 2 400 + 6 000 + 7 200 = **33 600 mm**. This is the same as 2 × (9 600 + 7 200) = 33 600 mm. The helper got 33 600 + 4 800 = 38 400 mm. The mistake: a notch cut out of a corner is not a recess with walls on both sides. Its two new walls replace the two pieces of wall that were cut away, so it adds nothing.  
 b) The L shape has 6 corners: 5 outside corners and 1 inside corner. 5 − 1 = 4 more outside corners, so take off 4 × 2 = 8 wall thicknesses: 33 600 − 8 × 150 = 33 600 − 1 200 = **32 400 mm** (32.4 m)  
-c) Gross wall area: 32.4 × 2.4 = 77.76 m². Openings: 2.4 × 2.1 = 5.04 m² and 0.9 × 2.1 = 1.89 m². Net: 77.76 − 5.04 − 1.89 = **70.83 m²**. One sheet: 1.2 × 2.4 = 2.88 m². 70.83 ÷ 2.88 = 24.59. Round up: **25 sheets**
+c) Gross wall area: 32.4 × 2.4 = 77.76 m². Openings: 2.4 × 2.1 = 5.04 m² and 0.9 × 2.1 = 1.89 m². Net: 77.76 − 5.04 − 1.89 = **70.83 m²**. One sheet: 1.2 × 2.4 = 2.88 m². 70.83 ÷ 2.88 = 24.59. Round up: **25 sheets**, a minimum by area

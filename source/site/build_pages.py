@@ -4,7 +4,7 @@ Titles and introductions come from the textbook chapters in skills/<skill>/.
 File lists come from the folders themselves. Re-run after source/textbook/sync.py
 or after adding decks:  python3 source/site/build_pages.py
 """
-import html, json, os, re
+import html, importlib.util, json, os, re
 
 import markdown
 from pathlib import Path
@@ -79,6 +79,7 @@ main>*,nav{min-width:0}
 .prose th,.prose td{border:1px solid var(--line-strong);padding:8px 10px;text-align:left;vertical-align:top}
 .prose th{background:var(--gold-tint);font-family:var(--font-display)}
 .prose .table-wrap{overflow-x:auto}
+.prose .table-wrap:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .prose blockquote{margin:12px 0;padding:10px 16px;border-left:4px solid var(--gold);background:var(--gold-tint)}
 .prose code{font-size:.92em}
 .prose pre{max-width:100%;overflow-x:auto}
@@ -292,6 +293,12 @@ def chapter_cards(slug, prefix=''):
 
 EXTRAS = {
     'digital': [
+        ('Visual learning studio', 'visual-studio/index.html',
+         'Build a visual brief, explore a live SVG, frame an image and create a storyboard. Includes a source-backed creative tool library.',
+         [('Open the studio', 'visual-studio/index.html'), ('Explore the tools', 'visual-studio/index.html#sources')]),
+        ('Build a site through time', 'site-builder/index.html',
+         'Place Slipcurve objects, compare layouts across time and save a fictional site plan.',
+         [('Open site builder', 'site-builder/index.html'), ('Teaching guide', 'site-builder/guide.html')]),
         ('AI literacy lessons', 'ai-literacy/learner.html',
          'Claude, Claude Code, Cowork, ChatGPT and Codex activities, with real practice files.',
          [('Learner', 'ai-literacy/learner.html'), ('Instructor', 'ai-literacy/instructor.html'),
@@ -308,10 +315,24 @@ if (REPO / 'skills/writing/resume-builder/index.html').exists():
          'Build an ATS-safe trades résumé and cover letter, match it to a job posting, and download Word or PDF. Your work stays in your browser.',
          [('Open the builder', 'resume-builder/')])]
 
+# One shared studio connects visual practice to the skill being developed.
+# Cross-skill links become online links in each section's offline download.
+for slug, title, text in (
+    ('writing', 'Write a clear visual brief',
+     'Turn a purpose, audience and key details into a brief someone else can use.'),
+    ('communication', 'Explain an idea visually',
+     'Choose what your audience needs to see and organise a short visual explanation.'),
+    ('creativity-innovation', 'Try, compare and improve a visual idea',
+     'Explore visual choices, test an explanation and revise it for your audience.'),
+):
+    EXTRAS.setdefault(slug, []).append(
+        (title, '../digital/visual-studio/index.html', text,
+         [('Open the visual learning studio', '../digital/visual-studio/index.html')]))
+
 
 def books_section(root):
     t = f'{root}textbook/'
-    return ('<section><h2>The nine-skills books</h2><div class="grid">'
+    return ('<section><h2>Skills for Success</h2><div class="grid">'
             + card('Learner textbook', f'{t}learner-textbook.html', 'All nine skills in one book, with practice and response pages.',
                    [('Read online', f'{t}learner-textbook.html'), ('PDF', f'{t}learner-textbook.pdf'),
                     ('Start here', f'{t}learner/00-start-here.html')], 'gold')
@@ -337,7 +358,8 @@ def build_hub():
         if slug == 'numeracy':
             items += [('Numeracy Hub', 'skills/numeracy/hub/'), ('Shape Canvas', 'skills/numeracy/shape-canvas/')]
         if slug == 'digital':
-            items += [('AI lessons', 'skills/digital/ai-literacy/learner.html')]
+            items += [('AI lessons', 'skills/digital/ai-literacy/learner.html'),
+                      ('Visual learning studio', 'skills/digital/visual-studio/index.html')]
         if slug == 'writing' and (REPO / 'skills/writing/resume-builder/index.html').exists():
             items += [('Résumé builder', 'skills/writing/resume-builder/')]
         cards.append(card(f'<span class="num">{i}</span>{e(name)}', f'skills/{slug}/', subtitle(t), items))
@@ -360,6 +382,11 @@ def build_hub():
                        [('Trade page', 'programs/carpentry/'), ('Intake 142', 'programs/carpentry/intake-142/'),
                         ('BCBC Part 9 plates', 'programs/carpentry/bcbc-part-9/index.html'),
                         ('Math deck library', 'programs/carpentry/#decks')])
+                + card('Metal Fabrication', 'programs/metal-fabrication/',
+                       'The metal fabricator trade in BC, and each intake’s course: study modules with games for every course document, study guides with audio, Numeracy Hub modules and practice quizzes.',
+                       [('Trade page', 'programs/metal-fabrication/'), ('Intake 140', 'programs/metal-fabrication/intake-140/'),
+                        ('Course modules', 'programs/metal-fabrication/intake-140/course/index.html'),
+                        ('Study guides', 'programs/metal-fabrication/intake-140/study-guides/index.html')])
                 + '</div></section>')
     body = (f'<section><h2>The nine skills</h2><div class="grid">{"".join(cards)}</div></section>'
             + books_section('') + tools_section() + programs)
@@ -369,6 +396,33 @@ def build_hub():
 
 
 LESSON_ROLES = (('learner', 'Learner'), ('instructor', 'Instructor'), ('answers', 'Answers'))
+
+# Optional practice beside the lesson, without replacing its curriculum text.
+VISUAL_PRACTICE = {
+    ('digital', '10-short-presentation'): (
+        'story', 'Plan a visual story with a clear beginning, middle and ending.',
+        'Try the storyboard activity'),
+    ('writing', '10-site-memo-and-short-report'): (
+        'brief', 'Choose the audience, purpose and key details before writing your memo or report.',
+        'Build a clear brief'),
+    ('creativity-innovation', '10-sketch-your-idea'): (
+        'diagram', 'Explore how a labelled diagram helps another person understand your idea.',
+        'Explore a visual explanation'),
+    ('communication', '08-toolbox-talk'): (
+        'story', 'Plan what to show during your talk and put the key points in a useful order.',
+        'Plan the visuals for your talk'),
+}
+
+
+def visual_practice(slug, folder, role):
+    activity = VISUAL_PRACTICE.get((slug, folder)) if role == 'learner' else None
+    if not activity:
+        return ''
+    anchor, benefit, label = activity
+    href = f'../../../digital/visual-studio/index.html#{anchor}'
+    return ('<aside class="card gold" aria-labelledby="visual-practice-title">'
+            '<h2 id="visual-practice-title">Try it in the visual practice studio</h2>'
+            f'<p>{e(benefit)}</p><p><a href="{e(href)}">{e(label)}</a></p></aside>')
 
 
 def front(text):
@@ -392,7 +446,27 @@ def md_html(text):
     out = out.replace('<pre>', '<pre tabindex="0">')
     out = re.sub(r'<(div|figure) class="figure-art">',
                  r'<\1 class="figure-art" tabindex="0" role="group" aria-label="Figure, scroll sideways on a small screen">', out)
-    return out.replace('<table>', '<div class="table-wrap"><table>').replace('</table>', '</table></div>')
+    # Explicit focus works without JavaScript, including browsers that do not
+    # automatically put overflowing containers in the tab order. Keep the table
+    # semantics inside a separately named group; numbering distinguishes tables
+    # in the same section. A static page cannot reliably detect actual overflow,
+    # so short tables remain reachable too.
+    section, table_number = '', 0
+
+    def table_group(match):
+        nonlocal section, table_number
+        tag = match.group(0)
+        if re.match(r'<h[1-6]\b', tag):
+            section = ' '.join(html.unescape(re.sub(r'<[^>]+>', '', tag)).split())
+            return tag
+        if tag == '</table>':
+            return '</table></div>'
+        table_number += 1
+        name = f'Table {table_number}' + (f': {section}' if section else '')
+        label = name + '. Scroll horizontally if needed.'
+        return f'<div class="table-wrap" tabindex="0" role="group" aria-label="{e(label)}">{tag}'
+
+    return re.sub(r'<h[1-6]\b[^>]*>.*?</h[1-6]>|<table\b[^>]*>|</table>', table_group, out, flags=re.S)
 
 
 def lessons(slug):
@@ -432,7 +506,7 @@ def build_lessons(slug, name, i):
             page(f'{base}/{role}.html', f'{fm.get("title", folder)} · {label} · {name}', f'{name} · Lesson {folder[:2]} · {label}',
                  fm.get('title', folder), e(fm.get('summary', '')),
                  f'<nav aria-label="Lesson pages"><ul class="lesson-tabs">{tabs}</ul><ul class="lesson-meta">{meta}</ul></nav>'
-                 f'<article class="prose">{md_html(body)}</article>{steps}',
+                 f'{visual_practice(slug, folder, role)}<article class="prose">{md_html(body)}</article>{steps}',
                  crumb=(f'← {name}', '../../index.html'))
         items = [(l, f'lessons/{folder}/{r}.html') for r, l in LESSON_ROLES if (REPO / base / f'{r}.md').exists()]
         lvl = f' · Level {fm["level"]}' if fm.get('level') else ''
@@ -486,7 +560,7 @@ def build_numeracy_section():
     t = path.read_text(encoding='utf-8')
     ls = lessons_section('numeracy', 'Numeracy', 3)
     ls = f'<div class="wrap" style="padding-block:0 32px">{ls}</div>' if ls else ''
-    block = (f'{MARK[0]}\n<section class="wrap" style="padding-block:0 32px"><p class="nine-crumb"><a href="../../index.html">← {HUB}</a></p><h2>Numeracy in the nine-skills books</h2>'
+    block = (f'{MARK[0]}\n<section class="wrap" style="padding-block:0 32px"><p class="nine-crumb"><a href="../../index.html">← {HUB}</a></p><h2>Numeracy in the Skills for Success books</h2>'
              f'<div class="grid">{"".join(chapter_cards("numeracy"))}</div></section>\n{ls}{MARK[1]}')
     if MARK[0] in t:
         t = re.sub(re.escape(MARK[0]) + '.*?' + re.escape(MARK[1]), lambda _: block, t, flags=re.S)
@@ -661,6 +735,15 @@ def apply_gates():
     return n
 
 
+def add_project_workspaces():
+    """Keep Tools navigation on regenerated learning entry pages."""
+    source = REPO / 'source/storytold/runtime/local-intranet/prepare.py'
+    spec = importlib.util.spec_from_file_location('access_intranet_prepare', source)
+    prepare = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(prepare)
+    prepare.browser_links(REPO, [{'id': name} for name in prepare.LABELS], include_learners=False)
+
+
 def main():
     (REPO / 'brand/site.css').write_text(CSS, encoding='utf-8')
     # card styles for the Numeracy page, which keeps its own page styles
@@ -675,6 +758,16 @@ def main():
     n = build_carpentry()
     r = build_rubrics()
     g = apply_gates()
+    from build_downloads import main as build_downloads
+    add_project_workspaces()
+    for page in sorted((REPO / 'skills').rglob('learner.html')):
+        text = page.read_text(encoding='utf-8')
+        if 'brand/student-guide.js' in text or 'brand/access-project.js' in text:
+            continue
+        prefix = '../' * (len(page.relative_to(REPO).parts) - 1)
+        tag = f'<script defer src="{prefix}brand/student-guide.js"></script>'
+        page.write_text(text.replace('</head>', tag + '\n</head>', 1), encoding='utf-8')
+    build_downloads()
     print(f'built hub, 8 skill pages, Numeracy chapters, Carpentry page, {n} carpentry intake(s), {r} rubric page(s), {g} page(s) newly locked')
 
 

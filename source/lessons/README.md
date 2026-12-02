@@ -149,3 +149,23 @@ Each rubric file starts with `title` and `summary` front matter, then the `# ` t
 - At the end of `instructor.md`, a section `## How this is marked`: the link, the tasks it marks, the add-on row or rows, any line that applies only to this task, a link to the scoring guide (`../../../rubrics/instructor.html`), and the reminder "Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet."
 
 A rubric used by one lesson only (plus at most a capstone that links to it) is written in full in that lesson's `instructor.md` under `## How this is marked`, on the same scale. When a lesson starts or stops using a shared rubric, update the rubric's "Use it for" list too.
+
+## Check all nine skill sections
+
+After adding lessons or rebuilding the site, run:
+
+```sh
+python3 source/lessons/check_curriculum.py
+python3 -m unittest discover -s source/lessons -p 'test_*.py'
+python3 source/check-links.py skills
+python3 source/site/build_downloads.py
+python3 source/site/test_downloads.py
+```
+
+The curriculum check inspects every lesson directory, including folders the page builder would otherwise skip. It requires all three source and HTML roles, complete metadata, valid levels and duration, an instructor Sources section, links from the skill index, and navigation between lesson roles. It also requires the three core chapters for each of the nine skills. A failure exits nonzero.
+
+Passing these checks confirms structural consistency, not factual accuracy, source currency, learning quality, full accessibility, or correctness of every answer. Review those separately. Core chapter corrections belong in the canonical Business curriculum followed by `source/textbook/sync.py`; locally authored lesson corrections belong in their Markdown sources followed by the site build.
+
+The [systematic review record](REVIEW-SYSTEMATIC-2026-11-10.md) lists per-lesson coverage, corrections and remaining verification. Duplicate task numbers and learner/answer task-number parity are now checked automatically; this does not replace reviewing what an answer says.
+
+The download tests compare every packaged lesson and shared asset with current sources, accounting for offline-link rewriting. They reject stale text or assets even when the links still work. Rebuild the packs after source changes and publish the matching ZIPs with the generated pages.

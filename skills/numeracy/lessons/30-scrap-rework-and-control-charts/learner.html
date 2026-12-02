@@ -7,6 +7,7 @@
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
 <script src="../../../../brand/practice.js" defer></script>
+<script defer src="../../../../brand/student-guide.js"></script>
 </head>
 <body>
 <header class="site-head">
@@ -48,7 +49,7 @@
 <ul>
 <li>At set times, measure a small sample, for example 5 parts each hour, and plot the <strong>average</strong> of the sample as one point.</li>
 <li>The <strong>centre line</strong> is the average of all the sample averages.</li>
-<li>The <strong>upper control limit (UCL)</strong> and <strong>lower control limit (LCL)</strong> are set 3 standard deviations above and below the centre line. They come from the process's own past data, not from the drawing.</li>
+<li>The <strong>upper control limit (UCL)</strong> and <strong>lower control limit (LCL)</strong> are set 3 standard deviations above and below the centre line. For an X-bar chart, these are standard deviations of the sample averages, not of individual parts. The limits come from the process's own past data, not from the drawing.</li>
 </ul>
 <p><strong>Signals that something has changed.</strong> Stop and look for a cause when you see:</p>
 <ol>
@@ -64,7 +65,7 @@
 <li>R̄ (R-bar) = the average of the ranges.</li>
 <li>UCL = centre line + 0.577 × R̄ and LCL = centre line − 0.577 × R̄. The number 0.577 is a factor from a quality-control table for samples of 5.</li>
 </ul>
-<p>A second chart, the <strong>R chart</strong>, tracks the ranges. For samples of 5, its upper limit is 2.114 × R̄ and it has no lower limit. A range above that limit means the parts are spreading out more than normal.</p>
+<p>A second chart, the <strong>R chart</strong>, tracks the ranges. For samples of 5, its upper limit is 2.114 × R̄ and its lower control limit is 0. A range above that limit means the parts are spreading out more than normal.</p>
 <h3>Worked example 1: scrap and productivity</h3>
 <p>Northshore Rail Fab (fictional) cut and welded 400 brackets in a week. 20 were scrapped. 30 failed the first check and were reworked. The crew worked 100 labour hours, rework included. All costs are made up for practice.</p>
 <ol>
@@ -170,7 +171,7 @@ b) 288 good gusset plates are needed. The scrap rate is usually 4%.<br />
 c) 150 good brackets are needed. The scrap rate is usually 6%.<br />
 d) Check c): what is 6% scrap on your answer, and how many good parts are left?</p>
 <hr />
-<p><strong>Task 3</strong> (level 2-3). A crew of 3 works an 8-hour shift on a bracket line. They make 216 brackets. 12 are scrapped. 12 more need rework, which takes 0.25 h each. Each scrapped bracket has $6 of material and $4 of labour in it. Labour costs $48.00 an hour. All costs are made up for practice.</p>
+<p><strong>Task 3</strong> (level 2-3). A crew of 3 works an 8-hour shift on a bracket line. They make 216 brackets. 12 are scrapped. 12 more are successfully reworked during the same shift, taking 0.25 labour-hours each. Those rework hours are included in the crew's 24 labour-hours. Each scrapped bracket has $6 of material and $4 of labour in it. Labour costs $48.00 an hour. All costs are made up for practice.</p>
 <p>a) How many labour hours did the crew work?<br />
 b) How many good brackets came out? What is the labour productivity?<br />
 c) What would the productivity be with no scrap?<br />
@@ -260,7 +261,7 @@ d) Give one possible cause a lead hand could check on the saw.<br />
 e) After sample 3, a new helper wants to move the saw stop because 2,399.0 mm is "short". What do you tell them?</p>
 <hr />
 <p><strong>Task 5</strong> (level 3). A second saw cuts plates to a cut list length of 3,000 mm. The lead hand takes 4 samples of 5 plates.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 1: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>Sample</th>

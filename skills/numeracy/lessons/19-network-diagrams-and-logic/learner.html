@@ -7,6 +7,7 @@
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
 <script src="../../../../brand/practice.js" defer></script>
+<script defer src="../../../../brand/student-guide.js"></script>
 </head>
 <body>
 <header class="site-head">
@@ -74,7 +75,7 @@
 
 <p><strong>Day numbers.</strong> In these lessons, day numbers count <em>finished</em> working days. Day 0 is the start of the job. "End of day 4" is day 4. An activity that starts at day 4 is worked on during the 5th working day.</p>
 <p><strong>The four link types.</strong></p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 1: Key ideas. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>Link</th>
@@ -111,6 +112,7 @@
 </tbody>
 </table></div>
 <p>FS is by far the most common. SF is rare.</p>
+<p><strong>Practice only.</strong> Cure, stripping, waterproofing and overlap times on this page are scheduling examples, not safe-work limits. Use the approved specifications, inspections and supervisor or engineer directions on a real job.</p>
 <p><strong>Lag and lead.</strong> A <strong>lag</strong> is a wait added to a link, written as a plus number: FS+2 means "start 2 days after the predecessor finishes", for example to let concrete cure. A <strong>lead</strong> is an overlap, written as a minus number: FS−2 means "start 2 days before the predecessor finishes".</p>
 <p><strong>Timing rules for one link.</strong> ES is when an activity starts and EF is when it finishes. EF = ES + duration.</p>
 <ul>
@@ -212,12 +214,12 @@
 <li>Put the activities with no predecessors on the left.</li>
 <li>Place each other activity to the right of all its predecessors.</li>
 <li>Draw an arrow from each predecessor to its successor. Write the link type and lag on any arrow that is not plain FS.</li>
-<li>Check: every activity except the first has an arrow coming in, and every activity except the last has an arrow going out.</li>
+<li>Check every intended dependency. A network can have several starting or ending activities, as the garage example does. Connect them to common start/finish milestones when needed, and check that an unlinked activity is intentional rather than missing a dependency.</li>
 <li>Check that no arrow path loops back to an earlier box. A loop means "A waits for B and B waits for A", which can never be scheduled.</li>
 </ol>
 <h3>Worked example 1: the deck network</h3>
 <p>Riverbend Decks (a fictional company) has this predecessor table for a deck. Durations are in working days.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 2: Worked example 1: the deck network. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -476,7 +478,7 @@ e) The old electrical service must keep running until the new service is energiz
 f) The floor tile setter starts 1 day before the wall tile is finished.</p>
 <hr />
 <p><strong>Task 2</strong> (level 1-2). Use this predecessor table for a washroom renovation by a fictional contractor.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 3: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -578,7 +580,7 @@ c) Which activity is the biggest merge? Which activities are bursts?<br />
 d) Which activity starts the job, and which one ends it?</p>
 <hr />
 <p><strong>Task 3</strong> (level 2). Draw the activity-on-node network for the garage job. Write each activity's number, name and duration in its box.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 4: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -677,7 +679,7 @@ d) A slab pour finishes at day 10. Stripping follows FS+3 and takes 2 days.<br /
 e) The predecessor finishes at day 8. The successor follows FS−2 and takes 4 days.</p>
 <hr />
 <p><strong>Task 5</strong> (level 2-3). This predecessor table uses the activities and logic of a real Microsoft Project schedule for the parkade foundation of a six-storey wood-frame building.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 5: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -803,7 +805,7 @@ c) Activity 58 has two predecessors, both SS+2. What does that mean for the drai
 d) Activity 48 is a milestone with a duration of 0. Why is it useful?</p>
 <hr />
 <p><strong>Task 6</strong> (level 3). A fictional planner made this table for a storage shed. Find the logic errors and explain how to fix each one.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 6: Practice. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -881,7 +883,7 @@ d) Activity 48 is a milestone with a duration of 0. Why is it useful?</p>
 <li><strong>Work typed as a lag.</strong> A lag is waiting time that needs nobody, such as concrete curing. An inspection, a test or a delivery is real work by real people. Typed as a lag, it <strong>hides a crew and an inspector</strong>: nobody books the inspector, and if the inspection slips the schedule cannot show why.</li>
 </ul>
 <p><strong>Task 7</strong> (level 2). A fictional planner made this table for a washroom renovation. Find three logic errors. For each one, name the error, say what it does to the finish date, and say how to fix it.</p>
-<div class="table-wrap"><table>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Table 7: Find the logic errors. Scroll horizontally if needed."><table>
 <thead>
 <tr>
 <th>ID</th>
