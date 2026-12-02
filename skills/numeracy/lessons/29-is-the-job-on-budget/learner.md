@@ -172,3 +172,32 @@ ______________________________________________
 3. A job has 10 sections budgeted at $500 each. Four are done. What is the earned value?
 4. BAC is $10,000 and CPI is 0.8. What is the estimate at completion?
 5. Why is a short take-off quantity a problem even if the crew works at the estimate rate?
+
+## Money still needed, and which forecast
+
+Task 5 e) asked how much money it will take to finish the garage. That amount has a name: the **estimate to complete**, ETC.
+
+ETC = EAC − AC
+
+The EAC in this lesson, BAC ÷ CPI, assumes the job keeps costing what it costs now. That is only right when the cause of the overrun **carries on**. It is the same question as Part A's "which rate for the work left?":
+
+- The cause carries on (the walls are harder than the drawings showed): EAC = BAC ÷ CPI.
+- The cause is over (a one-time delay): price the work left at the budget. EAC = AC + (BAC − EV).
+
+When you are not sure, work out both and report the range. [Lesson 42](../42-can-we-still-finish-on-budget-forecasts-and-the-s-curve/learner.html) adds a third forecast and a test of whether the rest of the job can still land on budget.
+
+**Task 7** (level 3). Use the garage in Task 5, at the end of week 4.
+
+a) Using your EAC from Task 5 c), find the ETC.  
+b) The builder says the overrun came from one bad week of rain that is now over. Find the EAC and ETC that fit that cause.  
+c) Give the owner the range of the two forecasts in one sentence.
+
+______________________________________________
+
+## Practice online
+
+Work percent complete against percent spent, then planned value, earned value, actual cost and the forecast at completion, with new numbers each time.
+
+<div class="practice" data-gen="numeracy-percent-complete-vs-spent" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-ev-indices" data-count="4" data-level="2-3"></div>

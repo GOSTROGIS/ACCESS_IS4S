@@ -74,3 +74,49 @@ Do not build. Fix the drawing and send it up the chain again.
 ## Check yourself 5
 
 The owner.
+
+## Task 9 (level 1)
+
+1 Owner's idea, 2 Design, 3 Permits, 4 Tender, 5 Contract award, 6 Build, 7 Final inspections and commissioning, 8 Handover and close-out, 9 Warranty.
+
+Tender comes after design because the bidders need the drawings to price the job.
+
+## Task 10 (level 2)
+
+**a)** Dig the footing trench, build the footing forms, place the rebar, book the form inspection once the rebar is placed, form inspection passes, pour the concrete.
+
+**b)** "Form inspection passes" is the gate. Nothing is poured until it passes.
+
+**c)** Fix the rebar (raise it to the cover the drawings and inspector need), then book the re-inspection. Do not pour until it passes.
+
+## Task 11 (level 3, stretch task)
+
+**Job 1: the Alder Street hall renovation**
+
+**a)** Bond amount = 10% × $486,000 = 0.10 × $486,000 = **$48,600**
+
+**b)** Gap = $512,000 − $486,000 = **$26,000**
+
+**c)** The surety pays the smaller of the gap ($26,000) and the bond amount ($48,600): **$26,000**
+
+**d)** $512,000 − $26,000 = **$486,000.** That is the same as Quillmere's bid. The bond covered all of the extra cost.
+
+**Job 2: the Bay Road shop building**
+
+**e)** Bond amount = 5% × $740,000 = 0.05 × $740,000 = **$37,000**
+Gap = $795,000 − $740,000 = **$55,000**
+The surety pays the smaller one: **$37,000.** It never pays more than the bond amount.
+
+**f)** $55,000 − $37,000 = **$18,000.** The shop really costs the owner $795,000 − $37,000 = $758,000, which is $18,000 more than Hollowpine's bid.
+
+**g)** 10% × $740,000 = $74,000. The gap ($55,000) is now the smaller number, so the surety pays **$55,000**, the whole gap.
+
+**h)** Sample: "The bond still paid $37,000 of the extra $55,000, so the owner lost much less. An owner asks for a bid bond so bidders only bid a price they are ready to sign, and so the owner is not left paying the whole difference if the low bidder walks away."
+
+**Common slips:**
+
+- Paying the full bond amount every time. The surety pays the gap when the gap is smaller (Job 1).
+- Paying the full gap every time. The surety never pays more than the bond amount (Job 2).
+- Working the bond percentage on the next bid. The bond is a percentage of the bid of the bidder who walked away.
+
+**Steps:** bond amount first, then the gap, then take the smaller of the two.

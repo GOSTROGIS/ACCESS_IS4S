@@ -53,3 +53,21 @@ A strong answer includes the locate request, the wait for responses, the on-site
 3. Any two: the city was left out, a number or street type is wrong, the street is new, the pin sits at the middle of the lot or road. (Level 1)
 4. The location of all underground utility services in the area must be accurately determined, and any danger to workers from them must be controlled. (Level 2)
 5. No. It shows the best records someone had, which may be old or wrong. Lines must be located on site before digging. (Level 2)
+
+## Task 7 (level 2)
+
+a. 34 ÷ 40 × 100 = **85%**.
+
+b. **Yes, it is good enough to plan pickups**, because 85% is at least 80%. But 40 − 34 = 6 depots are in the wrong place. Each of those 6 must be fixed (checked against the official list, or a phone call to the depot) before a truck is sent there.
+
+c. 26 ÷ 40 × 100 = **65%**. That is under 80%, so it **does not meet the rule**. Do not plan from it yet.
+
+d. Any three, each with a check. Examples:
+
+- **Who made it, and when?** Find the date of the second region's list. It may be older than the first region's, or made by someone else.
+- **Is it in the right place?** Look at the 14 wrong entries. If they are all shifted the same way, the whole region may have been placed wrong at once, and it can be fixed in one step.
+- **Are the names and labels right?** Check whether depots have the wrong street name or number, rather than the wrong spot.
+- **Is anything missing?** Ask the supplier how many depots it has in that region, and compare with the list.
+- **Does it agree with itself?** Look for depots listed twice, or two depots with the same address.
+
+A good answer also says that Street View pictures and old maps must be dated before they are used as a check.

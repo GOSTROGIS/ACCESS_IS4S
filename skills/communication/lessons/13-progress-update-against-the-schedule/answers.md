@@ -59,3 +59,19 @@ Yes. Sample: "Base course is done, one day ahead. The paving crew is free tomorr
 3. Where we are, why, effect, the fix, what I need.
 4. Others can plan around it: move trades, order materials, tell the owner. A late surprise leaves fewer choices and costs trust.
 5. The owner hears the effect on time and cost and the decision needed, in plain words. Your foreman gets the trade detail: crews, materials and days.
+
+## Task 11 (level 3) Three honest lines
+
+Working: 12 of 48 done, plan 36 of 48 by today, so 24 boxes behind. 12 ÷ 48 = 25%, matching the update. Over on the work done: $1,650 − $1,200 = **$450 over**. Forecast at the finish: $6,600, which is $6,600 − $4,800 = **$1,800 over** the budget. (The estimator's figure matches $4,800 × $1,650 ÷ $1,200 = $6,600.)
+
+Sample lines added to the Task 7 update:
+
+> "We have 12 of 48 boxes roughed in. The plan was 36 by today. On cost, we're $450 over on the work done, and the forecast at the finish is $6,600 against a $4,800 budget. Site: no spills, one complaint from the neighbour about a truck blocking her driveway, and I've told the drivers to park on the street side. The panel packaging went to cardboard recycling."
+
+A good answer gives counts, not a guessed percent, does not call the job green or on track, gives both money figures, and names the complaint with what was done about it.
+
+## Task 12 (level 3) The handrail cost line
+
+$4,000 − $3,500 = $500 over on the work done. Forecast at the finish $8,000, which is $1,000 over the $7,000 budget.
+
+> "We are $500 over on the work done, and the forecast at the finish is $8,000, which is $1,000 over the $7,000 budget."

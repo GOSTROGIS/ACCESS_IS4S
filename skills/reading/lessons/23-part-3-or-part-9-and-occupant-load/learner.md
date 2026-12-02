@@ -175,3 +175,53 @@ _______________________________________________
 3. Is a restaurant of 150 m² a Part 9 building? Why or why not?
 4. Is *building area* the total of all the floors? What is it?
 5. How do you find the occupant load of an office floor?
+
+## From occupant load to exit width
+
+The occupant load is not only a number on a sign. In a **Part 3** building it also sets how wide the exits must be: the doors, the exit corridors and the exit stairs people use to get out. Sentence 3.4.3.1.(1) says the occupant load for exit width comes from Subsection 3.1.17., the same table you used in Tasks 6 to 8. Part 9 buildings have their own exit sizes in Section 9.9, so this section is about Part 3 only.
+
+**1. Width per person.** Article 3.4.3.2. Exit Width, Sentence (1), multiplies the occupant load by a width for each person. For assembly, residential, business, mercantile and industrial floor areas it uses:
+
+| Exit | Width for each person |
+|---|---|
+| Doorways, corridors and passageways (and ramps of not more than 1 in 8) | 6.1 mm |
+| A stair whose steps **rise not more than 180 mm** and **run not less than 280 mm** | 8 mm |
+| Any other stair (and steeper ramps) | 9.2 mm |
+
+A new stair in a Part 3 building, outside a dwelling unit and other than a fire escape, must have steps that rise 125 mm to 180 mm and run at least 280 mm (Sentences 3.4.6.8.(1) and (2)). So the 9.2 mm rate is mostly for existing stairs in older buildings.
+
+The answer is the **aggregate** width, the width all the exits from that floor area give together. Care, treatment and detention occupancies use a bigger number (Sentence (2)), so check the Sentence for your occupancy.
+
+**2. No exit counts for more than half.** Sentence 3.4.3.2.(7) says that if more than one exit is required, every exit counts for **not more than one half** of the required width. This is half even when there are three exits, not a third. How many exits a floor needs is the designer's call (Subsection 3.4.2.), so take it from the drawings.
+
+**3. Then check the minimum.** Sentence 3.4.3.2.(8) sends you to **Table 3.4.3.2.-A** (and Table 3.4.3.2.-B for Group B, Divisions 2 and 3, treatment and care). For Group A, Group B Division 1 and Groups C, D, E and F it gives minimum widths: 1 100 mm for exit corridors, passageways and ramps, 850 mm for doorways, and 900 mm or 1 100 mm for stairs, depending on how many storeys the stair serves (read the Notes under the table). **Use the larger** of the calculated width and the table width.
+
+In this lesson, round a width with a decimal **up** to the next whole millimetre, so it is never less than the Code number.
+
+**Worked example.** A store's sales floor in a Part 3 building has an occupant load of 200 persons. The drawings show two exit doorways are required.
+1. Doorways: 200 × 6.1 = 1 220 mm in total.
+2. Two exits are required, so each counts for not more than 1 220 ÷ 2 = 610 mm.
+3. Table 3.4.3.2.-A: each doorway at least 850 mm. 850 is larger than 610, so **each doorway must be at least 850 mm** wide.
+
+**Task 10** (level 3)
+Use Article 3.4.3.2. and Table 3.4.3.2.-A. Give the Sentence or Table for every answer.
+a) The hall in Task 8 is in a Part 3 building and has its 75-person occupant load. The drawings show two exit doorways are required. Find the total doorway width, the most one doorway may count for, and the width each doorway must be.
+b) A fictional two-storey school is Group A, Division 2, so it is Part 3. Its second floor is 666 m² of classrooms. Find the occupant load (use the classroom value from Task 6).
+c) Two exit stairs serve that floor. Their steps rise 175 mm and run 280 mm. Find the total stair width, then the width each stair must be. The stairs serve not more than 2 storeys above the lowest exit level.
+d) The exit doorways into the two stairs: how wide must each one be?
+e) Suppose the school is an older building, and its existing exit stairs rise 190 mm. What width must each stair give? (A new Part 3 stair could not rise more than 180 mm, Sentence 3.4.6.8.(2).)
+f) A co-worker says: "The table says 900 mm for a stair, so two 900 mm stairs are fine." What do you tell them?
+
+_______________________________________________
+
+_______________________________________________
+
+## Practice online
+
+Work out exit widths from an occupant load, with new numbers each time. Some questions ask for the total width, and some ask for the most one exit may count for.
+
+<div class="practice" data-gen="reading-exit-width" data-count="4" data-level="3"></div>
+
+## How your work is checked
+
+Tasks 3 to 10 are checked with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html). Each answer needs the right number and the exact Article, Sentence or Table it came from. Score yourself on the rubric before you hand your work in.

@@ -6,6 +6,7 @@
 <title>Network diagrams and schedule logic · Learner · Numeracy</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -871,7 +872,80 @@ d) Activity 48 is a milestone with a duration of 0. Why is it useful?</p>
 <li>Which link type is the most common?</li>
 <li>What does FS+2 mean?</li>
 <li>What is a lead?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../18-gantt-charts/learner.html">← Lesson 18: Read and draw a Gantt chart</a></li><li><a rel="next" href="../20-forward-and-backward-pass/learner.html">Lesson 20: The forward and backward pass →</a></li></ul></nav>
+</ol>
+<h2>Find the logic errors</h2>
+<p>A network with a logic error still prints, and the dates still look real. That is the danger. Three errors to check for every time:</p>
+<ul>
+<li><strong>An open end.</strong> An activity with no successor that is not the last activity of the job. If it runs late, nothing after it moves, so the schedule <strong>hides the delay</strong>.</li>
+<li><strong>A loop.</strong> A waits for B and B waits for A, maybe through other activities. The passes <strong>cannot be calculated</strong>.</li>
+<li><strong>Work typed as a lag.</strong> A lag is waiting time that needs nobody, such as concrete curing. An inspection, a test or a delivery is real work by real people. Typed as a lag, it <strong>hides a crew and an inspector</strong>: nobody books the inspector, and if the inspection slips the schedule cannot show why.</li>
+</ul>
+<p><strong>Task 7</strong> (level 2). A fictional planner made this table for a washroom renovation. Find three logic errors. For each one, name the error, say what it does to the finish date, and say how to fix it.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Activity</th>
+<th style="text-align: right;">Duration (days)</th>
+<th>Predecessors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Demolition</td>
+<td style="text-align: right;">2</td>
+<td>none (start)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Rough-in plumbing</td>
+<td style="text-align: right;">3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Rough-in electrical</td>
+<td style="text-align: right;">2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Order fixtures</td>
+<td style="text-align: right;">4</td>
+<td>none (start)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Insulate and board</td>
+<td style="text-align: right;">3</td>
+<td>2 (FS+2, "lag for plumbing inspection"), 3</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Tape and tile</td>
+<td style="text-align: right;">4</td>
+<td>5, 7</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Set fixtures</td>
+<td style="text-align: right;">2</td>
+<td>6</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Final clean</td>
+<td style="text-align: right;">1</td>
+<td>7</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<hr />
+<h2>Practice online</h2>
+<p>Find the logic error in a predecessor table and say what it does to the finish date.</p>
+<div class="practice" data-gen="numeracy-network-errors" data-count="4" data-level="2"></div></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../18-gantt-charts/learner.html">← Lesson 18: Read and draw a Gantt chart</a></li><li><a rel="next" href="../20-forward-and-backward-pass/learner.html">Lesson 20: The forward and backward pass →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

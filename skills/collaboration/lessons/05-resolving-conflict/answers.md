@@ -92,3 +92,26 @@ Saying back what you heard, in your own words. It shows you are listening and le
 ## Check yourself 5
 
 No. A threat to hurt someone is not a disagreement to negotiate. Get away from the person, tell your supervisor or employer right away, and follow your employer's reporting procedure (lesson 8).
+
+## Task 9 (level 2)
+
+**a)**
+
+- Rosa last Friday: put it off (avoid). She saw the problem and said nothing.
+- Dale this morning: push until you win (compete). He wants his way and does not look after Rosa's need for the sheets.
+- Tom: give in (accommodate). He drops his own need (a full morning of work) to keep the peace.
+
+**b)** Sample: "Dale, when the test sheets for units 3 and 4 aren't in the file, I can't let the board go on those walls, and Tom's crew is booked for 7:00 tomorrow. I need the two signed sheets by 2:00 today. What can you do?"
+
+A good answer describes the missing sheets, not Dale ("you never do your paperwork" is not W.I.N.), says the effect on the work (the walls cannot be closed, the drywall crew is booked), names one clear time, and ends with a question so Dale can answer. It does not threaten him.
+
+**c)** Sample: "Ridgeview's office sends the signed test sheets for units 3 and 4 to Rosa by 2:00 today. Rosa checks them and tells Tom by 3:00 that his crew can start at 7:00." This is work it out together (collaborate): Rosa gets the sheets, Dale avoids a trip to the shop, and Tom's crew keeps its morning.
+
+**d)** Any two of:
+
+- The walls in units 3 and 4 stay open. Nobody boards them until the sheets are in.
+- Rosa writes it down: the time, what is missing and who she spoke to (in her daily log or on the checklist).
+- She calls Dale or Ridgeview's office again, and tells her own project manager if it is still not fixed.
+- She tells Tom today, and moves his crew to walls that are ready (for example units 5 and 6), so the crew is not sitting in the trailer.
+
+**Steps:** match each line to the five habits on the chart. Then use W.I.N. from the Key ideas, and the "what happens on a no" idea from the before-you-cover-it check.

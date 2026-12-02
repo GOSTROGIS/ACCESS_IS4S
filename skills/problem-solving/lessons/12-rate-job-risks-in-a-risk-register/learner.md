@@ -132,3 +132,88 @@ Learners who want more practice with job numbers can open the Numeracy Hub [Cons
 3. Name the four ways to respond to a risk.
 4. Why does each risk need one named owner?
 5. What should you do right away if a risk on your list could hurt someone?
+
+## Practice online
+
+Read a site risk and what the crew decides to do about it, then name the response: avoid, reduce, share or accept.
+
+<div class="practice" data-gen="problem-solving-risk-response" data-count="4" data-level="1-3"></div>
+
+## More practice: good surprises, bigger risks and the right response
+
+### Share is also called transfer
+
+The response this lesson calls **Share** is the one many companies and contracts call **transfer**. You pass the risk, or the cost of it, to someone better placed to carry it, by agreement. Common ways:
+
+- **Insurance:** the insurer pays if the risk happens.
+- **A subcontract:** a specialist trade takes on the work and its risk at a set price.
+- **A written supplier guarantee:** the supplier agrees in writing to a date or a quality, and pays if it misses.
+
+Sharing changes **who pays**. It does not make the risk less likely. Ordering lumber early is **Reduce**, not Share, because it makes the delay less likely.
+
+### Escalate: hand it up
+
+Some risks are bigger than your job or your budget. **Escalate** means you hand the risk up to the person who has the authority and the money to deal with it, and you name who owns it now. On the jobs in this lesson, the company's rules (job data) are:
+
+- A lead hand may spend up to **$500** on a response without asking.
+- **Any risk that scores 6 or more goes to the superintendent the day it is found.**
+
+Who can approve what on a job is in [Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html). [Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html) and [Communication lesson 11](../../../communication/lessons/11-report-up-the-chain/learner.html) call this pushing it up. Each company sets its own limits and its own next step up. On the Stonebridge Builders (fictional) job in [Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html), the foreman approves up to $2,500.
+
+### Two kinds of accept
+
+- **Accept with a backup ready:** an if-then plan is written, as in the R4 sick-day line in the worked example.
+- **Accept and keep watching:** for a low risk, write it down and look at it at each meeting.
+
+A high risk is never accepted with no backup.
+
+### Some risks cannot be accepted
+
+Anything required by the building code or by WorkSafeBC rules is **not** a risk you can choose to accept. A missing guardrail or a failed inspection item is fixed. It is not weighed against cost.
+
+### Good surprises: opportunities
+
+Some uncertain events would **help** the job. These are **opportunities**:
+
+- A dry week could let the footing pour go two days early.
+- The lumber yard offers 5 percent off if the order is in by Friday.
+
+Opportunities go on the register too, with four responses in plain words:
+
+| Response | What you do | Example |
+|---|---|---|
+| **Make sure it happens** | Change the plan so you get it for certain. | Send the lumber order by Thursday to get the discount. |
+| **Make it more likely or bigger** | Improve the odds or the size. | Have forms and rebar ready early so a dry day can be used. |
+| **Team up** | Work with someone who can capture it better. | Join the other site's order so both get the bulk price. |
+| **Take it if it comes** | Do nothing now, and use it if it happens. | If the inspector has a cancellation, take the earlier slot. |
+
+For an opportunity, you never **reduce** it. You make it more likely or bigger.
+
+On the register, a **threat** is a risk that would hurt the job. A **fact** is certain, so you plan for it. It is not a risk. [Lesson 17](../17-find-the-risks-before-the-job-starts/learner.html) has more on facts.
+
+### Keep the register alive
+
+Check the register at every planning meeting. Close the risks that can no longer happen (the pour is done, so rain on pour day is closed). How a crew finds risks in the first place, and what is left after a response, is in [lesson 17](../17-find-the-risks-before-the-job-starts/learner.html). How to put a dollar value on a risk is in [Numeracy lesson 40](../../../numeracy/lessons/40-put-a-dollar-value-on-job-risks/learner.html).
+
+**Task 7** (level 2) Two opportunities on the Riverbend deck. For each one, choose a response, say what the crew will do, and name an owner.
+
+- a. The forecast shows a dry stretch next week. If the holes are dug and inspected by Monday, the pour could go two days early.
+- b. Riverbend's other crew is ordering decking for a bigger job. The yard gives 8 percent off orders over $10,000. Neither order is that big on its own.
+
+**Task 8** (level 3) Marcus is the lead hand on the deck. He finds three risks this week. Using the company's rules, decide for each one whether Marcus can handle it himself or must escalate it, and to whom. Say what he writes in the owner column.
+
+- a. The neighbour says the deck footings may be over the property line. If they are, the city could make the owner move the deck. Likelihood 2, impact 3.
+- b. The hardware store is out of the hidden deck fasteners the owner picked. The fix is a different brand at $120 more. Likelihood 3, impact 1.
+- c. The posts on the low side of the slope will be taller than planned. A bracing kit for them costs $850. Likelihood 2, impact 2.
+
+## More practice online
+
+Name the response for site risks and good surprises, including when a risk is over the lead hand's limit. Then sort threats, opportunities, issues and facts, and rank risks by score.
+
+<div class="practice" data-gen="problem-solving-risk-response" data-form="escalate" data-title="Escalate or not" data-count="2" data-level="3"></div>
+
+<div class="practice" data-gen="problem-solving-risk-response" data-form="opportunity" data-title="Make the most of a good surprise" data-count="2" data-level="3"></div>
+
+<div class="practice" data-gen="problem-solving-threat-or-opportunity" data-count="3" data-level="1-2"></div>
+
+<div class="practice" data-gen="problem-solving-risk-score-rank" data-count="3" data-level="1-2"></div>

@@ -72,3 +72,17 @@ Ratings may differ if the reason is sound. A strong set:
 3. Avoid, reduce, share, accept. (Level 1)
 4. So one person is clearly responsible for watching it and starting the response. If everyone owns it, nobody acts. (Level 2)
 5. Report it to a supervisor or the employer as soon as possible (WorkSafeBC OHS Regulation section 3.10). Do not wait for the next planning meeting. (Level 2)
+
+## Task 7 (level 2)
+
+Examples. Other sound responses are accepted.
+
+- a. **Make it more likely.** Dig the holes this week, book the footing inspection for Monday morning, and have the forms, rebar and concrete order ready so the pour can move up if the weather holds. Owner: **Marcus**.
+- b. **Team up.** Combine the two decking orders into one order over $10,000 so both jobs get 8 percent off, with each job paying its share. Owner: **the office** (Lena), who places both orders. (Make sure it happens is also accepted if the learner says the office will place the combined order by the yard's deadline.)
+
+## Task 8 (level 3)
+
+- a. Score 2 × 3 = **6**. **Escalate** to the superintendent today, under the score-6 rule. It is also beyond the lead hand's authority: a property line question involves the owner, a surveyor and possibly the city. Owner column: "Superintendent (escalated by Marcus, date)."
+- b. Score 3 × 1 = 3, and the fix costs $120, under $500. **Marcus can handle it.** Response: reduce or accept with a backup. Ask the owner to approve the other brand, or order the picked fasteners from another store. Owner: Marcus. Also accepted: the store being out has already happened, so it goes in the issue log, not the register, and Marcus still handles it because it costs $120.
+- c. Score 2 × 2 = 4, under 6, but the bracing kit costs $850, over the $500 limit. **Escalate** to the superintendent for approval of the cost. Owner column: "Superintendent (escalated by Marcus)." If the taller posts mean the bracing is needed for the deck to be safe, it is not a risk that can be accepted at all: it gets done.
+

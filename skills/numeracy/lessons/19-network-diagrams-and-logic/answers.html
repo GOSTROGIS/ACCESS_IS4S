@@ -301,7 +301,14 @@ d) A milestone marks an important event, "Footings complete", without adding tim
 <h2>Check yourself 4</h2>
 <p>The successor can start 2 working days after the predecessor finishes.</p>
 <h2>Check yourself 5</h2>
-<p>An overlap: the successor starts before the predecessor finishes. It is written as a negative lag, for example FS−2.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../18-gantt-charts/answers.html">← Lesson 18: Read and draw a Gantt chart<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../20-forward-and-backward-pass/answers.html">Lesson 20: The forward and backward pass →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
+<p>An overlap: the successor starts before the predecessor finishes. It is written as a negative lag, for example FS−2.</p>
+<h2>Task 7 (level 2)</h2>
+<ol>
+<li><strong>Open end: 4 Order fixtures has no successor.</strong> If the fixtures arrive late, nothing in the schedule moves, so the delay is <strong>hidden</strong> until the crew stands in an empty washroom. Fix: make 4 a predecessor of 7 Set fixtures.</li>
+<li><strong>Loop: 6 Tape and tile waits for 7 Set fixtures, and 7 waits for 6.</strong> The passes <strong>cannot be calculated</strong>. Fix: remove 7 from the predecessors of 6. Tiling comes before the fixtures are set.</li>
+<li><strong>Work typed as a lag: the plumbing inspection is hidden in "FS+2" on 5.</strong> An inspection needs an inspector to be booked and can fail. As a lag it <strong>hides a crew and an inspector</strong>, and a failed or late inspection cannot show on the schedule. Fix: add an activity "Plumbing inspection" (and an electrical inspection if one is needed) with 2 as its predecessor and 5 as its successor.</li>
+</ol>
+<p>After the fixes: 1 and 4 both start the job, 8 ends it, every activity except the last has a successor, and there is no loop.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../18-gantt-charts/answers.html">← Lesson 18: Read and draw a Gantt chart<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../20-forward-and-backward-pass/answers.html">Lesson 20: The forward and backward pass →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

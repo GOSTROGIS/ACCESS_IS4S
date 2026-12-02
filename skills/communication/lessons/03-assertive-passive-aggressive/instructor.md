@@ -1,6 +1,6 @@
 # Assertive, passive and aggressive responses
 
-**Session:** Communication lesson 3 of 13.
+**Session:** Communication lesson 3 of 16.
 
 ## Opening (5 min, step 1.1)
 

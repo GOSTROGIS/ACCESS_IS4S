@@ -93,3 +93,14 @@ Any two of: What went well? What did not go well? Did everyone get a chance to c
 ## Check yourself 5
 
 It is specific, about the work or the process rather than the person, and something the team can actually do. Example: "Next time we will read the spec list back before we buy materials," instead of "We need to communicate better."
+
+## Task 8 (level 2)
+
+**a)** Vote. Low stakes, and any answer works.
+**b)** Lead hand decides, with the competent person's call. It is a safety question, so it is never put to a vote. Shoring or other protection is decided before anyone goes in.
+**c)** Ask the expert. It is a technical question for the journeyperson welder or the welding procedure.
+**d)** Everyone agrees. Everyone lives with it for months, so the crew needs to buy in.
+**e)** Lead hand decides. Time is short and someone has to call it now.
+**f)** Vote. Low stakes.
+
+A good reason names the stakes (safety, technical, low, buy-in) or the time pressure.

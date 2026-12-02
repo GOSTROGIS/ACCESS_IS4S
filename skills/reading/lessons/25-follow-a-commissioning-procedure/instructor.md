@@ -1,6 +1,6 @@
 # Follow a commissioning procedure
 
-Session 25 of 26 in the Reading lessons · 75 minutes
+Session 25 of 29 in the Reading lessons · 75 minutes
 
 **Before the session:** print Document A for each learner, one page per learner if you can, so they can mark it up. Open the WorkSafeBC page for Part 10 of the Occupational Health and Safety Regulation (address under Sources) to show in step 2.2. If the shop has a motor, a pump or a fan on a stand, and a lockout station, use them to point at the parts the procedure names. Do not run equipment for this lesson. This lesson builds on Reading lesson 3 (Follow written instructions) and Reading lesson 8 (Use an equipment manual). Problem-solving lesson 5 also covers lockout.
 
@@ -8,7 +8,7 @@ Session 25 of 26 in the Reading lessons · 75 minutes
 
 Welcome learners. Ask: "A brand-new conveyor motor has just been set in place. What could go wrong the first time someone presses Start?" Write answers on the board: runs backward, shakes, catches someone's hand, trips the breaker, burns out. Then say: "Every one of those has a step in a written procedure meant to stop it. Today we read one, and find out who does what, when to stop, and when the locks go on and come off."
 
-This is session 25 of 26 in the Reading lessons. It runs 75 minutes.
+This is session 25 of 29 in the Reading lessons. It runs 75 minutes.
 
 Tell learners clearly: this is a reading lesson on a fictional procedure. It is not lockout training and it does not qualify anyone to commission equipment. On a job, they follow their employer's procedures and their supervisor.
 

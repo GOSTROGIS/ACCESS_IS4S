@@ -98,3 +98,24 @@ Dez is an apprentice who checks in deliveries for Cedar Flats Builders (fictiona
 3. Name the three kinds of pressure.
 4. In BC, who may remove a personal lock, and what happens if they are not there?
 5. What three questions can you use to check your decision?
+
+## More practice: four questions before you say yes
+
+Some choices on a job are not about a gift or a timesheet. They are about what the work does to the land, the water and the people around it. Before you agree to a plan that changes a place, ask four questions:
+
+1. **What does this do to the land and water?** Trees, soil, streams, ditches, the storm drain.
+2. **Does it waste materials or energy?** Could the same result use less?
+3. **What does it do to the people who live nearby?** Noise, dust, traffic, a path they use, a view, their safety.
+4. **Does anyone involved gain personally in a way they have not disclosed?** A relative's company, a side deal, a gift.
+
+These questions do not give you the answer. They make sure nothing important is left out when you use the four steps.
+
+**Task 7** (level 3) Read the case. Use the four questions, then the four steps from the key ideas.
+
+> Stonebridge Builders (fictional) is clearing a lot for a small subdivision. The approved plan keeps a stand of large trees along the back of the lot and a gravel trail that neighbours use to walk to the school. On Monday the site superintendent tells the crew: "Take the trees and the trail out too. It'll save us a week of hand work around them, and the excavator is already here. Nobody will notice until it's done." You run the excavator. You also know the superintendent's brother owns the firewood company that would haul the logs away.
+
+- a. Answer each of the four questions for this case.
+- b. Name the dilemma in one sentence.
+- c. List who is affected and the three kinds of pressure.
+- d. What do you decide, and what do you say to the superintendent? Write two or three calm sentences.
+- e. Who else could you go to for help if the superintendent does not change the plan?

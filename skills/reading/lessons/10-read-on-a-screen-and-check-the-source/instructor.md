@@ -1,12 +1,12 @@
 # Read on a screen and check the source
 
-Session 10 of 26 in the Reading lessons · 75 minutes
+Session 10 of 29 in the Reading lessons · 75 minutes
 
 ## Opening (5 min)
 
 Welcome learners to Reading lesson 10. Ask: "When you need to know something on the job, what do you do first?" Many will say "Google it" or "ask my phone". Ask: "How do you know the answer is right?" Tell a short story: a crew finds a post online saying a product is safe to use indoors. The post was about a different product from another country. The SDS for theirs says use with good ventilation. Today is about reading on a screen and checking the source.
 
-This is session 10 of 26 in the Reading lessons. It runs 75 minutes.
+This is session 10 of 29 in the Reading lessons. It runs 75 minutes.
 
 Before the session: check the Wi-Fi, and make sure each learner or pair has a phone, tablet or computer. Open the three official pages used in the tasks on your own device to confirm they still load and still say what the answer key says.
 
@@ -68,3 +68,18 @@ Total time: 5 + 3 + 5 + 52 + 6 + 4 = 75 minutes.
 - SDS Section 8 is headed "Exposure controls/Personal protection". CCOHS, "WHMIS - Safety Data Sheet (SDS)", https://www.ccohs.ca/oshanswers/chemicals/whmis_ghs/sds.html, checked 2026-11-06.
 - The BC Building Code 2024 PDF does not include all updates made after it was published, and users must also check revisions, bulletins and other updates. Province of British Columbia, "BC Building Code 2024", https://www2.gov.bc.ca/gov/content/industry/construction-industry/building-codes-standards/bc-codes/2024-bc-codes, checked 2026-11-06.
 - Search results 2, 3 and 4 and the search summary in Document B are fictional and were written for this lesson. The addresses safetyanswers-bc.example, tradestalk-forum.example and worksafebc-update.example are invented examples. Do not visit them.
+
+## Extension: Check a green claim (10 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It adds Task 8 and Document C to the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the "Check a green claim" box aloud. Ask: "Which of Key ideas 2 to 5 does each bullet match?" | E1 Match each bullet to a key idea. | Learner page, "Check a green claim" | 3 min |
+| E2 | Set Task 8 in pairs. Ask each pair to read their three questions for the supplier aloud. | E2 Do Task 8 in pairs and share. | Document C, Task 8 | 5 min |
+| E3 | Go over the answers. Remind learners that a real certifier lists its certificates on its own website, which they reach by typing the address, not from a link in the supplier's sheet (Key idea 7). | E3 Check their work. | answers.md | 2 min |
+| | | | **Total** | **10 min** |
+
+### Sources for the added sections
+
+- Tidewort, Harbour Line, certificate HL-2291 and both product sheets in Document C are fictional and were written for this lesson. No real product, certifier or certification program is named. A web search on 2026-11-09 found no company, product or trademark called Tidewort, only a herb in two video games. The extension states no law or rule about environmental claims.

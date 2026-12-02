@@ -132,3 +132,13 @@ d) A house lot is 20 m by 36 m. Find its area in hectares and in acres.
 3. A pipe falls 0.20 m over 10 m. What is its grade?
 4. How many square metres are in one hectare?
 5. Why must the run be measured horizontally?
+
+## Practice online
+
+Work out a grade from two elevations, change it to 1 in n, find a fall over a length, and find the angle, with new numbers each time.
+
+<div class="practice" data-gen="numeracy-percent-grade" data-count="4" data-level="1-3"></div>
+
+## How your work is checked
+
+Task 6 is checked with the [Math working rubric](../../../rubrics/math-working.html). The "What it means" row counts: your note must say whether the slope passes and what to do.

@@ -98,3 +98,136 @@ c) How many 1.2 m by 2.4 m sheets would cover the net area?
 3. What does "break it down" mean?
 4. Find the area of one 1.2 m by 2.4 m sheet.
 5. Is a 12 m² floor the same as a 12 m perimeter? Explain.
+
+## Perimeter inside and outside the walls
+
+Building plans give sizes to the **outside** of the walls. Materials on the outside face of the walls, like sheathing and siding, follow the outside perimeter. Materials on the inside face, like drywall and baseboard, follow the **inside perimeter**, which is shorter.
+
+Many buildings are not plain rectangles. A part can come out of a wall, like a bay or an entry. That is a **bump-out**. A part can go into a wall, like a covered entry. That is a **recess**. This section shows how to find both perimeters when a building has them.
+
+### Outside perimeter with bump-outs and recesses
+
+**Method 1, walk around.** Start at one corner and go all the way around the building. Write down every wall, including the short side walls of each bump-out and recess. Add them. This always works. Tick each wall on the plan as you write it down, so none is missed or counted twice.
+
+**Method 2, the rule.** Use it to check Method 1. Start from the main rectangle, length L by width W.
+
+- The front of a bump-out, or the back of a recess, is as long as the gap it leaves in the main wall. Its width cancels out.
+- Each bump-out or recess adds its two side walls. Add 2 × its depth.
+- A notch cut out of a corner, which makes an L shape, adds nothing. An L shape has the same perimeter as the full rectangle it fits in.
+
+P_out = 2 × (L + W) + 2 × (sum of the bump-out and recess depths)
+
+### Inside perimeter
+
+**Way 1, inside sizes.** The inside length is the outside length less 2 wall thicknesses, one at each end. The inside width is the same. The depths of the bump-outs and recesses do not change on the inside, because each side wall loses a thickness at one end and gains it back at the other.
+
+P_in = 2 × (inside length + inside width) + 2 × (sum of the depths)
+
+**Way 2, the shortcut.** Use it to check Way 1.
+
+P_in = P_out − 8 × wall thickness
+
+The shortcut works for any outline with only square corners, bump-outs and recesses included. At each outside corner the inside face loses 2 wall thicknesses. At each inside corner it gains 2 back. An outline with only square corners always has 4 more outside corners than inside corners, and 4 × 2 = 8.
+
+The same corner count gives the centreline perimeter in [lesson 44](../44-take-off-a-small-foundation/learner.html): the outside perimeter less 4 wall thicknesses. Going in from the outside face, the centreline is 4 thicknesses less and the inside face is 8 thicknesses less.
+
+Wall thicknesses are usually given in millimetres. If the perimeter is in metres, change the thickness to metres first: 200 mm = 0.2 m.
+
+### Worked example
+
+Cedar Flats Builders (a fictional company) is framing a small house. The main part is 12 000 mm long and 8 000 mm wide to the outside of the walls. The south wall has a bump-out 3 600 mm wide and 1 200 mm deep. The north wall has a recess 2 400 mm wide and 1 500 mm deep for a covered entry. The walls are 200 mm thick from the outside face to the inside face (job data).
+
+<div class="figure-art" style="overflow-x:auto" tabindex="0" role="region" aria-label="Floor plan of the house, scrolls sideways">
+<svg viewBox="0 0 400 345" width="100%" role="img" aria-labelledby="n13-plan-title" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif" style="min-width:320px">
+<title id="n13-plan-title">Floor plan of the house. The main part is 12 000 mm long and 8 000 mm wide to the outside of the walls. The north wall is dimensioned 4 800, 2 400 and 4 800, and the 2 400 mm part is a recess 1 500 mm deep. The south wall is dimensioned 4 200, 3 600 and 4 200, and the 3 600 mm part is a bump-out 1 200 mm deep. The walls are 200 mm thick.</title>
+<rect x="0" y="0" width="400" height="345" fill="#ffffff"/>
+<polygon points="50,60 170,60 170,97.5 230,97.5 230,60 350,60 350,260 245,260 245,290 155,290 155,260 50,260" fill="#d9d9d9" stroke="#222222" stroke-width="2"/>
+<polygon points="55,65 165,65 165,102.5 235,102.5 235,65 345,65 345,255 240,255 240,285 160,285 160,255 55,255" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<line x1="50" y1="35" x2="350" y2="35" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="50" y1="28" x2="50" y2="42" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="170" y1="28" x2="170" y2="42" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="230" y1="28" x2="230" y2="42" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="350" y1="28" x2="350" y2="42" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="110" y="30" font-size="15" text-anchor="middle" fill="#1f5fa8">4 800</text>
+<text x="200" y="30" font-size="15" text-anchor="middle" fill="#1f5fa8">2 400</text>
+<text x="290" y="30" font-size="15" text-anchor="middle" fill="#1f5fa8">4 800</text>
+<line x1="50" y1="315" x2="350" y2="315" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="50" y1="308" x2="50" y2="322" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="155" y1="308" x2="155" y2="322" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="245" y1="308" x2="245" y2="322" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="350" y1="308" x2="350" y2="322" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="102.5" y="337" font-size="15" text-anchor="middle" fill="#1f5fa8">4 200</text>
+<text x="200" y="337" font-size="15" text-anchor="middle" fill="#1f5fa8">3 600</text>
+<text x="297.5" y="337" font-size="15" text-anchor="middle" fill="#1f5fa8">4 200</text>
+<line x1="25" y1="60" x2="25" y2="260" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="18" y1="60" x2="32" y2="60" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="18" y1="260" x2="32" y2="260" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="17" y="160" font-size="15" text-anchor="middle" fill="#1f5fa8" transform="rotate(-90 17 160)">8 000</text>
+<line x1="375" y1="60" x2="375" y2="260" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="368" y1="60" x2="382" y2="60" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="368" y1="260" x2="382" y2="260" stroke="#1f5fa8" stroke-width="1.5"/>
+<text x="393" y="160" font-size="15" text-anchor="middle" fill="#1f5fa8" transform="rotate(-90 393 160)">8 000</text>
+<text x="200" y="122" font-size="14" text-anchor="middle" fill="#222222">recess 1 500 deep</text>
+<text x="200" y="185" font-size="15" text-anchor="middle" fill="#222222">House</text>
+<text x="110" y="85" font-size="14" text-anchor="middle" fill="#222222">wall 200 thick</text>
+<text x="252" y="282" font-size="13" fill="#222222">bump-out 1 200 deep</text>
+<text x="372" y="20" font-size="15" text-anchor="middle" fill="#222222">N</text>
+<line x1="372" y1="45" x2="372" y2="25" stroke="#222222" stroke-width="2"/>
+<polygon points="372,23 367,33 377,33" fill="#222222"/>
+</svg>
+</div>
+
+1. Check the dimension strings. North: 4 800 + 2 400 + 4 800 = 12 000. South: 4 200 + 3 600 + 4 200 = 12 000. Both match the 12 000 mm length.
+2. Walk around the outside, in metres.
+   - South: 4.2 + 1.2 + 3.6 + 1.2 + 4.2 = 14.4
+   - East: 8.0
+   - North: 4.8 + 1.5 + 2.4 + 1.5 + 4.8 = 15.0
+   - West: 8.0
+   - Outside perimeter: 14.4 + 8.0 + 15.0 + 8.0 = **45.4 m**
+3. Check with the rule: 2 × (12.0 + 8.0) + 2 × (1.2 + 1.5) = 40.0 + 5.4 = 45.4 m. The two methods agree.
+4. Inside sizes: 12.0 − 2 × 0.2 = 11.6 m and 8.0 − 2 × 0.2 = 7.6 m. Inside perimeter: 2 × (11.6 + 7.6) + 2 × (1.2 + 1.5) = 38.4 + 5.4 = **43.8 m**
+5. Check with the shortcut: 45.4 − 8 × 0.2 = 45.4 − 1.6 = 43.8 m. The two ways agree.
+6. Baseboard runs along the inside of the outside walls, except across two door openings, each 0.9 m wide: 43.8 − 2 × 0.9 = 43.8 − 1.8 = **42.0 m**
+
+**Spot the mistakes.**
+
+- Adding the width of a bump-out or recess. Its width is already in the main wall.
+- Taking off 4 wall thicknesses for the inside perimeter. That gives the centreline, not the inside face.
+- Making the depths smaller on the inside. They stay the same.
+- Adding 2 × the depth for a notch at a corner. An L shape has the same perimeter as its full rectangle.
+- Taking 8 × 200 off a perimeter in metres. Change 200 mm to 0.2 m first.
+
+**Task 7** (level 1-2). A shop is 9 000 mm long and 6 000 mm wide to the outside of its walls. The walls are 150 mm thick (job data).
+
+a) Find the outside perimeter.  
+b) Find the inside length and the inside width, then the inside perimeter.  
+c) Check part b with the shortcut.  
+d) Baseboard runs along the inside of the outside walls, except across one door opening 900 mm wide. How much baseboard is needed?
+
+**Task 8** (level 2). A cabin's main part is 10 000 mm long (north and south walls) and 7 000 mm wide (east and west walls) to the outside. The walls are 200 mm thick (job data).
+
+| Wall | Dimension string (mm) |
+|---|---|
+| North | 10 000 |
+| East | 2 300, 2 400, 2 300. The 2 400 part is a bump-out 900 deep |
+| South | 3 500, 3 000, 3 500. The 3 000 part is a recess 1 200 deep |
+| West | 7 000 |
+
+a) Walk around the outside. List every wall and add them.  
+b) Check part a with the rule.  
+c) Find the inside perimeter both ways.  
+d) A helper writes 38 200 − 4 × 200 = 37 400 mm for the inside perimeter. What did the helper find, and what is the mistake?
+
+**Task 9** (level 2-3). An L-shaped garage fits in a rectangle 9 600 mm by 7 200 mm, with a corner 3 600 mm by 2 400 mm cut out. The walls are 150 mm thick and the drywall is 2 400 mm high (job data).
+
+a) A helper adds 2 × 2 400 to 2 × (9 600 + 7 200) for the corner. Find the outside perimeter correctly, by walking around, and explain the helper's mistake.  
+b) Count the outside corners and the inside corners. Use the count to find the inside perimeter.  
+c) Drywall covers the inside of the outside walls. Take out an overhead door 2 400 mm wide by 2 100 mm high and a door 900 mm wide by 2 100 mm high. How many 1.2 m by 2.4 m sheets cover the net area?
+
+More practice with outlines and foundation perimeters is in the Numeracy Hub, [Construction Operations tab](../../hub/index.html#conops), under Perimeters.
+
+## Practice online
+
+Find outside and inside perimeters of plain, bumped-out, recessed and L-shaped buildings, with new sizes each time.
+
+<div class="practice" data-gen="numeracy-inside-perimeter" data-count="4" data-level="1-3"></div>

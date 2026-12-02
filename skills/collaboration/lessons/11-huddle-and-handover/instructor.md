@@ -1,12 +1,12 @@
 # Run a pre-task huddle and hand over at shift end
 
-**Collaboration lesson 11 of 15 · 75 min · Level 2-3**
+**Collaboration lesson 11 of 21 · 75 min · Level 2-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 11 of 15. This session runs 75 minutes.
+Welcome learners to session 11 of 21. This session runs 75 minutes.
 
 Hook: hand one learner a note that says only "Finish the job by the door." Ask them to act it out. Then ask the group, "What do they need to know that the note does not say?" List the gaps. Today is about the two short talks that fill those gaps: the huddle and the handover.
 
@@ -72,3 +72,16 @@ Next session: disagreeing with a lead hand and still getting the work done.
 - OHS Regulation section 14.47(2) (crane operator must stop on a stop signal from any person), used in the Task 8 answer: WorkSafeBC, "OHS Regulation Part 14: Cranes and Hoists," https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-14-cranes-and-hoists, checked 2026-11-08
 - Government of Canada, "Skill components and proficiency levels" (component 5 parts "Ensure opportunities for others to contribute" and "Assess and mitigate risks and manage resources", component 6 parts "Reflect on team performance" and "Make constructive suggestions for improvement"): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08
 - Harbourside Concrete Anchors, the anchor job, Sam, Kai, Rose, Ben, Priya and the road job are fictional. Phone numbers use the 555 range.
+
+## Extension: why one huddle beats side conversations (10 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It uses the section "Why one huddle beats side conversations" and Task 11 at the end of the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Stand four learners in a circle with a ball of string and join every pair. Count the lines: 6. Teach the formula with BEDMAS and the crew of 10 | Hold the string, check the count with the formula | Learner page, string, whiteboard | 4 min |
+| E2 | Set Task 11 | Count the channels, answer part d | Learner page, calculator | 4 min |
+| E3 | Give time for Practice online | Try the online practice | Computers or phones | 2 min |
+| | | | **Total** | **10 min** |
+
+Notes: the channels formula is plain arithmetic about pairs of people. It is a reason to send the plan once to everyone and to name one contact per trade, not a rule about crew size.

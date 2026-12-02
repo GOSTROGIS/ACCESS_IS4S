@@ -316,3 +316,82 @@ ______________________________________________
 3. Old average 40 seconds, new average 30 seconds. What is the percent time saved?
 4. What does break-even tell you?
 5. Why is a faster method not always an improvement?
+
+## Gains you can count, gains you cannot, and downsides
+
+The fair test gives you the time saved. But a change usually does more than save time, and it can cost something too. Before you decide, sort everything the change does into three groups:
+
+- **Gains you can count**: money or time, in numbers. "Saves 30 minutes a day." "Two fewer tools bought each month."
+- **Gains that are hard to count**: real, but not a number as written. "Less frustration." "The shop feels safer."
+- **Downsides**: what the change costs or makes harder, even if it is still worth it. "Takes 10 minutes at the end of each day." "The board cost $450."
+
+**Find a number that moves with a hard-to-count gain.** "The crew is less frustrated" cannot be measured as written. Pick something you can count that goes up or down with it: how many times a day someone asks "who has the …?", how many callbacks a month, how many tools are missing at the end of the week. That number stands in for the gain.
+
+**Measure three times.** Before the change, just after it, and again a month later. Some gains fade once the change is no longer new. The month-later number tells you if the change stuck.
+
+**Track only two or three numbers.** More than that and nobody keeps it up.
+
+### Worked example
+
+Northshore Pipe and Steel (a fictional company) puts up a magnetic tool board with painted shadow outlines in its pipe shop. Every tool has an outline, so a missing tool shows right away.
+
+| What the change does | Group |
+|---|---|
+| Less time looking for tools | Gain you can count (minutes a day) |
+| Fewer tools replaced each month | Gain you can count (dollars) |
+| Less frustration at the start of a job | Hard to count |
+| Hanging tools back on the board takes 10 minutes at the end of each day | Downside |
+| The board and paint cost $450 | Downside |
+
+For the hard-to-count gain, the shop counts the tools missing from the board each Friday. The three numbers they track: crew minutes a day looking for tools, tools missing on Friday, and the 10 minutes a day of hanging tools back.
+
+| | Before | Just after | A month later |
+|---|---|---|---|
+| Crew minutes a day looking for tools | 45 | 12 | 15 |
+| Tools missing on Friday | 6 | 1 | 2 |
+
+Percent time saved just after: (45 − 12) ÷ 45 × 100 = 33 ÷ 45 × 100 = 73.3%
+
+Percent time saved a month later: (45 − 15) ÷ 45 × 100 = 30 ÷ 45 × 100 = 66.7%
+
+Some of the gain faded, but most of it stuck. Even after the 10 minutes of hanging tools back, the crew saves 45 − 15 − 10 = 20 minutes a day. The board stays.
+
+**Task 11** (level 2) Ridgeline Framing (a fictional company) tried a rolling gang box on the deck. Sort each statement into Gain you can count, Hard to count, or Downside.
+
+a) "Saves about 60 minutes of walking a day for the crew."
+
+b) "The crew likes it more."
+
+c) "It takes 10 minutes at the end of each day to roll it back and lock it up."
+
+d) "Fewer trips past the open slab edge, so the site feels safer."
+
+e) "If it is parked badly, it blocks part of the walkway."
+
+f) "Fewer boxes of screws bought each month, because less gets lost."
+
+______________________________________________
+
+**Task 12** (level 2) Pick something you can count that moves with each hard-to-count gain from Task 11. Say how you would count it.
+
+______________________________________________
+
+______________________________________________
+
+**Task 13** (level 3) Inlet Mechanical (a fictional company) starts using a short check sheet before every crew leaves a job. Callbacks (trips back to fix something) were 12 a month before the change, 6 in the first month after, and 8 in the third month after.
+
+a) Find the percent drop in callbacks in the first month. Divide by the "before" number.
+
+b) Find the percent drop in the third month, compared with before. Round to one decimal place.
+
+c) What do the two numbers tell you? What would you do next?
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort what a change does into gains you can count, gains that are hard to count, and downsides. Later questions match a hard-to-count gain to a number you can count.
+
+<div class="practice" data-gen="creativity-innovation-benefit-type" data-count="4" data-level="1-2"></div>

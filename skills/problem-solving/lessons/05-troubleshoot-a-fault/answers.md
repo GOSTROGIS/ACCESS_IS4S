@@ -65,3 +65,40 @@ A learner who also mentions section 10.11(a), the exception when the isolating d
 2. Any three of: electrical, mechanical, hydraulic, pneumatic, chemical, thermal (WorkSafeBC OHS Regulation section 10.1). (Level 1)
 3. When it is unplugged and you keep the plug under your immediate control the whole time you work on it (section 10.11). (Level 2)
 4. It is removed from service and identified, usually with a tag, so nobody returns it to service by mistake (section 12.10), and it goes to the person authorized to repair it. (Level 2)
+
+## Task 7 (level 3)
+
+a.
+
+| Way it could fail | Working | Priority number |
+|---|---|---:|
+| Belt drifts | 4 × 6 × 2 | **48** |
+| Motor overheats | 8 × 3 × 5 | **120** |
+| Splice comes apart | 7 × 3 × 7 | **147** |
+| Guard comes loose | 9 × 2 × 4 | **72** |
+
+b. Splice (147), motor (120), guard (72), belt drift (48). The crew inspects the **belt splice** first.
+
+c. Sums: belt 4 + 6 + 2 = 12, motor 8 + 3 + 5 = 16, splice 7 + 3 + 7 = 17, guard 9 + 2 + 4 = 15. Adding gives the same order here, but the gaps shrink to 1 point. With other ratings the order can flip: a way of failing rated 9, 9, 1 adds to 19 but multiplies to only 81, while 5, 5, 5 adds to 15 and multiplies to 125. Use the lesson's method, multiplying, every time.
+
+d. Report it to a supervisor right away (section 3.10). If it cannot be fixed at once, the conveyor is taken out of service and tagged so nobody uses it by mistake (section 12.10). Any repair follows the lockout procedure. A safety problem is not saved for the inspection round.
+
+## Task 8 (level 3)
+
+a.
+
+| Question | Is | Is not |
+|---|---|---|
+| What | 2x10 cuts out of square, about 3 mm | 2x6 cuts, square |
+| Where | Saw 2 | Saws 1 and 3 |
+| When | From Wednesday afternoon | Monday, and before the Wednesday changes |
+| How many | Every 2x10 cut on saw 2 | No out-of-square cuts on saws 1 and 3 |
+
+b. Test each cause against both sides.
+
+- **New blade:** it is on saw 3, and saw 3 cuts square. It does not explain saw 2. Out.
+- **New load of 2x10 stock:** it went to all three saws. If the stock were the cause, 2x10 cuts on saws 1 and 3 would be out of square too. They are square. Out.
+- **Worn motor on saw 2:** it would also spoil the 2x6 cuts on saw 2, which are square, and wear does not start all at once on a Wednesday morning. Out.
+- **New 2x10 stop block on saw 2:** it is only on saw 2, it is only used for 2x10 cuts, and it was fitted on Wednesday morning, just before the problem started. It explains every Is and every Is not. **This is the most likely cause.**
+
+c. Check the new stop block with a square against the fence and the blade. First make the saw safe: unplug it and keep the plug with you, as in the energy section of this lesson (or lock it out if it is hard-wired). Change one thing at a time: reset or replace the stop block, then cut and check a test piece of 2x10. Write the result in the log. A good answer names the check, the energy control and the test cut.

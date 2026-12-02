@@ -142,3 +142,37 @@ Coldwater Fabrication (a fictional shop) bay 2 is shown below, split into zones 
 2. What is the difference between an observation and an interpretation?
 3. What five questions does a useful note answer?
 4. Do you need to be certain something is unsafe before you report it in BC?
+
+## More practice: equipment spotter card
+
+On a road or site job, the machines move all day and each one has its own danger zone. Knowing what each machine does, and where its hazards are, keeps you out of the way. This card trains your eye.
+
+| Machine | Main job | A hazard to watch around it |
+|---|---|---|
+| Excavator | Digs trenches and loads trucks | The swing of the upper body and the counterweight behind it |
+| Wheel loader | Scoops loose material and loads trucks | The blind spot behind it when it backs up |
+| Dozer | Pushes soil and levels rough ground | Its travel path, and the blind spot close in front of the blade |
+| Grader | Shapes the final grade with a long blade | Its travel path, and the long turn it needs |
+| Compactor (roller) | Packs soil or asphalt | Its travel path, forward and back over the same strip |
+| Skid steer | Moves material in tight spaces | Fast, sharp turns, and blind spots on every side |
+| Dump truck | Hauls material on and off the site | Backing up, and the box raised near overhead wires |
+| Backhoe | Digs with the back arm, loads with the front bucket | The swing of the back arm, and the legs that set it level |
+| Telehandler | Lifts loads up and out with a telescopic boom | The load overhead, and the machine tipping on soft ground |
+
+**Safety rules for this task.** Never enter a work site. Look only from a public sidewalk, or use your instructor's photo set. Stand well back and never wave at or distract an operator. If you take a photo, keep company names, licence plates and people's faces out of it unless you have permission.
+
+**Task 6** (level 1-2) Make a 3 × 3 card with one machine in each square, from the table above. Your instructor has a photo set from a road job (Granite Ridge Excavating, fictional). Over the next week, fill each square from those photos or from what you see from a public sidewalk beside any work site. In each square, write:
+
+1. the machine type
+2. its main job
+3. what it was doing when you saw it (observation, not opinion, as in this lesson)
+4. one hazard around it: swing radius, blind spot or travel path
+5. where your picture came from: the photo number, or the street, date and time
+
+Example square: "Wheel loader. Loads trucks. Seen filling a dump truck from a gravel pile, 6 bucket loads, Tuesday 10:15 a.m., from the sidewalk on Mill Road. Hazard: backing up across the truck route. Source: my own view, no photo."
+
+**Level 3 extension.** In one square, a wheel loader fills a dump truck. You timed it: 6 bucket loads per truck, and each bucket cycle (scoop, turn, dump, return) takes 0.5 minutes. Each bucket holds 2.0 m³ (job data).
+
+- a. How long does the loader take to fill one truck? How many cubic metres go in each truck?
+- b. Trucks arrive every 4 minutes. Who waits, the loader or the trucks? For how long each time?
+- c. How many cubic metres an hour does the loader move with trucks arriving every 4 minutes? [Numeracy lesson 26](../../../numeracy/lessons/26-what-a-machine-or-crew-costs-per-hour/learner.html) works out how much a machine moves in an hour, and what that costs.

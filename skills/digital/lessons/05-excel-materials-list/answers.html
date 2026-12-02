@@ -84,7 +84,100 @@
 </li>
 <li>It adds every number from B2 down to B5.</li>
 <li>A formula recalculates when a quantity or price changes. A typed answer stays the same and becomes wrong without anyone noticing.</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-word-table-pdf/answers.html">← Lesson 4: Build a table in Word and save a PDF<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../06-email-calendar-video-calls/answers.html">Lesson 6: Email, calendar invites and video calls →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
+</ol>
+<h2>Task 9 (level 1)</h2>
+<p>Answer: a second sheet named <code>Job history</code> with the headings in row 1, the four jobs in rows 2 to 5, <code>Total</code> in A6 and <code>Correction factor</code> in A7, saved as <code>v3</code> with <code>v2</code> kept.</p>
+<h2>Task 10 (level 2)</h2>
+<p>Ratios (actual ÷ estimated):</p>
+<ul>
+<li>E2: 36 ÷ 32 = 1.125, shown as 1.13</li>
+<li>E3: 54 ÷ 48 = 1.125, shown as 1.13</li>
+<li>E4: 18 ÷ 16 = 1.125, shown as 1.13</li>
+<li>E5: 26 ÷ 24 = 1.0833…, shown as 1.08</li>
+</ul>
+<p>Totals: C6 <code>=SUM(C2:C5)</code> = 32 + 48 + 16 + 24 = 120 hours. D6 <code>=SUM(D2:D5)</code> = 36 + 54 + 18 + 26 = 134 hours.</p>
+<p>Correction factor: C7 <code>=D6/C6</code> = 134 ÷ 120 = 1.1166…, shown as 1.12.</p>
+<p>Level 2 because the learner builds three kinds of formulas and has to keep the factor (totals) apart from the ratios (one job each).</p>
+<h2>Task 11 (level 2)</h2>
+<p>New row: R-318, estimated 40, actual 42, ratio 42 ÷ 40 = 1.05.</p>
+<p>(a) The Total row moves to row 7 and the factor to row 8. With the ranges changed to <code>=SUM(C2:C6)</code> and <code>=SUM(D2:D6)</code>, the totals become 120 + 40 = 160 estimated hours and 134 + 42 = 176 actual hours. The factor in C8 (<code>=D7/C7</code>) is 176 ÷ 160 = <strong>1.10</strong>.</p>
+<p>(b) 30 × 1.1 = <strong>33 hours</strong>.</p>
+<p>Check: if the factor still shows 1.12, the SUM ranges still stop at row 5. Change them to end at row 6.</p>
+<h2>Task 12 (level 2-3)</h2>
+<p>Open project. A good workbook on the practice yard (map scale 1:200) has these rows. Condition, dates, materials seen and photo names come from the learner's own check, so the values below show the kind of entry, not the only answer.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Item</th>
+<th>Recorded as</th>
+<th>Size</th>
+<th>Why this way</th>
+<th>Check how often</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FL-1</td>
+<td>Chain-link fence</td>
+<td>Line</td>
+<td>130 m in all: west 28, north 40, east 28, south 17 + 17</td>
+<td>Long and thin. Its width is far too small to draw at 1:200.</td>
+<td>Monthly, and after any machine or truck touches it</td>
+</tr>
+<tr>
+<td>G-1</td>
+<td>Rolling gate</td>
+<td>Line</td>
+<td>6 m wide</td>
+<td>6 m is 30 mm on the map and only about 0.5 mm thick: longer than 4 mm and 2 mm or less wide, so a line</td>
+<td>Weekly while the yard is in use, and when it sticks</td>
+</tr>
+<tr>
+<td>LP-1 to LP-3</td>
+<td>Light pole</td>
+<td>Point</td>
+<td>Height from the tag, or ask the landlord</td>
+<td>One spot, too small to show its shape</td>
+<td>Monthly after dark, to see that it works</td>
+</tr>
+<tr>
+<td>CB-1, CB-2</td>
+<td>Catch basin</td>
+<td>Point</td>
+<td>0.6 m square grate</td>
+<td>0.6 m is 3 mm each way on the map, 4 mm or less, so one spot. Area is also fair, since it is just over 2 mm.</td>
+<td>Before and after heavy rain, and each fall</td>
+</tr>
+<tr>
+<td>PK-1</td>
+<td>Parking stall area</td>
+<td>Area</td>
+<td>20 m × 6 m = 120 m², 8 stalls of 2.5 m</td>
+<td>100 mm × 30 mm on the map, wide enough to draw its outline</td>
+<td>Twice a year: surface, potholes, line paint</td>
+</tr>
+<tr>
+<td>FH-1</td>
+<td>Fire hydrant</td>
+<td>Point</td>
+<td>Height and width from a tape, without touching it if it is tagged</td>
+<td>One spot</td>
+<td>Weekly, to see that nothing is parked or stored in front of it</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sizes from the grid: the yard is 20 squares × 14 squares of 2 m, so 40 m × 28 m. The fence is 28 + 40 + 28 + 17 + 17 = 130 m, because the 6 m gate takes 40 − 6 = 34 m of the south side, split 17 m each side. The parking area is 10 squares × 3 squares = 20 m × 6 m.</p>
+<p>The other columns:</p>
+<ul>
+<li><strong>Made of</strong>: what the learner saw, for example "galvanized chain-link on steel posts", "steel rolling gate", "cast iron grate", "asphalt with painted lines".</li>
+<li><strong>Condition 1-4</strong>: a number for every row that matches the photo or sketch. A 4 is reported to the instructor the same day.</li>
+<li><strong>Date checked</strong>: the real date, written the same way in every row.</li>
+<li><strong>Looked after by</strong>: Riverbend Civil, the landlord, or the city or utility. "Ask the landlord" is a good answer when the learner does not know.</li>
+</ul>
+<p>Part d: after sorting by <code>Condition 1-4</code>, Largest to Smallest, the highest numbers are at the top and every row still has its own ID, size and photo name (a sort that left one column behind would mix them up).</p>
+<p>Part e, an example: "CB-2 needs work first. The grate is blocked with gravel (condition 3), and water will pond by the shop the next time it rains."</p>
+<p>Level 2 for the table and the sort. Level 3 for choosing point, line or area for the scale and judging the condition and check frequency.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-word-table-pdf/answers.html">← Lesson 4: Build a table in Word and save a PDF<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../06-email-calendar-video-calls/answers.html">Lesson 6: Email, calendar invites and video calls →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

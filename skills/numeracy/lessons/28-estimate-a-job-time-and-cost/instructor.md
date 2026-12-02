@@ -1,6 +1,6 @@
 # Estimate a job's time and cost
 
-**Session:** Numeracy lesson 28 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 28 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator with brackets and a 2027 calendar. This lesson follows the scheduling set (lessons 17 to 21): those lessons used durations as given, and this one shows where durations and costs come from. Lesson 29 uses the handrail estimate from Worked example 2 as its budget, so keep it on the board or in learners' notes. Every rate, price and company in the lesson is made up for practice. If a learner asks about real wage rates, say that rates depend on the trade, the employer and any union agreement, and that an estimator gets them from the company, not from a lesson.
 
@@ -62,3 +62,27 @@ Next session: lesson 29 checks whether a job is on budget, starting with the han
 - Province of British Columbia, "Statutory holidays", https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays, checked 2026-11-08: the 2027 dates include Victoria Day on Monday, May 24 and Canada Day on Thursday, July 1, so June 7 to June 16, 2027 has no statutory holiday (Task 5).
 - Every average, cost, contingency, crew-day count and the finish date in Task 5 was computed with a Python script and checked. Riverbend Decks, Coastline Steel Works, Inlet Mechanical, the painting contractor, and every rate, price and past-job figure are made up for practice.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: what a real estimate sheet holds (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "What a real estimate sheet holds" at the end of the learner page. Run it before lesson 29, or set Tasks 9 and 10 as homework. The efficiency table and the permit and disposal amounts are fictional company numbers (job data). Do not present them as industry figures. Ranges, correction factors and contingency built from risks stay out of this lesson: they are in lessons 38 and 40.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show the basis-of-estimate box for the handrail. Ask what would happen if the "what is out" row were missing. Assign Task 7. | E1 Complete Task 7. | Learner page | 7 min |
+| E2 | Teach the permits, fees and insurance line and the WBS roll-up. Check that the handrail roll-up adds to $7,000. Assign Task 8. | E2 Complete Task 8. | Learner page | 7 min |
+| E3 | Teach the efficiency table. Ask why 4 workers are not 4 times faster. Assign Task 9. | E3 Complete Task 9. | Learner page | 6 min |
+| E4 | Assign Task 10 as a unit-rate check. | E4 Complete Task 10. | Learner page | 5 min |
+| | | | **Total** | **25 min** |
+
+**Sources for the added sections.** No laws, rates or official figures are stated. The basis-of-estimate items, a WBS roll-up and crew efficiency are general estimating practice, described in ACCESS's own words. R. Thomas, every amount, the efficiency table and the drywall rate are made up for practice. All results were checked in Python on 2026-11-09.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 4 and 6.
+- Add-on row: Scope list (what the pump estimate covers and leaves out, such as the old piping the contingency is for). Score the contingency under Rounding: taken from the company's rule and applied once, at the end.
+- Task line: on Task 6, the message must give the estimated cost, what the contingency is for and the time. A message that leaves out the cost is held at Getting there in the "What it means" row.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 14 of 16 in Problem Solving. Length: 120 min.**
+**Session 14 of 25 in Problem Solving. Length: 120 min.**
 
 Welcome learners. Ask: "Think of a busy site you have walked past or worked on. Where was the gate? Where were the trailers? Did anything look like it was in the wrong place?" Take two or three answers. Then ask: "Who decided where all that went, and how would you know why?" Tell the group that today they plan a whole site and write down the reason for every choice, so someone else can check it.
 
@@ -66,3 +66,28 @@ Ask learners how they would explain their gate choice to a city inspector in one
 - WorkSafeBC, OHS Regulation Part 20, section 20.79 Underground utility services (before excavating or drilling with powered tools and equipment, the location of all underground utility services in the area must be accurately determined, and any danger to workers from those services must be controlled): https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-20-construction-excavation-and-demolition, checked 2026-11-08
 
 Kestrel Ridge Construction, the lot, the streets, the permit conditions, the crane, its 30 m reach, the 28 m planning rule, the pad size, the item sizes, the delivery times and the 16 m truck are fictional job data for practice. They are not city or WorkSafeBC rules.
+
+## Extension: keep the site from polluting the street (25 min)
+
+Optional block, not part of the 120-minute session plan. Run it if time allows or at the start of the next session. With the 120-minute plan, most groups will run it on another day.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the new job information and Kestrel's rules. Mark B and T on the plan on screen and draw the drip line. Ask why water on this lot runs south. | E1 Mark B, T and the drip line on their own layout. | Learner page, projector, layout from Task 4 | 5 min |
+| E2 | Assign Task 7 parts a and b in pairs. Work W1 on the board with BEDMAS: 10² + 2² = 100 + 4 = 104, √104 = 10.2 m. | E2 Complete parts a and b. | Learner page, calculator | 10 min |
+| E3 | Assign parts c to g. Ask two learners to give their toolbox talk sentences aloud. | E3 Complete parts c to g. | Learner page | 10 min |
+| | | | **Total** | **25 min** |
+
+Facilitation note: the distances are Kestrel's company rules for this fictional job. Do not present them as city bylaws or federal law. On a real job, the permit conditions and the employer's environmental plan set the rules.
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 4 (create multiple options for action) and component 5 (apply the best course of action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The slope, the tree and its drip line, the catch basin location, every distance rule and the fence roll length are fictional job data.
+
+## How this is marked
+
+- **Task 4, the full layout and assumption log:** the [site sketch and layout rubric](../../../rubrics/site-sketch.html). Part 1 (readable sketch) is scored yes or no, one point a line. Part 2 (safe layout) is scored on the site scale for each line that applies: fixed limits, traffic and access, lifting (the crane reach reading from Task 3 shown), safety items placed, and the assumption log.
+- Task-specific line: the assumption log needs at least 8 lines, as the task says, and each line has a reason and a way to check it. Fewer than 8 lines holds the assumption log line at Getting there.
+- How to score, and what to do with the results: the [scoring guide](../../../rubrics/instructor.html).
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

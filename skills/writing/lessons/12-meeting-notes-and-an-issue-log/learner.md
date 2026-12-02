@@ -189,3 +189,90 @@ ______________________________________________
 3. What do you do with an issue in the log once it is fixed?
 4. What should you write at the end of your notes, and why?
 5. Name four columns in an issue log.
+
+## Check an AI meeting summary
+
+Some crews record the meeting on a phone and let an AI tool write the summary. It is fast, but the tool can mishear a name, get a date wrong, or turn an idea someone floated into a decision nobody made. If the summary goes out with an error, people act on it. You are still the one who sends it, so you check it first. Use only a tool your employer has approved, as in [Check writing made with a phone or AI tool](../07-phone-and-ai-writing/learner.html).
+
+Check the summary against your own notes and the issue log, **both ways**:
+
+1. **Line by line through the summary.** For each line, find it in your notes. Is the owner right? Is the date right? Was it really decided?
+2. **Line by line through your notes.** Is every decision and action item in the summary? What is missing matters as much as what is wrong.
+
+Fix the summary before it is sent. Do not send the AI version with a note saying "may contain errors".
+
+### Worked example: the November 19 meeting
+
+Here is an AI summary of the November 19 meeting from Tasks 1 to 3:
+
+> 1. Drywall goes up in Room 104 on Thursday, November 19.
+> 2. Drywall starts in Room 105 on Friday, November 20.
+> 3. Kofi Mensah will put a cover plate on the junction box above the back door today.
+> 4. Leo Brandt will put up a no-parking sign at the garbage bin by Friday, November 27.
+> 5. The team agreed to move the garbage bin to the back lane.
+> 6. The new back door lock arrives Monday, November 23.
+
+Checked against the meeting:
+
+- Lines 1, 2 and 6 are correct.
+- Line 3 has the **wrong owner**. Mina said, "I'll put it on today."
+- Line 4 has the **wrong date**. Leo said "by Friday", which is November 20.
+- Line 5 is a **decision nobody made**. Nobody suggested moving the bin.
+- **Missing:** Leo Brandt to send an RFI to the architect about the Room 106 header, Thursday, November 19.
+
+## Which log does it go in?
+
+Site notes do not all go in the issue log. Ask what kind of note it is.
+
+| The note says | It goes in | Example |
+|---|---|---|
+| Something **might** go wrong | Risk register | "If the crane is late, the trusses sit in the rain." |
+| Something **has** gone wrong, and is not fixed yet | Issue log | "The back door does not lock." |
+| Someone wants to change the scope, the price or the time | Change request and change log | "The owner wants a second set of stairs." |
+| We are counting on something we think is true | Assumption log | "We assume the stair is ready for anchors on day 12." |
+| What to do differently **next time** | Lessons learned | "Next time, book the pump the week before." |
+
+When you are not sure if it is a risk or an issue, ask: "Has it happened yet?"
+
+**Task 6** (level 2)
+Here is an AI summary of the worked example meeting on November 16. Check it against the model notes in the worked example. For each line, write **Correct**, **Wrong owner**, **Wrong date** or **Nobody decided this**.
+
+> 1. Drywall delivery is Wednesday, November 18, at 7:00 am.
+> 2. Tasha Bell will finish framing in Room 105 by noon Tuesday, November 17.
+> 3. Leo Brandt will book the electrical rough-in inspection for Tuesday, November 17, at 1:00 pm.
+> 4. The Room 105 ceiling stays open until the electrical inspection.
+> 5. Drywall starts Friday, November 20.
+> 6. The team agreed that Leo will buy coffee every Friday.
+
+1 ___ 2 ___ 3 ___ 4 ___ 5 ___ 6 ___
+
+**Task 7** (level 2)
+Check the same summary the other way. Which action item from the November 16 notes is missing from it?
+
+______________________________________________
+
+**Task 8** (level 2)
+Write the corrected summary for November 16: fix the wrong lines, take out what nobody decided, and add what was missing.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+**Task 9** (level 1 to 2)
+Which log does each note go in: **risk register**, **issue log**, **change log**, **assumption log** or **lessons learned**?
+
+a) "The Room 106 header is 50 mm lower than the drawing." ___
+b) "Rain next week could soak the drywall stored in the garage." ___
+c) "The tenant wants two more outlets in the meeting room." ___
+d) "Next time, check the header heights before the framing inspection." ___
+e) "Our price counts on the elevator being free for deliveries before 9:00 am." ___
+
+## Practice online
+
+Check AI meeting summaries against the notes, and sort site notes into the right log, with new meetings and notes each time.
+
+<div class="practice" data-gen="writing-ai-summary-check" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="writing-which-log" data-count="4" data-level="1-2"></div>

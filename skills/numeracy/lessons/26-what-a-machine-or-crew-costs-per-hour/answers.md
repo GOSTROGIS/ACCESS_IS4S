@@ -78,3 +78,35 @@ Open task. A good answer:
 ## Check yourself 5
 
 $30.00 × 1.20 = **$36.00**
+
+## Task 9 (level 2)
+
+a) 4.0 × 90 ÷ 60 × 30 = 4.0 × 1.5 × 30 = **180 L**.  
+b) 180 × $1.95 = **$351.00**.  
+c) Diesel: 180 × 2.7 = **486 kg** of CO₂.  
+d) They used 90 minutes as if it were 90 hours: 4.0 × 90 × 30 = 10,800. That is 60 times too big. Divide the minutes by 60 first.
+
+## Task 10 (level 2-3)
+
+a) 38 × 2 = **76 km** a day.  
+b) 76 × 14 ÷ 100 = **10.64 L** a day.  
+c) Carpooling takes one pickup off the road. 10.64 × 20 = **212.8 L**. 212.8 × $1.85 = **$393.68**.  
+d) Gasoline: 212.8 × 2.3 = **489.44 kg**, about 489 kg of CO₂.
+
+## Task 11 (level 2)
+
+a) Salvage: $58,000.00 × 0.30 = $17,400.00. Depreciation with the tracks off: ($58,000.00 − $2,400.00 − $17,400.00) ÷ 5,000 = $38,200.00 ÷ 5,000 = **$7.64 an hour**. Task 1 b) gave $40,600.00 ÷ 5,000 = $8.12 an hour, so it is **48 cents an hour less**.
+
+b) Push speed: 2.4 × 1,000 ÷ 60 = 40 m a minute. Return speed: 4.8 × 1,000 ÷ 60 = 80 m a minute. Push time: 40 ÷ 40 = 1.0 min. Return time: 40 ÷ 80 = 0.5 min. Cycle: 1.0 + 0.5 + 0.5 = **2.0 min**. Passes: 60 ÷ 2.0 = **30 an hour**. Production: 30 × 3.0 = **90 m³ an hour**.
+
+c) $171.00 ÷ 90 = **$1.90 per m³**
+
+## Task 12 (level 3)
+
+a) Push speed: 3.0 × 1,000 ÷ 60 = 50 m a minute. Return speed: 6.0 × 1,000 ÷ 60 = 100 m a minute. Push time: 25 ÷ 50 = 0.5 min. Return time: 25 ÷ 100 = 0.25 min. Cycle: 0.5 + 0.25 + 0.25 = **1.0 min**. Passes: 50 ÷ 1.0 = 50 an hour. Production: 50 × 2.8 = **140 m³ an hour**.
+
+b) 1,500 ÷ 140 = 10.71 hours, rounded up to the next half hour: **11.0 hours**.
+
+c) 11.0 × $175.00 = **$1,925.00**
+
+d) With 60 minutes: 60 × 2.8 = 168 m³ an hour. 1,500 ÷ 168 = 8.93 hours, rounded up to **9.0 hours**, and 9.0 × $175.00 = **$1,575.00**. That is 2 hours and $350.00 short. On the job, the dozer runs 2 hours longer than planned, the estimate loses $350.00, and the next trade may start late.

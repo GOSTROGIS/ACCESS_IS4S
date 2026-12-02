@@ -1,12 +1,12 @@
 # Plan and build together, then debrief
 
-**Collaboration lesson 6 of 15 · 100 min · Level 2-3**
+**Collaboration lesson 6 of 21 · 100 min · Level 2-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 6 of 15. This session runs 100 minutes, and most of it is hands-on.
+Welcome learners to session 6 of 21. This session runs 100 minutes, and most of it is hands-on.
 
 Hook: "On a real job, who has the schedule? The specs? The budget? What the client wants?" List the answers (superintendent, engineer or drawings, estimator, client). "Does any one person have all of it?" Today each team member holds one piece, and the team has to put the pieces together.
 
@@ -102,3 +102,24 @@ Next session: learning from a journeyperson.
 - Government of Canada, "Skill components and proficiency levels" (component 4 part "Acknowledge roles of yourself and others", component 5 parts "Take responsibility to make contributions and complete tasks", "Consult and share with others when needed and appropriate", "Ensure opportunities for others to contribute", "Assess and mitigate risks and manage resources", component 6 parts "Reflect on team performance", "Make constructive suggestions for improvement", "Use feedback constructively"): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06
 - The definition of agreement and the line on hearing and being heard are adapted from the ACCESS lesson "Conflict Resolution" (group task instructions).
 - The Lakeside Trail Society, the spec cards, prices, Team Pine and Team Fir are fictional, written for this lesson.
+
+## Extension: pick how to decide (15 min)
+
+Optional block, not part of the 100-minute session plan. Run it if time allows or at the start of the next session. It uses the "Pick how to decide" section and Task 8 at the end of the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask, "How did your team decide the bridge design?" Teach the four ways and when each fits. Stress that safety is never voted on | Name the way their team used | Learner page | 5 min |
+| E2 | Set Task 8. Take answers for b) and e) | Pick the way for six situations | Learner page | 6 min |
+| E3 | Give time for Practice online | Try the online practice | Computers or phones | 4 min |
+| | | | **Total** | **15 min** |
+
+Notes: the four ways are ACCESS's plain version of common group decision methods. "Everyone agrees" uses this lesson's definition of agreement. In Task 8 b) the competent person makes the call on shoring. Do not teach trench shoring rules here.
+
+## How this is marked
+
+- Rubric: [Crew work](../../../rubrics/crew-work.html). Scoring guide: [How to score the rubrics](../../../rubrics/instructor.html).
+- It marks Task 6 (the cut list mini-job) and Task 7 (the change order), as one piece of crew work.
+- Add-ons: the plan-and-review card (the "before" half filled in before Task 6 starts, the "after" half after Task 7) and the peer check (each learner rates themselves and each crewmate on the four lines). Peer ratings are private to the instructor and never change a mark on their own.
+- Task-specific line for Finished piece: the done list is the right stud count, stud length, number of lengths bought and cost against the $50 budget in Task 6, and in Task 7 the offcut check, the $2.50 over budget and a message to the client that asks for approval before buying (see the answers page).
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

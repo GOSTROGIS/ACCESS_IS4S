@@ -286,3 +286,100 @@ ______________________________________________
 3. What happens to your hours if you lose your sponsor in a non-compulsory trade?
 4. What happens if you lose your sponsor in a compulsory trade?
 5. What should you check before your last day with an employer?
+
+## More practice: keep a proof folder
+
+A goal you can check needs proof. Keep a folder, paper or on your phone, with the evidence for each goal. When you ask for a raise, a new task, a reference or a sign-off, you can show it instead of just saying it.
+
+| Evidence | What it shows | Make it count |
+|---|---|---|
+| A page from your daily work log (Writing lesson 1, [Keep a daily work log](../../../writing/lessons/01-daily-work-log/learner.html)) | What you did, where and when | Dated, in your own writing, the task named |
+| A photo of your work | What the finished work looks like | Your name and the date on a card in the photo or in the file name |
+| A task sheet signed by your journeyperson | Someone qualified saw you do it | Signed, dated, and it names the task |
+| A screenshot of your hours in the Portal | Hours your sponsor has reported | The date you took it |
+| A mark sheet or certificate | A level or course you passed | Your name and the right course |
+| Your practice log ([lesson 10](../10-learn-a-new-tool-fast/learner.html)) | Your tries, times and pass rate | Dated tries |
+
+Good evidence is:
+
+- **Recent.** It shows where your skill is now, not where it was two years ago.
+- **Readable.** Someone else can read it and see the task, the date and the name without asking you.
+- **Clearly your own work.** A photo of a crew-mate's wall or a sheet signed for another apprentice does not count, even if you helped.
+
+Reading lesson 28 ([Read a competency standard and match your evidence](../../../reading/lessons/28-read-a-competency-standard-and-match-your-evidence/learner.html)) shows how to match each piece of evidence to the skills a standard lists. A formal standard may ask for more than these three tests, such as a supervisor's signature on every piece. Read its evidence rules first. The practice online questions use a standard like that.
+
+**Task 11** (level 2)
+
+a. Leah's mid goal is to pass Level 2 and reach 3,400 hours in 12 months. List three pieces of evidence she could keep in her proof folder, and what each one shows.
+
+b. Is each item good evidence for Leah's mid goal? Say why or why not.
+
+1. A photo of a framed wall with no name or date.
+2. A page from Leah's work log last week, dated and in her writing, naming the stair she laid out.
+3. A stair layout task sheet signed by her journeyperson, made out to another apprentice.
+4. Leah's Level 1 mark sheet from two years ago.
+
+______________________________________________
+
+______________________________________________
+
+## Track one habit for a week, and close the loop
+
+Big goals are built from small habits that you do every day. A one-week log shows you where you really are, not where you think you are.
+
+**Log one habit for seven days.** Pick one habit, such as being at your station ready at start time, putting your PPE on before you enter the shop, or putting the tools back on the shadow board at the end of the day. Each day, write the date, yes or no, and one short note.
+
+**Close the loop in five sentences:** what went well, one miss, the pattern, the change, and how you will check it.
+
+**Worked example.** Rae (fictional) logs "tools back on the shadow board at the end of the day". The tools were back on 5 of 7 days. Rae missed day 3 and day 6. On both days the class ran late and clean-up was rushed. Rae writes:
+
+1. The tools were back on the board on 5 of 7 days.
+2. On day 3 the tape measure and the square stayed in my bucket overnight.
+3. Both misses were on days we finished late and rushed the clean-up.
+4. I will start my clean-up at 2:50 every day, not when the instructor calls it.
+5. I will log the same habit next week and aim for 7 of 7.
+
+**Task 12** (level 1 to 2)
+
+a. Choose one job habit. Log it for seven days: the date, yes or no, and a short note.
+
+| Day | Date | Yes or no | Note |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+
+b. Write your five sentences: what went well, one miss, the pattern, the change, and how you will check it. You choose which miss to share.
+
+______________________________________________
+
+______________________________________________
+
+**Task 13** (level 2)
+This task bookends your program. Part a is done in week 1. Part b is done in the last week.
+
+a. **Week 1: your goal card.** Write why you are here, where you have worked or helped out, two strengths, one thing you want to get better at, and three goals.
+
+b. **Last week: your first 90 days.** Read your goal card again. Turn each of your three goals into a next step for the first 90 days after the program. Each step has a date and a helper you name. If a goal has changed, write one honest line about what changed and why.
+
+| Goal from my card | Next step | By (date) | Helper | How I'll know |
+|---|---|---|---|---|
+| 1. | | | | |
+| 2. | | | | |
+| 3. | | | | |
+
+______________________________________________
+
+## Practice online
+
+Match pieces of evidence to the skills on a short standard, and spot the evidence that does not count. You get new items every time.
+
+<div class="practice" data-gen="reading-match-evidence-to-criteria" data-count="2" data-level="1-2"></div>
+
+## How your work is checked
+
+Tasks 12 and 13 are checked with the [Log and reflection rubric](../../../rubrics/log-and-reflection.html). It looks for every part done, entries that are specific and honest, a pattern found, and one change with a way to check it. Keep your log and your goal card in your proof folder.

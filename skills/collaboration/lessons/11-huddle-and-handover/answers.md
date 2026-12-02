@@ -69,3 +69,13 @@ Done, not done, hazards, tools and gear, watch for, and questions to.
 ## Check yourself 5
 
 It does not say how much is done or where the rest is, so the next crew has to guess or call.
+
+## Task 11 (level 2, part c level 3)
+
+**a)** 6 × (6 − 1) ÷ 2 = 6 × 5 ÷ 2 = 30 ÷ 2 = **15 channels**.
+
+**b)** 15 × (15 − 1) ÷ 2 = 15 × 14 ÷ 2 = 210 ÷ 2 = **105 channels**.
+
+**c)** The crew is now 8. 8 × (8 − 1) ÷ 2 = 8 × 7 ÷ 2 = 56 ÷ 2 = 28 channels. Before, it was 15. 28 − 15 = **13 more channels**. Adding 2 people added 13 channels, not 2.
+
+**d)** Sample: "With one contact for each trade, a message about the ceiling goes through one line instead of any of the many channels between our crew of 8 and theirs, so it is less likely to get changed or lost."

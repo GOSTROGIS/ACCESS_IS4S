@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 5 of 16 in Problem Solving. Length: 90 min.**
+**Session 5 of 25 in Problem Solving. Length: 90 min.**
 
 Welcome learners. Tell this short story: "A pressure washer at a fictional rental yard would not start. The mechanic changed the spark plug, the fuel filter and the pull cord all at once. It started. Two weeks later the same washer quit again. Which part had fixed it the first time? Nobody knew, so he had to start from the beginning, and he had spent money on two parts it probably never needed."
 
@@ -64,3 +64,34 @@ During this session we covered:
 - WorkSafeBC, OHS Regulation Part 12, section 12.10 Identifying unsafe equipment: https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-12-tools-machinery-and-equipment, checked 2026-11-06
 
 The Tidewater PC-20 compressor, its manual, its pressures and the nailer's pressure range are fictional exercise data, not a real product's specifications. Riverbend Framing, Coldwater Fabrication and the crew are fictional. On a real job, follow the real manufacturer's manual and the employer's written lockout procedure.
+
+## Extension: rate how it could fail before it fails (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It is a level 3 section that suits millwright and electrical learners.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three ratings and the priority number with the sump pump. Stress that 10 on "hard to spot" is the worst. | E1 Follow along and check the three products. | Learner page, calculator | 6 min |
+| E2 | Assign Task 7. Discuss part c (adding versus multiplying) and part d (a loose guard is reported and the conveyor is taken out of service under the employer's procedure, whatever its number). | E2 Complete Task 7. | Learner page, calculator | 9 min |
+| | | | **Total** | **15 min** |
+
+## Added in November 2026
+
+The learner page has a new section, "More practice: compare where it happens with where it does not," with a worked example (leaking press-fit joints) and Task 8 (chop saws, level 3), plus a practice block. It takes 20 minutes and runs as the optional block below. The session plan and its 90 minutes do not change. The is and is not comparison is a widely published troubleshooting method, written fresh here. It states no rules or regulations.
+
+## Extension: compare where it happens with where it does not (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It suits learners who finished Task 6 and need a level 3 challenge.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Draw the is and is not table on the board. Walk through the leaking joints: fill each row, then test the box of fittings and the jaw set against both sides. Stress that a cause has to explain every Is and every Is not. | E1 Follow along and say which side rules out the box of fittings. | Learner page, board | 7 min |
+| E2 | Assign Task 8 parts a and b in pairs. Ask two pairs to explain why the 2x10 stock is ruled out. | E2 Fill in the table and test the four causes. | Learner page | 9 min |
+| E3 | Ask part c to the whole group. Link it to the energy rules in the lesson and to "one change at a time". | E3 Answer part c. | Learner page | 4 min |
+| | | | **Total** | **20 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (identify possible cause-and-effect linkages) and component 4 (consider the short- and long-term implications of different options): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The rating scales, the pump, the conveyor and all ratings are fictional exercise data written by ACCESS. Part d uses WorkSafeBC OHS Regulation sections 3.10 and 12.10, already cited above.
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (seek patterns, make connections across information, identify possible cause-and-effect linkages): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Part c uses WorkSafeBC OHS Regulation sections 10.3 and 10.11, already cited above. Inlet Mechanical, Riverbend Decks, the building, the saws, the log, the joint counts and the 3 mm reading are fictional exercise data.

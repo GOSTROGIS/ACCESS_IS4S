@@ -1,6 +1,6 @@
 # What is in a construction contract
 
-Session 20 of 26 in the Reading lessons · 75 minutes
+Session 20 of 29 in the Reading lessons · 75 minutes
 
 **Before the session:** learners need a calculator and a calendar (a phone calendar is fine). Open the *Builders Lien Act* on BC Laws so you can show sections 2, 4, 8, 20 and 42 on the screen: https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/97045_01. Check the top of the page for the date the Act is current to, and check whether the *Construction Prompt Payment Act* has come into force (Key idea 6). If it has, the holdback period in section 8 may have changed: update Key idea 4, Task 5 and the answers before you teach.
 
@@ -8,7 +8,7 @@ Session 20 of 26 in the Reading lessons · 75 minutes
 
 Welcome learners. Ask: "Has anyone finished a job and waited months for the last part of the money?" Take a story or two. Explain that in BC part of that wait is the law: the person paying keeps back a holdback until the job is done and the lien deadline has passed. Today learners read a short subcontract, find its main parts and do the holdback math.
 
-This is session 20 of 26 in the Reading lessons. It runs 75 minutes.
+This is session 20 of 29 in the Reading lessons. It runs 75 minutes.
 
 Be clear with learners: this lesson teaches reading. It is not legal advice. Lien deadlines are strict. For a real unpaid bill, they should talk to a lawyer.
 
@@ -80,3 +80,29 @@ Total time: 5 + 3 + 4 + 52 + 6 + 5 = 75 minutes.
 - WorkSafeBC clearance letter (Document A, section 7): a customer can check a business's WorkSafeBC registration and payment status by getting a clearance letter. WorkSafeBC, "Homeowners", https://www.worksafebc.com/en/insurance/need-coverage/who-needs-coverage/homeowners, checked 2026-11-08.
 - Kestrel Point Builders Ltd., Cedar Line Framing Ltd., subcontract KP-G7, the garage at Lot 7, change order CO-1 and every amount and date in Documents A and B are fictional and were written for this lesson. No clause of any standard form contract (such as the CCDC documents) is reproduced or paraphrased. Section 10 is written to break the Act on purpose, for Task 6.
 - The topic list (parts of a contract, written-only changes, holdback) follows the lesson author's own college business-plan coursework. No wording was reused, and no figure from it was used.
+
+## Extension: disputes and a local hiring clause (25 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. The learner page now ends with two more sections, "When the two sides do not agree" (Task 9) and "A local hiring and training clause" (Document C and Task 10), and a Practice online section. You can split the block over the end of this session and the start of the next one.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read "When the two sides do not agree" with the class. Ask: "Which step costs the least? Which costs the most?" Explain mediator and arbitrator in plain words: one helps, one decides. | E1 Follow along and name the cheapest and costliest step. | Learner page | 4 min |
+| E2 | Set Task 9. For (a), send learners back to section 9 of Document A. | E2 Do Task 9. | Document A, Task 9 | 6 min |
+| E3 | Read Document C with the class. Ask learners to circle the target, the measure, who reports and when. Set Task 10 (a) and (b). | E3 Mark Document C and do Task 10 (a) and (b). | Document C, Task 10 | 4 min |
+| E4 | Set Task 10 (c) and (d). Work the share on the board after learners try: local hours ÷ total hours × 100. | E4 Do Task 10 (c) and (d) with a calculator. | Calculator | 6 min |
+| E5 | Set Task 10 (e) for learners working at level 3. Go over all answers. | E5 Do Task 10 (e). Check answers. | answers.md | 5 min |
+| | | | **Total** | **25 min** |
+
+### Notes for the extension
+
+- **Dispute steps.** The six steps are written in plain words. The names negotiation, mediation and arbitration are the three steps CCDC gives for its standard contracts (see Sources). Every contract sets its own steps and time limits, and Document A itself has no dispute section (Task 8 (b)). Tell learners to read their own contract.
+- **Task 9 (a).** Section 9 lets Kestrel Point clean up and deduct the cost only after giving 24 hours' written notice. If no notice was given, Cedar Line has a fair point to raise, in writing, with its proof.
+- **Document C is fictional.** It does not copy or describe any real government policy or community benefits agreement, and it names no real community or Nation. On a real job, read the clause in your own contract.
+- **Hours, not heads.** Task 10 (d) is the trap most crews fall into: counting people instead of hours. Two of six workers looks like a pass, but their hours are only 28% of the total.
+- **A monthly target.** Clause 11 (a) is measured each month. One week can only show whether the crew is on track, so Task 10 (c) and the practice ask "on track", not "meets".
+
+### Sources for the added sections
+
+- Dispute steps. Canadian Construction Documents Committee, Bulletin 12 – 2026, "CCDC Arbitration Provisions", https://www.ccdc.org/wp-content/uploads/2026/05/CCDC-B12-CCDC-arbitration-provisions.pdf, checked 2026-11-09: "The CCDC standard contracts all contain standard dispute resolution provisions which aim to resolve conflicts in a more efficient, less expensive and private manner compared to using the court system. The three steps to the CCDC process are negotiation, mediation and arbitration", and when notice is given after mediation, "the parties are required to enter into a binding arbitration process". The CCDC 2 – 2020 table of contents names Part 8 Dispute Resolution and GC 8.3 Negotiation, Mediation and Arbitration, https://www.ccdc.org/wp-content/uploads/2023/01/TOCccdc2e.pdf, checked 2026-11-09. No clause of any CCDC document is reproduced or paraphrased.
+- Subcontract LV-12, Stonebridge Builders, Lakeview Concrete Forming, the community centre, clause 11, the 30% target, the 50 km rule, the apprentice number and the crew hours are fictional and were written for this lesson. The arithmetic in Task 10 was checked in a script.

@@ -75,3 +75,25 @@ During this session we covered:
 - Government of Manitoba, Preparing Your Cover Letter and Resumé: Tips and Frequently Asked Questions (chronological, functional and combined formats, chronological for advertised positions, include position title and advertisement number, email and phone, self-declaring employment equity): https://www.gov.mb.ca/govjobs/pdf/preparing_your_cover_letter_and_resume-tips_and_faqs.pdf (checked 2026-11-06)
 - Service Canada, Protect your SIN (you do not have to provide your SIN to fill out a job application, it is required only after hiring and upon earning income): https://www.canada.ca/en/employment-social-development/services/sin/protection.html (checked 2026-11-06)
 - The bridge-in comparison, the hidden skills circle, the character scenario groups and the post-assessment questions are adapted from the ACCESS ESAF file "Lesson Plan Components of a resume.docx". Fraser Bend Fabrication, the posting and all characters are fictional.
+
+## Added in November 2026
+
+Task 7, "Must have or nice to have", was added at the end of the learner page, with a Practice online block (`writing-posting-required-or-asset`). Learners split posting FBF-26-14 into required items and assets, match each to a résumé line, and write one cover letter sentence on their strongest asset. It takes 20 min. It is an optional extension (the block below). It fits best between steps for Tasks 4 and 5, because it uses the Task 4 résumé and feeds the Task 5 cover letter, but it can run after the session or at the start of the next one. The front-matter time stays 120 min.
+
+Communication lesson 16, [Answer interview questions with a work story](../../../communication/lessons/16-answer-interview-questions-with-a-work-story/learner.html), uses the same posting for the interview.
+
+### Sources for the added sections
+
+- The task shape (read a posting, separate what is required from what is an asset, check a résumé against each item) follows the structure of a recruitment assignment from a BCIT technology management course, used for structure only. No wording, posting or employer from that assignment or from any learner's work is used.
+- Posting FBF-26-14 and Fraser Bend Fabrication are fictional and already in this lesson. No outside fact is stated, so none needed checking.
+
+## Extension: must have or nice to have (20 min)
+
+Optional block, not part of the 120-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the cue words table. Read posting FBF-26-14 aloud. Ask: "Which line is not a must-have? Which word tells you?" Assign Task 7 part a. | Make the two lists. | learner.md | 8 min |
+| E2 | Assign part b. Ask: "Which required item is not a résumé line?" (the boots). | Match each item to a résumé line. | learner.md, Task 4 résumé | 7 min |
+| E3 | Assign part c. Take two sentences aloud. Point learners to Practice online. | Write the asset sentence. | learner.md | 5 min |
+| | | | **Total** | **20 min** |

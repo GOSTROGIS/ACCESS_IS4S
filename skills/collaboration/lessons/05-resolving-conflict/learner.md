@@ -244,3 +244,37 @@ ______________________________________________
 3. What does it mean to paraphrase? Why does it help?
 4. What do the letters in W.I.N. stand for?
 5. A co-worker threatens to hurt you if you report a safety problem. Is this a conflict to work out with W.I.N.? What should you do?
+
+## When the paperwork holds up the job
+
+Not every conflict is about a tool or a person. Some start with a piece of paper that has not shown up.
+
+Cedar Flats (a fictional builder) is the general contractor at Kestrel Ridge Townhouses. Rosa is its site super. Ridgeview Mechanical is the plumbing sub. Dale is Ridgeview's lead hand. Tom runs the drywall crew, which is booked to board the bathroom walls in units 3 and 4 on Thursday at 7:00.
+
+Ridgeview pressure-tested the water lines in units 3 and 4 on Monday. Dale says the lines held. But the signed test sheets are not in the site file yet. **Cedar Flats' rule on this job:** no wall with plumbing in it gets covered until the signed test sheet is in the site file. Once the drywall is on, nobody can see the pipes again without cutting the wall open.
+
+This is the same idea as the before-you-cover-it check in [Reading lesson 24](../../../reading/lessons/24-deficiency-reports-and-punch-lists/learner.html): every line on the checklist has to be a "yes" before the wall is closed, and a "no" means covering stops.
+
+It is Wednesday morning. Here is what people have said so far.
+
+> Last Friday, Rosa saw the sheets were missing. She said nothing and hoped they would turn up.
+>
+> Dale, on the radio this morning: "The lines held. I'm not driving back to the shop for a piece of paper. Just let them board it."
+>
+> Tom: "Okay, I don't want trouble. My crew will sit in the trailer Thursday until you two sort it out, even if we lose the whole morning."
+
+**Task 9** (level 2) **The missing test sheets.**
+
+a) Name the habit from the conflict chart for each person: Rosa last Friday, Dale this morning, Tom.
+
+b) Rosa wants to keep a good working relationship with Dale, and she needs the sheets. Write what she says to Dale. Use W.I.N. and give a clear time the sheets are needed by.
+
+c) Dale answers, "Fair enough. I'll have my office send the two sheets by 2:00 today." Write the agreement in one or two lines: who does what, by when. Which habit from the chart is it?
+
+d) It is 2:00 and the sheets have not come. What does Rosa do about the walls in units 3 and 4, and about Tom's crew? Name two things.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________

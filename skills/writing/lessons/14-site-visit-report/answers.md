@@ -59,3 +59,24 @@ Answers depend on the partner's report. A good check ticks only the lines that a
 3. To: the people who must act on the report. CC: the people who only need to know (level 2).
 4. You only know what to say in the summary after you have written up every area. It goes near the top because many readers read only the summary (level 2).
 5. Sample: "1. Put down floor protection before anyone starts work." (level 2)
+
+## Task 6 (level 2)
+
+a)
+
+1. C. Which wall, how many coats, what paint?
+2. S. It says what (patch, prime, two coats), where (the corner bead beside door 104), how much (a 300 mm dent) and which finish (the eggshell on the colour schedule).
+3. C. Which trim, where, what is wrong with it, and what finish?
+4. S. What (caulk), where (between the reception counter and the north wall), how much (2.4 m) and which material (white paintable caulk).
+5. C. Which wall or spots, how many, and what paint?
+6. S. What (sand, then prime), where (the meeting room east wall), how much (four patches) and which material (one coat of primer).
+
+Steps: for each line, check for what, where, how much and which material or finish. A line that starts with a verb but misses any of the four is a C.
+
+b) Sample rewrites. The details are made up, so a good answer names what would be checked on site.
+
+- Line 1: "Paint the meeting room east wall, 6.0 m long, with one coat of primer and two coats of the eggshell on the colour schedule." Check on site: the wall length, and the colour on the schedule.
+- Line 3: "Re-nail the loose 1.2 m piece of door casing on the washroom side of door 103, fill the nail holes and paint it with the semi-gloss on the colour schedule." Check on site: which piece is loose, its length, and the trim finish on the schedule.
+- Line 5: "Touch up the three scuffs on the hallway south wall, between doors 102 and 103, with the eggshell on the colour schedule." Check on site: the number of scuffs and where they are.
+
+A good rewrite answers all four questions and adds nothing the reader would have to guess.

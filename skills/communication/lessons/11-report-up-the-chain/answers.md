@@ -55,3 +55,20 @@ Open task. A strong call says who is calling, gives what, where, when, what was 
 3. Report it as soon as possible anyway, to your supervisor and to a first aid attendant if there is one.
 4. What, where, when, what I did, what I need.
 5. It is cheaper and faster to fix, and hiding it costs trust when it is found later.
+
+## Task 11 (level 2) Now, at the huddle, or in the log?
+
+a) N. It is an unsafe condition. Do not climb, and report it now.
+b) H. Nothing is wrong yet, but a pattern like this is an early sign. Warn at the huddle.
+c) N. The delivery is a week away, but the supervisor needs time to push the supplier or find a backup, as in Ana's text. If you are not sure, report early.
+d) L. A normal restock. Note it so the trailer gets reordered.
+e) H. An odd question from an inspector can mean a failed inspection later. Warn early.
+f) L. It is already handled at no cost. Note it.
+
+## Task 12 (level 2) Mine to decide, push it up, or stop and report?
+
+a) $120 is under $500. **Mine to decide.**
+b) 3 × $210 = $630. $630 is over $500. **Push it up before I commit.**
+c) Half a day is exactly at the limit. **Mine to decide.** At the limit is still yours.
+d) 2 × 3 × $40.00 × 1.5 = 6 × $40.00 × 1.5 = $240.00 × 1.5 = $360.00. $360 is under $500. **Mine to decide.**
+e) A frayed cord is a safety problem, not a money decision. **Stop and report now.** Stop using the saw and report it to your supervisor.

@@ -6,6 +6,7 @@
 <title>Setting heights with a builder&#x27;s level · Learner · Numeracy</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -217,7 +218,167 @@ d) Write two or three sentences to your foreman that say what was wrong and what
 <li>The rod reads 2.4 m at one stake and 0.9 m at another. Which stake is higher?</li>
 <li>The ground is at 47.320 and the design elevation is 47.500. Is that cut or fill, and how much?</li>
 <li>What does the arithmetic check compare?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../30-scrap-rework-and-control-charts/learner.html">← Lesson 30: Scrap, rework and control charts</a></li><li><a rel="next" href="../32-percent-grade-on-site/learner.html">Lesson 32: Percent grade between two points on a site →</a></li></ul></nav>
+</ol>
+<h2>How much dirt? Grid cut and fill for a pad</h2>
+<p>Before a pad is built, the estimator needs to know how much dirt comes off (cut), how much goes on (fill), and how much is left over to haul away. One way is a <strong>grid</strong>. Stake the pad in squares, take a level reading at every grid point (a <strong>station</strong>), and work out the existing ground elevation there.</p>
+<ul>
+<li><strong>Depth</strong> at each station = existing elevation − proposed elevation. Positive is cut, negative is fill.</li>
+<li><strong>Weight</strong> at each station = the number of grid squares that touch it. A corner station touches 1 square, an edge station 2, and an interior station 4. On an L-shaped pad, the inside corner touches 3.</li>
+<li><strong>Volume</strong> = (area of one square ÷ 4) × the sum of weight × depth. Work it twice: once for the cut stations, once for the fill stations.</li>
+<li><strong>Surplus to haul</strong> = cut − fill. This is the volume of the dirt as it sits in the ground (bank volume). Dug dirt takes up more room in a truck, and the Numeracy Hub's <a href="../../hub/index.html#conops">Construction Operations tab</a> covers that swell.</li>
+</ul>
+<p>This is an estimator's method. It treats the ground between stations as flat, so the answer is close, not exact.</p>
+<h3>Worked example: a laydown pad</h3>
+<p>Granite Ridge Excavating (a fictional company) is building a gravel laydown pad 30 m by 20 m on a 10 m grid. That is 4 stations across and 3 down, 12 in all. The proposed pad elevation is 100.000. Row A is the north edge, row C the south edge. One square is 10 × 10 = 100 m², so area ÷ 4 = 25 m².</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th style="text-align: right;">Existing</th>
+<th style="text-align: right;">Depth</th>
+<th style="text-align: right;">Weight</th>
+<th style="text-align: right;">Weight × depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td style="text-align: right;">100.300</td>
+<td style="text-align: right;">+0.300</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">+0.300</td>
+</tr>
+<tr>
+<td>A2</td>
+<td style="text-align: right;">100.200</td>
+<td style="text-align: right;">+0.200</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">+0.400</td>
+</tr>
+<tr>
+<td>A3</td>
+<td style="text-align: right;">100.100</td>
+<td style="text-align: right;">+0.100</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">+0.200</td>
+</tr>
+<tr>
+<td>A4</td>
+<td style="text-align: right;">100.000</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>B1</td>
+<td style="text-align: right;">100.200</td>
+<td style="text-align: right;">+0.200</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">+0.400</td>
+</tr>
+<tr>
+<td>B2</td>
+<td style="text-align: right;">100.100</td>
+<td style="text-align: right;">+0.100</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+0.400</td>
+</tr>
+<tr>
+<td>B3</td>
+<td style="text-align: right;">99.950</td>
+<td style="text-align: right;">−0.050</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">−0.200</td>
+</tr>
+<tr>
+<td>B4</td>
+<td style="text-align: right;">99.900</td>
+<td style="text-align: right;">−0.100</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">−0.200</td>
+</tr>
+<tr>
+<td>C1</td>
+<td style="text-align: right;">100.100</td>
+<td style="text-align: right;">+0.100</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">+0.100</td>
+</tr>
+<tr>
+<td>C2</td>
+<td style="text-align: right;">100.000</td>
+<td style="text-align: right;">0.000</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0.000</td>
+</tr>
+<tr>
+<td>C3</td>
+<td style="text-align: right;">99.900</td>
+<td style="text-align: right;">−0.100</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">−0.200</td>
+</tr>
+<tr>
+<td>C4</td>
+<td style="text-align: right;">99.800</td>
+<td style="text-align: right;">−0.200</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">−0.200</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Cut stations: 0.300 + 0.400 + 0.200 + 0.400 + 0.400 + 0.100 = 1.800. Cut = 25 × 1.800 = <strong>45.0 m³</strong></li>
+<li>Fill stations: 0.200 + 0.200 + 0.200 + 0.200 = 0.800. Fill = 25 × 0.800 = <strong>20.0 m³</strong></li>
+<li>Surplus to haul: 45.0 − 20.0 = <strong>25.0 m³</strong> (bank volume)</li>
+</ol>
+<p>Check the weights: they add to 24, which is 4 × the 6 squares of the pad.</p>
+<p><strong>Task 6</strong> (level 3). A fictional equipment pad is 20 m by 20 m on a 10 m grid, 9 stations. The proposed elevation is 50.000. Row A is north.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Station</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td style="text-align: right;">50.250</td>
+<td style="text-align: right;">50.150</td>
+<td style="text-align: right;">50.050</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">50.150</td>
+<td style="text-align: right;">50.050</td>
+<td style="text-align: right;">49.950</td>
+</tr>
+<tr>
+<td>C</td>
+<td style="text-align: right;">50.050</td>
+<td style="text-align: right;">49.950</td>
+<td style="text-align: right;">49.850</td>
+</tr>
+</tbody>
+</table></div>
+<p>a) Find the depth at each station and say cut or fill.<br />
+b) Give each station its weight. Check that the weights add to 4 × the number of squares.<br />
+c) Find the cut volume, the fill volume and the surplus to haul.<br />
+d) The next pad is L-shaped. What weight does the station at the inside corner of the L get, and why?<br />
+e) Write one sentence to the foreman about the surplus.</p>
+<hr />
+<hr />
+<h2>Practice online</h2>
+<p>Fill in a level book and find rod readings, then work out grid cut and fill for a pad, with new readings each time.</p>
+<div class="practice" data-gen="numeracy-level-book" data-count="3" data-level="2-3"></div>
+
+<div class="practice" data-gen="numeracy-grid-cut-fill" data-count="3" data-level="3"></div>
+
+<h2>How your work is checked</h2>
+<p>Tasks 3, 4 and 6 are checked with the <a href="../../../rubrics/math-working.html">Math working rubric</a>. In the Sense check row, the level book's arithmetic check and the weights check count as real checks.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../30-scrap-rework-and-control-charts/learner.html">← Lesson 30: Scrap, rework and control charts</a></li><li><a rel="next" href="../32-percent-grade-on-site/learner.html">Lesson 32: Percent grade between two points on a site →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

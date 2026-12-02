@@ -228,3 +228,71 @@ ______________________________________________
 3. What does WorkSafeBC say about reporting an injury that does not need first aid?
 4. Name the five parts of the report-up card.
 5. Why report a mistake before it is covered up?
+
+## Warn early, and know your limit
+
+The four kinds of report are about things that have already happened. The best reports often come earlier, when something only might happen. A small sign, told early, gives your supervisor days to fix it instead of minutes.
+
+**Small signs worth reporting before they become a problem:**
+
+- The supplier has stopped answering about a delivery that is due next week.
+- The same pump has tripped its breaker twice this week, even though it reset fine.
+- The inspector asked an odd question about the fire stopping on the last visit.
+- A crew you need next is still finishing on another job.
+
+**Use the same card, with one change.** In place of "what happened", say **what might happen and when**:
+
+1. **What might happen and when:** "The valves might not come Thursday."
+2. **Where:** the job, the floor, the piece of equipment.
+3. **When** you noticed the sign.
+4. **What I did:** called again, checked the breaker, wrote it in the log.
+5. **What I need:** a call from someone higher up, a backup plan, a decision.
+
+Ana (fictional) texts her foreman on Monday:
+
+> "Grant, heads up. The valve supplier hasn't answered two calls since this morning. If the valves aren't confirmed by Wednesday, the boiler room piping could slip two days. I'm calling their other branch now. Can you call our rep too?"
+
+Nothing has gone wrong yet. Grant has three days to fix it.
+
+**One more kind of report: over your limit.** Many companies give each person a limit on what they can decide alone: money they can spend, and days a task can slip. On this fictional job, the company's rule is that a lead hand can decide anything up to $500 and up to half a day of delay. The limits are this company's numbers, not a law.
+
+| Kind | Example | How fast |
+|---|---|---|
+| **Over your limit: money or days** | Renting a second lift for three days. A reroute that adds a full day. | Before you commit, not after |
+
+Sending a decision up the chain, to someone who can approve it, is called **pushing it up**. Some companies call it **escalating**. [Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html) and [Problem-solving lesson 12](../../../problem-solving/lessons/12-rate-job-risks-in-a-risk-register/learner.html) use the same idea. So every decision is one of three: **mine to decide**, **push it up before I commit**, or **stop and report now**.
+
+Three rules go with it:
+
+- **A cost or a delay that is exactly at your limit is still yours to decide.** Over the limit, by either money or days, you push it up.
+- **Either limit is enough.** A $200 fix that adds a full day is over the limit on days, so you push it up.
+- **A safety problem is never a money decision.** You stop and report it now, whatever it costs.
+
+[Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html) shows a whole approval ladder, from lead hand to project manager.
+
+**Task 11** (level 2) **Now, at the huddle, or in the log?** Write N (report now), H (report at the next huddle) or L (note in the log).
+
+a) ____ A clamp on the scaffold you are about to climb is loose.
+b) ____ The sump pump has tripped its breaker twice this week. It reset fine both times.
+c) ____ The supplier has not answered two calls about a delivery due next week.
+d) ____ You used the last box of screws and got another from the trailer.
+e) ____ The inspector asked an odd question about the fire stopping.
+f) ____ The rental company is swapping the lift battery tomorrow morning, at no cost.
+
+**Task 12** (level 2) **Mine to decide, push it up, or stop and report?** Use the job's rule: a lead hand decides up to $500 and up to half a day of delay. On this job, overtime is paid at 1.5 times the hourly rate. Show your working where there is money.
+
+a) Buy $120 of extra anchors.
+b) Rent a second lift for 3 days at $210 a day.
+c) Reroute a pipe run, which adds half a day.
+d) Two workers stay 3 hours late at $40.00 an hour, at overtime.
+e) The cut-off saw's cord is frayed near the plug.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Decide which risks are yours to decide, which you push up before you commit, and which you stop and report now, with new limits and new risk cards each time.
+
+<div class="practice" data-gen="collaboration-approve-or-escalate" data-form="risk-limit" data-count="4" data-level="2-3"></div>

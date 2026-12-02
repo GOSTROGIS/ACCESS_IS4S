@@ -81,3 +81,22 @@ A written dimension is what the designer intended. A printed sheet can shrink, s
 ## Check yourself 5
 
 **No.** Only a written addendum changes the bid documents. If a call tells you something important, ask for it in writing.
+
+## Task 9 (level 1 to 2)
+
+a) **Request for a quote.** An exact item, quantity, detail and date. They want a price only.
+b) **Request for a proposal.** They give a problem and ask how you would fix it, how long and what it costs.
+c) **Construction RFI.** A question about two drawings that disagree.
+d) **Request for a quote.** An exact item, size, quantity and day.
+e) **Request for a proposal.** They want your plan and schedule, not just a price.
+f) **Construction RFI.** A question about two spec sections that disagree.
+
+## Task 10 (level 2)
+
+a) **Fair.** Questions in writing before the deadline is how the package says to ask.
+b) **Not fair.** The other bidders do not get the same information. A phone answer also does not change the documents. It must come out as a written addendum to everyone.
+c) **Not fair.** Prices must stay private. Say no and tell your boss.
+d) **Not fair.** It is a deal between bidders that takes away real competition. Say no and tell your boss right away.
+e) **Fair.** Every bidder prices the same documents, addenda included.
+
+Points a good answer covers: same information for every bidder, prices kept private, no deals between bidders, and refusing and telling the boss when asked to join one.

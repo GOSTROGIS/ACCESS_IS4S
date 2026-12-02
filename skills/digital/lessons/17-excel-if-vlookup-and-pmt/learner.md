@@ -131,3 +131,39 @@ ______________________________________________________________
 3. What does `#N/A` from a VLOOKUP usually mean?
 4. Write an IF formula that shows `Reorder` when the number in C5 is less than 10, and nothing otherwise.
 5. For a 5-year loan paid monthly, what goes in the rate and number-of-payments parts of PMT if the yearly rate is in B3?
+
+## Test a formula with numbers you already know
+
+A formula that looks right can still be wrong. One missing bracket gives a grade that is off by miles, and Excel will not warn you. Before you trust a formula with real job numbers, test it on numbers where you already know the answer.
+
+### Make a test table
+
+Pick test rows where the answer is easy to work out by hand. Choose them so each one can catch a different mistake:
+
+- a **flat** run: no rise, so the grade must be 0%
+- a **1 in 100** slope: 1% ([Numeracy lesson 32](../../../numeracy/lessons/32-percent-grade-on-site/learner.html) shows why)
+- a **45 degree** slope: the rise equals the run, so the grade is 100%, not 45%
+- a **falling** run: the end is lower than the start, so the grade must come out negative
+
+Put the answer you worked out by hand beside Excel's answer, and let an IF formula compare them. Only when every test row says OK do you type in the real numbers.
+
+The test elevations do not need to be real. Start at 0 so the arithmetic is easy to check in your head.
+
+**Task 10** (level 2) This uses the grade formula from [Lesson 21](../21-run-and-change-a-python-script/learner.html), Task 8: grade (%) = (end elevation − start elevation) ÷ horizontal distance × 100.
+
+Add a new sheet to your workbook and name it `Grade test`. Type this table into A1 to F5:
+
+| | A | B | C | D | E | F |
+|---|---|---|---|---|---|---|
+| 1 | Start (m) | End (m) | Distance (m) | Grade by Excel (%) | Grade by hand (%) | Check |
+| 2 | 0 | 0 | 10 | | 0 | |
+| 3 | 0 | 0.5 | 50 | | 1 | |
+| 4 | 0 | 10 | 10 | | 100 | |
+| 5 | 0 | -1 | 50 | | -2 | |
+
+a) In D2, enter the grade formula using A2, B2 and C2. Copy it down to D5.
+b) In F2, enter `=IF(D2=E2,"OK","Check")` and copy it down to F5. What do F2 to F5 show?
+c) Break the formula on purpose: in D2 delete both brackets, so it reads `=B2-A2/C2*100`, and copy it down again. Which rows now say Check? Why does the flat row still say OK?
+d) Put the brackets back. When all four rows say OK, add row 6 with real numbers: start 100.00, end 100.45, distance 18. What grade does Excel give?
+
+______________________________________________________________

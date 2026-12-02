@@ -1,6 +1,6 @@
 # The forward and backward pass
 
-**Session:** Numeracy lesson 20 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 20 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need pencils, erasers and a calculator. Print the blank garage network from Task 2 on 11 × 17 paper, one per learner. Learners should bring their garage network from lesson 19, Task 3. Decide now that the class uses the day-0 rule from the learner page, and say so on the board at the start: ES of the first activity is 0, EF = ES + Dur, and a plain FS successor starts at the predecessor's EF.
 
@@ -63,3 +63,19 @@ Next session: what the float numbers mean on site, the critical path, and how to
 - Every ES, EF, LS, LF and TF in this lesson was computed by a critical path script written for this lesson set and cross-checked against a second, independent CPM engine run locally on the same networks and calendars. All values and dates matched. The node box diagrams were drawn by script from the computed numbers.
 - The deck, garage, drywall and washroom jobs and their companies are made up for practice.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: when the owner sets the finish date (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "When the owner sets the finish date" at the end of the learner page. It also works as the opening of lesson 21, where crashing recovers the days.
+
+The key ideas on the learner page say "No TF is negative." That sentence is right for a backward pass that starts from the job's own calculated finish, which is what Tasks 1 to 6 do. This section shows the other case: when the owner's required finish is earlier, the backward pass starts from the owner's date and the critical path shows negative float. Say this plainly so learners do not think the two statements disagree.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the backward pass from a required finish. Work activity 12 on the board: LF 17, LS 15, TF 15 − 18 = −3. | E1 Follow the board working. | Learner page, garage network | 5 min |
+| E2 | Assign Task 7. Check the burst at 11 (take the smallest LS of 12 and 13). Discuss part d): the trusses now have 0 float, so once the 3 days are recovered they become critical. | E2 Complete Task 7. | Garage network | 10 min |
+| | | | **Total** | **15 min** |
+
+**Sources for the added sections.** The required finish is made up for practice. LF, LS and TF from day 17 were computed with a Python script on the lesson's own garage network and checked on 2026-11-09. Negative float from an imposed finish is general scheduling practice, described in ACCESS's own words.

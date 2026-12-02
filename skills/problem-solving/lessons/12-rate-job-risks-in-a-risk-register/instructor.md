@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 12 of 16 in Problem Solving. Length: 60 min.**
+**Session 12 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Ask: "Before you drive somewhere important, like a job interview, what could go wrong? What do you do about it ahead of time?" List answers on the board (traffic, no gas, a flat tire, a sick child). Beside each, ask what people do: leave early, fill up the night before, ask a cousin to be on call. Tell the group they just made a risk plan. Today they do the same thing for a job.
 
@@ -58,3 +58,20 @@ During this session we covered:
 - WorkSafeBC, OHS Regulation Part 3, section 3.10 Reporting unsafe conditions (a person who observes what appears to be an unsafe or harmful condition or act must report it as soon as possible to a supervisor or to the employer): https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities, checked 2026-11-08
 
 The 1 to 3 scale, its dollar and day bands, the forecast trigger, Riverbend Decks, Northshore Pipe and Steel, and all risks and names are fictional job data for practice.
+
+## Extension: good surprises, bigger risks and the right response (25 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Explain that Share is what many companies call transfer, with insurance, a subcontract and a supplier guarantee. Contrast with ordering early (Reduce). Teach escalate, the $500 and score-6 rules, the two kinds of accept, and why code and WorkSafeBC items cannot be accepted. | E1 Follow along and give one example of sharing from their own trade. | Learner page | 8 min |
+| E2 | Teach opportunities and the four responses. Assign Task 7 in pairs. | E2 Complete Task 7. | Learner page | 8 min |
+| E3 | Assign Task 8. Ask learners who now owns each escalated risk. | E3 Complete Task 8. | Learner page | 9 min |
+| | | | **Total** | **25 min** |
+
+Facilitation note: the first risk-response practice block on the learner page uses only the four responses from the lesson, at every level. Escalate cards (with a dollar limit shown on the card) and opportunity cards appear only in the two blocks under "More practice online", which are set to those two kinds of card. [Collaboration lesson 19](../../../collaboration/lessons/19-who-can-approve-what/learner.html) and [Communication lesson 11](../../../communication/lessons/11-report-up-the-chain/learner.html) call escalating "pushing it up". The response keeps the name Escalate in this lesson.
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 4 (create multiple options for action) and component 5 (use thinking strategies to choose the best course of action, monitor and adjust): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The $500 spending limit, the score-6 escalation rule, the discounts, the forecast and all costs are fictional job data. The statement that code and WorkSafeBC requirements are not accepted as risks rests on the duty to report unsafe conditions in WorkSafeBC OHS Regulation section 3.10, cited above.

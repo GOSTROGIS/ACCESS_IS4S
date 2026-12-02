@@ -1,12 +1,12 @@
 # Learning strategies that work
 
-Adaptability lesson 6 of 14. Total time: 75 minutes.
+Adaptability lesson 6 of 16. Total time: 75 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Tell them about something you learned the hard way in your trade, and the method that finally made it stick. Ask: "How do you usually study for a test?" Explain that this is Adaptability lesson 6 of 14, and that the session is 75 minutes.
+Welcome learners. Tell them about something you learned the hard way in your trade, and the method that finally made it stick. Ask: "How do you usually study for a test?" Explain that this is Adaptability lesson 6 of 16, and that the session is 75 minutes.
 
 ## Objective
 
@@ -82,3 +82,22 @@ During this session we covered:
 - Adaptability component "Seek self-improvement": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 - Conversion used in Task 4: the yard is 9 144/10 000 metre and the inch is 1/36 yard, so 1 inch = 25.4 mm exactly: Weights and Measures Act (R.S.C., 1985, c. W-6), Schedule II, Canadian Units of Measurement, https://laws-lois.justice.gc.ca/eng/acts/W-6/section-sched468720.html, checked 2026-11-06.
 - Hands-up voting activity and the idea of practising learning in other ways: adapted from the ACCESS ESAF lesson "learning styles lesson ik".
+
+## Extension: Learn during the work, three ways (10 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three ways an apprentice learns, with one example of each from your own trade. Model the two-minute end-of-shift check with a day from your own work. | Write the first three-line check for today. | Learner page | 7 min |
+| E2 | Set Task 6 as take-home work for five shifts or five program days. Agree a day to read the notes back. | Plan when they will write the check each day. | Learner page | 3 min |
+| **Total** | | | | **10 min** |
+
+### Notes for this extension
+
+- The end-of-shift check pulls the day back from memory. Link it to practice testing in the evidence table, but do not claim the three-line check itself was studied. It is a habit, not a tested method.
+- The notes are the learner's own. When you read them back, ask what came up more than once. Do not collect or mark them.
+
+### Sources for the added sections
+
+- The three ways an apprentice learns and the three-line check are written fresh by ACCESS for this lesson. The examples are fictional.

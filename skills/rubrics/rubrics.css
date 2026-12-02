@@ -1,0 +1,26 @@
+/* ACCESS rubric pages (skills/rubrics/). Colours come from the site variables in brand/site.css,
+   so the pages follow light and dark mode. A rubric table has five columns: what is checked, then
+   Not yet, Getting there, Job-ready and Stands out. On a phone each line becomes a card with every
+   level labelled, so nothing scrolls sideways. */
+.prose table:has(thead th:nth-child(5)){overflow-wrap:break-word}
+.prose table:has(thead th:nth-child(5)) :is(th,td):first-child{width:9.5em}
+.prose table:has(thead th:nth-child(5)) th:nth-child(4){border-bottom:3px solid var(--gold)}
+@media (max-width:640px){
+  .prose table:has(thead th:nth-child(5)),
+  .prose table:has(thead th:nth-child(5)) tbody,
+  .prose table:has(thead th:nth-child(5)) tr,
+  .prose table:has(thead th:nth-child(5)) td{display:block;width:100%}
+  .prose table:has(thead th:nth-child(5)){background:none;margin:12px 0 20px}
+  .prose table:has(thead th:nth-child(5)) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .prose table:has(thead th:nth-child(5)) tr{margin:0 0 14px;background:var(--surface);border:1px solid var(--line-strong);border-left:4px solid var(--gold);border-radius:var(--radius)}
+  .prose table:has(thead th:nth-child(5)) td{border:0;border-top:1px solid var(--line);padding:8px 12px}
+  .prose table:has(thead th:nth-child(5)) td:first-child{border-top:0;background:var(--gold-tint);font-family:var(--font-display);font-size:18px}
+  .prose table:has(thead th:nth-child(5)) td:nth-child(n+2)::before{display:block;font-family:var(--font-display);font-weight:700;color:var(--ink)}
+  .prose table:has(thead th:nth-child(5)) td:nth-child(2)::before{content:"Not yet (1)"}
+  .prose table:has(thead th:nth-child(5)) td:nth-child(3)::before{content:"Getting there (2)"}
+  .prose table:has(thead th:nth-child(5)) td:nth-child(4)::before{content:"Job-ready (3)"}
+  .prose table:has(thead th:nth-child(5)) td:nth-child(5)::before{content:"Stands out (4)"}
+}
+@media print{
+  .prose table:has(thead th:nth-child(5)){font-size:12px}
+}

@@ -1,6 +1,6 @@
 # Saying no and setting limits at work
 
-**Session:** Communication lesson 4 of 13.
+**Session:** Communication lesson 4 of 16.
 
 ## Opening (5 min, step 1.1)
 
@@ -69,3 +69,16 @@ Action plan: say no assertively once before next session, in a situation where y
 - Toolbox meeting guide on the same topic, for instructors who want a handout: WorkSafeBC, "The right to refuse unsafe work," TG 22-09, https://www.worksafebc.com/en/resources/health-safety/toolbox-meeting-guides/the-right-to-refuse-unsafe-work, checked 2026-11-06.
 - The three methods of saying no, the warm-up examples, the discussion questions about blocks, and the note on cultural norms: ACCESS ESAF lesson "Just Saying No: Three Methods," reused and adapted as allowed for ACCESS material.
 - All people, companies and situations in the worked example and tasks are fictional.
+
+## Extension: what they say versus what they need (15 min)
+
+Optional block, not part of the 70-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach position and interest, the four steps and the fallback. Read the cleanup backcharge with a learner as the superintendent. | Name the position, the interest and the fallback in the worked example. | Learner page | 6 min |
+| E2 | Set Tasks 8 and 9. Take two answers to Task 9 b) and check that each meets both sides' interests. | Label four statements, plan the outlets talk. | Learner page | 7 min |
+| E3 | Run two items of the practice online on the screen. | Sort the statements out loud. | Screen | 2 min |
+| | | | **Total** | **15 min** |
+
+Sources for the added sections: the ideas of positions, interests and a fallback are general negotiation vocabulary. The wording, the worked example, Ravi, Stonebridge Builders, the $800 backcharge and the outlets job are written by ACCESS and fictional.

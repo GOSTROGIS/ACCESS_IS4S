@@ -188,3 +188,46 @@ One fix: ______________________________________________
 3. Who goes on the To line, and who goes on the CC line?
 4. Why do you write the summary last but put it near the top?
 5. Rewrite as a step that starts with a verb: "The floor protection should be put down before anybody starts."
+
+## Could someone act on it without calling you?
+
+Key idea 5 says every step starts with a verb. A verb is a start, not the finish. A step is ready when the trade who reads it can start the work without phoning you. Check every action line for four things:
+
+- **What** to do
+- **Where**: which room, wall, door or spot
+- **How much**: a size, a length or a count
+- **Which material or finish**: the paint, caulk, tile or part to use
+
+"Paint the wall" starts with a verb, but the painter has to ask which wall, how many coats and what paint. "Patch the 300 mm dent in the corner bead beside door 104, prime, two coats of the eggshell on the colour schedule" answers all four. In the same way, "Clean up the floor" leaves the trade asking where and with what, but "Scrape the dried mud off the four floor tiles in front of the washroom sink with a plastic scraper" does not.
+
+If you do not know one of the four, find it before you send the report: look at your notes and photos, the drawings or the colour schedule. If you still cannot find it, say so in the line and name who will confirm it.
+
+**Task 6** (level 2)
+These action lines come from site visit reports for Unit 104 at Brightwater Plaza (fictional).
+
+a) Mark each line **S** (a painter or other trade could start) or **C** (they would have to call you).
+
+1. Paint the wall. ___
+2. Patch the 300 mm dent in the corner bead beside door 104, prime, two coats of the eggshell on the colour schedule. ___
+3. Fix the trim. ___
+4. Caulk the 2.4 m gap between the reception counter and the north wall with white paintable caulk. ___
+5. Touch up the hallway. ___
+6. Sand the four patches on the meeting room east wall smooth, then apply one coat of primer. ___
+
+b) Choose two of the **C** lines. Rewrite each so a trade could start. Make up any details you need, and say which ones you would check on site.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Decide whether a trade could start from each action line, with new lines each time.
+
+<div class="practice" data-gen="writing-vague-or-checkable" data-form="action" data-count="3" data-level="2" data-title="Could a trade start without calling you?"></div>
+
+## How your work is checked
+
+Tasks 3 and 4 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Site visit** add-on row: one wide and one close photo or sketch of each area, each with something of known size in view, and each hazard located and reported. The four checks above (what, where, how much, which material or finish) are what the rubric means by "Reader can act without asking".

@@ -1,12 +1,12 @@
 # Doing your share on a crew
 
-**Collaboration lesson 1 of 15 · 70 min · Level 1-3**
+**Collaboration lesson 1 of 21 · 70 min · Level 1-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners. This is the first of twelve Collaboration sessions, and it runs 70 minutes.
+Welcome learners. This is the first of twenty-one Collaboration sessions, and it runs 70 minutes.
 
 Hook: write on the board "Is a totem pole made by one person?" Let learners answer in a word or two, then leave the question up. Tell them you will come back to it with one real pole project. Add a second hook from the trades: "Has a job ever stopped because one person was missing or late?"
 

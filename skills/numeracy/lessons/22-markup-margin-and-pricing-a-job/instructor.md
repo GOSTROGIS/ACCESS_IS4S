@@ -1,6 +1,6 @@
 # Markup, margin and pricing a job
 
-**Session:** Numeracy lesson 22 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 22 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. This lesson opens the Numeracy money-on-the-job set (lessons 22 to 27). It uses percent of an amount from lesson 3 and the BEDMAS rules from lesson 12. Lesson 26 shows where the labour rate in Task 4 comes from, and lesson 25 uses the markup idea again for break-even.
 

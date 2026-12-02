@@ -206,3 +206,38 @@ c) Which item was already on the deficiency log?
 3. What does "Ready for re-inspection" mean? Can you cover the work yet?
 4. In Ridgeline's procedure, what is the difference between a DR and an NCR?
 5. When is the punch list written, and what goes on it?
+
+## Write the check before it gets covered
+
+A deficiency report finds a problem after the fact. A **before-you-cover-it checklist** tries to catch it first, while the wall is still open and a fix takes minutes. Each trade's work that will be hidden gets a line, and nobody boards the wall until every line is a "yes".
+
+A good checklist line can be checked by anyone. "Blocking OK" cannot. "Grab bar blocking, 2x10 flat, top edge at 1 000 mm above the subfloor (measure)" can.
+
+**Document F: What goes in the wall**
+
+> **Cedar Flats Homes (fictional builder) · Kestrel Ridge Townhouses (fictional), Unit 6 · Main bathroom, wall W-2 (outside wall behind the toilet and vanity) · From drawing A-401, detail 3 on A-501 and the job specification**
+>
+> These sizes and heights are this job's drawings and specification. Other jobs differ.
+>
+> | Trade | What must be in the wall before board |
+> |---|---|
+> | Plumbing | Toilet supply stub-out, centred 200 mm left of the toilet centreline, 200 mm above the subfloor. Vanity hot and cold stubs, capped. Vanity drain stub, capped. The plumber's pressure test tag on the manifold. |
+> | Electrical | One outlet box for the vanity, centre 1 100 mm above the subfloor and 400 mm from the corner. Cable in the box. |
+> | Framing | Grab bar blocking behind the toilet: 2x10 laid flat between the studs, from 750 mm to 1 000 mm above the subfloor, along the full 1 200 mm of wall behind the toilet (detail 3/A-501). |
+> | Insulation and vapour barrier | Every stud bay filled with batts. 6 mil poly on the warm side, joints lapped over a stud and sealed. A poly hood over the outlet box, sealed to the wall poly. No tears. |
+
+**Task 10** (level 2-3)
+a) With a partner, write a one-page before-you-cover-it checklist for wall W-2. Every line names one thing to check, what "yes" looks like (yes or no, or a measured number with its limit), and how to check it: look, measure or test. Put the lines in the order you would walk the wall. Add a line at the bottom that says what happens on a "no": who you tell, that covering stops, and where it is written down.
+b) Swap checklists with another pair. Use their checklist to inspect the mock-up wall or the photo set your instructor shows you. It has three faults. Tick or cross each line as you go.
+c) For each fault you find, write a deficiency report on the form in Document B. Use DR-030, DR-031 and so on.
+d) Give the checklist back to the pair who wrote it. Tell them one line that worked well and one line you could not check.
+
+_______________________________________________
+
+_______________________________________________
+
+_______________________________________________
+
+## How your work is checked
+
+Task 10 is checked on five things: your checklist covers everything every trade will hide, each line can be checked, the lines are in a sensible order on one page, it says what happens on a "no", and how many of the three faults your inspection caught. Your deficiency reports should have every part of Document B. Check your own checklist against those five things before you swap.

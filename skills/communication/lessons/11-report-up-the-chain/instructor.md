@@ -1,6 +1,6 @@
 # Report up the chain
 
-**Session:** Communication lesson 11 of 13.
+**Session:** Communication lesson 11 of 16.
 
 ## Opening (5 min, step 1.1)
 
@@ -77,3 +77,16 @@ Action plan: report one problem early, using the card, before next session.
 - WorkSafeBC, "Conducting an employer investigation" (employers must investigate incidents including a minor injury or no injury that had the potential for causing serious injury): https://www.worksafebc.com/en/health-safety/create-manage/incident-investigations/conducting-employer-investigation, checked 2026-11-08.
 - The Communication components named in the objective: Government of Canada, "Skill components and proficiency levels," https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Riverbend Mechanical, Ana, Grant and Jo are fictional.
+
+## Extension: warn early, and know your limit (15 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach early warning signs and the card with "what might happen and when". Read Ana's Monday text. Set Task 11. | Sort six signs. | Learner page | 6 min |
+| E2 | Teach the over-your-limit row, the words push it up and escalate, the three choices and the three rules. Stress that the limits are this company's numbers, not a law. Set Task 12 and check the money on the board with BEDMAS. | Decide five items, work out the rental and the overtime. | Learner page, calculators | 7 min |
+| E3 | Run two items of the practice online on the screen. | Decide out loud and give the reason. | Screen | 2 min |
+| | | | **Total** | **15 min** |
+
+Sources for the added sections: the $500 and half-day limits and the 1.5 overtime rate are this fictional company's rules, written as job data. The lesson does not state any law on overtime or approval limits. Ana, Grant and Riverbend Mechanical are fictional, as in the rest of the lesson. Collaboration lesson 19 teaches the full approval ladder.

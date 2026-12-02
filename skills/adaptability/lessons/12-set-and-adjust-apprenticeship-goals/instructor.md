@@ -1,12 +1,12 @@
 # Set and adjust goals across your apprenticeship
 
-Adaptability lesson 12 of 14. Total time: 90 minutes.
+Adaptability lesson 12 of 16. Total time: 90 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Share one bump in your own apprenticeship: a layoff, a level you had to wait for, a move. Say how long it set you back and what you did. Ask: "If you were laid off for two months next winter, what would you do with the time?" Explain that this is the last Adaptability lesson, lesson 12 of 14, that it builds on lesson 7 (the apprenticeship path), and that it runs 90 minutes. Learners need a computer or phone for Task 10.
+Welcome learners. Share one bump in your own apprenticeship: a layoff, a level you had to wait for, a move. Say how long it set you back and what you did. Ask: "If you were laid off for two months next winter, what would you do with the time?" Explain that this is Adaptability lesson 12 of 16, that it builds on lesson 7 (the apprenticeship path), and that it runs 90 minutes. Learners need a computer or phone for Task 10.
 
 ## Objective
 
@@ -40,7 +40,7 @@ By the end of the session learners will be able to:
 | 3.2 | Set Task 9. Remind learners of EI and the Canada Apprentice Loan from lesson 7. | Answer Task 9. | Learner page | 4 min |
 | 3.3 | Help learners find their own trade's program profile. | Start Task 10. Finish at home if needed. | Computers or phones | 10 min |
 | 4.1 | Ask the post-assessment questions. | Answer. | | 5 min |
-| 4.2 | Summarize the 12 Adaptability lessons in one sentence each if time allows. | Name one goal they will check next month. | | 3 min |
+| 4.2 | Summarize Adaptability lessons 1 to 12 in one sentence each if time allows. | Name one goal they will check next month. | | 3 min |
 
 Total: 5 + 5 + 8 + 15 + 12 + 15 + 8 + 4 + 10 + 5 + 3 = 90 minutes.
 
@@ -80,3 +80,61 @@ During this session we covered:
 - Canada Apprentice Loan for apprentices in Red Seal trades: SkilledTradesBC, Canada Apprentice Loan, https://skilledtradesbc.ca/canada-apprentice-loans, as cited in Adaptability lesson 7 (checked 2026-11-06).
 - Adaptability components "Set or adjust your goals and expectations", "Plan and prioritize" and "Persist and persevere": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Leah, Jordan, Mia, Ben, Andre, Sumas Ridge Homes Ltd. and all hours, savings and dates are fictional and written for this lesson.
+
+## Extension: Keep a proof folder (10 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the evidence table and the three tests: recent, readable, clearly your own. Show one good and one weak photo of work if you have them. Point out that a formal standard may ask for more, such as a supervisor's signature, as the practice online questions do. | Ask questions. Name one piece of evidence they already have. | Learner page | 4 min |
+| E2 | Set Task 11. Go over part b as a group. | Complete Task 11. Try the practice online questions if time allows. | Learner page | 6 min |
+| **Total** | | | | **10 min** |
+
+### Notes for this extension
+
+- This section links forward to [Reading lesson 28](../../../reading/lessons/28-read-a-competency-standard-and-match-your-evidence/learner.html), where learners match evidence to a short ACCESS-written standard. Show a real program outline or Red Seal standard only from the official site, and only if you have checked it that day.
+- Do not tell learners that a sponsor, SkilledTradesBC or an employer will accept a particular kind of evidence. The proof folder is the learner's own record for their goals.
+- Remind learners that a photo of work on a client's site may need the boss's okay first.
+
+## Extension: Track one habit for a week (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers Task 12 (level 1 to 2) in the section "Track one habit for a week, and close the loop": a seven-day log of one job habit, then five sentences: what went well, one miss, the pattern, the change, and how it will be checked. Set it up at the end of this lesson or at the start of the next session (E3). Learners log for seven days in the shop or on the job. Run E4 in the session after the seventh day. Steps E1 and E2 are the proof folder block above, so this block starts at E3.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E3 | Show Rae's log and five sentences. Help each learner pick one habit they can see and count every day. | Choose a habit and set up the Task 12a log on paper or a phone. | Learner page | 5 min |
+| E4 | After the seventh day. Ask for one honest miss, and remind learners they choose which one to share. Walk round and ask "How will you check it?" | Complete Task 12b. One or two learners read their change aloud. | Completed logs | 10 min |
+| **Total** | | | | **15 min** |
+
+## Extension: The program bookend (35 min)
+
+Optional block, not part of the 90-minute session plan. Run it in two parts: E5 in week 1 of the program, even though this lesson comes later, and E6 in the last week of the program. It covers Task 13 (level 2), the program bookend. Part a, a goal card, is written in week 1 of the program. Keep the cards in each learner's proof folder or your files. Part b, in the last week, turns the same three goals into dated next steps for the first 90 days after the program, each with a helper named, with each learner's card in front of them.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E5 | Week 1 of the program. Explain the goal card. Show one example from the answers page. Collect the cards or have learners file them. | Complete Task 13a. | Learner page, card stock or paper | 15 min |
+| E6 | Last week of the program. Hand back the cards. Review the four parts of a goal you can check from [lesson 7](../07-apprenticeship-path/learner.html). Check that every step has a date inside 90 days and a named helper. | Complete Task 13b. Share one next step with a partner. | Goal cards, learner page | 20 min |
+| **Total** | | | | **35 min** |
+
+### Notes for these extensions
+
+- Pick habits a learner can see and count: on time at the station, PPE on at the door, tools back on the board. "Be more focused" cannot be logged.
+- A log with seven yeses is fine. Ask what made it work, and use that as the pattern.
+- Learners choose what to share from the goal card. Where they have worked may include unpaid or family work. Treat it as theirs.
+- For helpers in Task 13b, point learners to real people and places: ACCESS staff, a sponsor, a training provider, a SkilledTradesBC Apprenticeship Advisor (Key ideas above).
+
+### Sources for the added sections
+
+- The evidence table, the three tests and Task 11 are written fresh by ACCESS for this lesson. Leah and her records are fictional.
+- The seven-day habit log and the five closing sentences are written fresh by ACCESS. Only the structure was taken from two BCIT construction operations assignments reviewed for ACCESS (a short log followed by a reflection). No BCIT wording, criteria or examples are used, and no personal log was used as a source.
+- The week 1 goal card and the last-week 90-day plan are written fresh by ACCESS. Only the pattern of a goals assignment at the start of a course and an action plan at the end was taken from a BCIT business course reviewed for ACCESS.
+- Rae and every log entry, goal and date are fictional and written for this lesson. The addition states no program rule, rate or date.
+
+## How this is marked
+
+- Rubric: [Log and reflection](../../../rubrics/log-and-reflection.html). Scoring guide: [How the ACCESS rubrics are scored](../../../rubrics/instructor.html).
+- It marks Task 12 (parts a and b) and Task 13 (parts a and b).
+- Add-on rows: none.
+- The parts to count for Task 12: seven dated entries, one honest miss, the pattern, one change, and how it will be checked. For Task 13: a goal card with all five parts, then the same three goals each with a next step, a date inside the first 90 days, a named helper and how the learner will know, plus the honest line when a goal changed (the follow-up line of the rubric).
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -133,3 +133,57 @@ ______________________________________________
 3. Value to date is $66,000.00 and last month's total was $51,000.00. What is this month's claim?
 4. Is GST charged on the holdback in each monthly claim, or when the holdback is released?
 5. A certificate of completion is issued on March 1. On what date does the 55-day holdback period end?
+
+## Substantially performed or not
+
+A certificate of completion does not wait until every last screw is in. In the *Builders Lien Act*, "completed" means substantially completed or performed, not necessarily totally completed (section 1 (1)). Section 1 (2) gives the test, often called the **3-2-1 test**. A contract or subcontract is substantially performed if the work left can be finished or fixed for no more than:
+
+- 3% of the first $500,000 of the contract price, plus
+- 2% of the next $500,000, plus
+- 1% of the rest.
+
+**What the test is for.** When a contractor or sub asks, the payment certifier must decide within 10 days whether the contract is completed, and if it is, issue a certificate of completion (section 7 (3)).
+
+**The clocks start at the certificate, not at the test.** The 45-day time to file a lien (section 20 (1)) and the holdback period (section 8 (1), 55 days today, see the Key ideas) both count from the day the certificate is **issued**, not from the day the work passes the 3-2-1 test. If no certificate is issued, section 20 (2) runs the 45 days from the day the head contract is completed, abandoned or terminated.
+
+### Worked example
+
+A fictional $760,000 subcontract has a deficiency list that will cost $16,500 to finish.
+
+1. 3% of the first $500,000: $500,000 × 0.03 = $15,000
+2. 2% of the next $260,000 (the price is only $260,000 over $500,000): $260,000 × 0.02 = $5,200
+3. Nothing is over $1,000,000, so there is no 1% part.
+4. Limit: $15,000 + $5,200 = **$20,200**
+5. $16,500 is not more than $20,200, so the subcontract is **substantially performed**. The sub can ask the payment certifier for a certificate of completion.
+
+**Task 7** (level 3). A fictional general contract is worth $1,250,000. The work left on the deficiency list will cost $24,000.
+
+a) Work out the 3-2-1 limit, part by part.  
+b) Is the contract substantially performed?  
+c) What is the most the deficiency list could cost and still pass?  
+d) The owner adds $4,000 of missed items to the list. Does it still pass?
+
+______________________________________________
+
+**Task 8** (level 2-3). A fictional subcontract is worth $640,000. The work left will cost $19,200.
+
+a) Work out the 3-2-1 limit.  
+b) Is the subcontract substantially performed?  
+c) How much of the work left must be finished before it passes?  
+d) The sub's crew lead says, "We are nearly done, so our 45 days to file a lien have started." Is that right? Explain in one or two sentences.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Work out a progress claim with holdback and GST, and test whether a contract is substantially performed, with new numbers each time.
+
+<div class="practice" data-gen="numeracy-progress-claim-holdback" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-substantial-performance" data-count="4" data-level="2-3"></div>
+
+## How your work is checked
+
+Tasks 3 to 8 are checked with the [Math working rubric](../../../rubrics/math-working.html). On Tasks 6 and 8, the "What it means" row counts: your sentence must say what the numbers mean for the crew or the sub.

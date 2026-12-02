@@ -175,3 +175,59 @@ ______________________________________________
 3. Rewrite as a fact: "That idiot pulled the toe board off and walked away."
 4. What does OHS Regulation section 4.12 say about safeguards?
 5. Give the Lower Mainland number for WorkSafeBC's Prevention Information Line. Can you report anonymously?
+
+## Turn a story into a report
+
+Sometimes the first write-up of an incident is just a story, told in the order the writer remembers it. The facts may all be there, but a manager has to dig for what happened, why, and what to do. A report sorts the same facts into parts:
+
+1. **Summary**: two or three sentences that say what happened, the main causes and the main fixes. Write it last, after the rest is done. Put it first.
+2. **What happened**: the events in time order, facts only.
+3. **Why it happened**: the conditions and acts that led to it, each with a fact behind it.
+4. **Conclusion**: the causes, stated without blame.
+5. **Recommendations**: numbered, each with who does it and by when.
+6. **Figure**: a labelled sketch with a number and a title, such as "Figure 1. Aisle 6, looking north." Point to it in the text: "(see Figure 1)".
+
+A guess stays out, or is marked as a guess: "Possible cause, not confirmed."
+
+**Task 6** (level 3)
+Kim Ortiz, the yard lead at **Tidewater Supply** (fictional), wrote this the morning it happened.
+
+> **Incident in the back aisle.** I was in the office at about 6:50 am on Wednesday, November 18, 2026, when I heard a bang from aisle 6 at the back of the yard. I went out and saw that the forklift Dev Singh was driving had backed into the end of the pallet rack. Dev said he was backing out with a load of plywood and could not see the end of the rack. It was still dark and two of the four lights over aisle 6 have been out since last week. Nobody was spotting for him, even though the yard rule is that a spotter guides any forklift backing in aisle 6. Mo Tremblay was stacking bags of mortar on the other side of the rack and the bump knocked a bag onto his hand. Our first aid attendant checked his hand at 7:05 am. It was bruised, and he did not need a doctor. The end upright of the rack is bent about 20 mm. We taped off aisle 6 at 7:00 am. I think Dev was rushing because the 7:30 delivery truck was already waiting. We need to fix the lights, use a spotter and get the rack checked.
+
+People who can act: Lena Price, yard supervisor, and Owen Tran, maintenance. The rack supplier inspects racks when the yard books it.
+
+Rewrite Kim's story as a report to Lena Price, dated 2026-11-18, with the six parts above.
+
+a) Write what happened, in time order.
+
+b) Write why it happened. Leave out the guess about rushing, or mark it as a guess.
+
+c) Write a conclusion that states the causes without blaming Dev or anyone else.
+
+d) Write at least three numbered recommendations, each with who and by when.
+
+e) Draw Figure 1, a labelled sketch of aisle 6: the rack, the bent upright, the forklift's path, the four lights (mark the two that are out) and where Mo was standing. Give it a number and a title, and point to it in your text.
+
+f) Last, write the summary, and put it at the top.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Match sentences from a report to the part they belong in, with a new report each time.
+
+<div class="practice" data-gen="writing-report-part-match" data-count="3" data-level="2"></div>
+
+## How your work is checked
+
+Tasks 3 and 6 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Report** add-on row: the summary comes first, what you found is kept apart from what it means, each recommendation says who does it and by when, and each figure has a number and a title and is pointed to in the text. Use the questions at the end of the rubric page before you hand in.

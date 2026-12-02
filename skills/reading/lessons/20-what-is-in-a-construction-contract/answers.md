@@ -83,3 +83,34 @@ Any two of: the owner's interest in the building, the building itself, the land 
 ## Check yourself 5
 
 BC Laws, https://www.bclaws.gov.bc.ca. The top of each Act shows the date it is current to.
+
+## Task 9 (level 2)
+
+a) **Section 9, Clean-up.** Kestrel Point may clean the area and deduct the cost only after giving Cedar Line **24 hours' written notice**. If no written notice was given, Kestrel Point did not follow its own contract, and Cedar Line can say so in writing.
+
+b) Order: **B, D, E, A, C**
+Talk it out (B), put it in writing with proof (D), negotiate with the people who decide (E), mediation (A), arbitration (C).
+
+c) **Mediation (A)** brings in a helper who does not decide. **Arbitration (C)** gives a decision both sides must follow.
+
+For $600, going to an arbitrator or a court would cost far more than the amount in dispute. Most crews settle at step B or D.
+
+## Task 10 (level 2 to 3)
+
+a) At least **30% of the hours** worked on site each month by local and Indigenous workers. It is measured in **hours**, not in the number of workers.
+
+b) **The Subcontractor (Lakeview Concrete Forming)** sends it to **the Contractor (Stonebridge Builders)** **by the 5th day of each month**, for the month before.
+
+c) Total hours: 40 + 40 + 32 + 16 + 40 + 32 = **200 h**
+Local and Indigenous hours: 40 + 16 = **56 h**
+Share: 56 ÷ 200 × 100 = **28.0%**
+28.0% is less than 30%, so **this week is not on track for the 30% monthly target**. The target in (a) is for the whole month, so one week shows the trend, not the final result.
+
+d) The target is measured in **hours**, not in people. Workers 1 and 4 are 2 of 6 people (33.3%), but they worked only 56 of 200 hours (28.0%). Worker 4 worked 16 hours, fewer than anyone else.
+
+e) Target as a decimal: 30% = 0.30.
+Extra hours = (0.30 × 200 − 56) ÷ (1 − 0.30) = (60 − 56) ÷ 0.70 = 4 ÷ 0.70 = 5.71…
+Round **up** to the next whole hour: **6 h**.
+Check: (56 + 6) ÷ (200 + 6) × 100 = 62 ÷ 206 × 100 = 30.1%. With 5 hours: 61 ÷ 205 × 100 = 29.8%, not enough.
+
+A common mistake is 60 − 56 = 4 hours. That forgets that the added hours also make the total bigger: (56 + 4) ÷ 204 × 100 = 29.4%.

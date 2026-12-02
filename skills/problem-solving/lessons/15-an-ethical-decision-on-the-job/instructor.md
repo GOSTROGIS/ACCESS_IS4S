@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 15 of 16 in Problem Solving. Length: 75 min.**
+**Session 15 of 25 in Problem Solving. Length: 75 min.**
 
 Welcome learners. Read this aloud: "You are at a gas station. The cashier hands you change for a fifty, but you paid with a twenty. Nobody else saw." Ask: "What do you do? Does it change anything if the cashier is rude? If you are broke this week? If the cashier is a friend?" Take a few answers without judging. Point out that the right answer did not change, but the pressure did. Today learners use four steps for choices like this on the job.
 
@@ -56,7 +56,7 @@ During this session we covered:
 - BC rules that already decide some dilemmas: reporting unsafe conditions, refusing unsafe work, no prohibited action, and who may remove a personal lock
 - where to go for help
 
-Lesson 16 is the last in this set. It looks at whether a map or a set of data is good enough to act on.
+Lesson 16 is the next in this set. It looks at whether a map or a set of data is good enough to act on.
 
 ## Sources
 
@@ -67,3 +67,19 @@ Lesson 16 is the last in this set. It looks at whether a map or a set of data is
 - Province of BC, Workers Compensation Act [RSBC 2019] chapter 1, section 47 Prohibited action (includes suspension, layoff or dismissal, and imposition of any discipline, reprimand or other penalty, among others) and section 48 Worker protection from prohibited action: https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/19001_02, checked 2026-11-08 (the page states the Act is current to November 3, 2026)
 
 Cedar Flats Builders, Coastline Fasteners, Harbourline Interiors, Northshore Pipe and Steel, all people, the $300 gift, the hours and the $45 billing rate are fictional.
+
+## Extension: four questions before you say yes (15 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the four questions. Ask for one example of each from a job learners know. | E1 Give examples. | Learner page | 4 min |
+| E2 | Assign Task 7 in groups of three. Each group presents its decision and what it would say in one minute. | E2 Complete Task 7 and present. | Learner page | 11 min |
+| | | | **Total** | **15 min** |
+
+Facilitation notes: the case uses a stand of trees and a trail neighbours use, with no named Nation, community or cultural use. If learners raise their own experience of land and places that matter to them, let them speak to it if they wish and do not ask them to. Keep the debrief on the approved plan, the people affected and the undisclosed interest.
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 1 (identify if you need to make a decision) and component 4 (consider the short- and long-term implications of different options): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Stonebridge Builders, the subdivision, the approved plan and all people are fictional.

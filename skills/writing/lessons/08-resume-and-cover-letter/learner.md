@@ -187,3 +187,53 @@ Swap your Task 5 letter with another group. Check it against this list and mark 
 3. Give two of Job Bank's résumé do's.
 4. Should you put your Social Insurance Number on your résumé? Why or why not?
 5. What three things go in the opening of a cover letter?
+
+## Must have or nice to have
+
+A job posting mixes two kinds of lines. Some say what you **must** have to get the job. Others say what the shop would **like** you to have. The words tell you which is which.
+
+| The shop requires it | It is nice to have |
+|---|---|
+| "You have", "you must", "you need", "must have", "required" | "an asset", "preferred", "nice to have", "a bonus" |
+
+For example, "A first aid certificate is preferred" is nice to have. You can apply without it, and if you have one, say so.
+
+Read every line of the posting before you write. Then:
+
+1. Make sure your résumé proves every required line with a fact, not just a claim.
+2. Some required items are not résumé lines. Steel-toed boots are an example: say you have them in your cover letter or at the interview.
+3. Look for the nice-to-have items you can offer. Other people may meet the must-haves too. An asset you can prove can put you ahead of them, so give it a sentence in your cover letter.
+
+The job hours and the start date are part of the posting as well. Only apply if you can work them, or say in your cover letter when you can start.
+
+**Task 7** (level 2)
+Use posting FBF-26-14 from the Practice section and your résumé from Task 4 (your character's or your own).
+
+a) Make two lists from the posting. Copy the posting's own words.
+
+| Required | Nice to have (an asset) |
+|---|---|
+| ______ | ______ |
+| ______ | |
+| ______ | |
+| ______ | |
+
+b) Next to each item, write the line on your résumé that proves it. If no line proves it, write what you could add, or where else you will show it.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+c) Write one sentence for your cover letter about your strongest asset. Use the asset in the posting if you have it. If you do not, use another strength that fits this job, with a fact that proves it.
+
+______________________________________________
+
+If the shop calls you in, the same posting is used in [Communication lesson 16, Answer interview questions with a work story](../../../communication/lessons/16-answer-interview-questions-with-a-work-story/learner.html).
+
+## Practice online
+
+Sort the lines of a job posting into required and nice to have, with a new posting each time.
+
+<div class="practice" data-gen="writing-posting-required-or-asset" data-count="3" data-level="2"></div>

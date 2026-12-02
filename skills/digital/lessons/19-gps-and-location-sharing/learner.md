@@ -121,3 +121,9 @@ ______________________________________________________________
 3. What does a large light blue circle around your blue dot mean?
 4. What three things make a good meeting-point text?
 5. In UTM, what does a northing measure?
+
+## Practice online
+
+Convert a BC point from degrees, minutes and seconds to decimal degrees. New points every time.
+
+<div class="practice" data-gen="digital-dms-to-decimal" data-count="4" data-level="2"></div>

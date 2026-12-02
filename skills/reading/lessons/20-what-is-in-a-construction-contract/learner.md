@@ -135,3 +135,67 @@ b) Name one thing the contract does not say that Cedar Line should ask about bef
 3. Name two things a builders lien is a claim on.
 4. Can you sign away your right to file a lien in BC?
 5. Where do you check the current version of a BC law?
+
+## When the two sides do not agree
+
+Most arguments on a job are about money for extra work, or a **backcharge** (a cost one company takes off another company's payment). A written change order signed before the work starts, like section 6 of Document A, prevents most of them. When an argument still happens, the usual steps go from the fastest and cheapest to the slowest and most costly:
+
+1. **Talk it out** with the other side's supervisor.
+2. **Put your side in writing**: what you want, why, and the proof (the change order, photos, dates).
+3. **Negotiate**: meet with the people on both sides who can make the decision.
+4. **Mediation**: a neutral helper, called a mediator, helps both sides reach an agreement. The mediator does not decide for them.
+5. **Arbitration**, if the contract uses it: a private decision-maker, called an arbitrator, hears both sides and decides. Both sides must follow the decision.
+6. **Court**, if the contract does not send the dispute to arbitration: a judge decides. It is the slowest and costs the most, often more than the extra was worth.
+
+The CCDC standard contracts used across Canada set out the dispute steps as negotiation, mediation and arbitration. Read the dispute section of **your** contract: it sets the steps and the time limits for each one.
+
+**Task 9** (level 2)
+Kestrel Point takes $600 off Cedar Line's payment for cleaning up Cedar Line's area. Cedar Line's foreman says no written notice was ever given.
+a) Which section of Document A should both companies read first? What does it say must happen before Kestrel Point cleans up and takes the cost off?
+b) Put these steps in order, from first to last. Order: ___ ___ ___ ___ ___
+   A. A mediator helps both sides try to agree.
+   B. Cedar Line's foreman talks to Kestrel Point's superintendent.
+   C. An arbitrator hears both sides and decides.
+   D. Cedar Line writes to Kestrel Point, with its daily logs and photos of the clean area.
+   E. The owners of both companies meet to negotiate.
+c) Which step brings in a helper who does **not** decide? Which step gives a decision both sides must follow?
+
+## A local hiring and training clause
+
+Some contracts set a target for hiring local workers or apprentices. Read a clause like this one the way you read any other: find the **target**, the **measure**, **who reports**, and **when**.
+
+**Document C: A clause from another subcontract** (fictional)
+
+> **Subcontract LV-12 (fictional), between Stonebridge Builders (fictional company) and Lakeview Concrete Forming (fictional company), for a community centre (fictional).**
+>
+> **11. Local hiring and training.**
+> (a) Each month, at least **30% of the hours** worked on site by the Subcontractor's crew will be worked by local and Indigenous workers. A local worker lives within 50 km of the site.
+> (b) The Subcontractor will keep at least **2 registered apprentices** on the crew while it works on site.
+> (c) By the **5th day of each month**, the Subcontractor will send the Contractor a report of the hours worked by each crew member in the month before, showing who counts toward (a).
+
+**Lakeview's crew hours for one week**
+
+> | Worker | Local or Indigenous? | Hours |
+> |---|---|---|
+> | 1 | Yes | 40 |
+> | 2 | No | 40 |
+> | 3 | No | 32 |
+> | 4 | Yes | 16 |
+> | 5 | No | 40 |
+> | 6 | No | 32 |
+
+**Task 10** (level 2 to 3)
+Use Document C.
+a) What is the target in (a)? Is it measured in hours or in the number of workers?
+b) Who sends the report, to whom, and by when?
+c) (level 2) Add the hours. What percent of this week's hours were worked by local and Indigenous workers? Round to 1 decimal place. Is this week on track for the 30% monthly target?
+d) (level 2) Two of the six workers count toward the target. Someone says, "2 out of 6 is 33.3%, so we pass." What is wrong with that?
+e) (level 3) The crew adds hours worked only by local and Indigenous workers. What is the fewest whole hours they must add to reach 30%? Remember that the added hours also add to the total.
+
+## Practice online
+
+Put the dispute steps in order and work out a crew's local hiring share, with new numbers each time.
+
+<div class="practice" data-gen="reading-dispute-steps" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="reading-local-hire-percent" data-count="4" data-level="2-3"></div>

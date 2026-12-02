@@ -189,3 +189,43 @@ ______________________________________________
 2. Name the two study methods with the strongest evidence.
 3. Why is rereading your notes a weak method?
 4. What should decide how you learn something new?
+
+## More practice: learn during the work, three ways
+
+Study methods are not only for school. An apprentice learns in three places, and most of the learning happens on the job.
+
+| Way | What it is | Example |
+|---|---|---|
+| **On the job** | Learning from the work and the people around you | Watch the journeyperson lay out a stair stringer, then lay out the next one while they check it. |
+| **In school** | Technical training for each level, with tests | Level 1 blueprint reading, with ten practice questions each evening. |
+| **On your own** | Things you choose to learn in your own time | Watch the maker's video for a new saw, or quiz yourself on code questions on the bus. |
+
+### The two-minute end-of-shift check
+
+Before you leave the site, write three short lines in a notebook or on your phone:
+
+1. What went as planned?
+2. What surprised me?
+3. What will I do differently tomorrow?
+
+Example:
+
+> Went as planned: framed two walls of the garage on time.
+> Surprised me: the top plate was 20 mm short. I measured from the wrong end of the tape.
+> Tomorrow: hook the tape on the same end every time, and check one measurement before I cut.
+
+The check takes two minutes. It makes you pull the day back from memory, which is the same thing that makes practice testing work. After a week, read your notes back. A surprise that shows up twice is the next thing to learn.
+
+**Task 6** (level 1 to 2)
+
+a. Keep the three-line check for five shifts, or five days in this program.
+
+b. Read your five notes. What came up more than once?
+
+c. Plan one learning action of each kind for next month: one on the job (or in this program's shop), one in school or class, and one on your own. Write when you will do each one.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________

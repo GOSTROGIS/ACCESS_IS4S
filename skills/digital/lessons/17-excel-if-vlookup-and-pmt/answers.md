@@ -90,3 +90,22 @@ A good sentence names the trade-off. For example: "With a tight monthly budget I
 3. The value you looked for is not in the first column of the range, often because of a typing mistake or an extra space.
 4. `=IF(C5<10,"Reorder","")`
 5. Rate `B3/12` and number of payments `5*12` (60). For example `=-PMT(B3/12,5*12,B2)` when the amount borrowed is in B2.
+
+## Task 10 (level 2)
+
+a) D2 `=(B2-A2)/C2*100`, copied down to D5. Excel shows 0, 1, 100 and -2.
+
+b) All four rows show OK.
+
+| Row | Working | Grade |
+|---|---|---|
+| 2 | (0 − 0) ÷ 10 × 100 | 0% |
+| 3 | (0.5 − 0) ÷ 50 × 100 | 1% |
+| 4 | (10 − 0) ÷ 10 × 100 | 100% |
+| 5 | (−1 − 0) ÷ 50 × 100 | −2% |
+
+c) Without brackets, BEDMAS makes Excel divide and multiply first: `=B2-A2/C2*100` works out A2 ÷ C2 × 100, then takes that from B2. Because A is 0, every row gives just the end elevation: 0, 0.5, 10 and -1. Rows 3, 4 and 5 say Check. Row 2 still says OK because a flat run gives 0 either way. That is why one test row is not enough: a test can only catch a mistake that changes its answer.
+
+d) Row 6, D6 `=(B6-A6)/C6*100` gives 2.5, the same as the worked example in Lesson 21: (100.45 − 100.00) ÷ 18 × 100 = 0.45 ÷ 18 × 100 = 2.5%.
+
+Level 2 because the learner plans checks with known answers, uses IF to compare, and explains what a test can and cannot catch.

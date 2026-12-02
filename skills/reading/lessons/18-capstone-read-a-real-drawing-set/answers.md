@@ -127,3 +127,29 @@ Do not guess. Tell your supervisor and send an RFI to the designer, naming both 
 ## Check yourself 5
 
 It names the sheets, quotes what is on them, gives the evidence, asks one clear question, and says what work is on hold.
+
+## Task 12 (level 2)
+
+Every answer was read from the figures in this lesson. A reference that leads a reader to the same line counts, even if it is worded a little differently.
+
+| # | Answer | Where you found it |
+|---|---|---|
+| 1 | **2'-6" wide × 7'-0" high, 1.5 HR** | A-901 door schedule, Level 4, row 401 (Mechanical Shaft Access) (Figure 9) |
+| 2 | **Door type B, hardware type 3A** | A-901 door schedule, Level 4, row 4ST1 (Stair #1) (Figure 9) |
+| 3 | **288'-6"** | A-401, Building Section 1 (Figure 6). Wall section 07/A-602 shows the same level mark (Figure 7). |
+| 4 | **16'-0"** | A-401, Building Section 1 (Figure 6). Check: Level 3 264'-2" − Level 2 248'-2" = 16'-0". |
+| 5 | **4'-0"** | 07/A-602, Wall - EAST - Brick Pier @ 137th St., the dimension from the top of the wall down to the roof plan line (Figure 7) |
+| 6 | **Detail 3 on A-712 (3/A-712)** | The callout at Level 4 on wall section 07/A-602 (Figure 7) |
+| 7 | **W4** | 07/A-602, the tag above the roof line (Figure 7) |
+| 8 | **1/2" exterior sheathing (fiberglass faced, typ.)** | A-101 "Construction schedule", wall type W2 (Figure 8) |
+| 9 | **U-1** (tagged on each of the two urinals) | P-6, the left plan, washroom core, room 404 (Figure 11). That plan is titled "Level 3" but shows Level 4 (Task 9). |
+| 10 | **Conventional roof** | P-1 drains and hose bibbs schedule, row RD-1, Service column (Figure 13) |
+| 11 | **1/16"** (the list writes only 1/16") | P-1 plumbing drawing list, line P-1, Scale column (Figure 13) |
+| 12 | **29'-8"** | A-241, Level 4 plan (view 1), right-hand dimension string between grids C and B (Figure 4) |
+
+Points to look for when marking:
+- **Answer and reference both count.** "1.5 HR" with no reference is not finished. "A-901" alone is too general: a schedule needs its row.
+- **Copied exactly.** 2'-6", not "30 inches" or "2.5 ft". "1.5 HR", not "90 minutes". Changing the units or the words loses marks on "Units and wording".
+- **Question 9.** A reference that says only "P-6, Level 4 plan" sends the reader to the wrong plan, because the titles on P-6 are swapped. A strong answer says "P-6, the left plan (titled Level 3, but it shows Level 4, see Task 9)", or cites the plan by the room numbers on it.
+- **Question 3.** Both A-401 and A-602 are right. A learner who notes that the two sheets agree is checking one source against another.
+- **Question 6.** The detail is on A-712, but the reference that leads to it is the callout on 07/A-602. A good answer gives both.

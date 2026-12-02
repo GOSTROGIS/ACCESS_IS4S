@@ -59,3 +59,31 @@ Sample answers (any name with what, which job and when is correct):
 3. No. A blue cloud outline means online only, and online-only files cannot be opened without the internet. Before going offline, right-click it and choose **Always keep on this device**, or open it once while connected.
 4. Windows logo key + E.
 5. Saving as `v2` keeps `v1`, so you can go back if the change was wrong, and anyone can see which copy is newer.
+
+## Task 7 (level 1)
+
+Stays in `01 Current`: `2207_A-201_revC_2026-11-04.pdf`.
+
+Move to `02 Superseded`: `2207_A-201_revA_2026-09-30.pdf` and `2207_A-201_revB_2026-10-14.pdf`.
+
+Steps: all three are sheet A-201. The latest revision letter is C, so revC is current. Move A and B, do not delete them.
+
+## Task 8 (level 2, stretch task)
+
+- `2207_A-202_revB_2026-10-21.pdf`
+- `2207_A-305_revA_2026-11-02.pdf`
+- `2207_A-201_revD_2026-11-06.pdf`
+
+Steps: job number, sheet, `rev` and the letter, then the date year first, joined with underscores. Words like `final` and `NEW` and the `(2)` copy number are dropped. `11-06-26` becomes `2026-11-06`.
+
+Level 2 because the learner has to pull the sheet, revision and date out of a messy name and put them back in the company's order.
+
+## Task 9 (level 1)
+
+New row:
+
+| Revision | Date | What changed | By |
+|---|---|---|---|
+| C | 2026-11-06 | Added a lead hand check before any weld is ground | D. Thomas |
+
+The file name now carries `revC`, for example `handrail-shop-procedure_revC_2026-11-06`. The row goes under revision B, and the letter moves on from B to C.

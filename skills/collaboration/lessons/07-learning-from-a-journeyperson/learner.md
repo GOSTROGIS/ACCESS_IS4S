@@ -169,3 +169,54 @@ ______________________________________________
 3. Name two things you can do to be easy to teach.
 4. What should you do first when you get feedback?
 5. Name one way you can support a newer worker.
+
+## Know-how in your head versus on paper
+
+Some of what a crew knows is **written down**: the drawings, the specifications, the company's safe work procedures, the building code, the manufacturer's instructions. Anyone can look it up.
+
+A lot of it is **in someone's hands and head**: how a good weld sounds, how tight is tight enough on a fitting you can feel, where the old pipes hide in a building the crew has worked in for years, which supplier's studs are always crooked. Nobody wrote it down. It lives in the people.
+
+When a journeyperson retires or moves to another company, everything in their head leaves with them, unless someone has learned it and written down what can be written.
+
+**Turn a tip into a job note.** When a journeyperson shows you a trick:
+
+1. Do it with them until you can do it yourself.
+2. Write it as a **three-line job note**: what the tip is for, the steps, and a quick sketch.
+3. Put it where the crew can find it: the job binder, the shared folder, the inside of the gang box lid.
+4. Show the note to the journeyperson and ask, "Did I get it right?"
+
+Some know-how will never fit on paper, such as the feel of a good weld. That part is passed on by working side by side, the way this lesson describes.
+
+**Task 8** (level 1) **Paper or head?** Write P for written down or H for in someone's hands and head.
+
+a) ____ The torque value for the flange bolts, from the manufacturer's sheet.
+
+b) ____ How the old shop compressor sounds just before it trips.
+
+c) ____ The stair rise and run on the stamped drawing.
+
+d) ____ Which corner of this old building's basement floods in a heavy rain.
+
+e) ____ The company's lockout procedure.
+
+f) ____ How much to pre-bend a piece of conduit so it springs back to the right angle.
+
+**Task 9** (level 2) **Write the job note.** Your journeyperson, Bev, tells you: "When we cut stringers, mark TOP and an arrow pointing up on the face of every one before it leaves the saw. Then mark L or R on the bottom end, standing at the bottom of the stairs looking up. That way nobody installs one upside down or on the wrong side."
+
+a) Write it as a three-line job note: what it is for, the steps, and a sketch of one marked stringer.
+
+b) Where on your job or in your shop would you keep it?
+
+c) What do you ask Bev when you show it to her?
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort a new set of crew know-how each time: written down, or in someone's hands and head.
+
+<div class="practice" data-gen="collaboration-paper-or-head" data-count="4" data-level="1"></div>

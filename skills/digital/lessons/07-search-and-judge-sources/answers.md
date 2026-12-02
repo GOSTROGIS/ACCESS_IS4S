@@ -47,3 +47,22 @@ Open answer. A good response notices that `ladder` alone gives stores, dictionar
 3. It limits the results to pages from worksafebc.com.
 4. At the bottom of the page, as "Date modified".
 5. The blog repeats the rule secondhand. It may leave things out, be out of date or be about another province. The rule itself is the evidence.
+
+## Task 7 (level 1-2)
+
+Answers as found on the official pages on 2026-11-09. If a page has changed since, accept what the learner copied from the current official page, and check it yourself.
+
+1. **85 dBA Lex daily noise exposure level.** Section 7.2 also sets a 140 dBC peak sound level. https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-07-noise-vibration-radiation-and-temperature
+2. **Silicosis, "a serious and irreversible lung disease".** The page adds that silica dust can also cause lung cancer. https://www.worksafebc.com/en/health-safety/hazards-exposures/silica
+3. **Monday to Friday 7:30am to 8pm, Saturday 10am to 8pm, Sunday or holiday no construction-related noise** on private property. (On city streets, lanes and boulevards the hours are different: 7am to 8pm Monday to Saturday, 10am to 8pm Sunday or holiday.) https://vancouver.ca/home-property-development/construction.aspx
+4. **A maximum of 320 litres per capita per day by 2035.** https://metrovancouver.org/services/water/Documents/drinking-water-management-plan.pdf
+5. **604.276.3100 in the Lower Mainland, toll-free 1.888.621.7233 (1.888.621.SAFE).** The line takes reports of unsafe work conditions 24 hours a day, 7 days a week. https://www.worksafebc.com/en/contact-us/departments-and-services/health-safety-prevention
+
+A good response:
+
+- copies each number with its units (dBA, litres per person per day, the times with am and pm)
+- gives the full address of the page the answer is on, not just `worksafebc.com`
+- writes the date the learner checked it
+- uses only official pages. An answer copied from a news story or a contractor's blog is not accepted, even if it is right, until the learner finds the official page.
+
+Level 1 for finding and copying a number from a named page. Level 2 for choosing the right official site, searching it and citing the exact page.

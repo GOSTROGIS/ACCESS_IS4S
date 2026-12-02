@@ -480,3 +480,21 @@ The extra cost for each day an activity is shortened: (crash cost − normal cos
 ## Check yourself 5
 
 A non-critical activity is not on the longest path, so shortening it does not move the finish date. The money is wasted.
+
+## Task 7 (level 2)
+
+a) ES = the larger of 5 and 7 = **day 7**. EF = 7 + 1 = **day 8**.  
+b) ES = the larger of 14 and 12 = **day 14**. EF = 14 + 3 = **day 17**.  
+c) The logic already keeps the activity from starting before day 14, which is later than the steel delivery. The constraint is met anyway.  
+d) Fixed dates do not move when a predecessor runs late. The schedule keeps showing the old dates, so the delay is hidden, and the trades behind are told to show up when the work in front is not done.
+
+## Task 8 (level 3)
+
+a) 17 − 20 = **−3 days** ([lesson 20](../20-forward-and-backward-pass/answers.html), Task 7).  
+b)
+- Day 1: crash 12 Shingles, 2 to 1 day. The job takes 19 days. Float: 17 − 19 = **−2**.
+- Day 2: crash 7 Under-slab conduit, 2 to 1 day. The job takes 18 days. Float: **−1**.
+- Day 3: crash 10 Frame walls, 4 to 3 days. The job takes 17 days. Float: **0**.
+
+c) $350 + $450 + $600 = **$1,400**.  
+d) Shingles (12) come after "Set trusses" and were crashed from 2 days to 1. Working back from day 17, shingles can now start as late as day 16, so "Set trusses" can finish as late as day 16 and start as late as day 13. The trusses must be on site by day 13 and arrive at the end of day 12, so they now have 13 − 12 = **1 day** of float. The truss delivery itself was not changed.

@@ -115,3 +115,30 @@ c) Points a good answer covers:
 ## Check yourself 5
 
 Find "offices" in Table 3.1.17.1. (**9.30 m² per person**), then divide the office floor area by 9.30.
+
+## Task 10 (level 3)
+
+Checked against British Columbia Building Code 2024, Book I, Division B, Articles 3.4.3.1. and 3.4.3.2. and Table 3.4.3.2.-A, on 2026-11-09.
+
+a) The hall, 75 persons, doorways.
+- Total doorway width: 75 × 6.1 = 457.5 mm, rounded up to **458 mm** (Clause 3.4.3.2.(1)(a)).
+- Two exits are required, so each doorway counts for not more than 458 ÷ 2 = **229 mm** (Sentence 3.4.3.2.(7)).
+- Table 3.4.3.2.-A gives **850 mm** for a doorway. 850 is larger than 229, so **each doorway must be at least 850 mm** wide. For a small room, the table minimum is what decides.
+
+b) 666 ÷ 1.85 = **360 persons** (classrooms, 1.85 m² per person, Table 3.1.17.1.).
+
+c) The steps rise 175 mm (not more than 180) and run 280 mm (not less than 280), so the 8 mm rate applies (Clause 3.4.3.2.(1)(b)).
+- Total stair width: 360 × 8 = **2 880 mm**.
+- Each stair counts for not more than 2 880 ÷ 2 = **1 440 mm** (Sentence 3.4.3.2.(7)).
+- Table 3.4.3.2.-A gives 900 mm for a stair serving not more than 2 storeys above the lowest exit level (Note (1)). 1 440 is larger than 900, so **each stair must be at least 1 440 mm** wide. Here the calculation decides.
+
+d) Doorways: 360 × 6.1 = 2 196 mm in total (Clause 3.4.3.2.(1)(a)). Each counts for not more than 2 196 ÷ 2 = 1 098 mm (Sentence (7)). The table gives 850 mm. **Each doorway must be at least 1 098 mm** wide.
+
+e) A 190 mm rise is more than 180 mm, so the stair is "any other stair" at 9.2 mm per person (Clause 3.4.3.2.(1)(c)). 360 × 9.2 = 3 312 mm in total. 3 312 ÷ 2 = **1 656 mm for each stair**, which is larger than the 900 mm in the table. This only works for existing stairs: a new Part 3 stair could not rise more than 180 mm (Sentence 3.4.6.8.(2)).
+
+f) Points a good answer covers:
+- 900 mm is only the **minimum** in Table 3.4.3.2.-A. The width from the occupant load (Sentence (1)) and the half rule (Sentence (7)) also apply, and the larger number wins.
+- For this floor each stair must be at least 1 440 mm, so two 900 mm stairs give 1 800 mm, far less than the 2 880 mm needed.
+- On a real job the designer sets the widths. If the drawings and the Code do not seem to agree, ask the supervisor or send an RFI. Do not change a width on site.
+
+A learner who gets 1 440 mm for (e) used the 8 mm rate. Point them to the 180 mm rise limit in Clause (b). A learner who gets 2 880 mm for each stair in (c) left out Sentence (7).

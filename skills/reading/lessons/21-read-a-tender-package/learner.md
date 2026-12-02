@@ -165,3 +165,47 @@ ______________________________________________________
 3. A 1:10 detail and a 1:50 plan of the same date disagree. Which wins in most packages?
 4. Why should you not scale a drawing when a written dimension is given?
 5. Does a phone call from the architect change the bid documents?
+
+## Quote, proposal or construction RFI?
+
+Three kinds of request land on an estimator's desk. Read the request closely to tell which one it is, because each needs a different answer.
+
+| Request | What the sender gives you | What you send back |
+|---|---|---|
+| **Request for a quote** | An exact item or job: what, how many, which product, where, when | A price for exactly that |
+| **Request for a proposal** | A need or a problem, with the result they want | Your plan for doing it, how long it takes, and the price |
+| **Construction RFI** | You send this one. It is your question about the drawings or specs, as in [Communication lesson 12](../../../communication/lessons/12-ask-a-good-rfi-question/learner.html) | The design team's written answer |
+
+Some owners call these an RFQ and an RFP. Outside construction, "RFI" can also mean a buyer asking companies for general information before a tender. In this course, RFI means a question about the drawings or specs.
+
+**The pre-bid site walk.** Many tenders hold a site visit before bids close. Bidders walk the site together and see what the drawings do not show: access, old work to remove, where the truck can park. Write down your questions on the walk, then send them in writing before the question deadline. The answers come out as an addendum, so every bidder gets them (Key idea 4).
+
+**Task 9** (level 1 to 2)
+Is each one a **request for a quote**, a **request for a proposal**, or a **construction RFI**?
+a) "Please price 12 steel pipe guard posts, primed, as shown on A-301 Detail 4, delivered to site by April 2."
+b) "Water pools at the loading door every time it rains. Tell us how you would fix it, how long it would take and what it would cost."
+c) "A-101 shows the tool counter 600 mm deep. Detail 2 on A-301 shows it 650 mm. Which depth is correct?"
+d) "Send us your price for 40 sheets of 19 mm plywood, delivered Tuesday."
+e) "The owner wants the tool library open during the work. Send us a plan for phasing the work, with a schedule and a price."
+f) "Spec 09 91 00 says the painter primes all bare steel. Spec 05 50 00 says the fabricator shop primes the guard. Who primes the guard?"
+
+## Fair bidding
+
+A tender only works if every bidder competes on the same footing.
+- **Every bidder gets the same information.** Questions go in writing, and answers go to all bidders as an addendum. A private phone answer is not fair to the others, and it does not change the documents (Document A, item 3).
+- **Your price is private.** Never share it with a competitor, and never ask for theirs.
+- **No deals between bidders.** If anyone suggests "you bid high this time, we bid high next time", or offers to split up jobs, say no and tell your boss right away.
+
+**Task 10** (level 2)
+Is each action **fair** or **not fair**? Give a reason for each.
+a) An estimator emails a question to the architect before the question deadline.
+b) The architect answers one bidder's question by phone and tells no one else.
+c) A competitor's estimator calls and offers to swap prices "so neither of us goes too low".
+d) Two companies agree that one will bid high on this job and the other will bid high on the next one.
+e) Your company lists every addendum on the bid form and includes them all in its price.
+
+## Practice online
+
+Sort requests into quotes, proposals and construction RFIs, with a new set each time.
+
+<div class="practice" data-gen="reading-quote-proposal-or-rfi" data-count="3" data-level="1-2"></div>

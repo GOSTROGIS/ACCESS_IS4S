@@ -149,3 +149,161 @@ The foreman sets these weights and scores:
 - d. The general contractor now says the steel must be in the shop within **5 working days**. That is a must. Which supplier is out? Of the two left, which has the higher total?
 - e. Instead of part d, suppose the foreman decides delivery matters most and changes the weights to price 30, delivery 40, certificates 20, distance 10. Work out the new totals. Which supplier wins now?
 - f. Write two sentences to the foreman defending your choice for the 5-day must in part d.
+
+**Task 8** (level 2-3) **The current way, a downside, and what the company promised.** Go back to the pipe suppliers in Task 7. Three things change.
+
+1. **The current way is an option too.** Northshore usually buys from **Bridgeview Steel** (fictional): $4,600, 4 working days, mill certificates sent with the steel, 20 km from the shop. A new supplier has to beat the way the shop does it now, or there is no reason to change.
+2. **Every option gets a one-line downside before anyone scores it.** That stops the crew from falling for the first option it likes.
+3. **Two criteria the company has committed to.** Northshore has promised its clients two things: to buy from **local or Indigenous-owned businesses** where it can, and to use suppliers that **take back packaging and offcuts**. Here is what each supplier offers:
+
+| Supplier | Local or Indigenous-owned | Takes back packaging and offcuts |
+|---|---|---|
+| Fraser Steel Supply | A national chain | Takes nothing back |
+| Delta Metals | Owned and run in the shop's own town | Takes back steel offcuts only |
+| Coastline Steel | A regional company, 30 km away | Takes back strapping, crates and offcuts |
+| Bridgeview Steel (the current way) | Owned in the next town over | Takes back crates only |
+
+The foreman sets new weights and scores:
+
+| What matters | Weight | Fraser | Delta | Coastline | Bridgeview |
+|---|---:|---:|---:|---:|---:|
+| Price | 30 | 5 | 4 | 2 | 3 |
+| Delivery | 25 | 3 | 5 | 4 | 4 |
+| Mill certificates | 15 | 5 | 2 | 5 | 5 |
+| Distance | 10 | 3 | 5 | 4 | 4 |
+| Local or Indigenous-owned | 10 | 2 | 5 | 3 | 4 |
+| Takes back packaging and offcuts | 10 | 1 | 3 | 5 | 2 |
+
+- a. Write a one-line downside for each of the four suppliers.
+- b. Check that the weights add up to 100.
+- c. The 5-working-day must from Task 7 part d still applies. Which supplier is out?
+- d. Work out the weighted total for each supplier that is left. Show the BEDMAS steps for one.
+- e. Which supplier wins? Did the winner change from Task 7 part d? Write two sentences on why or why not.
+- f. Does the current way beat any of the new suppliers?
+
+**Check yourself 5.** Why should the criteria and their weights be set before anyone opens the quotes?
+
+## Practice online
+
+Score options with a weighted decision table, with new numbers every time. Some questions include the current way and a must to check first.
+
+<div class="practice" data-gen="problem-solving-weighted-score" data-count="3" data-level="2-3"></div>
+
+## More practice: screen first, then score, then check the top two
+
+For a bigger decision, run three steps in order.
+
+1. **Screen.** Remove every option that fails a must: over budget, too small, too late, or a yes or no requirement it cannot meet. Distances on a grid map are straight lines: √(difference in x² + difference in y²), times the size of one square. Measuring along one grid direction only makes a far option look close.
+2. **Score.** Score the options that are left with the weighted table from Task 7: weight × score for each row, then add (BEDMAS: multiply first, then add).
+3. **Check the top two.** For each of the two best options, write two risks as IF-THEN statements: "IF this happens, THEN this is the result." Rate how likely each one is and how bad it would be: low, medium or high. Drop a finalist with a **high** likelihood and **high** impact risk, unless a control brings it down.
+
+**Task 9** (level 3) Cedar Flats Builders (fictional) needs a lot to rent for three months as a laydown yard for a job. All six lots, the map and every rule are job data.
+
+<div class="figure-art">
+<svg viewBox="0 0 440 440" width="100%" role="img" aria-labelledby="ps06-map-title" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title id="ps06-map-title">Grid map, 0 to 20 each way, one square is 50 m. Job site at (10, 10), school at (16, 4), creek along x = 1. Lots: A (13, 8), B (8, 13), C (11, 14), D (6, 8), E (13, 16), F (4, 3).</title>
+<rect x="0" y="0" width="440" height="440" fill="#ffffff"/>
+<line x1="20" y1="420" x2="20" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="20" y1="420" x2="420" y2="420" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="40" y1="420" x2="40" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="400" x2="420" y2="400" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="60" y1="420" x2="60" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="380" x2="420" y2="380" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="80" y1="420" x2="80" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="360" x2="420" y2="360" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="100" y1="420" x2="100" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="340" x2="420" y2="340" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="120" y1="420" x2="120" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="20" y1="320" x2="420" y2="320" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="140" y1="420" x2="140" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="300" x2="420" y2="300" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="160" y1="420" x2="160" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="280" x2="420" y2="280" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="180" y1="420" x2="180" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="260" x2="420" y2="260" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="200" y1="420" x2="200" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="240" x2="420" y2="240" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="220" y1="420" x2="220" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="20" y1="220" x2="420" y2="220" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="240" y1="420" x2="240" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="200" x2="420" y2="200" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="260" y1="420" x2="260" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="180" x2="420" y2="180" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="280" y1="420" x2="280" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="160" x2="420" y2="160" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="300" y1="420" x2="300" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="140" x2="420" y2="140" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="320" y1="420" x2="320" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="20" y1="120" x2="420" y2="120" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="340" y1="420" x2="340" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="100" x2="420" y2="100" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="360" y1="420" x2="360" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="80" x2="420" y2="80" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="380" y1="420" x2="380" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="60" x2="420" y2="60" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="400" y1="420" x2="400" y2="20" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="20" y1="40" x2="420" y2="40" stroke="#d4d0c8" stroke-width="0.6"/>
+<line x1="420" y1="420" x2="420" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<line x1="20" y1="20" x2="420" y2="20" stroke="#9a948c" stroke-width="1.5"/>
+<path d="M40 20 q8 25 0 50 q-8 25 0 50 q8 25 0 50 q-8 25 0 50 q8 25 0 50 q-8 25 0 50 q8 25 0 50 q-8 25 0 50" stroke="#1e6fb8" stroke-width="5" fill="none"/>
+<text x="46" y="40" font-size="16" fill="#1e6fb8" font-weight="bold">Creek</text>
+<rect x="211" y="211" width="18" height="18" fill="#c62828"/><text x="232" y="210" font-size="16" font-weight="bold" fill="#c62828">Job</text>
+<polygon points="340,329 350,348 330,348" fill="#6a1b9a"/><text x="352" y="346" font-size="16" font-weight="bold" fill="#6a1b9a">School</text>
+<circle cx="280" cy="260" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="280" y="266" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">A</text>
+<circle cx="180" cy="160" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="180" y="166" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">B</text>
+<circle cx="240" cy="140" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="240" y="146" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">C</text>
+<circle cx="140" cy="260" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="140" y="266" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">D</text>
+<circle cx="280" cy="100" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="280" y="106" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">E</text>
+<circle cx="100" cy="360" r="11" fill="#ffffff" stroke="#333333" stroke-width="2"/><text x="100" y="366" font-size="16" font-weight="bold" text-anchor="middle" fill="#111111">F</text>
+<text x="20" y="438" font-size="15" text-anchor="middle" fill="#333333">0</text>
+<text x="120" y="438" font-size="15" text-anchor="middle" fill="#333333">5</text>
+<text x="2" y="325" font-size="15" fill="#333333">5</text>
+<text x="220" y="438" font-size="15" text-anchor="middle" fill="#333333">10</text>
+<text x="2" y="225" font-size="15" fill="#333333">10</text>
+<text x="320" y="438" font-size="15" text-anchor="middle" fill="#333333">15</text>
+<text x="2" y="125" font-size="15" fill="#333333">15</text>
+<text x="420" y="438" font-size="15" text-anchor="middle" fill="#333333">20</text>
+<text x="2" y="25" font-size="15" fill="#333333">20</text>
+</svg>
+</div>
+
+One grid square is 50 m. The creek runs along x = 1.
+
+| Lot | Rent a month | Area | Surface | Gate | Grid |
+|---|---:|---:|---|---:|---|
+| A | $2,400 | 1,100 m² | Gravel | 5.0 m | (13, 8) |
+| B | $2,800 | 900 m² | Gravel | 4.5 m | (8, 13) |
+| C | $3,400 | 1,000 m² | Gravel | 6.0 m | (11, 14) |
+| D | $2,400 | 850 m² | Grass | 5.0 m | (6, 8) |
+| E | $2,200 | 1,200 m² | Grass | 6.0 m | (13, 16) |
+| F | $2,500 | 950 m² | Gravel | 5.0 m | (4, 3) |
+
+Notes from the site visits: lot B has one gate, shared with the ready-mix plant next door, whose trucks use it all day. Lot E's owner says the grass gets soft after heavy rain.
+
+**Musts:**
+
+- rent at most $2,900 a month
+- at least 800 m²
+- a gate at least 4.5 m wide for the company's flat-deck truck
+- at most 400 m from the job site, in a straight line
+- at least 300 m from the school, and at least 100 m from the creek
+
+**Likes, weights and scores:**
+
+| What matters | Weight | A | B | C | D | E |
+|---|---:|---:|---:|---:|---:|---:|
+| Rent | 40 | 4 | 3 | 1 | 4 | 5 |
+| Surface | 30 | 5 | 5 | 5 | 2 | 2 |
+| Distance to the job | 30 | 5 | 5 | 4 | 4 | 3 |
+
+- a. **Screen.** Check every lot against every must. Show the distance working for lot F. Which lots pass?
+- b. Lot F is 300 m west of the job and 350 m south. A crew member says, "Both are under 400 m, so it passes." What did they get wrong?
+- c. **Score.** Work out the weighted total for every lot in the scores table, including A. Which lot has the highest total of all? Which lot has the highest total of the lots that pass?
+- d. **Check the top two.** Write two IF-THEN risks for each of the two best lots that pass, and rate each one. Which finalist is dropped?
+- e. Name the lot you choose and one control for its biggest risk.
+
+## More practice online
+
+Screen options against the musts, score the ones left, and check the top two for a high and high risk.
+
+<div class="practice" data-gen="problem-solving-screen-then-score" data-count="3" data-level="2-3"></div>

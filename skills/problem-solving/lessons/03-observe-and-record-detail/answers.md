@@ -61,3 +61,24 @@ Steps: read across one line at a time, and compare every number, including the h
 2. An observation is what anyone can see or check. An interpretation is what you think it means, and it can be wrong. (Level 1)
 3. What, where, how many or how big, when, and who you told. (Level 1)
 4. No. WorkSafeBC OHS Regulation section 3.10 covers what **appears** to be unsafe. Report it as soon as possible to a supervisor or the employer. (Level 2)
+
+## Task 6 (level 1-2)
+
+A complete card has nine squares, one per machine, each with all five parts. Check each square for:
+
+- the right machine and a main job that matches the table (level 1)
+- an observation of what it was doing, with no opinion words such as "lazy" or "too fast" (level 2)
+- one hazard from swing radius, blind spot or travel path that fits that machine (level 2)
+- a source: a photo number, or a street, date and time, with no company name, plate or face in any photo (level 1)
+
+Example square for an excavator: "Excavator. Digs trenches and loads trucks. Seen digging a trench along the curb and dumping into a truck beside it, Thursday 1:40 p.m., photo 7. Hazard: the counterweight swings over the sidewalk side when it turns to the truck. Source: instructor photo 7."
+
+A learner who wrote an opinion ("the operator was careless") rewrites it as what was seen ("the bucket passed over the truck cab").
+
+**Level 3 extension**
+
+a. 6 × 0.5 = **3 minutes** per truck. 6 × 2.0 = **12 m³** per truck.
+
+b. The truck is full after 3 minutes, but the next truck comes 4 minutes after the last one. **The loader waits** 4 − 3 = **1 minute** for each truck.
+
+c. Trucks per hour: 60 ÷ 4 = 15. Cubic metres an hour: 15 × 12 = **180 m³**. (If trucks were always waiting, the loader could fill one every 3 minutes: 60 ÷ 3 = 20 trucks, 20 × 12 = 240 m³ an hour. The trucks are the bottleneck here, as in [lesson 19](../19-find-the-bottleneck/learner.html).)

@@ -75,3 +75,17 @@ Treat it as a lead only. Go to the original, official page and read the actual w
 ## Check yourself 5
 
 Do not enter it. Close the page and type the official address yourself, or ask your supervisor.
+
+## Task 8 (level 2)
+
+a) **Product 2 (Harbour Line) can be checked.** It says what is better (recycled plastic), gives a number (60% by weight), says who checked it (an outside certifier, with a certificate number) and has a date.
+**Product 1 (Tidewort) cannot be checked.** It uses vague words only ("eco-friendly", "green choice", "better for the planet"), gives no number, names no one who checked it, and has no date.
+
+b) Any three of:
+- a copy of the **certificate** and the **test report**
+- the **name of the certifier**, so you can check its own website (typed in yourself) and see that certificate HL-2291 is listed and still current
+- whether the certificate covers **this exact product**, not just the company or a different board
+- whether the claim is **still current**, since it is dated 2026-03-01
+- what the 60% is a share of (by weight of the whole board, or of one part)
+
+Points a good answer covers: asks for proof, not more promises, and checks the proof at its source. Level 2.

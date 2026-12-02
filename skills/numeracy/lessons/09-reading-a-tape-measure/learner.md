@@ -102,3 +102,28 @@ e) Which is longer, 1 5/8 in or 1 9/16 in? By how much?
 3. Which is longer, 5/8 in or 11/16 in? By how much?
 4. A mark is three sixteenth-inch spaces past the 9 in line. What is the reading?
 5. Why do you count spaces and not lines?
+
+## Three kinds of measuring mistake
+
+Not every wrong reading is the same kind of mistake, and each kind is caught a different way.
+
+- **A slip** is a one-time mistake: reading a 6 as a 9, writing 1 720 when the tape said 1 270, or losing the whole inches. Measuring again, or having a partner read the number out loud, catches it.
+- **A steady error** repeats the same way every time: a bent hook, a stretched old tape, or measuring from the wrong end of the tape case. Measuring again with the same tape gives the same wrong answer. Only a check against another tape, or against a length you know is right, catches it.
+- **Normal scatter** is the small difference between careful readings of the same length, such as 4 812, 4 813 and 4 811 mm. It is not a mistake. Take the average: (4 812 + 4 813 + 4 811) ÷ 3 = 4 812 mm.
+
+**Task 7** (level 2). Sort each story into slip, steady error or normal scatter. Then say how you would catch it or what you would do.
+
+a) A framer writes 1 720 mm on the cut list. The tape said 1 270 mm.  
+b) The hook on a tape is bent. Every stud cut that morning is 3 mm long.  
+c) Three careful readings of a wall are 4 812, 4 813 and 4 811 mm.  
+d) A helper reads a mark upside down and writes 9 in instead of 6 in.  
+e) An apprentice measures every opening from the back of the tape case and forgets to add the case.  
+f) Four careful readings of a slab edge are 3 605, 3 606, 3 604 and 3 605 mm.
+
+______________________________________________
+
+## Practice online
+
+Sort measuring stories into slips, steady errors and normal scatter, with new stories each time.
+
+<div class="practice" data-gen="numeracy-error-type" data-count="4" data-level="1-2"></div>

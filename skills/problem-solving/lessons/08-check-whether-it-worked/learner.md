@@ -122,3 +122,31 @@ Notes the crew wrote during the job:
 - b. Which items stop the job from being closed out? For each one, name an owner (a job title is fine) and a date to have it done.
 - c. Write a lessons-learned record under three headings: **Keep** (worked well, do it again), **Change** (caused a problem, do it differently) and **Try next time** (a new idea). Put at least one item under each heading, using the crew's notes.
 - d. Who should get a copy of the record, and why?
+
+## More practice: two more close-out questions
+
+The crew's lessons-learned record says what the crew saw. Two more questions make it better.
+
+**1. Ask the client.** After handover, ask three short questions:
+
+- What would have made this a better job for you?
+- What worried you during the job?
+- Would you call us again?
+
+Write the answers down word for word, even the ones that sting. A client who would not call again but never says why is a lesson lost.
+
+**2. Add a waste line to the record.** Under **Change**, add one line: **What did we waste, spill or send to the landfill that we could avoid next time?** Offcuts, extra material, fuel, a spill, packaging. Waste is money and it is also the land and water around the job.
+
+The four-question crew debrief and the weekly crew review are in [Adaptability lesson 15](../../../adaptability/lessons/15-look-back-to-get-better-crew-review-and-job-debrief/learner.html).
+
+**Task 7** (level 2) Riverbend Decks (fictional) asked the deck owner the three questions at handover. Here are the answers:
+
+> "Better job? Honestly, I wish someone had told me the pour was rained out. I came home and nobody was here and I didn't know why."
+> "What worried me? The truck on the lawn. I thought my sprinkler line was under there."
+> "Call you again? Yes, I'd call you for the fence next spring. The deck is beautiful."
+
+The crew also counted at cleanup: 14 offcuts of 2 × 6 longer than 600 mm went to the bin, two partly used tubes of construction adhesive dried out because the caps were lost, and a full trailer of packaging and pallets went to the landfill.
+
+- a. Add one **Change** line and one **Try next time** line to the Task 6 record from the client's answers.
+- b. Write the waste line for the record. Turn each waste into an action.
+- c. The client says they would call again. Why is the first answer still important?

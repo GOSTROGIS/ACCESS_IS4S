@@ -71,3 +71,32 @@ During this session we covered:
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens): https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
 - The report skeleton (cover with a photo, distribution list with To and CC, summary, location and conditions, one section per area with a photo, a short paragraph and a numbered work sequence ending in recording the materials used) is adapted from an ACCESS instructor's own site visit report coursework. Only the structure is used. The scenario and all content are new.
 - Lakeview Painting, Brightwater Plaza, Fraser Bend Fabrication and all names are fictional. This lesson has no older ESAF version.
+
+## Added in November 2026
+
+Task 6, "Could someone act on it without calling you?", was added at the end of the learner page, with a Practice online block (`writing-vague-or-checkable`, form `action`). Learners sort six action lines from site visit reports into "a trade could start" and "would have to call", then rewrite two so they name what, where, how much and which material or finish. It takes 15 min. It is an optional extension (the block below). It can also run between steps 3.3 and 3.4, so learners check their own Task 4 steps before the partner check. The front-matter time stays 120 min.
+
+### Sources for the added sections
+
+- The idea that a step must be complete enough to act on comes from the completeness idea in a site visit report rubric from a BCIT construction operations course, used for the idea only. No rubric wording is used.
+- Brightwater Plaza, Unit 104, the door numbers and the colour schedule are fictional and already used in this lesson. No outside fact is stated, so none needed checking.
+
+## Extension: could someone act on it without calling you? (15 min)
+
+Optional block, not part of the 120-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the four checks with "Paint the wall" and the corner bead line. Ask: "What would the painter phone you to ask?" | Name what is missing from "Paint the wall". | learner.md, board | 3 min |
+| E2 | Assign Task 6 part a. Take answers aloud and ask which of the four checks each C line misses. | Mark the six lines S or C. | learner.md | 5 min |
+| E3 | Assign part b. Ask two learners to read a rewrite. Point learners to Practice online. | Rewrite two lines and name what they would check on site. | learner.md | 7 min |
+| | | | **Total** | **15 min** |
+
+## How this is marked
+
+Mark Tasks 3 and 4 with the [Site document rubric](../../../rubrics/site-document.html), plus its **Site visit** add-on row. The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- Task 3 is the site walk. Mark the photos or sketches and the captions on the add-on row. A learner who could not take photos and drew labelled sketches with a known size shown meets the row.
+- Task 4: use the four checks from Task 6 (what, where, how much, which material or finish) when you judge "Reader can act without asking" on the steps and the actions table.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

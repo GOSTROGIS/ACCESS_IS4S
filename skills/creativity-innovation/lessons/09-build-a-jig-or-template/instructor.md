@@ -1,6 +1,6 @@
 # Build a jig or template
 
-Session 9 of 12 in the Creativity and Innovation lessons. Total length 90 minutes.
+Session 9 of 14 in the Creativity and Innovation lessons. Total length 90 minutes.
 
 ## Opening (5 min)
 

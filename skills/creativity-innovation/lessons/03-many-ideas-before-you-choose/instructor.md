@@ -1,6 +1,6 @@
 # Many ideas before you choose
 
-Session 3 of 12 in the Creativity and Innovation lessons. Total length 75 minutes.
+Session 3 of 14 in the Creativity and Innovation lessons. Total length 75 minutes.
 
 ## Opening (5 min)
 
@@ -65,3 +65,23 @@ During this session we covered:
 
 - Creativity and innovation component 3, "Generate ideas that are novel to yourself or others" (deviate from existing processes, ask questions even when there is no obvious answer, combine unrelated attributes, work with uncertainty), component 4, "Develop your ideas" (reverse ideas and approaches, expand on ideas), and component 6 (lightheartedness, a playful approach, sharing tools, information and ideas): Government of Canada, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 - North Arm Fabrication, its plates, sizes and times are fictional and written for this lesson.
+
+## Extension: Quiet ideas first, then group them, then keep two alive (25 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a quiet round section, Tasks 8 to 10 and a practice online set.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the five steps: write alone without talking, pass and add, group, vote with dots, keep two alive. Explain why the quiet round is fair to quieter people and to people working in a second language. Walk through the Northshore example and the dot check. | Follow along. | Learner page | 5 min |
+| E2 | Run Task 8 with a 3-minute timer. Keep the room silent during the writing. Then run the pass and add. | Write three ideas, pass and add one. | Sticky notes or slips of paper, timer | 7 min |
+| E3 | Have each group sort its notes into piles and name them, then set Task 9. | Group the notes. Complete Task 9. | Wall space or table, learner page | 6 min |
+| E4 | Hand out three dots per learner, or have them make three pen marks. Set Task 10. Learners who finish start the practice online. | Vote, then complete Task 10. Start the practice online. | Dot stickers or pens, learner page, devices if available | 7 min |
+| **Total** | | | | **25 min** |
+
+### Notes for this extension
+
+- **Group care.** In the pass and add step, remind learners to build on the idea in front of them, not cross it out. A learner who writes in another language first can add a sketch or a short label in English.
+
+### Sources for the added sections
+
+- Northshore Pipe and Steel, the fittings problem, the hoist ideas and all dot counts are fictional and written for this lesson.

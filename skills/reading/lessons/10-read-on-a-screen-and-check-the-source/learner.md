@@ -116,3 +116,26 @@ c) Why does that matter when you decide what to believe?
 3. Name three things to check before you trust a web page.
 4. A search summary gives you an answer. What do you do before you act on it?
 5. A page you reached from a text message asks for your password. What do you do?
+
+## Check a green claim
+
+Suppliers often call a product "green", "eco-friendly" or "better for the planet". Those words on their own prove nothing. Use the same checks as Key ideas 2 to 5. A claim you can check:
+- says **what** is better, for example recycled content or lower energy use
+- gives a **number**, for example "60% recycled plastic by weight"
+- says **who checked it**, such as an outside certifier, with a certificate you can look up
+- has a **date**
+
+**Document C: Two product sheets** (both fictional)
+
+> **1. Tidewort deck screws (fictional).** Eco-friendly! The green choice for every job. Better for the planet.
+>
+> **2. Harbour Line composite deck boards.** Made with 60% recycled plastic by weight. Recycled content checked by an outside certifier, certificate number HL-2291. Certificate and test report sent on request. Claim dated 2026-03-01.
+
+**Task 8** (level 2)
+Use Document C.
+a) Which claim can you check, and which one can you not? Give two reasons for each.
+b) A customer wants a "green" deck. Before you tell the customer the Harbour Line boards are green, write three things you would ask the supplier for or check yourself.
+
+_______________________________________________
+
+_______________________________________________

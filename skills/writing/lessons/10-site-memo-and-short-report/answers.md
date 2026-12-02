@@ -85,3 +85,46 @@ A good answer:
 3. Each action is easy to find and check, and each one can say who does what by when (level 2).
 4. Sample: "On November 9, 2 of the 8 ladders in the tool crib had cracked side rails." (level 2)
 5. Purpose, What I found, Options, Recommendation, Next step (level 1).
+
+## Task 5 (level 3)
+
+Math first (BEDMAS: brackets first):
+
+- Saving per week: 6 h × $45.00 = $270.00
+- Net saving per week if the shop buys: $270.00 − $20.00 = $250.00
+- Payback: $2,500.00 ÷ ($270.00 − $20.00) = $2,500.00 ÷ $250.00 = **10 weeks**
+- During the 4-week trial: saved 4 × $270.00 = $1,080.00, rental $600.00, so the shop is $1,080.00 − $600.00 = **$480.00 ahead** even while renting.
+
+Sample memo:
+
+> **To:** Dale Okafor, Shop Manager
+>
+> **From:** Rena Thomas, Lead Hand
+>
+> **Date:** 2026-11-02
+>
+> **Subject:** Rotary laser level: rent one for 4 weeks, then decide
+>
+> **Recommendation.** Rent a rotary laser kit for 4 weeks, from Monday, November 9, to Friday, December 4. If it saves at least 6 worker-hours a week, buy one. A bought kit pays for itself in 10 weeks.
+>
+> **What it adds.** With the builder's level, checking base plate and post heights takes two workers. With a rotary laser and a receiver on the rod, one worker can do it alone. The second worker keeps installing.
+>
+> **The money.** The crew's install records show 6 worker-hours a week spent on height checks that one worker could do. At $45.00 an hour that is 6 × $45.00 = $270.00 a week. A kit costs $2,500.00, and batteries and upkeep run $20.00 a week. Payback = $2,500.00 ÷ ($270.00 − $20.00) = 10 weeks. The trial costs $600.00 and should save 4 × $270.00 = $1,080.00, so the shop comes out $480.00 ahead even while renting.
+>
+> **Costs and risks.**
+>
+> 1. Nobody has used one. I will learn it first from the maker's manual in week 1 of the trial, then teach the crew.
+> 2. Batteries could die mid-job. We keep a charged spare set in the truck and charge both at the end of each day.
+> 3. Theft. The kit stays locked in the truck when not in use and is signed out like the other tools.
+> 4. A dropped laser can read wrong. We keep it in its case and check it as the maker's manual says before each job.
+>
+> **How to start.** Please approve the 4-week rental by Wednesday, November 4. During the trial I will log the hours each height check takes. I will report the hours saved and a buy-or-not answer by Friday, December 11.
+
+What a good answer does:
+
+- The heading is complete and the subject line gives the answer.
+- The recommendation comes first and is a small, safe step (rent, track, decide), not a big purchase on a guess.
+- The money is shown with BEDMAS and is right: $270.00 a week, 10 weeks, $480.00 ahead in the trial.
+- Each of the four risks has a way to reduce it.
+- The ask has a date (November 4) and the report-back has a date (December 11).
+- It fits on one page.

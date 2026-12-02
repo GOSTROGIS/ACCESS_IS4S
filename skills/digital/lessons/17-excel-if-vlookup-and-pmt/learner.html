@@ -128,7 +128,86 @@
 <li>What does <code>#N/A</code> from a VLOOKUP usually mean?</li>
 <li>Write an IF formula that shows <code>Reorder</code> when the number in C5 is less than 10, and nothing otherwise.</li>
 <li>For a 5-year loan paid monthly, what goes in the rate and number-of-payments parts of PMT if the yearly rate is in B3?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../16-choosing-and-using-ai-at-work/learner.html">← Lesson 16: Choosing and using AI at work</a></li><li><a rel="next" href="../18-crew-hours-histogram-in-excel/learner.html">Lesson 18: Chart crew hours and level the crew in Excel →</a></li></ul></nav>
+</ol>
+<h2>Test a formula with numbers you already know</h2>
+<p>A formula that looks right can still be wrong. One missing bracket gives a grade that is off by miles, and Excel will not warn you. Before you trust a formula with real job numbers, test it on numbers where you already know the answer.</p>
+<h3>Make a test table</h3>
+<p>Pick test rows where the answer is easy to work out by hand. Choose them so each one can catch a different mistake:</p>
+<ul>
+<li>a <strong>flat</strong> run: no rise, so the grade must be 0%</li>
+<li>a <strong>1 in 100</strong> slope: 1% (<a href="../../../numeracy/lessons/32-percent-grade-on-site/learner.html">Numeracy lesson 32</a> shows why)</li>
+<li>a <strong>45 degree</strong> slope: the rise equals the run, so the grade is 100%, not 45%</li>
+<li>a <strong>falling</strong> run: the end is lower than the start, so the grade must come out negative</li>
+</ul>
+<p>Put the answer you worked out by hand beside Excel's answer, and let an IF formula compare them. Only when every test row says OK do you type in the real numbers.</p>
+<p>The test elevations do not need to be real. Start at 0 so the arithmetic is easy to check in your head.</p>
+<p><strong>Task 10</strong> (level 2) This uses the grade formula from <a href="../21-run-and-change-a-python-script/learner.html">Lesson 21</a>, Task 8: grade (%) = (end elevation − start elevation) ÷ horizontal distance × 100.</p>
+<p>Add a new sheet to your workbook and name it <code>Grade test</code>. Type this table into A1 to F5:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<td></td>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Start (m)</td>
+<td>End (m)</td>
+<td>Distance (m)</td>
+<td>Grade by Excel (%)</td>
+<td>Grade by hand (%)</td>
+<td>Check</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td></td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>0</td>
+<td>0.5</td>
+<td>50</td>
+<td></td>
+<td>1</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+<td></td>
+<td>100</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>0</td>
+<td>-1</td>
+<td>50</td>
+<td></td>
+<td>-2</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>a) In D2, enter the grade formula using A2, B2 and C2. Copy it down to D5.
+b) In F2, enter <code>=IF(D2=E2,"OK","Check")</code> and copy it down to F5. What do F2 to F5 show?
+c) Break the formula on purpose: in D2 delete both brackets, so it reads <code>=B2-A2/C2*100</code>, and copy it down again. Which rows now say Check? Why does the flat row still say OK?
+d) Put the brackets back. When all four rows say OK, add row 6 with real numbers: start 100.00, end 100.45, distance 18. What grade does Excel give?</p>
+<hr /></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../16-choosing-and-using-ai-at-work/learner.html">← Lesson 16: Choosing and using AI at work</a></li><li><a rel="next" href="../18-crew-hours-histogram-in-excel/learner.html">Lesson 18: Chart crew hours and level the crew in Excel →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

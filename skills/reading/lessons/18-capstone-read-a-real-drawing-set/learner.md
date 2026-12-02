@@ -197,3 +197,38 @@ _______________________________________________
 3. Why do you add written dimensions instead of measuring the print?
 4. Two trades' sheets show different things for the same room. What do you do?
 5. What makes an RFI clear enough that the designer can answer it fast?
+
+## Answer and cite
+
+On a real job, an answer is only as good as where it came from. "Door 403 is 3'-0" wide" is a guess until you can add "A-901, door schedule, row 403". Then anyone can check it, and if the sheet is reissued, you know which line to read again.
+
+Write a reference the way the set writes it:
+- a view or detail: its number and sheet, such as **07/A-602** or **detail 3 on A-713**
+- a schedule: the sheet, the schedule and the line, such as **A-901 door schedule, row 401**
+- a plan or section: the sheet and the view, such as **A-401, Building Section 1**
+
+Copy numbers exactly, with their units, the way the sheet prints them.
+
+**Task 12** (level 2)
+A timed hunt: 30 minutes. Use Figures 1 to 13. For each question, write the answer and where you found it. An answer with no reference does not count.
+
+| # | Question | Answer | Where you found it |
+|---|---|---|---|
+| 1 | How wide and how high is door 401, and what is its fire rating? | | |
+| 2 | What door type and what hardware type does stair door 4ST1 have? | | |
+| 3 | What is the elevation of the roof plan level? | | |
+| 4 | What is the floor-to-floor height from Level 2 to Level 3? | | |
+| 5 | On the east wall, how far does the wall rise above the roof plan level? | | |
+| 6 | Which detail shows the edge of the Level 4 floor slab at the east wall? | | |
+| 7 | Which wall type tag is on the wall above the roof line in the east wall section? | | |
+| 8 | What sheathing is in wall type W2, and how thick is it? | | |
+| 9 | What fixture tag is on the urinals in the men's washroom 404? | | |
+| 10 | What is roof drain RD-1 for? | | |
+| 11 | At what scale is the plumbing site plan drawn? | | |
+| 12 | How far is it from grid C to grid B? | | |
+
+When the time is up, swap with a partner. Mark each other's answers and references with the answers page. Then look at question 9 again: the plan it is on has a problem you found in Task 9. Does your reference still lead a reader to the right floor?
+
+## How your work is checked
+
+Tasks 9 to 12 are checked with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html). For Task 12, every answer needs the sheet and the detail, view or schedule line. Score yourself on the rubric before you hand your work in.

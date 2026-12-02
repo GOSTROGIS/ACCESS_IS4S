@@ -80,3 +80,33 @@ During this session we covered:
 - WorkSafeBC, Health and safety assistance (Prevention Information Line 604.276.3100 Lower Mainland, 1.888.621.7233 toll-free, reports of unsafe work conditions 24 hours a day, 7 days a week, anonymous reports accepted, online form): https://www.worksafebc.com/en/contact-us/departments-and-services/health-safety-prevention (checked 2026-11-08)
 - The press story in key idea 6 is an ACCESS instructor's own account of a workplace event, retold with the employer, people and technical figures removed.
 - Fraser Bend Fabrication, Salmonberry Framing, the Harbour Lane townhouses and all names in the practice cases are fictional. This lesson has no older ESAF version.
+
+## Added in November 2026
+
+Task 6, "Turn a story into a report", was added at the end of the learner page, with a Practice online block (`writing-report-part-match`). Learners take a yard lead's story of a forklift hitting a rack and rebuild it as a report: a summary written last but placed first, what happened apart from why, a conclusion with no blame, numbered recommendations with who and by when, and a numbered, titled sketch the text points to. It takes 45 min. It is an optional extension (the block below), run as a 45-minute block in a later session. The front-matter time stays 90 min.
+
+### Sources for the added sections
+
+- The task shape (rebuild a narrative incident account as a report with a summary, findings, conclusion, recommendations and a figure) follows the pattern of an incident report question in a BCIT business communication exam, used for pattern only. The exam's case and wording are not used.
+- Tidewater Supply, its yard, its spotter rule and every name are fictional. The spotter rule is this yard's own rule, labelled as such in the task. The case has a minor injury that needed no medical treatment, so it fits the near-miss meaning in key idea 1 (Workers Compensation Act, section 69, already listed in the Sources above). No new outside fact is stated.
+
+## Extension: turn a story into a report (45 min)
+
+Optional block, not part of the 90-minute session plan. Run it as a 45-minute block in a later session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the six parts. Read Kim's story aloud. Ask learners to mark each sentence: what happened, why, a guess, or a fix. | Mark the story. | learner.md, highlighters | 10 min |
+| E2 | Assign parts a to d. Circulate. Check time order, the guess left out or marked, a conclusion with no blame, and an owner and date on each recommendation. | Write what happened, why, the conclusion and the recommendations. | learner.md | 20 min |
+| E3 | Assign part e. Check the figure has a number, a title and labels, and that the text points to it. | Draw Figure 1. | learner.md, ruler | 8 min |
+| E4 | Assign part f. Ask: "Why write the summary last?" Point learners to Practice online. | Write the summary and put it at the top. | learner.md | 7 min |
+| | | | **Total** | **45 min** |
+
+## How this is marked
+
+Mark Tasks 3 and 6 with the [Site document rubric](../../../rubrics/site-document.html), plus its **Report** add-on row. The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- Task 3 uses the near-miss boxes from key idea 3, which have no summary and no figure. On the add-on row, judge only the parts the boxes ask for (facts apart from opinion, and what is needed with who and by when), and leave the summary and figure out of the judgment.
+- Task 6: blame of Dev or Mo in the conclusion is a blaming tone and holds the piece at Getting there until it is fixed. A recommendation with no owner or no date keeps the Actions line below Job-ready.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

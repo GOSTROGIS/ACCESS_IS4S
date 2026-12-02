@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 16 of 16 in Problem Solving. Length: 60 min.**
+**Session 16 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Ask: "Has your phone ever sent you to the wrong place? What happened?" Take two or three stories. Then ask: "If the phone can be wrong about a whole house, how sure can a drawing be about a pipe a metre underground?" Tell the group that today they decide when a map or a set of numbers is good enough to act on, and what to do when it is not.
 
@@ -54,7 +54,7 @@ During this session we covered:
 - why drawings of buried lines are records, not the ground
 - the locate rule in WorkSafeBC OHS Regulation section 20.79 and how to use BC 1 Call
 
-This is the last lesson in the Problem Solving set. Ask learners which three lessons they expect to use most on the job, and why.
+This is lesson 16 of 25 in the Problem Solving set. Ask learners which three lessons they expect to use most on the job, and why. [Lesson 17](../17-find-the-risks-before-the-job-starts/learner.html) finds the risks on a job before it starts.
 
 ## Sources
 
@@ -65,3 +65,25 @@ This is the last lesson in the Problem Solving set. Ask learners which three les
 - Transportation Safety Board of Canada, Pipeline Investigation Report P07H0040, Burnaby, British Columbia, 24 July 2007 (trench for a new storm sewer, design drawings based on a 1957 drawing showed a constant 8.5 m offset, actual offset 4 m to 9.8 m, 1.5 m from the trench centreline instead of 2.8 m, about 234 cubic metres of crude oil released, location not verified along the street before construction as required): https://www.tsb.gc.ca/eng/rapports-reports/pipeline/2007/p07h0040/p07h0040.html, checked 2026-11-08
 
 Riverbend Decks, Cedar Flats Builders, the addresses, the GPS point and its accuracy figure, the scale readings and the fence job are fictional. The wrong-pin example is a made-up case of a common problem.
+
+## Added in November 2026
+
+The learner page has a new section, "Five questions before you trust map data," with Task 7 (level 2) and a new "Practice online" block. It takes 15 minutes and runs as the optional block below. The session plan and its 60 minutes do not change.
+
+## Extension: five questions before you trust map data (15 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the five questions with one example each. Show the percent found formula. Read the Street View line and ask why the age of a picture matters. | E1 Follow along and give one example of something missing from a map they know. | Learner page, projector if available | 5 min |
+| E2 | Assign Task 7 parts a to c. Check the two percents aloud. | E2 Work out the percents and apply the dispatcher's rule. | Learner page, calculator | 5 min |
+| E3 | Assign part d in pairs. Collect one check for each of the five questions on the board. | E3 Name three questions and a check for each. | Learner page, board | 5 min |
+| | | | **Total** | **15 min** |
+
+### Sources for the added sections
+
+- Government of Canada, "Skill components and proficiency levels," Problem solving component 2 (conduct research and collect relevant information, differentiate fact from opinion) and component 3 (think critically about the issue using the information gathered): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09
+- The Street View line is general advice, not a menu path. Google Maps Help, "Use Street View in Google Maps," Computer, describes finding imagery from other dates ("Important: Historic imagery isn't available for every place that has Street View.") but does not say where the capture date shows on screen, so the lesson names no screen location: https://support.google.com/maps/answer/3093484, checked 2026-11-09.
+
+Riverbend Decks, the supplier, the 40 depots, the 100 m check, the two counts and the dispatcher's 80% rule are fictional job data.

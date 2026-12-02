@@ -206,3 +206,7 @@ ______________________________________________
 3. Where in a request letter does the request go?
 4. Why should a request letter answer the reader's objection before they raise it?
 5. Put these letter parts in order: greeting, date, closing, Re: line, reader's name and title.
+
+## How your work is checked
+
+Your written no (Task 2 part b and the reply in Task 3) and your request letter (Task 5) are checked with the [Site document rubric](../../../rubrics/site-document.html). For the reply to Marco in Task 3, your instructor also uses its **Email or text** add-on row: the subject line names the topic and the action, one topic per message, and anything off topic goes in a separate message.

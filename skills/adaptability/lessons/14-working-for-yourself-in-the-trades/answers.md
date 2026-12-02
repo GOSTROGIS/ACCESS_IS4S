@@ -67,3 +67,23 @@ c. If a GC hires a registered sub who is not paying WorkSafeBC premiums, the GC 
 3. $30,000 in taxable sales, in a single quarter or over four calendar quarters in a row.
 4. Both the employee and the employer share. For 2026 that is 11.9% of net self-employment earnings between $3,500 and $74,600.
 5. No. A sole proprietor can buy Personal Coverage.
+
+## Task 9 (level 2)
+
+a. **$2,000 for his time, $80 an hour.** $2,400 − $400 = $2,000. $2,000 ÷ 25 = $80.
+
+b. **$50 an hour.** $2,000 ÷ 40 = $50.
+
+c. **$3,000.** 40 × $65 + $400 = $2,600 + $400 = $3,000. Multiply before you add (BEDMAS).
+
+d. With the fixed price, **the finisher** carries the risk: the 15 extra hours cost him, not the client. With hourly pricing, **the client** carries more of the risk: they pay for every extra hour.
+
+e. Open answer. A good answer names an attitude and links it to a way of pricing. Example: "I'm in the middle. On my first jobs I'd charge hourly, or quote a fixed price only on small jobs I know well, because I can't afford a big loss yet."
+
+## Task 10 (level 1 to 2)
+
+a. **S** (inside, helps). b. **O** (outside, helps). c. **W** (inside, hurts). d. **T** (outside, hurts). e. **S** (inside, helps). f. **W** (inside, hurts). g. **O** (outside, helps). h. **T** (outside, hurts).
+
+## Task 11 (level 2)
+
+Open answer. A good SWOT has at least two items in each box, with strengths and weaknesses about the learner and opportunities and threats about the world outside. The goal names a strength and an opportunity and has a date. Example: "I finish work on time and I have my own car (strengths). The hospital project needs trades workers (opportunity). By April, I will apply to three contractors on the hospital project and ask each one about first-year openings."

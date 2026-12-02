@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 10 of 16 in Problem Solving. Length: 90 min.**
+**Session 10 of 25 in Problem Solving. Length: 90 min.**
 
 Welcome learners. Tell a short story: "Tuesday morning. The inspector walks into the washroom you are renovating, looks at the shower drain and writes 'fail'. The tenant moves in 16 days from now." Ask: "What do you do first? Who do you call? What could you do to still make the date?" List every idea on the board without judging. Say: "Today you turn that list into a decision you can defend with numbers."
 
@@ -53,7 +53,7 @@ During this session we covered:
 - using a must to filter options and wants to choose
 - checking the float that is left and telling the owner
 
-This is the last of the ten Problem Solving lessons. Ask learners which steps they would use on their next job.
+This is the tenth of the 25 Problem Solving lessons. Ask learners which steps they would use on their next job. [Lesson 11](../11-break-a-job-into-a-work-breakdown-structure/learner.html) breaks a job into a work breakdown structure.
 
 ## Sources
 
@@ -65,3 +65,17 @@ This is the last of the ten Problem Solving lessons. Ask learners which steps th
 - Province of British Columbia, "Statutory holidays", https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays, checked 2026-11-08: National Day for Truth and Reconciliation, Thursday, September 30, 2027, and Thanksgiving Day, Monday, October 11, 2027.
 - The washroom network is the one used in Numeracy lessons 19 to 21. Every day number and date in the planner's table, the charts and the answers (no action, each option, each mix, and the Saturday options with the extra working day on October 2) was computed by a critical path script written for this lesson set and cross-checked against a second, independent CPM engine run locally on the same networks and calendars. All values and dates matched.
 - Cedar Flats Builders, Harbourview Property Management, Northshore Garage Builders, the hotel cost, the rates and the Saturday premium are made up for practice.
+
+## Extension: which link can you change? (12 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. In a repeat of this session, it works best before Task 2.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three kinds of link. Point back to Options A and D: one changed an outside link after the inspector agreed, one changed an "our choice" link. | E1 Follow along and name one link of each kind from their own trade. | Learner page | 5 min |
+| E2 | Assign Task 7. Check answers aloud. | E2 Complete Task 7. | Learner page | 7 min |
+| | | | **Total** | **12 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (identify possible cause-and-effect linkages) and component 4 (create multiple options for action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The links are from the fictional washroom job in this lesson. The membrane cure day is job data for that schedule, not a product rule.

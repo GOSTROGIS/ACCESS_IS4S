@@ -145,3 +145,9 @@ ______________________________________________
 3. Which is bigger on the same job, the markup % or the margin %?
 4. What price gives a 25% margin on a cost of $900.00?
 5. Is GST part of the contractor's profit?
+
+## Practice online
+
+Turn a cost into a price from a markup or a margin, and find the markup and margin from a cost and a price, with new items each time.
+
+<div class="practice" data-gen="numeracy-markup-margin" data-count="4" data-level="2-3"></div>

@@ -78,3 +78,53 @@ Time check: 3 + 2 + 5 + 70 + 6 + 4 = 90 min.
 - Microsoft Support. *Quick Start: Format numbers in a worksheet*: Ctrl + 1 opens Format Cells, `#####` means the cell is too narrow, entries with a slash may become dates. https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet, checked 2026-11-06.
 - Microsoft Support. *Overview of formulas in Excel*: relative references adjust when a formula is copied or filled. https://support.microsoft.com/en-US/Excel/get-started/overview-of-formulas-in-excel, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital component 2 (Excel named as an example tool). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
+
+## Extension: A job-cost history sheet (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers the "A job-cost history sheet" section of the learner page, Tasks 9 to 11. It is the spreadsheet side of [Numeracy lesson 38](../../../numeracy/lessons/38-ballpark-budget-or-firm-price-estimate-ranges/learner.html), which teaches the correction factor itself.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask: "Who keeps track of whether their estimates were right?" Show how to add and rename a sheet. Explain each column, and why the Note column matters. | Complete Task 9. | Excel, projector | 6 min |
+| E2 | Model `=D2/C2` and the fill handle. Show **Decrease Decimal** or Ctrl + 1 for 2 decimal places. Explain why the factor uses the totals, not an average of the ratios. | Complete Task 10. | Excel | 9 min |
+| E3 | Show **Insert** on a row number. Point out that the new row sits just below the SUM range, so the totals miss it until the ranges are changed to rows 2 to 6. The factor formula moves to C8 by itself. Ask what the factor means for the next estimate, and when it would not fit. | Complete Task 11 and save. | Excel | 10 min |
+| **Total** | | | | **25 min** |
+
+## Extension: Record what is in the yard (150 min)
+
+Optional project, not part of the 90-minute session plan. Run it as two sessions of 75 minutes, after this lesson or later in the course. It covers the section "Record what is in the yard (project, two sessions)": Task 12 (level 2-3), a practice online set (`digital-point-line-or-area`) and the "How your work is checked" section. Riverbend Civil is a fictional company, and the yard plan on the learner page is drawn by ACCESS. The task structure (six kinds of site item, each recorded as a point, line or area for the map scale) is adapted from an ACCESS instructor's own GIS course assignment, with its street, photos and text left out.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Session 1. Tell the lease story. Explain point, line and area with the 1:200 and 1:5 000 examples and the size guide (4 mm and 2 mm on the map). Go through the five details, the condition scale and the safety rules. | Ask questions, then do the practice online set. | Learner page, projector | 20 min |
+| E2 | Set up the workbook headings with the class. Check file names against Lesson 1. | Complete Task 12 parts a and b for the fence, gate and parking area. | Excel | 25 min |
+| E3 | Lead the yard walk, or circulate while learners read the practice plan. Check sizes and condition numbers as they go. | Photograph or sketch each item, and record the light poles, catch basins and hydrant. | ACCESS yard or practice plan, phones or paper, tape measure | 30 min |
+| E4 | Session 2. Review one row from each learner on the projector. Ask why each item is a point, line or area. | Finish every row, name the photo files by ID (part c). | Excel, photo files | 30 min |
+| E5 | Demonstrate **Data** > **Sort** on the condition column. Show a sort that went wrong when one column was left out. | Complete part d. | Excel | 15 min |
+| E6 | Ask two learners to read their sentence for the landlord aloud. Collect the recorded-values sheets. | Complete part e and the recorded-values sheet, including the help-used box. | Recorded-values sheet | 20 min |
+| E7 | Mark with the lines below. Tell each learner one strength and one next step. | Save the final version and hand it in. | Rubric below | 10 min |
+| **Total** | | | | **150 min** |
+
+### Notes for this extension
+
+- Choose the yard before the first session. Either walk the ACCESS yard with the group, on foot, with permission and away from moving vehicles, or use the practice plan on the learner page. Learners look and record. Nobody lifts a grate, opens a hydrant or fixes anything. Photos show the item only, with no faces or vehicle plates.
+- The condition scale (1 to 4) is Riverbend Civil's own scale, written for this task, and the check frequencies in the answers are sensible examples, not rules. Accept any frequency with a reason that fits how the item is used.
+- The size guide on the learner page (point 4 mm or less each way, line longer than 4 mm and 2 mm or less wide, area longer than 4 mm and wider than 2 mm) is ACCESS's own teaching guide for these maps, not a mapping standard. Near the edges accept either answer with a reason, as the practice online does.
+
+### Sources for the added sections
+
+- Job-cost history sheet: the hours are fictional job data written by ACCESS. SUM, the `/` operator and the fill handle are in this lesson's Sources above. Before class, insert the row in a copy of the workbook and confirm the totals and the factor move as the answers show.
+- Yard project: no outside fact is stated. The sort steps were read on Microsoft Support: *Sort data in a range or table in Excel* (Excel for Microsoft 365). Exact words relied on: "On the Data tab, in the Sort & Filter group, select Sort." "For number values, select Smallest to Largest or Largest to Smallest." https://support.microsoft.com/en-us/excel/sort-data-in-a-range-or-table-in-excel, checked 2026-11-09. The table rules in part d (one header row, no merged cells, no blank rows) are taught and sourced in [Lesson 4](../04-word-table-pdf/instructor.html).
+
+## How this is marked
+
+Task 12 uses the recorded-values sheet on the [scoring guide page](../../../rubrics/instructor.html): the learner writes the values found (each item's ID, shape and size), you tick each against the answers, and the learner fills in the help-used box. Then score the four lines below on the site scale. They are written for this lesson only.
+
+| Line | Not yet (1) | Getting there (2) | Job-ready (3) | Stands out (4) |
+|---|---|---|---|---|
+| Point, line or area | Most items are the wrong shape, or no shape is given | Right for most items, or right with no reason | Right for every item at 1:200, each with a reason | Also says which items would change at a small scale such as 1:5 000 |
+| Five details | Fewer than half of the details are filled in | Most details are there, or sizes have no units | All five details on every row, sizes with units | Sizes are measured, not guessed, and the "looked after by" entry says where it came from |
+| Condition and check frequency | Missing, or the same for every item | Given, but some do not match the photo or sketch | Each condition matches the photo or sketch, each frequency fits how the item is used | The landlord sentence names the right first item and says why |
+| Sheet that sorts, named right | The sheet does not sort (merged cells or blank rows), or the file is named like "Book1" | Sorts, but the name is missing the date or version | Sorts by condition with every row kept together, named the Lesson 1 way, photo names match the IDs | Also sorts by a second column (such as kind of item) with no extra help |
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

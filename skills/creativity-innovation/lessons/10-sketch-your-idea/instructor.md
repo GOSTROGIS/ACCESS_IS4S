@@ -1,6 +1,6 @@
 # Sketch your idea so others can build it
 
-Session 10 of 12 in the Creativity and Innovation lessons. Total length 90 minutes.
+Session 10 of 14 in the Creativity and Innovation lessons. Total length 90 minutes.
 
 ## Opening (5 min)
 

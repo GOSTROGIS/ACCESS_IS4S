@@ -6,6 +6,7 @@
 <title>Troubleshoot a fault step by step · Learner · Problem solving</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -158,7 +159,215 @@
 <li>Name three kinds of energy that WorkSafeBC counts as energy sources.</li>
 <li>When may you work on a corded tool without putting a lock on it?</li>
 <li>What happens to a tool that is unsafe and cannot be fixed by the operator?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-spot-patterns-and-causes/learner.html">← Lesson 4: Spot patterns and possible causes</a></li><li><a rel="next" href="../06-weigh-options-and-decide/learner.html">Lesson 6: Weigh your options and make a decision →</a></li></ul></nav>
+</ol>
+<h2>More practice: rate how it could fail before it fails (level 3)</h2>
+<p>Troubleshooting starts after something breaks. Millwrights and electricians also look ahead: which part of this machine is most likely to cause trouble, and which should we inspect first? A simple way is to rate each way the machine could fail on three things, each from 1 to 10.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Rating</th>
+<th>1 means</th>
+<th>10 means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>How bad</strong> if it happens</td>
+<td>Hardly matters</td>
+<td>Someone could be hurt, or the line stops for days</td>
+</tr>
+<tr>
+<td><strong>How often</strong> it could happen</td>
+<td>Almost never</td>
+<td>Very often</td>
+</tr>
+<tr>
+<td><strong>How hard to spot</strong> before it happens</td>
+<td>Easy to see in a walk-by</td>
+<td>Hidden until it fails</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Priority number = how bad × how often × how hard to spot.</strong> The highest number gets inspected first. Notice that for "hard to spot," a high number is worse: a problem nobody can see coming is more dangerous.</p>
+<p>These ratings are a crew's judgment, not a rule. The manufacturer's manual and the employer's maintenance schedule still come first, and any inspection on a machine follows the lockout rules in this lesson.</p>
+<h3>Worked example: a sump pump</h3>
+<p>Inlet Mechanical (fictional) looks after a sump pump in a parking garage. The crew lists three ways it could fail:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Way it could fail</th>
+<th style="text-align: right;">How bad</th>
+<th style="text-align: right;">How often</th>
+<th style="text-align: right;">Hard to spot</th>
+<th style="text-align: right;">Priority number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shaft seal leaks</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6 × 5 × 3 = <strong>90</strong></td>
+</tr>
+<tr>
+<td>Motor bearing wears out</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">8 × 3 × 7 = <strong>168</strong></td>
+</tr>
+<tr>
+<td>Coupling goes out of line</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5 × 4 × 6 = <strong>120</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The bearing goes first (168). It does not fail often, but when it does the pump stops, and wear is hard to see. The crew adds a bearing check (listening and feeling for heat, done with the pump locked out where the procedure requires it) to the monthly round.</p>
+<p><strong>Task 7</strong> (level 3) A short conveyor in a fabrication shop (fictional) carries cut parts to the weld bay. The crew rates four ways it could fail.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Way it could fail</th>
+<th style="text-align: right;">How bad</th>
+<th style="text-align: right;">How often</th>
+<th style="text-align: right;">Hard to spot</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Belt drifts off to one side</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>Drive motor overheats</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Belt splice comes apart</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>A guard comes loose</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>a. Work out the priority number for each.</li>
+<li>b. Put them in order, highest first. Which does the crew inspect first?</li>
+<li>c. A new worker adds the three ratings instead of multiplying. Which way of failing would they put first? Why can adding give a different order?</li>
+<li>d. The guard has the highest "how bad" rating. What must happen right away if anyone finds a loose guard, whatever its priority number?</li>
+</ul>
+<h2>Practice online</h2>
+<p>Rate the ways a machine could fail, work out the priority numbers and pick what to inspect first.</p>
+<div class="practice" data-gen="problem-solving-failure-priority" data-count="3" data-level="3"></div>
+
+<h2>More practice: compare where it happens with where it does not (level 3)</h2>
+<p>Some faults are not on one machine. They show up in some places and not others, and the crew argues about why. A fast way to narrow it down is to write what <strong>is</strong> affected beside what <strong>could be</strong> affected but <strong>is not</strong>.</p>
+<h3>The is and is not table</h3>
+<p>For each question, fill in two columns.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Is (the problem is there)</th>
+<th>Is not (it could be, but it is not)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What</td>
+<td>What exactly fails?</td>
+<td>What similar thing does not fail?</td>
+</tr>
+<tr>
+<td>Where</td>
+<td>Where does it happen?</td>
+<td>Where could it happen, but does not?</td>
+</tr>
+<tr>
+<td>When</td>
+<td>When did it start? When does it happen?</td>
+<td>When was it fine?</td>
+</tr>
+<tr>
+<td>How many</td>
+<td>How many, how big?</td>
+<td>How many are fine?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Then:</p>
+<ol>
+<li>Ask <strong>what is different</strong> about the Is side, and <strong>what changed there, and when</strong>.</li>
+<li>Test each possible cause against <strong>both</strong> sides. A cause has to explain every Is <strong>and</strong> every Is not. If it would also hit something on the Is not side, it is not the cause.</li>
+<li><strong>Test the most likely cause before you fix anything</strong>, and change one thing at a time, as in the steps above.</li>
+</ol>
+<h3>Worked example: leaking joints</h3>
+<p>Inlet Mechanical (fictional) is installing copper water lines in a four-storey building with press-fit joints. On Friday's pressure test, joints leak.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Is</th>
+<th>Is not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What</td>
+<td>Press-fit joints leaking</td>
+<td>Pipe, valves and threaded joints, all fine</td>
+</tr>
+<tr>
+<td>Where</td>
+<td>Floors 3 and 4</td>
+<td>Floors 1 and 2</td>
+</tr>
+<tr>
+<td>When</td>
+<td>Joints made Tuesday or later</td>
+<td>Joints made Monday and before</td>
+</tr>
+<tr>
+<td>How many</td>
+<td>9 joints, all on 25 mm lines</td>
+<td>The 15 mm and 20 mm lines on floors 3 and 4 hold</td>
+</tr>
+</tbody>
+</table></div>
+<p>What changed on Tuesday? Two things arrived: a new box of 25 mm fittings, and a new 25 mm jaw set for the press tool. Test both.</p>
+<ul>
+<li><strong>New box of fittings.</strong> The box was shared with every floor. If the fittings were bad, 25 mm joints made since Tuesday on floors 1 and 2 would leak too. They do not. It does not fit the Is not side.</li>
+<li><strong>New 25 mm jaw set.</strong> Only the crew on floors 3 and 4 uses it, only on 25 mm fittings, and only since Tuesday. It explains every Is and every Is not.</li>
+</ul>
+<p>Most likely cause: the new jaw set. The crew stops using it, checks a test joint made with the old jaws, and sends the new set back to the supplier. The leaking joints are cut out and remade.</p>
+<p><strong>Task 8</strong> (level 3) Riverbend Decks (fictional) has three chop saws in its yard. Here is the crew log.</p>
+<blockquote>
+<p><strong>Monday:</strong> all three saws cutting square.</p>
+<p><strong>Wednesday, 7:30 a.m.:</strong> new 2x10 stop block fitted to saw 2. New blade on saw 3. A load of 2x10 stock delivered for all three saws.</p>
+<p><strong>Wednesday afternoon to Friday:</strong> every 2x10 cut from saw 2 is about 3 mm out of square across its width. The 2x6 cuts from saw 2 are square. Saws 1 and 3: every cut square, 2x6 and 2x10.</p>
+</blockquote>
+<ul>
+<li>a. Fill in a blank is and is not table (what, where, when, how many) from the log.</li>
+<li>b. Test each possible cause against both sides: the new blade, the new load of 2x10 stock, the new 2x10 stop block on saw 2, and a worn motor on saw 2. Which one fits?</li>
+<li>c. Before anyone fixes it, what would you check first, and how do you make the saw safe to check it?</li>
+</ul>
+<h2>More practice online</h2>
+<p>Fill in an is and is not table and test which cause or change fits both sides.</p>
+<div class="practice" data-gen="problem-solving-is-is-not" data-count="3" data-level="2-3"></div></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-spot-patterns-and-causes/learner.html">← Lesson 4: Spot patterns and possible causes</a></li><li><a rel="next" href="../06-weigh-options-and-decide/learner.html">Lesson 6: Weigh your options and make a decision →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

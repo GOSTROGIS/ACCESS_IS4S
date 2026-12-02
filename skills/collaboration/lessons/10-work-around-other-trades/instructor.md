@@ -1,12 +1,12 @@
 # Work around other trades
 
-**Collaboration lesson 10 of 15 · 90 min · Level 2-3**
+**Collaboration lesson 10 of 21 · 90 min · Level 2-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 10 of 15. This session runs 90 minutes.
+Welcome learners to session 10 of 21. This session runs 90 minutes.
 
 Hook: "Seven trades, one small washroom. Who goes first?" Let learners call out trades and put them in order on the board. Leave any disagreements up. You will come back to them with the swimlane chart.
 
@@ -76,3 +76,16 @@ Next session: running a pre-task huddle and handing over at shift end.
 - Electrical Safety Regulation (BC), B.C. Reg. 100/2004, section 19 (4) (a) (a person must not conceal any portion of the rough wiring unless the regulated work has been inspected or the inspection has been waived): https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/12_100_2004, checked 2026-11-08 (the earlier citation, section 30 of the repealed B.C. Reg. 487/95, was replaced), and Technical Safety BC, "Electrical Assessments" (rough-wiring inspection required before any part of the installation is covered or concealed): https://www.technicalsafetybc.ca/technologies/electrical/electrical-assessments, both checked 2026-11-08
 - Government of Canada, "Skill components and proficiency levels" (component 5 parts "Assess and mitigate risks and manage resources" and "Take responsibility to make contributions and complete tasks"): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08
 - The 12-day washroom schedule, Northline Electric, Lakehead Interiors and all named people are fictional.
+
+## Extension: list the places your work meets another trade's (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It uses the section "List the places your work meets another trade's" and Task 11 at the end of the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask, "What have you seen cut out of a finished wall because something was missing?" Teach the interface list with the washroom example | Read the example list, ask questions | Learner page | 5 min |
+| E2 | Set Task 11 in pairs. Take the "by when" answers | Name the provider and the deadline | Learner page | 6 min |
+| E3 | Give time for Practice online | Try the online practice | Computers or phones | 4 min |
+| | | | **Total** | **15 min** |
+
+Notes: who provides blocking, sleeves and boxes can change from job to job and is set by the contract and the drawings. The interface list in the example is that job's list. The habit to teach is writing the list and agreeing it between foremen before work starts. Lesson 20 covers the us-versus-them habit and pull-planning.

@@ -1,12 +1,12 @@
 # Who does what on this task with a RACI chart
 
-**Collaboration lesson 13 of 15 · 60 min · Level 1-2**
+**Collaboration lesson 13 of 21 · 60 min · Level 1-2**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (3 min, step 1.1)
 
-Welcome learners to session 13 of 15. This session runs 60 minutes. It builds on lesson 9 (who does what on a job site).
+Welcome learners to session 13 of 21. This session runs 60 minutes. It builds on lesson 9 (who does what on a job site).
 
 Hook: "A crew covered a wall with drywall before the electrical inspection. The foreman said, 'I thought the lead hand booked it.' The lead hand said, 'I thought the foreman did.' Whose job was it?" Take a few answers. Point out that both titles were clear, but the task was not. Today is about making each task clear.
 

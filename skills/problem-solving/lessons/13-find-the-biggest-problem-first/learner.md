@@ -160,3 +160,61 @@ One of these notes needs action today, before any fishbone work. Which one, and 
 3. What does each letter of PDCA stand for?
 4. Why should you change only one thing in the Do step?
 5. Can the "biggest" problem change depending on what you count? Give an example.
+
+## More practice: ask why until you reach something you can fix
+
+A fishbone gives you a list of possible causes. The next step is to follow the most likely one down to a cause the crew or the company can actually change. Write the problem at the top. Ask **why**, and write the answer under it. Ask why again. It usually takes four to six steps.
+
+**Stop when you reach a cause the crew or company can change:** a missing step on a checklist, no storage rack, no training, no written procedure. Do not stop at a person.
+
+### Three rules
+
+1. **Do not skip a step.** Each line must be the direct cause of the line above it.
+2. **Check the chain backwards.** Read it from the bottom up with **"so"** between each line. If a "so" does not make sense, a step is missing or two steps are swapped.
+3. **"Someone was careless" is never the last answer.** People make mistakes on every crew. Ask why the system let the mistake through.
+
+Ask **"What led to that?"** instead of **"Why did you do that?"** The first question looks at the work. The second one sounds like blame, and people stop talking. More on asking questions that get answers is in [Communication lesson 2](../../../communication/lessons/02-asking-good-questions/learner.html).
+
+### Worked example: a hydraulic hose that keeps failing
+
+At a fictional equipment rental yard, the hydraulic hose on one scissor lift has failed for the third time this month.
+
+| Step | Statement |
+|---|---|
+| Problem | The scissor lift's hydraulic hose failed for the third time this month. |
+| Why? | The hose wore through where it rubs on the frame. |
+| Why? | The clamp that holds the hose away from the frame is missing. |
+| Why? | The clamp was not put back after the last hose change. |
+| Why? | The hose change is done from memory, and nobody remembers the clamp. |
+| Why? | The yard has no written procedure for hose changes on this lift. |
+
+**Root the yard can fix:** write the hose change procedure from the manufacturer's manual, with the clamp as its own step, and check every lift of this model for a missing clamp.
+
+**Check it backwards:** "The yard has no written procedure, **so** the hose change is done from memory, **so** the clamp was not put back, **so** the hose rubs on the frame, **so** it wore through, **so** it failed again." Every "so" makes sense.
+
+The lift is out of service and tagged until it is repaired, as in [lesson 5](../05-troubleshoot-a-fault/learner.html). The chain is about stopping the next failure.
+
+**Task 6** (level 2) In Task 2, **burrs not ground off** was the biggest reject type at Northshore Pipe and Steel. Use the crew's notes from Task 3 and write a chain of at least four whys, from "parts are rejected for burrs" down to a cause the shop can fix. Then check it backwards with "so."
+
+______________________________________________
+
+______________________________________________
+
+**Task 7** (level 1-2) Here are six statements about a dripping copper joint on a plumbing job. Label each one **symptom**, **middle cause**, **root the crew can fix** or **not a cause (blame)**. Then write them in chain order, top to bottom, leaving out the blame card.
+
+- a. Only small torch tips were in the kit.
+- b. The new copper line drips at one joint after the pressure test.
+- c. "The apprentice was careless."
+- d. The kit is not checked against the job's pipe sizes before it leaves the shop.
+- e. The torch tip was too small for the 1 inch pipe.
+- f. The joint was not heated evenly, so the solder did not flow all the way around.
+
+## Practice online
+
+Sort problems in a Pareto table, put a why-chain in order, and tell symptoms from root causes.
+
+<div class="practice" data-gen="problem-solving-pareto" data-count="2" data-level="2"></div>
+
+<div class="practice" data-gen="problem-solving-five-whys-chain" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="problem-solving-root-or-symptom" data-count="3" data-level="1-2"></div>

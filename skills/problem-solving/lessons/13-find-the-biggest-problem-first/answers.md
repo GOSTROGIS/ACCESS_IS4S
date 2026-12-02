@@ -74,3 +74,35 @@ c. Either answer is accepted with a sound reason. Example for doors: "Doors are 
 3. Plan, Do, Check, Act. (Level 1)
 4. So that if the result changes, you know which change caused it. (Level 2)
 5. Yes. In the Harbourline list, drywall dents are the biggest by count but doors are the biggest by cost. (Level 3)
+
+## Task 6 (level 2)
+
+Example chain. Other chains are accepted if every step is the direct cause of the one above and it ends at something the shop can change.
+
+| Step | Statement |
+|---|---|
+| Problem | Parts are rejected for burrs. |
+| Why? | Every cut on the cold saw leaves a big burr. |
+| Why? | The cold saw blade is dull. |
+| Why? | The blade is changed only when someone happens to notice. |
+| Why? | There is no blade check in the saw's maintenance schedule. |
+| Root | Add a weekly blade check to the saw's maintenance schedule. |
+
+Read backwards: "There is no blade check, **so** the blade is changed only when someone notices, **so** it runs dull, **so** every cut leaves a big burr, **so** parts are rejected."
+
+A second thread from the same notes is also accepted: burrs are not ground off, because grinding is left to the end of the day, because the cut list has no deburr step. Root: add a deburr step to the cut list.
+
+A chain that ends at "the apprentices were not shown how to check for burrs" is also accepted: the shop can fix it with training. A chain that ends at "the apprentices were careless" is not finished.
+
+## Task 7 (level 1-2)
+
+| Statement | Label |
+|---|---|
+| a. Only small tips in the kit | **Middle cause** |
+| b. The joint drips | **Symptom** |
+| c. "The apprentice was careless" | **Not a cause (blame)** |
+| d. Kit not checked against pipe sizes | **Root the crew can fix** |
+| e. Tip too small for 1 inch pipe | **Middle cause** |
+| f. Joint not heated evenly | **Middle cause** |
+
+Chain, top to bottom: **b, f, e, a, d.** Check backwards: "The kit is not checked, so only small tips were in it, so the tip was too small, so the joint was not heated evenly, so it drips."

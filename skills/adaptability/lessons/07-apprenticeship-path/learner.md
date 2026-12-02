@@ -210,3 +210,68 @@ A Red Seal does not have to be the end of your learning. It can also open the do
 Requirements can change. Confirm them with the program at cmgt@bcit.ca before you build a plan around them.
 
 The [Construction Operations tab](../../../numeracy/hub/index.html#conops) in the Numeracy Hub has more on this route and practice with the construction math it uses.
+
+## Learn from people already in the trade
+
+Websites give you hours and levels. People in the trade tell you what the path is really like: how they found a sponsor, which year was hard, what they wish they had known. Plan before you go, take notes while you are there, and report back after.
+
+### Plan it, go, report it
+
+1. **Plan.** Decide what you want to find out and write your questions before you go. Use open questions to learn and a closed question to confirm (Communication lesson 2, [Asking good questions on a new crew](../../../communication/lessons/02-asking-good-questions/learner.html)).
+2. **Go.** Listen more than you talk. Note a step, a number, a tool, a ticket.
+3. **Report.** Within two days, write what you learned and one next step for your own plan. Thank the person who gave you their time.
+
+**Keep people's privacy.** Ask before you talk with someone for this task, and before you take any photo. In notes and summaries, use a first name or a role only, such as "Sam, a second-year plumbing apprentice". Keep faces, company names and licence plates out of photos unless you have permission. Do not post about the visit or the talk on social media.
+
+### Worked example: a trades fair
+
+Before a trades fair that ACCESS has arranged, Kai (fictional) picks two booths and writes two questions for each.
+
+| Booth | Question 1 | Question 2 |
+|---|---|---|
+| A sheet metal contractor | What does a first-year apprentice do in the first month? | Do you take on pre-apprentices for summer work? |
+| A training provider | What will I do in the Level 1 shop? | What should I review before Level 1? |
+
+After the fair, Kai writes this report.
+
+- **Takeaway 1.** At this contractor, a first-year apprentice spends most of the first month in the shop, bending duct beside a journeyperson.
+- **Takeaway 2.** The Level 1 shop has a shear, a bending brake and a roll former. The instructor said to review fractions and reading a tape before the first day.
+- **Takeaway 3.** The contractor wants a résumé and a fall protection ticket from anyone asking for summer work.
+- **Next step.** Book a fall protection course by the end of next month and add it to my Task 5 plan.
+- **Thank-you message.** "Hi Dana, thank you for talking with me at the trades fair on Thursday. Your tip about getting a fall protection ticket before summer was a big help, and I am booking a course this month. Kai"
+
+Each takeaway is specific. "It was interesting" is not a takeaway.
+
+**Task 6** (level 1 to 2)
+Use a site tour or a trades fair that ACCESS arranges for your group.
+
+a. Before you go, name two stops or booths. Write two questions for each. At least one question for each stop is an open question.
+
+b. Within two days after, write three takeaways. Each one names a role, a tool or machine, a number or a step.
+
+c. Write one next step for your own path, with a date.
+
+d. Write a short thank-you message to the host. Thank them, name one thing you learned and say what you will do with it.
+
+______________________________________________
+
+______________________________________________
+
+**Task 7** (level 2)
+With the person's permission, talk for about 15 minutes with a journeyperson, an apprentice or a former IS4S learner, in person, by phone or by video.
+
+a. Before the talk, write five questions. Cover how they got in, their hardest year and one tip. Mark each question O (open) or C (closed).
+
+b. During the talk, take short notes under each question.
+
+c. Write a summary of five to eight sentences that answers your five questions. Use a first name or a role only.
+
+d. Share your summary with a small group in class. Then reply in writing to two classmates. Each reply adds a reason, an example or a question. "I agree" is not a reply.
+
+______________________________________________
+
+______________________________________________
+
+## How your work is checked
+
+Tasks 6 and 7 are checked with the [Log and reflection rubric](../../../rubrics/log-and-reflection.html). It looks for every part done, notes that are specific, and the follow-up done: the thank-you sent and the next step dated. Read it before you start, and check your own work against it.

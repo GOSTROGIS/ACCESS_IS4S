@@ -76,3 +76,22 @@ Time check: 3 + 2 + 2 + 44 + 5 + 4 = 60 min.
 - ACCESS IS4S. Numeracy lessons 19, 20 and 21: Riverbend Decks predecessor table, early starts and total float (F 9 days, G 1 day). Internal lesson files, checked 2026-11-08.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2 and 3. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - All totals, peaks and OVER days in the answers were checked by running the workbook formulas, 2026-11-08.
+
+## Extension: A skills matrix, and the names of the two moves (20 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "A skills matrix, and the names of the two moves" section at the end of the learner page, in the same workbook.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Explain the 0 to 3 scale and the company's rules. Model COUNTIF in B7 and copy it across. Ask what COUNTIF cannot see (the ticket column). | Complete Task 8. | Excel, projector | 7 min |
+| E2 | Ask: who is the only person who can lead railings? So who cannot lead stairs on Day 11? | Complete Tasks 9 and 10. | Learner page | 7 min |
+| E3 | Name the two moves. Link smoothing to Task 5 and levelling to Task 6. Make clear that adding people is not levelling. It is a different choice with its own cost. | Answer Check yourself 6, then one practice online question. | Whiteboard, learner devices | 6 min |
+| **Total** | | | | **20 min** |
+
+### Notes for this extension
+
+- The skill levels, the ticket rule and the pairing rule are this fictional company's rules, written by ACCESS. No ticket is stated as a legal requirement. The bottleneck when two jobs need the same ticketed worker is taught in [Problem-solving lesson 19](../../../problem-solving/lessons/19-find-the-bottleneck/learner.html).
+
+### Sources for the added sections
+
+- Microsoft Support. *Use the COUNTIF function in Microsoft Excel*: syntax COUNTIF(range, criteria), criteria may be "a comparison like ">32"". https://support.microsoft.com/en-us/office/countif-function-e0de10c6-f885-4e71-abb4-1f464816df34, checked 2026-11-09.

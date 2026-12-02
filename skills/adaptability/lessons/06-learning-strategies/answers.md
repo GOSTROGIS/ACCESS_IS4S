@@ -57,3 +57,17 @@ The reply should be respectful, not "you're wrong".
 2. Practice testing and spaced practice.
 3. It feels familiar, so it seems like learning, but it does not make you pull information from memory, so it does not consistently improve results.
 4. Mostly the thing being learned (a knot, a diagram, a rule), not a learning style label.
+
+## Task 6 (level 1 to 2)
+
+a. Open task. Five notes, each with three short lines: what went as planned, what surprised me, what I will do differently tomorrow.
+
+b. Open answer. A good answer names one surprise or problem that came up twice or more, such as "I ran out of time at the end of the day twice" or "I mixed up feet and millimetres twice".
+
+c. Open answer. A good plan has three actions, one of each kind, each with a when. Example:
+
+| Kind | Action | When |
+|---|---|---|
+| On the job or in the shop | Ask the instructor to watch me cut two stringers and check them | Next Tuesday |
+| In school or class | Ten practice questions on metric conversion, then check the answers | Monday, Wednesday and Friday evenings |
+| On my own | Watch the maker's video for the mitre saw before I use it | This weekend |

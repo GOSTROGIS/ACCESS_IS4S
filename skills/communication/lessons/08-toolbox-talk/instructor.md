@@ -1,6 +1,6 @@
 # Giving a short toolbox talk
 
-**Session:** Communication lesson 8 of 13.
+**Session:** Communication lesson 8 of 16.
 
 ## Opening (5 min, step 1.1)
 
@@ -76,3 +76,46 @@ Action plan: offer to lead, or help lead, one real toolbox talk or the opening o
 - "I Have a Dream," delivered by Martin Luther King Jr. on August 28, 1963, at the March on Washington for Jobs and Freedom at the Lincoln Memorial: The Martin Luther King, Jr. Research and Education Institute, Stanford University, "I Have a Dream," https://kinginstitute.stanford.edu/i-have-dream, and "March on Washington for Jobs and Freedom," https://kinginstitute.stanford.edu/march-washington-jobs-and-freedom, checked 2026-11-06.
 - The great-speaker discussion, the question about speakers from the learner's own nation, and the body language posture activity: ACCESS ESAF "Presentation Skills" lesson plan, reused and adapted as allowed for ACCESS material.
 - All people and companies in the worked example are fictional.
+
+## Added in November 2026
+
+Task 9, "Run a 15-minute crew session", was added at the end of the learner page, with its answers at the end of the answers page and a practice block, `communication-feedback-to-criterion`, that sorts observer notes into the six parts of the talk rubric. Task 9 is an optional project over three class sessions of about 90 minutes each, run after this lesson. Pairs plan, build and deliver a 15-minute session for new hires at a fictional shop, with a proposal, a time plan, a handout and slides or a flip chart. It does not change the 100-minute plan above. It uses the five-part talk from this lesson and the slides from [Digital lesson 10](../../../digital/lessons/10-short-presentation/instructor.html).
+
+## Extension: Run a 15-minute crew session (270 min)
+
+Optional project, not part of the 100-minute session plan. Run it as three sessions of about 90 minutes, after this lesson or later in the course.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Session 1. Teach the crew session: the three topics and their sources, goals you can check, the sample time plan, the proposal frame. | Follow along, pick a partner. | Learner page | 15 min |
+| E2 | Hand out the sources: the grinder maker's manual, a sample cut list and drawing, and printed copies of WorkSafeBC's "Inspecting a Ladder". | Choose a topic, read the source, mark the facts to use. | Sources, learner page | 25 min |
+| E3 | Circulate. Check that every fact comes from the source and that the time plan adds to 15. | Write the proposal and the time plan. | Learner page | 35 min |
+| E4 | Play the shop foreman. Say yes, or ask for one change, for each pair. | Present the proposal in two minutes, note the change. | Proposals | 15 min |
+| E5 | Session 2. Show one good handout layout on screen. | Make the one-page handout. | Computers or paper | 35 min |
+| E6 | Check slides against the slide checklist on the short talk rubric page. | Make three to five slides or a flip chart. | Computers, projector or flip chart | 30 min |
+| E7 | Pair the pairs for a timed practice run. | Give the session to another pair, get one strength and one fix, adjust. | Timer | 25 min |
+| E8 | Session 3. Keep time. Score each session with the short talk rubric. Allow 15 minutes per session and 5 minutes of peer feedback. | Give the session, take feedback, give feedback to other pairs. | Timer, ladder or unplugged grinder, rubric | 75 min |
+| E9 | Debrief: what made a hands-on part work. Collect the packages. | Fill in a record of the session, hand in the package. | Learner page | 15 min |
+| | | | **Total** | **270 min** |
+
+Notes for the extension:
+
+- E8 fits three pairs in 75 minutes. With more pairs, run two rooms or move some sessions to the next class.
+- The lesson states no new safety rules. Learners take every fact from the named source. Do not let learners present a fact from memory. If a fact is not in the source, it comes out.
+- Hands-on parts in class use unplugged tools only, with you watching. No grinder is run in class for this task.
+- The cut list and drawing are fictional job data you supply. Fraser Bend Fabrication is fictional.
+
+Sources for the added sections:
+
+- WorkSafeBC, Ladder Safety Series, "Inspecting a Ladder," https://www.worksafebc.com/en/resources/health-safety/ladder-safety-series/ladder-safety-series/inspecting-a-ladder, checked 2026-11-09. Words relied on: "Checklist for inspecting a ladder." and "Asset type: Safety Talk Ladder Safety: LS 2012-04". The learner page names this talk as the source. It quotes none of its content.
+- WorkSafeBC toolbox meeting guides collection (other topics, if a pair asks), https://www.worksafebc.com/toolbox-meeting-guides, already cited above, checked 2026-11-06.
+- The grinder topic uses the maker's manual for the shop's own grinder, which you supply. The lesson quotes no manual.
+- Structure only, written fresh: the BCIT BUSA 7250 Assignment 2 brief (a proposal, a time plan, a handout, slides and a delivered session). No wording, criteria or group work from that course is used.
+
+## How this is marked
+
+- **Short talk rubric:** [short-talk.html](../../../rubrics/short-talk.html). It marks the Task 4 talk and the Task 9 session. For Task 4, Time means three minutes or less. For Task 9, Time means the 15 minutes in the time plan, and Content's "source named aloud" means the grinder manual, the cut list or the WorkSafeBC talk. Use the 2-1-2-1 peer card on that page for the Task 9 peer feedback.
+- **Site document rubric:** [site-document.html](../../../rubrics/site-document.html). It marks the Task 9 proposal and handout. For the proposal, Right form means every line of the proposal frame. Under Facts, not guesses, the time plan must add up to 15 minutes, and each goal must name something you could watch a new hire do.
+- The scoring guide for all rubrics is on the [instructor rubric page](../../../rubrics/instructor.html).
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

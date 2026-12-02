@@ -1,6 +1,6 @@
 # Topographic maps and site plans
 
-Session 26 of 26 in the Reading lessons · 90 minutes
+Session 26 of 29 in the Reading lessons · 90 minutes
 
 **Before the session:** project Figures 1 and 2, or print them. They are drawn on the learner page, so they print at any size. If you can, bring one real paper topographic map (any NRCan 1:50 000 sheet) and a ruler, so learners can measure on a sheet printed at true scale and read a real margin and legend. Learners need a calculator for Tasks 7, 10 and 11. This lesson builds on Reading lesson 14 (Drawing scales) and lesson 17 (grids, north arrows and legends). Digital lesson 9 covers online maps and BC 1 Call.
 
@@ -8,7 +8,7 @@ Session 26 of 26 in the Reading lessons · 90 minutes
 
 Welcome learners. Ask: "If it rains hard on a lot where we just dug the footings, where does the water go?" Take answers. Then ask: "How would you know before you dig?" Show Figure 2 and point at the corner numbers. Tell learners that the drawings already answer the question if you know how to read the numbers and the dashed lines. Then show Figure 1 and say the same ideas work over kilometres, for a road into a camp job or a creek crossing.
 
-This is session 26 of 26 in the Reading lessons. It runs 90 minutes.
+This is session 26 of 29 in the Reading lessons. It runs 90 minutes.
 
 ## Objective (3 min)
 

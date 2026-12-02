@@ -1,6 +1,6 @@
 # Asking good questions on a new crew
 
-**Session:** Communication lesson 2 of 13.
+**Session:** Communication lesson 2 of 16.
 
 ## Opening (5 min, step 1.1)
 

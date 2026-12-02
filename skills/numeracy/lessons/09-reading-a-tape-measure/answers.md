@@ -73,3 +73,14 @@ Divide the top and the bottom by 2: **7/8**
 ## Check yourself 5
 
 The inch line is the start, zero spaces past it. If you count it as 1, every reading is 1/16 in too long.
+
+## Task 7 (level 2)
+
+| Story | Kind | How to catch it, or what to do |
+|---|---|---|
+| a) 1 720 written for 1 270 | **Slip** | Read the number out loud to a partner, or measure again. |
+| b) Bent hook, every stud 3 mm long | **Steady error** | Check the tape against another tape or a known length, then replace or fix the tape. |
+| c) 4 812, 4 813, 4 811 mm | **Normal scatter** | Take the average: (4 812 + 4 813 + 4 811) ÷ 3 = 14 436 ÷ 3 = 4 812 mm. |
+| d) 6 read upside down as 9 | **Slip** | Measure again, or have a partner read it. |
+| e) Measuring from the back of the case every time | **Steady error** | Check against another tape or a known length. Measuring again the same way gives the same wrong answer. |
+| f) 3 605, 3 606, 3 604, 3 605 mm | **Normal scatter** | Take the average: (3 605 + 3 606 + 3 604 + 3 605) ÷ 4 = 14 420 ÷ 4 = 3 605 mm. |

@@ -68,3 +68,26 @@ Time check: 3 + 2 + 2 + 45 + 5 + 3 = 60 min.
 - Microsoft Support. *Save or convert to PDF or XPS in Office Desktop apps* (Word): **File** > **Save a Copy** (or **Save As** for an unsaved file), **Browse**, choose **PDF**, **Save**. A PDF can still be opened and edited in programs including Word. https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-or-xps-in-office-desktop-apps-d85416c5-7d77-4fd6-a216-6f4bf7c7c110, checked 2026-11-06.
 - Microsoft Support. *Improve accessibility with the Accessibility Checker*: **Review** > **Check Accessibility**. https://support.microsoft.com/en-us/accessibility/office-accessibility/improve-accessibility-with-the-accessibility-checker, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*: the nine skills and their components, used in Task 2. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
+
+## Extension: Measure on a PDF drawing (40 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the learner page section "Measure on a PDF drawing", with Task 7 (level 2, set the scale, measure three fence runs and order panels) and Task 8 (level 3, stretch task, why a plan printed with Fit gives wrong ruler lengths), then a practice block with the reading bank's `reading-map-scale` generator. The practice PDF, [site-plan-practice.pdf](site-plan-practice.pdf), sits beside this lesson. ACCESS drew it at a true 1:200 on Letter paper: 1 m on the ground is 5 mm on the sheet, the scale bar is 50 mm for 10 m, fence A is 180 mm, B 120 mm and C 132.5 mm. The topic (measuring on a PDF drawing) comes from a BCIT GIS lab, used for the topic only. The BCIT practice drawing is not used.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show the practice PDF on the projector. Measure the scale bar before setting the scale, set the scale from it, then measure the 40.00 dimension to check. Show that a written dimension still wins. | Watch and say out loud what the tool should read for the 40.00 line. | Projector, PDF reader with a measuring tool, practice PDF | 8 min |
+| E2 | Circulate. Check each learner's setting against the 40.00 line before they measure the fences. | Complete Task 7. | Practice PDF, learner devices | 15 min |
+| E3 | Hold up a plan printed at Fit and one at Actual size. Ask which scale bar is 50 mm long. | Complete Task 8. | Two printouts, ruler | 10 min |
+| E4 | Point to the practice block and the link to Numeracy lesson 44. | Do the practice online set. | Learner devices | 7 min |
+| **Total** | | | | **40 min** |
+
+### Notes for this extension
+
+- Before class, open the PDF on a class computer. In the free Acrobat Reader the measuring tool is only there when the PDF's maker turned measuring on. The practice PDF was made outside Acrobat and does not turn it on, and the learner page says so. If the class computers have no PDF reader with a measuring tool, demonstrate Task 7 on a computer that has one, then have learners print the plan at **Actual size**, check that the 10 m scale bar measures 50 mm with a ruler, and measure on paper against the scale bar. The panel size, 2.5 m, is job data written for this task, not a product standard.
+- The tool names in the sources below were read on Adobe's help pages on 2026-11-09. Adobe changes its menus often, so check them again before teaching and teach the steps (set the scale, measure, check) rather than the menu path.
+
+### Sources for the added sections
+
+- Adobe. *Use grids, guides, and measurements in PDFs* (Adobe Acrobat help, last updated Feb 26, 2026). Exact words relied on: "The measuring tools are available to Acrobat Reader users only if the PDF creator enables measuring functionality." "From the All tools menu, select Measure object." "From the Measure object menu on the left, select Measuring tool." "To set measuring tool options, select the tool, then right-click anywhere on the PDF." "Change Scale Ratio and Precision - To change the scaling ratio (such as 3:2) and unit of measurement on the drawing areas." https://helpx.adobe.com/acrobat/using/grids-guides-measurements-pdfs.html, checked 2026-11-09.
+- Adobe. *Adjust page size for printing* (Adobe Acrobat help, last updated Oct 22, 2026). Exact words relied on: "In the Print dialog box, select Size under Page Sizing & Handling." "Fit : Reduces or enlarges each page to fit the printable area of the currently selected paper size." "Actual size : Prints without scaling." https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html, checked 2026-11-09.
+- The storage yard, its fences, the 2.5 m panel and the 90% print are fictional job data written by ACCESS. All arithmetic in the answers was checked with Python on 2026-11-09.

@@ -1,8 +1,8 @@
 # Float and the critical path
 
-**Session:** Numeracy lesson 21 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 21 of 46. **Total length:** 90 minutes.
 
-**Before the session:** learners need a calculator and their garage and washroom passes from lesson 20 (the tables on the learner page repeat them). Print the parkade float chart and the two-zone framing chart, or project them. This lesson closes the Numeracy scheduling set. Problem Solving lesson 10 (recover a late schedule) uses the washroom network from Task 2, so keep learners' Task 2 work for that session.
+**Before the session:** learners need a calculator and their garage and washroom passes from lesson 20 (the tables on the learner page repeat them). Print the parkade float chart and the two-zone framing chart, or project them. This lesson closes the first part of the Numeracy scheduling set (lessons 18 to 21). Lessons 36, 42 and 43 come back to scheduling. Problem Solving lesson 10 (recover a late schedule) uses the washroom network from Task 2, so keep learners' Task 2 work for that session.
 
 ## Opening (5 min)
 
@@ -65,3 +65,18 @@ Next session: Problem Solving lesson 10 uses the washroom network to recover a l
 - Every ES, EF, LS, LF, TF and project duration in this lesson, including each slip in Tasks 3 and 4 and each crash step, was computed by a critical path script written for this lesson set and cross-checked against a second, independent CPM engine run locally on the same networks. All values matched. Free float was computed by the lesson script with the link rules above, because the second engine does not report free float. The charts were drawn by script from the computed numbers.
 - All costs, the site cost of $500 a day and the companies are made up for practice.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: dates you cannot move (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "Dates you cannot move" at the end of the learner page. Task 7 can also be set as homework, with Task 8 worked in class. Task 8 needs learners' answers to Task 6c of this lesson and Task 7 of lesson 20.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach start-no-earlier-than and finish-no-later-than. Stress "larger" on the forward pass and "smaller" on the backward pass, and why hard constraints should be few. | E1 Take notes. | Learner page | 5 min |
+| E2 | Assign Task 7. Discuss part d). | E2 Complete Task 7. | Learner page | 6 min |
+| E3 | Assign Task 8. Show that each crash day raises the critical path float by 1 until it reaches 0. | E3 Complete Task 8. | Crash table, garage network | 9 min |
+| | | | **Total** | **20 min** |
+
+**Sources for the added sections.** The inspection day, the steel delivery day and the owner's date are made up for practice. The floats after each crash day were computed with a Python script on the lesson's garage network and checked on 2026-11-09. Start-no-earlier-than and finish-no-later-than constraints are general scheduling practice, described in ACCESS's own words.

@@ -1,12 +1,12 @@
 # Is this a good shop to apprentice with?
 
-Adaptability lesson 13 of 14. Total time: 90 minutes.
+Adaptability lesson 13 of 16. Total time: 90 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Ask: "If you had two job offers next week, what would you look at besides the wage?" Write answers on the board. Then share the Statistics Canada finding: at the end of the expected program time, only 16 out of every 100 apprentices had their certificate. Ask what they think pushes the other 84 off track. Explain that this is Adaptability lesson 13 of 14, that it builds on lessons 7 (the apprenticeship path) and 12 (goals across your apprenticeship), and that it runs 90 minutes.
+Welcome learners. Ask: "If you had two job offers next week, what would you look at besides the wage?" Write answers on the board. Then share the Statistics Canada finding: at the end of the expected program time, only 16 out of every 100 apprentices had their certificate. Ask what they think pushes the other 84 off track. Explain that this is Adaptability lesson 13 of 16, that it builds on lessons 7 (the apprenticeship path) and 12 (goals across your apprenticeship), and that it runs 90 minutes.
 
 ## Objective
 
@@ -84,3 +84,24 @@ During this session we covered:
 - Apprentice Retention Self-Check, Self-Assessment Workbook, version 1.2, September 2026 (five practice areas, four maturity levels Reactive, Foundational, Established and Leading, the average-of-five score, the bands 1.0-1.7, 1.8-2.4, 2.5-3.2 and 3.3-4.0, and the rule that a serious harassment or safety gap comes first): the instructor's own work, adapted here for learners.
 - Adaptability components "Set or adjust your goals and expectations", "Persist and persevere" and "Seek self-improvement": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Jesse, Alder Creek Mechanical, Stonefield Fabrication, Bayview Electric, Maria and all wages and scores are fictional and written for this lesson.
+
+## Extension: Is the business healthy? (10 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the growing and trouble signs. Read the section 17 sentence and count 8 days on a calendar from a pay period end. | Ask questions. | Learner page, calendar | 4 min |
+| E2 | Set Task 9. Go over part c as a group. | Complete Task 9. | Learner page | 6 min |
+| **Total** | | | | **10 min** |
+
+### Notes for this extension
+
+- The growing and trouble signs are a guide, not a test. Do not tell learners a named real company is in trouble.
+- Section 17 has exceptions (overtime wages credited to a time bank, and vacation pay). The lesson only says "a few kinds of pay follow other rules". If a learner says their pay is late, point them to the BC Employment Standards Branch and to ACCESS staff. Do not give legal advice.
+- Section 17 says "within 8 days after the end of the pay period". In Task 9b, count 8 days after March 13: March 21.
+
+### Sources for the added sections
+
+- Employment Standards Act, RSBC 1996, c. 113, section 17 "Paydays" ("(1) At least semimonthly and within 8 days after the end of the pay period, an employer must pay to an employee all wages earned by the employee in a pay period. (2) Subsection (1) does not apply to (a) overtime wages credited to an employee's time bank, or (b) vacation pay."): https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96113_01, checked 2026-11-09.
+- The growing and trouble signs and the Task 9 statements are written fresh by ACCESS for this lesson and are fictional.

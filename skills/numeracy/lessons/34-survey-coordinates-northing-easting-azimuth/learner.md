@@ -127,3 +127,47 @@ ______________________________________________
 3. Change S 20° E to an azimuth.
 4. ΔN = −6 and ΔE = +8. What is the distance, and in which quadrant does the line run?
 5. The azimuth from A to B is 75°. What is the azimuth from B to A?
+
+## Is every station close enough?
+
+Coordinates are not only for survey stakes. Any floor plan on a grid can be checked with them. The distance between two points is the same right triangle as before: distance = √(ΔN² + ΔE²).
+
+**Straight line or walking route?** A straight line is the shortest a walk could be. So a station that fails on a straight line fails for sure. A station that passes still needs its walking route checked, around benches, racks and machines.
+
+**Task 6** (level 3). Fraser Bend Fabrication (a fictional fab shop) has its shop floor on a 1 m grid, from N 0 to N 22 and from E 0 to E 24. The shop's own rule (job data) is that every work station is no more than 8 m in a straight line from a fire extinguisher. The supervisor says, "We have enough extinguishers."
+
+| Extinguisher | N | E |
+|---|---:|---:|
+| X1 | 2 | 2 |
+| X2 | 2 | 20 |
+| X3 | 14 | 10 |
+
+| Station | N | E |
+|---|---:|---:|
+| S1 saw | 6 | 5 |
+| S2 welding bay | 10 | 14 |
+| S3 drill press | 8 | 20 |
+| S4 grinding bench | 20 | 16 |
+| S5 layout table | 20 | 4 |
+| S6 brake press | 9 | 2 |
+
+a) For each station, find the straight-line distance to the nearest extinguisher, to two decimals of a metre.  
+b) Which stations pass the shop's rule and which fail? A station exactly at 8 m passes.  
+c) One new extinguisher can go on the north wall at N 20. Find an easting that covers every station that failed, and show the distances.  
+d) Write two sentences to the supervisor that answer "We have enough extinguishers", with the numbers.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Find distances and azimuths from coordinates, and check which stations are too far from the nearest point, with new points each time.
+
+<div class="practice" data-gen="numeracy-coordinates-azimuth" data-count="3" data-level="2-3"></div>
+
+<div class="practice" data-gen="numeracy-nearest-point-check" data-count="3" data-level="2-3"></div>
+
+## How your work is checked
+
+Tasks 5 and 6 are checked with the [Math working rubric](../../../rubrics/math-working.html). On both, the "What it means" row is your note: it must say what to do, not only repeat the numbers.

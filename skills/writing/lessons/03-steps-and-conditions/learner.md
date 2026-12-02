@@ -139,3 +139,192 @@ Give your Task 4 procedure to a partner. Your partner reads it aloud and acts ou
 3. What is a counter-example?
 4. Why should each step begin with an action word?
 5. When should you use a numbered list instead of bullets?
+
+## When several conditions meet, use a decision table
+
+Some jobs depend on three or four conditions at once. A paragraph full of "if", "unless" and "but" is easy to misread. A **decision table** puts each combination of conditions on its own row. The last column says what to do.
+
+- Each condition gets a column. Write Yes or No in it.
+- A dash (–) means that condition does not matter on that row.
+- Read across a row. When every condition on the row matches your situation, do the action in the last column.
+- Every situation must match exactly one row.
+
+### Worked example: an outdoor pour
+
+**Lakeview Concrete Forming** (a fictional company) uses this table before every outdoor pour. The 5 °C limit is this company's own rule for its crews. On a real job, the cold-weather rules come from the project specification and the concrete supplier.
+
+| Row | Footing inspection passed | Pump booked and confirmed | Overnight low at or above 5 °C | Rain expected during the pour | What to do |
+|---|---|---|---|---|---|
+| 1 | No | – | – | – | Do not pour. Book the inspection. |
+| 2 | Yes | No | – | – | Do not pour. Confirm the pump. |
+| 3 | Yes | Yes | No | – | Pour only with the cold-weather plan the supervisor has approved. |
+| 4 | Yes | Yes | Yes | Yes | Pour, with tarps and the finishers' rain plan ready. |
+| 5 | Yes | Yes | Yes | No | Pour as planned. |
+
+The inspection passed, the pump is confirmed, the low is 8 °C and rain is expected. Row 4 matches every condition: pour, with tarps and the rain plan ready.
+
+**Task 6** (level 1 to 2)
+Use the outdoor pour table. What does the crew do in each case? Give the row number.
+
+a) The inspection passed. The pump is confirmed. The low is 2 °C. No rain is expected.
+b) The inspection has not happened yet. The pump is confirmed. The low is 9 °C.
+c) The inspection passed. The pump is confirmed. The low is 6 °C. No rain is expected.
+
+______________________________________________
+
+**Task 7** (level 2 to 3)
+Turn this rule from **Coastline Steel Works** (fictional) into a decision table with three conditions and four rows.
+
+> Outside the welding booth, you can't weld, cut or grind without a signed hot work permit. Even if you have the permit, anything that can burn has to be moved away or covered first, or you don't start. And if you've got the permit and the area is clear, you still need a fire extinguisher right at the work before you strike an arc. If all that's done, go ahead.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Write for the reader
+
+The same procedure can be written two ways.
+
+- A **first-week helper** has never done the job. Give them every step, and say how and why where it matters.
+- An **experienced hand** has done it many times. A short checklist is faster for them, and they will skip a long page anyway.
+
+The newer the reader, the more detail. Whoever the reader is, every safety condition stays in, and it stays **before** the action it controls.
+
+### Worked example: change a chop saw blade
+
+For a first-week helper:
+
+> 1. Unplug the saw. Do not just switch it off. A switched-off saw can be bumped on.
+> 2. Press the arbor lock button and hold it in, so the blade cannot turn.
+> 3. Loosen the arbor bolt with the blade wrench. Turn it the way the saw's manual shows, because on some saws the bolt loosens clockwise.
+> 4. Lift the guard and take off the outer washer and the old blade.
+> 5. Put on the new blade with the teeth pointing the same way as the arrow on the guard.
+> 6. Put the washer back, tighten the bolt, let the guard down, and plug the saw back in.
+
+For an experienced hand:
+
+> 1. Unplug the saw.
+> 2. Lock the arbor and remove the bolt, washer and old blade.
+> 3. Fit the new blade, teeth with the guard arrow.
+> 4. Refit the washer and bolt, tighten, lower the guard.
+> 5. Plug in.
+
+Both versions put "Unplug the saw" first.
+
+**Task 8** (level 2)
+Here is a procedure written for a first-week helper. Rewrite it as a checklist for a third-year apprentice. Keep the safety condition first.
+
+> 1. Unplug the grinder. Do not just switch it off.
+> 2. Check that the new disc is rated for at least the speed shown on the grinder's label. If it is not, do not use it.
+> 3. Press the spindle lock and hold it in.
+> 4. Loosen the flange nut with the pin wrench and take off the old disc.
+> 5. Fit the new disc and tighten the flange nut.
+> 6. Check that the guard is between you and the disc, then plug the grinder back in.
+
+______________________________________________
+
+______________________________________________
+
+**Task 9** (level 2)
+A lead hand has two short versions of a procedure for a new helper. Which version is safe to hand out? Explain.
+
+> **Version 1:** 1. Close the valves on both sides of the pump. 2. Open the drain to let out the pressure. 3. Unbolt the pump.
+>
+> **Version 2:** 1. Unbolt the pump. 2. Close the valves on both sides of the pump. 3. Open the drain to let out the pressure.
+
+Is either version right for a first-week helper? What would you add?
+
+______________________________________________
+
+______________________________________________
+
+## Write the steps for a task you know
+
+You already know how to do jobs that a new helper does not. Writing those steps down is how a crew passes on what it knows. Pick one short task from your own trade that you have done many times, for example changing a grinder disc, snapping a chalk line on a slab or checking a stepladder before you climb it. Pick a task you have done yourself, not one you have only watched.
+
+### What your steps need
+
+| Part | What goes in it |
+|---|---|
+| Title | The task, in a few words: "Check a stepladder before you climb it." |
+| Purpose | One sentence: what the steps are for and who they are for. |
+| Tools and materials | Everything to have in hand before step 1. |
+| Caution box | One boxed caution, placed just before the step it controls. It names the hazard and says what to do instead. |
+| Steps | 5 to 8 numbered steps. One action per step, each starting with a verb, in the order the work is done. Every "if" goes before its action. |
+| Sketch | One sketch you draw yourself, with labels. The step that needs it says "See Sketch 1." |
+
+A caution box looks like this:
+
+> **CAUTION:** If a rail, step, foot or spreader is cracked, bent, loose or missing, do not climb. Tag the ladder "Do not use" and tell your lead hand.
+
+Put the box where the reader will need it: before the step where they would climb, not at the end of the page.
+
+### Draw the sketch the words cannot
+
+A sketch saves words. Draw the part the reader has to find or check, from the side or from above. Label each part with the same word you use in the steps. If step 4 says "spreader bar", the sketch says "spreader bar" too. Number the sketch and point to it from its step: "Lock both spreader bars. See Sketch 1."
+
+### Test it on a partner
+
+A reader who has to stop and ask is a reader who might guess. Give your steps and sketch to a partner who does not do that task. Your partner reads each step aloud and acts it out, doing only what the words say. Use the tool unplugged, or point at the sketch. Nobody climbs, cuts or switches anything on for the test. Each time your partner stops to ask, make a tally mark and write the question down. Then fix the steps so the question cannot come up.
+
+**Task 10** (level 2 to 3)
+Write the steps for a task you know.
+
+a) Write the title and the one-sentence purpose.
+
+______________________________________________
+
+b) List the tools and materials.
+
+______________________________________________
+
+c) Write 5 to 8 numbered steps. Put one caution box before the step it controls.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+d) Draw one labelled sketch. Point to it from its step.
+
+e) Run the partner test. How many times did your partner stop? Write each question.
+
+______________________________________________
+
+f) Revise your steps so each question is answered. If there is time, run the test again with a new partner.
+
+______________________________________________
+
+______________________________________________
+
+## Check yourself: decision tables, readers and your own steps
+
+1. In a decision table, what does a dash (–) mean?
+2. How many rows should match any one situation?
+3. Who gets the detailed version of a procedure, and who gets the checklist?
+4. Where does a safety condition go in both versions?
+5. Where does the caution box go in your own steps?
+
+## Practice online
+
+Read decision tables with new conditions each time, then choose the right version of a procedure for the reader.
+
+<div class="practice" data-gen="writing-decision-table-lookup" data-count="4" data-level="1-2"></div>
+
+<div class="practice" data-gen="writing-procedure-for-the-reader" data-count="3" data-level="2"></div>
+
+## How your work is checked
+
+Your instructor checks Task 10 on four things. Before you hand it in, answer each question yes or no.
+
+1. **Order:** Does each step hold one action, start with a verb and come in the order the work is done?
+2. **Conditions and cautions:** Does every "if" and the caution box come before the action it controls? Does the caution name the hazard and say what to do instead?
+3. **Partner test:** Did your partner stop no more than twice, and did you fix the steps after each stop?
+4. **Sketch:** Is the sketch labelled, placed beside its step, and does the step point to it?
+
+A "no" shows you what to fix first.

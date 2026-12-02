@@ -63,9 +63,9 @@
   /* Answer reading and checking: copied from the Carpentry tab (CP); only UNIT_WORDS is widened. */
   /* ---------- answer parsing and checking ---------- */
   function cleanIn(s) { return String(s == null ? '' : s).toLowerCase().replace(/[’‘′`´]/g, "'").replace(/[”“″]/g, '"').replace(/[−–\u2014]/g, '-').replace(/,/g, '').replace(/\s+/g, ' ').trim() }
-  /* Carpentry's unit words, plus this tab's units (ft, kg, t, yd³, loads, doors and $). m², m³ and yd³ come first so the
+  /* Carpentry's unit words, plus this tab's units (ft, kg, t, yd³, loads, doors, bars and $). m², m³ and yd³ come first so the
      m inside them is not taken on its own. */
-  var UNIT_WORDS = /m²|m³|yd³|\b(mm|cm|m|m2|m3|studs?|joists?|sheets?|risers?|in 12|in|percent|ft|kg|t|yd3|loads?|doors?)\b|%|\$/g
+  var UNIT_WORDS = /m²|m³|yd³|\b(mm|cm|m|m2|m3|studs?|joists?|sheets?|risers?|in 12|in|percent|ft|kg|t|yd3|loads?|doors?|bars?)\b|%|\$/g
   function parseNum(raw) {
     var s = cleanIn(raw).replace(/^1 in\s+/, '').replace(UNIT_WORDS, ' ').replace(/\s+/g, ' ').trim()
     var neg = false
@@ -235,6 +235,71 @@
       s + dimH(60, 500, 50, size + ' bars, ' + trim(len, 2) + ' m long') + t(280, 196, n + ' bars', 'u'));
   }
 
+  /* Figures for the perimeter, sundries, grid, bar-count, sloped-dig and contract tasks (added November 2026). */
+  function figStrings(a, b, h) {
+    var T = a[0] + a[1] + a[2], k = 520 / T, s = '', x = 40, i;
+    for (i = 0; i < 3; i++) { s += dimH(x, x + a[i] * k, 70, fmt(a[i], 0)); x += a[i] * k; }
+    x = 40;
+    for (i = 0; i < 3; i++) { s += dimH(x, x + b[i] * k, 200, i === h ? '?' : fmt(b[i], 0), i === h ? 'unk' : ''); x += b[i] * k; }
+    return svg(600, 230, 'Plan with three dimension strings on the north wall and three on the south wall, one of them missing',
+      rect(40, 100, 520, 60, 'shape') + t(300, 137, 'PLAN (mm)', 's') + s);
+  }
+  function figOutline(L, W, r, rw, tmm) {
+    var k = Math.min(420 / L, 170 / W), x0 = 60, y0 = 50, w = L * k, hh = W * k, rk = r * k, xa = x0 + (w - rw * k) / 2, xb = xa + rw * k, yb = y0 + hh;
+    var pts = [[x0, y0], [x0 + w, y0], [x0 + w, yb], [xb, yb], [xb, yb - rk], [xa, yb - rk], [xa, yb], [x0, yb]];
+    var s = '<polygon points="' + pts.map(function (p) { return p.join(','); }).join(' ') + '" class="shape"/>';
+    if (tmm) {
+      var d = 7, q = [[x0 + d, y0 + d], [x0 + w - d, y0 + d], [x0 + w - d, yb - d], [xb + d, yb - d], [xb + d, yb - rk - d], [xa - d, yb - rk - d], [xa - d, yb - d], [x0 + d, yb - d]];
+      s += '<polygon points="' + q.map(function (p) { return p.join(','); }).join(' ') + '" class="cl"/>' + t(300, 294, 'wall ' + tmm + ' mm thick, centreline dashed', 's');
+    }
+    return svg(600, 300, 'Building outline ' + trim(L, 2) + ' m by ' + trim(W, 2) + ' m with one recess in the front wall',
+      s + dimH(x0, x0 + w, y0 - 20, trim(L, 2) + ' m') + dimV(x0 + w + 24, y0, yb, trim(W, 2) + ' m') +
+      ln(xa - 12, yb - rk, xa - 12, yb, 'dim', ' marker-start="url(#arw)" marker-end="url(#arw)"') + t(xa - 6, yb + 22, 'recess ' + trim(r, 2) + ' m', 's', 'end') + dimH(xa, xb, yb + 40, trim(rw, 2) + ' m'));
+  }
+  /* Outline with one recess or one bump-out in the front wall, the inside face of the wall drawn as a second line
+     (added December 2026). The wall band is not to scale. */
+  function figInside(L, W, r, rw, tmm, bump) {
+    var k = Math.min(420 / L, 170 / (W + (bump ? r : 0))), x0 = 60, y0 = 50, w = L * k, hh = W * k, rk = r * k, xa = x0 + (w - rw * k) / 2, xb = xa + rw * k, yb = y0 + hh;
+    var d = bump ? Math.min(10, rk * 0.45) : 10, f = bump ? 1 : -1, nm = bump ? 'bump-out' : 'recess';
+    var pts = [[x0, y0], [x0 + w, y0], [x0 + w, yb], [xb, yb], [xb, yb + f * rk], [xa, yb + f * rk], [xa, yb], [x0, yb]];
+    var q = [[x0 + d, y0 + d], [x0 + w - d, y0 + d], [x0 + w - d, yb - d], [xb - f * d, yb - d], [xb - f * d, yb + f * rk - d], [xa + f * d, yb + f * rk - d], [xa + f * d, yb - d], [x0 + d, yb - d]];
+    function pl(a, cls) { return '<polygon points="' + a.map(function (p) { return p.join(','); }).join(' ') + '" class="' + cls + '"/>'; }
+    var yl = bump ? yb + rk / 2 + 6 : yb + 22, yd = bump ? yb + rk + 34 : yb + 40;
+    return svg(600, 300, 'Building outline ' + trim(L, 2) + ' m by ' + trim(W, 2) + ' m with one ' + nm + ' in the front wall, and the inside face of the wall drawn inside it',
+      pl(pts, 'shape') + pl(q, 'wall') + dimH(x0, x0 + w, y0 - 20, trim(L, 2) + ' m') + dimV(x0 + w + 24, y0, yb, trim(W, 2) + ' m') +
+      ln(xa - 12, bump ? yb : yb - rk, xa - 12, bump ? yb + rk : yb, 'dim', ' marker-start="url(#arw)" marker-end="url(#arw)"') + t(xa - 18, yl, nm + ' ' + trim(r, 2) + ' m', 's', 'end') +
+      dimH(xa, xb, yd, trim(rw, 2) + ' m') + t(300, 294, 'wall ' + tmm + ' mm thick, inside face drawn (not to scale)', 's'));
+  }
+  function figForms(h) {
+    return svg(560, 250, 'Wall section with form panels on both faces',
+      rect(200, 205, 160, 30, 'conc') + rect(250, 45, 60, 160, 'conc') + rect(234, 45, 16, 160, 'wall') + rect(310, 45, 16, 160, 'wall') +
+      t(226, 130, 'form', 's', 'end') + t(334, 130, 'form', 's', 'start') + dimV(420, 45, 205, trim(h, 2) + ' m') + t(280, 30, 'WALL SECTION', 's'));
+  }
+  function figSlab(L, W, tmm) {
+    return svg(560, 260, 'Foundation plan: walls around the outside, slab area inside',
+      rect(60, 60, 400, 160, 'shape') + rect(74, 74, 372, 132, 'conc') + t(260, 136, 'inside area', 's') + t(260, 160, '(L − 2 × wall) × (W − 2 × wall)', 's') +
+      dimH(60, 460, 40, trim(L, 2) + ' m outside') + dimV(484, 60, 220, trim(W, 2) + ' m') + t(260, 248, 'walls ' + tmm + ' mm thick', 's'));
+  }
+  function figGrid(sp, E) {
+    var s = rect(100, 50, 300, 200, 'soil') + ln(250, 50, 250, 250, 'dim') + ln(100, 150, 400, 150, 'dim'), r, c;
+    for (r = 0; r < 3; r++) for (c = 0; c < 3; c++) {
+      var x = 100 + c * 150, y = 50 + r * 100;
+      s += '<circle cx="' + x + '" cy="' + y + '" r="6" class="ah"/>' + t(x + 6, y + (r === 2 ? -12 : 26), fmt(E[r * 3 + c], 3), 'm', 'start');
+    }
+    return svg(500, 290, 'Three by three grid of stakes ' + sp + ' m apart with existing elevations', s + dimH(100, 250, 26, sp + ' m') + dimV(56, 50, 150, sp + ' m', '', 'l') + t(250, 282, 'N ↑ up the page', 's'));
+  }
+  function figCross(sp, cov) {
+    var s = '', i;
+    for (i = 0; i < 9; i++) s += ln(60 + i * 55, 90, 60 + i * 55, 160, 'bar');
+    return svg(560, 260, 'Footing plan with cross bars at regular spacing',
+      rect(40, 80, 480, 90, 'conc') + s + dimH(60, 115, 60, sp + ' mm') + dimH(60, 500, 205, 'run, a bar at each end') + t(280, 248, 'cover ' + cov + ' mm at each end of every bar', 's'));
+  }
+  function figBench(s) {
+    return svg(560, 250, 'Excavation section with working room and sloped sides',
+      '<polygon points="40,60 120,60 200,190 360,190 440,60 520,60 520,230 40,230" class="soil"/>' + ln(120, 60, 200, 190, 'grade') + ln(360, 190, 440, 60, 'grade') +
+      rect(230, 166, 100, 24, 'conc') + t(280, 160, 'building', 's') + t(215, 212, 'working room', 's', 'start') +
+      t(150, 140, trim(s, 2) + ' H : 1 V', 's', 'end') + dimV(480, 60, 190, 'depth'));
+  }
   /* ---------- lessons ---------- */
   var MODS = [
     /* ===== Part B: reading drawings ===== */
@@ -325,6 +390,19 @@
               fig: figCut(p.E, D), fields: [{ label: 'Existing − design', unit: 'mm', ans: mm, dp: 0 }],
               steps: [['Existing − design', fmt(p.E, 3) + ' − ' + fmt(D, 3) + ' = ' + fmt(mm / 1000, 3) + ' m'], ['Metres to millimetres', x + ' = ' + trim(mm, 0) + ' mm, a ' + (cut ? 'cut' : 'fill')]],
               keys: [K('Existing − design in millimetres', x, mm)], answer: trim(mm, 0) + ' mm (' + (cut ? 'cut' : 'fill') + ' of ' + trim(Math.abs(mm), 0) + ' mm)' };
+          } },
+        { chip: 'Grid cut and fill', gen: function (R) { var h = []; for (var i = 0; i < 9; i++) h.push(R.dec(0.1, 1.2, 2)); return { sp: R.pick([5, 10]), D: R.dec(98.5, 101.5, 2), h: h }; },
+          make: function (p) {
+            var E = p.h.map(function (d) { return rnd(p.D + d, 3); }), cn = [0, 2, 6, 8], ed = [1, 3, 5, 7];
+            var cs = cn.map(function (i) { return p.h[i]; }), es = ed.map(function (i) { return p.h[i]; }), S = rnd(cs.reduce(function (a, b) { return a + b; }, 0) + 2 * es.reduce(function (a, b) { return a + b; }, 0) + 4 * p.h[4], 2);
+            var A = p.sp * p.sp, V = A / 4 * S, xs = '(' + cs.map(kn).join(' + ') + ') + 2 × (' + es.map(kn).join(' + ') + ') + 4 × ' + kn(p.h[4]), xv = A + ' ÷ 4 × ' + kn(S);
+            var nm = ['North', 'Middle', 'South'];
+            return { q: 'A pad is staked on a 3 × 3 grid, ' + B(p.sp + ' m') + ' apart, which makes four grid squares. The table and the figure give existing ground at each stake. Design elevation is ' + B(fmt(p.D, 3)) + ' over the whole pad, and every stake is above it, so the pad is all cut. Estimators use the grid method: each square holds its area × the average depth at its four corners. Added over the four squares, a corner stake counts once, an edge stake twice and the centre stake four times. Find the cut volume (bank).',
+              fig: figGrid(p.sp, E), table: table('Existing elevations (m)', ['Row', 'West', 'Middle', 'East'], [0, 1, 2].map(function (r) { return [nm[r], fmt(E[r * 3], 3), fmt(E[r * 3 + 1], 3), fmt(E[r * 3 + 2], 3)]; })),
+              fields: [{ label: 'Cut volume', unit: 'm³', ans: V, dp: 1 }],
+              steps: [['Depth at each stake = existing − design', 'corners ' + cs.map(function (d) { return fmt(d, 2); }).join(', ') + ' m, edges ' + es.map(function (d) { return fmt(d, 2); }).join(', ') + ' m, centre ' + fmt(p.h[4], 2) + ' m'],
+                ['Weighted sum: corners × 1, edges × 2, centre × 4 (brackets first)', xs + ' = ' + trim(S, 2)], ['One grid square = ' + p.sp + ' × ' + p.sp + ' = ' + A + ' m². Volume = square ÷ 4 × weighted sum', xv + ' = ' + trim(V, 3) + ' m³']],
+              keys: [K('Weighted sum of depths', xs, S), K('Cut volume', xv, V)], answer: trim(V, 1) + ' m³ of cut' };
           } }
       ] },
     { key: 'levels', sec: 'draw', title: 'Elevations and sections: levels and stairs', short: 'Floor-to-floor heights from level datums, number of risers',
@@ -398,6 +476,51 @@
       ] },
 
     /* ===== Part C: estimating ===== */
+    { key: 'perimeter', sec: 'est', title: 'Perimeters: outside, centreline, inside and the dimension check', short: 'Measure the outline once, reuse it everywhere',
+      why: '<b>On the job:</b> a foundation take-off starts with the outline. First check the dimensions: the strings of dimensions on opposite sides of the plan must add to the same overall length. Then work the outside perimeter once and reuse it. On an outline with square corners, a recess does not change the length of the wall it sits in, it only adds its two side walls, so the outside perimeter is 2 × (length + width) + 2 × the recess depth. Footings and walls are measured on their centreline. Going round on the centreline loses half a wall thickness on each side of every outside corner and gains the same at every inside corner. An outline with only square corners always has 4 more outside corners than inside corners, so the centreline perimeter is the outside perimeter less 4 wall thicknesses, however many recesses it has. A bump-out works the same way as a recess: it adds its two side walls, 2 × its depth. Baseboard and drywall run on the inside face of the walls. The inside face loses a full wall thickness on each side of every outside corner and gains the same at every inside corner, so the inside perimeter is the outside perimeter less 8 wall thicknesses.',
+      ex: { task: 2, p: { L: 11.6, W: 7.2, r: 1, rw: 3, t: 200 } },
+      tasks: [
+        { chip: 'Dimension check', gen: function (R) {
+            var a = [R.step(1500, 4800, 50), R.step(1500, 4800, 50), R.step(1500, 4800, 50)], T = a[0] + a[1] + a[2];
+            var b1 = R.step(1500, T - 3000, 50), b2 = R.step(1500, T - b1 - 1500, 50);
+            return { a: a, b: [b1, b2, T - b1 - b2], h: R.int(0, 2) }; },
+          make: function (p) {
+            var T = p.a[0] + p.a[1] + p.a[2], miss = p.b[p.h], known = p.b.filter(function (_, i) { return i !== p.h; }), ks = known[0] + known[1];
+            var show = p.b.map(function (v, i) { return i === p.h ? '?' : fmt(v, 0); }).join(', '), x = '(' + p.a.join(' + ') + ') − (' + known.join(' + ') + ')';
+            return { q: 'The plan dimensions the north wall in three strings: ' + B(p.a.map(function (v) { return fmt(v, 0); }).join(', ') + ' mm') + '. The south wall is the same overall length, dimensioned in three different strings, and one is smudged: ' + B(show + ' mm') + '. What is the missing string?',
+              fig: figStrings(p.a, p.b, p.h), fields: [{ label: 'Missing string', unit: 'mm', ans: miss, dp: 0, exact: true }],
+              steps: [['Overall length from the full side (north)', p.a.map(function (v) { return fmt(v, 0); }).join(' + ') + ' = ' + fmt(T, 0) + ' mm'], ['Add the strings you can read on the south side', known.map(function (v) { return fmt(v, 0); }).join(' + ') + ' = ' + fmt(ks, 0) + ' mm'],
+                ['Missing = overall − known (brackets first)', x + ' = ' + fmt(miss, 0) + ' mm'], ['Check: the south side now adds to the same total', p.b.map(function (v) { return fmt(v, 0); }).join(' + ') + ' = ' + fmt(T, 0) + ' mm']],
+              keys: [K('Missing string', x, miss)], answer: fmt(miss, 0) + ' mm' };
+          } },
+        { chip: 'Outside perimeter', gen: function (R) { var L = R.dec(7, 14, 1); return { L: L, W: R.dec(4, Math.min(9, L - 1), 1), r: R.dec(0.4, 1.5, 1), rw: R.dec(1.5, 4, 1) }; },
+          make: function (p) {
+            var rect2 = 2 * (p.L + p.W), P = rect2 + 2 * p.r, x1 = '2 × (' + kn(p.L) + ' + ' + kn(p.W) + ')', x = x1 + ' + 2 × ' + kn(p.r);
+            return { q: 'A building outline is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside, with one recess ' + B(trim(p.r, 2) + ' m') + ' deep and ' + B(trim(p.rw, 2) + ' m') + ' wide in the front wall. Every corner is square. What is the outside perimeter?',
+              fig: figOutline(p.L, p.W, p.r, p.rw), fields: [{ label: 'Outside perimeter', unit: 'm', ans: P, dp: 3 }],
+              steps: [['The outline without the recess', x1 + ' = ' + trim(rect2, 3) + ' m'], ['The recess width is already inside the front wall\'s ' + trim(p.L, 2) + ' m. It adds only its two side walls', '2 × ' + kn(p.r) + ' = ' + trim(2 * p.r, 3) + ' m'], ['Outside perimeter (multiply before you add)', x + ' = ' + fmt(P, 3) + ' m']],
+              keys: [K('Outside perimeter', x, P)], answer: fmt(P, 3) + ' m' };
+          } },
+        { chip: 'Centreline perimeter', gen: function (R) { var L = R.dec(7, 14, 1); return { L: L, W: R.dec(4, Math.min(9, L - 1), 1), r: R.dec(0.4, 1.5, 1), rw: R.dec(1.5, 4, 1), t: R.step(150, 300, 50) }; },
+          make: function (p) {
+            var tm = p.t / 1000, P = 2 * (p.L + p.W) + 2 * p.r, C = P - 4 * tm, xo = '2 × (' + kn(p.L) + ' + ' + kn(p.W) + ') + 2 × ' + kn(p.r), xc = xo + ' − 4 × ' + kn(tm);
+            return { q: 'The outline is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside, with one square recess ' + B(trim(p.r, 2) + ' m') + ' deep and ' + B(trim(p.rw, 2) + ' m') + ' wide in the front wall. The foundation wall is ' + B(p.t + ' mm') + ' thick. Find the outside perimeter and the centreline perimeter.',
+              fig: figOutline(p.L, p.W, p.r, p.rw, p.t), fields: [{ label: 'Outside perimeter', unit: 'm', ans: P, dp: 3 }, { label: 'Centreline perimeter', unit: 'm', ans: C, dp: 3 }],
+              steps: [['Outside perimeter', xo + ' = ' + fmt(P, 3) + ' m'], ['Count the corners: 6 outside, 2 inside (the recess)', '6 − 2 = 4 more outside corners, so take off 4 wall thicknesses'], ['Wall thickness in metres', p.t + ' ÷ 1000 = ' + trim(tm, 3) + ' m'],
+                ['Centreline = outside − 4 × wall', xc + ' = ' + fmt(C, 3) + ' m']],
+              keys: [K('Outside perimeter', xo, P), K('Centreline perimeter', xc, C)], answer: 'Outside ' + fmt(P, 3) + ' m, centreline ' + fmt(C, 3) + ' m' };
+          } },
+        { chip: 'Inside perimeter', gen: function (R) { var L = R.dec(7, 14, 1); return { L: L, W: R.dec(4, Math.min(9, L - 1), 1), r: R.dec(0.6, 1.5, 1), rw: R.dec(1.5, 4, 1), t: R.step(150, 300, 50), b: R.int(0, 1) }; },
+          make: function (p) {
+            var tm = p.t / 1000, P = 2 * (p.L + p.W) + 2 * p.r, I = P - 8 * tm, nm = p.b ? 'bump-out' : 'recess', xo = '2 × (' + kn(p.L) + ' + ' + kn(p.W) + ') + 2 × ' + kn(p.r), xi = xo + ' − 8 × ' + kn(tm);
+            return { q: 'The outline is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside, with one square ' + nm + ' ' + B(trim(p.r, 2) + ' m') + ' deep and ' + B(trim(p.rw, 2) + ' m') + ' wide on the front wall. The walls are ' + B(p.t + ' mm') + ' thick. Find the outside perimeter and the inside perimeter, the length along the inside face of the walls where baseboard and drywall go.',
+              fig: figInside(p.L, p.W, p.r, p.rw, p.t, p.b), fields: [{ label: 'Outside perimeter', unit: 'm', ans: P, dp: 3 }, { label: 'Inside perimeter', unit: 'm', ans: I, dp: 3 }],
+              steps: [['Outside perimeter: the ' + nm + ' adds its two side walls, not its width', xo + ' = ' + fmt(P, 3) + ' m'],
+                ['Count the corners: 6 outside, 2 inside (' + (p.b ? 'where the bump-out meets the wall' : 'the two back corners of the recess') + ')', '6 − 2 = 4 more outside corners. The inside face loses 2 wall thicknesses at each outside corner and gains 2 at each inside corner: 4 × 2 = 8'],
+                ['Wall thickness in metres', p.t + ' ÷ 1000 = ' + trim(tm, 3) + ' m'], ['Inside = outside − 8 × wall', xi + ' = ' + fmt(I, 3) + ' m']],
+              keys: [K('Outside perimeter', xo, P), K('Inside perimeter', xi, I)], answer: 'Outside ' + fmt(P, 3) + ' m, inside ' + fmt(I, 3) + ' m' };
+          } }
+      ] },
     { key: 'concrete', sec: 'est', title: 'Concrete: footings and slabs', short: 'Volume in m³, waste allowance, round up to the supplier\'s step',
       why: '<b>On the job:</b> concrete is ordered by the cubic metre and a short load stops the pour. Work out the neat volume from the drawings, add the waste allowance the job uses, then round up to the step the supplier sells in. Keep every size in metres before you multiply.',
       ex: { task: 0, p: { L: 24, W: 0.6, D: 0.3, w: 5, inc: 0.5 } },
@@ -420,6 +543,35 @@
               fields: [{ label: 'Order', unit: 'm³', ans: o, dp: 2 }],
               steps: [['Thickness in metres', p.T + ' ÷ 1000 = ' + trim(p.T / 1000, 3) + ' m'], ['Volume with waste, in supplier steps', xs + ' = ' + trim(vw / p.inc, 3)], ['Round up to whole steps', st + ' × ' + p.inc + ' = ' + fmt(o, 2) + ' m³']],
               keys: [K('Volume with waste, in supplier steps', xs, vw / p.inc)], answer: 'Order ' + fmt(o, 2) + ' m³' };
+          } }
+      ] },
+    { key: 'sundries', sec: 'est', title: 'Formwork and slab sundries', short: 'Form area, gravel and poly under the slab',
+      why: '<b>On the job:</b> the concrete is not the whole foundation estimate. Wall forms are priced by contact area, the form face that touches the concrete. Both faces of the wall are formed, so the contact area is 2 × wall height × centreline length. (The outside face is a little longer than the centreline and the inside face a little shorter. On square corners the two balance out, so both faces are measured on the centreline.) Under the slab, the gravel and the poly vapour barrier are measured from the inside area of the walls: (outside length − 2 × wall) × (outside width − 2 × wall). Gravel is that area × its depth. Poly sheets overlap at the joins, so the spec adds a lap allowance to the area. Gravel depth and the lap are job data from the drawings and the spec, never a fixed rule.',
+      ex: { task: 0, p: { cl: 36.4, h: 1.2 } },
+      tasks: [
+        { chip: 'Wall form contact area', gen: function (R) { return { cl: R.dec(20, 45, 2), h: R.dec(0.9, 1.8, 1) }; },
+          make: function (p) {
+            var one = p.h * p.cl, A = 2 * one, x1 = kn(p.h) + ' × ' + kn(p.cl), x = '2 × ' + x1;
+            return { q: 'Your take-off gives a foundation wall centreline of ' + B(trim(p.cl, 2) + ' m') + '. The wall is ' + B(trim(p.h, 2) + ' m') + ' high and formed on both faces. What is the form contact area?',
+              fig: figForms(p.h), fields: [{ label: 'Form contact area', unit: 'm²', ans: A, dp: 2 }],
+              steps: [['One face = height × centreline', x1 + ' = ' + trim(one, 4) + ' m²'], ['Both faces', x + ' = ' + trim(A, 4) + ' m²']],
+              keys: [K('Form contact area', x, A)], answer: trim(A, 2) + ' m²' };
+          } },
+        { chip: 'Gravel under the slab', gen: function (R) { return { L: R.dec(6, 14, 1), W: R.dec(4, 9, 1), t: R.step(150, 300, 50), g: R.step(100, 200, 25) }; },
+          make: function (p) {
+            var tm = p.t / 1000, A = (p.L - 2 * tm) * (p.W - 2 * tm), V = A * p.g / 1000, xa = '(' + kn(p.L) + ' − 2 × ' + kn(tm) + ') × (' + kn(p.W) + ' − 2 × ' + kn(tm) + ')', xv = xa + ' × ' + kn(p.g / 1000);
+            return { q: 'A foundation is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside, with walls ' + B(p.t + ' mm') + ' thick. The drawing notes say to place ' + B(p.g + ' mm') + ' of compacted gravel under the slab (job data). Find the inside area and the gravel volume.',
+              fig: figSlab(p.L, p.W, p.t), fields: [{ label: 'Inside area', unit: 'm²', ans: A, dp: 2 }, { label: 'Gravel', unit: 'm³', ans: V, dp: 2 }],
+              steps: [['Wall thickness and gravel depth in metres', p.t + ' ÷ 1000 = ' + trim(tm, 3) + ' m, ' + p.g + ' ÷ 1000 = ' + trim(p.g / 1000, 3) + ' m'], ['Inside area (brackets first)', xa + ' = ' + trim(A, 4) + ' m²'], ['Gravel = inside area × depth', xv + ' = ' + trim(V, 4) + ' m³']],
+              keys: [K('Inside area', xa, A), K('Gravel volume', xv, V)], answer: 'Inside area ' + trim(A, 2) + ' m², gravel ' + trim(V, 2) + ' m³' };
+          } },
+        { chip: 'Poly with the lap', gen: function (R) { return { L: R.dec(6, 14, 1), W: R.dec(4, 9, 1), t: R.step(150, 300, 50), lap: R.pick([5, 8, 10, 12, 15]) }; },
+          make: function (p) {
+            var tm = p.t / 1000, A = (p.L - 2 * tm) * (p.W - 2 * tm), P = A * (1 + p.lap / 100), f = kn(1 + p.lap / 100), xa = '(' + kn(p.L) + ' − 2 × ' + kn(tm) + ') × (' + kn(p.W) + ' − 2 × ' + kn(tm) + ')', xp = xa + ' × ' + f;
+            return { q: 'A foundation is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside, with walls ' + B(p.t + ' mm') + ' thick. The spec for this job says to add ' + B(p.lap + '%') + ' to the slab area for laps in the poly (job data). Find the inside area and the poly to allow for.',
+              fig: figSlab(p.L, p.W, p.t), fields: [{ label: 'Inside area', unit: 'm²', ans: A, dp: 2 }, { label: 'Poly', unit: 'm²', ans: P, dp: 2 }],
+              steps: [['Wall thickness in metres', p.t + ' ÷ 1000 = ' + trim(tm, 3) + ' m'], ['Inside area (brackets first)', xa + ' = ' + trim(A, 4) + ' m²'], ['Add the lap: × ' + f, xp + ' = ' + trim(P, 4) + ' m²']],
+              keys: [K('Inside area', xa, A), K('Poly with the lap', xp, P)], answer: 'Inside area ' + trim(A, 2) + ' m², poly ' + trim(P, 2) + ' m²' };
           } }
       ] },
     { key: 'excavation', sec: 'est', title: 'Excavation: bank volume, swell and truckloads', short: 'Soil in the ground versus soil on the truck',
@@ -445,6 +597,17 @@
               steps: [['Width in metres', p.W + ' ÷ 1000 = ' + trim(p.W / 1000, 3) + ' m'], ['Loose = length × width × depth × ' + f, xl + ' = ' + trim(l, 3) + ' m³'], ['Loads, rounded up', xn + ' = ' + trim(l / p.tr, 3) + ', so ' + n + ' loads']],
               keys: [K('Loose volume', xl, l), K('Loads before rounding up', xn, l / p.tr)],
               answer: 'Loose ' + trim(l, 1) + ' m³, ' + n + ' loads' };
+          } },
+        { chip: 'Sloped sides and working room', gen: function (R) { return { L: R.step(8, 20, 0.5), W: R.step(6, 14, 0.5), wr: R.pick([0.6, 0.75, 0.9, 1]), D: R.dec(1.2, 3, 1), s: R.pick([0.5, 0.75, 1, 1.5]) }; },
+          make: function (p) {
+            var Lb = p.L + 2 * p.wr, Wb = p.W + 2 * p.wr, Ab = Lb * Wb, o = p.s * p.D, Lt = Lb + 2 * o, Wt = Wb + 2 * o, At = Lt * Wt, V = (Ab + At) / 2 * p.D;
+            var xb = '(' + kn(p.L) + ' + 2 × ' + kn(p.wr) + ') × (' + kn(p.W) + ' + 2 × ' + kn(p.wr) + ')', xo = kn(p.s) + ' × ' + kn(p.D);
+            var xt = '(' + kn(Lb) + ' + 2 × ' + kn(o) + ') × (' + kn(Wb) + ' + 2 × ' + kn(o) + ')', xv = '(' + kn(Ab) + ' + ' + kn(At) + ') ÷ 2 × ' + kn(p.D);
+            return { q: 'A basement is ' + B(trim(p.L, 2) + ' m × ' + trim(p.W, 2) + ' m') + ' outside and the dig is ' + B(trim(p.D, 2) + ' m') + ' deep. Job data: the drawings allow ' + B(trim(p.wr, 2) + ' m') + ' of working room on every side at the bottom, and the geotechnical report for this job says to cut the sides back ' + B(trim(p.s, 2) + ' horizontal to 1 vertical') + '. Find the bank volume by averaging the top and bottom areas and multiplying by the depth. This average-area method is the one estimators use for a dig like this. It comes out a little over the exact volume, which is on the safe side for a price.',
+              fig: figBench(p.s), fields: [{ label: 'Bank volume', unit: 'm³', ans: V, dp: 1 }],
+              steps: [['Bottom = building + working room on both sides', xb + ' = ' + trim(Lb, 3) + ' m × ' + trim(Wb, 3) + ' m = ' + trim(Ab, 4) + ' m²'], ['Each side slopes out by slope × depth', xo + ' = ' + trim(o, 3) + ' m'],
+                ['Top = bottom + the slope on both sides', xt + ' = ' + trim(Lt, 3) + ' m × ' + trim(Wt, 3) + ' m = ' + trim(At, 4) + ' m²'], ['Bank = average area × depth (brackets first)', xv + ' = ' + trim(V, 3) + ' m³']],
+              keys: [K('Bottom area', xb, Ab), K('Top area', xt, At), K('Bank volume', xv, V)], answer: trim(V, 1) + ' m³ bank' };
           } }
       ] },
     { key: 'drywall', sec: 'est', title: 'Wall area and drywall sheets', short: 'Gross area, deduct openings, add waste, count sheets',
@@ -507,6 +670,15 @@
               fields: [{ label: 'Total mass', unit: 't', ans: tn, dp: 3 }],
               steps: [['15M mass', x1 + ' = ' + trim(k1, 3) + ' kg'], ['10M mass', x2 + ' = ' + trim(k2, 3) + ' kg'], ['Add, then kilograms to tonnes (multiply before you add)', x + ' = ' + trim(tn, 4) + ' t']],
               keys: [K('Total in tonnes', x, tn)], answer: trim(tn, 3) + ' t' };
+          } },
+        { chip: 'Count the bars', gen: function (R) { return { run: R.dec(3, 18, 1), sp: R.step(200, 400, 50), cov: R.pick([50, 75]), w: R.step(400, 900, 50), b: R.pick(['10M', '15M']) }; },
+          make: function (p) {
+            var sps = p.run * 1000 / p.sp, n = ceil(sps) + 1, len = (p.w - 2 * p.cov) / 1000, tot = n * len;
+            var x1 = kn(p.run) + ' × 1000 ÷ ' + p.sp, x2 = '(' + p.w + ' − 2 × ' + p.cov + ') ÷ 1000', x3 = n + ' × ' + kn(len);
+            return { q: 'A strip footing is ' + B(p.w + ' mm') + ' wide. The drawing notes for this job say: ' + B(p.b + ' cross bars at ' + p.sp + ' mm') + ' along a run of ' + B(trim(p.run, 2) + ' m') + ', with a bar at each end of the run, and ' + B(p.cov + ' mm cover') + ' at each end of every bar. How many bars, and what total length of bar?',
+              fig: figCross(p.sp, p.cov), fields: [{ label: 'Bars', unit: 'bars', ans: n, dp: 0, exact: true }, { label: 'Total length', unit: 'm', ans: tot, dp: 1 }],
+              steps: [['Spaces = run in mm ÷ spacing, rounded up', x1 + ' = ' + trim(sps, 3) + ', so ' + ceil(sps) + ' spaces'], ['Bars = spaces + 1 (a bar at each end of an open run)', ceil(sps) + ' + 1 = ' + n], ['Each bar = footing width − cover at both ends', x2 + ' = ' + trim(len, 3) + ' m'], ['Total = bars × length', x3 + ' = ' + trim(tot, 3) + ' m']],
+              keys: [K('Spaces before rounding up', x1, sps), K('Length of each bar', x2, len), K('Total length', x3, tot)], answer: n + ' bars, ' + trim(tot, 1) + ' m' };
           } }
       ] },
     { key: 'pricing', sec: 'est', title: 'Pricing: extensions, overhead, profit and GST', short: 'Quantity × price, labour hours × rate, markups',
@@ -530,6 +702,34 @@
               steps: [['Overhead', money(p.d) + ' × ' + p.oh + '% = ' + money(o) + ', running total ' + money(base)], ['Profit on cost plus overhead', money(base) + ' × ' + p.pr + '% = ' + money(pf) + ', price before GST ' + money(tot)], ['GST at ' + GST * 100 + '%', money(tot) + ' × ' + GST * 100 + '% = ' + money(gst) + ', price with GST ' + money(all)], ['The same in one line on the calculator', x2 + ' = ' + money(all)]],
               keys: [K('Price before GST', x1, tot), K('Price with GST', x2, all)],
               answer: 'Before GST ' + money(tot) + ', with GST ' + money(all) };
+          } }
+      ] },
+    { key: 'contract', sec: 'est', title: 'Contract money: substantial performance and bid bonds', short: 'The 3-2-1 test, and what a bid bond pays',
+      why: '<b>On the job:</b> in British Columbia the <i>Builders Lien Act</i> sets the money dates on a construction contract. It counts a contract as "completed" when it is substantially completed or performed, not necessarily totally finished. A contract is substantially performed when the work left to finish or fix would cost no more than 3% of the first $500,000 of the contract price, plus 2% of the next $500,000, plus 1% of the rest. That is the 3-2-1 test. Passing the test does not start any clock by itself. The clocks run from the date the payment certifier issues the certificate of completion: claims of lien under that contract may be filed no later than 45 days after that date, and the holdback period ends 55 days after it. (A 2025 law that would shorten the holdback period to 46 days was not in force when this page was checked.) Before the contract, a bid bond stands behind each bid. If the low bidder will not sign, the surety pays the owner the extra cost of contracting with someone else, but never more than the bond amount. Contract prices here are made up for practice.',
+      ex: { task: 0, p: { P: 1250000, f: 0.9, o: 4 } },
+      tasks: [
+        { chip: 'Substantially performed?', gen: function (R) { var tier = [R.step(150000, 495000, 5000), R.step(505000, 995000, 5000), R.step(1005000, 4000000, 5000)]; return { P: R.pick(tier), f: R.dec(0.6, 1.4, 2), o: R.int(1, 1000) }; },
+          make: function (p) {
+            var P = p.P, a = Math.min(P, 500000), b = Math.min(Math.max(P - 500000, 0), 500000), c = Math.max(P - 1000000, 0), lim = 0.03 * a + 0.02 * b + 0.01 * c;
+            var C = Math.round(lim * p.f / 100) * 100, yes = C <= lim + 1e-9, x, st = [];
+            if (P <= 500000) { x = '0.03 × ' + P; st.push(['The whole price is in the first $500,000: 3% of it', x + ' = ' + money(lim)]); }
+            else if (P <= 1000000) { x = '0.03 × 500000 + 0.02 × (' + P + ' − 500000)'; st.push(['3% of the first $500,000', '0.03 × 500,000 = $15,000.00'], ['2% of the part over $500,000', '0.02 × (' + fmt(P, 0) + ' − 500,000) = ' + money(0.02 * b)]); }
+            else { x = '0.03 × 500000 + 0.02 × 500000 + 0.01 × (' + P + ' − 1000000)'; st.push(['3% of the first $500,000', '0.03 × 500,000 = $15,000.00'], ['2% of the next $500,000', '0.02 × 500,000 = $10,000.00'], ['1% of the rest', '0.01 × (' + fmt(P, 0) + ' − 1,000,000) = ' + money(0.01 * c)]); }
+            st.push(['Limit (multiply before you add)', x + ' = ' + money(lim)], ['Compare the work left with the limit', money(C) + (yes ? ' is not more than ' : ' is more than ') + money(lim) + ', so ' + (yes ? 'yes, it is substantially performed' : 'no, not yet')]);
+            var Y = 'Yes, it is substantially performed', N = 'No, not yet substantially performed';
+            return { q: 'The contract price is ' + B('$' + fmt(P, 0)) + '. The payment certifier lists the work still to finish or fix, and it is priced at ' + B(money(C)) + '. Use the 3-2-1 test: find the most that work may cost, then decide.',
+              fields: [{ label: 'Most the work left may cost', unit: '$', ans: lim, dp: 2 }],
+              pick: { legend: 'Is the contract substantially performed?', opts: yes ? [Y, N] : [N, Y], ans: 0, seed: p.o },
+              steps: st, keys: [K('Limit for the work left', x, lim)], answer: 'Limit ' + money(lim) + '. ' + (yes ? Y : N) };
+          } },
+        { chip: 'Bid bond: what the surety pays', gen: function (R) { var B = R.step(300000, 3000000, 5000); return { B: B, diff: 1000 * R.int(Math.max(1, Math.round(B / 100000)), Math.round(B * 16 / 100000)), pc: R.pick([5, 10]) }; },
+          make: function (p) {
+            var diff = p.diff, N = p.B + diff, bond = p.B * p.pc / 100, pay = Math.min(diff, bond);
+            var x1 = N + ' − ' + p.B, x2 = p.B + ' × ' + p.pc + ' ÷ 100';
+            return { q: 'Job data: the bid documents call for a bid bond of ' + B(p.pc + '% of the bid') + ' on the CCDC 220 form. The low bid is ' + B('$' + fmt(p.B, 0)) + '. The low bidder will not sign the contract, so the owner signs with the next bidder at ' + B('$' + fmt(N, 0)) + '. How much does the surety pay the owner?',
+              fields: [{ label: 'Surety pays', unit: '$', ans: pay, dp: 2 }],
+              steps: [['Extra cost to the owner = next contract − low bid', x1 + ' = ' + money(diff)], ['Bond amount = ' + p.pc + '% of the low bid', x2 + ' = ' + money(bond)], ['The bond pays the extra cost, but never more than the bond amount: take the smaller', 'smaller of ' + money(diff) + ' and ' + money(bond) + ' = ' + money(pay)]],
+              keys: [K('Extra cost to the owner', x1, diff), K('Bond amount', x2, bond)], answer: money(pay) };
           } }
       ] },
     { key: 'yards', sec: 'est', title: 'Cubic metres and cubic yards', short: 'Convert volumes both ways',

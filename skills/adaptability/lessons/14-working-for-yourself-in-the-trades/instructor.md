@@ -1,12 +1,12 @@
 # Working for yourself in the trades
 
-Adaptability lesson 14 of 14. Total time: 90 minutes.
+Adaptability lesson 14 of 16. Total time: 90 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Ask: "Hands up if you know someone in the trades who works for themselves. What do they like about it? What do they complain about?" Write the answers in two columns. Point out that most of the complaints are about money and paperwork: taxes, invoices, insurance. Explain that this is the last Adaptability lesson, lesson 14 of 14, that it looks further down the road than lesson 12, and that it runs 90 minutes. Learners need a calculator.
+Welcome learners. Ask: "Hands up if you know someone in the trades who works for themselves. What do they like about it? What do they complain about?" Write the answers in two columns. Point out that most of the complaints are about money and paperwork: taxes, invoices, insurance. Explain that this is Adaptability lesson 14 of 16, that it looks further down the road than lesson 12, and that it runs 90 minutes. Learners need a calculator.
 
 ## Objective
 
@@ -40,7 +40,7 @@ By the end of the session learners will be able to:
 | 2.6 | Teach WorkSafeBC coverage for proprietors, registering when you hire, and clearance letters. | Complete Task 7. | Learner page | 10 min |
 | 3.1 | Set Task 8 in pairs. Ask one pair to read their list. Check the order. | Plan the start-up steps. | Learner page | 9 min |
 | 4.1 | Ask the post-assessment questions. | Answer. | | 4 min |
-| 4.2 | Summarize the 14 Adaptability lessons in one sentence each if time allows. | Name one step they would take first if they started a business. | | 2 min |
+| 4.2 | Summarize Adaptability lessons 1 to 14 in one sentence each if time allows. | Name one step they would take first if they started a business. | | 2 min |
 
 Total: 5 + 5 + 10 + 10 + 15 + 12 + 8 + 10 + 9 + 4 + 2 = 90 minutes.
 
@@ -92,3 +92,25 @@ During this session we covered:
 - WorkSafeBC, "Why do I need a clearance letter?" (liability for a registered subcontractor's unpaid premiums, get a clearance letter before and after): https://www.worksafebc.com/en/insurance/why-clearance-letter, checked 2026-11-08
 - Adaptability components "Plan and prioritize", "Demonstrate responsibility" and "Set or adjust your goals and expectations": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Dana, Northside Mobile Welding, Kim, Ray, Lee and all sales figures, invoices and the 25% set-aside plan are fictional and written for this lesson.
+
+## Extension: How much risk can you carry, and a SWOT (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It can also run as a second short session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach risk avoiders, risk seekers and the middle, and why a one-person business must survive the worst case. Work Dana's fixed-price and hourly table on the board, BEDMAS: multiply before you add. | Complete Task 9. | Learner page, calculator | 8 min |
+| E2 | Teach the SWOT with the two questions: inside or outside, helps or hurts. Stress that a housing boom is an opportunity, not a strength, and that a skill gap is a weakness, not a threat. | Complete Task 10. | Learner page | 5 min |
+| E3 | Set Task 11. Ask two volunteers to read their goal. Check that it uses a strength to grab an opportunity. | Write a SWOT and a goal. | Learner page | 7 min |
+| **Total** | | | | **20 min** |
+
+### Notes for this extension
+
+- Dana's prices, hours and the $70 rate are fictional numbers for the example, not rates for a real trade. Do not quote real rates from memory.
+- [Numeracy lesson 40](../../../numeracy/lessons/40-put-a-dollar-value-on-job-risks/learner.html) puts a dollar value on job risks. If it is not yet taught, keep the worst-case point in words.
+- A SWOT is a widely used planning tool. The boxes, statements and goal here are written fresh by ACCESS for this lesson.
+- Task 11 is personal. Learners choose what to share.
+
+### Sources for the added sections
+
+- Dana, the gate job, the drywall job and all prices and hours are fictional and written for this lesson.

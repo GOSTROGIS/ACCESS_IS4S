@@ -1,6 +1,6 @@
 # Scrap, rework and control charts
 
-**Session:** Numeracy lesson 30 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 30 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. Print or project the two control charts on the learner page. If the shop is free, bring 5 offcuts of the same nominal length and a tape so learners can measure a real sample and work out its average and range in step 2.1. Tasks 1 to 4 are level 2 and suit every learner. Task 5 (working out control limits) is level 3. The factors 0.577 and 2.114 are given on the learner page, so learners do not need the full table. Do not add machining tolerances or drawing limits to any example. The lesson uses cut list lengths only, and teaches that control limits and drawing limits are different things. Every company, part count and cost is made up for practice.
 

@@ -6,6 +6,7 @@
 <title>Chart crew hours and level the crew in Excel · Learner · Digital</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -89,7 +90,159 @@
 <li>Which activities can you move to level the crew without making the job late?</li>
 <li>A job has 34 person-days and an 8-hour day. How many person-hours is that?</li>
 <li>What does <code>=IF(B5&gt;C5,"OVER","OK")</code> show when B5 is 4 and C5 is 4?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../17-excel-if-vlookup-and-pmt/learner.html">← Lesson 17: Look up prices, flag a budget and check a loan in Excel</a></li><li><a rel="next" href="../19-gps-and-location-sharing/learner.html">Lesson 19: Read a GPS fix and share a location →</a></li></ul></nav>
+</ol>
+<h2>A skills matrix, and the names of the two moves</h2>
+<h3>Who can lead each task</h3>
+<p>A crew chart says how many people a day needs. It does not say <strong>who</strong>. A <strong>skills matrix</strong> does: workers down the side, tasks across the top, and a number in each cell for how well that person can do that task.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Cannot do it yet</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Learning: works on it with someone beside them</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Can do it, with a check by someone else</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Can do it alone, and can teach it</td>
+</tr>
+</tbody>
+</table></div>
+<p>Add a second sheet to your deck file and name it <code>Skills</code>. Riverbend Decks' matrix (fictional, job data):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<td></td>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+<th>G</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Worker</td>
+<td>C Posts and beams</td>
+<td>D Joists</td>
+<td>E Decking</td>
+<td>G Build stairs</td>
+<td>H Railings</td>
+<td>Fall protection ticket</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Dana</td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Marcus</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>No</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Priya</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>No</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tyler</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>No</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Rae</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>No</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Can lead (2 or 3)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>This company's rules for this job:</p>
+<ul>
+<li>Each task has one <strong>lead</strong> at level 2 or 3.</li>
+<li>The lead on H Railings must hold the fall protection ticket, because the deck is high. Which tickets a task needs comes from your employer's safe work procedures, not from this chart.</li>
+<li>A lead cannot lead two tasks on the same day. G and H are both on Day 11.</li>
+<li>Where possible, pair Tyler, the pre-apprentice, with a level 3 lead on a task where he is level 1. A level 3 can teach.</li>
+</ul>
+<p>In B7, <code>=COUNTIF(B2:B6,"&gt;=2")</code> counts how many workers are at level 2 or more for that task. A task with only one possible lead is a risk: if that person is away, the task stops.</p>
+<h3>Smoothing and levelling</h3>
+<p>Task 5 moved F inside its float, and the finish date stayed on Day 13. Task 6 found that float was not enough, so the choices were a later finish or a bigger crew. Schedulers give these two moves different names:</p>
+<ul>
+<li><strong>Smoothing:</strong> move work inside its float to even out the crew. The finish date does not move.</li>
+<li><strong>Levelling:</strong> keep the crew within what you have, even if the finish date moves. Adding people instead is a different choice, with its own cost.</li>
+</ul>
+<p><strong>Task 8</strong> (level 2) Build the <code>Skills</code> sheet. Enter the COUNTIF in B7 and copy it across to F7. Write the five counts. Which task's count hides a problem, and why?</p>
+<hr />
+<p><strong>Task 9</strong> (level 2) Choose a lead for each of the five tasks using the rules above. Then say which task Tyler joins and who he learns from.</p>
+<hr />
+<p><strong>Task 10</strong> (level 3) Rae is the best railing builder on the crew. What would let Rae lead H Railings on the next job, and why would that make the crew stronger?</p>
+<hr />
+<p><strong>Check yourself 6.</strong> The foreman moves G to Day 13, so Day 11 is no longer over, and the deck finishes on Day 14 instead of Day 13. Is that smoothing or levelling?</p>
+<h2>Practice online</h2>
+<p>Pick a lead for each task from a skills matrix, following the company's rules. New crews every time.</p>
+<div class="practice" data-gen="digital-skill-matrix-assign" data-count="3" data-level="2"></div>
+
+<h2>More practice online</h2>
+<p>Pick the chart that fits the data: column, line, pie, flow chart or a table. Use this rule:</p>
+<ul>
+<li><strong>Column chart</strong>: compare amounts.</li>
+<li><strong>Line chart</strong>: one reading changing over time.</li>
+<li><strong>Pie chart</strong>: shares of one whole.</li>
+<li><strong>Flow chart</strong>: steps in order.</li>
+<li><strong>Table</strong>: exact numbers to read or copy.</li>
+</ul>
+<p>Bar, pie and line graphs are taught in <a href="../../../numeracy/lessons/06-wage-charts/learner.html">Numeracy lesson 6</a>. New situations every time.</p>
+<div class="practice" data-gen="digital-chart-pick" data-count="4" data-level="1-2"></div></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../17-excel-if-vlookup-and-pmt/learner.html">← Lesson 17: Look up prices, flag a budget and check a loan in Excel</a></li><li><a rel="next" href="../19-gps-and-location-sharing/learner.html">Lesson 19: Read a GPS fix and share a location →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

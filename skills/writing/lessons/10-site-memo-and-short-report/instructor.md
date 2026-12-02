@@ -66,3 +66,33 @@ During this session we covered:
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens): https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
 - The memo layout (heading block, problem first, numbered required actions, a sign-off step and a reason tied to neighbours) and the short report layout (purpose, findings with specific numbers, recommendation) are adapted from an ACCESS instructor's own technical-writing coursework, rewritten for fictional employers.
 - Tidewater Builders, the Harbour Lane townhouses, Pine Lane, Fraser Bend Fabrication, all names, prices and quantities are fictional. This lesson has no older ESAF version.
+
+## Added in November 2026
+
+Task 5, "A memo that recommends", was added at the end of the learner page. Learners answer the question "Should we buy a rotary laser?" in a one-page memo: recommendation first, what the tool adds, the money with the payback from Numeracy lesson 25, each risk with a way to reduce it, and a small trial to start. It takes 45 min. It is an optional extension (the block below). For a group that has already done Numeracy lesson 25, it can replace steps 3.2 and 3.3 (Task 4), as a second kind of short report. The front-matter time stays 90 min. It links to [Payback and break-even](../../../numeracy/lessons/25-payback-and-break-even/learner.html) and [Learn a new tool or method fast](../../../adaptability/lessons/10-learn-a-new-tool-fast/learner.html).
+
+### Sources for the added sections
+
+- The section order (recommendation, what it adds, benefits and money, costs and risks, how to proceed) and the idea of starting small with a trial follow the structure of an ACCESS instructor's own GIS coursework memo, used for structure only. None of its subject matter or wording is used.
+- The payback formula is the one already taught in Numeracy lesson 25. The prices, rental, hours and labour rate are this fictional shop's own numbers, labelled as such in the task. No outside fact is stated, so none needed checking. Learners are told to follow the maker's manual for checking the laser, and no maker's figure is given.
+
+## Extension: a memo that recommends (45 min)
+
+Optional block, not part of the 90-minute session plan. Run it as a 45-minute block in a later session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the five-part order. Ask: "Why would a boss say yes to a trial faster than to a purchase?" | Name the five parts and the reason for starting small. | learner.md, board | 5 min |
+| E2 | Read the Task 5 facts. Work the numbers in pairs: saving per week, payback with brackets first, and the trial. Check together: $270.00, 10 weeks, $480.00 ahead. | Work the math with BEDMAS. | learner.md, calculator | 10 min |
+| E3 | Learners write the memo on their own. Circulate. Check the recommendation in the first lines, the math shown, a fix for each risk and a date on the ask. | Write the one-page memo. | learner.md | 25 min |
+| E4 | Ask two learners to read only their subject line and first sentence. Ask: "Could Dale decide from that?" | Read out, compare. | learner.md | 5 min |
+| | | | **Total** | **45 min** |
+
+## How this is marked
+
+Mark Tasks 3, 4 and 5 with the [Site document rubric](../../../rubrics/site-document.html). Add its **Report** add-on row for Task 4. The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- Task 4 follows this lesson's five headings, which have no separate summary. Read "the summary comes first" as the Purpose and Recommendation being clear and near the top. Task 4 asks for no figure, so leave the figure part of the add-on out of the judgment.
+- Task 5: the payback must be shown and right ($2,500.00 ÷ $250.00 = 10 weeks). A wrong payback is a wrong key number and holds the piece at Getting there until it is fixed.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -280,3 +280,22 @@ Overtime: fatigue, mistakes and injuries, and extra pay. Fast-tracking: rework, 
 ## Check yourself 5
 
 A new path may have become critical, and there may be little or no float left. You need to know where the next slip would hurt.
+
+## Task 7 (level 2)
+
+| Link | Kind |
+|---|---|
+| a. Demolition before framing | **Required by the work.** The old wall and debris must be gone first. |
+| b. Rough-in inspection before insulation | **Set by someone outside the crew** (the inspector). |
+| c. Mud dries before primer | **Required by the work.** |
+| d. Membrane cures before tile | **Required by the work.** |
+| e. Paint finished before fixtures | **Our choice.** |
+| f. Fixtures before final inspection | **Set by someone outside the crew** (the inspector checks the finished fixtures). |
+| g. Ceiling board before walls | **Our choice.** It is the crew's usual order, not something the materials or an outside party require. |
+| h. Fixture order approved before ordering taps | **Set by someone outside the crew** (the property manager). |
+
+i. **e** and **g**. Changing e (fixtures before painting ends) is the one that saves a day, as Option D showed. Changing g does not move the finish date in this job.
+
+j. **e**, the paint-before-fixtures link.
+
+k. **b** (the inspector, as in Option A), **f** (the inspector, for example to ask whether a fixture can be set after the final inspection) and **h** (the property manager, for example to approve the order sooner). Links c and d cannot be changed by a phone call: the work itself sets them.

@@ -61,3 +61,33 @@ Example: "How might we cut the pipefitters' trips to the ground floor for fittin
 **4.** Brackets first: (8 − 3) × 5 × 2 = 5 × 5 × 2 = 50 minutes a day. Level 2.
 
 **5.** It picks one answer (a second sea-can) before anyone has looked at other ideas. A better version: "How might we cut the time the crew spends getting tools and fasteners?" Level 2.
+
+## Task 6 (level 1)
+
+Any good list includes:
+
+- shut off and lock out the power to the pump (there is no labelled junction box, so first find the circuit)
+- cut open the drywall box, because there is no access panel
+- close the one isolation valve and drain the system, because there is no valve on the other side
+- cut the pipe, because there are no unions or flanges
+- work in 250 mm of space, which is less than the 600 mm the manual asks for
+
+Only then can they reach the motor bolts. After the repair they also have to re-pipe, refill, and patch and paint the drywall.
+
+## Task 7 (level 2)
+
+A good improved layout:
+
+- moves the pump or the wall so there is at least 600 mm of clear space in front of the motor
+- adds an isolation valve on the right side, so there is one on each side
+- adds a union or flange on each side of the pump
+- either leaves the pump open or adds an access panel big enough to pull the motor through
+- adds a labelled junction box for the pump
+
+## Task 8 (level 2)
+
+Open answer. Good questions include:
+
+- "Where will the access panel go, and is it big enough to reach both the cleanout and the damper?"
+- "Has the plumber tested the cleanout and the HVAC trade checked the damper before we close the ceiling?"
+- "Who signs off that both can be reached from the panel?"

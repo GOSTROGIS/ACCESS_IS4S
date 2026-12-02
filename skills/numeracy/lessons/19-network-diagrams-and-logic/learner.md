@@ -507,3 +507,34 @@ ______________________________________________
 3. Which link type is the most common?
 4. What does FS+2 mean?
 5. What is a lead?
+
+## Find the logic errors
+
+A network with a logic error still prints, and the dates still look real. That is the danger. Three errors to check for every time:
+
+- **An open end.** An activity with no successor that is not the last activity of the job. If it runs late, nothing after it moves, so the schedule **hides the delay**.
+- **A loop.** A waits for B and B waits for A, maybe through other activities. The passes **cannot be calculated**.
+- **Work typed as a lag.** A lag is waiting time that needs nobody, such as concrete curing. An inspection, a test or a delivery is real work by real people. Typed as a lag, it **hides a crew and an inspector**: nobody books the inspector, and if the inspection slips the schedule cannot show why.
+
+**Task 7** (level 2). A fictional planner made this table for a washroom renovation. Find three logic errors. For each one, name the error, say what it does to the finish date, and say how to fix it.
+
+| ID | Activity | Duration (days) | Predecessors |
+|---|---|---:|---|
+| 1 | Demolition | 2 | none (start) |
+| 2 | Rough-in plumbing | 3 | 1 |
+| 3 | Rough-in electrical | 2 | 1 |
+| 4 | Order fixtures | 4 | none (start) |
+| 5 | Insulate and board | 3 | 2 (FS+2, "lag for plumbing inspection"), 3 |
+| 6 | Tape and tile | 4 | 5, 7 |
+| 7 | Set fixtures | 2 | 6 |
+| 8 | Final clean | 1 | 7 |
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Find the logic error in a predecessor table and say what it does to the finish date.
+
+<div class="practice" data-gen="numeracy-network-errors" data-count="4" data-level="2"></div>

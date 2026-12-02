@@ -1,6 +1,6 @@
 # Talk about a drawing and ask a good RFI question
 
-**Session:** Communication lesson 12 of 13.
+**Session:** Communication lesson 12 of 16.
 
 ## Opening (5 min, step 1.1)
 

@@ -55,3 +55,11 @@ Accept small differences in order if steps 1 to 3 come first.
 3. A passkey's private key stays on your device and the credential is unique to each real website, so the fake site has no password to collect and cannot use the passkey.
 4. Any three of: urgent deadline, asks for personal or confidential information, asks you to sign in through its link, too good to be true, unexpected with an attachment, link, QR code or sign-in page, claims to be the government or a bank, unknown sender.
 5. The Canadian Anti-Fraud Centre, online at reportcyberandfraud.canada.ca or by phone at 1-888-495-8501, and local police if you lost money or information.
+
+## Task 7 (level 2)
+
+- a. **Do not text the code.** Hang up, and call your supervisor on the number you already have saved or on the crew list. If you cannot reach them, call the office. Signs: unknown number, a story about a new phone, pressure (the truck is waiting), and a request for a code. A voice that sounds right is not proof.
+- b. **Do not approve the payment.** End the call. Phone the owner or the office on a number you already have. Tell your supervisor. Signs: new account, a change of bank details, a deadline, and being told to keep it secret. Report it to your supervisor and to the Canadian Anti-Fraud Centre.
+- c. **Fine to follow.** It comes from the usual number and asks for nothing: no code, no money, no personal information. If anything about it seems off, confirm at the trailer in the morning.
+
+A good response uses the call-back rule for a and b and explains that c is low risk because it asks for nothing sensitive.

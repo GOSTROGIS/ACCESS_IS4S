@@ -164,3 +164,123 @@ ______________________________________________
 3. Find the PERT average for O = 4, M = 5, P = 12.
 4. A subtotal is $5,000 and the contingency is 10%. What is the estimated cost?
 5. Why do you round crew days up, not down?
+
+## Practice online
+
+Work three-point estimates like worked example 1, with new numbers every time. The last questions turn crew-hours into working days or fill in a whole estimate table.
+
+<div class="practice" data-gen="numeracy-pert-duration" data-count="4" data-level="1-3"></div>
+
+## What a real estimate sheet holds
+
+The tables in this lesson give a number. A real estimate sheet also says **what the number covers**, so that anyone who picks it up later knows what was priced and what was not.
+
+**(a) The basis of estimate.** A short box at the top of every estimate. This one goes with the handrail in Worked example 2.
+
+| Basis of estimate | Handrail, 10 sections |
+|---|---|
+| Asked for by | The general contractor, for the front entrance of a small office building |
+| What is in | 10 sections fabricated in the shop, primed, delivered and installed with anchors and bolts |
+| What is out | Finish paint, core drilling, any permit |
+| Assumptions | The concrete is cured and ready for anchors. The site is open 8 hours a day. One trip installs it. |
+| Method | Bottom-up, checked against a past job at $750 a section |
+| Estimator, date, version | R. Thomas (fictional), March 1, 2027, version 1 |
+
+If the owner later asks "where is the finish paint?", the box answers. If the estimate changes, the version number goes up and the date changes.
+
+**(b) Permits, fees and insurance.** These are easy to forget because no crew touches them: a building permit fee, a disposal or bin fee, a delivery charge, a certificate of insurance the general contractor asks for. Give them their own line.
+
+**(c) The WBS roll-up.** List the costs by work package and subtotal them under each parent of the work breakdown structure ([Problem-solving lesson 11](../../../problem-solving/lessons/11-break-a-job-into-a-work-breakdown-structure/learner.html)). Each package has one home, and the parent subtotals add up to the total. Here is the handrail's $7,000 subtotal, rolled up.
+
+| WBS parent | Work package | Cost |
+|---|---|---:|
+| 1 Shop fabrication | Shop labour | $3,000.00 |
+| | Steel tube and plate | $1,800.00 |
+| | Consumables | $250.00 |
+| | **Subtotal** | **$5,050.00** |
+| 2 Site install | Install labour | $1,600.00 |
+| | Anchors and bolts | $200.00 |
+| | **Subtotal** | **$1,800.00** |
+| 3 Close-out | Primer and touch-up | $150.00 |
+| | **Subtotal** | **$150.00** |
+| **Total** | | **$7,000.00** |
+
+Check: $5,050 + $1,800 + $150 = $7,000, the same subtotal as Worked example 2.
+
+**(d) More workers do not mean a matching cut in days.** Workers get in each other's way, wait for the welder or the saw, and spend time talking through the work. A company keeps an efficiency table from its own jobs (job data). Coastline Steel Works uses this one:
+
+| Workers | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Efficiency | 100% | 95% | 90% | 85% | 80% |
+
+working days = crew-hours ÷ (workers × hours a day × efficiency ÷ 100), rounded up
+
+For the 60 hours of shop labour on 8-hour days:
+
+| Workers | Working | Days |
+|---|---|---:|
+| 1 | 60 ÷ (1 × 8 × 1.00) = 7.5 | 8 |
+| 2 | 60 ÷ (2 × 8 × 0.95) = 3.9… | 4 |
+| 3 | 60 ÷ (3 × 8 × 0.90) = 2.8… | 3 |
+| 4 | 60 ÷ (4 × 8 × 0.85) = 2.2… | 3 |
+| 5 | 60 ÷ (5 × 8 × 0.80) = 1.875 | 2 |
+
+Four workers do not finish 4 times faster than one: 3 days, not 2. Ranges, correction factors and contingency built from risks are in lessons [38](../38-ballpark-budget-or-firm-price-estimate-ranges/learner.html) and [40](../40-put-a-dollar-value-on-job-risks/learner.html).
+
+**Task 7** (level 2). Fill in a basis-of-estimate box for the sump pump in Task 4. Use the six rows of the handrail box. Make up sensible assumptions and say what is not included.
+
+______________________________________________
+
+______________________________________________
+
+**Task 8** (level 1-2). Riverbend Decks' estimator rolled up a deck estimate by WBS. All amounts are made up for practice.
+
+| WBS parent | Work package | Cost |
+|---|---|---:|
+| 1 Footings and framing | Dig and pour piers | $1,450 |
+| | Posts and beams | $1,800 |
+| | Joists | $2,250 |
+| | **Subtotal** | **$5,500** |
+| 2 Decking and rails | Decking | $3,900 |
+| | Railings | $2,650 |
+| | Stairs | $1,200 |
+| | **Subtotal** | **$7,570** |
+| 3 Permits, fees and close-out | Building permit fee | $350 |
+| | Bin and disposal | $150 |
+| | Final clean | $200 |
+| | **Subtotal** | **$700** |
+
+a) Check each parent subtotal. Which one is wrong, and what should it be?  
+b) Find the correct grand total.  
+c) A learner adds all nine packages and the three printed subtotals together. What do they get, and why is it wrong?
+
+______________________________________________
+
+**Task 9** (level 2). Inlet Mechanical's crew-hour estimate for a boiler change is 120 crew-hours, on 10-hour days. Use Coastline's efficiency table.
+
+a) Find the working days for crews of 1 to 5.  
+b) Without the efficiency loss, a crew of 4 would need 120 ÷ 40 = 3 days. How many does it really need?
+
+______________________________________________
+
+**Task 10** (level 2). A drywall crew hangs 15 m² of board per worker-hour. A suite has 450 m² of board. A crew of 3 works 8-hour days. Labour costs $48.00 an hour (made up for practice).
+
+a) How many worker-hours is the job?  
+b) How many working days?  
+c) What is the labour cost?
+
+______________________________________________
+
+## More practice online
+
+Turn crew-hours into days with an efficiency table, roll up an estimate by WBS and find the wrong subtotal, and turn a quantity and a production rate into hours, days and cost.
+
+<div class="practice" data-gen="numeracy-crew-days" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-wbs-rollup" data-form="dollars" data-count="3" data-level="1-2"></div>
+
+<div class="practice" data-gen="numeracy-production-duration" data-count="4" data-level="1-3"></div>
+
+## How your work is checked
+
+Tasks 4 and 6 are checked with the [Math working rubric](../../../rubrics/math-working.html), with one of its take-off rows added: Scope list. Your contingency is checked on the Rounding line: taken from the company's rule and added once, at the end. Score yourself on the rubric before you hand your work in.

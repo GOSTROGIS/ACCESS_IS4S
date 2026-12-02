@@ -149,3 +149,92 @@ ______________________________________________
 3. Name two things a client email should have that a quick crew text might not.
 4. What should you do after someone asks you on the phone to change the work?
 5. What does BC's Motor Vehicle Act say about texting while driving?
+
+## From a conversation to an email, and fixing a casual one
+
+Often the facts do not come as a neat list. You get them in a quick talk with the super at the trailer, then you write them up for the crew. You have two jobs: pull out only what the crew needs, and spot anything that belongs in a different message.
+
+1. Underline every fact the reader needs to act: what, when, where, who, what to bring, who to call.
+2. Cross out what the reader does not need: chat, guesses and blame.
+3. Circle anything on another topic. Send it as its own message, so replies do not get mixed up.
+4. Write the email in this order: subject line, greeting, main point, details, what you need and by when, thanks, your name and contact.
+
+**Task 6** (level 2)
+Read this talk at **Kestrel Ridge Townhouses** (fictional) on Monday, November 16, 2026, at 3:40 pm. Lead hand **Rosa Martin** and superintendent **Glen Hart** are at the site trailer.
+
+> **Glen:** The Building D slab pour is off for Wednesday. The pump company can't get a truck here until Thursday.
+>
+> **Rosa:** Thursday the 19th, then. Same start?
+>
+> **Glen:** Crew on site by 7:15. First truck at 8:00.
+>
+> **Rosa:** Who do you want?
+>
+> **Glen:** Just your finishing crew, the four of you. The framers stay on Building C.
+>
+> **Rosa:** Where does the pump set up?
+>
+> **Glen:** North gate. Nobody parks along the north fence Wednesday night or Thursday.
+>
+> **Rosa:** Anything they need to bring?
+>
+> **Glen:** Rubber boots, knee boards and their own lunch. No food truck Thursday. Honestly, that pump outfit lets us down every time.
+>
+> **Rosa:** And if someone can't make it?
+>
+> **Glen:** They call you by 5:00 Wednesday so we can find someone. Oh, and the portable toilet service moved to Friday morning this week. Tell everybody.
+>
+> **Rosa:** Will do. How was the fishing?
+>
+> **Glen:** Caught two.
+
+Rosa's cell is 604-555-0147. Write Rosa's email to her finishing crew about the pour. Then say what you did with the portable toilet news, and what you left out.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+**Task 7** (level 2 to 3)
+**TJ Moreau** is an apprentice with **Coastline Steel Works** (fictional), which is building the stair railing for Building B at Kestrel Ridge. TJ sent this to the superintendent late at night.
+
+> **Subject:** hey
+>
+> **Sent:** Tuesday, November 17, 11:52 pm
+>
+> hey glen so the railing on the B stair is gonna be late lol. westline totally screwed us on the steel AGAIN, like what are those guys even doing over there. anyway im thinking if we could get 2 more days that would be sick, we'd be done for sure. also the welder in bay 2 is acting up. let me know whenever
+>
+> -tj
+
+The facts:
+
+- The railing was due to be finished on Friday, November 20.
+- The steel was due on Friday, November 13. It came on Tuesday, November 17, 2 working days late.
+- The posts are cut and welded. Left to do: weld the top rail (1 day), then prime and install (1 day).
+- TJ wants the new finish date to be Tuesday, November 24, and needs Glen's answer by Thursday, November 19.
+- TJ's phone is 604-555-0163.
+
+a) Name four problems with TJ's email.
+
+b) Rewrite it so Glen can say yes or no in one reply. Use one list. Leave out what does not belong, and say where it should go instead.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort the facts from a site talk into the email, a separate message or leave out, and put the parts of an email in order, with a new talk each time.
+
+<div class="practice" data-gen="writing-email-build" data-count="4" data-level="1-2"></div>
+
+## How your work is checked
+
+Tasks 3 to 7 are checked with the [Site document rubric](../../../rubrics/site-document.html). Your instructor also uses its **Email or text** add-on row: the subject line names the topic and the action, one topic per message, and anything off topic goes in a separate message. Use the questions at the end of the rubric page to check your emails before you hand them in.

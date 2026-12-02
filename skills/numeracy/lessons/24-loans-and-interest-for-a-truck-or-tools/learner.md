@@ -161,3 +161,9 @@ ______________________________________________
 3. A loan is paid with 48 payments of $250.00. The amount borrowed was $10,500.00. How much interest was paid?
 4. A shorter loan has a bigger payment. Does it usually cost more or less in total interest?
 5. What is the most interest a year that FCAC says lenders may charge by law?
+
+## Practice online
+
+Work out simple interest, the total to pay back and the rate, with new loans each time.
+
+<div class="practice" data-gen="numeracy-simple-interest" data-count="4" data-level="1-2"></div>

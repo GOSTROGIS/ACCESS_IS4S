@@ -1,6 +1,6 @@
 # Will the job run out of cash
 
-**Session:** Numeracy lesson 27 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 27 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator and the learner page. Run this lesson after lesson 23 (progress claims and holdback). Print Document A or project it. If the group has laptops, Tasks 1 to 4 can be built in a spreadsheet, one row per item and one column per month (Digital lesson 5). Check the *Builders Lien Act* holdback period on BC Laws on the day, as in lesson 23.
 
@@ -61,3 +61,10 @@ During this session we covered:
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - The method (monthly money in and out with holdback lag, supplier terms, payroll and GST remittances, the low month and the financing needed) follows an ACCESS review of BCIT construction management coursework on enterprise management. The scenario and all numbers in this lesson are new ACCESS material.
 - Kestrel Roofing Ltd., its claims, wages, remittance amounts, WorkSafeBC payment schedule, GST amounts, supplier terms and bank rules are fictional practice values. The WorkSafeBC amounts and the quarterly WorkSafeBC schedule are job data, not a rule. All results and the 2027 weekdays were checked in Python on 2026-11-08.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 4 to 8. No add-on rows.
+- Task line: on Task 4, a claim counted in the month it is billed instead of the month it is paid is a method error, not a slip. The "What it means" row applies to Task 6 (the limit to ask for) and Task 8 (the note to the bank).
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

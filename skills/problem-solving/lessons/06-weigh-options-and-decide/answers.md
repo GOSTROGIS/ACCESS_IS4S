@@ -94,3 +94,74 @@ e. New weights: price 30, delivery 40, certificates 20, distance 10.
 **Delta** wins now. Changing the weights changed the answer, so the weights must match what really matters on the job, and they should be set before anyone scores the suppliers.
 
 f. Example: "Delta Metals is the only supplier that meets the 5-day must and also scores highest of the two that are left, at 400 against Coastline's 340. It costs $250 more than Fraser ($4,450 − $4,200), but Fraser cannot deliver in time, and we should ask Delta to send the mill certificates with the steel so the paperwork is not late." Any two sentences that name the must, the scores and one cost or risk are accepted.
+
+## Task 8 (level 2-3)
+
+a. Examples:
+
+- **Fraser:** slowest delivery, 8 working days, and takes nothing back.
+- **Delta:** mill certificates come late unless asked for.
+- **Coastline:** the most expensive, $700 more than Fraser.
+- **Bridgeview:** $400 more than Fraser, and takes back only crates.
+
+b. 30 + 25 + 15 + 10 + 10 + 10 = **100**.
+
+c. **Fraser is out**: 8 working days misses the 5-day must. Delta (3), Coastline (5) and Bridgeview (4) meet it.
+
+d. Multiply each weight by the score, then add.
+
+- **Delta:** 30 × 4 + 25 × 5 + 15 × 2 + 10 × 5 + 10 × 5 + 10 × 3 = 120 + 125 + 30 + 50 + 50 + 30 = **405**
+- **Coastline:** 30 × 2 + 25 × 4 + 15 × 5 + 10 × 4 + 10 × 3 + 10 × 5 = 60 + 100 + 75 + 40 + 30 + 50 = **355**
+- **Bridgeview:** 30 × 3 + 25 × 4 + 15 × 5 + 10 × 4 + 10 × 4 + 10 × 2 = 90 + 100 + 75 + 40 + 40 + 20 = **365**
+
+e. **Delta** wins with 405. The winner did not change from Task 7 part d. Example: "Delta still wins, with 405, because it is local and scores well on the two new criteria. The new weights narrowed its lead and moved Bridgeview, the current way, ahead of Coastline."
+
+For comparison, Bridgeview with the Task 7 weights: 40 × 3 + 30 × 4 + 20 × 5 + 10 × 4 = 120 + 120 + 100 + 40 = 380, so in Task 7 part d it would have come second to Delta's 400 as well.
+
+f. Yes. The current way (365) beats **Coastline** (355), but not Delta (405). Delta beats the current way by 40 points, so changing suppliers is worth it on what the foreman said matters.
+
+## Check yourself 5
+
+So the weights show what really matters on the job, not which supplier someone already likes. If the weights are set after the prices are seen, it is easy, even without meaning to, to change them until a favourite wins. (Level 2)
+
+## Task 9 (level 3)
+
+a. Distances use (difference in x, difference in y) from the job site at (10, 10) and the school at (16, 4), times 50 m. The creek distance is (x − 1) × 50 m.
+
+| Lot | Distance to job | Distance to school | Distance to creek | Fails |
+|---|---:|---:|---:|---|
+| A | √(3² + 2²) × 50 = 180 m | √(3² + 4²) × 50 = 250 m | 600 m | **School: 250 m is less than 300 m** |
+| B | √(2² + 3²) × 50 = 180 m | 602 m | 350 m | Nothing |
+| C | √(1² + 4²) × 50 = 206 m | 559 m | 500 m | **Rent: $3,400 is over $2,900** |
+| D | √(4² + 2²) × 50 = 224 m | 539 m | 250 m | Nothing |
+| E | √(3² + 6²) × 50 = 335 m | 618 m | 600 m | Nothing |
+| F | √(6² + 7²) × 50 = 461 m | 602 m | 150 m | **Job: 461 m is more than 400 m** |
+
+Lot F in full: differences 10 − 4 = 6 squares and 10 − 3 = 7 squares. √(6² + 7²) = √(36 + 49) = √85 = 9.22 squares. 9.22 × 50 = 461 m.
+
+Every lot has at least 800 m² and a gate at least 4.5 m wide. **B, D and E pass every must.** A, C and F are out.
+
+b. They checked each direction on its own. The truck drives the straight line, and the rule is a straight line: √(300² + 350²) = 461 m, which is more than 400 m. Measuring along one grid direction makes a far lot look close.
+
+c. Multiply each weight by its score, then add.
+
+- **A:** 40 × 4 + 30 × 5 + 30 × 5 = 160 + 150 + 150 = **460**
+- **B:** 40 × 3 + 30 × 5 + 30 × 5 = 120 + 150 + 150 = **420**
+- **C:** 40 × 1 + 30 × 5 + 30 × 4 = 40 + 150 + 120 = **310**
+- **D:** 40 × 4 + 30 × 2 + 30 × 4 = 160 + 60 + 120 = **340**
+- **E:** 40 × 5 + 30 × 2 + 30 × 3 = 200 + 60 + 90 = **350**
+
+**A** has the highest total of all (460), but it failed the school must, so it was out before scoring. Of the lots that pass, **B** is highest (420), then **E** (350), then D (340).
+
+d. The top two are B and E. Example risks:
+
+| Lot | Risk | Likelihood | Impact |
+|---|---|---|---|
+| B | IF the ready-mix trucks are using the shared gate, THEN our deliveries wait in the street | High | High |
+| B | IF the plant's trucks track mud and gravel through the gate, THEN our stored material gets dirty | Medium | Low |
+| E | IF it rains hard, THEN the grass gets soft and trucks get stuck | Medium | High |
+| E | IF the lot is not lit, THEN material goes missing at night | Medium | Medium |
+
+**B is dropped.** Its shared gate is a high likelihood, high impact risk. The plant uses the gate all day, so it is likely, and blocked deliveries stop the job. No control is on offer, because the crew cannot change the plant's traffic. Other ratings are accepted if they are explained, but the shared gate must come out high and high, because the site notes say the plant uses it all day.
+
+e. **Lot E.** Example control: lay crushed gravel or ground mats from the gate to the unloading area before the first delivery, so trucks stay on firm ground after rain. Any control that lowers the likelihood or the impact of E's biggest risk is accepted.

@@ -137,3 +137,9 @@ ______________________________________________
 3. What is the difference between C and I?
 4. Can the same person be A and R on one task?
 5. How is a RACI chart different from the org chart in lesson 9?
+
+## Practice online
+
+Check new RACI charts against the three rules: find the rows that need fixing and name what is wrong with each one.
+
+<div class="practice" data-gen="collaboration-raci-check" data-count="4" data-level="1-2"></div>

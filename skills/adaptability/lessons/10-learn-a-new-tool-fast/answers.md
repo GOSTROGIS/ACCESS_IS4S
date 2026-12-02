@@ -96,3 +96,17 @@ c. Examples: check the mark at the fitting edge before pressing, not only after.
 3. Instruction and demonstration of the worker's work task or work process.
 4. The time for each try, and whether it passed the check.
 5. A failed joint or cut has to be redone, so it does not save any time.
+
+## Task 11 (level 1 to 2)
+
+a. **Follow.** The carpenter does the method exactly as checked.
+
+b. **Adjust.** She fits the method to the job, with the foreman's okay. Moving one hanger to clear a duct, while staying inside the spacing on the drawing and with the foreman's okay, is an adjustment to the job in front of her. The spacing itself is set by the drawing, so she does not change that.
+
+c. **Improve and teach.** He writes it down and shows others.
+
+d. **Follow.** The bolt pattern on the torque sheet is a spec sequence. Wanting to change it is not adjusting. At this stage he follows the sheet and asks why, which is what he did.
+
+e. **Adjust.** He fits the method to the job and checks with the foreman. If he writes up the new route and shows others, that would move into improve and teach.
+
+f. **Follow.** She does each step in order as the manual says.

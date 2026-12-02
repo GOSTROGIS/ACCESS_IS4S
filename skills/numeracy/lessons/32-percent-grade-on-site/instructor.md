@@ -1,6 +1,6 @@
 # Percent grade between two points on a site
 
-**Session:** Numeracy lesson 32 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 32 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator that has tan⁻¹ and a degree mode. Check that every calculator is in degree mode before Task 2. Print or project the code table from the learner page. Learners should have done lesson 16 (slope as "1 in" a number) and lesson 31 (elevations from a level). A sloped walkway, ramp or driveway near the building is useful for the opening.
 
@@ -67,3 +67,10 @@ Next session: lesson 33 finds values between the rows of a chart.
 - The drain and path grades, elevations and lots are made up for practice. They are not code minimums for drains.
 - Topic and method (rise over run, percent and degrees from two elevations) adapted from the instructor's own slope scripts written for a GIS programming course. No course wording or values were used.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Task marked: 6. No add-on rows.
+- Task line: in the "What it means" row, the note to the supervisor must say whether the walkway passes each limit and what to do next. Using the slope length as the run is a method error.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

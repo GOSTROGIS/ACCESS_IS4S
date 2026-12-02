@@ -72,3 +72,29 @@ The stake where the rod reads **0.9 m** is higher. A smaller rod reading means a
 ## Check yourself 5
 
 It compares the sum of the backsights minus the sum of the foresights with the last elevation minus the first elevation. If they are not equal, there is a mistake in the sums.
+
+## Task 6 (level 3)
+
+One square is 10 × 10 = 100 m², so area ÷ 4 = 25 m².
+
+| Station | Existing | Depth | Cut or fill | Weight | Weight × depth |
+|---|---:|---:|---|---:|---:|
+| A1 | 50.250 | +0.250 | cut | 1 | +0.250 |
+| A2 | 50.150 | +0.150 | cut | 2 | +0.300 |
+| A3 | 50.050 | +0.050 | cut | 1 | +0.050 |
+| B1 | 50.150 | +0.150 | cut | 2 | +0.300 |
+| B2 | 50.050 | +0.050 | cut | 4 | +0.200 |
+| B3 | 49.950 | −0.050 | fill | 2 | −0.100 |
+| C1 | 50.050 | +0.050 | cut | 1 | +0.050 |
+| C2 | 49.950 | −0.050 | fill | 2 | −0.100 |
+| C3 | 49.850 | −0.150 | fill | 1 | −0.150 |
+
+a) See the depth and cut or fill columns.
+
+b) See the weight column. Weights: 1 + 2 + 1 + 2 + 4 + 2 + 1 + 2 + 1 = 16 = 4 × 4 squares.
+
+c) Cut: 0.250 + 0.300 + 0.050 + 0.300 + 0.200 + 0.050 = 1.150. Cut = 25 × 1.150 = **28.75 m³**, about 28.8 m³. Fill: 0.100 + 0.100 + 0.150 = 0.350. Fill = 25 × 0.350 = **8.75 m³**, about 8.8 m³. Surplus: 28.75 − 8.75 = **20.0 m³** (bank volume).
+
+d) **3.** The inside corner of an L touches three grid squares.
+
+e) Example: "The pad has about 20 m³ more cut than fill (bank volume), so plan to haul that away, plus the swell, after we use the rest as fill on the low corner."

@@ -6,6 +6,7 @@
 <title>Read and draw a Gantt chart · Learner · Numeracy</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -880,7 +881,86 @@ d) Why is there no work on July 1?</p>
 <li>A bar runs from a Thursday to the next Tuesday with no holidays. How many working days is it?</li>
 <li>What is a baseline?</li>
 <li>Why do foremen use a three-week look-ahead and not only the full schedule?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../17-time-math-for-schedules/learner.html">← Lesson 17: Time math for schedules</a></li><li><a rel="next" href="../19-network-diagrams-and-logic/learner.html">Lesson 19: Network diagrams and schedule logic →</a></li></ul></nav>
+</ol>
+<h2>The weekly status update</h2>
+<p>Every Friday the foreman updates the schedule. For each activity that is under way, the foreman gives the <strong>working days remaining</strong>, not just a percent. "40% done" can hide a slow start. "3 days left" can be checked against the crew on site.</p>
+<p><strong>Day numbers.</strong> In this section a day number counts working days finished. The <strong>status date</strong> "end of day 12" means 12 working days of the job are done, and work goes on again on day 13.</p>
+<ul>
+<li><strong>Forecast finish</strong> = status day + days remaining</li>
+<li>If only a percent is given: days remaining = duration × (1 − percent ÷ 100), rounded <strong>up</strong>. A percent of the work, not a percent of the time that has gone by.</li>
+<li><strong>Finish variance</strong> = forecast finish − baseline finish. A plus answer is late, a minus answer is early.</li>
+<li>Watch the sign. In <a href="../29-is-the-job-on-budget/learner.html">lesson 29</a>, schedule variance subtracts the other way (earned value − planned value), so there a minus means behind.</li>
+</ul>
+<p><strong>Does a slip need reporting?</strong> It depends on the company's rule (job data) and the float (<a href="../21-float-and-the-critical-path/learner.html">lesson 21</a>). A 1-day slip on a <strong>critical</strong> activity moves the finish date, so it is always reported. A 1-day slip on an activity with 3 days of float does not move the finish. If it is also inside the company's reporting threshold, the foreman notes it on the schedule and keeps an eye on it.</p>
+<p><strong>Rebaselining.</strong> The baseline only changes after an <strong>approved change</strong>, for example the owner adds a room and the new dates are agreed. The foreman never redraws the baseline to hide a slip. When a new baseline is saved, keep the old one too, so anyone can see what changed and why.</p>
+<p><strong>Who gets which printout.</strong> The owner wants the milestones and the finish date. The super needs the full schedule with its logic and float. The crew needs the next few weeks of its own work.</p>
+<h3>Worked example: one activity</h3>
+<p>Frame walls has a duration of 8 days and a baseline finish at the end of day 20. At the status date, the end of day 15, the foreman says 6 working days are left.</p>
+<ol>
+<li>Forecast finish: 15 + 6 = <strong>end of day 21</strong>.</li>
+<li>Finish variance: 21 − 20 = <strong>+1 day</strong>, so 1 day late.</li>
+<li>Frame walls is critical, so the slip is reported.</li>
+</ol>
+<p>If the foreman had only said "30% done": days remaining = 8 × (1 − 30 ÷ 100) = 8 × 0.70 = 5.6, rounded up to 6. The same forecast.</p>
+<p><strong>Task 8</strong> (level 2). The garage schedule at the status date, the <strong>end of day 12</strong>. The company's rule (job data): report every slip on a critical activity, and any other slip of 2 days or more, or bigger than the activity's float.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Activity</th>
+<th style="text-align: right;">Duration (days)</th>
+<th style="text-align: right;">Baseline finish (day)</th>
+<th>Critical?</th>
+<th style="text-align: right;">Total float (days)</th>
+<th>Status at end of day 12</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A Frame walls</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">14</td>
+<td>Yes</td>
+<td style="text-align: right;">0</td>
+<td>3 days remaining</td>
+</tr>
+<tr>
+<td>B Rough-in electrical</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">13</td>
+<td>No</td>
+<td style="text-align: right;">3</td>
+<td>2 days remaining</td>
+</tr>
+<tr>
+<td>C Install windows</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">16</td>
+<td>No</td>
+<td style="text-align: right;">1</td>
+<td>25% complete</td>
+</tr>
+<tr>
+<td>D Hang exterior doors</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">13</td>
+<td>No</td>
+<td style="text-align: right;">2</td>
+<td>50% complete</td>
+</tr>
+</tbody>
+</table></div>
+<p>a) Find the days remaining for C and D.<br />
+b) Find each activity's forecast finish and finish variance.<br />
+c) Which slips must be reported? Explain each one.<br />
+d) The super wants to redraw the baseline so activity A shows no slip. What should the foreman say?</p>
+<hr />
+<p><strong>Task 9</strong> (level 1-2). Match each printout to the person who gets it: the owner, the super, the framing crew.</p>
+<p>a) The full schedule, with every activity, its links and its float<br />
+b) A one-page list of milestones: footings poured, roof on, garage complete<br />
+c) The next three weeks of framing work, with dates and material deliveries</p>
+<h2>Practice online</h2>
+<p>Forecast an activity's finish from a status update and find its finish variance against the baseline.</p>
+<div class="practice" data-gen="numeracy-status-update" data-count="4" data-level="2"></div></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../17-time-math-for-schedules/learner.html">← Lesson 17: Time math for schedules</a></li><li><a rel="next" href="../19-network-diagrams-and-logic/learner.html">Lesson 19: Network diagrams and schedule logic →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

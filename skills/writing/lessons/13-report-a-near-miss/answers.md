@@ -90,3 +90,51 @@ A good answer describes the wedged switch as a fact, not as one person's fault, 
 3. Sample: "The toe board was taken off and not put back." Add the time, place and length if you know them, for example "At 11:30 am a 2.4 m section of toe board was taken off the east edge and not put back." (level 2)
 4. A person must not intentionally remove, impair or make ineffective a safeguard that protects workers, except as the Regulation allows (level 2).
 5. 604.276.3100. Yes, you can report anonymously (level 1).
+
+## Task 6 (level 3)
+
+Sample report:
+
+> **To:** Lena Price, Yard Supervisor
+>
+> **From:** Kim Ortiz, Yard Lead
+>
+> **Date:** 2026-11-18
+>
+> **Subject:** Forklift hit the aisle 6 rack on November 18: findings and recommendations
+>
+> **Summary.** At about 6:50 am on November 18, a forklift backing out of aisle 6 hit the end of the pallet rack. A bag of mortar fell onto a worker's hand and bruised it. The main causes were two burnt-out lights over the aisle and no spotter guiding the reverse. We recommend fixing the lights, using a spotter every time, and keeping aisle 6 closed until the rack is inspected.
+>
+> **What happened.**
+>
+> 1. About 6:50 am: Dev Singh was backing a forklift with a load of plywood out of aisle 6. The forklift hit the end upright of the pallet rack (see Figure 1).
+> 2. The bump knocked a bag of mortar off the other side of the rack onto the hand of Mo Tremblay, who was stacking mortar there.
+> 3. 7:00 am: aisle 6 was taped off.
+> 4. 7:05 am: the first aid attendant checked Mo's hand. It was bruised. He did not need a doctor.
+>
+> **Why it happened.**
+>
+> - It was still dark, and two of the four lights over aisle 6 have been out since last week (see Figure 1).
+> - Dev said he could not see the end of the rack while backing.
+> - No spotter was guiding the forklift. The yard rule is that a spotter guides any forklift backing in aisle 6.
+> - The end upright of the rack is now bent about 20 mm.
+>
+> **Conclusion.** The forklift hit the rack because the end of the aisle could not be seen in the low light and no spotter was guiding the reverse. These are problems with the lights and with how the yard rule is followed, not one person's fault.
+>
+> **Recommendations.**
+>
+> 1. Owen Tran replaces the two burnt-out lights over aisle 6 by end of day, Wednesday, November 18.
+> 2. Lena Price books the rack supplier to inspect the bent upright by Thursday, November 19. Aisle 6 stays closed, and no load goes on that rack, until it passes.
+> 3. Kim Ortiz reminds every forklift driver of the aisle 6 spotter rule at the start-of-shift meeting on Thursday, November 19.
+> 4. Owen Tran adds the yard lights to the weekly maintenance check, starting Monday, November 23.
+>
+> **Figure 1. Aisle 6, looking north**, a plan sketch: the pallet rack along the aisle, the bent end upright marked with an X, an arrow showing the forklift backing out, the four lights with the two that were out circled, and the spot where Mo was standing on the far side of the rack.
+
+What a good answer does:
+
+- The summary comes first but was written last. It covers what happened, the causes and the fixes in three or four sentences.
+- What happened is in time order and is only facts. Why it happened is kept apart from it.
+- The guess that Dev was rushing is left out, or marked: "Possible cause, not confirmed: the 7:30 delivery truck was waiting."
+- The conclusion names conditions and the rule not being followed, and blames no one.
+- Every recommendation has one owner and a date. "Be more careful" is not a recommendation.
+- The figure has a number and a title, is labelled, and the text points to it.

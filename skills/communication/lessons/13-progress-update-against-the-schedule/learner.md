@@ -196,3 +196,40 @@ ______________________________________________
 3. Name the five parts of a progress update.
 4. Why report a delay early, even if you might catch up?
 5. How does an update change for the owner compared with your foreman?
+
+## Three lines that keep an update honest
+
+The five parts tell people where the job stands. Three more lines stop an update from hiding a problem. Add them when you report to a superintendent or an owner.
+
+**1. Count finished units. Do not guess a percent.** "About 60 percent" is a guess. "31 of 48 boxes roughed in" is a count anyone can check. Count what is finished, compare it with what the plan says should be finished by today, and say both numbers. Never call a job "green" or "on track" when the forecast misses the date. [Numeracy lesson 36](../../../numeracy/lessons/36-count-finished-units-burn-up-and-burndown/learner.html) shows how to turn daily counts into a forecast finish day.
+
+**2. One cost line.** Say it in this shape:
+
+> "We are $___ over (or under) on the work done, and the forecast at the finish is $___."
+
+The first number compares what the finished work was budgeted to cost with what it has cost so far. The second says where the money ends up if nothing changes. [Numeracy lesson 29](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html) shows how both numbers are worked out.
+
+**3. One site line.** "Any spills, complaints or waste issues this week?" Say "none" if there were none. If there was one, say what it was and what was done. Owners and neighbours hear about these anyway. It is better that they hear it from you first.
+
+**Example.** The garage framing from the worked example, with the three lines added:
+
+> "Framing is one day behind. We've stood 12 of 24 wall panels, and the plan was 18 by today. On cost, we're $300 over on the work done, and the forecast at the finish is $600 over the framing budget. Site: no spills, one complaint from the neighbour about the 7:00 start, and I've moved the saw to the far side of the slab."
+
+**Task 11** (level 3) **Three honest lines.** Add the three lines to your Task 7 update for the duplex. Use this job data:
+
+- The rough-in is 48 electrical boxes. 12 are roughed in. The plan says 36 should be done by the end of day 12.
+- The budget for the rough-in is $4,800. The finished boxes were budgeted at $1,200. The rough-in has cost $1,650 so far.
+- The estimator's forecast at the finish is $6,600.
+- This week: no spills, one complaint from the neighbour about a truck blocking her driveway, and the panel packaging went to cardboard recycling.
+
+______________________________________________
+
+______________________________________________
+
+**Task 12** (level 3) **The handrail cost line.** In [Numeracy lesson 29](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html), worked example 2, the handrail has a budget of $7,000. At the end of week 2 the finished work is worth $3,500 of budget, the actual cost is $4,000, and the forecast at the finish is $8,000. Write the cost line.
+
+______________________________________________
+
+## How your work is checked
+
+Your written updates in Tasks 7, 8 and 9 are checked with the [site document rubric](../../../rubrics/site-document.html), and Task 7 again once you add the three lines in Task 11. Your spoken update in Task 10 is checked with the [short talk rubric](../../../rubrics/short-talk.html). Read both before you start, and score your own update on them first.

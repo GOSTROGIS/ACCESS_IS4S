@@ -71,3 +71,42 @@ New finish time: 10:00 + 2 hours = **12:00 noon**. Tell the supervisor the new f
 2. Multiplication first: 3 × 10 = 30, then 5 + 30 = **35**. (Level 1)
 3. Any two of: setup, cleanup, breaks, travel, waiting for material. (Level 1)
 4. That it is set for a.m. or p.m. correctly and on the right day, that the sound is on, and that the phone is charged. (Level 2)
+
+## Task 7 (level 1-2)
+
+a.
+
+| Activity | Stage |
+|---|---|
+| Agree on the price with the owner | **Start** |
+| Order the lumber | **Plan** |
+| Book the footing inspection | **Plan** |
+| Pour the footings | **Do** |
+| Fasten the deck boards | **Do** |
+| Compare the finished height with the drawing | **Check** |
+| Hand the owner the stain product sheet | **Close** |
+| Write down what went well and what to change next time | **Close** |
+
+Booking the inspection may also be called "check" if the learner means the inspection itself. Accept it with that reason.
+
+b.
+
+- 25 identical brackets: **build one, check it**, then make the rest. A mistake in the first one would repeat 25 times.
+- Floor under old linoleum: **open up and look first.** Lift a small piece and see what is under it before planning the whole job.
+- "Something nice" with no drawing: **show a sample first.** The client has not decided what they want. A sketch or a sample comes before the plan.
+- Shed from stamped drawings: **plan it all up front.** What and how are both clear.
+
+## Task 8 (level 2-3, stretch task)
+
+a. and b.
+
+| Need | Have | Gap | How we close it |
+|---|---|---|---|
+| 1 worker with a fall protection ticket on the ledge | 0 | 1 | **Borrow** the ticketed worker from the other crew on Thursday, or **reschedule** the ledge work to Thursday. |
+| 1 rotary hammer | 0 | 1 | **Rent** it for one day, booked for the same day as the ledge work. |
+| 8 anchors | 10 | None (2 spare) | Nothing to do. Keep the spares in case one does not set. |
+| Harnesses and lanyards for the workers on the ledge | 2 | None, if no more than 2 people are on the ledge at once | Nothing to buy. Check both before use. If 3 people must be on the ledge, borrow or rent a third. |
+
+Other sound choices are accepted. Hiring a ticketed worker from a labour supplier is also a fair answer.
+
+c. **The ticketed worker.** Nobody may work on the ledge until a worker with the ticket is there, and the only one available is free next Thursday. The rotary hammer can be rented for any day, so it is booked to match. The canopy can still be up by the end of next week.

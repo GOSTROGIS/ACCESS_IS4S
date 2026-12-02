@@ -1,6 +1,6 @@
 # Read a tender package
 
-Session 21 of 26 in the Reading lessons · 90 minutes
+Session 21 of 29 in the Reading lessons · 90 minutes
 
 **Before the session:** learners need a calculator. This lesson follows the drawing lessons 11 to 18. It uses drawing scales from Reading lesson 14 and the London Square spec table of contents met in Reading lesson 18. Print Documents A to E, one set per pair, so learners can lay them side by side.
 
@@ -8,7 +8,7 @@ Session 21 of 26 in the Reading lessons · 90 minutes
 
 Welcome learners. Hold up two pieces of paper. Say: "This drawing says the counter is 600 deep. This one says 650. The cabinets are being built today. Which one do you build?" Let learners argue for a minute. Then tell them every good tender package answers that question in writing, and today they will learn where to look.
 
-This is session 21 of 26 in the Reading lessons. It runs 90 minutes.
+This is session 21 of 29 in the Reading lessons. It runs 90 minutes.
 
 ## Objective (3 min)
 
@@ -70,3 +70,25 @@ Total time: 5 + 3 + 5 + 65 + 7 + 5 = 90 minutes.
 - MasterFormat section numbers and titles (Key idea 3), addenda becoming part of the bid documents, only written addenda changing the documents, and the bid form listing addenda: London Square specifications (teaching set issued for tender), section 00 01 10 Table of Contents, section 00 21 13 Instructions to Bidders (items 1.10, 1.19 and 1.20) and section 00 41 13 Bid Form, checked 2026-11-08. London Square is the teaching set used in Reading lesson 18. Its firm names are fictional, and no wording from it is reproduced here.
 - Alder & Moss Architects, the Riverside Tool Library, the tool library fit-out, all sheet numbers, dates, dimensions, spec excerpts and addenda in Documents A to E are fictional and were written for this lesson. The conflicts in Documents C and E are written in on purpose.
 - The topic list (drawings against specs, addenda, MasterFormat numbers, order of precedence) follows the lesson author's own answers to college construction-documents practice sheets. No wording was reused.
+
+## Extension: quote, proposal or RFI, and fair bidding (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. The learner page now ends with two more sections, "Quote, proposal or construction RFI?" (Task 9) and "Fair bidding" (Task 10), and a Practice online section.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the table aloud. Ask: "Who writes an RFI, the owner or the contractor?" Explain the pre-bid site walk. | E1 Follow the table and answer. | Learner page | 3 min |
+| E2 | Set Task 9. Take one answer per item from the room. | E2 Do Task 9. | Task 9 | 4 min |
+| E3 | Read "Fair bidding" aloud. Set Task 10 in pairs. Ask pairs: "What would you say on the phone in (c)?" | E3 Do Task 10 in pairs. | Task 10 | 5 min |
+| E4 | Go over the answers. | E4 Check answers. | answers.md | 3 min |
+| | | | **Total** | **15 min** |
+
+### Notes for the extension
+
+- **Teach the behaviour.** The "Fair bidding" section names no law on purpose. The point is what a worker does: refuse, and tell the boss. If learners ask whether it is illegal: the federal Competition Bureau says bid-rigging is a criminal offence under the *Competition Act* (see Sources). Questions about a real case go to the company's lawyer or the Competition Bureau, not the crew.
+- **Task 9 (c) and (f)** are the questions from Tasks 5 and 8 in this lesson. Learners should see that an RFI is something they send, not something they price.
+
+### Sources for the added sections
+
+- Bid-rigging (instructor note only, not on the learner page). Competition Bureau Canada, "Bid-rigging, price-fixing and other agreements between competitors: Common types of illegal agreements", https://competition-bureau.canada.ca/en/bid-rigging-price-fixing-and-other-agreements-between-competitors/bid-rigging-price-fixing-and-other-agreements-between-competitors-common-types-illegal-agreements, checked 2026-11-09: bid-rigging is "When two or more bidders submit bids that are reached by agreement or when two or more persons agree that at least one of them will not submit a bid or withdraw its bid", and "Under the Competition Act, it is a criminal offence to engage in an illegal agreement." The page links section 47 of the Act (Bid-rigging).
+- The requests in Task 9, the actions in Task 10 and the phone call in (c) are fictional and were written for this lesson. The learner page states no law, rate or rule. The topic list (quote, proposal and RFI, the pre-bid site visit, fair dealing with bidders) was checked against the PMBOK Guide and the GPM P5 standard for topics only. Nothing from them is quoted, adapted or redrawn.

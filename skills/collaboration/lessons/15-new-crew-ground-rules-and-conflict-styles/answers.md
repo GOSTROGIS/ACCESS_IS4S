@@ -70,3 +70,13 @@ Work it out together.
 ## Check yourself 5
 
 The process: how much paperwork, and in what form, before the plumbing was covered. It was not about the quality of the pipe work.
+
+## Task 9 (level 2)
+
+**Open task.** A good done list has four or five lines that anyone could check by looking or measuring, not by opinion. Sample for hanging a door: gap even at the top and sides, door closes and latches without a push, no rub on the frame, hardware tight, shims cut flush and the area swept.
+
+## Task 10 (level 1)
+
+**a)** Ready. All five checks pass.
+**b)** Not ready. The permit check fails: the insulation inspection has to pass before the board goes on, and it is not even booked. The card goes to Waiting on.
+**c)** Not ready. The material check fails: the rail is in the shop, not on site where it is needed.

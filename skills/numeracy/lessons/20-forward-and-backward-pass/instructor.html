@@ -20,7 +20,7 @@
   </div>
 </header>
 <main class="wrap">
-<nav aria-label="Lesson pages"><ul class="lesson-tabs"><li><a href="learner.html">Learner</a></li><li><a href="instructor.html" aria-current="page">Instructor<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a href="answers.html">Answers<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul><ul class="lesson-meta"><li>Level: 2-3</li><li>Time: 90 min</li><li>Components: Identify the mathematical information; Make connections between related pieces of mathematical information; Apply mathematical operations and tools you will need to answer the question; Interpret and evaluate the information; Share the mathematical information, results and implications</li></ul></nav><article class="prose"><p><strong>Session:</strong> Numeracy lesson 20 of 34. <strong>Total length:</strong> 90 minutes.</p>
+<nav aria-label="Lesson pages"><ul class="lesson-tabs"><li><a href="learner.html">Learner</a></li><li><a href="instructor.html" aria-current="page">Instructor<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a href="answers.html">Answers<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul><ul class="lesson-meta"><li>Level: 2-3</li><li>Time: 90 min</li><li>Components: Identify the mathematical information; Make connections between related pieces of mathematical information; Apply mathematical operations and tools you will need to answer the question; Interpret and evaluate the information; Share the mathematical information, results and implications</li></ul></nav><article class="prose"><p><strong>Session:</strong> Numeracy lesson 20 of 46. <strong>Total length:</strong> 90 minutes.</p>
 <p><strong>Before the session:</strong> learners need pencils, erasers and a calculator. Print the blank garage network from Task 2 on 11 × 17 paper, one per learner. Learners should bring their garage network from lesson 19, Task 3. Decide now that the class uses the day-0 rule from the learner page, and say so on the board at the start: ES of the first activity is 0, EF = ES + Dur, and a plain FS successor starts at the predecessor's EF.</p>
 <h2>Opening (5 min)</h2>
 <p>Welcome learners. Show the garage predecessor table. Ask: "The owner wants to know how long this garage takes. Can you add up all the durations?" Let someone add them: 2 + 2 + 1 + 1 + 1 + 10 + 2 + 1 + 2 + 4 + 3 + 2 + 1 = 32 days. Then say the real answer is 20 working days, because the trusses, the plumbing and the overhead door happen at the same time as other work. Say: "Adding durations does not work. Today you learn the method the software uses." Tell learners this is session 20 of the Numeracy set, and it runs 90 minutes.</p>
@@ -133,7 +133,46 @@
 <li>Every ES, EF, LS, LF and TF in this lesson was computed by a critical path script written for this lesson set and cross-checked against a second, independent CPM engine run locally on the same networks and calendars. All values and dates matched. The node box diagrams were drawn by script from the computed numbers.</li>
 <li>The deck, garage, drywall and washroom jobs and their companies are made up for practice.</li>
 <li>Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.</li>
-</ul></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../19-network-diagrams-and-logic/instructor.html">← Lesson 19: Network diagrams and schedule logic<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../21-float-and-the-critical-path/instructor.html">Lesson 21: Float and the critical path →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
+</ul>
+<h2>Extension: when the owner sets the finish date (15 min)</h2>
+<p>Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.</p>
+<p>It goes with the section "When the owner sets the finish date" at the end of the learner page. It also works as the opening of lesson 21, where crashing recovers the days.</p>
+<p>The key ideas on the learner page say "No TF is negative." That sentence is right for a backward pass that starts from the job's own calculated finish, which is what Tasks 1 to 6 do. This section shows the other case: when the owner's required finish is earlier, the backward pass starts from the owner's date and the critical path shows negative float. Say this plainly so learners do not think the two statements disagree.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Instructor activities</th>
+<th>Learner activities</th>
+<th>Resources</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E1</td>
+<td>Teach the backward pass from a required finish. Work activity 12 on the board: LF 17, LS 15, TF 15 − 18 = −3.</td>
+<td>E1 Follow the board working.</td>
+<td>Learner page, garage network</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Assign Task 7. Check the burst at 11 (take the smallest LS of 12 and 13). Discuss part d): the trusses now have 0 float, so once the 3 days are recovered they become critical.</td>
+<td>E2 Complete Task 7.</td>
+<td>Garage network</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>15 min</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sources for the added sections.</strong> The required finish is made up for practice. LF, LS and TF from day 17 were computed with a Python script on the lesson's own garage network and checked on 2026-11-09. Negative float from an imposed finish is general scheduling practice, described in ACCESS's own words.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../19-network-diagrams-and-logic/instructor.html">← Lesson 19: Network diagrams and schedule logic<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../21-float-and-the-critical-path/instructor.html">Lesson 21: Float and the critical path →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

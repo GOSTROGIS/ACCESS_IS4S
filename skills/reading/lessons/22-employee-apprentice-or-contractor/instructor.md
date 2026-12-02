@@ -1,6 +1,6 @@
 # Employee, apprentice or contractor
 
-Session 22 of 26 in the Reading lessons · 75 minutes
+Session 22 of 29 in the Reading lessons · 75 minutes
 
 **Before the session:** have the CRA guide "Employee or Self-employed?" (RC4110) and the BC Employment Standards page "Employee or independent contractor" ready to show on the screen. The addresses are under Sources. Check that both pages still say what Key ideas 2 to 6 say, and that WorkSafeBC still calls its optional coverage "Personal Coverage".
 
@@ -8,7 +8,7 @@ Session 22 of 26 in the Reading lessons · 75 minutes
 
 Welcome learners. Read Document B out loud as if it just came in on your phone. Ask: "Thirty an hour cash. Who would take it?" Many hands will go up. Ask: "What do you think you might be giving up?" Collect a few ideas without judging. Tell learners that today they will read two offers side by side and work out what each one really is.
 
-This is session 22 of 26 in the Reading lessons. It runs 75 minutes.
+This is session 22 of 29 in the Reading lessons. It runs 75 minutes.
 
 Be clear with learners: this lesson teaches reading. It is not legal or tax advice. For a real question, they can ask the CRA, BC Employment Standards or SkilledTradesBC (Key idea 6). Some learners may have done cash work. Keep the tone practical, not blaming.
 

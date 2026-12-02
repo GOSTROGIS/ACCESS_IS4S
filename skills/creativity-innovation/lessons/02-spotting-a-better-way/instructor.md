@@ -1,6 +1,6 @@
 # Spotting a better way on the job site
 
-Session 2 of 12 in the Creativity and Innovation lessons. Total length 60 minutes.
+Session 2 of 14 in the Creativity and Innovation lessons. Total length 60 minutes.
 
 ## Opening (5 min)
 
@@ -60,3 +60,19 @@ During this session we covered:
 - Creativity and innovation component 2, "Identify opportunities for you to innovate", with "Challenge norms, habits, and preconceptions where appropriate" and "Identify artificial constraints", and component 1, "Use your imagination and curiosity": Government of Canada, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 - Joint health and safety committee needed at a workplace with 20 or more workers, worker health and safety representative at a workplace with more than 9 but fewer than 20 workers, and the committee's role in dealing with workers' health and safety concerns and making recommendations: WorkSafeBC, "Joint health & safety committees and worker health & safety representatives", https://www.worksafebc.com/en/health-safety/create-manage/joint-health-safety-committees, checked 2026-11-06.
 - Ridgeline Framing Ltd. and Coldwater Mechanical, their sites and all numbers in the examples are fictional and written for this lesson.
+
+## Extension: Can the next person fix it? (20 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a section on designing for service, Tasks 6 to 8 and a practice online set.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the five service checks: clearance, isolation valves on both sides, a union or flange on each side, an access panel, a labelled junction box. Walk through the two Inlet Mechanical layouts and the check table. Stress that the 600 mm is job data from a fictional manual, and the real number always comes from the manual for the unit. | Follow along. Say which layout looks neater and which one can be fixed. | Learner page, a real pump or valve manual if available | 7 min |
+| E2 | Set Task 6. | List the work needed to reach the motor in Layout A. | Learner page | 3 min |
+| E3 | Set Task 7. Ask two learners to show their improved sketch. | Sketch or list the changes to Layout A. | Learner page, grid paper | 6 min |
+| E4 | Set Task 8. Learners who finish start the practice online. | Write two questions for the lead hand. Start the practice online. | Learner page, devices if available | 4 min |
+| **Total** | | | | **20 min** |
+
+### Sources for the added sections
+
+- Inlet Mechanical, the pump layouts and the 600 mm clearance are fictional and written for this lesson. The clearance is job data from a fictional manual, not a code requirement.

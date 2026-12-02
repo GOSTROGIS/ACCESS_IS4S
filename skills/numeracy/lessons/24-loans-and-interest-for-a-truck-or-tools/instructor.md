@@ -1,6 +1,6 @@
 # Loans and interest for a truck or tools
 
-**Session:** Numeracy lesson 24 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 24 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. Bring HP 10bII+ calculators for Task 8 if the class has them. Run this lesson after lesson 3 (credit card interest), which introduces one month of interest and the TVM keys. Open the two FCAC pages listed under Sources on the projector.
 

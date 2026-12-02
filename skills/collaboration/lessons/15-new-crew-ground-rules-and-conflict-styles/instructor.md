@@ -1,12 +1,12 @@
 # A new crew's rough start with ground rules and conflict styles
 
-**Collaboration lesson 15 of 15 · 75 min · Level 2-3**
+**Collaboration lesson 15 of 21 · 75 min · Level 2-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 15 of 15. This session runs 75 minutes. It builds on lesson 5 (resolving conflict), lesson 8 (respectful workplaces) and lesson 12 (disagreeing with a lead hand).
+Welcome learners to session 15 of 21. This session runs 75 minutes. It builds on lesson 5 (resolving conflict), lesson 8 (respectful workplaces) and lesson 12 (disagreeing with a lead hand).
 
 Hook: "Think of the first week of any new crew, team or class you joined. How did people act on day one? How did they act in week three?" Take two or three answers. Draw a line on the board from "polite" to "friction" to "settled". Today is about getting through the friction faster, and about one fight that cost a company $41,000 in held payments.
 
@@ -38,7 +38,7 @@ By the end of the session, learners will be able to:
 | 2.5 | Run Task 7 in threes with an observer. Switch roles once. Take two agreed changes | Role-play, observe, switch | Learner page | 12 min |
 | 2.6 | Set Task 8 and give time for Check yourself | Reflect on their own crew, answer the five questions | Learner page, answers page | 6 min |
 | 3.1 | Ask the post-assessment questions | Answer aloud or on paper | Whiteboard | 5 min |
-| 3.2 | Summary and close of the Collaboration series | Name one ground rule they will suggest on their next crew | None | 4 min |
+| 3.2 | Summary of the Collaboration series so far | Name one ground rule they will suggest on their next crew | None | 4 min |
 | | | | **Total** | **75 min** |
 
 ## Post-assessment (5 min, step 3.1)
@@ -56,7 +56,9 @@ During this session we covered:
 - the five conflict habits and when each one fits
 - a paperwork conflict on site: process versus personal, what each side needs, and agreeing a change
 
-Across the fifteen Collaboration sessions we covered doing your share, working styles, respecting differences, checking assumptions, resolving conflict, building as a team, learning from a journeyperson, respectful workplaces, who does what on a site, working around other trades, huddles and handovers, disagreeing well, RACI charts, how the job was bought, and getting a new crew through its rough start.
+Across the first fifteen Collaboration sessions we covered doing your share, working styles, respecting differences, checking assumptions, resolving conflict, building as a team, learning from a journeyperson, respectful workplaces, who does what on a site, working around other trades, huddles and handovers, disagreeing well, RACI charts, how the job was bought, and getting a new crew through its rough start.
+
+Next session: running the job board and the daily stand-up.
 
 ## Notes for the instructor
 
@@ -74,3 +76,16 @@ Across the fifteen Collaboration sessions we covered doing your share, working s
 - The five conflict habits are taught in Collaboration lesson 5 of this program. The "fits when" table is ACCESS guidance written for this lesson, not a rule from an outside source.
 - Government of Canada, "Skill components and proficiency levels" (Collaboration component 1 part "Encourage supportive and cooperative behaviours, language, attitudes, and approaches", component 3 parts "Anticipate and address interpersonal barriers" and "Discuss, negotiate, and resolve difficult interactions in a sensitive and helpful manner", component 6 part "Reflect on team performance"): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08
 - Northgate Construction, Silverline Mechanical, Dale, Priya, Sonia, the quality plan, the hold point routine and all amounts are fictional and written for this lesson.
+
+## Extension: agree what ready and done mean (15 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It uses the section "Agree what ready and done mean" and Tasks 9 and 10 at the end of the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask, "Have you ever argued about whether something was finished?" Teach the ready list (Adaptability lesson 9), the done list for a framed wall and the speak-up rule | Read along, ask questions | Learner page | 5 min |
+| E2 | Set Tasks 10 and 9. Ask two learners to read their done lists and the class to say whether each line can be checked | Decide ready or not, write a done list | Learner page | 7 min |
+| E3 | Give time for Practice online | Try the online practice | Computers or phones | 3 min |
+| | | | **Total** | **15 min** |
+
+Notes: the ready checks are the five from Adaptability lesson 9. "The trade before us is finished" is part of the area check here. The speak-up rule is a ground rule, not a policy. It never replaces the duty to report unsafe conditions right away (lesson 11).

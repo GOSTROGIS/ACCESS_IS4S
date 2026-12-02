@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 1 of 16 in Problem Solving. Length: 60 min.**
+**Session 1 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Write two words, one under the other, on the flip chart: **NEW** and **DEER**. Say: "Rearrange the letters in these two words to spell one word. Stand up when you have it." Give about a minute, then confirm RENEWED. Now write **NEW** and **DOOR** and give the same instruction: "Rearrange the letters in these two words to spell one word." After a minute, write ONE WORD on the flip chart.
 
@@ -62,3 +62,18 @@ During this session we covered:
 - WorkSafeBC, OHS Regulation Part 3, section 3.10 Reporting unsafe conditions (a person who sees an unsafe condition must report it as soon as possible to a supervisor or the employer): https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities, checked 2026-11-06
 
 All companies, addresses, people and work orders in this lesson are fictional.
+
+## Extension: say what the problem causes and what it costs (20 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. Tasks 6 and 7 can also be reviewed as homework.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three-part statement and the cost formula with the band saw example. Show that the cost line has only multiplication, so the order does not change the answer. | E1 Follow along and check $1,440 and $360 with a calculator. | Learner page, calculator | 6 min |
+| E2 | Assign Task 6. Ask two learners to read their statement and check that it has no fix in it. | E2 Complete Task 6. | Learner page, calculator | 7 min |
+| E3 | Assign Task 7 (level 3) in pairs. Draw three columns on the board: people, method, tools. | E3 Complete Task 7 and place each item in a column. | Learner page, board | 7 min |
+| | | | **Total** | **20 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 1 (identify the goals and objectives you need to achieve) and component 3 (break down the issue into smaller parts): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Coldwater Fabrication, Riverbend Framing, the wages, blade prices, times and counts are fictional job data.

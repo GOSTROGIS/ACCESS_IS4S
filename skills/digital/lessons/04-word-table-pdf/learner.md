@@ -95,3 +95,86 @@ Construction adhesive	12	tube
 3. Why send a PDF instead of the Word file to a supplier?
 4. Why keep the Word file after you make the PDF?
 5. Name one thing to check when you open the PDF.
+
+
+## Measure on a PDF drawing
+
+Estimators and foremen often get drawings as PDFs, not paper. A PDF reader can measure on screen, but only after you tell it the drawing's scale. Set it wrong and every length is wrong by the same amount, so the order is wrong too.
+
+### Set the scale, measure, then check
+
+1. **Set the scale.** Use the scale bar, or a long written dimension. Measure it with the tool, then tell the tool what that length really is. A long length gives a better setting than a short one.
+2. **Measure.** Click the start and the end of each line. Zoom in so your clicks land on the line ends.
+3. **Check.** Measure a second written dimension. If the tool shows the same number as the drawing, the setting is right. If not, set the scale again.
+
+A written dimension still wins over a measured one. Measuring is for lengths the drawing does not give. See [Reading lesson 14](../../../reading/lessons/14-drawing-scales/learner.html), Tasks 8 to 10.
+
+In Adobe Acrobat (checked on Adobe's help pages, 2026-11-09), the tool is under **All tools** > **Measure object** > **Measuring tool**. To set the scale, select the tool, right-click on the page and choose **Change Scale Ratio and Precision**. In the free Acrobat Reader the tool only works if the person who made the PDF turned measuring on. Other PDF readers have their own measuring tool. Look for its scale or calibrate setting.
+
+The practice PDF below does not turn on measuring in the free Reader. Use Acrobat, another PDF reader with a measuring tool, or print it at **Actual size** and measure against the scale bar.
+
+### Printing changes the scale
+
+A PDF drawing is only at its scale on paper when it prints at **Actual size**. A print setting that shrinks the page to fit the paper (in Acrobat, **Fit**) makes everything smaller, and the scale written on the sheet is no longer true. The scale bar shrinks with the drawing, so it still works. A ruler set to the written scale does not.
+
+### The practice plan
+
+Open [site-plan-practice.pdf](site-plan-practice.pdf). It is a storage yard plan made by ACCESS for practice. The yard is fictional. The picture below is a preview only. It is not to scale on your screen, so do not measure it.
+
+<div class="figure-art">
+<svg viewBox="0 0 600 420" width="100%" role="img" aria-labelledby="dg04-plan-title" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title id="dg04-plan-title">Storage yard fence plan: a 40 m by 30 m lot with fence A along the north side, fence B down the east side and fence C down the west side, a 15 m shop in the middle, a 10 m scale bar and a north arrow. Preview only, not to scale on screen.</title>
+<rect x="0" y="0" width="600" height="420" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="400.0" height="300.0" fill="none" stroke="#6b6b6b" stroke-width="1.5" stroke-dasharray="8 5"/>
+<rect x="140.0" y="180.0" width="150.0" height="100.0" fill="#eeeae2" stroke="#222222" stroke-width="2"/>
+<text x="215.0" y="237.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#222222">SHOP</text>
+<line x1="60.0" y1="70.0" x2="420.0" y2="70.0" stroke="#b85c00" stroke-width="6"/>
+<line x1="420.0" y1="70.0" x2="420.0" y2="310.0" stroke="#b85c00" stroke-width="6"/>
+<line x1="60.0" y1="70.0" x2="60.0" y2="335.0" stroke="#b85c00" stroke-width="6"/>
+<text x="240.0" y="54.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#b85c00">FENCE A</text>
+<text x="453.0" y="190.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#b85c00" transform="rotate(90 453.0 190.0)">FENCE B</text>
+<text x="49.0" y="210.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#b85c00" transform="rotate(-90 49.0 210.0)">FENCE C</text>
+<line x1="40.0" y1="390.0" x2="440.0" y2="390.0" stroke="#222222" stroke-width="1.5"/>
+<text x="240.0" y="384.0" font-size="18" text-anchor="middle" fill="#222222">40.00</text>
+<line x1="140.0" y1="165.0" x2="290.0" y2="165.0" stroke="#222222" stroke-width="1.5"/>
+<text x="215.0" y="159.0" font-size="18" text-anchor="middle" fill="#222222">15.00</text>
+<text x="240.0" y="348.0" font-size="16" text-anchor="middle" fill="#6b6b6b">Existing gate and hedge, no new fence</text>
+<rect x="460" y="300" width="20" height="10" fill="#222222" stroke="#222222" stroke-width="1"/>
+<rect x="480" y="300" width="20" height="10" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<rect x="500" y="300" width="20" height="10" fill="#222222" stroke="#222222" stroke-width="1"/>
+<rect x="520" y="300" width="20" height="10" fill="#ffffff" stroke="#222222" stroke-width="1"/>
+<rect x="540" y="300" width="20" height="10" fill="#222222" stroke="#222222" stroke-width="1"/>
+<text x="460" y="330" font-size="16" text-anchor="middle" fill="#222222">0</text>
+<text x="560" y="330" font-size="16" text-anchor="middle" fill="#222222">10</text>
+<text x="580" y="330" font-size="16" text-anchor="middle" fill="#222222">m</text>
+<text x="460" y="290" font-size="16" font-weight="bold" fill="#222222">Scale bar</text>
+<line x1="530" y1="120" x2="530" y2="60" stroke="#222222" stroke-width="3"/><path d="M520,78 L530,58 L540,78 z" fill="#222222"/>
+<text x="530" y="50" font-size="20" text-anchor="middle" font-weight="bold" fill="#222222">N</text>
+</svg>
+</div>
+
+**Task 7** (level 2) Open the practice PDF in a PDF reader that has a measuring tool.
+
+a) Set the scale from the scale bar. What length did the tool read for the 10 m bar before you set it, and what did you tell the tool?
+b) Check your setting on the 40.00 dimension. What does the tool show?
+c) Measure fences A, B and C. Write each length to one decimal place and the total.
+d) The fence on this job comes in 2.5 m panels (the supplier's size). Each run starts and ends at a post. How many panels does each run need, and how many in all?
+
+______________________________________________________________
+
+**Task 8** (level 3, stretch task) The office printed the plan with **Fit** selected, and the print settings show 90%. A helper lays a scale ruler set to 1:200 on fence A on the paper.
+
+a) How long is fence A on the paper, in mm? What length does the helper's ruler give?
+b) Why does the screen measure from Task 7 still read 36.0 m?
+c) How many panels short would the order be if all three fences were measured this way?
+d) Write two things the helper can do to get a true length from paper.
+
+______________________________________________________________
+
+[Numeracy lesson 44](../../../numeracy/lessons/44-take-off-a-small-foundation/learner.html) uses lengths like these in a full take-off.
+
+## Practice online
+
+Change map lengths to ground lengths and back at different scales. New numbers every time.
+
+<div class="practice" data-gen="reading-map-scale" data-count="4" data-level="1-3"></div>

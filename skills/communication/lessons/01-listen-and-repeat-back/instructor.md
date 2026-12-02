@@ -1,6 +1,6 @@
 # Listening and repeating back instructions
 
-**Session:** Communication lesson 1 of 13.
+**Session:** Communication lesson 1 of 16.
 
 ## Opening (5 min, step 1.1)
 

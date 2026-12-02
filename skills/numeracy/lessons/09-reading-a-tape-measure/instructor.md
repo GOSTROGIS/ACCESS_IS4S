@@ -1,6 +1,6 @@
 # Reading a tape measure to the sixteenth
 
-**Session:** Numeracy lesson 9 of 34. **Total length:** 75 minutes.
+**Session:** Numeracy lesson 9 of 46. **Total length:** 75 minutes.
 
 **Before the session:** have one tape measure for each pair, scrap lumber offcuts at least 600 mm long, pencils, and the [Numeracy Hub Measuring Tools tab](../../hub/index.html#measure) ready to project. This lesson follows the Intake 142 decks for [Day 05](../../../../programs/carpentry/intake-142/PDF/Day-05_2026-11-04_Week-2.pdf), [Day 06](../../../../programs/carpentry/intake-142/PDF/Day-06_2026-11-05_Week-2.pdf) and [Day 07](../../../../programs/carpentry/intake-142/PDF/Day-07_2026-11-06_Week-2.pdf).
 
@@ -58,3 +58,19 @@ Further practice: Intake 142 lecture quizzes [W02-L05](../../../../programs/carp
 - Lesson content, wording and the spot-the-mistake items are adapted from ACCESS material: the ACCESS Trades Numeracy Textbook, sections 4.1 to 4.5 and 4.8, pages 88 to 106, the Exercise Book, Exercise 4A, pages 35 and 36, and the Intake 142 decks for Day 05 (W02-L05, W02-L06), Day 06 and Day 07. The answers to Exercise 4A question 3 are from the Day 05 deck, slide "Compare your method".
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-07.
 - No outside facts, rules or prices are stated. The job examples are fictional.
+
+## Added in November 2026
+
+The section "Three kinds of measuring mistake" and Task 7 were added at the end of the learner page, with a practice block. They take 10 minutes and run as the optional extension below, not part of the 75-minute plan. No outside facts are stated, so the block has no fact sources.
+
+## Extension: three kinds of measuring mistake (10 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach slip, steady error and normal scatter. Ask: "If the hook is bent, does measuring again help?" Show the average of three readings. | E1 Follow along and give one example of each from their own work. | Learner page, a tape | 4 min |
+| E2 | Assign Task 7. Take answers for b) and e) and ask how each would be caught. | E2 Complete Task 7. | Learner page | 6 min |
+| | | | **Total** | **10 min** |
+
+**Sources for the added sections.** No laws, rates or official figures are stated. The three kinds of measuring mistake are general measurement practice, described in ACCESS's own words. The topic follows an ACCESS review of a BCIT GIS course module on measurement error, used for the topic only, with no wording or examples taken. The stories and readings are made up for practice. The averages were checked in Python on 2026-11-09.

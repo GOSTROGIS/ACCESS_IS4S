@@ -91,3 +91,57 @@ A **DR** is for work that can be fixed by redoing it the way the drawings show. 
 ## Check yourself 5
 
 On a walk-through **two weeks before handover**, room by room. It lists the small items still to finish or fix, plus **any DR that is still open**.
+
+## Task 10 (level 2-3)
+
+a) Checklists will differ. A good one covers every item in Document F, makes every line checkable, follows one walk along the wall, fits on one page and says what happens on a "no". Sample:
+
+> **Before-you-cover-it checklist · Kestrel Ridge Townhouses (fictional), Unit 6, main bathroom, wall W-2 · From A-401, detail 3/A-501 and the specification**
+>
+> Walk the wall from the corner to the far end, then low to high.
+>
+> | # | Check | Yes looks like | How | Yes / No |
+> |---|---|---|---|---|
+> | 1 | Toilet supply stub-out | Centre 200 mm left of the toilet centreline and 200 mm above the subfloor | Measure | |
+> | 2 | Vanity drain stub | There, and capped | Look | |
+> | 3 | Vanity hot and cold stubs | Both there, both capped | Look | |
+> | 4 | Pressure test | Plumber's test tag on the manifold | Look | |
+> | 5 | Grab bar blocking | 2x10 flat between studs, bottom edge 750 mm and top edge 1 000 mm above the subfloor, full 1 200 mm behind the toilet | Measure | |
+> | 6 | Vanity outlet box | Centre 1 100 mm above the subfloor and 400 mm from the corner | Measure | |
+> | 7 | Cable | In the box | Look | |
+> | 8 | Insulation | Every stud bay full, no gaps | Look | |
+> | 9 | Poly | 6 mil, joints lapped over a stud and sealed, no tears | Look | |
+> | 10 | Box hood | Poly hood over the outlet box, sealed to the wall poly | Look | |
+>
+> **On a "no":** stop. Do not board the wall. Tell the site supervisor the same day, and write the item on a deficiency report. Board only after every line is "yes", with the date and initials at the bottom.
+>
+> Checked by: ________ Date: ________
+
+Lines that are too vague to check, such as "plumbing OK" or "blocking in", should be rewritten with what "yes" looks like and how to check it.
+
+b) The three faults in the instructor's set (see the instructor plan, "Before the extension"):
+1. The grab bar blocking is set **250 mm too low**: bottom edge at 500 mm and top edge at 750 mm, where detail 3/A-501 calls for 750 mm to 1 000 mm. Caught by a line that measures the blocking heights. "Blocking in: yes" misses it.
+2. The vanity outlet box centre is at **1 250 mm**, 150 mm higher than the 1 100 mm on A-401. Caught by a line that measures the box height.
+3. The poly is cut around the outlet box with **no hood and no seal**, so there is an open hole in the vapour barrier. Caught by a line that looks at the poly at the box.
+
+c) Sample deficiency reports, on the Document B form (the date is an example):
+
+> **DR-030** · Date found 2026-11-12 · Found by: (inspector's name and role)
+> **Location:** Unit 6, main bathroom, wall W-2, behind the toilet
+> **Reference:** detail 3 on A-501
+> **Description:** Grab bar blocking is 2x10 but set too low. Bottom edge at 500 mm and top edge at 750 mm above the subfloor. Detail 3/A-501 shows 750 mm to 1 000 mm. Wall is still open.
+> **Photo:** P-030 · **Trade responsible:** Framing · **Target date:** before board · **Status:** Open
+
+> **DR-031** · **Location:** Unit 6, main bathroom, wall W-2, at the vanity
+> **Reference:** A-401
+> **Description:** Vanity outlet box centre is 1 250 mm above the subfloor. A-401 shows 1 100 mm, 400 mm from the corner. Box is 150 mm too high.
+> **Photo:** P-031 · **Trade responsible:** Electrical · **Target date:** before board · **Status:** Open
+
+> **DR-032** · **Location:** Unit 6, main bathroom, wall W-2, at the vanity outlet box
+> **Reference:** job specification, vapour barrier
+> **Description:** Poly is cut around the outlet box with no box hood and no seal. Open hole in the vapour barrier. The specification calls for a poly hood over the box, sealed to the wall poly.
+> **Photo:** P-032 · **Trade responsible:** Insulation and vapour barrier · **Target date:** after DR-031 is fixed, before board · **Status:** Open
+
+Points a good report covers: a number, the date and who found it, the exact location (unit, room, wall, and where on the wall), the drawing or specification reference, what is wrong with the measured number and the number it should be, a photo, one trade, a target date and the status. DR-032 should wait for DR-031, since moving the box means redoing the poly around it.
+
+d) Feedback should name one line by its number. For example: "Line 5 was easy, it gave both heights. We could not check line 2, because 'drain OK' does not say what OK looks like."

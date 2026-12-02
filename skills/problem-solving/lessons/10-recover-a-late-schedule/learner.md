@@ -495,3 +495,40 @@ ______________________________________________
 3. What is the first thing you do when a delay happens?
 4. Name one risk of overtime and one risk of fast-tracking.
 5. After you recover a schedule, why do you check the float again?
+
+## More practice: which link can you change?
+
+Resequencing and fast-tracking both change the links between activities. Before you change one, ask **who set it**. Every link in a schedule is one of three kinds.
+
+| Kind of link | Who set it | Example | Can you change it? |
+|---|---|---|---|
+| **Required by the work** | The materials and the physics | The waterproof membrane needs its cure day before tile goes on. Concrete cures before the forms come off. | No. Overlapping it means rework or failure. |
+| **Our choice** | The crew or the planner, out of habit or for a good reason | We usually paint before the fixtures go in. We hang the ceiling board before the walls. | Yes, often. This is where resequencing and fast-tracking find time. Check the new risk first. |
+| **Set by someone outside the crew** | An inspector, the owner, a supplier, the city | The inspector must pass the rough-in before insulation covers it. | Only after a phone call, and only if they agree. |
+
+Look at the options in this lesson again. **Option D** changed an "our choice" link: fixtures one day after painting starts, instead of after painting ends. **Option A** changed a link set by the inspector, and it only worked because the inspector agreed that the walls without plumbing had passed. No crew can change the cure time on the membrane.
+
+**Task 7** (level 2) Sort each link in the washroom job into **required by the work**, **our choice** or **set by someone outside the crew**. Then answer the questions.
+
+- a. Demolition and haul-out before the new partition is framed.
+- b. The rough-in inspection passes before the insulation goes in.
+- c. Tape and mud dries before primer goes on.
+- d. The waterproof membrane cures for a day before tile.
+- e. Prime and paint finish before fixtures and devices are set.
+- f. Fixtures and devices are set before the final inspection.
+- g. Drywall goes on the ceiling before the walls.
+- h. The property manager approves the fixture order before the plumber orders the taps.
+
+Questions:
+
+- i. Which links could the crew change on its own to save a day?
+- j. Which link did the crew already change in Option D?
+- k. Which links need a phone call first, and to whom?
+
+## Practice online
+
+Sort schedule links by who set them, then work out the cheapest way to crash a critical path by a set number of days. The cost per day saved is the cost slope from [Numeracy lesson 21](../../../numeracy/lessons/21-float-and-the-critical-path/learner.html).
+
+<div class="practice" data-gen="problem-solving-dependency-type" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-crash-cheapest" data-count="2" data-level="3"></div>

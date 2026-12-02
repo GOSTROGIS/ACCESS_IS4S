@@ -141,3 +141,50 @@ Kestrel Ridge Construction (a fictional company) is building a three-storey wood
 3. A crane at (10, 20) must reach a corner at (34, 2). What is the distance?
 4. Why check the farthest point instead of the nearest?
 5. Name the five parts of an assumption log line.
+
+## More practice: keep the site from polluting the street
+
+A site can send concrete wash water, fuel or mud down the street drain without anyone meaning to. On the same Kestrel Ridge lot, place five more things so that does not happen, and log each choice.
+
+**New job information** (all of it is Kestrel's job data, not a city or WorkSafeBC rule):
+
+- The lot slopes down toward Cedar Street, so water on the lot runs south toward the catch basin at **B (20, 0)**.
+- The neighbour's window wall faces the lot along the east lot line, **x = 40**.
+- The city arborist has marked one tree to keep at **T (34, 26)**. Its drip line (the edge of its branches) is a circle of radius **4 m**.
+
+**Kestrel's site rules for this job:**
+
+| Item | Rule |
+|---|---|
+| Concrete washout (a lined bin where trucks and tools are rinsed) | At least **15 m** from the catch basin in a straight line, at least **6 m** from the east lot line, outside the tree's drip line, and outside the building footprint |
+| Fuel and solvent storage, with a spill kit beside it | At least **10 m** from the catch basin, at least **6 m** from the east lot line, outside the building footprint |
+| Sediment fence | Along the low side of the lot, inside the hoarding |
+| Tree protection fence | A square fence just outside the drip line, with nothing stored inside it |
+
+Use the distance formula from the key ideas. The distance to the east lot line is simply 40 − x.
+
+**Task 7** (level 2-3)
+
+a. The crew marked four possible washout spots: **W1** (30, 2), **W2** (36, 22), **W3** (32, 24) and **W4** (12, 24). For each one, find the distance to the catch basin, the distance to the east lot line and the distance to the tree. Which rules does each spot pass or fail? Which spot passes them all?
+
+b. The fuel and solvent storage goes at **F** (32, 6). Does it meet its rules? Show the distance to the catch basin with BEDMAS.
+
+c. The sediment fence comes in 30 m rolls. How many metres run along the low side, and how many rolls are needed?
+
+d. How many metres of tree protection fence are needed for an 8 m by 8 m square around the drip line?
+
+e. Check W4 against your own layout from Task 4. Does it clash with anything you placed?
+
+f. Write an assumption log line for the washout and one for the fuel storage.
+
+g. What would you say about the catch basin in a two-minute toolbox talk? Write three sentences.
+
+## Practice online
+
+Check possible spots for a concrete washout against the site's distance rules, with new numbers every time.
+
+<div class="practice" data-gen="problem-solving-site-environment-placement" data-count="3" data-level="2-3"></div>
+
+## How your work is checked
+
+Your full layout and assumption log (Task 4) are checked with the [site sketch and layout rubric](../../../rubrics/site-sketch.html). Part 1 checks that anyone can read your sketch. Part 2 checks that the layout is safe and that every choice is in your assumption log. Read it before you start, and check your own sketch first.

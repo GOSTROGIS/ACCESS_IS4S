@@ -141,3 +141,117 @@ Each lowest piece becomes one or more activities, written as a verb and a thing:
 3. Name the three questions of the 100 percent check.
 4. When do you stop splitting a piece into smaller pieces?
 5. What goes on a work package card?
+
+## Practice online
+
+Sort the pieces of a deck, a garage or a fence into the branches of its work breakdown structure. Later questions ask you to tell pieces from activities, match pieces to activities and put activities in build order.
+
+<div class="practice" data-gen="problem-solving-wbs-sort" data-count="4" data-level="1-3"></div>
+
+## More practice: check and grow the WBS
+
+### Two ways to cut the same job
+
+Stonebridge Builders (fictional) is framing a row of 4 townhouse units. The same job can be cut two ways at the second level.
+
+| By location | By deliverable |
+|---|---|
+| 1 Townhouse framing | 1 Townhouse framing |
+| 1.1 Unit 1 | 1.1 Floor framing |
+| 1.2 Unit 2 | 1.2 Wall framing |
+| 1.3 Unit 3 | 1.3 Roof framing |
+| 1.4 Unit 4 | 1.4 Close-out |
+| 1.5 Close-out | |
+
+- **By location** helps when one crew finishes a whole unit before moving on, or when the owner takes over the units one at a time.
+- **By deliverable** helps when different crews do the floors, the walls and the roofs across all four units.
+
+A third way, **by phase** (layout, rough framing, fix-up and close-out), helps when the job is checked and paid in stages. Pick the cut that matches how the work will be done, handed out and checked. Then use the same cut all the way through.
+
+### Rules for a good WBS
+
+- **Things, not actions.** "Railings," not "Install railings."
+- **No time order.** The WBS says what. The schedule says when.
+- **No people's names.** Names go on the work package card, not in the tree.
+- **No ranking.** 1.1 is not more important than 1.4.
+- **A parent with only one child is not split.** If 1.3 has only 1.3.1 under it, they are the same piece.
+- **Do not split so far that tracking costs more than the work.** "Each nail" is too far.
+
+### Build it from the bottom up
+
+On a job nobody has done before, the crew can build the WBS from the bottom:
+
+1. Everyone writes every piece they can think of on a sticky note, one piece a note.
+2. Group the notes that belong together on a wall.
+3. Name each group. The names become the parents.
+4. Run the 100 percent check: nothing missing, nothing extra, nothing in two places.
+
+### Roll up the hours
+
+Give every work package its hours. Each parent shows the **sum** of its children, and the whole job is the sum of the parents. Each package is counted once, under one parent only.
+
+| WBS | Piece | Hours |
+|---|---|---:|
+| 1.1 | Unit 1 | **96** |
+| 1.1.1 | Floor framing | 24 |
+| 1.1.2 | Wall framing | 40 |
+| 1.1.3 | Roof framing | 32 |
+
+Unit 1 = 24 + 40 + 32 = **96 hours**. Turning hours into dollars with cost codes is in [Numeracy lesson 41](../../../numeracy/lessons/41-how-much-progress-can-you-claim/learner.html).
+
+### Three site symptoms of a WBS flaw
+
+| What happens on site | The WBS flaw behind it |
+|---|---|
+| A task nobody did, found at the walk-through | A piece is missing from the WBS. |
+| Two crews show up to do the same task | A piece is in two places. |
+| The job never seems to finish | There is no close-out piece, or no "done when" line on the cards. |
+
+### When the job grows
+
+After a change request is approved ([Writing lesson 11](../../../writing/lessons/11-write-a-change-request/learner.html)), the new work goes into the WBS. It gets the **next number** under its parent, with its own hours and cost. Never renumber the pieces that already exist: the crew, the estimate and the reports already use those numbers.
+
+**Task 6** (level 2) Here are three ways the townhouse job was cut at level 2. Name each one: by location, by deliverable or by phase. Name the clue.
+
+- a. 1.1 Layout, 1.2 Rough framing, 1.3 Fix-up and close-out
+- b. 1.1 Unit 1, 1.2 Unit 2, 1.3 Unit 3, 1.4 Unit 4, 1.5 Close-out
+- c. 1.1 Floor framing, 1.2 Wall framing, 1.3 Roof framing, 1.4 Close-out
+
+**Task 7** (level 2) A new estimator wrote this part of a WBS. Find four places where it breaks the rules, and fix each one.
+
+```
+1.2     Wall framing
+1.2.1     Frame the walls first
+1.2.2     Exterior walls (Dale's crew)
+1.2.3     Interior walls, less important
+1.3     Roof framing
+1.3.1     Roof trusses
+```
+
+**Task 8** (level 2) Here is the hours roll-up for the townhouse job, cut by location. One parent's printed subtotal is wrong.
+
+| WBS | Piece | Floor | Walls | Roof | Printed subtotal |
+|---|---|---:|---:|---:|---:|
+| 1.1 | Unit 1 | 24 | 40 | 32 | 96 |
+| 1.2 | Unit 2 | 24 | 40 | 32 | 96 |
+| 1.3 | Unit 3 | 24 | 44 | 32 | 96 |
+| 1.4 | Unit 4 | 28 | 44 | 36 | 108 |
+
+- a. Which parent's subtotal is wrong? What should it be?
+- b. What is the total for the whole job?
+- c. A learner adds the four printed subtotals. What total do they get, and why is it wrong?
+
+**Task 9** (level 2-3)
+
+- a. On the townhouse job, the drywall crew shows up and finds that nobody installed the fire blocking in the walls between units. Which WBS flaw is the likely cause? How would you fix the WBS?
+- b. The owner of Unit 4 signs an approved change request for a small roof deck: 20 hours of extra framing at $50 an hour. Under the cut by location, what number does the new piece get? What is the new Unit 4 subtotal, and the new total for the job? What does the new piece cost in labour?
+
+## More practice online
+
+Find the flaw in a work breakdown structure, name how a job was cut, and roll up the hours and check the subtotals.
+
+<div class="practice" data-gen="problem-solving-wbs-error-spot" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="problem-solving-wbs-cut-type" data-count="2" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-wbs-rollup" data-form="hours" data-count="3" data-level="1-2"></div>

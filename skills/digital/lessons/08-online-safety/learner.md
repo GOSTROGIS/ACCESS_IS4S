@@ -122,3 +122,31 @@ ______________________________________________________________
 3. Why can a fake website not steal a passkey the way it steals a password?
 4. Name three signs that a message may be phishing.
 5. Where do you report a fraud in Canada?
+
+## Fakes made with AI
+
+The Canadian Anti-Fraud Centre says fraudsters can use AI to make realistic messages, images, videos and voices, and can imitate the voice of someone you know. Images and videos can be made or changed to back up a false story. In the Centre's words: "A message, image, video or voice that appears real is not proof that it is real."
+
+On a job, that can look like this:
+
+- A call that sounds exactly like your supervisor asks for the gate code, the lockbox code or your sign-in code "because I'm locked out".
+- A voice message from "the owner" tells you to pay a supplier's invoice to a new bank account today and not to mention it to anyone.
+- A short video of a manager asks the crew to send their banking details for a new pay system.
+
+### The rule: call back on a number you already have
+
+1. **Do not act on the call, voice message or video.** Do not give a code, a password or money.
+2. **Hang up and call the person back** on a number you already have: the one saved in your phone, on the crew list or the company's phone list. Not the number that called you, and not one given in the message.
+3. **Do not trust the name or number on your screen.** The Anti-Fraud Centre says caller ID can be faked.
+4. **Talk to someone you trust** before sending money or sharing anything sensitive: your supervisor or the office.
+5. **Report it** the same way as any scam: to your supervisor, and to the Canadian Anti-Fraud Centre.
+
+Warning signs the Centre lists include pressure to act right now, being told to keep it secret, a request for money, codes or banking details, and someone you know suddenly contacting you from a new number or account.
+
+**Task 7** (level 2) Decide what to do with each message. Write your steps and the reason.
+
+- a. A voicemail from a number you do not know, in your supervisor's voice: "My phone died, I'm on a borrowed one. Text me the gate code for the Cedar Street site, the concrete truck is waiting."
+- b. A video call from "the owner" on a new account. The picture is blurry. She asks you to approve a supplier payment to a new bank account before noon and keep it between the two of you.
+- c. A text from your lead hand's usual number: "Toolbox talk moved to 7:30 at the trailer tomorrow."
+
+______________________________________________________________

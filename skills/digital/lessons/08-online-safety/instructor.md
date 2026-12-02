@@ -75,3 +75,23 @@ Time check: 3 + 2 + 2 + 45 + 5 + 3 = 60 min.
 - Canadian Centre for Cyber Security. *Don't take the bait: Recognize and avoid phishing attacks* (ITSAP.00.101, November 2025): phishing, smishing, vishing (including AI voices), quishing, signs something is "phishy", AI making spelling errors rarer, stay calm, verify through a separate channel, avoid SMS as an MFA method. https://www.cyber.gc.ca/en/guidance/dont-take-bait-recognize-and-avoid-phishing-attacks, checked 2026-11-06.
 - Canadian Anti-Fraud Centre. *Report fraud and cybercrime*: report online at reportcyberandfraud.canada.ca or by phone at 1-888-495-8501, contact local police if you are a victim. https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital component 5. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
+
+## Extension: Fakes made with AI (15 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "Fakes made with AI" section at the end of the learner page and builds on the vishing part of the main lesson.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the Anti-Fraud Centre lines and the three job examples. Ask: what do all three want? (A code, money or banking details, right now.) | Name the warning signs in each example. | Learner page, antifraudcentre-centreantifraude.ca | 5 min |
+| E2 | Go through the call-back rule. Stress the number you already have, and that a familiar voice or name on the screen is not proof. | Complete Task 7 with a partner. | Learner page | 7 min |
+| E3 | Take answers to Task 7. Point out that message c asks for nothing sensitive. | Share one answer. | Whiteboard | 3 min |
+| **Total** | | | | **15 min** |
+
+### Notes for this extension
+
+- Do not play or make a cloned voice in class. The point is the call-back habit, not the technology.
+- The job examples are fictional and written by ACCESS. No real scam case is named.
+
+### Sources for the added sections
+
+- Canadian Anti-Fraud Centre. *Spotting fraud* feature article for Cyber Month 2026 (published 2026-09-28): "Fraudsters can use AI to create realistic messages, images, videos and voices." AI can "imitate the voice of someone you know". "Images and videos can also be created or altered to support a false story." "A message, image, video or voice that appears real is not proof that it is real." Warning signs include being "pressured to act immediately", being "told to keep the situation secret", an "unexpected request for money, personal information or financial information", being "asked to provide passwords, PINs or one-time verification codes", and "someone you know suddenly contacts you from a new phone number or account and asks for money". Protection: "If someone claims to be a family member or friend, contact them directly using a phone number you already know", "Don't rely on caller ID. The name or number displayed on your phone can be manipulated", "Before sending money or sharing sensitive information, talk to someone you trust". Report at reportcyberandfraud.canada.ca or 1-888-495-8501. https://antifraudcentre-centreantifraude.ca/features-vedette/2026/10/spotting-fraud-reperer-fraude-eng.htm, checked 2026-11-09.

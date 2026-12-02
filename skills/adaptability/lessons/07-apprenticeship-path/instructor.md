@@ -1,12 +1,12 @@
 # Keep learning as an apprentice in BC
 
-Adaptability lesson 7 of 14. Total time: 90 minutes.
+Adaptability lesson 7 of 16. Total time: 90 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Share how you got into your trade: the first job, the sponsor, a level you found hard. Ask: "How is this session going to be useful to you?" (the opening question from the ACCESS occupations lesson). Explain that this is Adaptability lesson 7 of 14, and that the session is 90 minutes. Learners will need a computer or phone for step 3.1.
+Welcome learners. Share how you got into your trade: the first job, the sponsor, a level you found hard. Ask: "How is this session going to be useful to you?" (the opening question from the ACCESS occupations lesson). Explain that this is Adaptability lesson 7 of 16, and that the session is 90 minutes. Learners will need a computer or phone for step 3.1.
 
 ## Objective
 
@@ -89,3 +89,41 @@ During this session we covered:
 - The older framework replaced by Skills for Success in 2021: Government of Canada, The new Skills for Success model, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/new-model.html, checked 2026-11-06.
 - Brainstorm and sorting of occupations by training, and short, mid and long-term goals: adapted from the ACCESS ESAF lessons named in the learner page front matter.
 - BTech in Construction Management, Option D entry (Red Seal, Math 11 or BLDT 1011 at 60%, Construction Operations Associate Certificate at a 67% GPA, one year of construction work beyond apprenticeship hours, English Studies 12 at 73%, pre-entry assessment), checked November 2026: BCIT, Construction Management, Bachelor of Technology, https://www.bcit.ca/programs/construction-management-bachelor-of-technology-full-time-part-time-8800btech/
+
+## Extension: Learn from people already in the trade (40 min)
+
+Optional block, not part of the 90-minute session plan. The tour, fair or talk itself happens outside class. Run steps E1 and E2 in a session before the event, and E3 and E4 in the first session after it. If no tour or fair is booked this intake, run Task 7 on its own with E2 and E4 (20 minutes).
+
+It covers two tasks at the end of the learner page, in the section "Learn from people already in the trade":
+
+- **Task 6** (level 1 to 2): plan, go and report on a site tour or trades fair that ACCESS arranges. Before: two stops or booths with two questions each. After: three takeaways, one dated next step and a thank-you message to the host.
+- **Task 7** (level 2): a 15-minute talk, with permission, with a journeyperson, an apprentice or a former IS4S learner. Five questions first, notes, a short summary, and written replies to two classmates.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach "plan it, go, report it" and the privacy rules. Give the date, place, host and what to bring for the tour or fair. | Complete Task 6a: two stops or booths, two questions each. | Learner page, event details from ACCESS staff | 10 min |
+| E2 | Set Task 7. Review open and closed questions from [Communication lesson 2](../../../communication/lessons/02-asking-good-questions/learner.html). Show how to ask for permission and agree a time. | Complete Task 7a. Swap with a partner and make one question better. | Learner page | 10 min |
+| E3 | After the event. Walk round and ask for a role, a tool, a number or a step in each takeaway. Check each thank-you message before it is sent. | Complete Task 6b to 6d. Send the thank-you message the way the host prefers, or through ACCESS staff. | Learner page, notes from the event | 10 min |
+| E4 | Put learners in groups of three or four. Set the reply rule: a reason, an example or a question. | Complete Task 7c and 7d. | Summaries, cards or sticky notes | 10 min |
+| **Total** | | | | **40 min** |
+
+### Notes for this extension
+
+- Learners never go onto a live site on their own for Task 6. A tour is hosted, follows the host's safety rules and has the PPE the host asks for. Check with ACCESS staff which tours and fairs are booked for this intake.
+- For Task 7, learners choose who to talk to. Contact with former IS4S learners goes through ACCESS staff. If a learner cannot find anyone, invite a journeyperson or a former learner to class and run the talks in small groups.
+- The person must agree to the talk before it starts. Summaries use a first name or a role only. Nothing goes on social media. A learner who would rather not share a summary with the group can share it with you alone.
+- Task 7 links to [Collaboration lesson 7](../../../collaboration/lessons/07-learning-from-a-journeyperson/learner.html), Learning from a journeyperson, which shows how to learn from an experienced worker on the job.
+
+### Sources for the added sections
+
+- The "plan it, go, report it" shape of Task 6 and the talk with a person in the trade in Task 7 are written fresh by ACCESS. Only the structure was taken from course patterns reviewed for ACCESS: an event report and a learning journal in two BCIT construction management courses, and a discussion task in a BCIT technology management course. No BCIT wording, questions, criteria, classmates, instructors or interview subjects are used.
+- Kai, Dana, Sam, the booths, the training provider, the contractor and every takeaway are fictional and written for this lesson. The worked example states no program rule, rate or date.
+- The open and closed questions come from [Communication lesson 2](../../../communication/lessons/02-asking-good-questions/learner.html), which this lesson links to.
+
+## How this is marked
+
+- Rubric: [Log and reflection](../../../rubrics/log-and-reflection.html). Scoring guide: [How the ACCESS rubrics are scored](../../../rubrics/instructor.html).
+- It marks Task 6 (parts a to d) and Task 7 (parts a to d).
+- Add-on rows: none.
+- The parts to count for Task 6: two stops, two questions for each, three takeaways, one next step with a date, the thank-you sent. For Task 7: five questions marked O or C, notes under each, a summary that answers all five, two replies that each add a reason, an example or a question, and the person's privacy kept. A takeaway or summary line counts as specific only when it names a role, a tool or machine, a number or a step.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

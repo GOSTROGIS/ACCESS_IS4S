@@ -79,3 +79,21 @@ Listen to the end without arguing or explaining.
 ## Check yourself 5
 
 Any one of: show them a task you know well, break it into steps, watch them try it, answer their questions without making them feel stupid, tell them what they did well.
+
+## Task 8 (level 1)
+
+**a)** P. **b)** H. **c)** P. **d)** H. **e)** P. **f)** H.
+
+The written items come from a document anyone can read. The others live in the experience of the people who have done the work.
+
+## Task 9 (level 2)
+
+**a)** Sample job note:
+
+> **What it is for:** so no stringer is installed upside down or on the wrong side.
+> **Steps:** before a stringer leaves the saw, write TOP and an arrow pointing up on its face. Mark L or R on the bottom end, standing at the bottom of the stairs looking up.
+> **Sketch:** a stringer with TOP and an up arrow on the face and an L at the bottom end.
+
+**b)** Any place the crew will look: the job binder, the shared folder for the job, a laminated card in the gang box lid or on the cutting station.
+
+**c)** "Did I get it right? Is anything missing?" A good answer asks Bev to check it, because the note is only useful if it matches what she does.

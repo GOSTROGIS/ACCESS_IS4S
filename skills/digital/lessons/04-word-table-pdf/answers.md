@@ -58,3 +58,36 @@ If the table comes out with one column, the parts were separated with spaces ins
 3. A PDF looks the same on any phone or computer, and the reader does not need Word.
 4. To make changes later. A PDF is a reading copy and is not meant for editing.
 5. Any of: every page is there, every row of the table is there, nothing is cut off at the edge, the title and date are right.
+
+## Task 7 (level 2)
+
+a) Before the scale is set, the tool measures the paper size of the drawing. The 10 m scale bar reads 50 mm (about 1.97 in if the tool is set to inches). Tell the tool that 50 mm = 10 m (the same as 1 mm = 0.2 m, or 1:200).
+b) 40.0 m. It matches the written 40.00, so the setting is right.
+c) Fence A 36.0 m, fence B 24.0 m, fence C 26.5 m. Total 36.0 + 24.0 + 26.5 = 86.5 m.
+d) Panels per run, rounded up because a run cannot end part way through a panel:
+
+| Fence | Length | Length ÷ 2.5 | Panels |
+|---|---|---|---|
+| A | 36.0 m | 14.4 | 15 |
+| B | 24.0 m | 9.6 | 10 |
+| C | 26.5 m | 10.6 | 11 |
+| Total | 86.5 m | | 36 |
+
+Order 36 panels. Dividing the total, 86.5 ÷ 2.5 = 34.6, gives 35 panels, which is one short, because each run needs whole panels between its own end posts.
+
+On-screen clicks are not perfect. Accept lengths within about 0.2 m of the key (for example 35.8 to 36.2 m for fence A) when the learner set and checked the scale. The panel count should still be 36.
+
+Level 2 because the learner sets up a tool, checks it against a known value and uses the result in an order.
+
+## Task 8 (level 3, stretch task)
+
+a) On the PDF at actual size, fence A is 36.0 m ÷ 200 = 0.18 m = 180 mm. At 90% it prints 180 × 0.9 = 162 mm. The ruler set to 1:200 reads 162 × 200 = 32 400 mm = 32.4 m, which is 3.6 m short.
+b) The screen measure was set from the scale bar inside the PDF file. Printing does not change the file, so the setting is still true.
+c) Measured on the 90% print, the fences read A 32.4 m, B 21.6 m and C 23.85 m. Panels: 32.4 ÷ 2.5 = 12.96 → 13, 21.6 ÷ 2.5 = 8.64 → 9, 23.85 ÷ 2.5 = 9.54 → 10. That is 32 panels, 4 short of the 36 needed.
+d) Any two of:
+
+- reprint at **Actual size** (100%) and check that the 10 m scale bar measures 50 mm on paper before scaling
+- measure against the printed scale bar instead of a ruler set to the written scale: fence A is 162 mm and the bar is 45 mm for 10 m, so 162 ÷ 45 × 10 = 36.0 m
+- ask for the dimension, or measure on screen with a checked scale setting
+
+Level 3 because the learner explains why one method fails and the other does not, and puts a cost on the error.

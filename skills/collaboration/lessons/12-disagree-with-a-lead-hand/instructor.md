@@ -1,12 +1,12 @@
 # Disagree with a lead hand and still get the work done
 
-**Collaboration lesson 12 of 15 · 75 min · Level 3**
+**Collaboration lesson 12 of 21 · 75 min · Level 3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 12 of 15. This session runs 75 minutes. It is the last Collaboration session.
+Welcome learners to session 12 of 21. This session runs 75 minutes. It is the last session in the first part of the Collaboration series.
 
 Hook: "Hands up if a boss has ever told you to do something a way you thought was wrong." Most hands go up. "What did you do?" Take two or three answers. Sort them on the board into "argued," "went quiet," "said it once" and "refused." Today is about which one fits which situation.
 
@@ -39,7 +39,7 @@ By the end of the session, learners will be able to:
 | 2.6 | Run Task 9 in groups of three with an observer | Role-play, observe, switch | Learner page | 10 min |
 | 2.7 | Give time for Check yourself | Answer the five questions alone | Learner page, answers page | 4 min |
 | 3.1 | Ask the post-assessment questions | Answer aloud or on paper | Whiteboard | 5 min |
-| 3.2 | Summary and close of the Collaboration series | Name one thing from the twelve sessions they will use on a crew | None | 3 min |
+| 3.2 | Summary and close of the first part of the Collaboration series | Name one thing from the first twelve sessions they will use on a crew | None | 3 min |
 | | | | **Total** | **75 min** |
 
 ## Post-assessment (5 min, step 3.1)
@@ -57,7 +57,9 @@ During this session we covered:
 - going up the chain one step at a time
 - disagreeing as a lead hand and admitting when someone else was right
 
-Across the twelve Collaboration sessions we covered doing your share, working styles, respecting differences, checking assumptions, resolving conflict, building as a team, learning from a journeyperson, respectful workplaces, who does what on a site, working around other trades, huddles and handovers, and disagreeing well.
+Across the first twelve Collaboration sessions we covered doing your share, working styles, respecting differences, checking assumptions, resolving conflict, building as a team, learning from a journeyperson, respectful workplaces, who does what on a site, working around other trades, huddles and handovers, and disagreeing well.
+
+Next session: who does what on a task, with a RACI chart.
 
 ## Notes for the instructor
 

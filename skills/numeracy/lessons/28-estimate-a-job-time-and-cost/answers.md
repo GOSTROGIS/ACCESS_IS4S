@@ -80,3 +80,44 @@ $5,000 × 0.10 = $500. $5,000 + $500 = **$5,500**.
 ## Check yourself 5
 
 A part day still ties up the crew for that day. Rounding down would plan less time than the work needs, and the next trade would be told the wrong start date.
+
+## Task 7 (level 2)
+
+Open task. A good box has all six rows, for example:
+
+| Basis of estimate | Sump pump replacement |
+|---|---|
+| Asked for by | The building manager, for the sump pump in the parkade |
+| What is in | Remove the old pump, supply and install the new pump, pipe, fittings and valves, test it |
+| What is out | Electrical work at the panel, a new pit or liner, disposal fees for the old pump if the hauler charges, any after-hours premium |
+| Assumptions | 2 pipefitters for 6 hours, normal hours, the pit is clear and pumped down, the electrical supply works |
+| Method | Bottom-up, checked against the last two pump changes ($2,600 average) |
+| Estimator, date, version | A name, a date and version 1 |
+
+## Task 8 (level 1-2)
+
+a) 1: $1,450 + $1,800 + $2,250 = $5,500. Correct.  
+2: $3,900 + $2,650 + $1,200 = **$7,750**. The printed **$7,570 is wrong**: two digits were swapped.  
+3: $350 + $150 + $200 = $700. Correct.  
+b) $5,500 + $7,750 + $700 = **$13,950**.  
+c) $5,500 + $7,750 + $700 = $13,950 for the packages, plus the printed subtotals $5,500 + $7,570 + $700 = $13,770, gives **$27,720**. Every package is counted twice: once on its own and again inside its parent's subtotal. Add either the packages or the parent subtotals, never both.
+
+## Task 9 (level 2)
+
+a)
+
+| Workers | Working | Days |
+|---|---|---:|
+| 1 | 120 ÷ (1 × 10 × 1.00) = 12 | **12** |
+| 2 | 120 ÷ (2 × 10 × 0.95) = 6.3… | **7** |
+| 3 | 120 ÷ (3 × 10 × 0.90) = 4.4… | **5** |
+| 4 | 120 ÷ (4 × 10 × 0.85) = 3.5… | **4** |
+| 5 | 120 ÷ (5 × 10 × 0.80) = 3 | **3** |
+
+b) **4 days**, not 3. The 85% efficiency turns 3 days into 3.5, which rounds up to 4.
+
+## Task 10 (level 2)
+
+a) 450 ÷ 15 = **30 worker-hours**.  
+b) 30 ÷ (3 × 8) = 30 ÷ 24 = 1.25. Round up: **2 working days**.  
+c) 30 × $48.00 = **$1,440.00**. Use the total worker-hours, not the days.

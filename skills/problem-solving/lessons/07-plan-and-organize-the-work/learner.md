@@ -105,3 +105,70 @@ Your drive takes 45 minutes. You want 15 extra minutes in case of traffic.
 2. Using BEDMAS, what is 5 + 3 × 10?
 3. Name two parts of a job that people often forget to include in a time estimate.
 4. What should you check before trusting a phone alarm?
+
+## More practice: how much to plan up front
+
+Every job, big or small, moves through five stages:
+
+1. **Start:** what are we building, why, and who pays?
+2. **Plan:** the tasks, the order, the people, the material and the time.
+3. **Do:** build it.
+4. **Check:** does it match the drawing, the order and the customer's needs?
+5. **Close:** inspection, cleanup, handover, the bill, and the lessons learned.
+
+Some jobs can be planned all the way through before the first cut. Others cannot, because nobody knows yet how the work will go. Match the planning to the job:
+
+| The job | What is unclear | How to plan it |
+|---|---|---|
+| A new garage from stamped drawings | Nothing much: what and how are both clear | **Plan it all up front**, as in [Numeracy lessons 18 to 21](../../../numeracy/lessons/18-gantt-charts/learner.html). |
+| Renovating a 1920s house | How: nobody knows what is behind the plaster | **Open up and look first**: cut a small inspection hole, then plan the next week, then plan again. |
+| 40 identical decks in a new subdivision | Little, but a mistake would repeat 40 times | **Build one, check it, then build the rest.** |
+| A custom railing for a client who is not sure what they want | What: the client has not decided | **Show a sample first**, then plan the rest. |
+
+On most jobs, plan the **next two weeks in detail** and the rest in big pieces. Then add detail as each week comes closer. That is the look-ahead in [Numeracy lesson 18](../../../numeracy/lessons/18-gantt-charts/learner.html).
+
+**Task 7** (level 1-2)
+
+a. Sort these activities from a deck job into start, plan, do, check or close.
+
+- Order the lumber
+- Pour the footings
+- Agree on the price with the owner
+- Hand the owner the stain product sheet
+- Compare the finished height with the drawing
+- Fasten the deck boards
+- Book the footing inspection
+- Write down what went well and what to change next time
+
+b. Choose how to plan each job: plan it all up front, open up and look first, build one and check it, or show a sample first. Give a reason.
+
+- A shop is asked to make 25 identical steel brackets for a client's machine.
+- A homeowner wants a kitchen floor levelled, but nobody knows what is under the old linoleum.
+- A strip mall owner wants "something nice" for the front entrance canopy but has no drawing.
+- A crew is building a storage shed from a full set of stamped drawings.
+
+## More practice: resource gap check
+
+Before a job starts, check that the crew has what the work needs. A four-column table does it:
+
+| Need | Have | Gap | How we close it |
+|---|---|---|---|
+| What the work needs: people with the right tickets, tools, equipment, materials | What the crew has now | Need minus have | Rent, borrow, hire, or reschedule |
+
+Close every gap **before** day one, or move the start date. A gap found on site costs a lost day.
+
+**Task 8** (level 2-3, stretch task) Cedar Flats Builders (fictional) sends a 3-person crew to install a small steel canopy frame on a second-floor ledge of a commercial building. Read the job notes and fill in the resource gap table.
+
+> The general contractor's site rules for this job say at least one worker on the ledge must hold a fall protection ticket. None of the three crew members holds one. The canopy brackets are fastened with 8 anchors drilled into concrete with a rotary hammer. The company does not own a rotary hammer. The crew has two ladders, two harnesses and lanyards, a drill driver, and a box of 10 anchors. A rental shop 10 minutes away rents rotary hammers by the day. The company's other crew has a worker with the ticket, who is free next Thursday. The canopy must be up by the end of next week.
+
+- a. Make the table with a row for the ticketed worker, the rotary hammer, the anchors and the harnesses.
+- b. For each gap, choose rent, borrow, hire or reschedule. Explain your choice.
+- c. Which gap decides the start day? Why?
+
+## Practice online
+
+Sort job activities into the five stages, then choose how much to plan up front for different jobs.
+
+<div class="practice" data-gen="problem-solving-job-stage-sort" data-count="3" data-level="1"></div>
+
+<div class="practice" data-gen="problem-solving-plan-or-adapt" data-count="3" data-level="2-3"></div>

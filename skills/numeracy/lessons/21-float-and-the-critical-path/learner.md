@@ -470,3 +470,42 @@ ______________________________________________
 3. An activity has TF 1 and slips 4 days. How late does the job finish?
 4. What is a cost slope?
 5. Why do you never crash an activity that is not critical?
+
+## Dates you cannot move
+
+Some dates are not set by the logic but by the outside world. A schedule shows them as **constraints**.
+
+- **Start no earlier than (SNET).** The activity cannot start before a set day, even if its predecessors are done. The inspector can only be booked from ES 7 (working day 8). The steel arrives at the end of day 12, so steel work has ES no earlier than 12. Forward pass: ES = the **larger** of the logic ES and the constraint day. Then EF = ES + Dur as usual.
+- **Finish no later than (FNLT).** The activity must be done by a set day: the owner's move-in, the end of a road closure permit. Backward pass: LF = the **smaller** of the logic LF and the constraint day. If the constraint is earlier than the logic allows, the float turns negative, as in [lesson 20](../20-forward-and-backward-pass/learner.html)'s Task 7.
+
+**Keep hard constraints few.** Every fixed date stops the logic from showing the truth. A schedule full of fixed dates looks fine on paper while the real work runs late behind it. Use a constraint only for a date that truly cannot move, and write down why.
+
+**Task 7** (level 2). Find ES and EF for each activity. Day numbers follow the day-0 rule.
+
+a) Footing inspection, 1 day. Logic ES is day 5. The inspector can only be booked from ES 7 (working day 8).  
+b) Erect steel, 3 days. Logic ES is day 14. The steel arrives at the end of day 12 (start no earlier than ES 12).  
+c) In b), why does the constraint make no difference?  
+d) A planner puts a fixed start date on every activity "to keep the schedule tidy". What goes wrong when one activity runs late?
+
+______________________________________________
+
+**Task 8** (level 3). The garage owner sets a finish-no-later-than date: "Garage complete" by the end of day 17. Use [lesson 20](../20-forward-and-backward-pass/learner.html)'s Task 7 and this lesson's Task 6.
+
+a) What is the float on the critical path before any crashing?  
+b) Use your crash plan from Task 6c. After each day crashed, what is the float on the critical path?  
+c) What is the total extra cost to bring the float to 0?  
+d) After the three crashes, the trusses have 1 day of float again. Why did they gain a day? (Hint: which crashed activity comes after "Set trusses"?)
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Apply a start-no-earlier-than date, find free float and total float, and crash a job at the lowest cost.
+
+<div class="practice" data-gen="numeracy-date-constraint" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="numeracy-free-vs-total-float" data-count="3" data-level="3"></div>
+
+<div class="practice" data-gen="numeracy-crash-cheapest" data-count="3" data-level="3"></div>

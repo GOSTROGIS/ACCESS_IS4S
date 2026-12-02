@@ -109,3 +109,106 @@ The crew's framing nailer label (fictional) says: operating pressure 70 to 120 p
 2. Name three kinds of energy that WorkSafeBC counts as energy sources.
 3. When may you work on a corded tool without putting a lock on it?
 4. What happens to a tool that is unsafe and cannot be fixed by the operator?
+
+## More practice: rate how it could fail before it fails (level 3)
+
+Troubleshooting starts after something breaks. Millwrights and electricians also look ahead: which part of this machine is most likely to cause trouble, and which should we inspect first? A simple way is to rate each way the machine could fail on three things, each from 1 to 10.
+
+| Rating | 1 means | 10 means |
+|---|---|---|
+| **How bad** if it happens | Hardly matters | Someone could be hurt, or the line stops for days |
+| **How often** it could happen | Almost never | Very often |
+| **How hard to spot** before it happens | Easy to see in a walk-by | Hidden until it fails |
+
+**Priority number = how bad × how often × how hard to spot.** The highest number gets inspected first. Notice that for "hard to spot," a high number is worse: a problem nobody can see coming is more dangerous.
+
+These ratings are a crew's judgment, not a rule. The manufacturer's manual and the employer's maintenance schedule still come first, and any inspection on a machine follows the lockout rules in this lesson.
+
+### Worked example: a sump pump
+
+Inlet Mechanical (fictional) looks after a sump pump in a parking garage. The crew lists three ways it could fail:
+
+| Way it could fail | How bad | How often | Hard to spot | Priority number |
+|---|---:|---:|---:|---:|
+| Shaft seal leaks | 6 | 5 | 3 | 6 × 5 × 3 = **90** |
+| Motor bearing wears out | 8 | 3 | 7 | 8 × 3 × 7 = **168** |
+| Coupling goes out of line | 5 | 4 | 6 | 5 × 4 × 6 = **120** |
+
+The bearing goes first (168). It does not fail often, but when it does the pump stops, and wear is hard to see. The crew adds a bearing check (listening and feeling for heat, done with the pump locked out where the procedure requires it) to the monthly round.
+
+**Task 7** (level 3) A short conveyor in a fabrication shop (fictional) carries cut parts to the weld bay. The crew rates four ways it could fail.
+
+| Way it could fail | How bad | How often | Hard to spot |
+|---|---:|---:|---:|
+| Belt drifts off to one side | 4 | 6 | 2 |
+| Drive motor overheats | 8 | 3 | 5 |
+| Belt splice comes apart | 7 | 3 | 7 |
+| A guard comes loose | 9 | 2 | 4 |
+
+- a. Work out the priority number for each.
+- b. Put them in order, highest first. Which does the crew inspect first?
+- c. A new worker adds the three ratings instead of multiplying. Which way of failing would they put first? Why can adding give a different order?
+- d. The guard has the highest "how bad" rating. What must happen right away if anyone finds a loose guard, whatever its priority number?
+
+## Practice online
+
+Rate the ways a machine could fail, work out the priority numbers and pick what to inspect first.
+
+<div class="practice" data-gen="problem-solving-failure-priority" data-count="3" data-level="3"></div>
+
+## More practice: compare where it happens with where it does not (level 3)
+
+Some faults are not on one machine. They show up in some places and not others, and the crew argues about why. A fast way to narrow it down is to write what **is** affected beside what **could be** affected but **is not**.
+
+### The is and is not table
+
+For each question, fill in two columns.
+
+| Question | Is (the problem is there) | Is not (it could be, but it is not) |
+|---|---|---|
+| What | What exactly fails? | What similar thing does not fail? |
+| Where | Where does it happen? | Where could it happen, but does not? |
+| When | When did it start? When does it happen? | When was it fine? |
+| How many | How many, how big? | How many are fine? |
+
+Then:
+
+1. Ask **what is different** about the Is side, and **what changed there, and when**.
+2. Test each possible cause against **both** sides. A cause has to explain every Is **and** every Is not. If it would also hit something on the Is not side, it is not the cause.
+3. **Test the most likely cause before you fix anything**, and change one thing at a time, as in the steps above.
+
+### Worked example: leaking joints
+
+Inlet Mechanical (fictional) is installing copper water lines in a four-storey building with press-fit joints. On Friday's pressure test, joints leak.
+
+| Question | Is | Is not |
+|---|---|---|
+| What | Press-fit joints leaking | Pipe, valves and threaded joints, all fine |
+| Where | Floors 3 and 4 | Floors 1 and 2 |
+| When | Joints made Tuesday or later | Joints made Monday and before |
+| How many | 9 joints, all on 25 mm lines | The 15 mm and 20 mm lines on floors 3 and 4 hold |
+
+What changed on Tuesday? Two things arrived: a new box of 25 mm fittings, and a new 25 mm jaw set for the press tool. Test both.
+
+- **New box of fittings.** The box was shared with every floor. If the fittings were bad, 25 mm joints made since Tuesday on floors 1 and 2 would leak too. They do not. It does not fit the Is not side.
+- **New 25 mm jaw set.** Only the crew on floors 3 and 4 uses it, only on 25 mm fittings, and only since Tuesday. It explains every Is and every Is not.
+
+Most likely cause: the new jaw set. The crew stops using it, checks a test joint made with the old jaws, and sends the new set back to the supplier. The leaking joints are cut out and remade.
+
+**Task 8** (level 3) Riverbend Decks (fictional) has three chop saws in its yard. Here is the crew log.
+
+> **Monday:** all three saws cutting square.
+>
+> **Wednesday, 7:30 a.m.:** new 2x10 stop block fitted to saw 2. New blade on saw 3. A load of 2x10 stock delivered for all three saws.
+>
+> **Wednesday afternoon to Friday:** every 2x10 cut from saw 2 is about 3 mm out of square across its width. The 2x6 cuts from saw 2 are square. Saws 1 and 3: every cut square, 2x6 and 2x10.
+
+- a. Fill in a blank is and is not table (what, where, when, how many) from the log.
+- b. Test each possible cause against both sides: the new blade, the new load of 2x10 stock, the new 2x10 stop block on saw 2, and a worn motor on saw 2. Which one fits?
+- c. Before anyone fixes it, what would you check first, and how do you make the saw safe to check it?
+
+## More practice online
+
+Fill in an is and is not table and test which cause or change fits both sides.
+
+<div class="practice" data-gen="problem-solving-is-is-not" data-count="3" data-level="2-3"></div>

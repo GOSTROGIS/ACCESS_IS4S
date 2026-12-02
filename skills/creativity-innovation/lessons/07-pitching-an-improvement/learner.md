@@ -121,3 +121,143 @@ ______________________________________________
 2. Why is "Can we try it for one week?" a better ask than "Can we change how we do this?"
 3. A supervisor asks a question you cannot answer. What do you say?
 4. Your idea is about a safety concern. Besides your supervisor, who else could you bring it to on a BC workplace with 25 workers?
+
+## For and against: plan for the push-back
+
+Before you pitch, think about why people might say no. Every change has **forces for** it (what pushes it forward) and **forces against** it (what holds it back): cost, "we've always done it this way", a training day, noise, extra work for someone. If you know the forces against before you pitch, you can plan for them.
+
+**How to score the forces:**
+
+1. List the forces for the change and the forces against it.
+2. Give each force a weight from 1 to 5: 1 is a small force, 5 is a big one. The weights are your crew's own judgment, not a rule from anywhere else.
+3. Add the weights on each side. Do not just count the forces. One big force can outweigh three small ones.
+4. Find the net score: net = total for − total against. A net of 1 or more means the change is ahead. A net of 0 or less means plan more before you pitch.
+5. Plan one action to weaken the strongest force against. Then score it again.
+
+**Which force to work on?** Weakening the strongest force against has the biggest effect. Sometimes a smaller force is enough to tip the score, and it may be easier to deal with. If one force against were removed completely: net after = net + its weight.
+
+### Worked example
+
+At Coastline Steel Works (a fictional fabrication shop), each welder keeps their own clamps, grinders and hand tools, and tools go missing every week. An apprentice wants to pitch a shared tool crib with a sign-out board. Before the pitch, she and two welders score the forces.
+
+| Forces for | Weight | Forces against | Weight |
+|---|---|---|---|
+| Less time hunting for clamps and grinders | 5 | Cost of the shelving and the board | 3 |
+| Fewer tools lost each month | 4 | "We've always kept our own tools" | 4 |
+| New apprentices can find tools on day one | 2 | Half a day to set up and show everyone | 2 |
+| | | Someone has to check the board each day | 2 |
+| **Total for** | **11** | **Total against** | **11** |
+
+Net = 11 − 11 = 0. The change is not ahead yet.
+
+The strongest force against is the habit, "We've always kept our own tools" (4). Her plan: every welder keeps a personal kit of their five most-used hand tools, and only the shared tools go in the crib. When she asks the welders, they agree this makes the habit force much smaller. They score it at 2.
+
+New total against = 11 − 4 + 2 = 9. New net = 11 − 9 = 2. Now she pitches, and she names the personal kit in her pitch before anyone has to ask.
+
+**Task 7** (level 2) Inlet Mechanical (a fictional company) is thinking about switching from paper timesheets to an app on a tablet in each truck. The crew scores the forces:
+
+| Forces for | Weight | Forces against | Weight |
+|---|---|---|---|
+| No more paper sheets lost in the truck | 4 | Cost of the tablets | 4 |
+| Payroll gets the hours the same day | 3 | A training day for every crew | 3 |
+| Photos can go with the job notes | 2 | Poor cell signal in basements | 3 |
+| Fewer mistakes reading handwriting | 2 | "Paper works fine for us" | 3 |
+
+a) Find the total for, the total against and the net score. Show your work.
+
+b) Is the change ready to pitch? Why or why not?
+
+______________________________________________
+
+**Task 8** (level 2) Use Task 7.
+
+a) Pick one force against. Write one action that would weaken it, and give it a new weight.
+
+b) Find the new net score.
+
+c) If you could remove one force against completely, which ones would bring the net to at least 1? Use net after = net + weight removed.
+
+______________________________________________
+
+______________________________________________
+
+**Task 9** (level 3) Go back to your pitch planner from Task 1. List at least three forces for and three forces against your idea, weight each one, and find the net score. Write one action to weaken the strongest force against, and add it to your pitch.
+
+______________________________________________
+
+______________________________________________
+
+## Say it in one line first
+
+Before you give the six-part pitch, try to say your idea in one sentence. If you cannot say it in one line, the idea is not clear yet, even to you. A short line also helps when the supervisor has only a few seconds, at the gate or on the way to the truck. If they like the line, they will ask to hear the rest.
+
+**The one-line pattern.** Fill in each bracket:
+
+> For (who), who (need), (the idea) is a (kind of thing) that (benefit). Unlike (what we do now), it (main difference).
+
+- **For (who)**: the crew or the people who will use the idea.
+- **who (need)**: the problem they have, in plain words.
+- **(the idea) is a (kind of thing)**: your idea's name and what kind of thing it is (a rack, a jig, a card, a cart).
+- **that (benefit)**: what it does for them.
+- **Unlike (what we do now)**: the way the work is done today.
+- **it (main difference)**: the one thing that makes your idea better than today's way.
+
+Say what it does before what it beats. The benefit comes first, then "Unlike".
+
+The line does not replace the six parts. It is the opener, and the six parts follow it. The number still goes in the problem part.
+
+### Worked example
+
+At Fraser Bend Fabrication (a fictional fabrication shop), drill bits sit loose in a coffee can beside the drill press. Helpers dig through the can for the right size, and a missing size is only found when someone needs it. Sam, an apprentice, wants to pitch a magnetic board for the bits. Sam fills in the pattern:
+
+| Part | Sam's words |
+|---|---|
+| For (who) | For the helpers on the drill press |
+| who (need) | who dig through a can for the right bit |
+| (the idea) is a (kind of thing) | the magnetic bit board is a wall board |
+| that (benefit) | that holds every bit in its own marked spot by size |
+| Unlike (what we do now) | Unlike the coffee can |
+| it (main difference) | it shows at a glance which size is missing |
+
+Sam's line: "For the helpers on the drill press, who dig through a can for the right bit, the magnetic bit board is a wall board that holds every bit in its own marked spot by size. Unlike the coffee can, it shows at a glance which size is missing."
+
+Sam says the line first, then goes on to the problem part with a number: how many minutes a day the crew spends digging in the can.
+
+**Check your line.** Before you use it, ask:
+
+1. Could someone who has never seen the shop picture the idea?
+2. Is the benefit something the crew wants, not only something you want?
+3. Is the "Unlike" part fair? Name the old way, not the people who set it up.
+4. Can you say it in one breath, in about 20 seconds?
+
+**Task 10** (level 2)
+
+a) On a Cedar Flats Builders job (a fictional builder), the drywall crew keeps its screws in boxes on the floor by the stairs. Boarders on the top floor walk down for a new box each time they run out, and boxes get kicked over and wet. A helper wants to pitch a small rolling cart that carries every screw length the crew uses to the room they are boarding. Write the one-line pitch for the screw cart. Use all six parts of the pattern.
+
+______________________________________________
+
+______________________________________________
+
+b) Write the one-line pitch for your own idea from Task 1.
+
+______________________________________________
+
+______________________________________________
+
+c) Read both lines aloud to a partner. Your partner times each one and tells you two things: could they picture the idea, and which part was unclear? Fix that part and read the line again.
+
+## Practice online
+
+Score the forces for and against a change, then pick which force to work on. Each set is a new shop or site.
+
+<div class="practice" data-gen="creativity-innovation-force-field-score" data-form="pitch" data-count="4" data-level="1-2"></div>
+
+## More practice online
+
+Put the six pieces of a one-line pitch in order. Each set is a new crew and a new idea.
+
+<div class="practice" data-gen="creativity-innovation-pitch-line-order" data-count="3" data-level="1-2"></div>
+
+## How your work is checked
+
+Your two-minute pitch in Task 3 and your one-line pitch read aloud in Task 10 are checked with the [short talk rubric](../../../rubrics/short-talk.html). Read it before you pitch, and score yourself on it first. For the one-line pitch, only the opening, content, voice and delivery, and time lines are used, because the line takes about 20 seconds.

@@ -1,6 +1,6 @@
 # Hand signals and radio on a job site
 
-**Session:** Communication lesson 9 of 13.
+**Session:** Communication lesson 9 of 16.
 
 ## Opening (5 min, step 1.1)
 
@@ -60,7 +60,7 @@ During this session we covered:
 - when a radio or other system must replace hand signals, and the ban on multi-channel radios for directing crane movement
 - clear radio habits: call, wait, short message, clear numbers, read-back, and no answer means no message
 
-This closes the first part of the Communication series. Lessons 10 to 13 use these habits for instructions, reports up the chain, drawings and schedules. Hand back goal sheets and ask each learner to name one communication habit from the series they will keep using.
+This closes the first part of the Communication series. Lessons 10 to 16 use these habits for instructions, reports up the chain, drawings, schedules, the people a job affects, customer interviews and job interviews. Hand back goal sheets and ask each learner to name one communication habit from the series they will keep using.
 
 ## Sources
 

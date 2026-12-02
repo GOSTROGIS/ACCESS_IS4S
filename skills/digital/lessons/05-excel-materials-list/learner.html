@@ -6,6 +6,7 @@
 <title>Build a materials list in Excel · Learner · Digital</title>
 <link rel="icon" href="../../../../brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../../brand/site.css">
+<script src="../../../../brand/practice.js" defer></script>
 </head>
 <body>
 <header class="site-head">
@@ -215,7 +216,235 @@
 <li>Does <code>=2+3*4</code> give 20 or 14? Why?</li>
 <li>What does <code>=SUM(B2:B5)</code> do?</li>
 <li>Why use a formula for a line total instead of typing the answer?</li>
-</ol></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-word-table-pdf/learner.html">← Lesson 4: Build a table in Word and save a PDF</a></li><li><a rel="next" href="../06-email-calendar-video-calls/learner.html">Lesson 6: Email, calendar invites and video calls →</a></li></ul></nav>
+</ol>
+<h2>A job-cost history sheet</h2>
+<p>An estimate says how many hours a job should take. The timesheets say how many it did take. A company that writes both down after every job can see whether its estimates run short, and by how much. <a href="../../../numeracy/lessons/38-ballpark-budget-or-firm-price-estimate-ranges/learner.html">Numeracy 38</a> uses this to correct a new estimate. Here you build the sheet in Excel.</p>
+<h3>The sheet</h3>
+<p>Add a second sheet to your workbook: right-click the sheet tab at the bottom, or select the <strong>+</strong> beside it, then rename it <code>Job history</code>. The hours below are Riverbend Builders' own records for this practice (job data, not an industry figure).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<td></td>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+<th>F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Job</td>
+<td>Item</td>
+<td>Estimated hours</td>
+<td>Actual hours</td>
+<td>Ratio</td>
+<td>Note</td>
+</tr>
+<tr>
+<td>2</td>
+<td>R-301</td>
+<td>Garage wall framing</td>
+<td>32</td>
+<td>36</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>R-305</td>
+<td>Basement walls, framing and drywall</td>
+<td>48</td>
+<td>54</td>
+<td></td>
+<td>Drywall delivery late 1 day</td>
+</tr>
+<tr>
+<td>4</td>
+<td>R-308</td>
+<td>Deck stairs</td>
+<td>16</td>
+<td>18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td>R-312</td>
+<td>Shed framing</td>
+<td>24</td>
+<td>26</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Total</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>Correction factor</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Ratio</strong> for one job = actual hours ÷ estimated hours. In E2: <code>=D2/C2</code>. A ratio above 1 means the job took longer than estimated.</li>
+<li><strong>Totals</strong> use SUM, as in the materials list: <code>=SUM(C2:C5)</code> and <code>=SUM(D2:D5)</code>.</li>
+<li><strong>Correction factor</strong> = total actual hours ÷ total estimated hours. In C7: <code>=D6/C6</code>.</li>
+<li>The <strong>Note</strong> column says why a job ran long or short. A late delivery is not the crew's speed, and the note keeps that in view.</li>
+</ul>
+<p>Use the totals for the factor, not an average of the ratios. A big job then counts for more than a small one.</p>
+<h3>Using the factor</h3>
+<p>New estimate × correction factor = corrected estimate. If Riverbend's factor is 1.1 and a new wall is estimated at 30 hours, the corrected estimate is 30 × 1.1 = 33 hours. A factor from past jobs only fits a new job that is like them. A job that adds a crane, a permit or a long drive needs its own thinking.</p>
+<p><strong>Task 9</strong> (level 1) Add the <code>Job history</code> sheet and type rows 1 to 7 as shown, leaving columns E and C7 empty. Save as <code>v3</code>.</p>
+<p><strong>Task 10</strong> (level 2) In E2, enter the ratio formula and copy it down to E5 with the fill handle. Format E2:E5 to 2 decimal places. In C6 and D6, total the hours with SUM. In C7, find the correction factor. Write the four ratios, the two totals and the factor to 2 decimal places.</p>
+<hr />
+<p><strong>Task 11</strong> (level 2) This lesson's job is now finished. Insert a row above row 6 (right-click the row 6 number, then <strong>Insert</strong>) and add it: job R-318, item <code>Interior walls, framing and drywall</code>, estimated 40 hours, actual 42 hours. Copy the ratio formula into the new row. The totals are now in row 7. Click C7 and D7 and change each SUM so it covers rows 2 to 6, for example <code>=SUM(C2:C6)</code>. (a) What is the new correction factor? (b) The next job is estimated at 30 hours. In an empty cell, multiply it by the factor cell. What is the corrected estimate?</p>
+<hr />
+<h2>Record what is in the yard (project, two sessions)</h2>
+<p>This is a longer project, run over two class sessions. It uses the sorting and naming from this lesson and <a href="../01-files-and-folders/learner.html">Lesson 1</a> on a list you build yourself. Measuring on a map is also in <a href="../09-maps-and-site-location/learner.html">Lesson 9</a>.</p>
+<p>Riverbend Civil (a fictional site services company) is taking over a yard on a new lease. Before the lease starts, the crew records what is in the yard and what shape it is in. If a gate is already bent or a catch basin is already blocked, the record shows it was like that before Riverbend moved in. The record is a sorted Excel table with a photo or sketch of each item.</p>
+<h3>Point, line or area</h3>
+<p>On a map, every item is recorded one of three ways:</p>
+<ul>
+<li><strong>Point</strong>: one spot, for an item too small to show its shape at the map's scale. A light pole, a fire hydrant.</li>
+<li><strong>Line</strong>: a path with a length, for something long and thin. A fence, a curb, a pipe.</li>
+<li><strong>Area</strong>: an outline, for something wide enough to show its shape. A parking area, a slab.</li>
+</ul>
+<p>The scale decides. Riverbend Civil wants a yard map at 1:200, so 1 m on the ground is 5 mm on the map. A catch basin grate 0.6 m across is 3 mm on the map: record it as a point. On a 1:5 000 map of the whole neighbourhood, even a 6 m gate shrinks to about 1 mm and becomes a point.</p>
+<p>Work out the item's size on the map, then use this guide:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>On the map, the item is</th>
+<th>Record it as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4 mm or less each way</td>
+<td>Point</td>
+</tr>
+<tr>
+<td>Longer than 4 mm, and 2 mm or less wide</td>
+<td>Line</td>
+</tr>
+<tr>
+<td>Longer than 4 mm, and wider than 2 mm</td>
+<td>Area</td>
+</tr>
+</tbody>
+</table></div>
+<p>Close to these sizes, two answers can be fair. Say why you chose yours.</p>
+<h3>Five things to note for each item</h3>
+<ol>
+<li>What it is made of.</li>
+<li>Its size: a length for a line, length × width for an area, a height or width for a point.</li>
+<li>Its condition, on Riverbend Civil's own scale: 1 good as new, 2 some wear, 3 needs repair soon, 4 broken or unsafe, report today.</li>
+<li>The date checked.</li>
+<li>Who looks after it: Riverbend Civil, the landlord, or the city or utility that owns it. If you do not know, write "ask the landlord".</li>
+</ol>
+<p>Then one sentence on why you recorded it as a point, line or area, and how often it should be checked.</p>
+<h3>Safety first</h3>
+<p>Walk the yard only with your instructor, on foot, away from moving machines. Look, do not fix. Do not open a catch basin or touch a hydrant. Photos show the item, not people's faces or vehicle plates.</p>
+<h3>The practice yard</h3>
+<p>If you cannot walk a real yard, use this plan. Count the grid squares for sizes.</p>
+<div class="figure-art" tabindex="0" role="group" aria-label="Figure, scroll sideways on a small screen">
+<svg viewBox="0 0 600 470" width="100%" role="img" aria-labelledby="dg05-yard-title" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+<title id="dg05-yard-title">Riverbend Civil practice yard on a grid of 2 m squares, 40 m wide and 28 m deep: a chain-link fence on all four sides with a 6 m rolling gate in the south side, three light poles, two catch basins, a parking stall area of 8 stalls and a fire hydrant inside the gate.</title>
+<rect x="0" y="0" width="600" height="470" fill="#ffffff"/>
+<line x1="40" y1="50" x2="40" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="64" y1="50" x2="64" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="88" y1="50" x2="88" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="112" y1="50" x2="112" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="136" y1="50" x2="136" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="160" y1="50" x2="160" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="184" y1="50" x2="184" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="208" y1="50" x2="208" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="232" y1="50" x2="232" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="256" y1="50" x2="256" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="280" y1="50" x2="280" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="304" y1="50" x2="304" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="328" y1="50" x2="328" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="352" y1="50" x2="352" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="376" y1="50" x2="376" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="400" y1="50" x2="400" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="424" y1="50" x2="424" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="448" y1="50" x2="448" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="472" y1="50" x2="472" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="496" y1="50" x2="496" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="520" y1="50" x2="520" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="50" x2="520" y2="50" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="74" x2="520" y2="74" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="98" x2="520" y2="98" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="122" x2="520" y2="122" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="146" x2="520" y2="146" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="170" x2="520" y2="170" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="194" x2="520" y2="194" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="218" x2="520" y2="218" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="242" x2="520" y2="242" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="266" x2="520" y2="266" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="290" x2="520" y2="290" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="314" x2="520" y2="314" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="338" x2="520" y2="338" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="362" x2="520" y2="362" stroke="#e3ded4" stroke-width="1"/>
+<line x1="40" y1="386" x2="520" y2="386" stroke="#e3ded4" stroke-width="1"/>
+<polyline points="244,386 40,386 40,50 520,50 520,386 316,386" fill="none" stroke="#2f5d8a" stroke-width="4"/>
+<line x1="244" y1="386" x2="316" y2="386" stroke="#b85c00" stroke-width="6" stroke-dasharray="10 6"/>
+<text x="280" y="412" font-size="18" text-anchor="middle" fill="#b85c00" font-weight="bold">Gate, 6 m</text>
+<text x="280" y="38" font-size="18" text-anchor="middle" fill="#2f5d8a" font-weight="bold">Chain-link fence</text>
+<rect x="64" y="86" width="240" height="72" fill="#d8ecd5" stroke="#2e6b34" stroke-width="2"/>
+<line x1="94" y1="86" x2="94" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="124" y1="86" x2="124" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="154" y1="86" x2="154" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="184" y1="86" x2="184" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="214" y1="86" x2="214" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="244" y1="86" x2="244" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<line x1="274" y1="86" x2="274" y2="158" stroke="#2e6b34" stroke-width="1.5"/>
+<text x="184" y="184" font-size="18" text-anchor="middle" fill="#2e6b34" font-weight="bold">Parking, 8 stalls</text>
+<circle cx="496" cy="74" r="7" fill="#222222"/>
+<text x="496" y="62" font-size="16" text-anchor="middle" fill="#222222">LP</text>
+<circle cx="64" cy="362" r="7" fill="#222222"/>
+<text x="64" y="350" font-size="16" text-anchor="middle" fill="#222222">LP</text>
+<circle cx="496" cy="362" r="7" fill="#222222"/>
+<text x="496" y="350" font-size="16" text-anchor="middle" fill="#222222">LP</text>
+<rect x="177" y="259" width="14" height="14" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="184" y="254" font-size="16" text-anchor="middle" fill="#222222">CB</text>
+<rect x="393" y="235" width="14" height="14" fill="#ffffff" stroke="#222222" stroke-width="2"/>
+<text x="400" y="230" font-size="16" text-anchor="middle" fill="#222222">CB</text>
+<circle cx="364" cy="362" r="8" fill="#b3261e"/>
+<text x="378" y="368" font-size="16" fill="#b3261e">FH</text>
+<line x1="560" y1="130" x2="560" y2="80" stroke="#222222" stroke-width="3"/><path d="M551,96 L560,76 L569,96 z" fill="#222222"/>
+<text x="560" y="68" font-size="20" text-anchor="middle" font-weight="bold" fill="#222222">N</text>
+<text x="40" y="455" font-size="16" fill="#6b6b6b">Grid: 2 m squares. LP light pole, CB catch basin, FH fire hydrant.</text>
+</svg>
+</div>
+
+<p><strong>Task 12</strong> (level 2-3, optional project, two sessions)</p>
+<p>a) Set up a workbook named like <code>yard-record_riverbend-civil_2026-11-09_v1.xlsx</code> (use the date you start). On the first row put these headings: <code>ID</code>, <code>Item</code>, <code>Recorded as</code>, <code>Made of</code>, <code>Size</code>, <code>Condition 1-4</code>, <code>Date checked</code>, <code>Looked after by</code>, <code>Photo or sketch</code>, <code>Why this way</code>, <code>Check how often</code>.
+b) Add one row for each kind of item: fence line, gate, light pole, catch basin, parking stall area and fire hydrant. Where there are several of one kind, give each its own ID, such as LP-1, LP-2.
+c) Take a photo or draw a sketch of each item. Name each file with its ID, such as <code>CB-1.jpg</code>, and write the file name in the <code>Photo or sketch</code> column.
+d) Keep the table sortable: one header row, no merged cells, no blank rows (Lesson 4). Select a cell in the table, then <strong>Data</strong> &gt; <strong>Sort</strong>. Sort by <code>Condition 1-4</code>, order <strong>Largest to Smallest</strong>. The items that need work now come to the top.
+e) Under the table, write two sentences for the landlord: which item needs work first, and why.</p>
+<hr />
+<h2>Practice online</h2>
+<p>Decide whether a site item is a point, a line or an area at the map's scale. New items every time.</p>
+<div class="practice" data-gen="digital-point-line-or-area" data-count="4" data-level="1-2"></div>
+
+<h2>How your work is checked</h2>
+<p>Task 12 is checked on four lines: each item recorded as the right point, line or area for the map scale, all five details filled in, a sensible condition and check frequency, and a sheet that sorts and is named the way <a href="../01-files-and-folders/learner.html">Lesson 1</a> teaches. Your instructor also ticks the values you recorded on a recorded-values sheet. The four levels (Not yet, Getting there, Job-ready, Stands out) are explained on the <a href="../../../rubrics/index.html">rubrics page</a>.</p></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../04-word-table-pdf/learner.html">← Lesson 4: Build a table in Word and save a PDF</a></li><li><a rel="next" href="../06-email-calendar-video-calls/learner.html">Lesson 6: Email, calendar invites and video calls →</a></li></ul></nav>
 </main>
 <footer class="site-foot">
   <div class="wrap">

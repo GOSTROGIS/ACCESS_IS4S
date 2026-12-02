@@ -188,3 +188,70 @@ c) Where would you cut time? Why there?
 2. Why should a five-minute talk have no more than three key points?
 3. Under section 3.2 of the BC OHS Regulation, what must the employer in a small workplace do about health and safety meetings?
 4. Give two delivery habits that help a crew hear and follow you.
+
+## Run a 15-minute crew session
+
+A toolbox talk is five minutes. Sometimes a shop wants a little more: a short session that teaches new hires one thing they will do in their first week. Fraser Bend Fabrication (fictional) has three new helpers starting on Monday. The shop foreman asks two helpers to run a 15-minute session for them, and wants to see a plan first.
+
+**Pick one topic.** Take every fact from the source named for it, and name that source out loud in the session and on the handout. Do not add safety facts from memory.
+
+- **Changing a grinder disc safely.** Source: the maker's manual for the shop's angle grinder. Your instructor brings the manual, or the copy on the maker's website.
+- **Reading the cut list.** Source: the shop's cut list and drawing for one part. Your instructor gives you a sample.
+- **Inspecting a ladder before use.** Source: WorkSafeBC's "Inspecting a Ladder" safety talk, part of its Ladder Safety Series. Search worksafebc.com for "Inspecting a Ladder".
+
+Hands-on parts in class use tools that are unplugged, with your instructor watching.
+
+**What you hand in and do**
+
+1. **A half-page proposal** to the shop foreman: the topic, why it matters in this shop, two learning goals, what the new hires will do with their hands, and the source.
+2. **A time plan** in minutes that adds up to 15.
+3. **A one-page handout** a new hire would keep at their bench.
+4. **Three to five slides, or a flip chart.** [Digital lesson 10](../../../digital/lessons/10-short-presentation/learner.html) covers slides.
+5. **The session,** given to the class.
+6. **Peer feedback.** Each listener gives one thing that worked and one thing to try, and names which part of the talk it is about.
+
+**Goals you can check.** Start each goal with "New hires will be able to..." and name something you could watch them do. "New hires will be able to find the length and quantity of a part on the cut list" can be checked. "New hires will understand cut lists" cannot.
+
+**A sample time plan for the ladder topic**
+
+| Part | Minutes |
+|---|---|
+| Open: the topic and why it matters in this shop | 1 |
+| Key points from the WorkSafeBC talk, with a real ladder | 4 |
+| Hands-on: each new hire checks a ladder with the checklist | 6 |
+| Check: two questions that need more than "yes" | 2 |
+| Close: one action, and sign the record | 2 |
+| **Total** | **15** |
+
+The hands-on part is the longest part on purpose. New hires remember what they did more than what they heard.
+
+**Proposal frame**
+
+> To: Shop foreman, Fraser Bend Fabrication
+> From: ____ and ____ Date: ____
+> Topic: ____
+> Why it matters here: ____
+> Goal 1: New hires will be able to ____
+> Goal 2: New hires will be able to ____
+> Hands-on part: ____
+> Source: ____
+
+**Task 9** (level 2-3) **Run a 15-minute crew session.** This is an optional project over three class sessions. Work with a partner.
+
+- Session 1: choose the topic, read the source, write the proposal and the time plan. Your instructor plays the foreman and says yes or asks for one change.
+- Session 2: make the handout and the slides or flip chart. Practise once with another pair and time it.
+- Session 3: give your session to the class. Take peer feedback, then fill in a record like the one in Task 5.
+
+Our topic: ______________________________________________
+
+Our time plan adds up to: ____ minutes
+
+## Practice online
+
+Sort an observer's notes from a toolbox talk into the six parts of the talk rubric. Each set uses new notes.
+
+<div class="practice" data-gen="communication-feedback-to-criterion" data-count="3" data-level="2"></div>
+
+## How your work is checked
+
+Your Task 4 talk and your Task 9 session are checked with the [short talk rubric](../../../rubrics/short-talk.html). Your Task 9 proposal and handout are checked with the [site document rubric](../../../rubrics/site-document.html). Read both before you start, and score your own work on them first.

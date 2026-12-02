@@ -65,3 +65,30 @@ Accept other wording if every claim is on the truth list.
 3. Ask your supervisor before using AI for work.
 4. The real, official source (for example the WorkSafeBC regulation section), not the chatbot.
 5. It must be true, and you must be able to explain it in an interview.
+
+## Task 7 (level 3)
+
+| Step | Working | Result |
+|---|---|---|
+| Hours saved a month | 15 × 4 × 3 × 4 ÷ 60 | 12 h |
+| Value of the time saved | 12 × $45 | $540 |
+| Tool cost a month | $40 × 3 | $120 |
+| Training cost, month one only | 3 × 3 × $45 | $405 |
+| Net gain in month one | $540 − $120 − $405 | $15 |
+| Net gain each later month | $540 − $120 | $420 |
+| Return on the tool cost each later month | $420 ÷ $120 × 100 | 350% |
+
+Decision: **keep**, as long as the inspection notes have no more mistakes than before. Month one is positive even after training ($15), and every later month gains $420.
+
+Common slips: forgetting ÷ 60 gives 720 "hours", and leaving out training gives $420 for month one instead of $15.
+
+## Task 8 (level 2)
+
+A good plan names:
+
+- one task (for example, daily reports, material takeoffs from a drawing, or toolbox talk handouts)
+- one or two people who do that task often
+- two weeks
+- a before measure and an after measure: minutes per task, and mistakes caught by a lead hand or a check
+- the rule: keep if it saves time with no more mistakes, change and try again if it is close, drop if it costs more than it saves or adds mistakes
+- the tool is one the employer approved, used in a work account (Key ideas above)

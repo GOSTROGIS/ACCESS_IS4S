@@ -70,3 +70,37 @@ Levelling moves work to a different day. It does not add or remove any work. The
 3. Activities with float: F Cut stair stringers (9 days) and G Build stairs (1 day). Critical activities cannot move without making the job late.
 4. 34 × 8 = 272 person-hours.
 5. OK. 4 is not greater than 4.
+
+## Task 8 (level 2)
+
+Counts in row 7 (workers at level 2 or 3):
+
+- B7 C Posts and beams: 3 (Dana, Marcus, Rae)
+- C7 D Joists: 3 (Dana, Marcus, Priya)
+- D7 E Decking: 4 (Dana, Marcus, Priya, Rae)
+- E7 G Build stairs: 2 (Priya, Rae)
+- F7 H Railings: 2 (Dana, Rae)
+
+The problem: H Railings shows 2, but Rae has no fall protection ticket, so only Dana can lead it. COUNTIF only looks at the level column, not the ticket column. If Dana is away, railings stop.
+
+## Task 9 (level 2)
+
+One good set of leads:
+
+| Task | Lead | Why |
+|---|---|---|
+| C Posts and beams | Dana | Level 3 |
+| D Joists | Dana | Level 3. C and D are on different days, so Dana can lead both |
+| E Decking | Marcus | Level 3, can teach |
+| G Build stairs | Priya | Level 3, can teach. Not Dana, who leads H on Day 11 |
+| H Railings | Dana | The only worker at level 2 or more with the fall protection ticket |
+
+Tyler is level 1 on D, E and G. Pair him with Marcus on E Decking or with Priya on G Build stairs, both level 3. Either is correct. Rae could also lead G (level 2), and Marcus or Rae could lead C. Any set is correct if every lead is at level 2 or 3, Dana leads H, and the G and H leads are different people.
+
+## Task 10 (level 3)
+
+Rae needs the fall protection ticket. With it, Rae (level 3, can teach) could lead railings. The crew would then have two possible railing leads instead of one, so the task no longer stops if Dana is away, and Dana is free for other work on railing days. A good answer also says the company would book Rae's training before the next job's railing days.
+
+## Check yourself 6
+
+Levelling. The finish date moved from Day 13 to Day 14 to keep the crew at 4. Smoothing would keep the finish date.

@@ -64,3 +64,19 @@ c) The supervisor or employer investigates again with you and a worker member of
 3. You must not do the task, and you must report the unsafe condition to your supervisor or employer right away.
 4. So your supervisor or employer knows you are using the refusal process and that they must investigate, not only take note of a concern. WorkSafeBC's guideline says the worker should clearly say they are refusing the work as unsafe.
 5. Yes. Your employer may give you other work for a while, at no loss in pay.
+
+## Task 8 (level 2) Position or interest?
+
+a) P b) I c) I d) P
+
+a) and d) say what the person will or will not do. b) and c) are the need or worry underneath.
+
+## Task 9 (level 2) Find the interest
+
+a) Samples: "Help me understand what's behind that." "Is it the cost, or that you didn't expect a bill?" "What would make this work for you?"
+
+b) Sample, if the owner's interest is a fixed budget: "Moving the outlets was $360. If you'd rather not pay it now, we can take $360 of trim work off our scope and you do the painting of the trim yourself." Sample, if the interest is surprise: "Next time I'll write the price on a change sheet and get your signature before we start. For these four, can we split it?" A good answer names the owner's interest and offers something that meets it and still covers the crew's work.
+
+c) Sample: "I write up what was asked, when and by whom, with photos, and send it to my office to settle in writing." A good fallback is something you can do without the other person agreeing.
+
+The $360 figure is a sample. Any answer that meets both sides' interests is correct.

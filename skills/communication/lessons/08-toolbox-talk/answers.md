@@ -74,3 +74,30 @@ c) Sample: cut each key point to 55 seconds (saves 15 seconds), or cut the talk 
 2. People remember a few points much better than many, and five minutes does not allow time to explain more.
 3. Hold regular monthly meetings with workers to discuss health and safety, make sure the meetings deal with correcting unsafe conditions and practices, and keep a record of the meetings and what was discussed.
 4. Any two of: stand away from noise where everyone can see and hear, speak to the person farthest away, pause after key points, stand steady with hands free, look around the whole group, show as well as tell.
+
+## Task 9 (level 2-3) Run a 15-minute crew session
+
+Open project. A strong package covers these points.
+
+**Proposal.** All parts of the frame are filled in. The reason is about this shop, not safety in general. Each goal starts "New hires will be able to..." and names something you can watch a person do. The hands-on part matches the goals. The source is named exactly.
+
+Sample proposal for the cut list topic:
+
+> To: Shop foreman, Fraser Bend Fabrication
+> From: Jordan and Kai Date: (the date)
+> Topic: Reading the cut list
+> Why it matters here: New helpers cut and pull material from the cut list on their first day. A wrong length means scrap and a late part.
+> Goal 1: New hires will be able to find the part mark, length and quantity for any line on the cut list.
+> Goal 2: New hires will be able to check a cut piece against its line before it goes to the next station.
+> Hands-on part: Each new hire finds three lines on the sample cut list and measures three pre-cut pieces against them.
+> Source: The shop's cut list and drawing for one part, given by the instructor.
+
+**Time plan.** The minutes add up to exactly 15. The hands-on part is the longest part. There is time for a check question and a close.
+
+**Handout.** One page, a title that names the topic, the steps or checklist in order, the source at the bottom, and room for a new hire's name and the date.
+
+**Slides or flip chart.** Three to five, one idea each, a heading that says the point, pictures that help, and a source slide.
+
+**Session.** Inside 15 minutes, every fact from the named source, a hands-on part, a check question that needs more than "yes", and one closing action.
+
+**Peer feedback.** Each comment names the part of the talk it is about, for example "Check and close: your question about the cut list made us look at it."

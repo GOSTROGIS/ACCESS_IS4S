@@ -1,10 +1,10 @@
 # Spot waste on the job
 
-Session 12 of 12 in the Creativity and Innovation lessons. Total length 90 minutes.
+Session 12 of 14 in the Creativity and Innovation lessons. Total length 90 minutes.
 
 ## Opening (5 min)
 
-Welcome learners. Ask: "Think of your last day at work or in the shop. Where did time go that did not build anything?" Write answers on the board without judging. Say: "Today you go looking for that lost time on purpose, measure it, and pick one thing to fix. This is the last Creativity and Innovation session, and it uses the opportunity statement from lesson 2, the scoring from lesson 3 and the measuring from lesson 11."
+Welcome learners. Ask: "Think of your last day at work or in the shop. Where did time go that did not build anything?" Write answers on the board without judging. Say: "Today you go looking for that lost time on purpose, measure it, and pick one thing to fix. This is Creativity and Innovation session 12 of 14, and it uses the opportunity statement from lesson 2, the scoring from lesson 3 and the measuring from lesson 11."
 
 ## Objective (3 min)
 
@@ -37,7 +37,7 @@ The table covers the whole session, including the opening, objective, pre-assess
 | 2.6 | Set Tasks 7 and 8. Ask pairs to share their top-scoring waste. | Score, choose and write an opportunity statement. | Learner page | 12 min |
 | 2.7 | Set Task 10 as the plan for a real waste walk at a workplace or work placement. | Start Task 10. | Learner page | 1 min |
 | 3.1 | Run the post-assessment. | Answer the three questions. | Paper | 5 min |
-| 3.2 | Summarize the whole Creativity and Innovation series in one line per lesson. | Name one waste they will look for this week. | None | 3 min |
+| 3.2 | Summarize Creativity and Innovation lessons 1 to 12 in one line per lesson. Tell learners the next session builds a mock-up before the full run. | Name one waste they will look for this week. | None | 3 min |
 
 **Safety.** During the waste walk, learners stay in areas they are allowed in, wear the PPE the area needs and do not stand near moving machines or vehicles to watch. Remind them that they are watching the work, not judging the people doing it.
 
@@ -63,3 +63,23 @@ During this session we covered:
 - The eight wastes used in design and construction (defects, over and under production, waiting, not utilizing talent, transportation, inventory, motion and extra processing) and the waste walk or gemba walk: Lean Construction Institute, "The 8 Wastes of Lean Construction", https://leanconstruction.org/lean-topics/8-wastes-of-lean, checked 2026-11-08.
 - Creativity and innovation component 2 "Identify opportunities for you to innovate" (challenge norms, habits and preconceptions where appropriate), component 1 "Use your imagination and curiosity" and component 6 "Facilitate a creative and innovative environment for yourself and others": Government of Canada, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Coastline Electrical Contractors, the Harbour Road clinic, Lena, Mike and all tallies, times and costs are fictional and written for this lesson.
+
+## Extension: Where the time goes (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. The learner page ends with a section on value-add time, Tasks 11 to 13 and a practice online set.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach value-add and not value-add steps, why inspection protects value but does not add it, and the percent value-add formula. Walk through the Coastline bracket example. Point to [Problem-solving lesson 19](../../../problem-solving/lessons/19-find-the-bottleneck/learner.html) for the slowest station and [Communication lesson 14](../../../communication/lessons/14-who-does-this-job-affect/learner.html) for who a change affects. | Follow along. Say which step they would cut first. | Learner page, whiteboard | 6 min |
+| E2 | Set Task 11. | Mark each step Yes or No. | Learner page | 3 min |
+| E3 | Set Task 12. Check that learners divide by the total, not by the minutes that do not add value. | Complete Task 12. | Learner page, calculator | 4 min |
+| E4 | Set Task 13. Discuss part b as a class: inspection stays. Learners who finish start the practice online. | Complete Task 13. Start the practice online. | Learner page, calculator, devices if available | 7 min |
+| **Total** | | | | **20 min** |
+
+### Notes for this extension
+
+- **Safety.** If learners time a real shop job, they watch from a safe spot, wear the PPE the area needs and do not time anyone on a machine without the instructor's say-so.
+
+### Sources for the added sections
+
+- Coastline Steel Works, Northshore Pipe and Steel and all step times are fictional and written for this lesson.

@@ -633,3 +633,26 @@ The **smallest**.
 ## Check yourself 5
 
 Working day **4** (ES + 1).
+
+## Task 7 (level 2-3)
+
+a)
+
+| ID | Activity | ES | EF | LF | LS = LF − Dur | TF = LS − ES |
+|---|---|---:|---:|---:|---:|---:|
+| 12 | Shingles | 18 | 20 | 17 | 15 | **−3** |
+| 13 | Install overhead door | 18 | 19 | 17 | 16 | **−2** |
+| 11 | Set trusses and sheathe roof | 15 | 18 | 15 (smallest of 15 and 16) | 12 | **−3** |
+| 10 | Frame walls | 11 | 15 | 12 | 8 | **−3** |
+| 6 | Order and deliver roof trusses | 2 | 12 | 12 | 2 | **0** |
+
+b)
+
+| ID | Activity | ES | EF | LF | LS | TF |
+|---|---|---:|---:|---:|---:|---:|
+| 9 | Pour slab | 9 | 11 | 8 | 6 | **−3** |
+| 8 | Under-slab plumbing | 7 | 8 | 6 | 5 | **−2** |
+| 7 | Under-slab electrical conduit | 7 | 9 | 6 | 4 | **−3** |
+
+c) Float on the critical path = 17 − 20 = **−3 days**. The job must recover **3 days**.  
+d) The trusses now have **0 days** of float against the owner's date. Today the walls and roof chain is 3 days too long, so a late truss would not move the finish yet. But once the crew wins back the 3 days, the trusses are on the critical path too, and any late delivery would miss day 17. The super should confirm the truss order and delivery date now.

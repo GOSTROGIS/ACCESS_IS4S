@@ -1,6 +1,6 @@
 # Capstone: read a real drawing set
 
-Session 18 of 26 in the Reading lessons · 120 minutes
+Session 18 of 29 in the Reading lessons · 120 minutes
 
 **Before the session:** learners need a calculator. Project the figures or print them, one set per pair. Each figure links to a full-size image for zooming on a phone. This is the last lesson of the Reading drawing series. It uses skills from Reading lesson 05 (read a floor plan and its notes), the drawing lessons 11 to 15 (views, pictorial drawings, lines and dimensions, scales, sections and details), lesson 16 (title blocks and sheet sets) and lesson 17 (symbols, legends, grids and schedules). The math comes from Numeracy lesson 11 (fractions, decimals and metric) and Numeracy lesson 13 (perimeter and area). All tasks use one real set: London Square.
 
@@ -8,7 +8,7 @@ Session 18 of 26 in the Reading lessons · 120 minutes
 
 Welcome learners. Hand each pair the figures in a stack, out of order, like a real set that came off the printer. Say: "The foreman wants a report on the Level 4 washrooms before lunch. Where do you start?" Let pairs try for one minute. Most start with the plan. Point them back to the drawing list. Today they work a real job, from the drawing list to the RFI.
 
-This is session 18 of 26 in the Reading lessons. It runs 120 minutes.
+This is session 18 of 29 in the Reading lessons. It runs 120 minutes.
 
 ## Objective (3 min)
 
@@ -76,3 +76,41 @@ Total time: 5 + 3 + 5 + 92 + 9 + 6 = 120 minutes.
 - The skill components and level wording follow the Government of Canada Skills for Success framework, "Skill components and proficiency levels", https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
 - **Drawing set: London Square.** London Square, 828 Kingston Blvd., Ottawa (teaching set, issued for tender). Firm names as printed on the title blocks: Athena Architecture Ltd. (architect), Oslo Mechanical (mechanical and plumbing consultant), client Plymouth Properties Ltd. These names are fictional. Sheets used: A-100 Cover sheet and code review (drawing list), A-101 Construction schedule (wall type W2), A-241 Floor plan Level L3 and L4 office plan, A-401 Building sections, A-602 Wall sections, A-901 Door schedule, P-1 Site plan - plumbing (drains schedule and plumbing drawing list), P-6 Floor plan Level L3 and L4 office plan - plumbing.
 - The set is published here at the direction of the site owner, who holds the rights to it. Crops were rendered from the source PDFs with PyMuPDF. Every answer in answers.md was read from the sheets, using the PDF text layer and by looking at each crop. Every number was computed in a script and checked.
+
+## Added in November 2026
+
+The learner page now ends with a new section, "Answer and cite" (Task 12, level 2), and "How your work is checked". Task 12 is a timed 30-minute hunt of 12 questions on the London Square figures already in the lesson. Every answer needs its reference: the sheet and the view or detail, or the schedule and the row. Nothing new is drawn. It takes about 60 minutes with the marking and is an optional extension, run as the block below. The 120-minute plan above does not change.
+
+## Extension: answer and cite (60 min)
+
+Optional block, not part of the 120-minute session plan. Run it as its own 60-minute session, after this lesson or later in the course.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the opening of "Answer and cite" aloud. Write three references on the board (07/A-602, A-901 door schedule row 401, A-401 Building Section 1) and ask what each one sends you to. Show the Find it and cite it rubric so learners see that the reference is marked, not only the answer. | E1 Say where each reference on the board leads. | Learner page, rubric page | 8 min |
+| E2 | Start the timer: 30 minutes. Learners work alone. Answer questions about the task, not about the drawings. | E2 Do Task 12. | Figures 1 to 13, Task 12 | 30 min |
+| E3 | Learners swap and mark each other's answers and references with answers.md. Ask them to circle any reference too general to follow. | E3 Mark a partner's Task 12. | answers.md | 12 min |
+| E4 | Go over question 9 (the swapped titles on P-6) and question 6 (the callout that leads to the detail). Ask: "If P-6 is reissued tomorrow with the titles fixed, which of your answers would you check again?" | E4 Discuss and fix their own references. | Task 12, answers.md | 10 min |
+| | | | **Total** | **60 min** |
+
+### Notes for the extension
+
+- **The reference is the point.** A right answer with no reference is unfinished, and the rubric scores it that way. A learner who wrote "A-901" for door 401 should add the row.
+- **Copy exactly.** Accept 2'-6" or 2' 6", but not "30 inches" or "2.5 feet" in the answer column. The task is to copy what the sheet says. Converting comes after.
+- **Question 9** links back to Task 9. A reference by title alone ("P-6 Level 4") leads to the wrong plan, so it is a good case for the rubric's Stands out level: saying why a reference governs, or which reference wins when two disagree.
+- **Timing.** If the group is slow, cut the hunt to the first eight questions and keep the marking time. The marking and talk are where learners see what a usable reference looks like.
+
+### Sources for the added sections
+
+- Every answer in Task 12 was read from the London Square figures in this lesson (Figures 4, 6, 7, 8, 9, 11 and 13) on 2026-11-09, by looking at each crop. The sheets and their rights are listed under Sources above. No outside fact is used.
+- The task pattern (a set of look-up questions on a drawing set, each answered with its sheet and detail) follows a BCIT blueprint-reading lab, used for the idea only. None of its questions, drawings or answers is used.
+
+## How this is marked
+
+Rubric: [Find it and cite it](../../../rubrics/find-and-cite.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+
+- **Tasks marked:** Tasks 9 to 12 (the P-6 title check and RFI, the street name check, the job card and the answer-and-cite hunt).
+- **Add-on rows:** none.
+- **For this lesson:** for Task 12, "Where you found it" at Job-ready gives the sheet and the view, detail or schedule row (A-901 alone is Getting there). Score the 12 answers as one piece of work. For Task 11, the job card's sheet list counts as its references.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

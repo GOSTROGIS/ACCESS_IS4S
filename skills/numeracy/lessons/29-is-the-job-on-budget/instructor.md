@@ -1,6 +1,6 @@
 # Is the job on budget?
 
-**Session:** Numeracy lesson 29 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 29 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator and their notes from lesson 28 (the handrail estimate in Worked example 2 is the budget used here). Part A (unit cost) is level 2 work and suits every learner. Part B (earned value) is level 3. If the group needs more time on Part A, finish Tasks 1 to 3 and Task 4 in class and set Tasks 5 and 6 as extension work. Every rate, budget and company in the lesson is made up for practice.
 
@@ -63,3 +63,17 @@ Next session: lesson 30 looks at scrap, rework and control charts, where lost pa
 - The structure of Part A (comparing percent complete with percent spent, pricing the work left two ways, and showing that a short take-off loses money on its own) is adapted from the instructor's own construction operations coursework. All quantities, rates and costs in this lesson are new and made up for practice.
 - Every percent, unit rate, projected total, variance, index and forecast in this lesson was computed with a Python script and checked. The drywall crew, the electrician, the forming crew, Coastline Steel Works, the pipe shop and the garage builder are fictional.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: money still needed, and which forecast (10 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "Money still needed, and which forecast" at the end of the learner page. It also works as the opening of lesson 42.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Name the Task 5 e) amount as ETC. Link the choice of EAC to Part A's "which rate for the work left?" | E1 Take notes. | Learner page | 3 min |
+| E2 | Assign Task 7. Read two range sentences aloud. | E2 Complete Task 7. | Learner page | 7 min |
+| | | | **Total** | **10 min** |
+
+**Sources for the added sections.** The formulas follow this lesson's sources. U.S. Department of Energy, "Earned Value Management System Basics" (EVMS Gold Card), https://www.energy.gov/sites/prod/files/2017/09/f37/DOE%20EVMS%20Gold%20Card.pdf, checked 2026-11-09: "EAC = Estimate at Completion = ACWP + Estimate to Complete (ETC)" and "EAC = BAC / CPIcum". The one-time forecast AC + (BAC − EV) is general earned value practice, described in ACCESS's own words. All results were checked in Python on 2026-11-09.

@@ -1,12 +1,12 @@
 # How the job was bought and who answers to whom
 
-**Collaboration lesson 14 of 15 · 75 min · Level 2**
+**Collaboration lesson 14 of 21 · 75 min · Level 2**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (4 min, step 1.1)
 
-Welcome learners to session 14 of 15. This session runs 75 minutes. It builds on lesson 9 (who does what on a job site) and lesson 13 (RACI).
+Welcome learners to session 14 of 21. This session runs 75 minutes. It builds on lesson 9 (who does what on a job site) and lesson 13 (RACI).
 
 Hook: hold up any manufactured item in the room, such as a door closer or a light fixture. "Before this was made for this building, somebody drew exactly how it would be made, and somebody else had to stamp that drawing. Who do you think that was?" Take a few answers. Then ask, "And who paid for this building, and how did they pick the builder?" Today is about the deal behind the job, and why it decides where your questions go.
 
@@ -82,3 +82,50 @@ Next session: a new crew's rough start, ground rules and conflict styles.
 - Ontario Association of Architects, CHOP 2.4 "Sample Forms for the Management of the Project" (stamp options Reviewed, Reviewed as noted, Revise and resubmit, Not reviewed, and that review does not relieve the contractor of responsibility for errors in the shop drawings): https://oaa.on.ca/Assets/Common/Shared_Documents/Process%20Commentaries/Procedures%20Construction%20Administration/CHOP%202.4%20Sample%20Forms%20for%20Management.pdf, checked 2026-11-08
 - Government of Canada, "Skill components and proficiency levels" (Collaboration component 1 part "Adhere to social and organizational rules", component 4 part "Acknowledge roles of yourself and others", component 5 parts "Consult and share with others when needed and appropriate" and "Assess and mitigate risks and manage resources"): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08
 - Cedar Lane Health Society, Kestrel Architecture, Tallgrass Builders, Ironwood Fabrication, all contract amounts, review times and durations are fictional and written for this lesson.
+
+## Extension: the life of a job and its gates (15 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It uses the section "Where the job is in its life, and the gates between" and Tasks 9 and 10 at the end of the learner page.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Write the nine stages on cards. Ask learners to put them in order on the board. Teach which stages each role lives in | Order the cards, name where they work | Learner page, cards | 5 min |
+| E2 | Teach gates and the three rules. Link to hold points in lesson 10. Set Tasks 9 and 10 | Order the stages, find the footing gate | Learner page | 7 min |
+| E3 | Give time for Practice online | Try the online practice | Computers or phones | 3 min |
+| | | | **Total** | **15 min** |
+
+Notes: the nine stages are a simplified design-bid-build order. Who applies for the building permit, and when, depends on the job and the city. Each permit lists its own inspections (lesson 10).
+
+Sources for the added sections:
+
+- City of Richmond, "Inspections Required: Building, Plumbing, Gas and Site Services" ("Form Inspection: On completion of formwork and before placing concrete for the foundation", rough-in "completed with all required tests applied and prior to covering", insulation and vapour barrier "before the application of wallboard or panelling", "Reinspections should not be requested until the previous deficiencies noted by the Inspector have been corrected"): https://www.richmond.ca/__shared/assets/Inspections_Required_Building__Plumbing__Gas___Site_Services_-_BA-B-69770.pdf, checked 2026-11-09
+
+## Added in November 2026
+
+Task 11, "When the low bidder walks away", was added at the end of the learner page, with a practice block under "More practice online". It takes 20 minutes. It is an optional extension, not part of the 75-minute plan. It turns the bid bond from Task 3 into numbers: what the surety pays when the low bidder will not sign.
+
+## Extension: when the low bidder walks away (20 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the rule: the surety pays the gap, but never more than the bond amount. Work the $300,000 example on the board | Follow the example, say which number is smaller | Learner page, whiteboard | 5 min |
+| E2 | Set Task 11 a) to d) (Job 1). Take answers | Work the bond amount, the gap and the payment | Learner page, calculator | 5 min |
+| E3 | Set Task 11 e) to h) (Job 2). Ask, "Why is the answer different this time?" | Work Job 2, explain what the bond still did | Learner page, calculator | 7 min |
+| E4 | Give time for More practice online | Try the online practice | Computers or phones | 3 min |
+| | | | **Total** | **20 min** |
+
+Notes:
+
+- The rule is the wording of the standard Canadian bid bond form, CCDC 220. Teach it in the lesson's plain words. Do not hand out the CCDC form: it is copyrighted.
+- The owner must take reasonable steps to keep the extra cost down. In the tasks the owner signs with the next bidder at its bid, which keeps it simple. If a learner asks what happens when the owner skips to a dearer bidder, say the bond measures the gap to the price the owner signs for, and the owner must take reasonable steps to keep that cost down. Whether a choice was reasonable is for the owner, the surety and their lawyers, not the crew.
+- The 10% and 5% bond amounts on the two jobs are job data from the fictional bid documents. Say "typically 10%", never "always".
+- The practice block uses the numeracy generator `numeracy-bid-bond-damages`.
+
+Sources for the added sections:
+
+- Canadian Construction Documents Committee, CCDC 220 – 2024 "Bid Bond", specimen published by the Surety Association of Canada (words relied on: "the Principal and the Surety will pay to the Obligee the difference in money between the amount of the bid of the Principal and the amount for which the Obligee legally contracts with another party for the work, supplies and services which were specified in the said bid, if the latter amount be in excess of the former", "provided the Obligee takes all reasonable steps to mitigate the amount of such excess costs" and "The Principal and Surety shall not be liable for a greater sum than the Bond Amount"): https://www.suretycanada.com/common/Uploaded%20files/SAC-Files/PDFs/CCDC220-EN-2024-20240402-for-publication-Specimen.pdf, checked 2026-11-09
+- Surety Association of Canada, "CCDC 2024 Bond Forms, Webinar Session for Project Owners", June 25, 2024 (words relied on: "Typically required in the amount of 10% of tender. If contractor defaults, surety pays the difference between successful bid and second bidder"): https://suretycanada.com/common/Uploaded%20files/SAC-Files/PDFs/SAC-Webinar-CCDC-Bond-Forms-Owners-June252024.pdf, checked 2026-11-09
+- The task idea (bids with bid bonds, the low bidder walks away, work out the surety's payment) follows an ACCESS review of BCIT construction operations coursework. The bids, jobs and text are new ACCESS material.
+- Quillmere Builders, Hollowpine Builders, the Alder Street hall and the Bay Road shop building are fictional, as are Tallgrass Builders and Cedar Flats. All bids and bond percentages are job data written for this lesson.

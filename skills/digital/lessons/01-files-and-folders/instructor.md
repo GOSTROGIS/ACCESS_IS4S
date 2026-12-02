@@ -72,3 +72,18 @@ Time check: 3 + 2 + 3 + 44 + 5 + 3 = 60 min.
 - Microsoft Support. *Save or convert to PDF or XPS in Office Desktop apps*: in Word, a previously saved file uses **File** > **Save a Copy**. https://support.microsoft.com/en-us/office/save-or-convert-to-pdf-or-xps-in-office-desktop-apps-d85416c5-7d77-4fd6-a216-6f4bf7c7c110, checked 2026-11-06.
 - Microsoft Windows. *File Explorer* tips: search from File Explorer Home, Ctrl + T for a new tab. https://www.microsoft.com/en-us/windows/tips/file-explorer, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 1 and 3. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
+
+## Extension: Current or superseded? (20 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It covers the "Current or superseded?" section at the end of the learner page and ties into [Reading lesson 27](../../../reading/lessons/27-is-this-the-current-drawing/learner.html).
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show the Northshore job folder layout. Explain current and superseded, and why a superseded file is moved, not deleted. Read the file-name rule and point out why `final` and `11-04-26` cause trouble. | Complete Task 7. | Learner page, projector | 5 min |
+| E2 | Show the revision history table. Ask what the next row would say if the form changed today. Remind learners to keep a second copy off the laptop. Task 8 is a stretch task above the lesson's level 1. | Complete Tasks 8 and 9. | Learner page | 9 min |
+| E3 | Open the practice online set on the projector and do the first question together. | Complete the practice online set. | Learner devices | 6 min |
+| **Total** | | | | **20 min** |
+
+### Sources for the added sections
+
+- The folder layout, file-name rule and revision history are this fictional company's practice, written by ACCESS. No outside fact is stated.

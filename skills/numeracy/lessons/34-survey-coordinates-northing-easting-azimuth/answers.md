@@ -68,3 +68,22 @@ d) Open task. A good note:
 ## Check yourself 5
 
 75° + 180° = **255°**
+
+## Task 6 (level 3)
+
+a) and b) The distance to each extinguisher is √(ΔN² + ΔE²). The nearest one counts.
+
+| Station | Nearest | Working | Distance (m) | Rule (8 m) |
+|---|---|---|---:|---|
+| S1 saw | X1 | √(4² + 3²) = √25 | 5.00 | pass |
+| S2 welding bay | X3 | √(4² + 4²) = √32 | 5.66 | pass |
+| S3 drill press | X2 | √(6² + 0²) = √36 | 6.00 | pass |
+| S4 grinding bench | X3 | √(6² + 6²) = √72 | 8.49 | **fail** |
+| S5 layout table | X3 | √(6² + 6²) = √72 | 8.49 | **fail** |
+| S6 brake press | X1 | √(7² + 0²) = √49 | 7.00 | pass |
+
+The other extinguishers are farther from each station. For example, S6 to X3 is √(5² + 8²) = √89 = 9.43 m, and S4 to X2 is √(18² + 4²) = √340 = 18.44 m.
+
+c) **E 10** works. From N 20 E 10: to S4, √(0² + 6²) = 6.00 m. To S5, √(0² + 6²) = 6.00 m. Both pass. (On the N 20 line, the distance to S4 is the gap to E 16 and the distance to S5 is the gap to E 4. Any easting from E 8 to E 12 keeps both within 8 m. E 10 is halfway, so it gives each station the most room.)
+
+d) Example: "Not quite. S4 (grinding bench) and S5 (layout table) are each 8.49 m in a straight line from the nearest extinguisher, over our 8 m rule, and the walk will be longer. One more extinguisher on the north wall at N 20 E 10 puts both within 6.00 m."

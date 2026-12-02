@@ -153,3 +153,119 @@ ______________________________________________
 3. What does the employer pay for EI, compared with the employee?
 4. In BC, what is the lowest vacation pay after 5 calendar days of work?
 5. A worker earns $30.00 an hour and the burden is 20%. What does an hour cost the company?
+
+## What idling costs
+
+A machine or a truck that runs while it waits is burning fuel and doing no work. A pickup left running at the gate while the driver waits for a delivery, or an excavator idling between truckloads, adds up over a job.
+
+- Litres = litres per idle hour × idle minutes per day ÷ 60 × working days
+- Fuel cost = litres × price per litre
+- Carbon dioxide (CO₂) = litres × kilograms of CO₂ per litre
+
+Divide the minutes by 60 to get hours **before** you multiply by the rate per hour.
+
+**What the federal government says.** Natural Resources Canada says ten minutes of idling burns 0.25 to 0.50 litres of fuel in a light vehicle, depending on the vehicle and conditions. That is 1.5 to 3.0 litres an hour. It also says a vehicle produces about **2.3 kg of CO₂ for every litre of gasoline** and about **2.7 kg for every litre of diesel**. Idle rates for excavators and loaders depend on the machine, so on this job they come from the machine's own records (job data).
+
+### Worked example: a pickup at the gate
+
+A Granite Ridge Excavating (fictional) pickup idles about 45 minutes a day at the gate. On this truck the idle rate is 2.4 L an hour (job data, inside the range above). The job runs 20 working days, and gasoline costs $1.85 a litre (made up for practice).
+
+1. Litres: 2.4 × 45 ÷ 60 × 20 = 2.4 × 0.75 × 20 = **36 L**.
+2. Fuel cost: 36 × $1.85 = **$66.60**.
+3. CO₂: 36 × 2.3 = **82.8 kg**.
+
+Turning the engine off at the gate saves all of it.
+
+**Task 9** (level 2). The Granite Ridge excavator idles about 90 minutes a day between truckloads. Its records show 4.0 L an hour at idle (job data). The job runs 30 working days. Diesel costs $1.95 a litre (made up for practice).
+
+a) How many litres are burned idling?  
+b) What does that fuel cost?  
+c) How many kilograms of CO₂ does it make?  
+d) A learner gets 10,800 L for a). What did they do?
+
+______________________________________________
+
+**Task 10** (level 2-3). Two workers each drive a pickup 38 km each way to a job, 20 working days. Each pickup uses 14 L per 100 km (job data). Gasoline costs $1.85 a litre (made up for practice). They decide to carpool in one pickup.
+
+a) How many kilometres does one pickup drive in a day?  
+b) How many litres does one pickup use in a day?  
+c) How many litres, and how many dollars, does carpooling save over the 20 days?  
+d) How many kilograms of CO₂ does carpooling save?
+
+______________________________________________
+
+## Practice online
+
+Work out the fuel and cost of idling, with new rates, minutes and days each time.
+
+<div class="practice" data-gen="numeracy-idling-fuel-cost" data-count="3" data-level="2"></div>
+
+## Two more things an estimator checks
+
+### Take the tire or track set off the price first
+
+The worked example and Tasks 1 to 8 use the method as written in the Key ideas. On a real estimate, ask one more question first: **does the purchase price include the first set of tires or tracks?**
+
+If it does, and the set is also costed per hour as operating cost, the company pays for that set twice: once in depreciation and once in the tires or tracks line. So take the set off the price before you work out depreciation. Leave the salvage value as the company's records give it.
+
+**The loader again.** The $96,000.00 price includes a set of tracks worth $3,600.00. The salvage value stays at $33,600.00.
+
+1. Depreciation: ($96,000.00 − $3,600.00 − $33,600.00) ÷ 6,000 = $58,800.00 ÷ 6,000 = $9.80 an hour
+2. Owning cost: $9.80 + $7.80 = $17.60 an hour
+3. Operating cost is the same as before: $17.60 an hour
+4. Machine cost: $17.60 + $17.60 = **$35.20 an hour**, 60 cents an hour less than $35.80
+
+Over 1,000 hours a year, that is $600.00 the company would have charged for tracks it had already paid for.
+
+### How much a machine moves in an hour
+
+The hourly cost is only half the story. To price earthwork, the estimator also needs how much the machine moves in an hour. A dozer works in **cycles**: push a load, come back, and turn or shift gears (fixed time).
+
+- Speed in metres a minute = km/h × 1,000 ÷ 60
+- Push time = push distance ÷ push speed (m a minute). Return time = distance ÷ return speed.
+- Cycle time = push time + return time + fixed time
+- Passes an hour = minutes worked in the hour ÷ cycle time
+- Production = passes an hour × load a pass (m³)
+- Cost per m³ = machine and operator cost an hour ÷ production
+
+Many companies plan on fewer than 60 working minutes in an hour, to allow for small delays. How many minutes is the company's own number (job data).
+
+**Worked example.** A fictional dozer pushes 30 m at 3.6 km/h and comes back at 7.2 km/h. Fixed time is 0.25 min a pass, and each pass moves 2.4 m³. On this job it works a full 60-minute hour, and the dozer and operator together cost $180.00 an hour (job data).
+
+1. Push speed: 3.6 × 1,000 ÷ 60 = 60 m a minute. Return speed: 7.2 × 1,000 ÷ 60 = 120 m a minute.
+2. Push time: 30 ÷ 60 = 0.5 min. Return time: 30 ÷ 120 = 0.25 min.
+3. Cycle: 0.5 + 0.25 + 0.25 = 1.0 min
+4. Passes: 60 ÷ 1.0 = 60 an hour
+5. Production: 60 × 2.4 = **144 m³ an hour**
+6. Cost: $180.00 ÷ 144 = **$1.25 per m³**
+
+**Task 11** (level 2).
+
+a) The mini excavator in Task 1 ($58,000.00, salvage 30%, 5,000 hours) came with a set of tracks worth $2,400.00. The tracks are also costed per hour. Find the depreciation per hour with the tracks taken off the price. How much less is it than your answer to Task 1 b)?  
+b) A fictional dozer pushes 40 m at 2.4 km/h and returns at 4.8 km/h. Fixed time is 0.5 min, and each pass moves 3.0 m³. It works a 60-minute hour. Find the cycle time, the passes an hour and the production.  
+c) The dozer and operator cost $171.00 an hour. What is the cost per m³?
+
+______________________________________________
+
+**Task 12** (level 3). A fictional dozer pushes 25 m at 3.0 km/h and returns at 6.0 km/h. Fixed time is 0.25 min, and each pass moves 2.8 m³. This company plans on a 50-minute working hour (job data). The dozer and operator cost $175.00 an hour.
+
+a) Find the cycle time and the production in an hour.  
+b) The job needs 1,500 m³ pushed. How many hours does it take? Round up to the next half hour.  
+c) What does it cost?  
+d) A new estimator uses a 60-minute hour. How many hours and dollars does that estimate come to? Write one sentence on what goes wrong on the job.
+
+______________________________________________
+
+______________________________________________
+
+## More practice online
+
+Work out a machine's owning and operating cost per hour, with the tire or track set taken off the price, and a dozer's production in an hour, with new machines each time.
+
+<div class="practice" data-gen="numeracy-owning-cost-per-hour" data-count="3" data-level="2-3"></div>
+
+<div class="practice" data-gen="numeracy-machine-cycle-production" data-count="3" data-level="2-3"></div>
+
+## How your work is checked
+
+Tasks 6, 8, 11 and 12 are checked with the [Math working rubric](../../../rubrics/math-working.html). On Tasks 8 and 12 the "What it means" row counts: say what the number means for the price or the job.

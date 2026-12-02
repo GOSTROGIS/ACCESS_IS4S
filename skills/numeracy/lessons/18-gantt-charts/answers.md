@@ -181,3 +181,30 @@ The saved plan from before work started. You compare the current schedule with i
 ## Check yourself 5
 
 It shows only the next three weeks in detail, so crews, material, equipment and inspections can be lined up. The full schedule is too big and too far ahead for that.
+
+## Task 8 (level 2)
+
+a) C: 4 × (1 − 25 ÷ 100) = 4 × 0.75 = **3 days**. D: 2 × (1 − 50 ÷ 100) = 2 × 0.50 = **1 day**.
+
+b)
+
+| Activity | Forecast finish | Variance |
+|---|---|---|
+| A | 12 + 3 = day 15 | 15 − 14 = **+1** (1 day late) |
+| B | 12 + 2 = day 14 | 14 − 13 = **+1** (1 day late) |
+| C | 12 + 3 = day 15 | 15 − 16 = **−1** (1 day early) |
+| D | 12 + 1 = day 13 | 13 − 13 = **0** (on time) |
+
+c)
+- **A must be reported.** It is critical, so a 1-day slip moves the finish date by 1 day.
+- **B does not need a report.** The slip is 1 day, less than 2 days and less than its 3 days of float. Note it and watch it.
+- **C** is early. Nothing to report.
+- **D** is on time. Nothing to report.
+
+d) The baseline only changes after an approved change. A slip is not a change. The foreman should keep the baseline, report the 1-day slip on A, and say what the crew will do to win the day back.
+
+## Task 9 (level 1-2)
+
+a) **The super.**  
+b) **The owner.**  
+c) **The framing crew.**

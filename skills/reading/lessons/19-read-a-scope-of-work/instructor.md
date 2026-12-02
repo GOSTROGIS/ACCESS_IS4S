@@ -1,12 +1,12 @@
 # Read a scope of work
 
-Session 19 of 26 in the Reading lessons · 60 minutes
+Session 19 of 29 in the Reading lessons · 60 minutes
 
 ## Opening (5 min)
 
 Welcome learners. Ask: "Has anyone on a job been asked to do 'one more quick thing'? Did you get paid for it?" Take two or three stories. Tell a short one: a steel crew installs a handrail. The superintendent asks them to "just add" a second rail on a ramp. It takes a day and a half and more steel. When the invoice goes in, the general contractor says, "That was never in your price." Nobody wrote anything down. Today learners practise reading a scope of work so they know what is in and what is out before they say yes.
 
-This is session 19 of 26 in the Reading lessons. It runs 60 minutes.
+This is session 19 of 29 in the Reading lessons. It runs 60 minutes.
 
 ## Objective (3 min)
 

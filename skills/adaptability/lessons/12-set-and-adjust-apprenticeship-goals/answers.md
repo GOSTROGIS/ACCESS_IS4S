@@ -74,3 +74,64 @@ Open answer. A good plan uses the real numbers from the learner's program profil
 3. You can keep working, but your hours do not count until you have a new sponsor.
 4. You cannot keep working in that trade as an apprentice until you have a new sponsor.
 5. That all your work-based training hours have been reported in the Portal.
+
+## Task 11 (level 2)
+
+a. Open answer. Any three that fit the goal, each with what it shows. Examples:
+
+- Her Level 2 mark sheet: that she passed Level 2.
+- A dated screenshot of her Portal hours: how many hours her sponsor has reported toward 3,400.
+- Dated work log pages and signed task sheets for the stairs, walls and roofs she framed: the work behind the hours.
+
+b.
+
+1. **Not good evidence.** There is no name or date, so nobody can tell whose wall it is or when it was built. Add a card with her name and the date, or put them in the file name.
+2. **Good evidence.** It is recent, dated, in her own writing and names the task.
+3. **Not good evidence.** It is signed for another apprentice, so it shows someone else's work.
+4. **Not good evidence for this goal.** It proves Level 1, not Level 2, and it is two years old. It belongs in the folder for her long goal, not as proof of the mid goal.
+
+## Task 12 (level 1 to 2)
+
+Open task. A model answer for the habit "PPE on before I enter the shop":
+
+a.
+
+| Day | Date | Yes or no | Note |
+|---|---|---|---|
+| 1 | Feb 2 | Yes | Glasses and boots on at the door. |
+| 2 | Feb 3 | Yes | |
+| 3 | Feb 4 | No | Walked in to grab my lunch without glasses. Grinding was going. |
+| 4 | Feb 5 | Yes | |
+| 5 | Feb 6 | Yes | |
+| 6 | Feb 9 | No | Left my hearing protection in the car. |
+| 7 | Feb 10 | Yes | Kept a spare pair of plugs in my jacket. |
+
+Yes on 5 of 7 days: 7 − 2 = 5.
+
+b.
+
+1. I had my PPE on before I entered the shop on 5 of 7 days.
+2. On day 3 I walked in for my lunch without safety glasses while someone was grinding.
+3. Both misses happened when I came in for something quick, or my gear was not with me.
+4. I will keep my glasses and a spare pair of plugs in my jacket, and put them on at the door every time, even for a quick trip.
+5. I will log the same habit for one more week and aim for 7 of 7.
+
+A complete answer has seven dated entries, at least one honest miss, a pattern that links the misses, one change the learner can act on, and a way to check it with a number. Not complete: "I did good", no miss when the log shows one, or a change with no check.
+
+## Task 13 (level 2)
+
+Open task. A model answer:
+
+a. **Week 1 goal card.** "I am here because I want a trade with steady work. I have worked one summer on a landscaping crew and helped build a friend's deck. My strengths are that I am on time and I like working with my hands. I want to get better at fractions on a tape measure. My goals: 1. Find a sponsor in carpentry. 2. Get my first aid ticket. 3. Pass the program's fractions and metric quiz with 80% or more."
+
+b. **Last-week plan** (program ends on June 5):
+
+| Goal from my card | Next step | By (date) | Helper | How I'll know |
+|---|---|---|---|---|
+| 1. Find a sponsor in carpentry | Send my résumé to 6 framing contractors and follow up each one by phone | June 30 | Program staff, my résumé from [Writing lesson 8](../../../writing/lessons/08-resume-and-cover-letter/learner.html) | 6 sent and 6 calls logged |
+| 2. First aid ticket | Done in week 6. New step: book a fall protection course | July 31 | ACCESS staff | Course certificate |
+| 3. Fractions quiz at 80% | Done, 85%. New step: practise layout with a tape 15 minutes a day | August 31 | My notes, the [Numeracy Hub](../../../numeracy/hub/index.html) | I can mark 10 layout points to the nearest 1/16" with no misses |
+
+What changed: "Goals 2 and 3 were done during the program, so I set the next step up for each."
+
+A complete answer uses the same three goals as the week 1 card, gives each step a date inside the first 90 days and a named helper, and has the honest line when a goal changed. Not complete: new goals with no link to the card, a step with no date, or "help: me".

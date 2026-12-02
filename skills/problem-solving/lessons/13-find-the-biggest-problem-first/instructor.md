@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 13 of 16 in Problem Solving. Length: 90 min.**
+**Session 13 of 25 in Problem Solving. Length: 90 min.**
 
 Welcome learners. Ask: "If you had 30 things wrong with your car and one free Saturday, how would you decide what to fix first?" Take answers. Draw out two ideas: fix what causes the most trouble, and fix what is cheapest or most dangerous.
 
@@ -64,3 +64,20 @@ Ask learners where they could use a tally sheet this week, in class, at home or 
 - WorkSafeBC, OHS Regulation Part 3, section 3.10 Reporting unsafe conditions: https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities, checked 2026-11-08
 
 Harbourline Interiors, Northshore Pipe and Steel, the deficiency list, the reject log, the dent counts, the reject rates and the repair costs are fictional data written for practice.
+
+## Extension: ask why until you reach something you can fix (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It goes after Task 5.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the why-chain and the three rules with the scissor lift example. Read the chain backwards aloud with "so." Practise turning "Why did you do that?" into "What led to that?" | E1 Follow along and read the chain backwards. | Learner page, board | 6 min |
+| E2 | Assign Task 6 in pairs. Ask two pairs to read their chain backwards. Challenge any chain that ends at a person. | E2 Complete Task 6. | Learner page | 9 min |
+| E3 | Assign Task 7. | E3 Complete Task 7. | Learner page | 5 min |
+| | | | **Total** | **20 min** |
+
+Facilitation note: keep the chain about the system, not the people in the room. If a learner's chain stops at "someone forgot," ask "What led to that?" until it reaches a procedure, a tool, training or a check.
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (identify possible cause-and-effect linkages): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The rental yard, the scissor lift, the hose chain and the copper joint chain are fictional examples written by ACCESS.

@@ -192,3 +192,53 @@ ______________________________________________
 3. Why do memo actions go in a numbered list?
 4. Rewrite as a specific line: "Some of the ladders are in bad shape." Use these facts: 2 of the 8 ladders in the tool crib have cracked side rails, found November 9.
 5. What are the five headings of a short report?
+
+## A memo that recommends
+
+Sometimes the boss asks you a straight question: "Should we buy it?" Answer in a memo with the memo heading from key idea 2, and give the answer first. Then give the reasons in this order:
+
+1. **Recommendation.** What you think the shop should do, in one or two sentences.
+2. **What it adds.** What the new tool or method does that the old way does not.
+3. **The money.** What it costs, what it saves, and the payback. Work it as in Numeracy lesson 25, [Payback and break-even](../../../numeracy/lessons/25-payback-and-break-even/learner.html): payback = cost ÷ (saving per week − extra running cost per week). Show the math.
+4. **Costs and risks.** Each risk, with a way to reduce it.
+5. **How to start.** Start small: a trial, what you will track, and when you will decide.
+
+A boss can say yes to a small trial much more easily than to a big purchase. And if the trial goes badly, the shop has lost little. To plan how the crew will learn the new tool, use Adaptability lesson 10, [Learn a new tool or method fast](../../../adaptability/lessons/10-learn-a-new-tool-fast/learner.html).
+
+**Task 5** (level 3)
+You are **Rena Thomas**, lead hand at **Fraser Bend Fabrication** (fictional). On site installs, your crew checks the heights of base plates and handrail posts with a builder's level and a rod. That takes two workers: one at the level and one at the rod. With a rotary laser level and a receiver on the rod, one worker can do it alone.
+
+On Monday, November 2, 2026, Dale Okafor, the Shop Manager, asks: "Should we buy a rotary laser, or keep using the builder's level?" Write him a one-page memo dated 2026-11-02 in the order above. Use these facts. All prices and hours are this shop's own numbers.
+
+| Fact | On this job |
+|---|---|
+| Rotary laser kit to buy (laser, tripod, receiver, rod) | $2,500.00 |
+| Rent a kit | $600.00 for 4 weeks |
+| Worker-hours saved, from the crew's install records | 6 a week |
+| Labour cost | $45.00 an hour |
+| Batteries and upkeep, if the shop buys one | $20.00 a week |
+
+Risks the crew raised:
+
+- Nobody on the crew has used a rotary laser.
+- The batteries could die in the middle of a job.
+- A $2,500.00 kit is small enough to steal from a site.
+- A laser that is knocked over or dropped can read wrong.
+
+Ask Dale to approve the next step by Wednesday, November 4. A 4-week trial would run from Monday, November 9, to Friday, December 4, and you would report back by Friday, December 11.
+
+Before you write, work out the saving per week, the payback in weeks, and how much the shop saves during the 4-week trial compared with the rental cost. Show your math.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## How your work is checked
+
+Tasks 3, 4 and 5 are checked with the [Site document rubric](../../../rubrics/site-document.html). For the short report in Task 4, your instructor also uses its **Report** add-on row: the reader learns what the report is about in the first lines, what you found is kept apart from what you recommend, and each next step says who does it and by when. Use the questions at the end of the rubric page before you hand in.

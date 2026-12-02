@@ -120,3 +120,90 @@ ______________________________________________
 3. Fixed costs are $500.00, the price is $40.00 and the variable cost is $15.00 a unit. How many units to break even?
 4. In the break-even formula, what do you work out first?
 5. Why should you write down the assumptions behind a payback answer?
+
+## Cheapest to buy or cheapest to own, and the return on the money
+
+### Part 1: life-cycle cost
+
+The cheapest thing to buy is not always the cheapest thing to own. A **life-cycle cost** adds up everything you pay over a set number of years (the **horizon**): every time you have to buy it, and what it costs to run each year. This lesson does not adjust for interest or for money being worth less later, so the years are simply added.
+
+- Number of times you buy it = horizon ÷ how long one lasts, rounded **up**
+- Life-cycle cost = price × number of times you buy it + yearly running cost × horizon
+
+Compare the two life-cycle costs. The smaller one is cheaper to own.
+
+**Worked example: work lights over 5 years.** A halogen work light costs $40, lasts 1 year, and costs $60 a year in power and bulbs. An LED work light costs $180, lasts 5 years, and costs $12 a year. All prices are made up for practice.
+
+1. Halogen: buys = 5 ÷ 1 = 5. Life-cycle cost = $40 × 5 + $60 × 5 = $200 + $300 = **$500**.
+2. LED: buys = 5 ÷ 5 = 1. Life-cycle cost = $180 × 1 + $12 × 5 = $180 + $60 = **$240**.
+3. The LED costs $140 more to buy but **$260 less** to own over 5 years.
+
+**When both last the whole horizon,** the cheaper-to-run option pays back its higher price after:
+
+crossover years = (price of B − price of A) ÷ (running cost of A − running cost of B)
+
+### Part 2: return on investment and benefit-cost ratio
+
+The payback period (above) says how long until the money comes back. Two more numbers say how much comes back:
+
+- **Total benefit** = saving per month × months of life
+- **Return on investment** (ROI) % = (benefit − cost) ÷ cost × 100. Brackets first (BEDMAS).
+- **Benefit-cost ratio** (BCR) = benefit ÷ cost
+
+A purchase is worth it when ROI is above 0, which is the same as BCR above 1.
+
+**Worked example: a press tool for copper fittings.** It costs $4,800 and saves $400 a month in labour. It is expected to last 36 months.
+
+1. Payback: $4,800 ÷ $400 = **12 months**.
+2. Benefit: $400 × 36 = **$14,400**.
+3. ROI: ($14,400 − $4,800) ÷ $4,800 × 100 = $9,600 ÷ $4,800 × 100 = **200%**.
+4. BCR: $14,400 ÷ $4,800 = **3.00**. Every dollar spent brings back three.
+
+**Count each benefit once, and only what can be counted.** A benefit written down twice under two names makes a purchase look better than it is. Some benefits are real but have no honest dollar value, such as a crew member who now holds a ticket. List those in words beside the numbers. Do not make up a dollar value for them.
+
+**Task 9** (level 2-3). Life-cycle cost.
+
+a) Deck boards over 20 years. Pressure-treated boards cost $2,400, last 10 years and need $150 a year of stain and upkeep. Composite boards cost $5,400, last 25 years and need $30 a year. Find each life-cycle cost. Which is cheaper to own, and by how much?  
+b) A sump pump over 8 years. Pump A costs $900 and $260 a year to run. Pump B costs $1,500 and $180 a year. Both last 10 years. Find each life-cycle cost and the crossover year.  
+c) A learner compares only the prices in a) and says pressure-treated is cheaper by $3,000. What did they leave out?
+
+______________________________________________
+
+**Task 10** (level 2-3). Return on investment.
+
+a) A rigging course for a crew lead costs $2,500. It saves about $150 a month in rework and waiting for 24 months. Find the payback in whole months (round up), the benefit, the ROI and the BCR.  
+b) Is the course worth it? Use ROI or BCR to say why.
+
+______________________________________________
+
+**Task 11** (level 3). A community hall's board funds a pre-apprentice crew to build a wheelchair ramp and a storage shed. The program costs $30,000 for materials and the instructor. The coordinator's report lists these benefits:
+
+| Benefit | Value in the report |
+|---|---:|
+| A contractor quoted $38,000 to build the ramp and shed | $38,000 |
+| Value of the crew's work on the ramp and shed | $38,000 |
+| Two crew members hired as apprentices by a local contractor | no dollar value given |
+| Eight safety tickets earned by the crew | no dollar value given |
+
+a) Which line is counted twice? Explain.  
+b) Find the ROI and BCR the report would show if both $38,000 lines are counted.  
+c) Find the honest ROI and BCR, counting $38,000 once.  
+d) How should the report show the apprenticeships and the tickets?
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Compare life-cycle costs, then work payback, return on investment and benefit-cost ratio, and find a benefit counted twice.
+
+<div class="practice" data-gen="numeracy-life-cycle-cost" data-count="3" data-level="2-3"></div>
+
+<div class="practice" data-gen="numeracy-roi-payback-bcr" data-count="3" data-level="2-3"></div>
+
+## More practice online
+
+Find how many pieces a jig or tool must make to break even, and the profit at a number of pieces, with new prices each time.
+
+<div class="practice" data-gen="numeracy-break-even-units" data-count="3" data-level="2"></div>

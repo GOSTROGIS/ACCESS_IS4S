@@ -110,6 +110,69 @@ main>*,nav{min-width:0}
 @media (max-width:640px){.figure-art>svg,.figure-art img{min-width:600px}}
 .lesson-steps{justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.practice{margin:22px 0 30px;padding:18px 18px 10px;background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:var(--radius)}
+.practice:empty{display:none}
+.prose .practice li{max-width:none}
+.px-head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.prose .px-title{margin:0;flex:1 1 220px;font-family:var(--font-display);font-size:21px}
+.px-prog{margin:0;color:var(--slate);font-size:15px;font-weight:600}
+.px-bar{height:6px;margin:12px 0 4px;background:var(--line);border-radius:3px;overflow:hidden}
+.px-bar span{display:block;height:100%;width:0;background:var(--red-deep);transition:width .3s}
+.px-note{margin:8px 0 0;color:var(--muted);font-size:15px}
+.px-items{list-style:none;margin:6px 0 0;padding:0}
+.px-item{border-top:1px solid var(--line);padding:16px 0 12px}
+.prose .px-item h4{margin:0 0 8px;font-family:var(--font-display);font-size:18px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.px-lv{font-size:14px;font-weight:600;color:var(--muted)}
+.px-done{font-size:14px;font-weight:700;color:var(--ink);background:var(--gold-tint);border:1px solid var(--gold);border-radius:999px;padding:1px 10px}
+.px-q p{margin:0 0 10px}
+.px-given{font-family:var(--font-display);font-weight:700;font-size:19px}
+.prose .px-tree{margin:0 0 10px;padding:10px 14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);font-size:15px;line-height:1.5}
+.practice fieldset{border:0;margin:6px 0 4px;padding:0;min-width:0}
+.practice legend{font-weight:700;margin:0 0 8px;padding:0}
+.px-field{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:4px 0}
+.px-field label{font-weight:700}
+.px-in{display:inline-flex;align-items:center;gap:8px;max-width:100%}
+.px-unit{color:var(--slate);font-weight:600}
+.practice input[type=text],.practice select{min-height:44px;font:inherit;font-size:17px;color:var(--ink);background:var(--surface);border:2px solid var(--line-strong);border-radius:var(--radius);padding:6px 10px}
+.practice input[type=text]{width:9em;max-width:100%}
+.practice select{width:100%;max-width:100%}
+.practice [aria-invalid="true"]{border-color:var(--red);border-left-width:6px}
+.px-opt{display:flex;gap:12px;align-items:center;min-height:44px;padding:6px 12px;margin:0 0 6px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg);cursor:pointer}
+.px-opt input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--red-deep)}
+.px-opt:has(input:checked){border-color:var(--ink)}
+.px-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,16em);gap:6px 14px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.px-pair label{font-weight:600}
+@media (max-width:640px){.px-pair{grid-template-columns:minmax(0,1fr)}}
+.px-order{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.px-step{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;align-items:center;padding:4px 6px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}
+.px-step-n{font-family:var(--font-display);font-weight:700;color:var(--red-text);text-align:center}
+.px-step-btns{display:flex;gap:6px}
+.px-step.px-off{border-color:var(--red);border-left-width:6px}
+.px-step.px-moved{background:var(--gold-tint)}
+.px-blank{background:var(--gold-tint)}
+.prose .px-blank input[type=text]{width:6em}
+.px-btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.px-btn{min-height:44px;min-width:44px;padding:8px 16px;font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:var(--surface);border:2px solid var(--line-strong);border-radius:var(--radius);cursor:pointer}
+.px-btn:hover{border-color:var(--ink)}
+.px-primary{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.px-move{padding:4px}
+.px-move[aria-disabled="true"]{opacity:.4;cursor:default}
+.practice :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.px-fb{margin:8px 0 0}
+.px-fb:empty{display:none}
+.px-fb p{margin:0 0 6px}
+.px-fb.px-ok,.px-fb.px-no,.px-fb.px-hint{padding:10px 14px;border-left:6px solid var(--line-strong);background:var(--bg)}
+.px-fb.px-ok{border-left-color:var(--gold);background:var(--gold-tint)}
+.px-fb.px-no{border-left-color:var(--red)}
+.px-sol{margin:10px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg)}
+.px-steps{margin:0 0 8px;padding-left:24px}
+.px-steps li{margin:0 0 6px}
+.px-sl{font-weight:700}
+.px-key{margin:0}
+.px-error{margin:0;color:var(--red-text);font-weight:600}
+.px-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.px-bar span{transition:none}}
+@media print{.px-btns,.px-newset,.px-bar,.px-note{display:none}.px-sol[hidden]{display:block}}
 """
 
 # Instructor pages: answers, teaching chapters, practitioner guides and teaching tools.
@@ -118,6 +181,7 @@ GATED = re.compile(r'''^(?:
     skills/[^/]+/(?:teaching|answers)\.html
   | skills/[^/]+/lessons/[^/]+/(?:instructor|answers)\.html
   | skills/digital/ai-literacy/(?:instructor|answers)\.html
+  | skills/rubrics/instructor\.html
   | skills/numeracy/books/[^/]*Answer-Key[^/]*\.html
   | textbook/practitioner-guide\.html
   | textbook/(?:practitioner|answers)/[^/]+\.html
@@ -125,6 +189,7 @@ GATED = re.compile(r'''^(?:
   | textbook/teaching/social/(?:instructor-key|teaching-plans|delivery-and-local-review)\.html
   | programs/carpentry/[^/]+/Quizzes/generator\.html
 )$''', re.X)
+PRACTICE = re.compile(r'<div\b[^>]*\bclass="practice"')
 LOCK = '<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span>'
 
 
@@ -146,6 +211,8 @@ def mark_locks(text, path):
 def page(path, title, eyebrow, h1, lede, body, crumb=None):
     root = '../' * (len(Path(path).parts) - 1)
     crumb_html = f'<p class="crumb"><a href="{e(crumb[1])}">{e(crumb[0])}</a></p>' if crumb else ''
+    # A page with a practice block loads the practice engine, which loads its generator bank (brand/practice/).
+    practice = f'<script src="{root}brand/practice.js" defer></script>\n' if PRACTICE.search(body) else ''
     out = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -154,7 +221,7 @@ def page(path, title, eyebrow, h1, lede, body, crumb=None):
 <title>{e(title)}</title>
 <link rel="icon" href="{root}brand/is4s-badge.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}brand/site.css">
-</head>
+{practice}</head>
 <body>
 <header class="site-head">
   <div class="wrap head-inner">
@@ -275,13 +342,18 @@ def build_hub():
             items += [('Résumé builder', 'skills/writing/resume-builder/')]
         cards.append(card(f'<span class="num">{i}</span>{e(name)}', f'skills/{slug}/', subtitle(t), items))
     def tools_section():
-        if not (REPO / 'tools/noc/index.html').exists():
+        cards = ''
+        if (REPO / 'skills/rubrics/index.md').exists():
+            cards += card('Rubrics', 'skills/rubrics/',
+                          'How written work, talks, math, sketches, crew work and capstones are checked, on one four-level scale.',
+                          [('All rubrics', 'skills/rubrics/index.html')])
+        if (REPO / 'tools/noc/index.html').exists():
+            cards += card('NOC code finder', 'tools/noc/',
+                          'Type any trade or job title to find its National Occupational Classification code and TEER category, from Statistics Canada.',
+                          [('Search', 'tools/noc/'), ('Carpenter', 'tools/noc/?q=carpenter')])
+        if not cards:
             return ''
-        return ('<section><h2>Tools</h2><div class="grid">'
-                + card('NOC code finder', 'tools/noc/',
-                       'Type any trade or job title to find its National Occupational Classification code and TEER category, from Statistics Canada.',
-                       [('Search', 'tools/noc/'), ('Carpenter', 'tools/noc/?q=carpenter')])
-                + '</div></section>')
+        return '<section><h2>Tools</h2><div class="grid">' + cards + '</div></section>'
     programs =('<section><h2>Programs</h2><div class="grid">'
                 + card('Carpentry', 'programs/carpentry/',
                        'The carpenter trade in BC, the shared math deck library, BC Building Code plates and every carpentry intake.',
@@ -387,6 +459,26 @@ def build_skill(slug, name, i):
             + tools + books_section('../../'))
     page(f'skills/{slug}/index.html', f'{name} · {HUB}', f'Skill {i} of 9', name, e(p), body,
          crumb=HUB_CRUMB)
+
+
+RUBRICS = 'skills/rubrics'
+
+
+def build_rubrics():
+    """Render skills/rubrics/*.md, the shared ACCESS rubrics, to pages beside them."""
+    d = REPO / RUBRICS
+    if not d.exists():
+        return 0
+    n = 0
+    for src in sorted(d.glob('*.md')):
+        fm, body = front(src.read_text(encoding='utf-8'))
+        body = re.sub(r'^# .*\n', '', body.lstrip(), count=1)
+        title = fm.get('title', src.stem)
+        crumb = HUB_CRUMB if src.stem == 'index' else ('← All rubrics', 'index.html')
+        page(f'{RUBRICS}/{src.stem}.html', f'{title} · {HUB}', 'Rubrics', title, e(fm.get('summary', '')),
+             f'<article class="prose">{md_html(body)}</article>', crumb=crumb)
+        n += 1
+    return n
 
 
 def build_numeracy_section():
@@ -581,8 +673,9 @@ def main():
         else:
             build_skill(slug, name, i)
     n = build_carpentry()
+    r = build_rubrics()
     g = apply_gates()
-    print(f'built hub, 8 skill pages, Numeracy chapters, Carpentry page, {n} carpentry intake(s), {g} page(s) newly locked')
+    print(f'built hub, 8 skill pages, Numeracy chapters, Carpentry page, {n} carpentry intake(s), {r} rubric page(s), {g} page(s) newly locked')
 
 
 if __name__ == '__main__':

@@ -1,12 +1,12 @@
 # Preventing and resolving conflict on a crew
 
-**Collaboration lesson 5 of 15 · 100 min · Level 2-3**
+**Collaboration lesson 5 of 21 · 100 min · Level 2-3**
 
 Every minute of the session is in the Learning tasks table. The blocks below point to their step numbers.
 
 ## Opening (5 min, step 1.1)
 
-Welcome learners to session 5 of 15. This session runs 100 minutes.
+Welcome learners to session 5 of 21. This session runs 100 minutes.
 
 Hook: "Think of the last argument you saw at work or on a team. Was it about the facts, the plan, or the person?" Take a few answers without names. Point out that arguments often start about the work and end up about the person. Today is about keeping it on the work.
 
@@ -77,3 +77,30 @@ Next session: a team build task with a debrief.
 - The "You've got it, I want it" activity, the conflict questionnaire, the W.I.N. method, the workload example for a boss and the goal sheet are adapted from the ACCESS lesson "Conflict and Communication" (Theory box and exercises).
 - Ridgeview Mechanical, Ana, Jordan and the crew meeting in Task 1 are fictional.
 - Five ways of responding to conflict, placed on two dimensions (assertiveness and cooperativeness): Thomas-Kilmann Conflict Mode Instrument, described in Herk, Thompson, Thomas and Kilmann, "International Technical Brief for the Thomas-Kilmann Conflict Mode Instrument," CPP, 2011, http://ap.themyersbriggs.com/content/Research%20and%20White%20Papers/TKI/TKI_Intl_Tech_Brief.pdf, checked 2026-11-08. The lesson uses its own plain words for the five modes.
+
+## Added in November 2026
+
+Task 9, "When the paperwork holds up the job", was added at the end of the learner page. It takes 20 minutes. It is an optional extension, not part of the 100-minute plan. It brings the five habits and W.I.N. onto a site, where the conflict is about missing paperwork before a wall is covered.
+
+## Extension: the missing test sheets (20 min)
+
+Optional block, not part of the 100-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Read the scenario aloud. Ask, "Why would a builder want the test sheet before the drywall goes on?" Link it to the before-you-cover-it check in [Reading lesson 24](../../../reading/lessons/24-deficiency-reports-and-punch-lists/learner.html) | Answer: once the wall is closed, nobody can see the pipes | Learner page | 4 min |
+| E2 | Set Task 9 a). Take answers and place each person on the conflict chart | Name the habit for Rosa, Dale and Tom | Learner page, conflict chart | 4 min |
+| E3 | Set Task 9 b) and c) in pairs. One partner reads Rosa's line aloud, the other answers as Dale | Write Rosa's W.I.N. line and the agreement, try it aloud | Learner page | 8 min |
+| E4 | Set Task 9 d). Take answers. Stress that the wall stays open, and that Rosa moves the drywall crew instead of leaving it idle | Name two things Rosa does at 2:00 | Learner page, answers page | 4 min |
+| | | | **Total** | **20 min** |
+
+Notes:
+
+- The "no test sheet, no board" rule is Cedar Flats' own rule on this fictional job, stated as job data. The lesson does not state any code or permit rule about plumbing tests. Do not add one.
+- Keep it on the paperwork, not on Dale as a person. A good Rosa line is firm about the time and polite to Dale.
+- If learners ask whether Rosa could just trust Dale: she can believe him and still need the sheet. The sheet is the record that the test was done, for the owner and for anyone who opens that wall later.
+
+Sources for the added sections:
+
+- The scenario structure (a sub's lead hand is late with quality paperwork the general contractor needs before a hold point) follows an ACCESS review of BCIT construction management coursework. The text, people and companies are new ACCESS material.
+- Cedar Flats, Kestrel Ridge Townhouses, Ridgeview Mechanical, Rosa, Dale and Tom are fictional. The test times, units and the site file rule are job data written for this lesson.

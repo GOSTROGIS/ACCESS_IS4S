@@ -182,3 +182,36 @@ ______________________________________________
 3. How do you work out the average score?
 4. What does the red flag rule say?
 5. Who reports your work-based training hours to SkilledTradesBC?
+
+## More practice: is the business healthy?
+
+A shop can score well on the five areas and still be in trouble as a business. If the work dries up, the best training plan in the world will not keep you employed. Add this box to your scorecard.
+
+| Signs the shop is growing | Signs of trouble |
+|---|---|
+| It is hiring, and people who join stay | Pay comes late, or a cheque bounces |
+| New trucks, tools or equipment are showing up | Suppliers will not deliver until the shop pays its old bills |
+| Work is booked weeks or months ahead | Experienced crew members keep leaving |
+| The same clients come back for more work | No work is booked past this week |
+
+One sign on its own may mean little. Two or three signs of trouble together are a reason to ask questions and to keep your proof folder up to date ([lesson 12](../12-set-and-adjust-apprenticeship-goals/learner.html)).
+
+**Late pay is a warning sign.** In BC, the Employment Standards Act says an employer must pay all wages earned in a pay period at least twice a month and within 8 days after the end of the pay period (section 17). A few kinds of pay, such as vacation pay, follow other rules.
+
+**Task 9** (level 2)
+
+a. Write **growing** or **trouble** for each sign.
+
+1. "We're short a truck, but the new one comes Monday." ______
+2. "The lumber yard wants cash up front from us now." ______
+3. "Three journeypersons quit this spring." ______
+4. "We're booked solid until March." ______
+5. "Payday's late again, sorry, maybe Friday." ______
+
+b. Your pay period ends on Friday, March 13. Under section 17, what is the latest day your wages for that period can be paid?
+
+c. A shop scores 3.0 on the five areas, but you see two signs of trouble from part a. What would you do?
+
+______________________________________________
+
+______________________________________________

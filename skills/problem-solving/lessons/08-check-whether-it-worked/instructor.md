@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 8 of 16 in Problem Solving. Length: 60 min.**
+**Session 8 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Ask: "Have you ever fixed something that broke again a week later? A leaky tap, a car, a phone, a door?" Take two or three stories. For each one ask: "When did you find out the fix had not lasted? What would have told you sooner?"
 
@@ -56,3 +56,17 @@ During this session we covered:
 - Government of Canada, "Skill components and proficiency levels," Problem solving components 5 (monitor and adjust the decision-making or problem-solving process) and 6 (reflect on the success of the process and the end result, provide opportunities for feedback from others, identify best practices and lessons learned): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06
 
 This lesson states no rules or regulations. The follow-up steps come from the ACCESS ESAF decision-making lessons named in the front matter. The compressor, weld and shop vac records are fictional exercise data that continue the cases in lessons 4 and 5.
+
+## Extension: two more close-out questions (12 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session. It goes after Task 6.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three client questions and the waste line. Role-play asking the questions: you play the client. | E1 Ask the three questions in the role play and write the answers down. | Learner page | 4 min |
+| E2 | Assign Task 7 in pairs. Ask two pairs to read their waste line aloud. | E2 Complete Task 7. | Learner page | 8 min |
+| | | | **Total** | **12 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 6 (provide opportunities for feedback from others, identify best practices and lessons learned from the experience): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. The client's answers and the waste count are fictional exercise data.

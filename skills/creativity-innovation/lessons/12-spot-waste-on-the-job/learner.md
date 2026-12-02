@@ -295,3 +295,75 @@ ______________________________________________
 3. Why should you watch the process and not the person?
 4. 4 trips an hour, 3 minutes each, in an 8-hour day. How many minutes a day is that?
 5. After you find a waste worth fixing, what are the next two steps?
+
+## Where the time goes
+
+A waste walk finds waste you can see. Timing every step of one small job shows you how much of the job builds something and how much does not.
+
+**Value-add steps** change the product in a way the customer is paying for: cutting, fitting, welding, threading, priming. **Steps that do not add value** use time without changing the product: waiting, moving parts, walking, searching.
+
+**Inspection is a special case.** Checking welds or measuring a spool protects the value the crew has built, because it catches a mistake before it goes out the door. But it does not add value to the product. Keep inspection short and well organized, and never skip it.
+
+**Percent value-add.** Time each step, add up the value-add minutes, then use BEDMAS:
+
+percent value-add = value-add minutes ÷ total minutes × 100
+
+Divide by the **total** minutes, not by the minutes that do not add value.
+
+### Worked example
+
+Coastline Steel Works (a fictional shop) makes a batch of 10 steel brackets. An apprentice times each step.
+
+| Step | Minutes | Adds value? |
+|---|---|---|
+| Walk to stores for flat bar | 12 | No |
+| Wait for the saw to be free | 15 | No |
+| Cut the flat bar to length | 20 | Yes |
+| Move the parts to the weld bay | 8 | No |
+| Search for the right clamps | 10 | No |
+| Weld the brackets | 35 | Yes |
+| Inspect the welds | 10 | No (inspection) |
+| Prime the brackets | 15 | Yes |
+
+Total: 12 + 15 + 20 + 8 + 10 + 35 + 10 + 15 = 125 minutes
+
+Value-add: 20 + 35 + 15 = 70 minutes
+
+Percent value-add: 70 ÷ 125 × 100 = 56%
+
+So 44% of the time on this batch builds nothing. The biggest steps that do not add value are waiting for the saw (15) and walking to stores (12). Those are the first to look at.
+
+When a job runs through several stations one after another, the slowest station sets the pace for the whole line. [Problem-solving 19](../../../problem-solving/lessons/19-find-the-bottleneck/learner.html) shows how to find it. Before you change how a job runs, check who else the change affects: [Communication 14](../../../communication/lessons/14-who-does-this-job-affect/learner.html) walks through that check.
+
+**Task 11** (level 1) Northshore Pipe and Steel (a fictional shop) builds one pipe spool. Mark each step Yes if it adds value or No if it does not.
+
+| Step | Minutes | Adds value? |
+|---|---|---|
+| Carry pipe from the rack to the saw | 6 | |
+| Wait for the saw | 9 | |
+| Cut the pipe | 12 | |
+| Look for the right fittings | 8 | |
+| Fit up the pipe and fittings | 18 | |
+| Weld the joints | 40 | |
+| Inspect the spool against the drawing | 7 | |
+| Move the spool to the pickup area | 5 | |
+
+**Task 12** (level 2) Use Task 11. Find the total minutes, the value-add minutes and the percent value-add, to one decimal place. Show your work with BEDMAS.
+
+______________________________________________
+
+**Task 13** (level 3) The shop kits the fittings for each spool the day before, so nobody looks for fittings (8 minutes becomes 0). The saw is booked for each spool, so the wait drops from 9 minutes to 2.
+
+a) Find the new total minutes and the new percent value-add, to one decimal place.
+
+b) A welder says, "Let's skip the inspection too, that saves another 7 minutes." What do you say?
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Mark each step of a shop job as value-add or not, then work out the percent value-add. Each set is a new job.
+
+<div class="practice" data-gen="creativity-innovation-value-add-ratio" data-count="4" data-level="2"></div>

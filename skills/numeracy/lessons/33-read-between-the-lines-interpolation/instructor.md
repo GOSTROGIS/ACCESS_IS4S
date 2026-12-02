@@ -1,6 +1,6 @@
 # Reading between the lines of a chart
 
-**Session:** Numeracy lesson 33 of 34. **Total length:** 60 minutes.
+**Session:** Numeracy lesson 33 of 46. **Total length:** 60 minutes.
 
 **Before the session:** learners need a calculator. Print or project the four practice charts on the learner page. Every chart in this lesson was written for ACCESS and is not data for any real product or crane, so do not hand out a real crane load chart in its place. Task 2 uses grade from lesson 32 and Task 6 uses cut and fill from lesson 31.
 

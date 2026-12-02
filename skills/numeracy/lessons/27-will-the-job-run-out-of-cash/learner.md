@@ -168,3 +168,13 @@ ______________________________________________
 3. Is cash flow the same as profit?
 4. Material delivered in June on net 30 terms is paid in which month?
 5. A regular remitter pays the payroll remittance for July pay by what date?
+
+## Practice online
+
+Build a month-by-month cash forecast, find the low month and size the line of credit, with new claims and costs each time.
+
+<div class="practice" data-gen="numeracy-cash-flow-low-month" data-count="2" data-level="2-3"></div>
+
+## How your work is checked
+
+Tasks 4 to 8 are checked with the [Math working rubric](../../../rubrics/math-working.html). On Tasks 6 and 8 the "What it means" row counts: say what the low month means for the company, such as how much to borrow and when.

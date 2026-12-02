@@ -93,3 +93,54 @@ ______________________________________________________________
 3. What is alt text for?
 4. Which key ends a slide show?
 5. You need a PowerPoint feature you have never used. Where do you look first?
+
+## Practise, then present
+
+A crew lead who gives a good toolbox talk has almost always said it out loud before. A practice run finds the slide nobody can read and the point that takes too long, while there is still time to fix them.
+
+### The practice round
+
+Work with a partner. Give your talk once, start to finish, with a timer running. Your partner does not interrupt. When you finish, your partner tells you:
+
+- **one strength**: one thing to keep, said exactly ("You held up the real chalk line, everybody could see it")
+- **one fix**: one thing to change before the real talk ("Slide 3 has nine lines, cut it to three")
+
+Then swap. Fix your slides and notes before the marked talk. Check them against the slide checklist on the [short-talk rubric page](../../../rubrics/short-talk.html).
+
+### The marked talk
+
+Give the talk to your group in two to three minutes. Open with the topic and why it matters to this crew. Make three points or fewer, each with a number or an example, and say your source out loud. End with a question that needs more than a yes, then one clear action.
+
+### Score yourself first
+
+Right after your talk, score yourself on each line of the short-talk rubric, before you see the instructor's score. Then compare. Where your score and the instructor's score are different, ask what they saw. That gap is the thing to work on next time.
+
+### The 2-1-2-1 card
+
+Give one classmate a card after their talk:
+
+- **2** things I learned
+- **1** thing I wanted more of
+- **2** things to try next time
+- **1** thing that worked best
+
+Be specific and kind. Write about the talk, not the person.
+
+**Task 8** (level 2)
+
+a) Do the practice round with a partner. Write the strength and the fix your partner gave you, and what you changed.
+b) Give your marked talk in two to three minutes.
+c) Score yourself on the short-talk rubric before you see the instructor's score. Then write one line where the two scores were different, and why.
+d) Fill in a 2-1-2-1 card for one classmate.
+
+______________________________________________________________
+
+## Practice online
+
+Check slides and the deck against the slide checklist: keep what works and fix what breaks a rule. New slides every time.
+
+<div class="practice" data-gen="digital-slide-fix" data-count="3" data-level="1-2"></div>
+
+## How your work is checked
+
+Tasks 7 and 8 are checked with the [Short talk rubric](../../../rubrics/short-talk.html): opening, content, what you show, voice and delivery, check and close, and time. The same page has the slide checklist, the practice round and the 2-1-2-1 card. Score yourself on it before your instructor does.

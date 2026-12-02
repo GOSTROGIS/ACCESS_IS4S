@@ -89,3 +89,64 @@ Sample rewrite:
 3. Any two of: a subject line, a greeting, full sentences without slang, a sign-off with your name and company (level 2).
 4. Send a short text or email saying what was agreed, when, and with whom, and ask them to reply to confirm (level 2).
 5. A person must not use an electronic device while driving, and must not send texts or email from one. The penalty is a $368 fine and 4 penalty points (level 1).
+
+## Task 6 (level 2)
+
+Sample email:
+
+> **Subject:** Building D slab pour moved to Thursday, November 19, on site by 7:15 am
+>
+> Hi team,
+>
+> The Building D slab pour has moved from Wednesday to Thursday, November 19. Be on site by 7:15 am. The first truck comes at 8:00 am.
+>
+> - Who: our finishing crew, all four of us. The framers stay on Building C.
+> - Parking: the pump sets up at the north gate. Do not park along the north fence on Wednesday night or Thursday.
+> - Bring: rubber boots, knee boards and your own lunch. There is no food truck on Thursday.
+>
+> If you cannot make it, call me at 604-555-0147 by 5:00 pm on Wednesday, November 18, so we can find someone.
+>
+> Thanks,
+> Rosa Martin, Lead Hand, 604-555-0147
+
+What a good answer does:
+
+- The subject line names the topic (the pour) and what changed (the new day and time).
+- The first line gives the point: the new date.
+- The details answer who, where, what to bring and what to do if you cannot come.
+- **Separate message:** the portable toilet news is real, but it is a different topic for everybody on site. Rosa sends it on its own, for example a text to the whole site: "Portable toilet service is Friday morning, November 20, this week."
+- **Left out:** Glen's opinion of the pump company (a complaint, and it does not help the crew show up) and the fishing chat.
+
+## Task 7 (level 2 to 3)
+
+a) Any four of:
+
+- The subject line "hey" does not say what the email is about or what TJ needs.
+- The real ask (2 more days) is buried in the middle, with no new date.
+- Slang ("gonna", "lol", "sick") and no capital letters are wrong for a superintendent.
+- It blames the supplier ("totally screwed us", "what are those guys even doing") instead of giving the facts and dates.
+- It asks for no answer by any date ("let me know whenever").
+- It mixes in a different topic (the welder in bay 2).
+- It has no name, company or phone number at the end.
+- It was sent at 11:52 pm. Write it then if you must, but send it in working hours.
+
+b) Sample rewrite:
+
+> **Subject:** Building B stair railing: new finish date Tuesday, November 24, please approve
+>
+> Hi Glen,
+>
+> I am asking to move the finish date for the Building B stair railing from Friday, November 20, to Tuesday, November 24. That is 2 more working days.
+>
+> The steel was due on Friday, November 13, and came on Tuesday, November 17, 2 working days late. Where the work stands:
+>
+> 1. Done: posts cut and welded.
+> 2. Left: weld the top rail, 1 day.
+> 3. Left: prime and install, 1 day.
+>
+> Could you reply by Thursday, November 19, to say if the new date works?
+>
+> Thank you,
+> TJ Moreau, Apprentice, Coastline Steel Works, 604-555-0163
+
+What a good answer does: the ask and the new date are in the subject line and the first line, the steel delay is told as facts with dates and no blame, the list shows the 2 days of work left, and it asks for a reply by a date. The welder in bay 2 is not Glen's problem: TJ reports it to the shop lead at Coastline in a separate message.

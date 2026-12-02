@@ -82,3 +82,30 @@ No single answer. A good check marks each item on the list as present or missing
 3. Any two of: keep it clear and short, quantify achievements, use simple words and action verbs, limit sections to 5 to 7 bullets, show achievements not just duties (level 1).
 4. No. Service Canada says you do not need to give your SIN to fill out a job application. An employer needs it only after you are hired and start earning income (level 2).
 5. The job you are applying for, the posting number, and where you saw it (level 1).
+
+## Task 7 (level 2)
+
+a) From posting FBF-26-14:
+
+| Required | Nice to have (an asset) |
+|---|---|
+| reliable attendance | forklift experience |
+| the ability to read a tape measure | |
+| basic hand and power tool skills | |
+| steel-toed boots | |
+
+The posting says "You have:" before the four required items, and "Forklift experience is an asset." Learners may also list the job's conditions as things they must be able to meet: Monday to Friday, 7:00 am to 3:30 pm, and a start date of December 1.
+
+b) Sample for Marnie Paul (Task 4):
+
+- Reliable attendance: "Has not missed a shift in two years at the hardware store."
+- Read a tape measure: "Measured and marked stock in high school metalwork."
+- Hand and power tool skills: "Used hand and power tools in high school metalwork."
+- Steel-toed boots: not a résumé line. Say it in the cover letter or at the interview.
+- Forklift experience (asset): "Drove a forklift in the hardware store yard after training, two years part time."
+
+For Sky Morin or Lou Antoine, the forklift line stays empty. A good answer says so and points to what they can offer instead.
+
+c) Sample for Marnie: "I drove a forklift in the yard at a hardware store for two years after training, so I am used to moving heavy material safely in a busy yard."
+
+Sample for Lou Antoine, with no forklift: "As kitchen lead for four years, I trained new staff and kept the kitchen to a set procedure on every shift, so I am used to following a shop's routine." A good sentence names the asset and proves it with a fact from the résumé.

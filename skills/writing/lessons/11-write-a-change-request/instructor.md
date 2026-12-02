@@ -66,3 +66,30 @@ During this session we covered:
 - Government of Canada, Skill components and proficiency levels, Writing components 1, 2, 3 and 5, and Writing level 3 (write to request information): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - The parts of the change request (category, description, events that made the change necessary, justification, impact on scope, schedule, cost, staffing and risk, and the approval block) follow the structure of an ACCESS instructor's own project-management coursework, rewritten for trade jobs. No published template wording is used.
 - All labour rates and material prices are job data for fictional jobs, not market rates. Alder Creek Decks, Coastal Spark Electric, Brightwater Plaza, 418 Hemlock Street, the Harbour Lane job and all names are fictional. This lesson has no older ESAF version.
+
+## Extension: close the change (35 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It adds the "Close the change" section and Tasks 6 to 9 at the end of the learner page. Learners who have done Numeracy lesson 29, [Is the job on budget?](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html), will follow the CPI part faster. For the others, write CPI = EV ÷ AC on the board and say: "Above 1, the work is costing less than budgeted. Below 1, it is costing more."
+
+This lesson is about project change control: a change to the scope, price or time of a job. [Adaptability lesson 16](../../../adaptability/lessons/16-when-the-way-we-work-changes/learner.html) is about something else, people getting used to a new way of working. If learners mix them up, say so.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the six steps for closing a change and the approval ladder sentence. Ask: "Is a change finished when the client signs?" | Answer, then list what is still left to do. | learner.md, board | 6 min |
+| E2 | Walk through the CR-01 worked example. Work both CPIs on the board: $9,600 ÷ $9,600 and $8,000 ÷ $9,600. | Check the two CPIs on a calculator. | learner.md, calculator | 7 min |
+| E3 | Assign Tasks 6 and 9. | Order the steps, cross out the extra card, give each note a status. | learner.md | 8 min |
+| E4 | Assign Tasks 7 and 8. Stress that the percent in Task 8 is out of the decided requests only, and that pending and rejected amounts do not change the contract value. Point learners to Practice online. | Work out the CPIs and the change log numbers. | learner.md, calculator | 14 min |
+| | | | **Total** | **35 min** |
+
+### Sources for the added sections
+
+- Adding approved changes to the budget, checking the built change and updating the drawings, the work breakdown structure and the change log are common project-management topics (change control and configuration management). The steps, the worked example and the change logs are written new by ACCESS. All amounts are job data for fictional jobs.
+
+## How this is marked
+
+Mark the change request in Task 3 with the [Site document rubric](../../../rubrics/site-document.html). No add-on row applies. The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- A wrong cost or a missing number of days in the change request is a wrong key number, and holds the piece at Getting there until it is fixed. The cost is 6 h × $90/h + $140 = $680.
+- A request with no approver named (Leo Brandt) keeps the Actions line below Job-ready.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -1,6 +1,6 @@
 # Payback and break-even
 
-**Session:** Numeracy lesson 25 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 25 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. Run this lesson after lesson 22 (markup and margin). Creativity and Innovation lesson 11 finds break-even in time saved per piece. This lesson does the same idea with money, so learners who have done lesson 11 can link the two.
 
@@ -59,3 +59,18 @@ During this session we covered:
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - The topic list (payback period, rent or buy, contribution and break-even, uneven savings) follows an ACCESS review of BCIT business mathematics, operations management and project management coursework. The text, examples and numbers in this lesson are new ACCESS material.
 - All results were checked in Python on 2026-11-08.
+
+## Extension: life-cycle cost and return on investment (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "Cheapest to buy or cheapest to own, and the return on the money" at the end of the learner page. Task 11 is level 3. For a level 2 group, work Tasks 9 and 10 and do Task 11 as a class discussion. The lesson leaves out interest and discounting on purpose: the years are added as they are.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach life-cycle cost with the work lights. Stress rounding the number of buys up. Assign Task 9. | E1 Complete Task 9. | Learner page | 9 min |
+| E2 | Teach ROI and BCR with the press tool, beside the payback from the main lesson. Assign Task 10. | E2 Complete Task 10. | Learner page | 8 min |
+| E3 | Assign Task 11 in pairs. Discuss honest counting: count each benefit once and list benefits with no honest dollar value in words. | E3 Complete Task 11. | Learner page | 8 min |
+| | | | **Total** | **25 min** |
+
+**Sources for the added sections.** No laws, rates or official figures are stated. Every price, life, running cost, saving and program amount is made up for practice. Life-cycle cost without discounting, return on investment and the benefit-cost ratio are general business math, described in ACCESS's own words. All results were checked in Python on 2026-11-09.

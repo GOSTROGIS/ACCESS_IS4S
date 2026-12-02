@@ -93,3 +93,78 @@ ______________________________________________________________
 3. Which activities can you move to level the crew without making the job late?
 4. A job has 34 person-days and an 8-hour day. How many person-hours is that?
 5. What does `=IF(B5>C5,"OVER","OK")` show when B5 is 4 and C5 is 4?
+
+## A skills matrix, and the names of the two moves
+
+### Who can lead each task
+
+A crew chart says how many people a day needs. It does not say **who**. A **skills matrix** does: workers down the side, tasks across the top, and a number in each cell for how well that person can do that task.
+
+| Level | Meaning |
+|---|---|
+| 0 | Cannot do it yet |
+| 1 | Learning: works on it with someone beside them |
+| 2 | Can do it, with a check by someone else |
+| 3 | Can do it alone, and can teach it |
+
+Add a second sheet to your deck file and name it `Skills`. Riverbend Decks' matrix (fictional, job data):
+
+| | A | B | C | D | E | F | G |
+|---|---|---|---|---|---|---|---|
+| 1 | Worker | C Posts and beams | D Joists | E Decking | G Build stairs | H Railings | Fall protection ticket |
+| 2 | Dana | 3 | 3 | 2 | 1 | 2 | Yes |
+| 3 | Marcus | 2 | 2 | 3 | 0 | 1 | No |
+| 4 | Priya | 1 | 2 | 2 | 3 | 1 | No |
+| 5 | Tyler | 0 | 1 | 1 | 1 | 0 | No |
+| 6 | Rae | 2 | 1 | 2 | 2 | 3 | No |
+| 7 | Can lead (2 or 3) | | | | | | |
+
+This company's rules for this job:
+
+- Each task has one **lead** at level 2 or 3.
+- The lead on H Railings must hold the fall protection ticket, because the deck is high. Which tickets a task needs comes from your employer's safe work procedures, not from this chart.
+- A lead cannot lead two tasks on the same day. G and H are both on Day 11.
+- Where possible, pair Tyler, the pre-apprentice, with a level 3 lead on a task where he is level 1. A level 3 can teach.
+
+In B7, `=COUNTIF(B2:B6,">=2")` counts how many workers are at level 2 or more for that task. A task with only one possible lead is a risk: if that person is away, the task stops.
+
+### Smoothing and levelling
+
+Task 5 moved F inside its float, and the finish date stayed on Day 13. Task 6 found that float was not enough, so the choices were a later finish or a bigger crew. Schedulers give these two moves different names:
+
+- **Smoothing:** move work inside its float to even out the crew. The finish date does not move.
+- **Levelling:** keep the crew within what you have, even if the finish date moves. Adding people instead is a different choice, with its own cost.
+
+**Task 8** (level 2) Build the `Skills` sheet. Enter the COUNTIF in B7 and copy it across to F7. Write the five counts. Which task's count hides a problem, and why?
+
+______________________________________________________________
+
+**Task 9** (level 2) Choose a lead for each of the five tasks using the rules above. Then say which task Tyler joins and who he learns from.
+
+______________________________________________________________
+
+**Task 10** (level 3) Rae is the best railing builder on the crew. What would let Rae lead H Railings on the next job, and why would that make the crew stronger?
+
+______________________________________________________________
+
+**Check yourself 6.** The foreman moves G to Day 13, so Day 11 is no longer over, and the deck finishes on Day 14 instead of Day 13. Is that smoothing or levelling?
+
+## Practice online
+
+Pick a lead for each task from a skills matrix, following the company's rules. New crews every time.
+
+<div class="practice" data-gen="digital-skill-matrix-assign" data-count="3" data-level="2"></div>
+
+## More practice online
+
+Pick the chart that fits the data: column, line, pie, flow chart or a table. Use this rule:
+
+- **Column chart**: compare amounts.
+- **Line chart**: one reading changing over time.
+- **Pie chart**: shares of one whole.
+- **Flow chart**: steps in order.
+- **Table**: exact numbers to read or copy.
+
+Bar, pie and line graphs are taught in [Numeracy lesson 6](../../../numeracy/lessons/06-wage-charts/learner.html). New situations every time.
+
+<div class="practice" data-gen="digital-chart-pick" data-count="4" data-level="1-2"></div>

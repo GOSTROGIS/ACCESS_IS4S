@@ -107,3 +107,33 @@ A common choice is the first option, because it changes nothing else on the site
 3. Differences 24 and 18. 24² + 18² = 576 + 324 = 900. √900 = **30 m**. (Level 3)
 4. If the crane can reach the farthest point, it can reach every nearer one. (Level 2)
 5. Number, decision or assumption, why, how we will check it, who confirms. (Level 1)
+
+## Task 7 (level 2-3)
+
+a. Distance to B (20, 0) = √((x − 20)² + y²). Distance to the east line = 40 − x. Distance to T (34, 26) = √((x − 34)² + (y − 26)²).
+
+| Spot | To catch basin | To east line | To tree | Result |
+|---|---|---|---|---|
+| W1 (30, 2) | √(10² + 2²) = √104 = **10.2 m** | 10 m | √(4² + 24²) = √592 = 24.3 m | **Fails**: under 15 m from the basin |
+| W2 (36, 22) | √(16² + 22²) = √740 = 27.2 m | **4 m** | √(2² + 4²) = √20 = 4.5 m | **Fails**: under 6 m from the window wall |
+| W3 (32, 24) | √(12² + 24²) = √720 = 26.8 m | 8 m | √(2² + 2²) = √8 = **2.8 m** | **Fails**: inside the 4 m drip line |
+| W4 (12, 24) | √(8² + 24²) = √640 = 25.3 m | 28 m | √(22² + 2²) = √488 = 22.1 m | **Passes all** |
+
+W4 is also outside the building footprint (y = 24 is north of 18). Only **W4** passes every rule.
+
+b. Distance to B: (32 − 20)² + 6² = 12² + 6² = 144 + 36 = 180. √180 = **13.4 m**, at least 10 m. East line: 40 − 32 = **8 m**, at least 6 m. F is outside the footprint (x = 32 is east of 28). **Yes, it meets its rules.**
+
+c. The low side is the south side, along Cedar Street: **40 m**. 40 ÷ 30 = 1.33, so round up to **2 rolls**.
+
+d. 4 × 8 = **32 m**.
+
+e. Depends on the learner's layout. For example, if the crane pad is at P2 (16, 26), the 6 m pad runs from x = 13 to 19, so W4 at x = 12 is 1 m from its edge: workable, but trucks rinsing at the washout must not block the crane. A learner who finds a clash should move W4 a short distance west or north and check the three rules again.
+
+f. Examples:
+
+| No. | Decision or assumption | Why | How we will check it | Who confirms |
+|---|---|---|---|---|
+| A9 | Concrete washout at W4 (12, 24), in a lined bin. | It is 25.3 m from the catch basin, 28 m from the neighbour's wall and well clear of the tree. | Check the liner before each pour and empty the bin before it is two-thirds full. | Site super |
+| A10 | Fuel and solvent storage at F (32, 6) with a spill kit beside it. | It is 13.4 m from the catch basin and 8 m from the neighbour's wall. | Check the spill kit is full each Monday. | Site super |
+
+g. Example: "Nothing from this site goes in the catch basin on Cedar Street: no wash water, no fuel, no mud. Rinse tools and chutes only at the washout bin at the north side of the lot. If you see anything running toward the catch basin, stop the work, put the spill kit on it and tell the super right away."

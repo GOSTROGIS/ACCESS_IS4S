@@ -222,3 +222,45 @@ ______________________________________________
 3. Name two habits that keep the next trade moving.
 4. Who should sort out a problem between two companies' crews?
 5. One trade is one day late, and every trade after it waits on it. What happens to the finish date?
+
+## List the places your work meets another trade's
+
+Most problems between trades start at an **interface**: a place where one trade's work has to be there before another trade can do theirs. Blocking that is not in the wall when the cabinet installer arrives. A sleeve that was not set before the slab was poured. An outlet box that sits in the middle of a tile instead of on a grout line.
+
+Before work starts in a room, list every interface with four things: what it is, who provides it, who needs it, and by when.
+
+**Example: one washroom on the Northline job.**
+
+| Where the work meets | Who provides it | Who needs it | By when |
+|---|---|---|---|
+| Blocking in the wall for the vanity and the grab bars | Framer | Cabinet installer, plumber | Before the insulation goes in |
+| Sleeve through the slab for the drain | Plumber | Concrete crew, who pours around it | Before the pour |
+| Opening in the floor framing for the shower drain | Framer | Plumber | Before plumbing rough-in |
+| Outlet box set at the height the tile layout needs | Electrician, with the tile setter's layout | Tile setter | Before the rough-in inspection |
+| Backer board on the shower walls | Drywall crew | Tile setter | Before tile starts |
+
+On some jobs the tile setter installs the backer board. Agree who does it before work starts.
+
+A short list like this, agreed by the foremen before work starts, saves cutting out finished work later. [Collaboration lesson 20](../20-pull-plan-the-next-milestone-with-every-trade/learner.html) shows how a whole crew of trades plans these hand-offs together.
+
+**Task 11** (level 2) **Who provides it?** A kitchen renovation has these interfaces. For each one, write the trade that must provide it before the other trade can start: framer, plumber, electrician, drywall crew or cabinet installer.
+
+a) Blocking in the wall for the upper cabinets. ______________
+
+b) A dedicated circuit and box for the dishwasher. ______________
+
+c) Water and drain lines stubbed out under the sink location. ______________
+
+d) Walls boarded and taped so the cabinets can go on. ______________
+
+e) Base cabinets set and level so the countertop can be measured. ______________
+
+Then add a "by when" for a) and c).
+
+______________________________________________
+
+## Practice online
+
+Match each interface to the trade that must provide it, with new rooms and trades each time.
+
+<div class="practice" data-gen="collaboration-interface-match" data-count="4" data-level="1-2"></div>

@@ -82,3 +82,32 @@ Open answer. A good plan names a small area and a set time, lists the four waste
 **4.** 4 × 3 × 8 = **96 minutes**. Level 2.
 
 **5.** Write an opportunity statement, then measure the fix (before and after). Level 2.
+
+## Task 11 (level 1)
+
+| Step | Minutes | Adds value? |
+|---|---|---|
+| Carry pipe from the rack to the saw | 6 | No (moving) |
+| Wait for the saw | 9 | No (waiting) |
+| Cut the pipe | 12 | Yes |
+| Look for the right fittings | 8 | No (searching) |
+| Fit up the pipe and fittings | 18 | Yes |
+| Weld the joints | 40 | Yes |
+| Inspect the spool against the drawing | 7 | No (inspection protects value but does not add it) |
+| Move the spool to the pickup area | 5 | No (moving) |
+
+## Task 12 (level 2)
+
+Total: 6 + 9 + 12 + 8 + 18 + 40 + 7 + 5 = **105 minutes**.
+
+Value-add: 12 + 18 + 40 = **70 minutes**.
+
+Percent value-add: 70 ÷ 105 × 100 = 66.66..., which rounds to **66.7%**.
+
+Common mistakes: counting the inspection as value-add gives 77 ÷ 105 × 100 = 73.3%. Dividing by the minutes that do not add value gives 70 ÷ 35 × 100 = 200%, which cannot be right because a part cannot be more than the whole.
+
+## Task 13 (level 3)
+
+a) New total: 105 − 8 − 7 = **90 minutes** (the search drops by 8 and the wait drops by 9 − 2 = 7). The value-add minutes stay at 70. New percent value-add: 70 ÷ 90 × 100 = 77.77..., which rounds to **77.8%**.
+
+b) Open answer. A good answer says no. The inspection protects all the value the crew just built. A spool that leaves with a wrong fitting or a bad weld costs far more to fix on site. Keep the inspection, but make it quick, for example with a checklist and the drawing at the bench.

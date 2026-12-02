@@ -165,3 +165,50 @@ ______________________________________________
 3. A team buys 7 sheets and 90 cm of tape. Are they within the $30 budget? Show your work.
 4. Name two questions a team can ask in a debrief.
 5. What makes a suggestion constructive? Give an example.
+
+## Pick how to decide
+
+Before a crew talks a choice through, agree **who decides and how**. Many arguments are not about the choice at all. They are about who gets to make it.
+
+There are four ways a crew can decide:
+
+| Way | Fits when | Example |
+|---|---|---|
+| **The lead hand decides** | Safety is involved, or time is short and someone has to call it now. | The wind picks up during a lift. The lead hand stops it. |
+| **Ask the expert** | It is a technical question and one person knows the answer best. | Which anchor holds in this old brick? Ask the journeyperson who has done it, or the engineer. |
+| **Vote** | The stakes are low and any answer works. | Pizza or subs for the Friday lunch. |
+| **Everyone agrees** | The crew has to buy in, because everyone will live with it every day. | The crew's ground rules for clean-up ([lesson 15](../15-new-crew-ground-rules-and-conflict-styles/learner.html)). |
+
+"Everyone agrees" means what this lesson said about agreement: everyone can live with it and will work on it, not that everyone thinks it is the best plan.
+
+**Safety is not a popularity contest.** Never vote on whether something is safe. The competent person decides, and anyone can stop unsafe work.
+
+**Agree the way first.** Start with one sentence: "Ali has the final say on the layout, but he wants to hear from everyone first." Or: "We'll vote, and majority wins." Then talk.
+
+**Task 8** (level 2) **Pick the way.** Write lead hand decides, ask the expert, vote or everyone agrees. Give one reason.
+
+a) What music plays in the shop at lunch.
+
+b) Whether the trench walls need shoring before anyone goes in.
+
+c) Which welding process to use on a thin stainless bracket.
+
+d) How the crew will share the weekend clean-up shifts for the next three months.
+
+e) Rain is coming in 20 minutes and the crew must pick which wall to wrap first.
+
+f) What colour to paint the crew's gang box.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Pick the way to decide for a new set of crew situations each time.
+
+<div class="practice" data-gen="collaboration-decision-method" data-count="6" data-level="2"></div>
+
+## How your work is checked
+
+Your crew's work on Task 6 (the cut list mini-job) and Task 7 (the change order) is checked with the [crew work rubric](../../../rubrics/crew-work.html). Before you start Task 6, fill in the "before" half of the plan-and-review card: what you build, who does what, by when, what you need, and how you tell each other about a problem. After Task 7, fill in the "after" half and do the peer check for yourself and each crewmate.

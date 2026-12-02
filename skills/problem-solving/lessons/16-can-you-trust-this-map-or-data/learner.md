@@ -96,3 +96,32 @@ In July 2007, a contractor in Burnaby was digging a trench for a new storm sewer
 3. Give two reasons a map pin can land in the wrong place.
 4. Under WorkSafeBC OHS Regulation section 20.79, what must happen before excavating with powered equipment?
 5. Is a drawing of buried lines proof of where they are? Why or why not?
+
+## Five questions before you trust map data
+
+Before you plan a delivery route, a dig or a site layout from a map or a data list, ask five questions.
+
+1. **Who made it, and when?** A map with no maker and no date could be ten years old. Roads, buildings and businesses change.
+2. **Is it in the right place?** Check a few points you know against the ground or an official record. Are the pins where the real things are?
+3. **Are the names and labels right?** A road can be in the right place with the wrong name. A gravel lot can be labelled as paved parking.
+4. **Is anything missing?** A new building, a new bike lane or six depots that are not on the list at all.
+5. **Does it agree with itself?** Lines that should meet do meet. The same depot is not listed twice with two addresses. The parts add up to the whole.
+
+**Check a sample, then work out a percent.** Pick the points you can check against an official list, count how many are right, and work out:
+
+percent found = number right ÷ number checked × 100
+
+Street View pictures can be years old. Look for the date the image was taken before you trust it. The older the picture, the more may have changed since.
+
+**Task 7** (level 2) Riverbend Decks (fictional) wants to use a supplier's list of 40 depots to plan its lumber pickups. The office checks every depot against the supplier's official list: 34 are within 100 m of the right place. The dispatcher's rule (job data): a list is good enough to plan routes if at least 80% of the entries are in the right place, and every wrong entry is fixed before a truck is sent there.
+
+- a. What percent of the depots are in the right place? Show the working.
+- b. Is the list good enough to plan pickups? What must happen first?
+- c. The same list for a second region scores 26 of 40. What percent is that? Does it meet the dispatcher's rule?
+- d. Name three of the five questions you would ask about the second region before trusting it there, and what you would check for each.
+
+## Practice online
+
+Sort map and data problems under the five questions, and work out the percent found, with new examples each time.
+
+<div class="practice" data-gen="problem-solving-data-check" data-count="4" data-level="1-2"></div>

@@ -1,6 +1,6 @@
 # Phone calls, voicemail and video calls at work
 
-**Session:** Communication lesson 7 of 13.
+**Session:** Communication lesson 7 of 16.
 
 ## Opening (5 min, step 1.1)
 

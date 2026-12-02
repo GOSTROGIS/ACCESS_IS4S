@@ -166,3 +166,97 @@ ______________________________________________
 3. What is the GST small supplier limit?
 4. What share of CPP does a self-employed person pay?
 5. Is a sole proprietor automatically covered by WorkSafeBC?
+
+## More practice: how much risk can you carry, and a SWOT
+
+### Your attitude to risk
+
+Some people avoid risk: they would rather earn a little less and sleep at night. Some people seek it: they like a big win and can live with a big loss. Most people sit in the middle. None of these is wrong, but know where you sit before you price your first job.
+
+A one-person business has a special problem. It may not survive the **worst case**, even when the average looks good. Three jobs that each make $2,000 do not help if a fourth job loses $8,000 and you only had $3,000 in the bank. Numeracy lesson 40 ([Put a dollar value on job risks](../../../numeracy/lessons/40-put-a-dollar-value-on-job-risks/learner.html)) shows how to put a number on that.
+
+### Fixed price or hourly?
+
+Dana is asked to build and install a steel gate. She can quote it two ways.
+
+- **Fixed price:** $4,000, which includes $1,000 of material. That leaves $4,000 − $1,000 = $3,000 for her time. She plans 40 hours.
+- **Hourly:** $70 an hour plus material.
+
+| How the job goes | Hours | Fixed price: Dana earns per hour | Hourly: Dana earns per hour | Hourly: the client pays |
+|---|---|---|---|---|
+| Goes well | 30 | $3,000 ÷ 30 = **$100** | $70 | 30 × $70 + $1,000 = $3,100 |
+| As planned | 40 | $3,000 ÷ 40 = **$75** | $70 | 40 × $70 + $1,000 = $3,800 |
+| Runs over | 60 | $3,000 ÷ 60 = **$50** | $70 | 60 × $70 + $1,000 = $5,200 |
+
+With a fixed price, Dana keeps the extra profit when the job goes well, and **she eats the overrun** when it does not. With an hourly price, she earns less on a good day, and **the client carries more of the risk**: they pay for every extra hour. Clients often prefer a fixed price for exactly that reason.
+
+### A SWOT for you or your business
+
+A SWOT is a four-box look at where you stand.
+
+| | Helps | Hurts |
+|---|---|---|
+| **Inside you or your business** | **Strengths** | **Weaknesses** |
+| **Outside, in the world around you** | **Opportunities** | **Threats** |
+
+Ask two questions about each item: **Is it inside me or outside me?** and **Does it help or hurt?**
+
+- "I have my own truck and welder" is inside and helps: a **strength**.
+- "I have never written a quote" is inside and hurts: a **weakness**.
+- "A new housing development is starting near my town" is outside and helps: an **opportunity**.
+- "Steel prices keep going up" is outside and hurts: a **threat**.
+
+A housing boom is not a strength. It is outside you, so it is an opportunity. A skill you do not have yet is not a threat. It is inside you, so it is a weakness, and you can fix it.
+
+The best goals use a strength to grab an opportunity. Dana's strength is a mobile welding truck, and her opportunity is the new housing development, so her goal could be: "By June, quote railings and gates for three builders in the new development."
+
+**Task 9** (level 2)
+A drywall finisher quotes a basement at a fixed price of $2,400, which includes $400 of material. He plans 25 hours. His hourly rate would be $65 plus material.
+
+a. How much is left for his time? What does he earn per hour if the job takes 25 hours?
+
+b. What does he earn per hour if it takes 40 hours?
+
+c. If he had charged hourly and it took 40 hours, what would the client pay?
+
+d. Who carries the risk of the extra hours with each way of pricing?
+
+e. Are you more of a risk avoider, a risk seeker or in the middle? Which way of pricing would suit you on your first jobs? Explain in one or two sentences.
+
+______________________________________________
+
+______________________________________________
+
+**Task 10** (level 1 to 2)
+Write **S**, **W**, **O** or **T** for each statement by a pre-apprentice.
+
+a. "I have a valid driver's licence and my own car." ______
+
+b. "A big hospital project near here will need hundreds of trades workers." ______
+
+c. "I get nervous talking on the phone to people I don't know." ______
+
+d. "Fewer companies are hiring first-years in my trade this winter." ______
+
+e. "I finished every assignment in this program on time." ______
+
+f. "My math is rusty. I still mix up fractions." ______
+
+g. "A union near me is taking apprentice applications next month." ______
+
+h. "Rents in the city keep going up." ______
+
+**Task 11** (level 2)
+Write a SWOT for your own first year after this program, with at least two items in each box. Then write one goal that uses one of your strengths to grab one of your opportunities. Give it a date. You choose how much to share.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort statements into strengths, weaknesses, opportunities and threats. You get new statements every time.
+
+<div class="practice" data-gen="adaptability-swot-sort" data-count="3" data-level="1-2"></div>

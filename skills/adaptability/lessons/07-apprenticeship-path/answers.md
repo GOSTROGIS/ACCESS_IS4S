@@ -59,3 +59,49 @@ Open answer. A good plan:
 3. 70 percent or higher.
 4. Any two of: Construction Electrician, Industrial Electrician, Powerline Technician, Steamfitter/Pipefitter, Refrigeration and Air Conditioning Mechanic, Gasfitter Class A or Class B, Sheet Metal Worker.
 5. Your sponsor.
+
+## Task 6 (level 1 to 2)
+
+Open task. The stops, questions and takeaways depend on the event. A complete answer has every part below. A model answer for a site tour of a fictional framing job:
+
+a. Two stops and two questions for each, at least one open question per stop.
+
+| Stop | Question 1 | Question 2 |
+|---|---|---|
+| The gang box and the morning huddle | What does the crew talk about at the 7:00 huddle? (O) | Does the apprentice lead the huddle some days? (C) |
+| The framing crew on the second floor | What did the newest apprentice learn in the first month? (O) | How did you find your sponsor? (O) |
+
+b. Three takeaways, each with a role, a tool or machine, a number or a step:
+
+- The lead hand runs a 10-minute huddle at 7:00 that covers the day's tasks and one safety point.
+- The first-year apprentice on this crew cuts and carries studs and lays out plates with a journeyperson checking every wall.
+- The site has one gate, and every visitor signs in at the trailer and gets a hard hat and vest before walking the site.
+
+c. A next step with a date, for example: "Ask program staff by Friday the 14th about a summer job with a framing contractor."
+
+d. A thank-you message with a thank you, one thing learned and what the learner will do with it, for example: "Hi Marco, thank you for showing our group the framing job on Tuesday. I did not know an apprentice could lay out plates in the first year. I am going to practise layout in the shop before my next work search. Thanks again, Tia"
+
+Not complete: fewer than two stops, questions that are only yes or no, takeaways like "it was interesting" or "the crew was nice", no date on the next step, or no thank-you sent.
+
+## Task 7 (level 2)
+
+Open task. A complete answer has every part below.
+
+a. Five questions that cover how the person got in, their hardest year and one tip, each marked O or C. Example:
+
+1. How did you get your first job in the trade? (O)
+2. How did you find your sponsor? (O)
+3. Which year of your apprenticeship was the hardest, and why? (O)
+4. What helped you get through it? (O)
+5. Would you do the same trade again? (C)
+
+b. Short notes under each question, with a fact or a step in each, not a full script.
+
+c. A summary of five to eight sentences that answers all five questions, with a first name or a role only. Example: "I talked with Sam, a second-year plumbing apprentice. Sam got in by working as a helper for a plumbing contractor for one summer, and that contractor became the sponsor. The hardest year was the first, because Sam had to learn fittings, pipe sizes and the job sites all at once. Sam got through it by asking the journeyperson to show each new fitting once and then writing it down. Sam's tip is to keep a notebook of every new task and the date you first did it. Sam would choose the same trade again."
+
+d. Two replies. Each reply adds a reason, an example or a question. Examples:
+
+- "The tip to keep a notebook of new tasks is a good one. I could start one in the shop now, before I have a sponsor, and show it to a contractor when I ask for work." (an example)
+- "Did the apprentice you talked to say how many hours a week they work in the winter?" (a question)
+
+Not complete: a summary that answers fewer than five questions, a full name or a company name without permission, a reply that only says "I agree" or "Good job", or anything posted on social media.

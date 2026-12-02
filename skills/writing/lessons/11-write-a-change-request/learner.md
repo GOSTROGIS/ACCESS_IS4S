@@ -179,3 +179,99 @@ ______________________________________________
 3. Work out: 2 workers × 5 h × $60/h + $250.
 4. When may you start changed work before the change request is signed?
 5. What is a change log for?
+
+## Close the change
+
+A signed change request is not the end. The change is open until it is built, checked and written into every record it touches. Work through these steps in order.
+
+1. **Get the signed approval.** No signature, no start.
+2. **Add the amount to the budget before the work starts.** Add it to the budget at completion and to the planned spend for the week the change will be built.
+3. **Build it.**
+4. **Check what was built against the approved request.** Same size, same place, same material as the signed description.
+5. **Update the records.** Mark up the drawing. Add the change to the work breakdown structure as a new piece with the next number. Add a line to the estimate.
+6. **Close it in the change log.** Change the status to Closed, with the date.
+
+A piece of the job is not finished until every change request that touches it is closed.
+
+Who may sign a change depends on its size. Your company's approval ladder says who signs at each amount. See Collaboration lesson 19, [Who can approve what](../../../collaboration/lessons/19-who-can-approve-what/learner.html).
+
+### Why the budget comes first
+
+In Numeracy lesson 29, [Is the job on budget?](../../../numeracy/lessons/29-is-the-job-on-budget/learner.html), CPI = EV ÷ AC. If the crew builds a change but nobody adds it to the budget, the money spent on it shows up in the actual cost, but the work does not show up as earned. The job looks over budget when it is not.
+
+### Worked example: closing CR-01
+
+Alder Creek Decks' budget for the Grant deck was $14,000. CR-01 (the east stairs, $1,600) was signed on November 13.
+
+- Before the work starts, the budget becomes $14,000 + $1,600 = $15,600, and $1,600 is added to the planned spend for the week of November 16.
+- At the end of that week, the crew has done $8,000 of the original deck work and built the stairs. The actual cost is $9,600.
+- Budget updated: EV = $8,000 + $1,600 = $9,600. CPI = $9,600 ÷ $9,600 = **1.00**. On budget.
+- Budget not updated: EV = $8,000. CPI = $8,000 ÷ $9,600 = **0.83**. The job looks over budget, and the foreman goes looking for a problem that is not there.
+
+Then Jesse checks the stairs against CR-01: 4 steps, 36 in wide, handrail to match. The deck's WBS has 1.4 Stairs, with 1.4.1 and 1.4.2 under it, so the east stairs become **1.4.3 East stairs (CR-01)**. The estimate gets a line for $1,600. In the change log:
+
+| CR | Date | Description | Amount | Status |
+|---|---|---|---|---|
+| CR-01 | 2026-11-12 | Add east stairs | $1,600 | Closed 2026-11-20 |
+
+**Task 6** (level 2)
+Put these steps for closing a change in order. One card does not belong. Cross it out and say why.
+
+___ Add the amount to the budget and the weekly planned spend.
+___ Mark the change Closed in the change log.
+___ Get the signed approval.
+___ Start the work as soon as the client says yes on the phone.
+___ Check what was built against the approved request.
+___ Build the change.
+___ Update the drawing, the WBS and the estimate to match the checked work.
+
+**Task 7** (level 2)
+A job's budget is $20,000. A $2,000 change is approved and built in week 3. At the end of week 3, the crew has done $10,000 of the original work and built the change. The actual cost is $12,000.
+
+a) Work out the CPI if the budget was updated before the change was built.
+b) Work out the CPI if nobody updated the budget.
+c) Which CPI tells the truth about the job? Why?
+
+______________________________________________
+
+**Task 8** (level 2)
+Here is the change log for the Unit 104 fit-out at Brightwater Plaza. The original contract value is $64,000.
+
+| CR | Raised | Decided | Amount | Status |
+|---|---|---|---|---|
+| CR-01 | 2026-11-02 | 2026-11-05 | $1,240 | Approved |
+| CR-02 | 2026-11-04 | 2026-11-06 | $680 | Approved |
+| CR-03 | 2026-11-09 | 2026-11-16 | $2,150 | Rejected |
+| CR-04 | 2026-11-10 | 2026-11-12 | $860 | Approved |
+| CR-05 | 2026-11-16 | | $430 | Pending |
+| CR-06 | 2026-11-17 | 2026-11-18 | $310 | Rejected |
+
+a) What percent of the decided requests were approved?
+b) What is the average number of days from raised to decided, for the decided requests?
+c) What is the contract value now?
+
+______________________________________________
+
+______________________________________________
+
+**Task 9** (level 1)
+Give each change log note a status: **Pending**, **Approved**, **Rejected** or **Closed**.
+
+a) "Owner signed on Monday. Crew starts Thursday." ___
+b) "Built, checked against CR-07 and on the drawings. Log updated." ___
+c) "Waiting for the plumber's price." ___
+d) "Owner said no. Too expensive." ___
+
+## Practice online
+
+Put the steps of a change in order, give change log notes their status, and work out change log numbers, with new changes each time.
+
+<div class="practice" data-gen="writing-change-close-order" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="writing-change-status" data-count="3" data-level="2"></div>
+
+<div class="practice" data-gen="writing-change-log-metrics" data-count="3" data-level="2"></div>
+
+## How your work is checked
+
+The change request you write in Task 3 is checked with the [Site document rubric](../../../rubrics/site-document.html). Read it before you start, and use the questions at the end of the rubric page to check your change request before you hand it in.

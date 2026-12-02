@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 11 of 16 in Problem Solving. Length: 60 min.**
+**Session 11 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Ask: "Has anyone ever finished a job and then found a piece nobody planned for? The cleanup, the last trim, the trip to the dump?" Take two or three stories. Write on the board: **What exactly are we building?** Tell the group that today they break a job into pieces before they plan the days, which is the step before the network diagrams in Numeracy lesson 19.
 
@@ -59,3 +59,20 @@ Lesson 12 uses the same deck and handrail jobs to rate what could go wrong.
 - Government of Canada, "Skill components and proficiency levels," Problem solving components 1 (identify the goals and objectives you need to achieve) and 3 (think critically about the issue using the information gathered, break down the issue into smaller parts): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08
 
 This lesson states no rules or regulations. The deck matches the Riverbend Decks job in Numeracy lesson 19. Riverbend Decks, Northshore Pipe and Steel, the shed, the handrail, all hours, wages, costs and the footing inspection are fictional job data for practice.
+
+## Extension: check and grow the WBS (30 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show the townhouse job cut by location and by deliverable side by side. Ask which cut fits one crew per unit. Assign Task 6. | E1 Complete Task 6. | Learner page | 5 min |
+| E2 | Teach the rules box. Assign Task 7. | E2 Complete Task 7. | Learner page | 6 min |
+| E3 | Run a bottom-up build: groups of three write every piece of a small job (a garden shed or a bathroom vanity install) on sticky notes, group them, name the parents and run the 100 percent check. | E3 Build a WBS from sticky notes and check it. | Sticky notes, wall or table | 8 min |
+| E4 | Teach the hours roll-up. Assign Task 8. | E4 Complete Task 8. | Learner page, calculator | 5 min |
+| E5 | Teach the three site symptoms and how a change request adds the next number. Assign Task 9. | E5 Complete Task 9. | Learner page, calculator | 6 min |
+| | | | **Total** | **30 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (break down the issue into smaller parts, identify possible cause-and-effect linkages): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Stonebridge Builders, the townhouse job, its hours, the $50 labour rate and the change request are fictional job data.

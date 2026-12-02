@@ -80,3 +80,23 @@ Time check: 3 + 2 + 5 + 70 + 6 + 4 = 90 min.
 - Microsoft Support. *Switch between relative, absolute, and mixed references*: `$` locks a reference, F4 switches reference types. https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9, checked 2026-11-08.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2 and 3 (Excel named as an example tool). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - All loan payments, totals and interest in the answers were worked out with the PMT formula and checked by running the workbook formulas, 2026-11-08.
+
+## Extension: Test a formula with numbers you already know (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers the learner page section "Test a formula with numbers you already know": Task 10 (level 2), a four-row test table for the grade formula from [Lesson 21](../21-run-and-change-a-python-script/learner.html), checked with IF. If learners have not done Lesson 21 yet, write the grade formula on the board: grade (%) = (end − start) ÷ distance × 100.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask: "How do you know a formula is right before you use it on a real job?" Go through the four test rows and why each one is chosen. | Work out the four test grades by hand before opening Excel. | Learner page, whiteboard | 6 min |
+| E2 | Circulate while learners build the table. | Complete Task 10 parts a and b. | Excel | 9 min |
+| E3 | Ask the class to break the formula together. Ask why the flat row still passes. | Complete parts c and d. | Excel | 10 min |
+| **Total** | | | | **25 min** |
+
+### Notes for this extension
+
+- The test elevations start at 0 on purpose, so the IF comparison in part b works on clean numbers. Excel stores numbers in a binary form that can leave tiny rounding errors. If a learner wants to compare grades worked from real elevations such as 100.45, round both sides first, for example `=IF(ROUND(D6,2)=ROUND(E6,2),"OK","Check")`.
+
+### Sources for the added sections
+
+- The idea of a test table comes from a BCIT GIS course, used for the idea only. No other outside fact is stated: the test values are the learner's own arithmetic, and the IF and BEDMAS rules are in this lesson's Sources above and in [Numeracy lesson 32](../../../numeracy/lessons/32-percent-grade-on-site/learner.html).
+- Microsoft Learn, *Floating-point arithmetic may give inaccurate results in Excel*. Exact words relied on: "This may affect the results of some numbers or formulas because of rounding or data truncation." and "Excel offers two basic methods to compensate for rounding errors: the ROUND function and the Precision as displayed or Set precision as displayed workbook option." https://learn.microsoft.com/en-us/troubleshoot/microsoft-365-apps/excel/floating-point-arithmetic-inaccurate-result, checked 2026-11-09.

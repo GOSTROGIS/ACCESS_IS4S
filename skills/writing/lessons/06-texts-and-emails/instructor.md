@@ -64,3 +64,34 @@ During this session we covered:
 - Province of British Columbia, RoadSafetyBC, Use of electronic devices while driving ($368 fine and 4 penalty points): https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/roadsafetybc/high-risk/distracted/electronic-devices (checked 2026-11-06)
 - Province of British Columbia, Employment Standards, Statutory holidays (Remembrance Day, Wednesday, November 11, 2026): https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays (checked 2026-11-06)
 - Cedar Ridge Mechanical, the Willow Creek duplex, the addresses and all names are fictional. This lesson has no older ESAF version.
+
+## Added in November 2026
+
+Tasks 6 and 7, "From a conversation to an email, and fixing a casual one", were added at the end of the learner page, with a Practice online block (`writing-email-build`). Task 6 turns a talk at the site trailer into one email to the crew, with one item sent separately and the chat left out. Task 7 revises a late-night email that buries its ask. Together they take 55 min (Task 6 30 min, Task 7 25 min). They are an optional extension (the block below), run as their own session or split over two. The front-matter time stays 90 min. The rubric for Tasks 3 to 7 is under How this is marked.
+
+### Sources for the added sections
+
+- The two task shapes (turn a conversation into a routine message, and revise a message that is too casual) follow the pattern of two routine-message assignments from a BCIT business communication course, used for patterns only. No wording, case or example from those files is used.
+- Kestrel Ridge Townhouses, Coastline Steel Works, Westline Steel Supply and every name, date and phone number are fictional. The 604-555-01xx numbers are not real. No outside fact is stated, so none needed checking.
+
+## Extension: from a conversation to an email (55 min)
+
+Optional block, not part of the 90-minute session plan. Run it as its own 55-minute session after this lesson, or split it over two later sessions: E1 and E2 (Task 6, 30 min) in one, E3 and E4 (Task 7, 25 min) in the other.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the four steps (underline, cross out, circle, write in order). Read the Task 6 talk aloud with a learner as Rosa. Ask: "Which line would the crew need to show up for the pour?" | Mark the talk: underline, cross out, circle. | learner.md, board | 10 min |
+| E2 | Assign Task 6. Circulate. Check the subject line, the date in the first line, and that the portable toilet news is not in the email. | Write Rosa's email and note what went where. | learner.md | 20 min |
+| E3 | Read TJ's email aloud. Take four problems from the group. Assign Task 7 part b. Check for the new date in the first line, the list, no blame and a reply-by date. | Name the problems, rewrite the email with one list. | learner.md | 20 min |
+| E4 | Point learners to Practice online for more practice in class or at home. | Try two practice questions. | learner.md, phone or computer | 5 min |
+| | | | **Total** | **55 min** |
+
+## How this is marked
+
+Mark Tasks 3 to 7 with the [Site document rubric](../../../rubrics/site-document.html), plus its **Email or text** add-on row (the subject line names the topic and the action, one topic per message, off-topic items sent separately). The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- Task 5: the floor rule for a blaming tone applies to the rewrite, not to the angry original.
+- Task 6: an email that carries the portable toilet news cannot reach Job-ready on the add-on row.
+- Task 7: a rewrite with no new date or no reply-by date is held at Getting there by the floor rule (a request that does not say what you are asking for).
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -80,3 +80,11 @@ c. **Open answer.** A strong answer weighs the $3,000 against what Jesse risks a
 3. Add the five scores and divide by 5.
 4. If any area has a safety or harassment problem, treat the whole shop as a risk, whatever the average says.
 5. Your sponsor.
+
+## Task 9 (level 2)
+
+a. 1. **Growing** (new equipment coming). 2. **Trouble** (a supplier wants payment first). 3. **Trouble** (experienced crew leaving). 4. **Growing** (work booked ahead). 5. **Trouble** (late pay).
+
+b. **March 21.** Section 17 says within 8 days after the end of the pay period: March 13 + 8 days = March 21. Wages must also be paid at least twice a month.
+
+c. Open answer. A good answer says the score is not enough on its own. Examples: ask the owner or the office about the work booked ahead, talk to people who have worked there a while, keep your log and proof folder up to date, make sure your hours are reported in the Portal, and keep in touch with other shops. If pay is late, keep a record of the dates and talk to the Employment Standards Branch or ACCESS staff.

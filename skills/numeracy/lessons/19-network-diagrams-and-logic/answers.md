@@ -301,3 +301,11 @@ The successor can start 2 working days after the predecessor finishes.
 ## Check yourself 5
 
 An overlap: the successor starts before the predecessor finishes. It is written as a negative lag, for example FS−2.
+
+## Task 7 (level 2)
+
+1. **Open end: 4 Order fixtures has no successor.** If the fixtures arrive late, nothing in the schedule moves, so the delay is **hidden** until the crew stands in an empty washroom. Fix: make 4 a predecessor of 7 Set fixtures.
+2. **Loop: 6 Tape and tile waits for 7 Set fixtures, and 7 waits for 6.** The passes **cannot be calculated**. Fix: remove 7 from the predecessors of 6. Tiling comes before the fixtures are set.
+3. **Work typed as a lag: the plumbing inspection is hidden in "FS+2" on 5.** An inspection needs an inspector to be booked and can fail. As a lag it **hides a crew and an inspector**, and a failed or late inspection cannot show on the schedule. Fix: add an activity "Plumbing inspection" (and an electrical inspection if one is needed) with 2 as its predecessor and 5 as its successor.
+
+After the fixes: 1 and 4 both start the job, 8 ends it, every activity except the last has a successor, and there is no loop.

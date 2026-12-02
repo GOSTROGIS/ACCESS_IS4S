@@ -1,6 +1,6 @@
 # Network diagrams and schedule logic
 
-**Session:** Numeracy lesson 19 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 19 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need pencils, an eraser and large paper (11 × 17 or flip-chart) for Task 3. Sticky notes make good activity boxes for step 1.3: one note per activity, arrows drawn on the paper. Problem Solving lesson 7 (plan and organize the work) asked "what has to be done before this can start?" This lesson turns that question into a drawing. Learners should have done lessons 17 and 18.
 
@@ -61,3 +61,17 @@ Next session: the forward and backward pass, which turns this network into start
 - The parkade predecessor table in Task 5 uses the activities, durations and links of WBS 3.1 to 3.2 of a Microsoft Project 2016 schedule (FINAL_ASSIGNMENT.xml) supplied by the instructor, checked against the file. The planner's reason for the FS+5 lag is not in the file, so Task 5b asks for possible reasons only.
 - The deck, washroom, garage and shed jobs and their companies are made up for practice. All ES and EF values in the worked examples and answers were computed by a critical path script written for this lesson set and cross-checked against a second, independent scheduling engine on the same networks. They matched. The diagrams were drawn by script from the same data.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: find the logic errors (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "Find the logic errors" at the end of the learner page. It fits well after Task 6 in a longer session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three errors: an open end, a loop and work typed as a lag. Ask what each one does to the finish date. | E1 Take notes. | Learner page | 5 min |
+| E2 | Assign Task 7 in pairs. Take one error from each pair and agree the fix as a group. | E2 Complete Task 7. | Learner page | 10 min |
+| | | | **Total** | **15 min** |
+
+**Sources for the added sections.** The washroom table is made up for practice. Open ends, loops and inspections hidden as lags are general scheduling checks, described in ACCESS's own words.

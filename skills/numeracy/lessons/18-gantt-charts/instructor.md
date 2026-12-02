@@ -1,6 +1,6 @@
 # Read and draw a Gantt chart
 
-**Session:** Numeracy lesson 18 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 18 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a pencil, a ruler and coloured pencils or two highlighters. Print the blank Gantt grid from Task 6, or give out graph paper. If you have Microsoft Project, Excel or a free Gantt tool, a short demo at step 3.2 helps, but it is not needed. Learners should have done lesson 17 (time math): the bars in this lesson use the same rule for working days.
 
@@ -66,3 +66,18 @@ Next session: network diagrams, which show *why* each bar starts where it does.
 - The parkade look-ahead uses the activities, durations and links of WBS 3.1 to 3.2 of a Microsoft Project 2016 schedule (FINAL_ASSIGNMENT.xml, a wood-frame residential building over a concrete parkade) supplied by the ACCESS instructor. Dates were set for this lesson. No names from the file are used.
 - The garage and deck jobs, Northshore Garage Builders and Riverbend Decks are made up for practice. Every date in the charts and tables was computed by a critical path script written for this lesson set and cross-checked against a second, independent scheduling engine run on the same networks and calendars. All dates matched. The charts were drawn by script from the computed dates.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Extension: the weekly status update (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "The weekly status update" at the end of the learner page. Tasks 8 and 9 can also be set as homework after a 5-minute introduction. The reporting rule in Task 8 is a fictional company's rule (job data).
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach days remaining, the forecast finish and the finish variance with the worked example. Stress that a percent means percent of the work, not of the time gone by, and that days are rounded up. | E1 Follow the worked example. | Learner page | 6 min |
+| E2 | Assign Task 8. In part c), ask: "Does this slip move the finish date?" Link to total float from lesson 21. Read the rebaselining paragraph with part d). | E2 Complete Task 8. | Learner page | 10 min |
+| E3 | Assign Task 9 and take answers. | E3 Complete Task 9. | Learner page | 4 min |
+| | | | **Total** | **20 min** |
+
+**Sources for the added sections.** The reporting threshold and the garage status figures are made up for practice. Forecast finishes and variances were computed with a Python script and checked on 2026-11-09. Updating a schedule with remaining duration, comparing it with a saved baseline, and changing the baseline only after an approved change are general scheduling practice, described in ACCESS's own words.

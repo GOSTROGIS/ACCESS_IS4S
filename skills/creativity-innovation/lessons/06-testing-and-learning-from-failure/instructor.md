@@ -1,6 +1,6 @@
 # Testing an idea and learning from what fails
 
-Session 6 of 12 in the Creativity and Innovation lessons. Total length 90 minutes.
+Session 6 of 14 in the Creativity and Innovation lessons. Total length 90 minutes.
 
 ## Opening (5 min)
 

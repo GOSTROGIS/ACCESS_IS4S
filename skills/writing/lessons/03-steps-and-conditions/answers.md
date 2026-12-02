@@ -73,3 +73,81 @@ No single answer. A good revision removes every place where the partner had to s
 3. One case that does not fit an "all" statement, which proves the statement false (level 2).
 4. The reader knows straight away what to do, and each step holds one action, so none get skipped (level 2).
 5. When the order of the steps matters (level 1).
+
+## Task 6 (level 1 to 2)
+
+a) Row 3. The inspection passed and the pump is confirmed, but the low is below 5 °C. Pour only with the cold-weather plan the supervisor has approved.
+b) Row 1. The inspection has not passed, so nothing else matters. Do not pour. Book the inspection.
+c) Row 5. Every condition is Yes except rain. Pour as planned.
+
+Steps: start at the left. Find the row where every Yes and No matches. A dash matches anything.
+
+## Task 7 (level 2 to 3)
+
+Sample:
+
+| Row | Signed hot work permit | Anything that can burn moved away or covered | Fire extinguisher at the work | What to do |
+|---|---|---|---|---|
+| 1 | No | – | – | Do not start. Get a signed hot work permit. |
+| 2 | Yes | No | – | Do not start. Move or cover anything that can burn. |
+| 3 | Yes | Yes | No | Do not start. Bring a fire extinguisher to the work. |
+| 4 | Yes | Yes | Yes | Start the hot work. |
+
+A good table has one column per condition, Yes or No in each, dashes where a condition does not matter, the action in the last column, and exactly one row for each situation. The rows can be in another order if they do not overlap.
+
+## Task 8 (level 2)
+
+Sample:
+
+> 1. Unplug the grinder.
+> 2. Check the disc speed rating against the grinder label. Do not use a lower-rated disc.
+> 3. Lock the spindle, remove the flange nut and old disc.
+> 4. Fit the new disc, tighten the flange nut.
+> 5. Check the guard, plug in.
+
+A good checklist is short, starts each line with a verb, and keeps "Unplug the grinder" first and the speed check before the new disc goes on.
+
+## Task 9 (level 2)
+
+Version 1 is the safe order: the valves are closed and the pressure is let out before the pump is unbolted. Version 2 unbolts the pump first, while the line is still under pressure.
+
+Neither version is enough for a first-week helper. Add which valves (by tag or colour), how to open the drain and where the water goes, how to check that the pressure is gone (the gauge reads zero), any lockout of the pump motor before step 1, and who to ask if a valve will not close.
+
+## Task 10 (level 2 to 3)
+
+No single answer, because each learner picks a task from their own trade. Here is a model for one task, then what a good answer shows.
+
+> **Check a stepladder before you climb it**
+>
+> **Purpose:** These steps are for a new helper, so the stepladder is checked before anyone climbs it.
+>
+> **Tools and materials:** the stepladder, a clean rag, a "Do not use" tag.
+>
+> 1. Wipe any mud, oil or paint off the steps and the feet with the rag.
+> 2. Check that the label on the side rail is there and can be read.
+> 3. Look along both side rails for cracks, bends and dents.
+> 4. Press down on each step with your hand. It must not move.
+> 5. Check that all four feet have their rubber pads. See Sketch 1.
+> 6. Open the ladder fully and lock both spreader bars. See Sketch 1.
+>
+> **CAUTION:** If a rail, step, foot or spreader is cracked, bent, loose or missing, do not climb. Tag the ladder "Do not use" and tell your lead hand.
+>
+> 7. Set the ladder on a flat, firm floor, then climb.
+>
+> **Sketch 1:** a side view of the open stepladder with five labels: side rail, step, spreader bar (locked), rubber foot pad, label.
+
+What makes it work:
+
+- **Order:** seven steps, one action each, each starting with a verb, in the order the check is done.
+- **Conditions and cautions:** the caution sits just before step 7, the step where the reader would climb. It names the hazard (a damaged part) and what to do instead (tag it, tell the lead hand).
+- **Sketch:** the labels use the same words as the steps ("spreader bar", "foot pad"), and steps 5 and 6 point to it.
+
+**Parts e and f.** Partners often stop at words they do not know ("What is a spreader bar?"), at a step with no clear end ("How far do I open it?"), or at a step that does not say what to look for ("Check the feet for what?"). A good revision answers each question in the step or in the sketch, for example: "Open the ladder until both spreader bars click straight and lock. See Sketch 1." The writer records how many stops there were before and after the fix.
+
+## Check yourself: decision tables, readers and your own steps
+
+1. That condition does not matter on that row (level 1).
+2. Exactly one (level 2).
+3. A new helper gets the detailed version. An experienced hand gets the checklist (level 1).
+4. Before the action it controls, in both versions (level 1).
+5. Just before the step it controls, where the reader will need it, not at the end of the page (level 1).

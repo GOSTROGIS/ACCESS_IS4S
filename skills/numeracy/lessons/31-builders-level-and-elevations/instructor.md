@@ -1,6 +1,6 @@
 # Setting heights with a builder's level
 
-**Session:** Numeracy lesson 31 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 31 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. If the shop has a builder's level or an automatic level, a tripod and a rod, set them up before the session for the demonstration in step 3.2. A tape measure and a few stakes are enough if there is no level: learners can then read a rod held against a wall and a string line. Learners should be sure of decimals to three places (lesson 11) and BEDMAS (lesson 12). Lesson 32 uses the elevations from this lesson to work out grade.
 
@@ -62,3 +62,27 @@ Next session: lesson 32 turns two elevations and a distance into a grade.
 - Cut and fill are worked out as ground elevation minus design elevation in this lesson. All elevations, rod readings, sites and design heights are made up for practice.
 - Topic suggested by the instructor's course notes on plane surveying and levelling. No wording, numbers or problems were taken from them.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Added in November 2026
+
+The section "How much dirt? Grid cut and fill for a pad", with a worked example, Task 6 and two practice blocks, was added at the end of the learner page. It takes 20 minutes and runs as the optional extension below, not part of the 90-minute plan. It fits after Task 4 (cut and fill at a stake) in a longer session, or at the start of lesson 32.
+
+## Extension: grid cut and fill for a pad (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Draw the 30 m by 20 m pad and its grid. Count the squares that touch a corner, an edge and an interior station. Teach depth, weight and area ÷ 4. Say that this is an estimator's method and is close, not exact. | E1 Count the weights on the board sketch. | Board, learner page | 7 min |
+| E2 | Walk through the worked example table. Keep cut and fill separate. Show the weights check. | E2 Follow the worked example. | Learner page | 5 min |
+| E3 | Assign Task 6. Read two foreman sentences aloud. | E3 Complete Task 6. | Learner page, calculator | 8 min |
+| | | | **Total** | **20 min** |
+
+**Sources for the added sections.** No laws, rates or official figures are stated. The grid method for cut and fill (depth at each station, weights of 1, 2, 3 and 4, a quarter of one square's area) is general estimating practice. Its shape follows the instructor's own spreadsheet for a BCIT construction operations estimating assignment, used for method only, with new numbers. Granite Ridge Excavating, both pads and all elevations are made up for practice. All results were checked in Python on 2026-11-09.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 3, 4 and 6. No add-on rows.
+- Task line: in the Sense check row, the level book's arithmetic check (Task 3) and the weights adding to 4 × the squares (Task 6) are real checks.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -1,6 +1,6 @@
 # Site coordinates with northing, easting and azimuth
 
-**Session:** Numeracy lesson 34 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 34 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator with sin, cos and tan⁻¹, set to degree mode. Draw a large north arrow and a compass circle marked 0°, 90°, 180° and 270° on the board. Learners should have done lesson 15 (right triangles and squaring). The Numeracy Hub Coordinate Systems tab covers the grid, angles and direction, and polar and rectangular coordinates, and makes good warm-up practice. Masking tape on the floor can stand in for the N and E axes in step 1.1.
 
@@ -55,6 +55,8 @@ During this session we covered:
 
 This lesson closes this part of the Numeracy set. Lessons 31 to 34 together cover heights, grades, charts and positions on a site.
 
+Next session: lesson 35 sorts site waste and measures how much stays out of the landfill.
+
 ## Sources
 
 - Jerry Mahun, Open Access Surveying Library, "Traverse Computations, Chapter A. Definitions", https://jerrymahun.com/index.php/home/open-access/32-vi-directions/101-travcomps-chap-a?showall=1, checked 2026-11-08: a bearing has a prefix N or S, an angle, and a suffix E or W, and "falls in one of four quadrants so the angle does not exceed 90°". An azimuth "is an angle to the right (clockwise) from the meridian to the line", usually from north, and "varies from 0° to 360°". A back bearing has the same angle with the quadrant reversed, and a back azimuth differs by 180°. The bearing to azimuth table: NE β, SE 180° − β, SW 180° + β, NW 360° − β.
@@ -64,3 +66,27 @@ This lesson closes this part of the Numeracy set. Lessons 31 to 34 together cove
 - All coordinates, control points and the garage slab are made up for practice.
 - Topic and conventions (azimuth clockwise from north, labelled coordinates, ΔE = distance × sin(azimuth) and ΔN = distance × cos(azimuth)) adapted from the instructor's own worked solutions for a surveying course. No course questions or values were used.
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
+
+## Added in November 2026
+
+The section "Is every station close enough?", with Task 6 and two practice blocks, was added at the end of the learner page. It takes 20 minutes and runs as the optional extension below, not part of the 90-minute plan. It fits after Task 5 in a longer session, or at the start of the next one.
+
+## Extension: is every station close enough? (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Sketch the shop grid with the three extinguishers. Show the distance from S1 to X1 as a right triangle. Say that a straight line is the shortest a walk could be, so a pass still needs the walking route checked. Stress that the 8 m rule is the shop's own rule, not a code figure. | E1 Work S1 with you. | Board, learner page | 5 min |
+| E2 | Assign Task 6 a) to c) in pairs. Ask: "Do you need every distance, or only the nearest?" | E2 Complete Task 6 a) to c). | Learner page, calculator | 10 min |
+| E3 | Learners write Task 6 d). Read two answers aloud. | E3 Write and share Task 6 d). | Learner page | 5 min |
+| | | | **Total** | **20 min** |
+
+**Sources for the added sections.** No laws, code figures or official rules are stated. The 8 m limit is the fictional shop's own rule (job data). No fire code or WorkSafeBC rule on extinguisher distance is quoted. If learners ask for the real rule, say it comes from the code and the authority that applies to the building, and the shop's fire safety plan. The task shape follows an ACCESS review of a BCIT GIS course exercise on distance to the nearest facility, used for the idea only, with no wording, data or places taken. Fraser Bend Fabrication, the shop and all coordinates are made up for practice. All distances were checked in Python on 2026-11-09.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 5 and 6. No add-on rows.
+- Task line: on Task 6, a learner who checks only the first extinguisher, not the nearest, has the method wrong. In the Sense check row, a back azimuth (Task 5) or a check that the new point covers both failed stations (Task 6 c) counts as a real check.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -66,3 +66,19 @@ During this session we covered:
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens), used for the dates in the issue log: https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
 - The issue log as a project document (issue, owner, status) is a common project-management topic. The columns and meeting scripts here are written new by ACCESS.
 - Brightwater Plaza, Unit 104, the companies and all names are fictional. This lesson has no older ESAF version.
+
+## Extension: check an AI meeting summary, and which log (30 min)
+
+Optional block, not part of the 75-minute session plan. Run it if time allows or at the start of the next session. It adds the "Check an AI meeting summary" and "Which log does it go in?" sections and Tasks 6 to 9 at the end of the learner page. It builds on [Check writing made with a phone or AI tool](../07-phone-and-ai-writing/learner.html). If you show a real AI tool, use only an account your organization has approved and only the fictional meetings in this lesson. Never record a real site meeting for class.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach "Check an AI meeting summary". Read the AI summary of the November 19 meeting and check it with the class, both ways. | Find the wrong owner, the wrong date, the decision nobody made and the missing action. | learner.md | 7 min |
+| E2 | Assign Tasks 6 and 7. | Mark each line, then find the missing action. | learner.md | 7 min |
+| E3 | Assign Task 8. Ask one learner to read their corrected summary aloud. | Write the corrected summary. | learner.md | 6 min |
+| E4 | Teach "Which log does it go in?" Ask: "Has it happened yet?" for two notes from the November 19 meeting. Assign Task 9. Point learners to Practice online. | Sort the five notes. | learner.md | 10 min |
+| | | | **Total** | **30 min** |
+
+### Sources for the added sections
+
+- Checking AI-made text before it is sent follows [Writing lesson 07](../07-phone-and-ai-writing/learner.html) in this program. The risk register, issue log, change log, assumption log and lessons learned are common project records, covered in Problem-solving lessons [12](../../../problem-solving/lessons/12-rate-job-risks-in-a-risk-register/learner.html) and [14](../../../problem-solving/lessons/14-plan-a-site-layout-and-log-your-assumptions/learner.html) and Writing lessons [11](../11-write-a-change-request/learner.html) and [12](../12-meeting-notes-and-an-issue-log/learner.html). The AI summaries, notes and examples are written new by ACCESS. Brightwater Plaza, Unit 104 and all names are fictional.

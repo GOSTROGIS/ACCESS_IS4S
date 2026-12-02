@@ -70,3 +70,40 @@ Any owner and details are fine if the learner names one person, a clear action a
 3. Mark it Closed with the date and a short update. Never erase it (level 1).
 4. Ask readers to tell you by a set time if anything is wrong. Then nobody can say later that they did not agree (level 2).
 5. Any four of: number, date raised, issue, raised by, owner, due, status, update (level 1).
+
+## Task 6 (level 2)
+
+1 Correct. 2 Correct. 3 Wrong owner: Mina Cho booked the inspection, not Leo. 4 Correct. 5 Wrong date: drywall starts Thursday, November 19. 6 Nobody decided this: Leo offered coffee once, this Friday, and it was not part of the meeting business.
+
+Steps: find each summary line in the model notes. Check the owner, then the date, then whether it was decided.
+
+## Task 7 (level 2)
+
+Leo Brandt: call the door supplier about the back door lock, Monday, November 16.
+
+Steps: go down the action items table in the model notes and tick each one you find in the summary. The one with no tick is missing.
+
+## Task 8 (level 2)
+
+Sample:
+
+> **Decisions**
+> 1. Drywall delivery Wednesday, November 18, at 7:00 am. Drywall starts Thursday, November 19.
+> 2. The Room 105 ceiling stays open until the electrical inspection on Tuesday, November 17.
+>
+> **Action items**
+> - Tasha Bell: finish framing in Room 105, by noon Tuesday, November 17.
+> - Mina Cho: electrical rough-in inspection, Tuesday, November 17, at 1:00 pm.
+> - Leo Brandt: call the door supplier about the back door lock, Monday, November 16.
+
+A good answer gives the inspection to Mina, corrects the drywall start to Thursday, November 19, drops the coffee, and adds Leo's call to the door supplier.
+
+## Task 9 (level 1 to 2)
+
+a) Issue log. It has already happened and is not fixed.
+b) Risk register. It might happen.
+c) Change log. The tenant wants something different from the contract, so it starts as a change request.
+d) Lessons learned. It is about next time.
+e) Assumption log. The price counts on something the crew thinks is true.
+
+Steps: ask "Has it happened yet?" first. If not, is it a risk or something we are counting on? If it is about next time, it is a lesson learned.

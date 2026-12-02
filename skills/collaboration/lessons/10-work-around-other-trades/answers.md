@@ -76,3 +76,9 @@ The foremen of the two companies, or the superintendent.
 ## Check yourself 5
 
 The finish date moves later by one day too.
+
+## Task 11 (level 2)
+
+**a)** Framer. **b)** Electrician. **c)** Plumber. **d)** Drywall crew. **e)** Cabinet installer (the countertop fabricator measures after the base cabinets are set).
+
+By when: **a)** before the insulation and drywall go on, because blocking cannot be added once the wall is closed. **c)** before the rough-in inspection and before the wall is closed. A good answer ties the "by when" to the step that would cover or block the work.

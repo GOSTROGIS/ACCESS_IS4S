@@ -72,3 +72,32 @@ Time check: 3 + 2 + 2 + 45 + 5 + 3 = 60 min.
 - Canadian Anti-Fraud Centre. *Report fraud and cybercrime*: toll-free 1-888-495-8501, "Date modified: 2025-11-27" at the bottom of the page. https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm, checked 2026-11-06.
 - Province of British Columbia. Ergonomics page for BC Public Service employees, on the gov.bc.ca domain. http://www2.gov.bc.ca/gov/content/careers-myhr/all-employees/health-safety-and-sick-leave-resources/workplace/planning/ergonomics, checked 2026-11-06.
 - City of Vancouver. *Data and maps*, on the vancouver.ca domain. https://vancouver.ca/your-government/data-and-maps.aspx, checked 2026-11-06.
+
+## Extension: Find it on the official page (45 min)
+
+Optional block, not part of the 60-minute session plan. Run it as its own 45-minute session after this lesson, or in place of steps 3.1 and 3.2 in a session where Tasks 5 and 6 were done earlier. It covers the learner page section "Find it on the official page": Task 7 (level 1-2), five questions answered only from official BC pages, each with the web address and the date checked, then a short "How your work is checked" section. The official-page pattern comes from BCIT construction management assignments, used for the idea only. No answers from those assignments are used.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Go through the table of official sources and the four hunting steps. Model question 1 live with `site:worksafebc.com`, and show how to copy the full address from the address bar. | Watch, then copy the model answer into row 1 of the table. | Projector, browser | 8 min |
+| E2 | Circulate. Send any learner with a news or blog answer back to find the official page. | Complete questions 2 to 5. | Browser, learner page | 27 min |
+| E3 | Read out each answer. Ask one learner per question to read the address they cited. Point learners to the rubric's yes or no questions. | Check their own table against the rubric page and fix what is missing. | Rubric page | 10 min |
+| **Total** | | | | **45 min** |
+
+### Notes for this extension
+
+- Every answer in the answer key was found and checked on the official page on 2026-11-09. Check each one again on the day you teach and update the answer key if a page has changed.
+
+### Sources for the added sections
+
+- WorkSafeBC. *OHS Regulation Part 7: Noise, Vibration, Radiation and Temperature*, section 7.2. Exact words relied on: "An employer must ensure that a worker is not exposed to noise levels above either of the following exposure limits", "(a) 85 dBA Lex daily noise exposure level" and "(b) 140 dBC peak sound level." https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-07-noise-vibration-radiation-and-temperature, checked 2026-11-09.
+- WorkSafeBC. *Silica*. Exact words relied on: "Silica dust can cause silicosis, a serious and irreversible lung disease. It can also cause lung cancer." https://www.worksafebc.com/en/health-safety/hazards-exposures/silica, checked 2026-11-09.
+- City of Vancouver. *Noise from construction*. Exact words relied on: the table "Monday to Friday | 7:30am - 8pm | 7am - 8pm", "Saturday | 10am - 8pm | 7am - 8pm", "Sunday or holiday (day of) | No construction-related noise permitted | 10am - 8pm", with columns "On private property" and "On city streets, lanes, and boulevards". https://vancouver.ca/home-property-development/construction.aspx, checked 2026-11-09.
+- Metro Vancouver. *Drinking Water Management Plan 2026* (February 2026). Exact words relied on: "Regional Target: Metro Vancouver and members will work together to keep total annual average water use to a maximum of 320 litres per capita per day by 2035." https://metrovancouver.org/services/water/Documents/drinking-water-management-plan.pdf, checked 2026-11-09.
+- WorkSafeBC. *Health & safety assistance*. Exact words relied on: "Phone : 604.276.3100 (Lower Mainland)", "Toll-free : 1.888.621.7233 (1.888.621.SAFE)", "Call us 24 hours, 7 days a week to report", "Unsafe work conditions". https://www.worksafebc.com/en/contact-us/departments-and-services/health-safety-prevention, checked 2026-11-09.
+
+## How this is marked
+
+Mark Task 7 with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html) (RB-FIND), all three criteria: Answer, Where you found it, Units and wording. No add-on row applies. Task-specific line: "Where you found it" reaches Job-ready only with the full page address and a date checked for every answer, and an answer from a page that is not official is held at Getting there even when the number is right. The [scoring guide](../../../rubrics/instructor.html) explains how to add up the levels and weights.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -181,3 +181,53 @@ ______________________________________________
 3. Under section 3.12 of the BC OHS Regulation, what must you do if you have reasonable cause to believe a task would create an undue hazard?
 4. When you refuse unsafe work, why should you say clearly that you are refusing, and not only that something looks risky?
 5. While a refusal is being sorted out, can your employer move you to other work? What about your pay?
+
+## What they say versus what they need
+
+Sometimes the "no" comes from the other side. You do extra work and the owner says, "I won't pay for that." A general contractor says, "I'm backcharging you for the cleanup." These talks go better when you can hear two things in what a person says.
+
+**The position** is what they say they will or will not do. "I won't pay for that." "You're fixing it for free." "Take it off the invoice."
+
+**The interest** is the need or worry underneath. "I need the job done by Friday, inside my budget." "My boss will ask me why the price went up." "I need the floor clean so the next trade can start Monday."
+
+Two positions often cannot both win. Two sets of interests often can. So in a talk about an extra or a backcharge:
+
+1. **Hear the position, then ask why.** "Help me understand what's behind that." "What would make this work for you?"
+2. **Name your own interest, not only your position.** "We can't lose a day's pay on a small job" says more than "We're not paying."
+3. **Look for an answer that meets both sides' interests.** Often it is a change in who does what, or when, not a change in the price.
+4. **Know what you will do if there is no deal.** Before the talk, decide your fallback, for example: "I take the photos to my office and they settle it in writing." Knowing your fallback keeps you calm, and stops you agreeing to something worse.
+
+### Worked example: the cleanup backcharge
+
+Ravi (fictional) is the lead hand for a drywall crew. On Thursday the superintendent from Stonebridge Builders (fictional) says, "I'm backcharging your company $800 for the mess in units 4 to 6."
+
+- Superintendent's position: "$800 backcharge."
+- Ravi asks, "What do you need to happen?" The answer: "The flooring crew starts Monday at 7:00. The floors have to be clean." That is the interest.
+- Ravi's interest: his crew made the mess in units 5 and 6, not unit 4, and his company cannot lose $800 on a small job.
+- Ravi's fallback: he sends his dated photos of unit 4 to his office and lets them answer the backcharge in writing.
+- An answer that meets both: "My crew will clean units 5 and 6 by Friday at 3:00, and you can walk them with me then. Unit 4 was like that when we arrived. I have photos. If 5 and 6 are clean on Friday, can we drop the backcharge?"
+
+The superintendent gets clean floors before Monday. Ravi's company keeps its $800, as long as the crew delivers.
+
+**Task 8** (level 2) **Position or interest?** Write P or I.
+
+a) ____ "We're not signing the change order."
+b) ____ "The tenants move in Saturday."
+c) ____ "My budget for this job is already spent."
+d) ____ "You eat the cost of the second inspection."
+
+**Task 9** (level 2) **Find the interest.** You moved four outlets because the owner asked on site. Now the owner says, "I won't pay for that extra."
+
+a) Write two questions that find the owner's interest.
+b) Write one answer that might meet both sides' interests.
+c) Write your fallback if there is no deal.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort what people say in talks about extras and backcharges into positions and interests. Each set uses new statements.
+
+<div class="practice" data-gen="communication-said-or-needed" data-count="3" data-level="2"></div>

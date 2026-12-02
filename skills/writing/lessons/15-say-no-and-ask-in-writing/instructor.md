@@ -70,3 +70,12 @@ During this session we covered:
 - Language Portal of Canada, Writing Tips Plus, "Date: How to write the date correctly" (all-numeric dates as YYYY-MM-DD with hyphens), used for the letter dates: https://our-languages.canada.ca/en/writing-tips-plus/date-how-to-write-the-date-correctly (checked 2026-11-08)
 - The five-part written no (thanks, reasons, the no, an alternative, a goodwill close), the reader-analysis questions and the request letter paragraph plan (the request, the background, the options or evidence, the close with a call to act) are adapted from an ACCESS instructor's own business-communication coursework. The scenarios and all wording are new.
 - Alder Creek Decks, Fraser Bend Fabrication, Westline Steel Supply, Coastal Spark Electric, the course, the fee and all names are fictional. This lesson has no older ESAF version.
+
+## How this is marked
+
+Mark the written refusals (Task 2 part b and Task 3) and the written request (Task 5) with the [Site document rubric](../../../rubrics/site-document.html). Add its **Email or text** add-on row for the email reply in Task 3. The scoring guide is [Scoring guide for the shared rubrics](../../../rubrics/instructor.html).
+
+- A no that reads as a maybe ("we'll see") is a request or answer that does not say what you mean, and keeps "Point first" below Job-ready.
+- Task 5: the request letter must state the dates, the 10 hours and the answer-by date of Friday, November 27. A wrong date or hour total is a wrong key number and holds the piece at Getting there until it is fixed.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

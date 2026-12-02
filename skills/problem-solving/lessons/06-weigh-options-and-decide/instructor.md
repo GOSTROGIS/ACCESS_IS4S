@@ -2,7 +2,7 @@
 
 ## Opening (6 min)
 
-**Session 6 of 16 in Problem Solving. Length: 90 min.**
+**Session 6 of 25 in Problem Solving. Length: 90 min.**
 
 Welcome learners. Run the ACCESS agree and disagree line: learners stand in a line. Read each statement. They step forward if they agree, back if they disagree, and stay if they cannot decide. Return to the line after each one.
 
@@ -67,3 +67,36 @@ During this session we covered:
 - WorkSafeBC, OHS Regulation Part 3, section 3.12 Procedure for refusal (a person must not carry out a work process or operate a tool or equipment if they have reasonable cause to believe it would create an undue hazard, and must report it to the supervisor or employer): https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-03-rights-and-responsibilities, checked 2026-11-06
 
 The decision styles, the past decisions list, the seven steps and the agree and disagree line are adapted from the ACCESS ESAF decision-making lessons named in the front matter. The drywall case, Jordan's offers, "The rejected load," the 90-minute ticket rule and all costs, wages and companies are fictional.
+
+## Extension: the current way, a downside, and what the company promised (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It goes with Task 8, after Task 7.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Explain why the current way is always an option and why each option gets a downside before scoring. Read the two company commitments. | E1 Write the four downsides (Task 8 part a). | Learner page | 6 min |
+| E2 | Assign Task 8 parts b to f in pairs. Check the totals aloud. | E2 Complete Task 8 and share the two sentences for part e. | Learner page, calculator | 11 min |
+| E3 | Ask check-yourself question 5 to the whole group. | E3 Answer: criteria first, so nobody bends the weights toward a favourite. | Learner page | 3 min |
+| | | | **Total** | **20 min** |
+
+## Added in November 2026
+
+The learner page has a new section, "More practice: screen first, then score, then check the top two," with Task 9 (choose a laydown yard on a grid map, level 3) and a practice block. It takes 25 minutes and runs as the optional block below, after Task 7 or Task 8. The session plan and its 90 minutes do not change. It states no rules or regulations: the musts, distances, rents and scores are fictional job data.
+
+## Extension: screen first, then score, then check the top two (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It builds on Task 7, so run it after Task 7.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three steps. On the board, work the distance from the job to lot F with Pythagoras, and show why 300 m and 350 m do not each "pass". | E1 Follow along and work lot F's distance. | Learner page, board, calculator | 6 min |
+| E2 | Assign Task 9 parts a and b in pairs. Ask which must each failing lot breaks. | E2 Screen the six lots. | Learner page, calculator | 7 min |
+| E3 | Assign part c. Ask: "Lot A scores highest. Why is it not on the list?" | E3 Score the lots and answer the question. | Learner page, calculator | 5 min |
+| E4 | Assign parts d and e. Take two or three IF-THEN risks for lot B and ask the group to rate them. Keep the shared gate as high and high. | E4 Write and rate the risks, then choose a lot and a control. | Learner page | 7 min |
+| | | | **Total** | **25 min** |
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 4 (create multiple options for action, consider the short- and long-term implications of different options) and component 5 (use thinking strategies to choose the best course of action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Bridgeview Steel, the company's two commitments, and every price, distance, weight and score are fictional job data. No supplier in the task is said to be Indigenous-owned. The criterion is worded as the company's commitment.
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 4 (create multiple options for action, consider the short- and long-term implications of different options) and component 5 (use thinking strategies to choose the best course of action, for example logical thinking and if-then thinking): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Cedar Flats Builders, the six lots, the map, the school and creek positions, the ready-mix plant, every must, rent, area, gate width, weight and score are fictional job data.

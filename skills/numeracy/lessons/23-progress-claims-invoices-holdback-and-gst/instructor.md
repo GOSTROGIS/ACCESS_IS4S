@@ -1,6 +1,6 @@
 # Progress claims, holdback and GST
 
-**Session:** Numeracy lesson 23 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 23 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator and a calendar for 2027 (a phone calendar works). Open the BC *Builders Lien Act* on BC Laws and the *Construction Prompt Payment Act* status page, and check on the day whether the Prompt Payment Act or any change to the holdback period has come into force. If it has, change the Key ideas and Task 5 before class. Lesson 27 uses the holdback lag from this lesson.
 
@@ -62,3 +62,38 @@ During this session we covered:
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - The topic list (schedule of values, claim to date less previous claims, holdback, GST, certificate of completion and release) follows an ACCESS review of BCIT construction operations and construction management coursework. The text, the subcontract and all numbers in this lesson are new ACCESS material.
 - Coastline Framing Ltd., Northbank Builders, the subcontract, the change order and the dates are fictional. Weekdays for the 2027 dates and all amounts were checked in Python on 2026-11-08.
+
+## Added in November 2026
+
+The section "Substantially performed or not", with a worked example and Tasks 7 and 8, was added at the end of the learner page, with two practice blocks. It takes 20 minutes and runs as the optional extension below, not part of the 90-minute plan. It fits best after step 3.2 (counting days to the end of the holdback period) in a longer session, or at the start of the next one. Its sources are listed in the block.
+
+## Extension: substantially performed or not (20 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show sections 1 (1) and 1 (2) of the *Builders Lien Act* on BC Laws. Teach the 3-2-1 test with the worked example, one tier at a time. Stress that a price under $500,000 has only the 3% tier. | E1 Follow the worked example. | Projector, BC Laws, learner page | 6 min |
+| E2 | Show section 7 (3) and section 20 (1) and (2). Say it plainly: the test decides whether the certificate can be issued, and the clocks start when it is issued. | E2 Say back when the 45 days start. | BC Laws | 3 min |
+| E3 | Assign Task 7. Check that learners stop at the contract price in each tier. | E3 Complete Task 7. | Learner page, calculator | 6 min |
+| E4 | Assign Task 8. Read two answers to part d) aloud. | E4 Complete Task 8. | Learner page | 5 min |
+| | | | **Total** | **20 min** |
+
+**Sources for the added sections.**
+
+- *Builders Lien Act*, SBC 1997, c. 45, https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/97045_01, checked 2026-11-09:
+  - section 1 (1): "completed", "if used with reference to a contract or subcontract in respect of an improvement, means substantially completed or performed, not necessarily totally completed or performed"
+  - section 1 (2): "a head contract, contract or subcontract is substantially performed if the work to be done under that contract is capable of completion or correction at a cost of not more than (a) 3% of the first $500 000 of the contract price, (b) 2% of the next $500 000 of the contract price, and (c) 1% of the balance of the contract price."
+  - section 7 (3): "On the request of a contractor or subcontractor, the payment certifier must, within 10 days after the date of the request, determine whether the contract or subcontract has been completed and, if the payment certifier determines that it has been completed, the payment certifier must issue a certificate of completion."
+  - section 8 (1): the holdback period "expires at the end of 55 days after the certificate of completion is issued."
+  - section 20 (1): claims of lien "may be filed no later than 45 days after the date on which the certificate of completion was issued."
+  - section 20 (2): "A claim of lien that is not governed by subsection (1) may be filed no later than 45 days after (a) the head contract has been completed, abandoned or terminated, if the owner engaged a head contractor, or (b) the improvement has been completed or abandoned, if paragraph (a) does not apply."
+- *Construction Prompt Payment Act* status: Province of British Columbia, Prompt payment legislation, https://www2.gov.bc.ca/gov/content/governments/infrastructure/prompt-payment-legislation, checked 2026-11-09: "The Act received Royal Assent on November 27, 2025, but is not yet in force." So the 55 days still stand on that date.
+- The task shape follows the instructor's own answer to a BCIT construction operations practice question, with new numbers. That answer's line that substantial performance starts the 45-day lien clock is not used, because section 20 (1) starts the clock at the certificate. The contracts and amounts are fictional and were checked in Python on 2026-11-09.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 3 to 8. No add-on rows.
+- Task line: the "What it means" row applies to Task 6 (the note to a new crew lead) and Task 8 d). On Task 8 d), a learner who says the 45 days start at the 3-2-1 test is at Not yet on that row.
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

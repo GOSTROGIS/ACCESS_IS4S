@@ -1,6 +1,6 @@
 # Give a clear instruction to a helper
 
-**Session:** Communication lesson 10 of 13.
+**Session:** Communication lesson 10 of 16.
 
 ## Opening (5 min, step 1.1)
 

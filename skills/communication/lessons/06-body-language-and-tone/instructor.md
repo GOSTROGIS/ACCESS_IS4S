@@ -1,6 +1,6 @@
 # Body language, tone and talking across a crew
 
-**Session:** Communication lesson 6 of 13.
+**Session:** Communication lesson 6 of 16.
 
 ## Opening (5 min, step 1.1)
 

@@ -1,6 +1,6 @@
 # What a machine or crew costs per hour
 
-**Session:** Numeracy lesson 26 of 34. **Total length:** 90 minutes.
+**Session:** Numeracy lesson 26 of 46. **Total length:** 90 minutes.
 
 **Before the session:** learners need a calculator. Run this lesson after lesson 22 (markup and margin). Lesson 1 (pay stubs) shows CPP and EI from the worker's side, and this lesson shows the employer's side. The burden percents in the lesson are job data for a fictional company. If learners ask for the real figures, show the CRA CPP and EI rate pages and the WorkSafeBC rate search, and point out that the rates change each year and by industry.
 
@@ -60,3 +60,47 @@ During this session we covered:
 - Skills for Success component names: Government of Canada, "Skill components and proficiency levels", Numeracy section. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html (checked 2026-11-08)
 - The method (depreciation from price less salvage over life hours, yearly fixed costs over hours used, operating costs, wage plus burden plus markup) follows an ACCESS review of BCIT construction management coursework on equipment and finance. The text, examples and numbers in this lesson are new ACCESS material.
 - Granite Ridge Excavating, its machines, prices, fuel prices, wages, the 8.2% CPP and EI figure, the 2.8% WorkSafeBC figure and the markups are fictional practice values, not current rates. All results were checked in Python on 2026-11-08.
+
+## Extension: what idling costs (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+It goes with the section "What idling costs" at the end of the learner page. It fits well after Task 4 (machine operating cost) in a longer session. The idle rates in the tasks are job data. Only the Natural Resources Canada figures below are stated as facts.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three formulas with the pickup. Stress minutes ÷ 60 before multiplying. Show where the 2.3 and 2.7 kg per litre come from. | E1 Follow the worked example. | Learner page | 5 min |
+| E2 | Assign Task 9. Discuss part d). | E2 Complete Task 9. | Learner page | 5 min |
+| E3 | Assign Task 10. Ask: "What else does a carpool save?" (wear on the truck, parking on site) | E3 Complete Task 10. | Learner page | 5 min |
+| | | | **Total** | **15 min** |
+
+**Sources for the added sections.**
+
+- Natural Resources Canada, "Factors that affect fuel efficiency", https://natural-resources.canada.ca/energy-efficiency/transportation-energy-efficiency/personal-vehicles/factors-affect-fuel-efficiency, checked 2026-11-09: "Ten minutes of idling burns 0.25 to 0.50 litres of fuel and emits 600 to 1,200 grams of CO₂, depending on the vehicle and conditions", and "a CO₂ emissions factor of 2.3 kg/L of gasoline".
+- Natural Resources Canada, *AutoSmart for students*, https://natural-resources.canada.ca/sites/nrcan/files/energy/pdf/AutoSmart_Students-ENG.pdf, checked 2026-11-09: "A vehicle produces about 2.3 kg of CO2 for every litre of gasoline it burns" and "For every litre of diesel it consumes, a vehicle produces about 2.7 kg of CO2."
+- Granite Ridge Excavating, the pickup's 2.4 L an hour, the excavator's 4.0 L an hour, 14 L per 100 km, the idle minutes, the distances and the fuel prices are made up for practice (job data). All results were checked in Python on 2026-11-09.
+
+## Added in November 2026
+
+The section "Two more things an estimator checks", with Tasks 11 and 12 and two practice blocks, was added at the end of the learner page. It takes 25 minutes and runs as the optional extension below, not part of the 90-minute plan. Part 1 (the tire or track set) fits after step 1.3 in a longer session. Part 2 (production in an hour) fits after Task 6.
+
+## Extension: two more things an estimator checks (25 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Ask: "Does the loader's $96,000 price include its first set of tracks?" Show that the tracks are then paid for twice. Rework the loader with the set off the price. Say that Tasks 1 to 8 use the method as first written, and a real estimate asks the question first. | E1 Follow the reworked loader. | Learner page | 6 min |
+| E2 | Teach speed in metres a minute, cycle time, passes, production and cost per m³ with the dozer worked example. | E2 Follow the worked example. | Board, learner page | 7 min |
+| E3 | Assign Task 11. | E3 Complete Task 11. | Learner page, calculator | 6 min |
+| E4 | Assign Task 12. Discuss part d): why the company's own working-hour figure matters. | E4 Complete Task 12. | Learner page | 6 min |
+| | | | **Total** | **25 min** |
+
+**Sources for the added sections.** No laws, rates or official figures are stated. Taking the tire or track set off the price before depreciation is an ACCESS method point, so the same set is not costed twice. The cycle-time method (push, return and fixed time, passes an hour, production) follows an ACCESS review of BCIT construction management coursework on equipment, used for method only, with no course numbers. The 50-minute working hour is job data for a fictional company, not a handbook figure. Every machine, distance, speed, load and cost is made up for practice. All results were checked in Python on 2026-11-09.
+
+## How this is marked
+
+- Rubric: [Math working](../../../rubrics/math-working.html). Scoring guide: [Rubrics, instructor page](../../../rubrics/instructor.html).
+- Tasks marked: 6, 8, 11 and 12. No add-on rows.
+- Task line: on Task 12 b), rounding the hours down, or rounding before dividing, is a Rounding slip. The "What it means" row applies to Task 8 and Task 12 d).
+- Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

@@ -129,3 +129,69 @@ ______________________________________________
 3. The rod reads 2.4 m at one stake and 0.9 m at another. Which stake is higher?
 4. The ground is at 47.320 and the design elevation is 47.500. Is that cut or fill, and how much?
 5. What does the arithmetic check compare?
+
+## How much dirt? Grid cut and fill for a pad
+
+Before a pad is built, the estimator needs to know how much dirt comes off (cut), how much goes on (fill), and how much is left over to haul away. One way is a **grid**. Stake the pad in squares, take a level reading at every grid point (a **station**), and work out the existing ground elevation there.
+
+- **Depth** at each station = existing elevation − proposed elevation. Positive is cut, negative is fill.
+- **Weight** at each station = the number of grid squares that touch it. A corner station touches 1 square, an edge station 2, and an interior station 4. On an L-shaped pad, the inside corner touches 3.
+- **Volume** = (area of one square ÷ 4) × the sum of weight × depth. Work it twice: once for the cut stations, once for the fill stations.
+- **Surplus to haul** = cut − fill. This is the volume of the dirt as it sits in the ground (bank volume). Dug dirt takes up more room in a truck, and the Numeracy Hub's [Construction Operations tab](../../hub/index.html#conops) covers that swell.
+
+This is an estimator's method. It treats the ground between stations as flat, so the answer is close, not exact.
+
+### Worked example: a laydown pad
+
+Granite Ridge Excavating (a fictional company) is building a gravel laydown pad 30 m by 20 m on a 10 m grid. That is 4 stations across and 3 down, 12 in all. The proposed pad elevation is 100.000. Row A is the north edge, row C the south edge. One square is 10 × 10 = 100 m², so area ÷ 4 = 25 m².
+
+| Station | Existing | Depth | Weight | Weight × depth |
+|---|---:|---:|---:|---:|
+| A1 | 100.300 | +0.300 | 1 | +0.300 |
+| A2 | 100.200 | +0.200 | 2 | +0.400 |
+| A3 | 100.100 | +0.100 | 2 | +0.200 |
+| A4 | 100.000 | 0.000 | 1 | 0.000 |
+| B1 | 100.200 | +0.200 | 2 | +0.400 |
+| B2 | 100.100 | +0.100 | 4 | +0.400 |
+| B3 | 99.950 | −0.050 | 4 | −0.200 |
+| B4 | 99.900 | −0.100 | 2 | −0.200 |
+| C1 | 100.100 | +0.100 | 1 | +0.100 |
+| C2 | 100.000 | 0.000 | 2 | 0.000 |
+| C3 | 99.900 | −0.100 | 2 | −0.200 |
+| C4 | 99.800 | −0.200 | 1 | −0.200 |
+
+1. Cut stations: 0.300 + 0.400 + 0.200 + 0.400 + 0.400 + 0.100 = 1.800. Cut = 25 × 1.800 = **45.0 m³**
+2. Fill stations: 0.200 + 0.200 + 0.200 + 0.200 = 0.800. Fill = 25 × 0.800 = **20.0 m³**
+3. Surplus to haul: 45.0 − 20.0 = **25.0 m³** (bank volume)
+
+Check the weights: they add to 24, which is 4 × the 6 squares of the pad.
+
+**Task 6** (level 3). A fictional equipment pad is 20 m by 20 m on a 10 m grid, 9 stations. The proposed elevation is 50.000. Row A is north.
+
+| Station | 1 | 2 | 3 |
+|---|---:|---:|---:|
+| A | 50.250 | 50.150 | 50.050 |
+| B | 50.150 | 50.050 | 49.950 |
+| C | 50.050 | 49.950 | 49.850 |
+
+a) Find the depth at each station and say cut or fill.  
+b) Give each station its weight. Check that the weights add to 4 × the number of squares.  
+c) Find the cut volume, the fill volume and the surplus to haul.  
+d) The next pad is L-shaped. What weight does the station at the inside corner of the L get, and why?  
+e) Write one sentence to the foreman about the surplus.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Fill in a level book and find rod readings, then work out grid cut and fill for a pad, with new readings each time.
+
+<div class="practice" data-gen="numeracy-level-book" data-count="3" data-level="2-3"></div>
+
+<div class="practice" data-gen="numeracy-grid-cut-fill" data-count="3" data-level="3"></div>
+
+## How your work is checked
+
+Tasks 3, 4 and 6 are checked with the [Math working rubric](../../../rubrics/math-working.html). In the Sense check row, the level book's arithmetic check and the weights check count as real checks.

@@ -333,3 +333,42 @@ ______________________________________________
 3. What does section 3.23 of the BC OHS Regulation say a new worker's orientation must include about their task?
 4. What two things does a practice log track?
 5. Why does a fast try that fails the check not count?
+
+## More practice: three stages of learning a skill
+
+The learning loop gets you through your first tries. Getting really good at a skill takes longer, and most people go through three stages.
+
+| Stage | What you do | Dana and the press tool |
+|---|---|---|
+| **1. Follow** | Do the method exactly as you were shown and as the manual says. Ask why each step is there, but do not change it. | Dana makes every joint the way section 4 of the manual says, and marks every pipe. |
+| **2. Adjust** | Once you get it right every time, fit the method to the job in front of you, with your journeyperson's okay. | A month later Dana works out how to hold the tool in a tight corner under a sink. She checks the grip with Ray before she uses it on the job. |
+| **3. Improve and teach** | Find a better way, show others, and help write it down. | A year later Dana makes a simple marking gauge so every pipe gets the same depth mark, and she shows the new apprentice how to use it. |
+
+**A safety step or a spec sequence is never yours to adjust.** The order you tighten flange bolts in, a torque value, a lockout step or a weld procedure is written down for a reason. At the follow stage you do it exactly and ask questions. At any stage, a change to it has to be approved by the person in charge of that spec, such as the foreman, the engineer or the maker of the equipment.
+
+### Learn a second skill next to your trade
+
+Tradespeople who know a second skill well are useful on more jobs and stay busy when their own trade is slow. A plumber who can read a control wiring diagram, a carpenter who can run the site's scheduling app or a welder who understands how a load is rigged all fit in more easily with the trades around them. Learn the second skill the same way: the learning loop first, then the three stages. Some work, such as electrical work or rigging a crane lift, needs its own training, ticket or licence. Learning about it is good. Doing it needs the right qualification.
+
+**Task 11** (level 1 to 2)
+Which stage does each person show: **follow**, **adjust** or **improve and teach**?
+
+a. A first-year carpenter cuts every stair stringer from the pattern the lead hand checked, exactly to the marks.
+
+b. A third-year pipefitter moves one hanger she was shown, staying inside the spacing on the drawing, to clear a duct, after the foreman agrees.
+
+c. A journeyperson welder writes a one-page setup sheet for the new wire feeder and walks two apprentices through it.
+
+d. A first-year apprentice thinks tightening the flange bolts in a circle would be faster than the star pattern on the torque sheet, so he asks the journeyperson why the sheet says star.
+
+e. A second-year electrician who wires the same panels every week works out a neater cable route that still meets the drawing, and checks it with the foreman.
+
+f. A first-year millwright reads the alignment steps in the manual and does each one in order while the journeyperson watches.
+
+______________________________________________
+
+## Practice online
+
+Decide which of the three stages each apprentice or journeyperson should work at. You get new people every time.
+
+<div class="practice" data-gen="adaptability-learning-stage" data-count="4" data-level="1-2"></div>

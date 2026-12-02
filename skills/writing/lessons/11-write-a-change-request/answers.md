@@ -82,3 +82,33 @@ A good answer is polite, says yes to the work, gives the price and the days, ask
 3. 2 × 5 × $60 + $250 = $600 + $250 = $850 (level 2).
 4. Only when something must be made safe right now. Then tell your foreman and write it up the same day (level 2).
 5. It lists every change request on the job, with its amount and status, so none get lost or go unpaid (level 1).
+
+## Task 6 (level 2)
+
+1. Get the signed approval.
+2. Add the amount to the budget and the weekly planned spend.
+3. Build the change.
+4. Check what was built against the approved request.
+5. Update the drawing, the WBS and the estimate to match the checked work.
+6. Mark the change Closed in the change log.
+
+Cross out: "Start the work as soon as the client says yes on the phone." A verbal yes is not an approval. No signature, no start.
+
+## Task 7 (level 2)
+
+a) EV = $10,000 + $2,000 = $12,000. CPI = $12,000 ÷ $12,000 = **1.00**.
+b) EV = $10,000. CPI = $10,000 ÷ $12,000 = **0.83** (0.8333 on the calculator).
+c) The CPI of 1.00. The $2,000 of change work was paid for and done, so it must count as earned. Without the update, the job only looks over budget.
+
+## Task 8 (level 2)
+
+a) Decided requests: CR-01, CR-02, CR-03, CR-04 and CR-06, so 5. Approved: CR-01, CR-02 and CR-04, so 3. 3 ÷ 5 × 100 = **60.0%** of decided requests. CR-05 is still pending, so it is not counted.
+b) Days to a decision: CR-01 3, CR-02 2, CR-03 7, CR-04 2, CR-06 1. Total 3 + 2 + 7 + 2 + 1 = 15. 15 ÷ 5 = **3.0 days**.
+c) $64,000 + $1,240 + $680 + $860 = **$66,780**. Rejected and pending amounts are not added.
+
+## Task 9 (level 1)
+
+a) Approved. Signed, not yet built.
+b) Closed. Built, checked and in the records.
+c) Pending. No price, no decision yet.
+d) Rejected.

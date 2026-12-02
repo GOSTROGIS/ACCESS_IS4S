@@ -165,6 +165,58 @@
 <li>Microsoft Support. <em>Switch between relative, absolute, and mixed references</em>: <code>$</code> locks a reference, F4 switches reference types. https://support.microsoft.com/en-us/office/switch-between-relative-absolute-and-mixed-references-dfec08cd-ae65-4f56-839e-5f0d8d0baca9, checked 2026-11-08.</li>
 <li>Government of Canada. <em>Skill components and proficiency levels</em>, Digital components 2 and 3 (Excel named as an example tool). https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.</li>
 <li>All loan payments, totals and interest in the answers were worked out with the PMT formula and checked by running the workbook formulas, 2026-11-08.</li>
+</ul>
+<h2>Extension: Test a formula with numbers you already know (25 min)</h2>
+<p>Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session. It covers the learner page section "Test a formula with numbers you already know": Task 10 (level 2), a four-row test table for the grade formula from <a href="../21-run-and-change-a-python-script/learner.html">Lesson 21</a>, checked with IF. If learners have not done Lesson 21 yet, write the grade formula on the board: grade (%) = (end − start) ÷ distance × 100.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Instructor activities</th>
+<th>Learner activities</th>
+<th>Resources</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E1</td>
+<td>Ask: "How do you know a formula is right before you use it on a real job?" Go through the four test rows and why each one is chosen.</td>
+<td>Work out the four test grades by hand before opening Excel.</td>
+<td>Learner page, whiteboard</td>
+<td>6 min</td>
+</tr>
+<tr>
+<td>E2</td>
+<td>Circulate while learners build the table.</td>
+<td>Complete Task 10 parts a and b.</td>
+<td>Excel</td>
+<td>9 min</td>
+</tr>
+<tr>
+<td>E3</td>
+<td>Ask the class to break the formula together. Ask why the flat row still passes.</td>
+<td>Complete parts c and d.</td>
+<td>Excel</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>25 min</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Notes for this extension</h3>
+<ul>
+<li>The test elevations start at 0 on purpose, so the IF comparison in part b works on clean numbers. Excel stores numbers in a binary form that can leave tiny rounding errors. If a learner wants to compare grades worked from real elevations such as 100.45, round both sides first, for example <code>=IF(ROUND(D6,2)=ROUND(E6,2),"OK","Check")</code>.</li>
+</ul>
+<h3>Sources for the added sections</h3>
+<ul>
+<li>The idea of a test table comes from a BCIT GIS course, used for the idea only. No other outside fact is stated: the test values are the learner's own arithmetic, and the IF and BEDMAS rules are in this lesson's Sources above and in <a href="../../../numeracy/lessons/32-percent-grade-on-site/learner.html">Numeracy lesson 32</a>.</li>
+<li>Microsoft Learn, <em>Floating-point arithmetic may give inaccurate results in Excel</em>. Exact words relied on: "This may affect the results of some numbers or formulas because of rounding or data truncation." and "Excel offers two basic methods to compensate for rounding errors: the ROUND function and the Precision as displayed or Set precision as displayed workbook option." https://learn.microsoft.com/en-us/troubleshoot/microsoft-365-apps/excel/floating-point-arithmetic-inaccurate-result, checked 2026-11-09.</li>
 </ul></article><nav aria-label="Other lessons"><ul class="lesson-tabs lesson-steps"><li><a rel="prev" href="../16-choosing-and-using-ai-at-work/instructor.html">← Lesson 16: Choosing and using AI at work<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li><li><a rel="next" href="../18-crew-hours-histogram-in-excel/instructor.html">Lesson 18: Chart crew hours and level the crew in Excel →<span class="lock" aria-hidden="true">🔒</span><span class="sr"> (instructor code)</span></a></li></ul></nav>
 </main>
 <footer class="site-foot">

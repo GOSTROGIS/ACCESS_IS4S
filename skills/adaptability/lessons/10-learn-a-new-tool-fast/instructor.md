@@ -1,12 +1,12 @@
 # Learn a new tool or method fast
 
-Adaptability lesson 10 of 14. Total time: 90 minutes.
+Adaptability lesson 10 of 16. Total time: 90 minutes.
 
 ## Opening
 
 **Time:** 5 minutes (step 1.1)
 
-Welcome learners. Hold up a tool most learners have not used, or show a photo of one. Ask: "Who has been handed a tool and told to figure it out? What did you do?" Explain that this is Adaptability lesson 10 of 14, that it links to Reading lesson 8 (Use an equipment manual) and Adaptability lesson 6 (learning strategies), and that it runs 90 minutes.
+Welcome learners. Hold up a tool most learners have not used, or show a photo of one. Ask: "Who has been handed a tool and told to figure it out? What did you do?" Explain that this is Adaptability lesson 10 of 16, that it links to Reading lesson 8 (Use an equipment manual) and Adaptability lesson 6 (learning strategies), and that it runs 90 minutes.
 
 ## Objective
 
@@ -77,3 +77,24 @@ During this session we covered:
 - Adaptability components "Seek self-improvement" (find opportunities for improving yourself, learn from setbacks and mistakes), "Plan and prioritize" and "Demonstrate responsibility": Government of Canada, Skill components and proficiency levels, https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Practice testing and explaining steps out loud as study methods: see the sources in Adaptability lesson 6 (Dunlosky and others, 2013).
 - Salal Creek Mechanical Ltd., the PX-20 press tool and its manual, Dana, Ray, Sam, Jesse, Kim and all times are fictional and written for this lesson.
+
+## Extension: Three stages of learning a skill (10 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach follow, adjust, improve and teach with Dana's three rows. Stress that a safety step or a spec sequence is never adjusted on your own, at any stage. Read the paragraph on a second skill and ask which second skill would help in each learner's trade. | Name one skill they are at the follow stage in, and one second skill they would like. | Learner page | 5 min |
+| E2 | Set Task 11. Go over item d with the group. | Complete Task 11. Try the practice online questions if time allows. | Learner page | 5 min |
+| **Total** | | | | **10 min** |
+
+### Notes for this extension
+
+- The three stages are plain ACCESS wording for a common idea about how a skill is learned. Do not swap in the name or labels of any published model.
+- Item d is the key one. Wanting to change a bolt pattern is not adjusting. A first-year follows the sheet and asks why, and a change to a torque sequence needs approval at any stage.
+- The practice online set asks which stage each person should work at. A person who wants to change a safety step or a spec sequence on their own belongs at follow, whatever they want to do.
+- Do not state which tasks need a ticket or a licence in a learner's trade from memory. If learners ask, send them to their trade's program profile on skilledtradesbc.ca and to their sponsor.
+
+### Sources for the added sections
+
+- The three stages, Dana's rows and all six Task 11 statements are written fresh by ACCESS for this lesson and are fictional.

@@ -304,3 +304,9 @@ ______________________________________________
 3. One point lands above the UCL. What should the crew do?
 4. Eight points in a row sit below the centre line, all inside the limits. Is that a signal?
 5. Are control limits the same as the sizes on the drawing? Explain.
+
+## Practice online
+
+Read a control chart, say whether it shows a signal, and decide what the crew should do, with a new chart each time.
+
+<div class="practice" data-gen="numeracy-control-chart-read" data-count="4" data-level="2"></div>

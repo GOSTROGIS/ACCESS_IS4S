@@ -59,3 +59,27 @@ Points a good response covers. Any two well-formed questions with a stated effec
 2. Required is what you must find out or produce to finish the job. (Level 1)
 3. Because you do not know the cause yet. Naming a fix too early can send you after the wrong one. (Level 2)
 4. Report it to your supervisor as soon as possible and keep yourself and others away from it. The supervisor or employer decides on the repair and must make sure it is fixed without delay (WorkSafeBC OHS Regulation section 3.10). (Level 2)
+
+## Task 6 (level 2)
+
+a. 0.75 × 4 × 3 × 55 × 6
+
+- 0.75 × 4 = 3 hours a week for each framer
+- 3 × 3 = 9 framer-hours a week
+- 9 × 55 = $495 a week
+- 495 × 6 = **$2,970** over 6 weeks
+
+b. Example: "The compressor trips its breaker about four times a week. Each time, three framers stop for 45 minutes. That costs about $2,970 in wages over six weeks."
+
+Points a good response covers: the problem, what people can see, and the cost, with no fix such as "buy a new compressor" or "run a new circuit."
+
+## Task 7 (level 3, stretch task)
+
+- **Where we are now:** 1 in 5 cuts is out of square (20 percent).
+- **Where we need to be:** no more than 1 in 20 (5 percent).
+- **What is missing:**
+    - **People:** two apprentices were never shown how to check the fence.
+    - **Method:** there is no written set-up check for the saw. Offcuts are not cleared from the table (some learners call this tools or space, accept it with a reason).
+    - **Tools:** the combination square is bent, so even a careful check gives a wrong reading.
+
+The crew fixes the gaps one at a time and checks the rate again, as in [lesson 8](../08-check-whether-it-worked/learner.html).

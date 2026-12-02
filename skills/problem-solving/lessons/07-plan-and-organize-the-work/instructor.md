@@ -2,7 +2,7 @@
 
 ## Opening (5 min)
 
-**Session 7 of 16 in Problem Solving. Length: 60 min.**
+**Session 7 of 25 in Problem Solving. Length: 60 min.**
 
 Welcome learners. Adapted from the ACCESS warm-up "This represents me": ask each learner to find one thing in a pocket, bag or phone that shows how they keep themselves organized, such as a calendar, a list, a key ring or a bus pass. Go around the room and have each person say in one sentence how it helps them.
 
@@ -57,3 +57,20 @@ During this session we covered:
 - Government of Canada, "Skill components and proficiency levels," Problem solving components (break down the issue into smaller parts, create multiple options for action, apply the best course of action, monitor and adjust): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06
 
 This lesson states no rules or regulations. The warm-up and the action planner are adapted from the ACCESS ESAF lessons named in the front matter. The shelf job, cut list, email, address, sheet layout and times are fictional exercise data.
+
+## Extension: how much to plan up front, and the resource gap check (25 min)
+
+Optional block, not part of the 60-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the five stages and the four ways to plan, with the table of jobs. Link the two-week look-ahead to [Numeracy lesson 18](../../../numeracy/lessons/18-gantt-charts/learner.html). | E1 Follow along and name a job from their own experience for each row. | Learner page | 6 min |
+| E2 | Assign Task 7. Discuss the old-house renovation: nobody knows what is behind the plaster. | E2 Complete Task 7. | Learner page | 7 min |
+| E3 | Teach the resource gap table. Assign Task 8 in pairs. Ask pairs to defend their choice for the ticketed worker. | E3 Complete Task 8. | Learner page | 12 min |
+| | | | **Total** | **25 min** |
+
+Facilitation note for Task 8: the ticket rule is the general contractor's site rule for this fictional job. Do not state a ticket as a legal requirement in class. Each employer and site sets which tickets a task needs under its own safety program.
+
+### Sources for the added sections
+
+Government of Canada, "Skill components and proficiency levels," Problem solving component 3 (break down the issue into smaller parts) and component 4 (create multiple options for action): https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-09. Cedar Flats Builders, the canopy job, its site rules, the equipment and the dates are fictional job data.

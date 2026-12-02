@@ -79,3 +79,9 @@ $10,000 ÷ 0.8 = **$12,500**.
 ## Check yourself 5
 
 The estimate was built on the wrong quantity, so the budget is too small for the real work. The extra quantity costs money at any rate, even the estimate rate.
+
+## Task 7 (level 3)
+
+a) ETC = $42,500 − $34,000 = **$8,500**, the same as Task 5 e).  
+b) EAC = $34,000 + ($40,000 − $32,000) = $34,000 + $8,000 = **$42,000**. ETC = $42,000 − $34,000 = **$8,000**.  
+c) Example: "If the extra cost was only the rainy week, the garage will finish at about $42,000, and if the crew keeps costing what it has so far, about $42,500, so between $2,000 and $2,500 over the $40,000 budget."

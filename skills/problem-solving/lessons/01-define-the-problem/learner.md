@@ -94,3 +94,58 @@ ______________________________________________
 2. In a work order, what does "required" mean?
 3. Why should a problem statement leave out the fix?
 4. You notice a loose guardrail on a deck. What must you do, and who decides on the repair?
+
+## More practice: say what the problem causes and what it costs
+
+A one-sentence problem statement says what is wrong. To get people to act on it, add two more parts:
+
+1. **The problem:** what is wrong.
+2. **What it causes** that people can see.
+3. **What that costs** the job: hours, money, safety or the customer's trust.
+
+The crew agrees on all three parts **before** anyone suggests a fix.
+
+**Cost = hours lost each time × times a week × people stopped × wage an hour × weeks.** Multiply in any order. There is nothing to add, so BEDMAS gives the same answer whichever pair you multiply first.
+
+### Worked example: the band saw blade
+
+At Coldwater Fabrication (fictional), the band saw blade breaks about twice a week. Each time, two fitters stop for 1.5 hours while the blade is changed and the cut is restarted. On this job, fitters are paid $60 an hour.
+
+- Hours lost a month (4 weeks): 1.5 × 2 × 2 × 4 = 24 hours
+- Labour cost a month: 1.5 × 2 × 2 × 60 × 4 = **$1,440**
+- Blades: $45 each × 2 a week × 4 weeks = **$360**
+- Total: 1,440 + 360 = **$1,800 a month**
+
+**Three-part statement:** "The band saw blade breaks about twice a week. Each break stops two fitters for an hour and a half. That costs about $1,800 a month in wages and blades."
+
+The statement still does not say "buy a new saw." The crew finds the cause first.
+
+### Where are we, where do we need to be, and what is missing (level 3)
+
+For a problem that keeps coming back, write three lines:
+
+- **Where we are now**, with a number if you can.
+- **Where we need to be.**
+- **What is missing**, sorted into **people** (training, experience), **method** (a procedure or a checklist) and **tools** (equipment, parts, space).
+
+**Task 6** (level 2) Riverbend Framing's compressor trips its breaker about 4 times a week. Each time, 3 framers stop for 0.75 hours while someone finds the panel and resets it. On this job, framers are paid $55 an hour.
+
+- a. What does this cost in wages over 6 weeks?
+- b. Write a three-part problem statement: the problem, what it causes, what it costs. Do not choose a fix.
+
+______________________________________________
+
+**Task 7** (level 3, stretch task) In a training shop, 1 in every 5 cuts on the chop saw comes out of square. The instructor wants no more than 1 in 20. Here is what the crew noticed:
+
+- Two of the three apprentices were never shown how to check the saw's fence.
+- There is no written set-up check for the saw.
+- The shop's only combination square has a bent blade.
+- Offcuts pile up on the saw table, so stock does not sit flat.
+
+Write where we are now, where we need to be, and what is missing. Sort each missing item into people, method or tools.
+
+## Practice online
+
+Work out what a problem that keeps happening costs, then sort the parts of a problem statement.
+
+<div class="practice" data-gen="problem-solving-problem-cost" data-count="3" data-level="2"></div>

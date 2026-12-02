@@ -76,3 +76,16 @@ c. Example record:
 A good record is short, uses plain words a new crew member would understand, and turns each note into an action, not a complaint.
 
 d. The owner of the company or the supervisor (to update how jobs are run), the next crew or lead hand who builds a deck (so they start with the lessons), and whoever orders material and books deliveries (for the delivery check and the early order). Keeping a copy in the job file means the lesson is not lost when people move on.
+
+## Task 7 (level 2)
+
+a. Examples:
+
+- **Change:** tell the client the same day when the schedule changes (a text or a call), with the new date.
+- **Try next time:** ask the owner to mark sprinkler lines and other buried lines before any truck drives on the lawn, and lay down ground mats.
+
+b. Example waste line: "We sent 14 good offcuts, two tubes of adhesive and a trailer of packaging to the landfill. Next time: keep 2 × 6 offcuts over 600 mm for blocking and stair parts, keep adhesive caps in a cup in the gang box, and ask the yard to take back its pallets and wrap."
+
+Points a good response covers: each waste named, and each turned into an action the next crew can do.
+
+c. Because it shows what the client noticed most. A happy client who was worried and left in the dark may not stay happy, and the same gap in communication could lose the next client. The fix is cheap.

@@ -58,3 +58,16 @@ The feedback given to a classmate names one specific thing that worked and one s
 3. It describes a picture so a screen reader can read it aloud to someone who cannot see it.
 4. Esc.
 5. The vendor's own help site, for PowerPoint support.microsoft.com, for example with a `site:support.microsoft.com` search.
+
+## Task 8 (level 2)
+
+Open task. Points a good response covers:
+
+a) The partner's strength and fix are specific (they name a slide, a point or a moment), and the learner says what they changed, for example "Cut slide 3 from nine lines to three and moved the rest into the notes."
+b) The talk lasts two to three minutes. It opens with the topic and why it matters to the crew, makes three points or fewer with a number or example each, names the source out loud, asks a check question that needs more than yes or no, and ends with one action.
+c) The self-score uses the short-talk rubric's levels for every line. The comparison names one line and a reason, for example "I gave myself Job-ready on time, the instructor gave Getting there because I ran 40 seconds over."
+d) The 2-1-2-1 card has all six entries, each about the talk (what was said or shown), none about the person.
+
+A learner who scores themselves much higher or lower than the instructor has not failed the task. The point is to notice the gap and say what causes it.
+
+Level 2 because the learner plans, delivers and checks their own work against a standard.

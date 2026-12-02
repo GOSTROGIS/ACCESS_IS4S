@@ -110,3 +110,47 @@ ______________________________________________________________
 3. What does `site:worksafebc.com` do in a search?
 4. Where do Government of Canada pages show when they were last changed?
 5. Why is a blog about a safety rule weaker evidence than the rule itself?
+
+## Find it on the official page
+
+On the job, "I read it somewhere" is not an answer. A foreman, an inspector or a client wants the rule from the place that makes the rule, and wants to know you checked it lately. That means three things for every answer: the answer itself, the web address of the official page, and the date you checked it.
+
+### Who is the official source?
+
+| Question about | Official source |
+|---|---|
+| A BC workplace safety rule | WorkSafeBC, `worksafebc.com` |
+| A city rule, such as noise hours | The city's own site, such as `vancouver.ca` |
+| Drinking water in the Vancouver region | Metro Vancouver, `metrovancouver.org` |
+| A BC law | BC Laws, `bclaws.gov.bc.ca` |
+
+A news story, a blog or a contractor's website may repeat the rule. Use it only to find the official page, then read the rule there.
+
+### How to hunt
+
+1. Search with `site:` and the official domain, for example `noise exposure limit site:worksafebc.com`.
+2. Open the page. Check the address again in the address bar.
+3. Find the exact words or number. Copy them as they are, with the units.
+4. Write the full address and today's date.
+
+If the page says one thing and a summary says another, the official page wins.
+
+**Task 7** (level 1-2) Answer each question from an official page only. For each one, copy the answer with its units, write the full web address, and write the date you checked it.
+
+1. In the WorkSafeBC Occupational Health and Safety Regulation, what is the daily noise exposure limit, in dBA?
+2. On WorkSafeBC's silica page, what disease can breathing silica dust cause, and what kind of disease is it?
+3. On the City of Vancouver's page about construction noise, during which hours is construction noise allowed on private property on a weekday? On a Saturday? On a Sunday?
+4. In Metro Vancouver's *Drinking Water Management Plan* (2026), what is the regional target for water use per person per day, and by which year?
+5. What phone number does WorkSafeBC give for its Prevention Information Line in the Lower Mainland, and what toll-free number works elsewhere in Canada?
+
+| # | Answer, copied with units | Web address | Date checked |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+
+## How your work is checked
+
+Task 7 is checked with the [Find it and cite it rubric](../../../rubrics/find-and-cite.html): the answer, where you found it (the page address and the date checked), and the units and wording copied exactly. Read the rubric's yes or no questions and check your table before you hand it in.

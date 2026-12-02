@@ -65,3 +65,68 @@ Answers will vary. A good response names a specific idea from the partner or sup
 **3.** "I don't know yet. I'll find out and get back to you." Then follow through. Level 2.
 
 **4.** The joint health and safety committee, which a BC workplace with 20 or more workers needs. Level 2.
+
+## Task 7 (level 2)
+
+a) Total for: 4 + 3 + 2 + 2 = **11**. Total against: 4 + 3 + 3 + 3 = **13**. Net: 11 − 13 = **−2**.
+
+b) **Not yet.** The net is below 0, so the forces against are stronger. The crew should plan an action to weaken a force against before pitching.
+
+A common mistake is to count the forces (4 for, 4 against, net 0). The weights must be added.
+
+## Task 8 (level 2)
+
+a) Open answer. Examples:
+
+- Cost of the tablets (4): use the phones the crew already has, so the cost drops to about 1.
+- Poor signal in basements (3): pick an app that saves entries offline and sends them later, so it drops to 1.
+- Training day (3): train one lead hand who then shows each crew in 30 minutes, so it drops to 1.
+
+b) Depends on part a. For the phones example: new total against = 13 − 4 + 1 = 10, and net = 11 − 10 = **1**. For the offline app example: 13 − 3 + 1 = 11, and net = 11 − 11 = 0.
+
+c) Net after = −2 + weight removed. To reach at least 1, the weight removed must be 3 or more. **All four forces against** would do it: the tablets (4), the training day (3), the signal (3) and "paper works fine" (3). Removing a force of 3 is enough. The tablets (4) has the biggest effect.
+
+## Task 9 (level 3)
+
+Open answer. A good response:
+
+- lists at least three forces for and three against that fit the learner's idea
+- gives every force a weight from 1 to 5
+- adds the weights on each side and finds net = total for − total against, with the sign right
+- names the strongest force against and one realistic action to weaken it
+- adds that action to the pitch, so the supervisor hears it before asking
+
+## Task 10 (level 2)
+
+a) Answers will vary. A model line:
+
+"For the boarders on the top floor, who walk down for a new box of screws, the screw cart is a rolling cart that brings every screw length to the room they are boarding. Unlike the boxes by the stairs, it moves with the crew and keeps the screws dry."
+
+The six parts in the model line:
+
+| Part | Words in the model line |
+|---|---|
+| For (who) | For the boarders on the top floor |
+| who (need) | who walk down for a new box of screws |
+| (the idea) is a (kind of thing) | the screw cart is a rolling cart |
+| that (benefit) | that brings every screw length to the room they are boarding |
+| Unlike (what we do now) | Unlike the boxes by the stairs |
+| it (main difference) | it moves with the crew and keeps the screws dry |
+
+Check that the learner's line:
+
+- has all six parts, in the order of the pattern
+- says the benefit before "Unlike"
+- names the old way (the boxes by the stairs), not a person
+- names the need in the crew's words (walking down for screws, wet boxes), not only the cart's features
+- can be said in one breath, about 20 seconds (the model line is 50 words)
+
+A common mistake is to start with "Unlike": "Unlike the boxes by the stairs, the screw cart is a rolling cart ..." The listener hears what the idea beats before they know what it is or who it helps. Say what it does before what it beats.
+
+b) Open answer. A good line uses the learner's idea from Task 1, has all six parts in order, and has a "that" part and an "it" part that say different things. The "that" part says what the idea does for the user. The "it" part says the one way it beats today's way.
+
+c) Open task. A good response:
+
+- each line takes about 20 seconds or less
+- the partner says whether they could picture the idea and names one part that was unclear
+- the learner changes that part and reads the line again, and the second reading is clearer

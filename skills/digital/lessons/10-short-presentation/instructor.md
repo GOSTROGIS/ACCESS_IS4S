@@ -78,3 +78,25 @@ Time check: 3 + 2 + 2 + 59 + 5 + 4 = 75 min.
 - Microsoft Support. *Use meeting controls in Microsoft Teams*: **Share** a PowerPoint file in a meeting. https://support.microsoft.com/en-us/teams/meetings/use-meeting-controls-in-microsoft-teams, checked 2026-11-06.
 - Google. *Refine Google searches*: the `site:` operator. https://support.google.com/websearch/answer/2466433, checked 2026-11-06.
 - Government of Canada. *Skill components and proficiency levels*, Digital components 2, 3 and 6. https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-06.
+
+## Extension: Practise, then present (45 min)
+
+Optional block, not part of the 75-minute session plan. Run it as its own 45-minute session, best the next session, so learners can fix their slides between the practice round and the marked talk. It covers the learner page section "Practise, then present": Task 8 (level 2), a practice round with a partner, the marked two-to-three-minute talk, a self-score on the short-talk rubric before the instructor's score, and a 2-1-2-1 card for one classmate. Then a practice online set (`digital-slide-fix`) and a short "How your work is checked" section.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Show the short-talk rubric page and its slide checklist. Model one strength and one fix on a sample talk. | Do the practice online set. | Rubric page, projector, learner devices | 7 min |
+| E2 | Pair learners. Keep time. Listen in and make sure each fix is specific. | Complete Task 8 part a, then fix slides and notes. | Timer, learner slides | 12 min |
+| E3 | Split into groups of four. Score each talk on the rubric while you watch, out of the learners' sight. | Complete part b, and part c straight after their own talk. | Projector or laptops, rubric | 18 min |
+| E4 | Hand back your scores. Ask each learner to name one line where the scores differ. Hand out the 2-1-2-1 cards. | Finish part c and complete part d. | Your score sheets, cards | 8 min |
+| **Total** | | | | **45 min** |
+
+### Sources for the added sections
+
+- The practice-then-present order, the self-score and the peer card follow patterns from BCIT construction management and business communication courses, used for structure only and written fresh by ACCESS. No outside fact is stated in this section.
+
+## How this is marked
+
+Mark Task 7 and Task 8 part b with the [Short talk rubric](../../../rubrics/short-talk.html) (RB-TALK), all six criteria. No add-on row applies. Task-specific lines: on Task 7 the time target is two minutes or less, as the task says, and on Task 8 it is two to three minutes. The self-score in part c and the 2-1-2-1 card are not scored. Use them in the feedback talk with the learner. The [scoring guide](../../../rubrics/instructor.html) gives the weights and the floor rule.
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

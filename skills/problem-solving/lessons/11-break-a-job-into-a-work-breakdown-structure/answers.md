@@ -87,3 +87,30 @@ c. Priming: 10 × 0.5 = **5 hours**. Install: 10 × 1.5 = **15 hours**. Together
 3. Is everything in the job in the list? Is anything in the list that is not part of the job? Is any piece in two places? (Level 2)
 4. When one person or crew can do it, you can say how long it takes and what it costs, and someone can check that it is done. (Level 2)
 5. The number and name, who does it, how long it takes, what it costs, and how you know it is done. (Level 1)
+
+## Task 6 (level 2)
+
+- a. **By phase.** Clue: layout, rough framing and fix-up are stages of the work, not places or things.
+- b. **By location.** Clue: unit numbers.
+- c. **By deliverable.** Clue: nouns for the things being built (floors, walls, roofs).
+
+## Task 7 (level 2)
+
+1. **1.2.1 "Frame the walls first"** is an action and a time order. Remove it: "first" belongs in the schedule, and the walls are already the parent.
+2. **1.2.2 "(Dale's crew)"** is a person's name. Remove it from the tree and put it on the work package card: "1.2.2 Exterior walls."
+3. **1.2.3 "less important"** is a ranking. Remove it: "1.2.3 Interior walls." (After fix 1, renumber this part as 1.2.1 Exterior walls and 1.2.2 Interior walls.)
+4. **1.3 Roof framing has only one child**, 1.3.1 Roof trusses. Either list everything under the roof (trusses, roof sheathing, blocking) or do not split it.
+
+## Task 8 (level 2)
+
+a. **1.3 Unit 3.** 24 + 44 + 32 = **100**, not 96. (The other three are right: 96, 96, and 28 + 44 + 36 = 108.)
+
+b. 96 + 96 + 100 + 108 = **400 hours**.
+
+c. 96 + 96 + 96 + 108 = **396 hours**. It is wrong because it trusts the printed subtotal. Always add the children yourself.
+
+## Task 9 (level 2-3)
+
+a. **A piece is missing from the WBS.** Fire blocking was never listed, so nobody priced it, scheduled it or did it. Add it under wall framing in each unit (for example 1.1.4 Fire blocking under Unit 1, and the same in each unit), with its hours, and add it to the 100 percent check for the next job.
+
+b. Unit 4's pieces are 1.4.1 to 1.4.3, so the new piece is **1.4.4 Roof deck framing**. New Unit 4 subtotal: 108 + 20 = **128 hours**. New job total: 400 + 20 = **420 hours**. Labour: 20 × $50 = **$1,000**.

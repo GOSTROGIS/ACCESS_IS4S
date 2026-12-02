@@ -75,3 +75,33 @@ c) Open answer. The key unknown is the finished floor thickness, because the 450
 **3.** Reads the opportunity, states the rules, writes every idea with initials, makes sure everyone gets a turn and stops judging during the generate phase. Level 2.
 
 **4.** 180 − 20 − 20 = 140 mm. Level 2.
+
+## Task 8 (level 1)
+
+Open task. A good quiet round:
+
+- has no talking while people write
+- has three ideas from each person, one per note
+- has one added idea on each passed sheet that builds on what was there
+
+Example ideas for grinder discs: a minimum-stock line marked on the disc shelf, a reorder card that goes to the office when the box is half empty, a disc count on the Friday clean-up list, buying discs that last longer.
+
+## Task 9 (level 2)
+
+One good grouping:
+
+| Book the hoist | Get material up early | Change start times or places |
+|---|---|---|
+| 1. Book hoist times the day before | 2. Stage tomorrow's material on the floor | 3. Start the drywall crew 30 minutes later |
+| 4. Post a hoist sign-up sheet | 5. Load carts the night before | 6. Start one crew on a lower floor by the stairs |
+| 7. Ask the operator for a morning schedule | 8. Order deliveries after the morning rush | 9. Split crew start times |
+
+Other names are fine if they fit the ideas in the pile. Idea 8 could also go with the start times pile, because it is about timing. Either is fine if the learner says why.
+
+## Task 10 (level 2)
+
+a) **18 dots.** 6 × 3 = 18.
+
+b) 7 + 5 + 3 + 2 + 1 = 18, so the dots add up. Keep **staging material the day before** (7) and **the hoist sign-up sheet** (5).
+
+c) Open answer. A good plan names what the crew does, for how long and what to count. Example: "For one week, the crew stages the next day's material on the floor before 3:30. The other crew uses the sign-up sheet. Each morning, the lead hand writes down how many minutes each crew waits for the hoist. On Friday we compare the waits."

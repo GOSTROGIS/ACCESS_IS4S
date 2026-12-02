@@ -151,3 +151,53 @@ ______________________________________________
 3. Which conflict habit fits when someone wants to skip a safety rule?
 4. Which habit fits best when two people care a lot and will work together for months?
 5. In the Silverline case, what was the conflict really about at the start?
+
+## Agree what ready and done mean
+
+Two more ground rules stop a lot of storming before it starts. Most crew arguments about "you started too early" or "that's not finished" come from people having different pictures of **ready** and **done**.
+
+**A ready list.** A task is ready to start only when every check passes. Use the five checks from [Adaptability lesson 9](../../../adaptability/lessons/09-replan-your-day/learner.html), "Is the task ready to start?":
+
+| Check | Question |
+|---|---|
+| Material | Is it on site and in the right place? |
+| Information | Do I have the right drawing, revision and instructions? |
+| Permit | Is any permit or inspection needed, and is it issued or booked? |
+| Area | Is the area clear and safe, and is the trade before us finished? |
+| Tools and equipment | Are the tools, lift or crane here and working? |
+
+If one answer is no, the card goes to **Waiting on**, not Doing ([lesson 16](../16-run-the-job-board-and-the-daily-stand-up/learner.html)).
+
+**A done list.** Write one for each kind of task the crew does a lot. For a framed wall, this crew agreed:
+
+- plumb and straight to the site check
+- all blocking in
+- nails flush, no shiners
+- area swept and offcuts in the bin
+- card moved to Done on the board
+
+When every line is true, it is done. If one is missing, it is not done, however close it looks.
+
+**A speak-up rule.** "If you made a mistake, say it at the stand-up. No one gets yelled at for telling." A mistake that is told on Monday morning is cheap. The same mistake found by the inspector on Friday is not.
+
+**Task 9** (level 2) **Write a done list.** Pick one task your crew or class does often (hanging a door, a weld on a bracket, a section of conduit, end-of-day clean-up). Write a done list of four or five lines that anyone could check.
+
+______________________________________________
+
+______________________________________________
+
+**Task 10** (level 1) **Ready or not?** For each card, write ready or not ready. If it is not ready, name the check that fails.
+
+a) Frame the wall in unit 2. The lumber is on the floor of unit 2, the drawing is the latest revision, no permit is needed, the area is clear, and the nail gun and compressor are working.
+
+b) Board unit 3. The board is on site, the drawing is current, the area is clear, the tools are here, but the insulation inspection has not been booked.
+
+c) Install the handrail. The rail is in the shop, the drawing is current, the stairs are clear, the drill is here.
+
+______________________________________________
+
+## Practice online
+
+Check a task card against the ready list and decide whether it is ready, with a new card each time.
+
+<div class="practice" data-gen="collaboration-ready-or-not" data-count="4" data-level="1-2"></div>

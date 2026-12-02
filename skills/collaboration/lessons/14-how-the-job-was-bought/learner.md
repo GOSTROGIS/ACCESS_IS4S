@@ -175,3 +175,130 @@ ______________________________________________
 3. Who reviews a shop drawing first: the GC or the consultant?
 4. What does "Revise and resubmit" mean for the shop?
 5. If the owner does not name a prime contractor in writing, who is the prime contractor in BC?
+
+## Where the job is in its life, and the gates between
+
+A building job has a life from the first idea to the end of the warranty. On a design-bid-build job like the clinic, it runs in this order:
+
+1. **Owner's idea.** The owner decides what they need and roughly what they can spend.
+2. **Design.** The architect and engineers draw it and write the specifications.
+3. **Permits.** The building permit and other approvals are applied for. On the jobs in this lesson the owner's team gets the building permit before tender. On some jobs the contractor gets it after the contract is signed.
+4. **Tender.** Contractors get the drawings and price the job.
+5. **Contract award.** The owner signs with the chosen contractor.
+6. **Build.** The crews build it, with inspections along the way.
+7. **Final inspections and commissioning.** The last inspections, and testing that every system works: heat, plumbing, fire alarm, motors.
+8. **Handover and close-out.** The owner gets the keys, the manuals and the as-built drawings. The deficiency list is cleared.
+9. **Warranty.** For a set time after handover, the contractor comes back to fix defects.
+
+A helper or apprentice spends most of their time in the build, with some final inspections and close-out. A lead hand also lives in handover and warranty: the deficiency list and the callbacks.
+
+### Gates
+
+Between some steps is a **gate**: the work does not go on until a check passes. [Lesson 10](../10-work-around-other-trades/learner.html) called the inspection gates hold points.
+
+- The footing forms are inspected before the concrete is placed.
+- Rough-in plumbing and wiring are inspected before the wall is covered.
+- The insulation and vapour barrier are inspected before the drywall goes on.
+
+Three rules for a gate:
+
+1. **Book the inspection as soon as the work before the gate is done,** so the crew is not standing around waiting for it. If you book ahead, book it for a day you know the work will be ready.
+2. **Nothing covers the work until the gate passes.** No concrete, no drywall, no insulation.
+3. **A failed gate means fix and re-book.** Fix every item on the inspector's list first, then book the re-inspection.
+
+**Task 9** (level 1) **Order the life of the job.** Number these 1 to 9.
+
+____ Warranty ____ Design ____ Tender ____ Build ____ Owner's idea ____ Handover and close-out ____ Permits ____ Contract award ____ Final inspections and commissioning
+
+**Task 10** (level 2) **Find the gate.** A crew is pouring the footings for a garage.
+
+a) Put these steps in order: pour the concrete, book the form inspection once the rebar is placed, build the footing forms, dig the footing trench, form inspection passes, place the rebar.
+
+b) Which step is the gate?
+
+c) The inspector fails the forms because the rebar is too close to the bottom. What are the next two steps?
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Put the life of a job in order, and put the steps around a gate in order, with a new job each time.
+
+<div class="practice" data-gen="collaboration-job-phase-order" data-count="2" data-level="1"></div>
+
+<div class="practice" data-gen="collaboration-gate-order" data-count="3" data-level="1-2"></div>
+
+## When the low bidder walks away
+
+Task 3 above said a bid bond protects the owner if the low bidder will not sign. Here is how much it pays.
+
+On the standard Canadian bid bond form (CCDC 220), if the bidder whose bid was accepted does not sign the contract and give the bonds the owner asked for, the bidder and its surety pay the owner **the difference between that bid and the price the owner signs with someone else**, if that price is higher. They never pay **more than the bond amount**. The owner also has to take reasonable steps to keep that extra cost down.
+
+So the surety pays the **smaller** of two numbers:
+
+1. **the gap:** the price the owner signs for, minus the bid of the bidder who walked away
+2. **the bond amount:** the amount written on the bond, often a percentage of the bid
+
+Bid bonds are typically 10% of the bid. On each job below, the bid documents set the percentage.
+
+### Worked example
+
+A bidder bid $300,000 with a 10% bid bond and would not sign. The owner signed with the next bidder at $320,000.
+
+- Gap: $320,000 − $300,000 = $20,000
+- Bond amount: 10% × $300,000 = 0.10 × $300,000 = $30,000
+- The surety pays the smaller one: **$20,000.** The owner's extra cost is covered.
+
+**Task 11** (level 3, stretch task) **Two jobs, two walk-aways.** All companies and jobs are fictional.
+
+**Job 1: the Alder Street hall renovation.** The bid documents ask for a bid bond of 10% of the bid.
+
+| Bidder | Bid |
+|---|---|
+| Quillmere Builders | $486,000 |
+| Tallgrass Builders | $512,000 |
+| Cedar Flats | $529,500 |
+| Hollowpine Builders | $547,800 |
+
+Quillmere's bid is accepted, but Quillmere will not sign. The owner signs with Tallgrass at its bid.
+
+a) What is Quillmere's bond amount?
+
+b) What is the gap?
+
+c) How much does the surety pay the owner?
+
+d) After the surety pays, how much does the hall really cost the owner?
+
+**Job 2: the Bay Road shop building.** The bid documents ask for a bid bond of 5% of the bid.
+
+| Bidder | Bid |
+|---|---|
+| Hollowpine Builders | $740,000 |
+| Cedar Flats | $795,000 |
+| Tallgrass Builders | $812,400 |
+| Quillmere Builders | $838,000 |
+
+Hollowpine's bid is accepted, but Hollowpine will not sign. The owner signs with Cedar Flats at its bid.
+
+e) What are Hollowpine's bond amount and the gap? How much does the surety pay?
+
+f) How much of the extra cost does the owner pay itself?
+
+g) If the bond had been 10% of the bid, how much would the surety pay?
+
+h) In Job 2 the bond did not cover the whole gap. In one or two sentences, say what the bid bond still did for the owner, and why an owner asks for one.
+
+______________________________________________
+
+______________________________________________
+
+______________________________________________
+
+## More practice online
+
+Work out what the surety pays when the low bidder walks away, with new bids each time.
+
+<div class="practice" data-gen="numeracy-bid-bond-damages" data-count="3" data-level="3"></div>

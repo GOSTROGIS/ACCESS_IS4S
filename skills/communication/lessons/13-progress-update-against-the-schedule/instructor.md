@@ -1,10 +1,10 @@
 # Give a progress update against the schedule
 
-**Session:** Communication lesson 13 of 13.
+**Session:** Communication lesson 13 of 16.
 
 ## Opening (5 min, step 1.1)
 
-Welcome learners to session 13 of the Communication series. The session runs 90 minutes. It is the last Communication session. Ask who described a drawing conflict the clear way since last session.
+Welcome learners to session 13 of the Communication series. The session runs 90 minutes. It is the thirteenth of sixteen Communication sessions. Ask who described a drawing conflict the clear way since last session.
 
 Hook: ask two volunteers. The first answers "How's the job going?" with "Going good." The second answers with "Framing is one day behind because the lumber came late. Here's how we get it back." Ask the group: "Which one could your boss act on?"
 
@@ -36,7 +36,7 @@ By the end of the session, learners will be able to:
 | 3.3 | Set Tasks 8 and 9. Hear two owner versions. | Rewrite for the owner, report an early finish. | Learner page | 10 min |
 | 3.4 | Run Task 10 with a timer. | Give the update out loud, say it back, switch. | Timer | 8 min |
 | 4.1 | Post-assessment. | Give a 30-second update from a chart the instructor draws on the board. | Whiteboard | 6 min |
-| 4.2 | Summary, close of the Communication series and action plan. | Name one communication habit from the series they will keep using. | None | 3 min |
+| 4.2 | Summary and action plan. | Name one communication habit from the series they will keep using. | None | 3 min |
 | | | | **Total** | **90 min** |
 
 ### Post-assessment chart (step 4.1)
@@ -59,7 +59,9 @@ During this session we covered:
 - reporting early and plainly, and bringing options
 - the same facts for a foreman and for an owner
 
-This is the last session of the Communication series. Hand back any goal sheets and ask each learner to name one habit from the thirteen sessions they will keep using.
+This is session 13 of the Communication series. Hand back any goal sheets and ask each learner to name one habit from the first thirteen sessions they will keep using.
+
+Next session: lesson 14 finds everyone the job affects.
 
 ## Notes for the instructor
 
@@ -72,3 +74,24 @@ This is the last session of the Communication series. Hand back any goal sheets 
 - The Communication components named in the objective: Government of Canada, "Skill components and proficiency levels," https://www.canada.ca/en/services/jobs/training/initiatives/skills-success/learning-steps.html, checked 2026-11-08.
 - Choosing the mode and taking criticism draw on Communication lessons 5 and 7 of this series. The report order (what, why, effect, fix, need) builds on the report-up card in lesson 11.
 - Ridgeway Builders, Kendra, Paul, the Elm St. job, the garage schedule and the duplex are fictional. All numbers were worked out for this lesson and checked by script.
+
+## Extension: three lines that keep an update honest (15 min)
+
+Optional block, not part of the 90-minute session plan. Run it if time allows or at the start of the next session.
+
+| Step | Instructor activities | Learner activities | Resources | Time |
+|---|---|---|---|---|
+| E1 | Teach the three lines: counted units, the cost line and the site line. Read the garage example. Ask: "Why is '31 of 48' better than 'about 60 percent'?" | Answer, and name the three lines in the example. | Learner page | 5 min |
+| E2 | Set Task 11. Check the over figure on the board: $1,650 − $1,200. | Add the three lines to the duplex update. | Learner page, calculators | 7 min |
+| E3 | Set Task 12 and take two answers. | Write the handrail cost line. | Learner page | 3 min |
+| | | | **Total** | **15 min** |
+
+Sources for the added sections: the unit counts, the duplex budget, costs and forecast, the garage panel counts and costs, and the complaints are fictional job data, written for practice and checked by script. The handrail figures come from Numeracy lesson 29, worked example 2. Numeracy lesson 36 teaches counting finished units and forecasting the finish day.
+
+## How this is marked
+
+- **Site document rubric:** [site-document.html](../../../rubrics/site-document.html). It marks the written updates in Tasks 7, 8 and 9, and the Task 7 update again after Task 11 adds the three lines. Right form means the five parts in order: where we are, why, effect, the fix, what I need. Under Facts, not guesses, the days and percent must match the job data and be worked correctly. For Task 8, Reader can act without asking means the owner hears move-in day and cost, not panels and crews.
+- **Short talk rubric:** [short-talk.html](../../../rubrics/short-talk.html). It marks the Task 10 spoken update. Time means 30 seconds or less. Nothing is shown in a 30-second update, so leave What you show out: it does not apply. Check and close is met when the update ends with what the speaker needs and the listener's say-back is right.
+- The scoring guide for all rubrics is on the [instructor rubric page](../../../rubrics/instructor.html).
+
+Score only what you saw. Mark a criterion Not observed when the learner did not get to it, never Not yet.

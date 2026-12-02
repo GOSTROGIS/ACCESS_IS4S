@@ -757,3 +757,58 @@ ______________________________________________
 3. A bar runs from a Thursday to the next Tuesday with no holidays. How many working days is it?
 4. What is a baseline?
 5. Why do foremen use a three-week look-ahead and not only the full schedule?
+
+## The weekly status update
+
+Every Friday the foreman updates the schedule. For each activity that is under way, the foreman gives the **working days remaining**, not just a percent. "40% done" can hide a slow start. "3 days left" can be checked against the crew on site.
+
+**Day numbers.** In this section a day number counts working days finished. The **status date** "end of day 12" means 12 working days of the job are done, and work goes on again on day 13.
+
+- **Forecast finish** = status day + days remaining
+- If only a percent is given: days remaining = duration × (1 − percent ÷ 100), rounded **up**. A percent of the work, not a percent of the time that has gone by.
+- **Finish variance** = forecast finish − baseline finish. A plus answer is late, a minus answer is early.
+- Watch the sign. In [lesson 29](../29-is-the-job-on-budget/learner.html), schedule variance subtracts the other way (earned value − planned value), so there a minus means behind.
+
+**Does a slip need reporting?** It depends on the company's rule (job data) and the float ([lesson 21](../21-float-and-the-critical-path/learner.html)). A 1-day slip on a **critical** activity moves the finish date, so it is always reported. A 1-day slip on an activity with 3 days of float does not move the finish. If it is also inside the company's reporting threshold, the foreman notes it on the schedule and keeps an eye on it.
+
+**Rebaselining.** The baseline only changes after an **approved change**, for example the owner adds a room and the new dates are agreed. The foreman never redraws the baseline to hide a slip. When a new baseline is saved, keep the old one too, so anyone can see what changed and why.
+
+**Who gets which printout.** The owner wants the milestones and the finish date. The super needs the full schedule with its logic and float. The crew needs the next few weeks of its own work.
+
+### Worked example: one activity
+
+Frame walls has a duration of 8 days and a baseline finish at the end of day 20. At the status date, the end of day 15, the foreman says 6 working days are left.
+
+1. Forecast finish: 15 + 6 = **end of day 21**.
+2. Finish variance: 21 − 20 = **+1 day**, so 1 day late.
+3. Frame walls is critical, so the slip is reported.
+
+If the foreman had only said "30% done": days remaining = 8 × (1 − 30 ÷ 100) = 8 × 0.70 = 5.6, rounded up to 6. The same forecast.
+
+**Task 8** (level 2). The garage schedule at the status date, the **end of day 12**. The company's rule (job data): report every slip on a critical activity, and any other slip of 2 days or more, or bigger than the activity's float.
+
+| Activity | Duration (days) | Baseline finish (day) | Critical? | Total float (days) | Status at end of day 12 |
+|---|---:|---:|---|---:|---|
+| A Frame walls | 6 | 14 | Yes | 0 | 3 days remaining |
+| B Rough-in electrical | 5 | 13 | No | 3 | 2 days remaining |
+| C Install windows | 4 | 16 | No | 1 | 25% complete |
+| D Hang exterior doors | 2 | 13 | No | 2 | 50% complete |
+
+a) Find the days remaining for C and D.  
+b) Find each activity's forecast finish and finish variance.  
+c) Which slips must be reported? Explain each one.  
+d) The super wants to redraw the baseline so activity A shows no slip. What should the foreman say?
+
+______________________________________________
+
+**Task 9** (level 1-2). Match each printout to the person who gets it: the owner, the super, the framing crew.
+
+a) The full schedule, with every activity, its links and its float  
+b) A one-page list of milestones: footings poured, roof on, garage complete  
+c) The next three weeks of framing work, with dates and material deliveries
+
+## Practice online
+
+Forecast an activity's finish from a status update and find its finish variance against the baseline.
+
+<div class="practice" data-gen="numeracy-status-update" data-count="4" data-level="2"></div>

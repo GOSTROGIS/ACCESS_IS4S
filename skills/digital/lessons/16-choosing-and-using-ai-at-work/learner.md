@@ -218,3 +218,48 @@ ______________________________________________________________
 3. What do you do if your employer has no written AI policy?
 4. When you use a fact an AI gave you, what do you cite?
 5. What must be true of every line on a résumé, even if AI helped write it?
+
+## Try a new tool small before the whole crew uses it
+
+A new AI tool can look great in a demo and still slow a crew down. Before everyone switches, try it small:
+
+1. **One task.** For example, writing the daily site report.
+2. **One or two people.** People who do that task every day.
+3. **Two weeks.** Long enough to get past the first clumsy days.
+4. **A before-and-after measure.** Time the task for a week before the trial and during it (minutes per report). Also count the mistakes the lead hand catches. Faster with more mistakes is not better.
+5. **Keep, change or drop.** Keep it if it saves time without adding mistakes. Change something (a different task, better instructions) and try two more weeks if the result is close. Drop it if it costs more than it saves.
+
+The same goes for using AI on bigger jobs. An AI draft of a risk list ([Problem-solving 12](../../../problem-solving/lessons/12-rate-job-risks-in-a-risk-register/learner.html)) or an estimate ([Numeracy 28](../../../numeracy/lessons/28-estimate-a-job-time-and-cost/learner.html)) is a first draft, checked against your own list and your own numbers.
+
+### Does it pay? A worked example
+
+Inlet Mechanical (fictional) tries its approved AI assistant for daily reports. All numbers are practice numbers for this company.
+
+- Each report takes 12 minutes less. Each of the 2 people writes 5 reports a week. Count 4 weeks in a month.
+- Wage cost is $40 an hour. The tool costs $40 per person per month. Each person needs 2 hours of training in the first month.
+
+| Step | Working | Result |
+|---|---|---|
+| Hours saved a month | 12 × 5 × 2 × 4 ÷ 60 | 8 h |
+| Value of the time saved | 8 × $40 | $320 |
+| Tool cost a month | $40 × 2 | $80 |
+| Training cost, month one only | 2 × 2 × $40 | $160 |
+| Net gain in month one | $320 − $80 − $160 | $80 |
+| Net gain each later month | $320 − $80 | $240 |
+| Return on the tool cost each later month | $240 ÷ $80 × 100 | 300% |
+
+Divide minutes by 60 to get hours. Do not forget the training time in month one. Month one is positive even with training, and the reports had no more mistakes than before, so Inlet keeps the tool.
+
+**Task 7** (level 3) A fab shop trials an AI tool for writing up weld inspection notes. Practice numbers: 15 minutes saved per use, 4 uses per person per week, 3 people, 4 weeks a month, wage cost $45 an hour, tool cost $40 per person per month, 3 hours of training per person in month one. Work out the hours saved a month, the net gain in month one, the net gain each later month and the return on the tool cost. Then say keep, trial longer or drop, and why.
+
+______________________________________________________________
+
+**Task 8** (level 2) Plan a two-week trial of one AI tool your employer approves, for one task in your trade. Write the task, who tries it, the before-and-after measures, and the rule you will use to keep, change or drop it.
+
+______________________________________________________________
+
+## Practice online
+
+Work out whether a tool trial pays, with new numbers every time.
+
+<div class="practice" data-gen="digital-ai-trial-payback" data-count="3" data-level="3"></div>

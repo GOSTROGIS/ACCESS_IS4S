@@ -194,3 +194,77 @@ ______________________________________________
 2. Name two of the five prompts and give a one-line example of each.
 3. What does the facilitator do in an idea round?
 4. A plate is 180 mm long. Its holes are 20 mm in from each short end. How far apart are the hole centres?
+
+## Quiet ideas first, then group them, then keep two alive
+
+In an open idea round, the loudest people often talk the most. Quieter crew members, new apprentices and people working in a second language may have the best idea and never say it. A **quiet round** gives everyone the same chance.
+
+**How to run it:**
+
+1. **Write alone, without talking.** Read out the "How might we …" question. Everyone writes three ideas on sticky notes in three minutes. One idea per note. No talking.
+2. **Pass and add.** Pass your sheet or notes to the person beside you. Read their ideas and add one more idea that builds on them.
+3. **Group the notes.** Put all the notes on a wall or table. Together, move notes that belong together into piles. Give each pile a short name, such as "Better containers".
+4. **Vote with dots.** Everyone gets three dots (or three pen marks). Put them on the ideas you like best. You can put more than one dot on one idea.
+5. **Keep two ideas alive.** Do not pick just the top one. Keep the top two and build a quick test of both, like the quick model in [lesson 5](../05-building-a-quick-model/learner.html) and the test in [lesson 6](../06-testing-and-learning-from-failure/learner.html). If one fails, you still have a tested option.
+
+### Worked example
+
+Northshore Pipe and Steel (a fictional company) keeps losing small fittings on a piping job. Five crew members run a quiet round on the question "How might we stop losing small fittings on the job?" They write 15 notes, then add 5 more when they pass and add.
+
+They group the notes into three piles:
+
+| Better containers | Kits and counts | Clean-up routines |
+|---|---|---|
+| Trays with lids for fittings | Kit the fittings for each spool from the drawing | Check the lift deck at every break |
+| Magnetic trays on the scissor lift | Count fittings out each morning | Sweep under the work at the end of the day |
+| A belt pouch for fittings only | A sign-out sheet for the fitting bins | Return unused fittings before lunch |
+
+Five people with three dots each is 5 × 3 = 15 dots. The vote:
+
+| Idea | Dots |
+|---|---|
+| Kit the fittings for each spool | 6 |
+| Trays with lids | 4 |
+| Check the lift deck at every break | 2 |
+| Magnetic trays on the scissor lift | 2 |
+| A sign-out sheet | 1 |
+
+Check: 6 + 4 + 2 + 2 + 1 = 15 dots. The top two are kits (6) and trays with lids (4). For one week, one crew kits its fittings and the other crew uses lidded trays. Both crews count how many fittings they have to reorder. Then the group chooses.
+
+**Task 8** (level 1) In a group of 4 to 6, run a quiet round on this question, or one of your own: "How might we stop running out of grinder discs in the shop?" Write three ideas in three minutes without talking, then pass and add one idea to someone else's notes.
+
+**Task 9** (level 2) A crew on a mid-rise waits for the material hoist every morning. Sort these nine ideas into three piles and give each pile a short name.
+
+1. Book hoist times the day before.
+2. Stage tomorrow's material on the floor at the end of each day.
+3. Start the drywall crew 30 minutes later.
+4. Post a hoist sign-up sheet at the gate.
+5. Load carts the night before and park them by the hoist.
+6. Have one crew start on a lower floor they can reach by the stairs.
+7. Ask the hoist operator for a morning schedule.
+8. Order deliveries so they arrive after the morning rush.
+9. Split crew start times so not everyone needs the hoist at 7:00.
+
+| Pile name: ____________ | Pile name: ____________ | Pile name: ____________ |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+**Task 10** (level 2) A group of 6 votes on the hoist ideas with three dots each.
+
+a) How many dots are there in all?
+
+b) The vote is: stage material the day before 7, hoist sign-up sheet 5, split start times 3, load carts the night before 2, ask the operator for a schedule 1. Check that the dots add up. Which two ideas do you keep alive?
+
+c) Plan a quick test for each of the two ideas: what the crew does, for how long, and what you count.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Sort ideas from a quiet round into the piles they belong in. Each set is a new problem from a shop or site.
+
+<div class="practice" data-gen="creativity-innovation-idea-grouping" data-count="3" data-level="1"></div>

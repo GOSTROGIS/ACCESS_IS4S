@@ -184,3 +184,45 @@ ______________________________________________
 3. Why should the newest person be asked about hazards?
 4. Name the six parts of a handover card.
 5. Why is "most of it is done" not a good handover?
+
+## Why one huddle beats side conversations
+
+Every pair of people on a crew is a **channel**: a line a message can travel along. The more people, the more channels, and they grow much faster than the crew does.
+
+**Channels = n × (n − 1) ÷ 2**, where n is the number of people.
+
+Use BEDMAS: work the brackets first, then multiply, then divide.
+
+- A crew of 4: 4 × (4 − 1) ÷ 2 = 4 × 3 ÷ 2 = 12 ÷ 2 = **6 channels**
+- A crew of 10: 10 × (10 − 1) ÷ 2 = 10 × 9 ÷ 2 = 90 ÷ 2 = **45 channels**
+
+The crew is 2.5 times bigger, but there are 7.5 times as many channels.
+
+Why divide by 2? Each person can talk to n − 1 others, so n × (n − 1) counts every pair twice: Ana to Ben and Ben to Ana. Dividing by 2 counts each pair once.
+
+Every channel is a place a message can get changed, get lost or leave someone out. That is why:
+
+- **the plan goes out once, at the huddle,** to everyone at the same time, instead of person to person through the morning
+- **one person is the point of contact for each other trade.** The plumbers talk to your lead hand, not to whoever is closest.
+
+The morning huddle is also the crew's **daily risk check**: what could go wrong today, and what we will do about it.
+
+**Task 11** (level 2) **Count the channels.** Show each step with BEDMAS.
+
+a) How many channels does a crew of 6 have?
+
+b) How many channels does a crew of 15 have?
+
+c) (level 3) A crew of 6 grows by 2 people. How many more channels are there now?
+
+d) Your site has a crew of 8 and three other trades. Write one sentence on why each trade should have one point of contact.
+
+______________________________________________
+
+______________________________________________
+
+## Practice online
+
+Count the channels for crews of different sizes, and how many more there are when people join.
+
+<div class="practice" data-gen="collaboration-communication-channels" data-count="4" data-level="2-3"></div>

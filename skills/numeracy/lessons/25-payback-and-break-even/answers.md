@@ -77,3 +77,28 @@ The brackets: **price − variable cost**, the contribution per unit. Then divid
 ## Check yourself 5
 
 The answer is only as good as the guesses behind it. Writing them down shows what to check, and what would change the answer if a guess is wrong.
+
+## Task 9 (level 2-3)
+
+a) Pressure-treated: buys = 20 ÷ 10 = 2. $2,400 × 2 + $150 × 20 = $4,800 + $3,000 = **$7,800**.  
+Composite: buys = 20 ÷ 25 = 0.8, rounded up to 1. $5,400 × 1 + $30 × 20 = $5,400 + $600 = **$6,000**.  
+Composite is cheaper to own by $7,800 − $6,000 = **$1,800**.
+
+b) Both last 10 years, longer than the 8-year horizon, so each is bought once.  
+A: $900 + $260 × 8 = $900 + $2,080 = **$2,980**.  
+B: $1,500 + $180 × 8 = $1,500 + $1,440 = **$2,940**.  
+B is cheaper by $40. Crossover: ($1,500 − $900) ÷ ($260 − $180) = $600 ÷ $80 = **7.5 years**. Over any horizon longer than 7.5 years and up to the 10-year life, B costs less to own.
+
+c) They left out the **second set** of pressure-treated boards in year 10 and the **upkeep** every year. Price alone shows only the first purchase.
+
+## Task 10 (level 2-3)
+
+a) Payback: $2,500 ÷ $150 = 16.67, rounded up to **17 months**. Benefit: $150 × 24 = **$3,600**. ROI: ($3,600 − $2,500) ÷ $2,500 × 100 = $1,100 ÷ $2,500 × 100 = **44%**. BCR: $3,600 ÷ $2,500 = **1.44**.  
+b) **Yes.** ROI is above 0 (BCR above 1). The course pays back in 17 months and returns $1.44 for every dollar over its 24 months.
+
+## Task 11 (level 3)
+
+a) "Value of the crew's work on the ramp and shed" is the **same benefit** as the contractor's quote. Both are the value of the ramp and the shed, written two ways. It must be counted once.  
+b) Benefit $76,000. ROI: ($76,000 − $30,000) ÷ $30,000 × 100 = **153.3%**. BCR: $76,000 ÷ $30,000 = **2.53**.  
+c) Benefit $38,000. ROI: ($38,000 − $30,000) ÷ $30,000 × 100 = $8,000 ÷ $30,000 × 100 = **26.7%**. BCR: $38,000 ÷ $30,000 = **1.27**.  
+d) As counts in words beside the numbers: "2 crew members hired as apprentices" and "8 safety tickets earned". They are real results, but the report should not put a made-up dollar value on them or add them into the ROI.

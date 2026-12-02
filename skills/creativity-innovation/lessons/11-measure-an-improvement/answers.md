@@ -74,3 +74,29 @@ Open answer. Example: "I timed 5 cuts each way. Measuring with a tape averaged 5
 **4.** The number of pieces after which the set-up time has been paid back. Level 2.
 
 **5.** If the quality is worse, the work has to be redone, and that costs more time than it saves. Level 2.
+
+## Task 11 (level 2)
+
+- a) Gain you can count (minutes a day).
+- b) Hard to count. "Likes it more" is not a number as written.
+- c) Downside. It costs time every day, even if the change is still worth it.
+- d) Hard to count. A safer feel is real, but it is not a number as written.
+- e) Downside.
+- f) Gain you can count (boxes or dollars a month).
+
+## Task 12 (level 2)
+
+Open answer. Good examples:
+
+- "The crew likes it more": count how many crew members vote to keep the box at the end of the trial, or count the times a day someone leaves the deck to get fasteners.
+- "The site feels safer": count the trips past the open slab edge in one morning, before and after, with a tally sheet.
+
+A good answer names something that can be counted the same way before and after the change.
+
+## Task 13 (level 3)
+
+a) **50%.** (12 − 6) ÷ 12 × 100 = 6 ÷ 12 × 100 = 50%.
+
+b) **33.3%.** (12 − 8) ÷ 12 × 100 = 4 ÷ 12 × 100 = 33.33..., which rounds to 33.3%.
+
+c) Open answer. A good answer says the check sheet still works, because callbacks are lower than before, but some of the gain has faded. Next steps could be: ask the crews whether they still fill in the sheet every time, look at what the 8 callbacks were for, and add a line to the sheet for the most common one. Then measure again next month.
