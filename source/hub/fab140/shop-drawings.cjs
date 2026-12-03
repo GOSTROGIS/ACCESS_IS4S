@@ -26,7 +26,22 @@ const tab = (head, rows) => '<table class="pk-tab"><thead><tr>' + head.map(h => 
   '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map((c, i) => '<td>' + (i === r.length - 1 ? '<strong>' + esc(c) + '</strong>' : esc(c)) + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
 const note = t => '<p class="note">' + esc(t) + '</p>';
 const p = t => '<p>' + esc(t) + '</p>';
-const sec = (id, title, body) => '<section id="' + id + '"><h2>' + esc(title) + '</h2>' + body + '</section>';
+const RULE = {
+  tb01: 'No forming here: burn lengths and area only.',
+  guard: 'Rule 1 at the two flange bends (3 mm, no radius given), Rule 3 at the R103 top: MR = IR + t ÷ 2.',
+  rings: 'Cylinders: MD = ID + t for the outer ring, MD = OD − t for the inner ring.',
+  saddle: 'Rolled section: the wrapper is worked on MD = ID + t through 130°.',
+  frame: 'Structural angle, no forming. Long-point lengths.',
+  post: 'Rule 1: the formed L is 3 mm with no radius given, so add the inside legs.',
+  divider: 'No forming. Hole positions use the shop rule for edge distance.',
+  handrail: 'No forming. Pipe cut lengths from the bill.',
+  stairs: 'Layout only.',
+  pipe1: 'Pipe templates are wrapped on the outside, so they use π × OD.',
+  elbow: 'Rolled plate: MD = OD − t. Each gore is a cylinder cut at 22.5°.',
+  practice: 'Rule 1, Rule 2, Rule 3 and the cylinder rule, as set out in The rules above.'
+};
+const sec = (id, title, body) => '<section id="' + id + '"><h2>' + esc(title) + '</h2>' +
+  (RULE[id] ? '<p class="hint"><strong>Rule used:</strong> ' + esc(RULE[id]) + '</p>' : '') + body + '</section>';
 
 /* 16 equal stations round a pipe, 0° to 337.5° */
 const stations = n => Array.from({ length: (n || 16) + 1 }, (_, i) => i * 360 / (n || 16));
@@ -243,12 +258,78 @@ function elbow() {
     note('To Be Calculated is taken with the branch on the centre line of the horizontal leg, which gives 300. Note 7 leaves the branch fit-up to the instructor, so confirm it. The branch lengths stop at the flange face, so take off the flange thickness when it is known. Stagger the seams near side and far side.'));
 }
 
-const NAV = [['tb01', 'Burning plate'], ['guard', 'Coupling guard'], ['rings', 'Rings'], ['saddle', 'Tank saddle'], ['frame', 'Angle frame'],
+
+/* ---------- The rules (Steel Foundation & App Level 1, section 2, C-33 to C-55) ---------- */
+function rules() {
+  const vee = t => 8 * t;
+  return '<h3>The rules, from the learning guide (section 2, formed plate shapes)</h3>' +
+    '<ul class="points">' +
+    '<li><b>Rule 1: 3/8" (10 mm) or less, a 90° bend</b>Work the inside size of every straight leg and add them. Each side of a leg that has a bend loses 1 × t. Example: L 120 × 165 in 6 mm is (120 − 6) + (165 − 6) = 114 + 159 = 273, plate 100 × 6 × 273.</li>' +
+    '<li><b>Rule 2: 7/16" (11 mm) or more, a 90° bend</b>Work the mean length: each side of a leg that has a bend loses t ÷ 2. Example: L 120 × 165 in 12 mm is (120 − 6) + (165 − 6) = 273, plate 100 × 12 × 273. An inside size gains t ÷ 2 at each bend: 6" inside in 1/2" plate is 6 + 1/4 + 1/4 = 6 1/2".</li>' +
+    '<li><b>Rule 3: a radius is given</b>Use the stretchout formula on the radius, whatever the thickness. Straight leg = outside size − (t + R). Mean radius MR = IR + t ÷ 2. S.O. = π × MR × angle ÷ 180. Example: 120 × 165 in 6 mm with R55 is 59 + 104 + π × 58 × 90 ÷ 180 (91) = 254. With R6 it is 108 + 153 + 14 = 275.</li>' +
+    '<li><b>Cylinders and rolled shells</b>Work on the mean line, taken at 0.5 t (0.4 t from the inside for close work on thick plate). MD = ID + t = OD − t, and the mean circumference MC = π × MD. Example: 220 OD in 5 mm is π × 215 = 675.44, plate 145 × 5 × 675.</li>' +
+    '<li><b>Writing the plate size</b>Width × thickness × length, the long side always last so the grain can be checked (the answer sheet writes L 50 × 50 × 200 long as 88 × 6 × 200). The stretchout runs with the grain. For highly stressed work (pressure vessels, boilers) roll across the grain. In inches: width in inches, thickness in inches (gauge), length in feet and inches.</li>' +
+    '<li><b>Marking the plate</b>Mark every bend line with witness marks (◇) at both edges and say UP or DOWN TO 90°. Bend up wherever you can, because a DOWN line has to be carried to the other face.</li>' +
+    '<li><b>The press brake</b>Keep the inside radius at least t. When the radius equals t, the vee-block die opening is 8 × t: 6 mm plate needs ' + vee(6) + ' mm, 1/4" plate needs ' + inch(vee(0.25)) + '. The error grows with the thickness and the number of bends, so press a trial bend before a run.</li>' +
+    '<li><b>mm to inches</b>mm ÷ 25.4. 8 mm ÷ 25.4 = 0.315", so 5/16".</li></ul>' +
+    '<h3>Dimensions of a radius</h3>' +
+    tab(['', 'Inside', 'Mean', 'Outside'], [
+      ['Radius', 'IR (the sweep)', 'IR + 1/2 t', 'MR + 1/2 t'],
+      ['Diameter', 'IR × 2', 'ID + t', 'MD + t'],
+      ['Circumference', 'ID × π', 'MD × π', 'OD × π']]) +
+    p('Read back: MD = OD − t. Use the mean line for anything that gets rolled or bent.');
+}
+
+/* ---------- Practice exercises 1 to 3 (C-53 to C-55), worked by the rules ---------- */
+function practice() {
+  const r1 = (outs, t, bends) => outs.map((o, i) => o - t * bends[i]);          /* rule 1, bends per leg */
+  const arc = (ir, t, deg) => PI * (ir + t / 2) * deg / 180;
+  const sum = a => a.reduce((x, y) => x + y, 0);
+  /* exercise 1 */
+  const e1 = [
+    ['1) L 50 × 50, 6 mm, 200 long', 'Rule 1', (50 - 6) + ' + ' + (50 - 6), (88) + ' mm', '88 × 6 × 200, one bend UP 90° (answer sheet: 88 × 6 × 200)'],
+    ['2) L 2 1/2 × 2 1/2, 3/8", 14 long', 'Rule 1 (3/8" is the limit)', '2 1/8 + 2 1/8', inch(4.25), '4 1/4 × 3/8 × 1\'-2" (answer sheet: 4 1/4"), one bend UP'],
+    ['3) Channel 60 × 150 × 60, 8 mm, 300 long', 'Rule 1', '52 + 134 + 52', sum(r1([60, 150, 60], 8, [1, 2, 1])) + ' mm', '238 × 8 × 300, two bends UP'],
+    ['4) Z 3 × 6 × 3, 1/8", 17 1/2 long', 'Rule 1', '2 7/8 + 5 3/4 + 2 7/8', inch(sum(r1([3, 6, 3], 0.125, [1, 2, 1]))), '11 1/2 × 1/8 × 1\'-5 1/2", one bend UP and one DOWN'],
+    ['5) C 110 × 100 × 70, 5 mm, 210 long', 'Rule 1', '105 + 90 + 65', sum(r1([110, 100, 70], 5, [1, 2, 1])) + ' mm', '210 × 5 × 260, two bends UP'],
+    ['6) Hat 1 7/8, 4 1/2, 8 1/2, 4 1/2, 1 7/8, 1/8", 27 long', 'Rule 1', '1 3/4 + 4 1/4 + 8 1/4 + 4 1/4 + 1 3/4', inch(sum(r1([1.875, 4.5, 8.5, 4.5, 1.875], 0.125, [1, 2, 2, 2, 1])), true), '1\'-8 1/4" × 1/8 × 2\'-3", flanges DOWN, sides UP']];
+  /* exercise 2, cylinders */
+  const so = md => PI * md;
+  const e2 = [
+    ['1) 18" ID, 26 1/4 long', 'thickness not given', 'π × (18 + t)', 'needs t', 'for 1/4" plate: ' + inch(so(18.25), true)],
+    ['2) 800 OD, 10 mm, 1200 long', 'MD = 800 − 10 = 790', 'π × 790', f(so(790), 1) + ' mm', '1200 × 10 × ' + Math.round(so(790))],
+    ['3) 2\'-3 1/2" OD, 3/8", 3\'-6 1/2" long', 'MD = 27.5 − 0.375 = 27.125', 'π × 27.125', f(so(27.125), 3) + '"', '3\'-6 1/2" × 3/8 × ' + inch(so(27.125), true)],
+    ['4) 1714 ID, 6 mm, 3420 high', 'MD = 1714 + 6 = 1720', 'π × 1720', f(so(1720), 1) + ' mm', '3420 × 6 × ' + Math.round(so(1720))],
+    ['5) 3\'-4 1/4" ID, 5/16"', 'MD = 40.25 + 0.3125 = 40.5625', 'π × 40.5625', f(so(40.5625), 3) + '"', 'MC = ' + inch(so(40.5625), true)],
+    ['6) 795 IR, 10 mm', 'MD = 2 × 795 + 10 = 1600', 'π × 1600', f(so(1600), 1) + ' mm', 'stretchout ' + Math.round(so(1600)) + ' mm']];
+  /* exercise 3, all rules */
+  const p2 = [14.5 - (0.25 + 5.5), arc(5.5, 0.25, 90), 17 - (0.25 + 5.5)];
+  const p4 = [5 - 0.375, 13 - 0.375 - (0.375 + 3), arc(3, 0.375, 90), 14.5 - (0.375 + 3)];
+  const p5 = [75 - 6, 110 - 6, arc(90, 12, 125), 120];
+  const p6 = [70 - 3, 240 - 3 - (3 + 90), arc(90, 3, 90), 310 - (3 + 90) - (3 + 40), arc(40, 3, 90), 180 - 3 - (3 + 40), 64 - 3];
+  const e3 = [
+    ['1) Z 100 × 165 × 140, 6 mm, 300 long', 'Rule 1', '94 + 153 + 134', sum(r1([100, 165, 140], 6, [1, 2, 1])) + ' mm', '300 × 6 × 381'],
+    ['2) L 14 1/2 × 17, R 5 1/2, 1/4", 2\'-4 long', 'Rule 3', '8 3/4 + π × 5 5/8 × 90 ÷ 180 (' + f(p2[1], 3) + ') + 11 1/4', inch(sum(p2), true), '2\'-4" × 1/4 × ' + inch(sum(p2), true)],
+    ['3) 950 IR through 130°, 12 mm, 1550 long', 'Rule 3', 'π × 956 × 130 ÷ 180', f(arc(950, 12, 130), 1) + ' mm', '1550 × 12 × ' + Math.round(arc(950, 12, 130))],
+    ['4) C 5 × 13 × 14 1/2, 3 IR at the bottom, 3/8", 9 1/4 long', 'Rule 1 at the top, Rule 3 at the radius', '4 5/8 + 9 1/4 + ' + f(p4[2], 3) + ' + 11 1/8', inch(sum(p4), true), '9 1/4 × 3/8 × ' + inch(sum(p4), true)],
+    ['5) 75 flange, 110 to the radius, 90 IR through 125°, 120 straight, 12 mm, 320 long', 'Rule 2 at the top, Rule 3 at the radius', '69 + 104 + ' + f(p5[2], 1) + ' + 120', mm(sum(p5)), '320 × 12 × ' + Math.round(sum(p5))],
+    ['6) 70, 240, 90 IR, 310, 40 IR, 180, 64, 3 mm, 365 long', 'Rule 1 at the flanges, Rule 3 at the radii', '67 + 144 + ' + f(p6[2], 1) + ' + 174 + ' + f(p6[4], 1) + ' + 134 + 61', mm(sum(p6)), '365 × 3 × ' + Math.round(sum(p6))]];
+  return sec('practice', 'Practice exercises 1 to 3, worked by the rules',
+    p('From the learning guide, pages C-53 to C-55. Plate sizes are width × thickness × length, the long side last.') +
+    '<h3>Practice exercise 1: 90° bends</h3>' + tab(['Shape', 'Rule', 'Legs', 'Stretchout', 'Plate and forming'], e1) +
+    '<h3>Practice exercise 2: cylinders</h3>' + tab(['Cylinder', 'Mean diameter', 'Worked', 'Stretchout', 'Plate'], e2) +
+    '<h3>Practice exercise 3: all rules</h3>' + tab(['Shape', 'Rule', 'Worked', 'Stretchout', 'Plate'], e3) +
+    note('Checks: exercise 1 numbers 1, 2, 3 and 6 match the answer sheet and the class notes (88, 4 1/4", 238, 1\'-8 1/4"). Read from the sketches, so check them: on exercise 1 number 5 the small return at the bottom is taken as the end of the 70 leg. On exercise 3 number 2 the 5 1/2" is taken as the inside radius and the 17\' as 17". On number 4 the 5\' is taken as a 5" top flange. On number 5 the 110 runs to where the radius starts and the 120 from there to the end. On number 6 the 90 IR is the left corner and the 40 IR the right one. Exercise 2 number 1 gives no thickness.'));
+}
+
+const NAV = [['practice', 'Practice exercises'], ['tb01', 'Burning plate'], ['guard', 'Coupling guard'], ['rings', 'Rings'], ['saddle', 'Tank saddle'], ['frame', 'Angle frame'],
   ['post', 'Angle post'], ['divider', 'Load divider'], ['handrail', 'Handrail'], ['stairs', 'Stairs'], ['pipe1', 'Pipe project 1'], ['elbow', '3 piece elbow']];
 
 module.exports = {
   nav: NAV,
+  rules,
+  practice,
   html: () => '<section id="shop"><h2>First-year shop drawings</h2><p>Every drawing in the Level 1 blueprint set, worked. Where the drawing leaves a size out, the note under it says what was taken.</p></section>' +
-    [burnPlate, couplingGuard, rings, saddle, angleFrame, anglePost, loadDivider, handrail, stairs, pipeProject, elbow].map(fn => fn()).join('\n'),
+    [practice, burnPlate, couplingGuard, rings, saddle, angleFrame, anglePost, loadDivider, handrail, stairs, pipeProject, elbow].map(fn => fn()).join('\n'),
   inch
 };

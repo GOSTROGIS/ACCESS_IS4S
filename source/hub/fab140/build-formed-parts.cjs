@@ -34,6 +34,7 @@ function tray() {
   return '<section id="tray"><h2>Tool tray TT-01 (16 ga, t = 1.5 mm)</h2>' +
     '<p>Outside sizes from the drawing: length 354, width 248, side walls 50, 157 to the top of the tab, 132 to the hole centre, tab 25. ' +
     '16 ga is under 3/8", so add the inside legs: every side of a leg that has a bend loses 1 × t.</p>' +
+    '<p class="hint"><strong>Rule used:</strong> Rule 1, 16 ga with no radius given.</p>' +
     '<div class="fp-pair">' + fig(S.render('tool-tray', p, { yaw: -32, pitch: 24, size: 260 }), 'Tool tray in 3D') +
     fig(S.net('tool-tray', p, { units: 'mm' }), 'Tool tray flat pattern, sizes A to N') + '</div>' +
     table(c.items, letters) +
@@ -48,7 +49,8 @@ function hook() {
   const val = sym => c.items.filter(i => i.sym === sym)[0].value;
   const net = val('SA') - val('Ah'), lb = net / 144 * 40.8 * p.t;
   return '<section id="hook"><h2>J-hook-001 (1/8" A-36 plate, 6" wide)</h2>' +
-    '<p>Outside sizes from the drawing: lip 1 1/8", top 2 1/2", 4" from the top to the roll centre, roll IR 3 5/16" for half a circle. ' +
+    '<p>Outside sizes from the drawing: lip 1 1/8", top 2 1/2", 4" from the top to the roll centre, roll IR 3 5/16" for half a circle.</p>' +
+    '<p class="hint"><strong>Rule used:</strong> Rule 1 at the two 90° bends, Rule 3 at the roll (a radius is given): legs to the roll lose t + R, the roll is π × MR × 180 ÷ 180.</p><p>' +
     'Holes: 9/16" in the top, 1 1/4" from the lip face. 11/16" in the upright, 2" down from the top. Both pairs 3" apart and 1 1/2" from the edges. Tail corners R 3/8".</p>' +
     '<div class="fp-pair">' + fig(S.render('j-hook', p, { yaw: -32, pitch: 24, size: 260 }), 'J-hook in 3D') +
     fig(S.net('j-hook', p, { units: 'in' }), 'J-hook flat pattern') + '</div>' +
@@ -84,10 +86,10 @@ const page = `<!doctype html>
 </header>
 <main class="wrap">
 <p class="goal">Work the flat pattern of a formed part, then see it fold up in 3D. Then every first-year shop drawing, worked.</p>
-<ul class="mod-nav"><li><a href="#rule">The rule</a></li><li><a href="#tray">Tool tray TT-01</a></li><li><a href="#hook">J-hook-001</a></li>${SHOP.nav.map(n => '<li><a href="#' + n[0] + '">' + n[1] + '</a></li>').join('')}</ul>
-<section id="rule"><h2>The shop rule</h2>
+<ul class="mod-nav"><li><a href="#rule">The rules</a></li><li><a href="#tray">Tool tray TT-01</a></li><li><a href="#hook">J-hook-001</a></li>${SHOP.nav.map(n => '<li><a href="#' + n[0] + '">' + n[1] + '</a></li>').join('')}</ul>
+<section id="rule"><h2>The shop rules</h2>
 <p>Plate up to 3/8" thick: add the <strong>inside legs</strong>. 7/16" or thicker: add the mean legs. A leg loses 1 × t at every side that has a bend.</p>
-<p>A radiused or rolled section is worked on the mean radius: MR = IR + t ÷ 2, and B = π × MR × angle ÷ 180. Round to the nearest mm or 1/16" only at the end. See <a href="../study-guides/lesson-07-formed-plate.html">lesson 7, formed plate</a>.</p></section>
+<p>A radiused or rolled section is worked on the mean radius: MR = IR + t ÷ 2, and B = π × MR × angle ÷ 180. Round to the nearest mm or 1/16" only at the end. See <a href="../study-guides/lesson-07-formed-plate.html">lesson 7, formed plate</a>.</p>${SHOP.rules()}</section>
 ${tray()}
 ${hook()}
 ${SHOP.html()}
