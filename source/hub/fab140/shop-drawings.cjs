@@ -18,7 +18,7 @@ function inch(x, feet) {
   let n = s % 16, d = 16;
   while (n && n % 2 === 0) { n /= 2; d /= 2; }
   const frac = n ? n + '/' + d : '';
-  const body = (w ? String(w) : (frac ? '' : '0')) + (w && frac ? ' ' : '') + frac + '"';
+  const body = (w ? String(w) : (frac && !ft ? '' : '0')) + ((w || ft) && frac ? ' ' : '') + frac + '"';
   return (neg ? '−' : '') + (ft ? ft + "'-" : '') + body;
 }
 
