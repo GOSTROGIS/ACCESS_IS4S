@@ -32,7 +32,7 @@ const RULE = {
   rings: 'Cylinders: MD = ID + t for the outer ring, MD = OD − t for the inner ring.',
   saddle: 'Rolled section: the wrapper is worked on MD = ID + t through 130°.',
   frame: 'Structural angle, no forming. Long-point lengths.',
-  post: 'Rule 1: the formed L is 3 mm with no radius given, so add the inside legs.',
+  post: 'Rule 1: ma and mb are 3 mm formed angles with no radius given, so add the inside legs.',
   divider: 'No forming. Hole positions use the shop rule for edge distance.',
   handrail: 'No forming. Pipe cut lengths from the bill.',
   stairs: 'Layout only.',
@@ -142,19 +142,70 @@ function angleFrame() {
 }
 
 /* ---------- Angle post 4087 / 5160 ---------- */
+/* Read from the native 4080 x 3060 photo of the sheet. mb is the long formed L (826), ma the short clip
+   angle (75 TYP, 14 dia x 2 at 80, 150 to its foot, ED 30), pb the sloped gusset (3 x 11 mm holes at 80 on a
+   235:250 line, 40 from the sloped edge, top hole 400 from the end and 325 up). */
 function anglePost() {
-  const t = 3, blank = (100 - t) + (100 - t);
-  return sec('post', 'Angle post 4087 / job 5160 (300W, 3 mm, A4087R and A4087L)',
-    p('ma is a formed L 100 × 3 × 100, 826 long (831 overall with the end plate). 3 mm is under 3/8", so add the inside legs.') +
+  const t = 3, S = Math.hypot(250, 235), ux = 250 / S, uy = 235 / S;
+  const mbW = (100 - t) * 2, maW = (75 - t) * 2, maL = 30 + 80 + 150;
+  /* pb in elevation, origin at the end of mb and its outside face; mb's upright leg is 100 high */
+  const h1 = [400, 325], top = h1[1] + 30, left = h1[0] - 30, foot = 100;
+  const xSlope = y => h1[0] + (40 * S - 250 * (y - h1[1])) / 235;      /* sloped edge: 40 off the hole line */
+  const xTop = xSlope(top), xFoot = xSlope(foot);
+  const pbH = top - foot, pbTop = xTop - left, pbBot = xFoot - left, pbSlope = Math.hypot(xFoot - xTop, pbH);
+  const pbArea = (pbTop + pbBot) / 2 * pbH;
+  const holes = [0, 1, 2].map(i => [h1[0] + 80 * i * ux - left, h1[1] - 80 * i * uy - foot]);
+  const kg = a => f(a * t * 7.85e-6, 2) + ' kg';
+  const sc = 0.9, X = x => 50 + x * sc, Y = y => 20 + (pbH - y) * sc;
+  const pbSvg = '<svg viewBox="0 0 ' + Math.ceil(pbBot * sc + 160) + ' ' + Math.ceil(pbH * sc + 70) + '" role="img" aria-label="pb gusset plate, flat" style="max-width:520px;width:100%;height:auto;color:var(--ink)">' +
+    '<polygon points="' + [[0, 0], [pbBot, 0], [pbTop, pbH], [0, pbH]].map(q => X(q[0]) + ',' + Y(q[1])).join(' ') + '" fill="var(--gold-tint)" stroke="currentColor" stroke-width="2"/>' +
+    holes.map(q => '<circle cx="' + X(q[0]) + '" cy="' + Y(q[1]) + '" r="' + 5.5 * sc + '" fill="none" stroke="currentColor" stroke-width="1.5"/>').join('') +
+    '<g font-size="13" fill="currentColor" font-family="var(--font-body)">' +
+    '<text x="' + X(pbBot / 2) + '" y="' + (Y(0) + 18) + '" text-anchor="middle">' + f(pbBot, 0) + '</text>' +
+    '<text x="' + (X(0) - 6) + '" y="' + Y(pbH / 2) + '" text-anchor="end">' + f(pbH, 0) + '</text>' +
+    '<text x="' + X(pbTop / 2) + '" y="' + (Y(pbH) - 6) + '" text-anchor="middle">' + f(pbTop, 1) + '</text>' +
+    '<text x="' + (X((pbTop + pbBot) / 2) + 14) + '" y="' + Y(pbH / 2) + '">' + f(pbSlope, 0) + ' (235 : 250)</text>' +
+    '<text x="' + X(holes[0][0]) + '" y="' + (Y(holes[0][1]) + 22) + '" text-anchor="middle">ED 30, 30</text></g></svg>';
+  return sec('post', 'Angle post 4087 / job 5160 (300W, 3 mm PL, A4087R and A4087L)',
+    p('Bill of materials: ma formed L (1), mb formed L (1), pa plate (2), pb plate (1). Notes: no sharp edges, mark up all welds, ED 30 mm UNO, tack weld only, 3 mm PL, 11 mm holes in pb, 45 GOSL on ma. All the parts are 3 mm, under 3/8", so both formed angles take Rule 1: add the inside legs.') +
+    '<h3>mb, the post (Formed L 100 × 3 × 100 × 826)</h3>' +
     tab(['Part', 'Worked', 'Answer'], [
-      ['ma blank width', '(100 − 3) + (100 − 3)', blank + ' mm'],
-      ['ma blank', 'width × length', blank + ' × 826 × 3 PL'],
-      ['ma mass', '0.194 × 0.826 × 3 × 7.85', f(blank * 826 * t * 7.85e-6, 2) + ' kg'],
-      ['pa (2 reqd)', '4 holes 80 c/c + 2 × 30 ED', 'PL 140 × 140 × 3'],
-      ['pb (1 reqd)', '3 holes @ 80, 11 mm, ED 30', '30 + 80 + 80 + 30 = 220 long'],
-      ['Brace slope', 'tan⁻¹(235 ÷ 250)', f(Math.atan2(235, 250) * 180 / PI, 1) + '°']]) +
-    sketches([sketch([{ seg: 97, lab: '97' }, { bend: 'UP 90°' }, { seg: 97, lab: '97' }], { width: 826, wLab: '826', total: '194', title: 'ma, formed L 100 × 3 × 100', req: "1 REQ'D 3 PL (R and L hand)" })]) +
-    note('pa and pb are worked from "ED 30 mm UNO" and the 80 c/c holes. pb width and the mb sizes are not readable in the photo of this sheet. A flat scan of the sheet would let them be finished.'));
+      ['mb blank width', '(100 − 3) + (100 − 3)', mbW + ' mm'],
+      ['mb blank', 'width × thickness × length', mbW + ' × 3 × 826 PL'],
+      ['mb mass', '0.194 × 0.826 × 0.003 × 7850', kg(mbW * 826)],
+      ['Ends', 'square at the A-A end, cut on a 50 : 250 slope at the C-C end', '826 long, 831 O/A']]) +
+    '<h3>ma, the clip angle (Formed L 75 × 3 × 75)</h3>' +
+    p('ma is drawn "75 TYP", so both legs are 75. Its two 14 mm holes are 80 apart, the lower one 150 above the foot of ma, and the top one takes the 30 mm edge distance: 30 + 80 + 150 = ' + maL + '. Its holes sit 200 from the end of mb and 190 up from the outside of mb, so ma laps 60 mm down the face of mb\'s 100 leg (190 − 150 = 40 from the bottom). Gauge 45 GOSL (note 7).') +
+    tab(['Part', 'Worked', 'Answer'], [
+      ['ma blank width', '(75 − 3) + (75 − 3)', maW + ' mm'],
+      ['ma length', '30 + 80 + 150', maL + ' mm'],
+      ['ma blank', 'width × thickness × length', maW + ' × 3 × ' + maL + ' PL'],
+      ['ma holes', '14 dia × 2, 45 from the heel', '30 and 110 from the top end'],
+      ['ma mass', '0.144 × 0.26 × 0.003 × 7850', kg(maW * maL)]]) +
+    '<h3>pb, the sloped gusset</h3>' +
+    p('pb stands on the top edge of mb\'s upright leg (SMAW 3, 25-75 both sides). Its three 11 mm holes are 80 apart on a line that slopes 235 down for every 250 along. The top hole is 400 from the end of mb and 325 up from its outside face, and the holes are 40 in from the sloped edge. With ED 30 from the top hole to the top and left edges:') +
+    tab(['Size', 'Worked', 'Answer'], [
+      ['Height', '325 + 30 − 100 (top of mb\'s leg)', f(pbH, 0) + ' mm'],
+      ['Left edge from the end of mb', '400 − 30', f(left, 0) + ' mm'],
+      ['Sloped edge, perpendicular offset', '40 from the hole line', 'line 235 : 250'],
+      ['Top edge', '30 + 40 × √(250² + 235²) ÷ 235 − 30 × 250 ÷ 235', f(pbTop, 1) + ' mm'],
+      ['Bottom edge', 'top edge + ' + f(pbH, 0) + ' × 250 ÷ 235', f(pbBot, 1) + ' mm'],
+      ['Sloped edge length', '√(' + f(pbBot - pbTop, 1) + '² + ' + f(pbH, 0) + '²)', f(pbSlope, 1) + ' mm'],
+      ['Blank to shear', 'bottom × height, then cut the slope', 'PL ' + f(Math.ceil(pbBot), 0) + ' × 3 × ' + f(pbH, 0)],
+      ['Holes from the bottom-left corner', '(30, 225), then 80 along the slope', holes.map(q => '(' + f(q[0], 1) + ', ' + f(q[1], 1) + ')').join(', ')],
+      ['pb mass', 'trapezoid ' + f(pbArea, 0) + ' mm² × 3 × 7.85e-6', kg(pbArea)],
+      ['Slope angle', 'tan⁻¹(235 ÷ 250)', f(Math.atan2(235, 250) * 180 / PI, 1) + '°']]) +
+    pbSvg +
+    '<h3>pa, the end plates (2 reqd)</h3>' +
+    tab(['Part', 'Worked', 'Answer'], [
+      ['pa size', '30 + 80 + 30 each way (ED 30, holes 80 C/C)', 'PL 140 × 3 × 140'],
+      ['pa at the square end (Section A-A)', 'one hole column 50 from the back of the upright leg, the other 80 − 50 = 30 the other side; lower row 60 from the outside of the flat leg', '10 off centre, edge 30 up'],
+      ['pa at the sloped end (View C-C)', 'centred about the back of the angle (40 each side), lower row 36 from the outside of the flat leg', 'edge 36 − 30 = 6 up'],
+      ['pa mass', '0.14 × 0.14 × 0.003 × 7850', kg(140 * 140)]]) +
+    sketches([
+      sketch([{ seg: 97, lab: '97' }, { bend: 'UP 90°' }, { seg: 97, lab: '97' }], { width: 826, wLab: '826', total: String(mbW), title: 'mb, formed L 100 × 3 × 100', req: "1 REQ'D 3 PL (R and L hand)" }),
+      sketch([{ seg: 72, lab: '72' }, { bend: 'UP 90°' }, { seg: 72, lab: '72' }], { width: maL, wLab: String(maL), total: String(maW), title: 'ma, formed L 75 × 3 × 75', req: "1 REQ'D 3 PL (R and L hand)" })]) +
+    note('Read from the full-resolution photo of the sheet. Two sizes are worked rather than printed: the length of ma (30 ED + 80 + 150) and the outline of pb (ED 30 to the top and left of its top hole, 40 to the sloped edge). The scaled drawing agrees with both to within a millimetre or two. The hole size in ma is printed (14 dia); pa\'s hole size is not, so take it from the mating part.'));
 }
 
 /* ---------- Load divider (sheets 1 to 12) ---------- */
@@ -188,12 +239,14 @@ function loadDivider() {
       ['1p102 weight', '0.05 × 0.006 × 0.19 × 7850', 'kg', f(0.05 * 0.006 * 0.19 * 7850, 2) + ' kg (BOM 0.44)'],
       ['1w102 (sheet 10)', 'cope length ??', '133 ÷ 2 − 5.8 ÷ 2, clears the 1w101 flange', f(cope, 1) + ' → 64 mm (same cope as 1W100 detail U, 64 × 20, R12)'],
       ['1a101 (sheet 11)', 'gauge ?? on the 76 leg', 'usual gauge, same as 1a100', '45 mm GOSL'],
-      ['1a101', 'hole pitch ??', 'Section A-A on E1, 30 from the end, 123 to the web CL', '80 mm'],
+      ['1a101', 'pitch on the flat leg', 'printed on sheet 11; Section A-A on E1: 30 from the end', '80 mm (holes at 30 and 110)'],
+      ['1a101', 'web CL from the square end', '30 + 80 + 123 (Section A-A on E1)', '233 mm, so Ref = 300 − 233 = 67'],
+      ['1a101', '?? hole to the Ref line, beam leg', 'the 1w102 top flange holes are 60 apart, centred on the web (B1001)', '30 mm each side (holes at 203 and 263)'],
       ['1p101 (sheet 5)', 'edge distance by shop rule', 'top: 255 − 223', (255 - 223) + ' mm'],
       ['1p101', 'first hole to the sloped edge', 'slope 235 : 250, top flat ' + f(top, 1), f(edH1, 1) + ' mm'],
       ['1p101', 'hole 2 from bottom left corner', '80 along the slope', '(' + f(h2[0], 1) + ', ' + f(h2[1], 1) + ')'],
       ['1p101', 'hole 3 from bottom left corner', '160 along the slope', '(' + f(h3[0], 1) + ', ' + f(h3[1], 1) + ')']]) +
-    note('1p101: the 44 and 223 put the first hole 32 mm (1 1/4") from both the top edge and the sloped edge, which is the edge distance used here for the 21 mm holes. 1a101: the pitch is scaled from Section A-A, so confirm it at the trial fit (the sheet says trial fit and match mark A1000). E is read from the 60 Ga note.'));
+    note('1p101: the 44 and 223 put the first hole 32 mm (1 1/4") from both the top edge and the sloped edge, which is the edge distance used here for the 21 mm holes. 1a101: both the 80 pitch and the 60 gauge are printed (sheet 11 and B1001), and the 45 gauge is the 45 GOSL on E1. The sheet still says trial fit and match mark A1000. E is read from the 60 Ga note.'));
 }
 
 /* ---------- Platform handrail PH-01 to PH-03 ---------- */

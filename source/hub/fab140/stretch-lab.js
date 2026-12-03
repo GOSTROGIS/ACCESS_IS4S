@@ -52,7 +52,8 @@
     e35: { name: 'Exercise 3 · 5: flange, 90 IR through 125°, 12 mm', u: 'mm', t: 12, w: 320, k: 0.5, legs: [75, 212, 222], j: [{ d: 'UP', r: 0 }, { d: 'DOWN', r: 90, deg: 125 }], note: 'The 110 runs to where the radius starts and the 120 is the straight after it, so they are entered as outside sizes that give those straights: 110 − 6 = 104 → 104 + 6 + 102 = 212, and 120 + 102 = 222.' },
     e36: { name: 'Exercise 3 · 6: flanged U, 90 IR and 40 IR, 3 mm', u: 'mm', t: 3, w: 365, k: 0.5, legs: [70, 240, 310, 180, 64], j: [{ d: 'DOWN', r: 0 }, { d: 'UP', r: 90 }, { d: 'UP', r: 40 }, { d: 'DOWN', r: 0 }] },
     guard: { name: 'Coupling guard 1001, wrapper half, 3 mm', u: 'mm', t: 3, w: 186, k: 0.5, legs: [70, 303, 103], j: [{ d: 'UP', r: 0 }, { d: 'UP', r: 100 }], note: 'The side is 303 to the top of the wrapper (200 up to the arc centre + R103). The top is a quarter circle, R100 inside (R103 outside), so the last leg is entered as 103: it is all radius and no straight.' },
-    post: { name: 'Angle post ma, formed L 100 × 3 × 100', u: 'mm', t: 3, w: 826, k: 0.5, legs: [100, 100], j: [{ d: 'UP', r: 0 }] },
+    post: { name: 'Angle post mb, formed L 100 × 3 × 100', u: 'mm', t: 3, w: 826, k: 0.5, legs: [100, 100], j: [{ d: 'UP', r: 0 }] },
+    postma: { name: 'Angle post ma, formed L 75 × 3 × 75', u: 'mm', t: 3, w: 260, k: 0.5, legs: [75, 75], j: [{ d: 'UP', r: 0 }] },
     saddle: { name: 'Tank saddle wrapper a, tank A (805 ID), 6 mm', u: 'mm', t: 6, w: 150, k: 0.5, roll: { ir: 402.5, deg: 130 } },
     ringO: { name: 'Ring to ring, outer ring (A = 12"), 1/4" × 4"', u: 'in', t: 0.25, w: 4, k: 0.5, cyl: { d: 12, ref: 'ID' }, note: 'A is blank on the drawing. 12" is shown. Change the diameter to the real A.' },
     ringI: { name: 'Ring to ring, inner ring (A = 12"), 1/4" × 2"', u: 'in', t: 0.25, w: 2, k: 0.5, cyl: { d: 12, ref: 'OD' }, note: 'A is blank on the drawing. 12" is shown. Change the diameter to the real A.' },
@@ -386,7 +387,7 @@
   }
   function init() {
     const pick = $('slPick'); if (!pick) return;
-    const groups = { "The guide's examples": ['angle', 'angle12', 'r55', 'bracket', 'cylmm'], 'Practice exercise 1': ['e11', 'e12', 'e13', 'e14', 'e15', 'e16'], 'Practice exercise 2': ['e22', 'e23', 'e24', 'e25', 'e26'], 'Practice exercise 3': ['e31', 'e32', 'e33', 'e34', 'e35', 'e36'], 'Shop drawings': ['guard', 'post', 'saddle', 'ringO', 'ringI', 'elbow'] };
+    const groups = { "The guide's examples": ['angle', 'angle12', 'r55', 'bracket', 'cylmm'], 'Practice exercise 1': ['e11', 'e12', 'e13', 'e14', 'e15', 'e16'], 'Practice exercise 2': ['e22', 'e23', 'e24', 'e25', 'e26'], 'Practice exercise 3': ['e31', 'e32', 'e33', 'e34', 'e35', 'e36'], 'Shop drawings': ['guard', 'post', 'postma', 'saddle', 'ringO', 'ringI', 'elbow'] };
     pick.innerHTML = Object.keys(groups).map(g => '<optgroup label="' + esc(g) + '">' + groups[g].map(k => '<option value="' + k + '">' + esc(P[k].name) + '</option>').join('') + '</optgroup>').join('');
     pick.addEventListener('change', () => load(pick.value));
     document.querySelectorAll('input[name=slU]').forEach(r => r.addEventListener('change', () => {
