@@ -48,6 +48,13 @@ var IND = {
     var v = { MR: MR, A: A, B: B, C: C, Total: A + B + C }[p.k];
     return g.mm ? [v] : ftin(v);
   },
+  /* Module 18: stretchouts by the rules, worked from the learning guide's formulas */
+  m181: function (p) { return [p.A - p.t, p.B - p.t, p.A + p.B - 2 * p.t]; },
+  m182: function (p) { return [p.B - 2 * p.t, p.A + p.B + p.C - 4 * p.t]; },
+  m183: function (p) { return [p.A - p.t / 2, p.B - p.t / 2, p.A + p.B - p.t]; },
+  m184: function (p) { return [(p.A16 + p.B16 + p.C16 - 4 * p.t16) / 16]; },
+  m185: function (p) { var so = Math.PI * (p.IR + p.t / 2) / 2; return [p.A - p.t - p.IR, p.B - p.t - p.IR, so, p.A + p.B - 2 * (p.t + p.IR) + so]; },
+  m186: function (p) { var mr = p.IR + p.t / 2; return [mr, Math.PI * mr * p.deg / 180]; },
   m173: function (p) {
     var g = p.g, ID = g.OD - 2 * g.T, iif = g.fit === 'IIF', A = iif ? g.L : g.L - 2 * g.EP, inside = iif ? g.L - 2 * g.EP : A;
     var disc = g.fit === 'IOF' ? g.OD : ID, B = PI * (g.OD - g.T), C = A * B * g.T * 40.8 / 144, E = PI * disc * disc / 576, F = 2 * E * g.EP * 40.8;

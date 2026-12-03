@@ -118,6 +118,19 @@ var MF140 = (function () {
   function dimH(x1, x2, y, lab, below) { return ln(x1, y, x2, y, isQ(lab) ? 'dk' : 'd') + tx((x1 + x2) / 2, below ? y + 19 : y - 8, lab, { a: 'middle' }); }
 
   var FIG = {
+    /* a formed part seen end on: an angle, a channel, an angle with a radius, or a shell rolled through an angle */
+    form: function (f) {
+      var h = '', L = f.lines || [];
+      if (f.shape === 'L') h = pa('M100,40 L100,180 L330,180', 'o', false) + tx(88, 112, f.a, { a: 'end' }) + tx(215, 204, f.b, { a: 'middle' });
+      else if (f.shape === 'U') h = pa('M100,60 L100,180 L360,180 L360,60', 'o', false) + tx(88, 122, f.a, { a: 'end' }) + tx(230, 204, f.b, { a: 'middle' }) + tx(372, 122, f.c);
+      else if (f.shape === 'LR') h = pa('M100,40 L100,120 A60,60 0 0 0 160,180 L330,180', 'o', false) + ln(86, 120, 114, 120, 'fold') + ln(160, 166, 160, 194, 'fold') + tx(88, 80, f.a, { a: 'end' }) + tx(245, 204, f.b, { a: 'middle' }) + tx(150, 140, f.r, { a: 'middle', sm: true });
+      else {
+        var cx = 230, cy = 200, R = 140, th = Math.min(179.9, f.deg) * PI / 180, x1 = cx + R * Math.cos(PI - th), y1 = cy - R * Math.sin(PI - th);
+        h = pa('M' + (cx - R) + ',' + cy + ' A' + R + ',' + R + ' 0 0 1 ' + r1(x1) + ',' + r1(y1), 'o', false) + ln(cx, cy, cx - R, cy, 'd') + ln(cx, cy, x1, y1, 'd') + tx(cx - R / 2, cy + 18, f.r, { a: 'middle', sm: true }) + tx(cx + 6, cy - 8, f.deg + '°', { sm: true });
+      }
+      L.forEach(function (s, i) { h += tx(400, 50 + i * 24, s, { sm: i > 0 }); });
+      return svg(224, f.label, h);
+    },
     /* a half truss: heel at the left, peak over the right end of the run, one web */
     truss: function (f) {
       var x0 = 70, x1 = 440, y0 = 180, y1 = 60, xw = x0 + (x1 - x0) * f.wx, yw = y0 - (y0 - y1) * f.wx;
@@ -661,6 +674,90 @@ var MF140 = (function () {
     }
   ];
   /* rounding a decimal-inch answer to sixteenths, as steps */
+  /* ---------- Module 18: stretchouts by the shop rules (learning guide, section 2) ---------- */
+  var TH = [3, 4, 5, 6, 8, 10];
+  function form(label, shape, o) { o.label = label; o.shape = shape; return fg('form', o); }
+  MODULES.push({
+    id: 'stretch', title: 'Stretchouts by the shop rules', short: 'Rule 1 inside legs, Rule 2 mean legs, Rule 3 radius bends and rolled shells',
+    why: 'A flat plate has to come out to the drawing\'s sizes once it is bent. Rule 1 (plate 3/8" or 10 mm and under, 90° bends): add the inside legs, each leg loses t at every bend. Rule 2 (7/16" or 11 mm and over): each leg loses t ÷ 2 at every bend. Rule 3 (any radius given): each leg next to the bend loses t + IR, and the bend is π × MR × angle ÷ 180, with MR = IR + t ÷ 2.',
+    examples: [{ task: 'm181', fx: { A: 120, B: 165, t: 6 } }, { task: 'm185', fx: { A: 165, B: 120, t: 6, IR: 55 } }],
+    tasks: [
+      { id: 'm181', level: 1, title: 'Rule 1: an angle in thin plate', gen: function (r, fx) {
+        var p = fx || { A: ri(r, 8, 60) * 5, B: ri(r, 8, 60) * 5, t: pick(r, TH) };
+        var a = p.A - p.t, b = p.B - p.t;
+        return {
+          params: p,
+          q: 'A 90° angle is formed from ' + p.t + ' mm plate, ' + p.A + ' × ' + p.B + ' outside. No radius is given. Find each inside leg and the stretchout.',
+          answers: [A({ label: 'Leg A', unit: 'mm', value: a, kind: 'int' }), A({ label: 'Leg B', unit: 'mm', value: b, kind: 'int' }), A({ label: 'Stretchout', unit: 'mm', value: a + b, kind: 'int' })],
+          steps: [p.t + ' mm is 10 mm or less with a 90° bend and no radius: Rule 1, add the inside legs.', 'Each leg has one bend, so it loses one t: A = ' + p.A + ' − ' + p.t + ' = ' + a + ' mm.', 'B = ' + p.B + ' − ' + p.t + ' = ' + b + ' mm.', 'Stretchout = ' + a + ' + ' + b + ' = ' + (a + b) + ' mm.', 'Plate: width × ' + p.t + ' × ' + (a + b) + ', the long side last.'],
+          keys: [K('Leg A', p.A + ' − ' + p.t + ' =', a), K('Leg B', p.B + ' − ' + p.t + ' =', b), K('Stretchout', '( ' + p.A + ' − ' + p.t + ' ) + ( ' + p.B + ' − ' + p.t + ' ) =', a + b)],
+          fig: form('A 90 degree angle, ' + p.A + ' by ' + p.B + ' outside, ' + p.t + ' millimetre plate', 'L', { a: p.A, b: p.B, lines: [p.t + ' mm plate, Rule 1', 'outside sizes', 'Stretchout = ? mm'] })
+        };
+      } },
+      { id: 'm182', level: 2, title: 'Rule 1: a channel with two bends', gen: function (r, fx) {
+        var p = fx || { A: ri(r, 6, 24) * 5, B: ri(r, 16, 80) * 5, C: ri(r, 6, 24) * 5, t: pick(r, TH) };
+        var a = p.A - p.t, b = p.B - 2 * p.t, c = p.C - p.t;
+        return {
+          params: p,
+          q: 'A channel is formed from ' + p.t + ' mm plate with two 90° bends. Outside sizes: flange ' + p.A + ', web ' + p.B + ', flange ' + p.C + '. Find the web\'s inside size and the stretchout.',
+          answers: [A({ label: 'Web, inside', unit: 'mm', value: b, kind: 'int' }), A({ label: 'Stretchout', unit: 'mm', value: a + b + c, kind: 'int' })],
+          steps: ['Rule 1: ' + p.t + ' mm is 10 mm or less.', 'Count the bends on each leg. The flanges have one bend each: ' + p.A + ' − ' + p.t + ' = ' + a + ' and ' + p.C + ' − ' + p.t + ' = ' + c + '.', 'The web has a bend at both ends, so it loses 2 × t: ' + p.B + ' − ' + p.t + ' − ' + p.t + ' = ' + b + ' mm.', 'Stretchout = ' + a + ' + ' + b + ' + ' + c + ' = ' + (a + b + c) + ' mm.'],
+          keys: [K('Web', p.B + ' − ' + p.t + ' − ' + p.t + ' =', b), K('Stretchout', '( ' + p.A + ' − ' + p.t + ' ) + ( ' + p.B + ' − ' + p.t + ' − ' + p.t + ' ) + ( ' + p.C + ' − ' + p.t + ' ) =', a + b + c)],
+          fig: form('A channel, ' + p.A + ', ' + p.B + ' and ' + p.C + ' outside, ' + p.t + ' millimetre plate', 'U', { a: p.A, b: p.B, c: p.C, lines: [p.t + ' mm plate, Rule 1', 'the web has two bends', 'Stretchout = ? mm'] })
+        };
+      } },
+      { id: 'm183', level: 2, title: 'Rule 2: an angle in thick plate', gen: function (r, fx) {
+        var p = fx || { A: ri(r, 20, 80) * 5, B: ri(r, 20, 80) * 5, t: pick(r, [12, 16, 20, 25]) };
+        var h = p.t / 2, a = p.A - h, b = p.B - h;
+        return {
+          params: p,
+          q: 'A 90° angle is formed from ' + p.t + ' mm plate, ' + p.A + ' × ' + p.B + ' outside. Find each mean leg and the stretchout.',
+          answers: [A({ label: 'Leg A', unit: 'mm', value: a, dp: 1 }), A({ label: 'Leg B', unit: 'mm', value: b, dp: 1 }), A({ label: 'Stretchout', unit: 'mm', value: a + b, kind: 'int' })],
+          steps: [p.t + ' mm is 11 mm or more: Rule 2. Thick plate is worked on the mean line, so each leg loses t ÷ 2 at each bend.', 't ÷ 2 = ' + p.t + ' ÷ 2 = ' + cd(h) + ' mm.', 'A = ' + p.A + ' − ' + cd(h) + ' = ' + cd(a) + ' mm.', 'B = ' + p.B + ' − ' + cd(h) + ' = ' + cd(b) + ' mm.', 'Stretchout = ' + cd(a) + ' + ' + cd(b) + ' = ' + cd(a + b) + ' mm.'],
+          keys: [K('Leg A', p.A + ' − ' + p.t + ' ÷ 2 =', a), K('Leg B', p.B + ' − ' + p.t + ' ÷ 2 =', b), K('Stretchout', '( ' + p.A + ' − ' + p.t + ' ÷ 2 ) + ( ' + p.B + ' − ' + p.t + ' ÷ 2 ) =', a + b)],
+          fig: form('A 90 degree angle, ' + p.A + ' by ' + p.B + ' outside, ' + p.t + ' millimetre plate', 'L', { a: p.A, b: p.B, lines: [p.t + ' mm plate, Rule 2', 'outside sizes', 'Stretchout = ? mm'] })
+        };
+      } },
+      { id: 'm184', level: 2, title: 'Rule 1 in inches: a bracket', gen: function (r, fx) {
+        var p = fx || { A16: ri(r, 32, 96) + 0, B16: ri(r, 64, 160), C16: ri(r, 32, 96), t16: pick(r, [2, 3, 4, 5, 6]) };
+        var a16 = p.A16 - p.t16, b16 = p.B16 - 2 * p.t16, c16 = p.C16 - p.t16, tot = (a16 + b16 + c16) / 16;
+        return {
+          params: p,
+          q: 'A bracket is bent from ' + f16(p.t16) + '" plate with two 90° bends, no radius given. Outside sizes: ' + f16(p.A16) + '", ' + f16(p.B16) + '" and ' + f16(p.C16) + '". Find the stretchout to the nearest 1/16".',
+          answers: [A({ label: 'Stretchout', unit: 'in', value: tot, kind: 'frac', tol: 0.01 })],
+          steps: [f16(p.t16) + '" is 3/8" or less: Rule 1.', 'End legs lose t once: ' + f16(p.A16) + ' − ' + f16(p.t16) + ' = ' + f16(a16) + '", and ' + f16(p.C16) + ' − ' + f16(p.t16) + ' = ' + f16(c16) + '".', 'The middle leg has two bends: ' + f16(p.B16) + ' − ' + f16(p.t16) + ' − ' + f16(p.t16) + ' = ' + f16(b16) + '".', 'Add: ' + f16(a16) + ' + ' + f16(b16) + ' + ' + f16(c16) + ' = ' + f16(a16 + b16 + c16) + '".'],
+          keys: [K('Stretchout, in decimal inches', key(p.A16 / 16) + ' + ' + key(p.B16 / 16) + ' + ' + key(p.C16 / 16) + ' − 4 × ' + key(p.t16 / 16) + ' =', tot)],
+          fig: form('A bracket, ' + f16(p.A16) + ', ' + f16(p.B16) + ' and ' + f16(p.C16) + ' inches outside', 'U', { a: f16(p.A16) + '"', b: f16(p.B16) + '"', c: f16(p.C16) + '"', lines: [f16(p.t16) + '" plate, Rule 1', 'four bend sides: 4 × t', 'Stretchout = ?"'] })
+        };
+      } },
+      { id: 'm185', level: 3, pi: 'calc', title: 'Rule 3: a 90° bend with a radius', gen: function (r, fx) {
+        var p = fx;
+        if (!p) { p = { t: pick(r, [3, 6, 8, 10, 12, 16, 20]), IR: ri(r, 2, 40) * 5 }; p.A = p.t + p.IR + ri(r, 4, 60) * 5; p.B = p.t + p.IR + ri(r, 4, 60) * 5; }
+        var a = p.A - (p.t + p.IR), b = p.B - (p.t + p.IR), mr = p.IR + p.t / 2, so = PI * mr * 90 / 180;
+        return {
+          params: p,
+          q: 'An angle ' + p.A + ' × ' + p.B + ' outside is formed from ' + p.t + ' mm plate with an inside radius of ' + p.IR + ' mm. Find both straight legs, the stretchout of the bend (1 decimal) and the total to the nearest millimetre.',
+          answers: [A({ label: 'Leg A', unit: 'mm', value: a, kind: 'int' }), A({ label: 'Leg B', unit: 'mm', value: b, kind: 'int' }), A({ label: 'Bend', unit: 'mm', value: so, dp: 1 }), A({ label: 'Total', unit: 'mm', value: a + b + so, dp: 0, tol: 0.5 })],
+          steps: ['A radius is given: Rule 3, whatever the thickness.', 'Each leg next to the bend loses t + IR = ' + p.t + ' + ' + p.IR + ' = ' + (p.t + p.IR) + '.', 'A = ' + p.A + ' − ' + (p.t + p.IR) + ' = ' + a + ' mm, B = ' + p.B + ' − ' + (p.t + p.IR) + ' = ' + b + ' mm.', 'MR = IR + t ÷ 2 = ' + p.IR + ' + ' + cd(p.t / 2) + ' = ' + cd(mr) + ' mm.', 'Bend S.O. = π × MR × 90 ÷ 180 = π × ' + cd(mr) + ' × 90 ÷ 180 = ' + cd(so) + ' → ' + num(so, 1) + ' mm.', 'Total = ' + a + ' + ' + b + ' + ' + num(so, 1) + ' = ' + cd(a + b + so) + ' → ' + num(a + b + so, 0) + ' mm.'],
+          keys: [K('Leg A', p.A + ' − ( ' + p.t + ' + ' + p.IR + ' ) =', a), K('Bend', '( ' + p.IR + ' + ' + p.t + ' ÷ 2 ) × π × 90 ÷ 180 =', so), K('Total', '( ' + p.A + ' − ( ' + p.t + ' + ' + p.IR + ' ) ) + ( ' + p.B + ' − ( ' + p.t + ' + ' + p.IR + ' ) ) + ( ' + p.IR + ' + ' + p.t + ' ÷ 2 ) × π × 90 ÷ 180 =', a + b + so)],
+          fig: form('An angle ' + p.A + ' by ' + p.B + ' outside with an inside radius of ' + p.IR + ', ' + p.t + ' millimetre plate', 'LR', { a: p.A, b: p.B, r: 'IR ' + p.IR, lines: [p.t + ' mm plate, Rule 3', 'MR = IR + t ÷ 2', 'Total = ? mm'] })
+        };
+      } },
+      { id: 'm186', level: 2, pi: 'calc', title: 'Rule 3: a shell rolled through an angle', gen: function (r, fx) {
+        var p = fx || { IR: ri(r, 30, 150) * 10, t: pick(r, [6, 8, 10, 12, 16, 20, 25]), deg: pick(r, [45, 60, 90, 120, 130, 135, 150, 180]) };
+        var mr = p.IR + p.t / 2, so = PI * mr * p.deg / 180;
+        return {
+          params: p,
+          q: 'A shell is rolled from ' + p.t + ' mm plate to an inside radius of ' + p.IR + ' mm through ' + p.deg + '°. Find the mean radius and the stretchout to the nearest millimetre.',
+          answers: [A({ label: 'MR', unit: 'mm', value: mr, dp: 1 }), A({ label: 'Stretchout', unit: 'mm', value: so, dp: 0, tol: 0.5 })],
+          steps: ['A rolled shell is one radius and no straight legs: Rule 3.', 'MR = IR + t ÷ 2 = ' + p.IR + ' + ' + cd(p.t / 2) + ' = ' + cd(mr) + ' mm.', 'S.O. = π × MR × angle ÷ 180 = π × ' + cd(mr) + ' × ' + p.deg + ' ÷ 180 = ' + cd(so) + ' mm.', 'Check: the full mean circle π × ' + cd(2 * mr) + ' = ' + cd(PI * 2 * mr) + ', times ' + p.deg + '/360 gives the same.', 'Rounded: ' + num(so, 0) + ' mm.'],
+          keys: [K('MR', p.IR + ' + ' + p.t + ' ÷ 2 =', mr), K('Stretchout', '( ' + p.IR + ' + ' + p.t + ' ÷ 2 ) × π × ' + p.deg + ' ÷ 180 =', so)],
+          fig: form('A shell rolled to an inside radius of ' + p.IR + ' millimetres through ' + p.deg + ' degrees', 'arc', { deg: p.deg, r: 'IR ' + p.IR, lines: [p.t + ' mm plate, Rule 3', 'MR = IR + t ÷ 2', 'Stretchout = ? mm'] })
+        };
+      } }
+    ]
+  });
+
   function sixteenths(x) {
     var w = Math.floor(x), s = (x - w) * 16, k = Math.round(s), out = ['Keep the whole inches: ' + w + '".', 'Multiply the decimal part by 16: ' + key(x - w) + ' × 16 = ' + cd(s) + '. Round to ' + k + '.'];
     if (k === 16) out.push('16/16 is 1 more inch: ' + (w + 1) + '".');
