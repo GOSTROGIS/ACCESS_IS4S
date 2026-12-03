@@ -25,6 +25,8 @@ function inch(x, feet) {
 const tab = (head, rows) => '<table class="pk-tab"><thead><tr>' + head.map(h => '<th>' + esc(h) + '</th>').join('') +
   '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map((c, i) => '<td>' + (i === r.length - 1 ? '<strong>' + esc(c) + '</strong>' : esc(c)) + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
 const note = t => '<p class="note">' + esc(t) + '</p>';
+/* A part that is not settled yet: shown at the top of its section and on the section's nav link. */
+const flag = t => '<p class="fp-flag" role="note"><strong>⚑ Needs to be revisited.</strong> ' + esc(t) + '</p>';
 const p = t => '<p>' + esc(t) + '</p>';
 const RULE = {
   tb01: 'No forming here: burn lengths and area only.',
@@ -299,6 +301,7 @@ function elbow() {
   const br = phi => 200 - Math.sqrt(rh * rh - Math.pow(rb * Math.sin(rad(phi)), 2));
   const bcd = 219, ch = bcd * Math.sin(rad(22.5)), hx = bcd / 2 * Math.cos(rad(22.5)), hy = bcd / 2 * Math.sin(rad(22.5));
   return sec('elbow', '3 piece elbow 4087 / job 5160 (300W, all 3 mm plate)',
+    flag('The branch fit-up is left to the instructor (note 7), so the To Be Calculated 300, and the branch lengths that come from it, are worked on an assumption: the branch on the centre line of the horizontal leg. Confirm the fit-up with the instructor and update this section.') +
     p('278 OD, rolled from 3 mm plate. The centre lines turn on R300: the 300 from the down leg centre line to the end face, and the small square at the corner marks the bend centre. Three pieces make two cuts of 22.5° each: two end pieces of 22.5° and a middle piece of 45°.') +
     tab(['Size', 'Worked', 'Answer'], [
       ['Stretchout (mean dia)', 'π × (278 − 3)', f(so, 1) + ' mm'],
@@ -436,7 +439,7 @@ function practice() {
 }
 
 const NAV = [['practice', 'Practice exercises'], ['tb01', 'Burning plate'], ['guard', 'Coupling guard'], ['rings', 'Rings'], ['saddle', 'Tank saddle'], ['frame', 'Angle frame'],
-  ['post', 'Angle post'], ['divider', 'Load divider'], ['handrail', 'Handrail'], ['stairs', 'Stairs'], ['pipe1', 'Pipe project 1'], ['elbow', '3 piece elbow']];
+  ['post', 'Angle post'], ['divider', 'Load divider'], ['handrail', 'Handrail'], ['stairs', 'Stairs'], ['pipe1', 'Pipe project 1'], ['elbow', '3 piece elbow ⚑']];
 
 module.exports = {
   nav: NAV,
