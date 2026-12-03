@@ -1,7 +1,7 @@
 """Adds the tool tray (Steel Trades practical TT-01, Metal Fabricator Intake 140) to Shape Canvas.
 
-- The engine gets the 'tool-tray' solid from tool-tray-shape.js: 3D model, flat pattern with sizes A to N,
-  and the worked mean-line calculations in mm and inches (nearest 1/16"). The same engine text goes into the
+- The engine gets the 'tool-tray' and 'j-hook' solids (tool-tray-shape.js, j-hook-shape.js). The tool tray from tool-tray-shape.js: 3D model, flat pattern with sizes A to N,
+  and the worked calculations by the shop rule (inside legs up to 3/8") in mm and inches (nearest 1/16"). The same engine text goes into the
   vendor copy used by the book and exam builds.
 - Break into basic shapes: a net panel may list 'parts', so a gable end breaks into a rectangle and a trapezoid
   while its fold lines stay right. New panel names: Base, Side wall, Hem, Gable end.
@@ -16,7 +16,9 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 PAGE = ROOT / 'skills/numeracy/shape-canvas/index.html'
 VENDOR = ROOT / 'source/canvas/src/vendor/shapes-engine.js'
-SHAPE = (pathlib.Path(__file__).parent / 'tool-tray-shape.js').read_text(encoding='utf-8')
+HERE = pathlib.Path(__file__).parent
+BLOCKS = [('  /* ---- tool tray:', (HERE / 'tool-tray-shape.js').read_text(encoding='utf-8')),
+          ('  /* ---- J-hook:', (HERE / 'j-hook-shape.js').read_text(encoding='utf-8'))]
 ANCHOR = '  function capGeo(p) {'
 
 
@@ -27,18 +29,24 @@ def sub(s, old, new):
 
 
 def add_shape(s):
-    start = s.find('  /* ---- tool tray:')
-    if start >= 0:
-        end = s.index(ANCHOR, start)
-        return s[:start] + SHAPE + s[end:]
-    return sub(s, ANCHOR, SHAPE + ANCHOR)
+    """Each shape block sits just before ANCHOR, in BLOCKS order. A block already there is replaced."""
+    for mark, _ in BLOCKS:
+        start = s.find(mark)
+        if start >= 0:
+            s = s[:start] + s[s.index(ANCHOR, start):]
+    return sub(s, ANCHOR, ''.join(text for _, text in BLOCKS) + ANCHOR)
+
+
+ROLES_OLD = "  var ROLE = { lat: 'Side', base: 'End', top: 'Top', bottom: 'Base', wall: 'Side wall', hem: 'Hem', gable: 'Gable end' };"
+ROLES = ("  var ROLE = { lat: 'Side', base: 'End', top: 'Top', bottom: 'Base', wall: 'Side wall', hem: 'Hem', gable: 'Gable end',\n"
+         "    lip: 'Lip', 'top-leg': 'Top leg', upright: 'Upright leg', roll: 'Roll' };")
 
 
 def pieces(s):
     if 'function flatPanels(' in s:
-        return s
+        return s.replace(ROLES_OLD, ROLES)
     s = sub(s, "  var ROLE = { lat: 'Side', base: 'End', top: 'Top' };",
-            "  var ROLE = { lat: 'Side', base: 'End', top: 'Top', bottom: 'Base', wall: 'Side wall', hem: 'Hem', gable: 'Gable end' };\n"
+            ROLES + "\n"
             "  /* a panel may list parts: the basic shapes it is made of (a gable end is a rectangle and a trapezoid).\n"
             "     The net keeps the whole panel, so its fold lines stay right; the pieces are the parts. */\n"
             "  function flatPanels(list) {\n"

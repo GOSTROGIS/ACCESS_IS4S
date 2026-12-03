@@ -3,13 +3,16 @@
      gable ends, each with a hole for the 1" tube handle. x runs along the length, z across, y up.
      The walls run the full length and the gables sit between them, as the end view shows. Each plate is its own
      slab t thick, so the hidden-line test works on every face.
-     Flat pattern by the mean line (the middle of the sheet): a bend gives back t/2 on each side, so every 90° bend
-     takes 1 × t off the outside sizes, and the 180° hem takes t/2 off its leg.
+     Flat pattern by the shop rule: 16 ga is under 3/8", so add the inside legs. Each leg loses 1 × t at every
+     side that has a bend (the hem too).
      Sizes A to N are the letters on the flat pattern sheet. The hem width n is not on the drawing: 12 mm is an
      estimate read from the flat pattern, to be confirmed. */
-  function trayFlat(p) {
-    var t = p.t, C = p.w - t, D = p.l - t, Wm = p.h - t, N = p.n - t / 2, I = Wm + N, J = p.h - t / 2, G = p.p - t / 2, H = p.c - t / 2;
-    return { C: C, D: D, Wm: Wm, N: N, I: I, J: J, G: G, H: H, K: p.p - p.c, L: p.d, M: p.m, A: D + 2 * G, B: C + 2 * I, E: D + 2 * H, F: D + 2 * J };
+  /* The shop rule (Intake 140, lesson 7): plate up to 3/8" thick, add the inside legs. 7/16" or more, add the mean legs.
+     k = 1 for inside legs (take 1 × t off each side that has a bend), k = 1/2 for mean legs. toIn: inches per unit. */
+  function formK(t, u) { var toIn = { in: 1, mm: 1 / 25.4, cm: 1 / 2.54, m: 1000 / 25.4, ft: 12 }[u || 'mm'] || 1 / 25.4; return t * toIn <= 0.375 + 1e-9 ? 1 : 0.5; }
+  function trayFlat(p, u) {
+    var t = p.t, k = formK(t, u), C = p.w - 2 * k * t, D = p.l - 2 * k * t, Wm = p.h - 2 * k * t, N = p.n - k * t, I = Wm + N, J = p.h - k * t, G = p.p - k * t, H = p.c - k * t;
+    return { k: k, C: C, D: D, Wm: Wm, N: N, I: I, J: J, G: G, H: H, K: p.p - p.c, L: p.d, M: p.m, A: D + 2 * G, B: C + 2 * I, E: D + 2 * H, F: D + 2 * J };
   }
   /* half-width of a gable at height y (outside sizes) */
   function trayHalf(p, y) {
@@ -84,7 +87,7 @@
     },
     hl: { V: ['all'], SA: ['all'] },
     calc: function (p, u) {
-      var t = p.t, f = trayFlat(p), toMM = { mm: 1, cm: 10, m: 1000, in: 25.4, ft: 304.8 }[u] || 1;
+      var t = p.t, f = trayFlat(p, u), k2 = f.k === 1 ? '2 × t' : 't', k1 = f.k === 1 ? 't' : 't ÷ 2', toMM = { mm: 1, cm: 10, m: 1000, in: 25.4, ft: 304.8 }[u] || 1;
       var it = function (name, sym, formula, substs, val, key, up) {
         var o = item(name, sym, formula, substs, val, u, 1, key);
         o.lines.push(sym + ' ≈ ' + fmt(Math.round(val * toMM)) + ' mm, or ' + trayIn(val * toMM, up) + (up ? ' (rounded up to the next 1/16", so the tube clears)' : ' to the nearest 1/16"'));
@@ -93,30 +96,30 @@
       var gArea = f.C * f.J + (f.C + f.M) / 2 * (f.G - f.J), SA = f.C * f.D + 2 * f.D * f.I + 2 * gArea, holes = 2 * PI * p.d * p.d / 4;
       return [it('A: overall length of the blank, tab to tab', 'A', 'D + 2 × G', [v(f.D) + ' + 2 × ' + v(f.G)], f.A),
         it('B: overall width of the blank, hem edge to hem edge', 'B', 'C + 2 × I', [v(f.C) + ' + 2 × ' + v(f.I)], f.B),
-        it('C: width of the base between the side bend lines', 'C', 'w − t', [v(p.w) + ' − ' + v(t)], f.C),
-        it('D: length of the base between the end bend lines', 'D', 'l − t', [v(p.l) + ' − ' + v(t)], f.D),
+        it('C: width of the base between the side bend lines', 'C', 'w − ' + k2, [v(p.w) + ' − ' + (f.k === 1 ? '2 × ' : '') + v(f.k === 1 ? t : t)], f.C),
+        it('D: length of the base between the end bend lines', 'D', 'l − ' + k2, [v(p.l) + ' − ' + (f.k === 1 ? '2 × ' : '') + v(t)], f.D),
         it('E: hole centre to hole centre', 'E', 'D + 2 × H', [v(f.D) + ' + 2 × ' + v(f.H)], f.E),
         it('F: start of slope to start of slope', 'F', 'D + 2 × J', [v(f.D) + ' + 2 × ' + v(f.J)], f.F),
-        it('G: end bend line to the tab', 'G', 'p − t ÷ 2', [v(p.p) + ' − ' + v(t) + ' ÷ 2'], f.G),
-        it('H: end bend line to the hole centre', 'H', 'c − t ÷ 2', [v(p.c) + ' − ' + v(t) + ' ÷ 2'], f.H),
-        it('I: side flange, base bend line to the hem edge', 'I', '(h − t) + N', ['(' + v(p.h) + ' − ' + v(t) + ') + ' + v(f.N)], f.I),
-        it('J: end bend line to the start of the slope', 'J', 'h − t ÷ 2', [v(p.h) + ' − ' + v(t) + ' ÷ 2'], f.J),
+        it('G: end bend line to the tab', 'G', 'p − ' + k1, [v(p.p) + ' − ' + v(t) + (f.k === 1 ? '' : ' ÷ 2')], f.G),
+        it('H: end bend line to the hole centre', 'H', 'c − ' + k1, [v(p.c) + ' − ' + v(t) + (f.k === 1 ? '' : ' ÷ 2')], f.H),
+        it('I: side flange, base bend line to the hem edge', 'I', '(h − ' + k2 + ') + N', ['(' + v(p.h) + ' − ' + (f.k === 1 ? '2 × ' : '') + v(t) + ') + ' + v(f.N)], f.I),
+        it('J: end bend line to the start of the slope', 'J', 'h − ' + k1, [v(p.h) + ' − ' + v(t) + (f.k === 1 ? '' : ' ÷ 2')], f.J),
         it('K: hole centre to the tab', 'K', 'p − c', [v(p.p) + ' − ' + v(p.c)], f.K),
         it('L: hole diameter', 'L', 'd', [v(p.d)], f.L, 'L', true),
         it('M: tab width', 'M', 'm', [v(p.m)], f.M),
-        it('N: hem bend line to the hem edge', 'N', 'n − t ÷ 2', [v(p.n) + ' − ' + v(t) + ' ÷ 2'], f.N),
+        it('N: hem bend line to the hem edge', 'N', 'n − ' + k1, [v(p.n) + ' − ' + v(t) + (f.k === 1 ? '' : ' ÷ 2')], f.N),
         item('Sheet area of the flat pattern (before the holes)', 'SA', 'C × D + 2 × D × I + 2 × (C × J + (C + M) ÷ 2 × (G − J))',
           [v(f.C) + ' × ' + v(f.D) + ' + 2 × ' + v(f.D) + ' × ' + v(f.I) + ' + 2 × (' + v(f.C) + ' × ' + v(f.J) + ' + (' + v(f.C) + ' + ' + v(f.M) + ') ÷ 2 × (' + v(f.G) + ' − ' + v(f.J) + '))'], SA, u, 2),
         item('Two holes', 'Ah', '2 × π × d² ÷ 4', ['2 × π × ' + v(p.d) + '² ÷ 4'], holes, u, 2),
         item('Volume of steel (sheet area less the holes, × t)', 'V', '(SA − Ah) × t', ['(' + v(SA) + ' − ' + v(holes) + ') × ' + v(t)], (SA - holes) * t, u, 3)];
     },
-    notes: ['Mean line: each 90° bend takes 1 × t off the outside sizes (t ÷ 2 from each leg), and the 180° hem takes t ÷ 2 off its leg. Round each answer to the nearest mm only at the end.',
+    notes: ['Shop rule: plate up to 3/8" thick, add the inside legs. Each leg loses 1 × t at every side that has a bend, the hem too. (7/16" or thicker: the mean legs, t ÷ 2 a side.) Round each answer to the nearest mm only at the end.',
       'The hem width n is not given on the drawing. 12 mm is an estimate read from the flat pattern. Change n when the real size is known, and N, I and B follow.',
       'The hole d must clear the 1" (25.4 mm) tube, so 26 mm (1 1/16") is used.'],
     layout: function (p, u) { return this.calc(p, u).slice(0, 14); },
     layoutNotes: ['Bend the hems first, then the side walls, then the gable ends. Weld the four corners.'],
     net: function (p) {
-      var f = trayFlat(p), C = f.C, D = f.D, X = D / 2, Y = C / 2, n = 128, r = p.d / 2;
+      var f = trayFlat(p, 'mm'), C = f.C, D = f.D, X = D / 2, Y = C / 2, n = 128, r = p.d / 2;
       var rect = function (x0, y0, x1, y1) { return [[x0, y0], [x1, y0], [x1, y1], [x0, y1]]; };
       var gable = function (s) {
         var xb = s * X, xj = s * (X + f.J), xg = s * (X + f.G), b = f.M / 2;
