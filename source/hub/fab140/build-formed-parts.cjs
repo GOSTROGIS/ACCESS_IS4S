@@ -71,7 +71,7 @@ const page = `<!doctype html>
 <link rel="stylesheet" href="../../../../brand/site.css">
 <link rel="stylesheet" href="../study-guides/guide.css">
 <link rel="stylesheet" href="course.css">
-<style>.fp-pair{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;align-items:center}.fp-fig{margin:0}.fp-fig svg{width:100%;height:auto}a.g-btn{display:inline-block;text-decoration:none;font-weight:600;margin-right:8px}@media (max-width:768px){.fp-pair{grid-template-columns:1fr}}</style>
+<style>.fp-pair{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;align-items:center}.fp-fig{margin:0}.fp-sk{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin:12px 0}.fp-sk .fp-fig{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:6px}.fp-fig svg{width:100%;height:auto}a.g-btn{display:inline-block;text-decoration:none;font-weight:600;margin-right:8px}@media (max-width:768px){.fp-pair,.fp-sk{grid-template-columns:1fr}}</style>
 </head>
 <body class="guide">
 <header class="site-head">

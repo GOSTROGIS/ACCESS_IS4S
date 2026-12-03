@@ -83,6 +83,8 @@ function couplingGuard() {
       ['Whole wrapper (one piece)', '2 × ' + f(half, 2), f(2 * half, 2) + ' mm → ' + mm(2 * half)],
       ['End plate area', '200 × 300 − corners − opening', Math.round(endA) + ' mm²'],
       ['Mass, 2 end plates + wrapper', '7.85 kg/dm³', f(2 * kgEnd + kgWrap, 2) + ' kg']]) +
+    sketches([sketch([{ seg: flange - t, lab: String(flange - t) }, { bend: 'UP 90°' }, { seg: leg - t, lab: String(leg - t) }, { roll: PI * mr / 2, lab: f(PI * mr / 2, 1) }, ].map(it => it.roll ? Object.assign(it, { note: 'ROLL UP 90° TO 100 IR' }) : it),
+      { width: len, wLab: String(len), total: f(half, 1) + ' → ' + Math.round(half), title: 'Wrapper half', req: "2 REQ'D 3 PL" })]) +
     note('The shaft opening centre is not dimensioned. It is taken at 200 up, under the R100 centre. The 30° top bevel is left out of the stretchout.'));
 }
 
@@ -151,6 +153,7 @@ function anglePost() {
       ['pa (2 reqd)', '4 holes 80 c/c + 2 × 30 ED', 'PL 140 × 140 × 3'],
       ['pb (1 reqd)', '3 holes @ 80, 11 mm, ED 30', '30 + 80 + 80 + 30 = 220 long'],
       ['Brace slope', 'tan⁻¹(235 ÷ 250)', f(Math.atan2(235, 250) * 180 / PI, 1) + '°']]) +
+    sketches([sketch([{ seg: 97, lab: '97' }, { bend: 'UP 90°' }, { seg: 97, lab: '97' }], { width: 826, wLab: '826', total: '194', title: 'ma, formed L 100 × 3 × 100', req: "1 REQ'D 3 PL (R and L hand)" })]) +
     note('pa and pb are worked from "ED 30 mm UNO" and the 80 c/c holes. pb width and the mb sizes are not readable in the photo of this sheet. A flat scan of the sheet would let them be finished.'));
 }
 
@@ -280,6 +283,45 @@ function rules() {
     p('Read back: MD = OD − t. Use the mean line for anything that gets rolled or bent.');
 }
 
+
+/* Flat plate sketch, the way the learning guide draws it: bend lines with witness marks (◇) at both
+   edges, UP or DOWN on each line, a shaded band for a rolled section, the legs dimensioned along the
+   bottom, the stretchout on top and the width on the side. items: {seg, lab} | {bend: 'UP 90°'} | {roll, lab, note} */
+let skN = 0;
+function sketch(items, o) {
+  const id = 'da' + (++skN), W = 560, L = 44, R = 64, total = items.reduce((a, it) => a + (it.seg || it.roll || 0), 0);
+  const sc = (W - L - R) / total, H = Math.max(70, Math.min(150, o.width * sc)), T = 62, B = T + H;
+  const x = v => L + v * sc, dia = (cx, cy) => '<path d="M' + cx + ' ' + (cy - 6) + 'l5 6l-5 6l-5 -6z" fill="var(--surface)" stroke="var(--red)" stroke-width="1.4"/>';
+  let pos = 0, out = '';
+  const dimsTxt = [];
+  items.forEach(it => {
+    if (it.bend) {
+      out += '<line x1="' + x(pos) + '" y1="' + T + '" x2="' + x(pos) + '" y2="' + B + '" stroke="var(--red)" stroke-width="1.4"/>' + dia(x(pos), T) + dia(x(pos), B) +
+        '<text x="' + (x(pos) + 4) + '" y="' + (T + H / 2) + '" font-size="13" fill="var(--red)" transform="rotate(-90 ' + (x(pos) + 4) + ' ' + (T + H / 2) + ')" text-anchor="middle" dy="10">' + esc(it.bend) + '</text>';
+      return;
+    }
+    const len = it.seg || it.roll;
+    if (it.roll) {
+      out += '<rect x="' + x(pos) + '" y="' + T + '" width="' + len * sc + '" height="' + H + '" fill="var(--gold-tint)" stroke="var(--red)" stroke-dasharray="5 3"/>' +
+        dia(x(pos), T) + dia(x(pos), B) + dia(x(pos + len), T) + dia(x(pos + len), B) +
+        '<text x="' + (x(pos) + len * sc / 2) + '" y="' + (T + H / 2) + '" font-size="13" text-anchor="middle" fill="var(--ink)">' + esc(it.note) + '</text>';
+    }
+    dimsTxt.push([pos, pos + len, it.lab]);
+    pos += len;
+  });
+  const dimLine = (a, b, y, lab) => '<line x1="' + x(a) + '" y1="' + y + '" x2="' + x(b) + '" y2="' + y + '" stroke="var(--muted)" marker-start="url(#' + id + ')" marker-end="url(#' + id + ')"/>' +
+    '<text x="' + (x(a) + x(b)) / 2 + '" y="' + (y - 4) + '" font-size="13" text-anchor="middle" fill="var(--ink)">' + esc(lab) + '</text>';
+  let dims = dimsTxt.map(d => dimLine(d[0], d[1], B + 24, d[2])).join('');
+  dims += dimLine(0, total, T - 12, o.total);
+  dims += '<line x1="' + (W - R + 18) + '" y1="' + T + '" x2="' + (W - R + 18) + '" y2="' + B + '" stroke="var(--muted)" marker-start="url(#' + id + ')" marker-end="url(#' + id + ')"/>' +
+    '<text x="' + (W - R + 24) + '" y="' + (T + H / 2 + 4) + '" font-size="13" fill="var(--ink)">' + esc(o.wLab) + '</text>';
+  return '<figure class="fp-fig" role="img" aria-label="' + esc('Flat plate for ' + o.title + ': ' + o.total) + '"><svg viewBox="0 0 ' + W + ' ' + (B + 44) + '" xmlns="http://www.w3.org/2000/svg" font-family="var(--font-body, Arial, sans-serif)">' +
+    '<defs><marker id="' + id + '" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--muted)"/></marker></defs>' +
+    '<rect x="' + L + '" y="' + T + '" width="' + total * sc + '" height="' + H + '" fill="var(--surface)" stroke="var(--ink)" stroke-width="1.6"/>' +
+    out + '<text x="' + L + '" y="16" font-size="13" font-weight="700" fill="var(--ink)">' + esc(o.title) + '  ·  ' + esc(o.req) + '</text>' + dims + '</svg></figure>';
+}
+const sketches = list => '<div class="fp-sk">' + list.join('') + '</div>';
+
 /* ---------- Practice exercises 1 to 3 (C-53 to C-55), worked by the rules ---------- */
 function practice() {
   const r1 = (outs, t, bends) => outs.map((o, i) => o - t * bends[i]);          /* rule 1, bends per leg */
@@ -314,11 +356,29 @@ function practice() {
     ['4) C 5 × 13 × 14 1/2, 3 IR at the bottom, 3/8", 9 1/4 long', 'Rule 1 at the top, Rule 3 at the radius', '4 5/8 + 9 1/4 + ' + f(p4[2], 3) + ' + 11 1/8', inch(sum(p4), true), '9 1/4 × 3/8 × ' + inch(sum(p4), true)],
     ['5) 75 flange, 110 to the radius, 90 IR through 125°, 120 straight, 12 mm, 320 long', 'Rule 2 at the top, Rule 3 at the radius', '69 + 104 + ' + f(p5[2], 1) + ' + 120', mm(sum(p5)), '320 × 12 × ' + Math.round(sum(p5))],
     ['6) 70, 240, 90 IR, 310, 40 IR, 180, 64, 3 mm, 365 long', 'Rule 1 at the flanges, Rule 3 at the radii', '67 + 144 + ' + f(p6[2], 1) + ' + 174 + ' + f(p6[4], 1) + ' + 134 + 61', mm(sum(p6)), '365 × 3 × ' + Math.round(sum(p6))]];
+  const mmL = v => Math.round(v) + '', inL = v => inch(v), inF = v => inch(v, true);
+  const flat = (parts, bends, lab) => parts.reduce((a, v, i) => a.concat(i ? [{ bend: bends[i - 1] }] : [], [{ seg: v, lab: lab(v) }]), []);
+  const sk1 = [
+    sketch(flat([44, 44], ['UP 90°'], mmL), { width: 200, wLab: '200', total: '88', title: 'Ex 1 · 1', req: "1 REQ'D 6 PL" }),
+    sketch(flat([2.125, 2.125], ['UP 90°'], inL), { width: 14, wLab: '1\'-2"', total: inL(4.25), title: 'Ex 1 · 2', req: "1 REQ'D 3/8 PL" }),
+    sketch(flat([52, 134, 52], ['UP 90°', 'UP 90°'], mmL), { width: 300, wLab: '300', total: '238', title: 'Ex 1 · 3', req: "1 REQ'D 8 PL" }),
+    sketch(flat([2.875, 5.75, 2.875], ['UP 90°', 'DOWN 90°'], inL), { width: 17.5, wLab: '1\'-5 1/2"', total: inL(11.5), title: 'Ex 1 · 4', req: "1 REQ'D 1/8 PL" }),
+    sketch(flat([105, 90, 65], ['UP 90°', 'UP 90°'], mmL), { width: 210, wLab: '210', total: '260', title: 'Ex 1 · 5', req: "1 REQ'D 5 PL" }),
+    sketch(flat([1.75, 4.25, 8.25, 4.25, 1.75], ['DOWN 90°', 'UP 90°', 'UP 90°', 'DOWN 90°'], inL), { width: 27, wLab: '2\'-3"', total: inF(20.25), title: 'Ex 1 · 6', req: "1 REQ'D 1/8 PL" })];
+  const sk3 = [
+    sketch(flat([94, 153, 134], ['UP 90°', 'DOWN 90°'], mmL), { width: 300, wLab: '300', total: '381', title: 'Ex 3 · 1', req: "1 REQ'D 6 PL" }),
+    sketch([{ seg: p2[0], lab: inL(p2[0]) }, { roll: p2[1], lab: inL(p2[1]), note: 'ROLL UP 90° TO 5 1/2 IR' }, { seg: p2[2], lab: inL(p2[2]) }], { width: 28, wLab: '2\'-4"', total: inF(sum(p2)), title: 'Ex 3 · 2', req: "1 REQ'D 1/4 PL" }),
+    sketch([{ roll: arc(950, 12, 130), lab: mmL(arc(950, 12, 130)), note: 'ROLL 130° TO 950 IR' }], { width: 1550, wLab: '1550', total: mmL(arc(950, 12, 130)), title: 'Ex 3 · 3', req: "1 REQ'D 12 PL" }),
+    sketch([{ seg: p4[0], lab: inL(p4[0]) }, { bend: 'UP 90°' }, { seg: p4[1], lab: inL(p4[1]) }, { roll: p4[2], lab: inL(p4[2]), note: 'ROLL UP 90° TO 3 IR' }, { seg: p4[3], lab: inL(p4[3]) }], { width: 9.25, wLab: '9 1/4"', total: inF(sum(p4)), title: 'Ex 3 · 4', req: "1 REQ'D 3/8 PL" }),
+    sketch([{ seg: p5[0], lab: mmL(p5[0]) }, { bend: 'UP 90°' }, { seg: p5[1], lab: mmL(p5[1]) }, { roll: p5[2], lab: mmL(p5[2]), note: 'ROLL DOWN 125° TO 90 IR' }, { seg: p5[3], lab: mmL(p5[3]) }], { width: 320, wLab: '320', total: mmL(sum(p5)), title: 'Ex 3 · 5', req: "1 REQ'D 12 PL" }),
+    sketch([{ seg: p6[0], lab: mmL(p6[0]) }, { bend: 'DOWN 90°' }, { seg: p6[1], lab: mmL(p6[1]) }, { roll: p6[2], lab: mmL(p6[2]), note: 'UP 90° · 90 IR' }, { seg: p6[3], lab: mmL(p6[3]) }, { roll: p6[4], lab: mmL(p6[4]), note: 'UP 90° · 40 IR' }, { seg: p6[5], lab: mmL(p6[5]) }, { bend: 'DOWN 90°' }, { seg: p6[6], lab: mmL(p6[6]) }], { width: 365, wLab: '365', total: mmL(sum(p6)), title: 'Ex 3 · 6', req: "1 REQ'D 3 PL" })];
   return sec('practice', 'Practice exercises 1 to 3, worked by the rules',
     p('From the learning guide, pages C-53 to C-55. Plate sizes are width × thickness × length, the long side last.') +
     '<h3>Practice exercise 1: 90° bends</h3>' + tab(['Shape', 'Rule', 'Legs', 'Stretchout', 'Plate and forming'], e1) +
+    '<h3>Plates before forming, exercise 1</h3>' + sketches(sk1) +
     '<h3>Practice exercise 2: cylinders</h3>' + tab(['Cylinder', 'Mean diameter', 'Worked', 'Stretchout', 'Plate'], e2) +
     '<h3>Practice exercise 3: all rules</h3>' + tab(['Shape', 'Rule', 'Worked', 'Stretchout', 'Plate'], e3) +
+    '<h3>Plates before forming, exercise 3</h3>' + sketches(sk3) +
     note('Checks: exercise 1 numbers 1, 2, 3 and 6 match the answer sheet and the class notes (88, 4 1/4", 238, 1\'-8 1/4"). Read from the sketches, so check them: on exercise 1 number 5 the small return at the bottom is taken as the end of the 70 leg. On exercise 3 number 2 the 5 1/2" is taken as the inside radius and the 17\' as 17". On number 4 the 5\' is taken as a 5" top flange. On number 5 the 110 runs to where the radius starts and the 120 from there to the end. On number 6 the 90 IR is the left corner and the 40 IR the right one. Exercise 2 number 1 gives no thickness.'));
 }
 
