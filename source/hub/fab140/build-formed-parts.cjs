@@ -8,6 +8,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '../../..');
 const S = require(path.join(ROOT, 'source/canvas/src/vendor/shapes-engine.js'));
 const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'presets.json'), 'utf8'));
+const SHOP = require(path.join(__dirname, 'shop-drawings.cjs'));
 const OUT = path.join(ROOT, 'programs/metal-fabrication/intake-140/course/formed-parts.html');
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -82,13 +83,14 @@ const page = `<!doctype html>
   </div>
 </header>
 <main class="wrap">
-<p class="goal">Work the flat pattern of a formed part, then see it fold up in 3D.</p>
-<ul class="mod-nav"><li><a href="#rule">The rule</a></li><li><a href="#tray">Tool tray TT-01</a></li><li><a href="#hook">J-hook-001</a></li></ul>
+<p class="goal">Work the flat pattern of a formed part, then see it fold up in 3D. Then every first-year shop drawing, worked.</p>
+<ul class="mod-nav"><li><a href="#rule">The rule</a></li><li><a href="#tray">Tool tray TT-01</a></li><li><a href="#hook">J-hook-001</a></li>${SHOP.nav.map(n => '<li><a href="#' + n[0] + '">' + n[1] + '</a></li>').join('')}</ul>
 <section id="rule"><h2>The shop rule</h2>
 <p>Plate up to 3/8" thick: add the <strong>inside legs</strong>. 7/16" or thicker: add the mean legs. A leg loses 1 × t at every side that has a bend.</p>
 <p>A radiused or rolled section is worked on the mean radius: MR = IR + t ÷ 2, and B = π × MR × angle ÷ 180. Round to the nearest mm or 1/16" only at the end. See <a href="../study-guides/lesson-07-formed-plate.html">lesson 7, formed plate</a>.</p></section>
 ${tray()}
 ${hook()}
+${SHOP.html()}
 </main>
 <footer class="site-foot">
   <div class="wrap">
