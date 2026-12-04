@@ -387,6 +387,12 @@ def build_hub():
                        [('Trade page', 'programs/metal-fabrication/'), ('Intake 140', 'programs/metal-fabrication/intake-140/'),
                         ('Course modules', 'programs/metal-fabrication/intake-140/course/index.html'),
                         ('Study guides', 'programs/metal-fabrication/intake-140/study-guides/index.html')])
+                + card('Welding', 'programs/welding/',
+                       'The welder trade in BC, what Welder Foundation covers line by line, and the shared welding and math tools.',
+                       [('Trade page', 'programs/welding/'), ('Intake 143', 'programs/welding/intake-143/')])
+                + card('Asphalt Paving', 'programs/asphalt-paving/',
+                       'The asphalt paving/laydown technician trade in BC, what the training covers, the endorsements and the math tools.',
+                       [('Trade page', 'programs/asphalt-paving/'), ('Intake 144', 'programs/asphalt-paving/intake-144/')])
                 + '</div></section>')
     body = (f'<section><h2>The nine skills</h2><div class="grid">{"".join(cards)}</div></section>'
             + books_section('') + tools_section() + programs)
