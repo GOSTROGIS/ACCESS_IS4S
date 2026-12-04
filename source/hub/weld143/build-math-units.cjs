@@ -217,5 +217,6 @@ ${u.script}
   fs.writeFileSync(path.join(OUTDIR, u.file), page);
   console.log('wrote', path.relative(ROOT, path.join(OUTDIR, u.file)), page.length, 'bytes');
 };
-[u7, u11].forEach(build);
+const more = require('./units-more.cjs')({ calc, steps, tab, practice, r, D, OUTLINE });
+more.concat([u7, u11]).forEach(build);
 console.log(keyCount, 'key sequences checked on the TI-30Xa engine');
