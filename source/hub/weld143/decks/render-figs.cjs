@@ -11,7 +11,7 @@ async function renderFigs(specs, outDir) {
   const { chromium } = require('playwright');
   fs.mkdirSync(outDir, { recursive: true });
   const site = fs.readFileSync(path.join(ROOT, 'brand/site.css'), 'utf8');
-  const unit = fs.readFileSync(path.join(ROOT, 'programs/welding/intake-143/math/unit-07-rigging.html'), 'utf8');
+  const unit = fs.readFileSync(path.join(ROOT, 'programs/welding/intake-143/math/unit-12-rigging.html'), 'utf8');
   const css = (unit.match(/<style>([\s\S]*?)<\/style>/) || [])[1] || '';
   const out = new Map();
   const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });

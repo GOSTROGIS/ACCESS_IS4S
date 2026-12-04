@@ -1,5 +1,5 @@
 'use strict';
-/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks). Sequence follows the carpentry intake arc (number, units, measurement, formulas, then angles, Pythagoras and trig late) and SkilledTradesBC Welder A3, A8 and I4: rigging comes after weight, angles and trig.
+/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks). Sequence follows the carpentry intake arc (number, units, measurement, formulas, then angles, Pythagoras and trig late) and SkilledTradesBC Welder A3, A8, I1 and I4; units are numbered in teaching order and rigging comes after weight, angles and trig.
    SCHEDULE is the math and calculation-practice blocks from the Intake 143 timetable (25 Jan to 19 Mar 2027).
    LESSONS holds one entry per block. Every key sequence (k) is played on the TI-30Xa engine by the builder and must
    show v. Answers to practice and check questions go in the speaker notes, as in the Intake 142 decks.
@@ -13,36 +13,36 @@ const SCHEDULE = [
   ['2027-01-29', 1, [['9:00 AM', '10:15 AM', 'Math', 'estim'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'order']]],
   ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'roots'], ['2:15 PM', '3:30 PM', 'Math', 'frac']]],
   ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'fracadd'], ['2:15 PM', '3:30 PM', 'Math', 'fracmul']]],
-  ['2027-02-03', 2, [['2:15 PM', '3:30 PM', 'Math', 'ftin']]],
-  ['2027-02-04', 2, [['12:45 PM', '2:00 PM', 'Math', 'fdp'], ['2:15 PM', '3:30 PM', 'Math', 'avg']]],
-  ['2027-02-05', 2, [['12:45 PM', '2:00 PM', 'Math', 'ratio'], ['2:15 PM', '3:30 PM', 'Math', 'scale']]],
-  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'metric'], ['2:15 PM', '3:30 PM', 'Math', 'gas']]],
-  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'gasuse'], ['2:15 PM', '3:30 PM', 'Math', 'formula']]],
+  ['2027-02-03', 2, [['2:15 PM', '3:30 PM', 'Math', 'fdp']]],
+  ['2027-02-04', 2, [['12:45 PM', '2:00 PM', 'Math', 'avg'], ['2:15 PM', '3:30 PM', 'Math', 'ftin']]],
+  ['2027-02-05', 2, [['12:45 PM', '2:00 PM', 'Math', 'metric'], ['2:15 PM', '3:30 PM', 'Math', 'gas']]],
+  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'gasuse'], ['2:15 PM', '3:30 PM', 'Math', 'ratio']]],
+  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'scale'], ['2:15 PM', '3:30 PM', 'Math', 'formula']]],
   ['2027-02-10', 3, [['12:45 PM', '2:00 PM', 'Math', 'area'], ['2:15 PM', '3:30 PM', 'Math', 'circ']]],
   ['2027-02-11', 3, [['12:45 PM', '2:00 PM', 'Math', 'vol'], ['2:15 PM', '3:30 PM', 'Math', 'nest']]],
   ['2027-02-16', 4, [['12:45 PM', '2:00 PM', 'Math', 'wplate'], ['2:15 PM', '3:30 PM', 'Math', 'wshape']]],
   ['2027-02-17', 4, [['12:45 PM', '2:00 PM', 'Math', 'deposit'], ['2:15 PM', '3:30 PM', 'Math', 'heat']]],
   ['2027-02-19', 4, [['9:00 AM', '10:15 AM', 'Math', 'wps']]],
   ['2027-02-22', 5, [['12:45 PM', '2:00 PM', 'Math', 'chain'], ['2:15 PM', '3:30 PM', 'Math', 'tol']]],
-  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'takeoff'], ['2:15 PM', '3:30 PM', 'Math', 'price']]],
-  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'pan']]],
-  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'angles']]],
-  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'bevel']]],
-  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'gauge'], ['2:15 PM', '3:30 PM', 'Math', 'pyth']]],
-  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'cons'], ['2:15 PM', '3:30 PM', 'Math', 'trig']]],
-  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'fillet'], ['2:15 PM', '3:30 PM', 'Math', 'offset']]],
-  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'sling'], ['2:15 PM', '3:30 PM', 'Math', 'lift']]],
-  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Math', 'markup']]],
-  ['2027-03-08', 7, [['12:45 PM', '2:00 PM', 'Math', 'revA'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixA']]],
-  ['2027-03-09', 7, [['12:45 PM', '2:00 PM', 'Math', 'revB'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixB']]],
-  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'revC'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
+  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'pan'], ['2:15 PM', '3:30 PM', 'Math', 'symread']]],
+  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'symint'], ['2:15 PM', '3:30 PM', 'Math', 'angles']]],
+  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'bevel']]],
+  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'gauge']]],
+  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'pyth'], ['2:15 PM', '3:30 PM', 'Math', 'cons']]],
+  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'trig'], ['2:15 PM', '3:30 PM', 'Math', 'fillet']]],
+  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'symgroove'], ['2:15 PM', '3:30 PM', 'Math', 'offset']]],
+  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'sling']]],
+  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'lift'], ['2:15 PM', '3:30 PM', 'Math', 'takeoff']]],
+  ['2027-03-08', 7, [['12:45 PM', '2:00 PM', 'Math', 'price'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixA']]],
+  ['2027-03-09', 7, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixB']]],
+  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'markup'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
   ['2027-03-11', 7, [['10:30 AM', '12:00 PM', 'Calculation Practice', 'mixD'], ['12:45 PM', '2:00 PM', 'Math', 'revE'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixE']]],
   ['2027-03-16', 8, [['9:00 AM', '10:15 AM', 'Quiz', 'final']]]
 ];
 
 const U = n => 'math/unit-' + String(n).padStart(2, '0') + '-' + {
-  2: 'decimals-percent-average', 3: 'units-and-conversions', 4: 'ratio-and-proportion', 6: 'weight-of-steel', 7: 'rigging',
-  8: 'angles-and-bevels', 9: 'triangles-construction-exponents', 10: 'drawings-layout-tolerances', 11: 'heat-input', 12: 'costing-three-columns' }[n] + '.html';
+  2: 'decimals-percent-average', 3: 'units-and-conversions', 4: 'ratio-and-proportion', 6: 'weight-of-steel', 7: 'heat-input',
+  8: 'drawings-layout-tolerances', 9: 'welding-symbols', 10: 'angles-and-bevels', 11: 'triangles-construction-exponents', 12: 'rigging', 13: 'costing-three-columns' }[n] + '.html';
 
 /* q = question; a = answer (speaker notes); k/v = TI-30Xa keys and the value they must show */
 const LESSONS = {
@@ -206,7 +206,7 @@ const LESSONS = {
     together: { q: 'Three W200x27 columns at 3 m. Total weight?', a: '239.4 kg', k: '3 × 3 × 26.6 =', v: 239.4 },
     practise: [{ q: 'Share 300 kg 2 : 1', a: '200 and 100 kg', k: '300 ÷ 3 × 2 =', v: 200 }, { q: 'Volume of a 0.5 m cube in L', a: '125 L', k: '.5 × .5 × .5 × 1000 =', v: 125 }],
     check: [{ q: 'At 1 : 20, 85 mm is?', a: '1700 mm', k: '85 × 20 =', v: 1700 }, { q: 'HSS 102x102x6.4, 7 m', a: '127.4 kg', k: '7 × 18.2 =', v: 127.4 }] },
-  angles: { unit: 8, title: 'Angle rules and the protractor', hub: 'angles', page: U(8),
+  angles: { unit: 10, title: 'Angle rules and the protractor', hub: 'angles', page: U(10),
     goal: 'Use the angle rules to find a missing angle, and change degrees and minutes to decimal degrees.',
     recall: { q: 'How many degrees in a right angle?', a: '90' },
     teach: [['The rules', ['Straight line: 180°.', 'Around a point: 360°.', 'Triangle: 180°.', 'Opposite angles are equal.']],
@@ -216,7 +216,7 @@ const LESSONS = {
     together: { q: 'Two angles on a straight line; one is 127°. The other?', a: '53°', k: '180 − 127 =', v: 53, fig: ['angles', { a: 127, c: 30 }] },
     practise: [{ q: 'Triangle angles 65° and 72°. Third?', a: '43°', k: '180 − 65 − 72 =', v: 43 }, { q: '15° 20′ in decimal', a: '15.33°', k: '15 + 20 ÷ 60 =', v: 15 + 1 / 3 }],
     check: [{ q: 'Around a point: 120°, 95°, ?', a: '145°', k: '360 − 120 − 95 =', v: 145 }, { q: '37.5° in degrees and minutes', a: '37° 30′' }] },
-  bevel: { unit: 8, title: 'Bevel and groove angles', hub: 'angles', page: U(8),
+  bevel: { unit: 10, title: 'Bevel and groove angles', hub: 'angles', page: U(10),
     goal: 'Tell the bevel angle from the groove angle and work out the width of a bevel.',
     recall: { q: '180 − 52 = ?', a: '128' },
     teach: [['Bevel or groove', ['Bevel: cut on one piece.', 'Groove: the whole opening.', 'Single V: groove = 2 × bevel.', 'Single bevel: groove = bevel.']],
@@ -226,7 +226,7 @@ const LESSONS = {
     together: { q: 'Pipe bevelled 37.5° both ends. Groove angle?', a: '75°', k: '2 × 37.5 =', v: 75, fig: ['groove', { t: 8, land: 1.5, gap: 2.5, ang: 37.5, type: 'v' }] },
     practise: [{ q: 'Bevel for a 70° V groove', a: '35°', k: '70 ÷ 2 =', v: 35 }, { q: '10 mm plate, 1.5 land, 37.5° bevel. Width?', a: '6.52 mm', k: '( 10 − 1.5 ) × 37.5 tan =', v: 8.5 * Math.tan(37.5 * D) }],
     check: [{ q: 'Single bevel at 45°. Groove angle?', a: '45°' }, { q: '16 mm plate, 2 land, 30° V, 3 gap. Top width?', a: '19.17 mm', k: '3 + 2 × 14 × 30 tan =', v: 3 + 28 * Math.tan(30 * D) }] },
-  pyth: { unit: 9, title: 'Pythagoras and squaring a frame', hub: 'angles', page: U(9),
+  pyth: { unit: 11, title: 'Pythagoras and squaring a frame', hub: 'angles', page: U(11),
     goal: 'Use c² = a² + b² to find a side and to check a frame is square.',
     recall: { q: '5² = ?', a: '25' },
     teach: [['Pythagoras', ['Right triangles only.', 'c is the long side, opposite 90°.', 'c = √(a² + b²).', 'a = √(c² − b²).']],
@@ -236,7 +236,7 @@ const LESSONS = {
     together: { q: 'A frame 2.4 × 1.8 m. Diagonal?', a: '3.0 m', k: '2.4 x² + 1.8 x² = √', v: 3, fig: ['tri', { a: 1.8, b: 2.4 }] },
     practise: [{ q: 'Sides 600 and 800 mm. Long side?', a: '1000 mm', k: '600 x² + 800 x² = √', v: 1000 }, { q: 'Long side 1300, one side 500. Other?', a: '1200', k: '1300 x² − 500 x² = √', v: 1200 }],
     check: [{ q: 'Frame 900 × 1200. Diagonal?', a: '1500', k: '900 x² + 1200 x² = √', v: 1500 }, { q: 'Diagonals 1503 and 1497 mm. Square?', a: 'No: they differ by 6 mm. Push the long corner in.' }] },
-  trig: { unit: 9, title: 'Sine, cosine and tangent', hub: 'angles', page: U(9),
+  trig: { unit: 11, title: 'Sine, cosine and tangent', hub: 'angles', page: U(11),
     goal: 'Use SOH CAH TOA to find a side or an angle of a right triangle.',
     recall: { q: 'Diagonal of a 3 × 4 frame?', a: '5' },
     teach: [['SOH CAH TOA', ['sin = opposite ÷ hypotenuse.', 'cos = adjacent ÷ hypotenuse.', 'tan = opposite ÷ adjacent.', 'Label the sides from the angle you know.']],
@@ -246,7 +246,7 @@ const LESSONS = {
     together: { q: 'A ramp rises 300 over 1200. Angle?', a: '14.04°', k: '300 ÷ 1200 = TAN⁻¹', v: Math.atan(0.25) / D, fig: ['tri', { a: 300, b: 1200 }] },
     practise: [{ q: 'A 30° brace rises 600 mm. Length?', a: '1200 mm', k: '600 ÷ 30 sin =', v: 1200 }, { q: 'Hypotenuse 1000, angle 35°. Run?', a: '819.2 mm', k: '1000 × 35 cos =', v: 1000 * Math.cos(35 * D) }],
     check: [{ q: 'Rise 500, run 500. Angle?', a: '45°', k: '500 ÷ 500 = TAN⁻¹', v: 45 }, { q: 'Hypotenuse 2 m at 60°. Rise?', a: '1.732 m', k: '2 × 60 sin =', v: 2 * Math.sin(60 * D) }] },
-  fillet: { unit: 9, title: 'Fillet weld throat and exponents', hub: 'angles', page: U(9),
+  fillet: { unit: 11, title: 'Fillet weld throat and exponents', hub: 'angles', page: U(11),
     goal: 'Find the throat of a fillet weld from its legs, and work with powers of ten.',
     recall: { q: 'cos 45° = ?', a: '0.7071' },
     teach: [['The throat', ['Size is the leg.', 'Strength is the throat.', 'Equal legs: throat = 0.707 × leg.', 'Unequal: a × b ÷ √(a² + b²).']],
@@ -256,7 +256,7 @@ const LESSONS = {
     together: { q: 'Legs 6 and 8 mm. Throat?', a: '4.8 mm', k: '6 × 8 ÷ ( 6 x² + 8 x² ) √ =', v: 4.8, fig: ['fillet', { a: 6, b: 8 }] },
     practise: [{ q: 'Throat of an 8 mm fillet', a: '5.66 mm', k: '8 × 45 cos =', v: 8 * Math.cos(45 * D) }, { q: '0.25 m² in mm²', a: '250 000', k: '.25 × 10 ^ 6 =', v: 250000 }],
     check: [{ q: 'Throat of a 3/8″ fillet', a: '0.265″', k: '.375 × 45 cos =', v: 0.375 * Math.cos(45 * D) }, { q: '1.5 × 10³', a: '1500', k: '1.5 EE 3 =', v: 1500 }] },
-  cons: { unit: 9, title: 'Geometric construction', hub: 'angles', page: U(9),
+  cons: { unit: 11, title: 'Geometric construction', hub: 'angles', page: U(11),
     goal: 'Bisect a line and an angle, raise a perpendicular and square a corner with dividers and a square.',
     recall: { q: 'What are 3, 4 and 5 used for?', a: 'Squaring a corner.' },
     teach: [['Bisect a line', ['Dividers set past half the line.', 'Arcs from each end, above and below.', 'Join the crossings.', 'That line is the centre, at 90°.']],
@@ -266,7 +266,7 @@ const LESSONS = {
     together: { q: 'Step 2: what should you see?', a: 'Four arcs: two pairs crossing above and below the line.', fig: ['bisect', { step: 2 }] },
     practise: [{ q: 'Square a corner using 300, 400 and ? mm', a: '500 mm' }, { q: 'Half of a 75° angle', a: '37.5°', k: '75 ÷ 2 =', v: 37.5 }],
     check: [{ q: 'Scale 3-4-5 up by 0.25 m. The sides?', a: '0.75, 1.0, 1.25 m', k: '5 × .25 =', v: 1.25 }, { q: 'Where is the centre of a 640 mm line?', a: '320 mm', k: '640 ÷ 2 =', v: 320 }] },
-  cg: { unit: 7, title: 'Load weight and centre of gravity', hub: 'fab', page: U(7),
+  cg: { unit: 12, title: 'Load weight and centre of gravity', hub: 'fab', page: U(12),
     goal: 'Estimate what a load weighs and find where it balances.',
     recall: { q: 'Weight of PL 12 × 1200 × 2400?', a: '271.3 kg' },
     teach: [['Weight first', ['Every lift starts with the weight.', 'Plate: volume × 7850.', 'Shapes: kg/m × length.', 'Round up, never down.']],
@@ -276,7 +276,7 @@ const LESSONS = {
     together: { q: 'A 4 m frame, 120 kg spread evenly, 60 kg gearbox at 0.5 m. CG?', a: '1.5 m', k: '( 120 × 2 + 60 × .5 ) ÷ 180 =', v: 1.5 },
     practise: [{ q: 'Plate 3000 × 1500 × 10. Weight?', a: '353.25 kg', k: '3 × 1.5 × .01 × 7850 =', v: 353.25 }, { q: '8 pipes, NPS 6 Sch 40, 6 m. Weight?', a: '1357 kg', k: '.02466 × 7.11 × ( 168.3 − 7.11 ) × 48 =', v: 0.02466 * 7.11 * 161.19 * 48 }],
     check: [{ q: '100 kg at 0 m, 300 kg at 2 m. CG?', a: '1.5 m', k: '( 100 × 0 + 300 × 2 ) ÷ 400 =', v: 1.5 }, { q: 'W200x27, 9 m. Weight?', a: '239.4 kg', k: '26.6 × 9 =', v: 239.4 }] },
-  sling: { unit: 7, title: 'Sling angles and safe working load', hub: 'fab', page: U(7),
+  sling: { unit: 12, title: 'Sling angles and safe working load', hub: 'fab', page: U(12),
     goal: 'Work out the tension in each sling leg and check it against WorkSafeBC Table 15-3.',
     recall: { q: 'cos 45° = ?', a: '0.707' },
     teach: [['Tension', ['Spread legs pull sideways too.', 'Tension = load ÷ legs ÷ cos(angle from vertical).', 'At 60° each of 2 legs carries the whole load.', 'Past 60° it climbs fast.']],
@@ -286,7 +286,7 @@ const LESSONS = {
     together: { q: '1200 kg, two legs at 55°, each 1000 kg. Allowed?', a: 'Tension 1046 kg; reduced WLL 500 kg: not allowed.', k: '1200 ÷ 2 ÷ 55 cos =', v: 600 / Math.cos(55 * D), fig: ['sling', { a: 55, w: 1200, n: 2, wll: 1000 }] },
     practise: [{ q: '1200 kg, two legs at 30°. Tension?', a: '692.8 kg', k: '1200 ÷ 2 ÷ 30 cos =', v: 600 / Math.cos(30 * D) }, { q: 'Load angle factor at 60° from vertical', a: '2.0', k: '60 cos 1/x', v: 2 }],
     check: [{ q: '800 kg, two legs at 40°, each 1000 kg. Tension and limit?', a: '522.2 kg; 700 kg limit: OK', k: '800 ÷ 2 ÷ 40 cos =', v: 400 / Math.cos(40 * D) }, { q: 'Four-leg sling: how many legs count?', a: 'Three (section 15.33).' }] },
-  lift: { unit: 7, title: 'Planning a lift', hub: 'fab', page: U(7),
+  lift: { unit: 12, title: 'Planning a lift', hub: 'fab', page: U(12),
     goal: 'Plan a lift from start to finish: weight, centre of gravity, sling angle and the WLL check.',
     recall: { q: 'Table 15-3 at 35° from vertical?', a: '70%' },
     teach: [['The four questions', ['What does it weigh?', 'Where is the CG?', 'What angle will the slings hang at?', 'Is every leg rated for its tension?']],
@@ -296,7 +296,7 @@ const LESSONS = {
     together: { q: 'HSS bundle 6 × 18.2 kg/m × 6 m on two 500 kg legs at 30°. OK?', a: 'Load 655.2 kg; tension 378.3 kg; limit 450 kg: OK', k: '6 × 18.2 × 6 ÷ 2 ÷ 30 cos =', v: 655.2 / 2 / Math.cos(30 * D), fig: ['sling', { a: 30, w: 655.2, n: 2, wll: 500 }] },
     practise: [{ q: 'Same bundle at 50°. Tension and limit?', a: '509.7 kg; 250 kg limit: not allowed', k: '655.2 ÷ 2 ÷ 50 cos =', v: 327.6 / Math.cos(50 * D) }, { q: 'Factor at 30° from vertical', a: '1.155', k: '30 cos 1/x', v: 1 / Math.cos(30 * D) }],
     check: [{ q: '2000 kg on two 2000 kg legs at 45°. OK?', a: 'Tension 1414 kg; limit 1400 kg: not allowed (just over)', k: '2000 ÷ 2 ÷ 45 cos =', v: 1000 / Math.cos(45 * D) }, { q: 'Factor at 0°', a: '1' }] },
-  chain: { unit: 10, title: 'Chain and datum dimensions', hub: 'fab', page: U(10),
+  chain: { unit: 8, title: 'Chain and datum dimensions', hub: 'fab', page: U(8),
     goal: 'Find a missing dimension in a chain and a spacing from datum dimensions.',
     recall: { q: '1200 − 150 − 300 − 150 = ?', a: '600' },
     teach: [['Chain dimensions', ['Run end to end.', 'Missing = overall − the others.', 'Errors add up along the chain.', 'Check the chain adds to the overall.']],
@@ -306,7 +306,7 @@ const LESSONS = {
     together: { q: 'Overall 2400; 600, 600, ?, 450.', a: '750', k: '2400 − 600 − 600 − 450 =', v: 750, fig: ['chain', { tot: 2400, parts: '600, 600, ?, 450' }] },
     practise: [{ q: 'Holes at 75, 225, 400. Spacings?', a: '150 and 175', k: '400 − 225 =', v: 175 }, { q: 'Overall 900; 125, ?, 125.', a: '650', k: '900 − 125 − 125 =', v: 650 }],
     check: [{ q: 'Overall 3000; 450, 700, 700, ?', a: '1150', k: '3000 − 450 − 700 − 700 =', v: 1150 }, { q: 'A chain reads 300, 400, 250; overall 960. Problem?', a: 'It adds to 950: 10 mm out. Check the drawing.' }] },
-  tol: { unit: 10, title: 'Tolerances', hub: 'fab', page: U(10),
+  tol: { unit: 8, title: 'Tolerances', hub: 'fab', page: U(8),
     goal: 'Work out the limits a tolerance allows and accept or reject a part.',
     recall: { q: '250 + 1.5 = ?', a: '251.5' },
     teach: [['Limits', ['± splits both ways.', 'Upper = size + tolerance.', 'Lower = size − tolerance.', 'Inside the limits: accept.']],
@@ -316,7 +316,7 @@ const LESSONS = {
     together: { q: '600 +0/−2, measured 600.8. Accept?', a: 'No. Upper limit 600.', fig: ['tol', { tlS: 600, tlP: 0, tlM: 2, tlX: 600.8 }] },
     practise: [{ q: 'Limits of 75 ± 0.5', a: '74.5 to 75.5', k: '75 + .5 =', v: 75.5 }, { q: 'Five chain sizes ± 0.8. Worst stack?', a: '± 4 mm', k: '5 × .8 =', v: 4 }],
     check: [{ q: '320 ± 2, measured 321.9. Accept?', a: 'Yes (limit 322).', k: '320 + 2 =', v: 322 }, { q: '45° ± 1°, measured 43.5°. Accept?', a: 'No (limit 44°).' }] },
-  pan: { unit: 10, title: 'Laying out a pan', hub: 'fab', page: U(10),
+  pan: { unit: 8, title: 'Laying out a pan', hub: 'fab', page: U(8),
     goal: 'Work out the blank for a pan, notch its corners and check it by its diagonals.',
     recall: { q: '300 + 2 × 50 = ?', a: '400' },
     teach: [['The blank', ['Length = base + 2 × depth.', 'Width = base + 2 × depth.', 'Square notch at each corner.', 'On thin sheet, bend allowance left out here.']],
@@ -326,7 +326,7 @@ const LESSONS = {
     together: { q: 'Base 500 × 250, 40 deep. Blank?', a: '580 × 330', k: '500 + 2 × 40 =', v: 580, fig: ['pan', { L: 500, W: 250, d: 40 }] },
     practise: [{ q: 'Sheet left after notching a 400 × 300 blank with 50 notches', a: '110 000 mm²', k: '400 × 300 − 4 × 50 x² =', v: 110000 }, { q: 'Diagonal of a 580 × 330 blank', a: '667.3 mm', k: '580 x² + 330 x² = √', v: Math.hypot(580, 330) }],
     check: [{ q: 'Base 250 × 250, 30 deep. Blank?', a: '310 × 310', k: '250 + 2 × 30 =', v: 310 }, { q: 'Diagonals 667 and 671. Square?', a: 'No: re-mark it.' }] },
-  gauge: { unit: 10, title: 'The bevel and drill point gauge', hub: 'angles', page: U(10),
+  gauge: { unit: 8, title: 'The bevel and drill point gauge', hub: 'angles', page: U(8),
     goal: 'Lay out the angles of a bevel and drill point gauge and check them.',
     recall: { q: '118 ÷ 2 = ?', a: '59' },
     teach: [['Bevel notch', ['A 37.5° bevel sits in a notch.', 'Notch from the resting face: 90 − 37.5 = 52.5°.', 'Mark from a square edge.', 'Check against the partner angle.']],
@@ -336,7 +336,7 @@ const LESSONS = {
     together: { q: 'A 30° bevel gauge notch from the face?', a: '60°', k: '90 − 30 =', v: 60, fig: ['gauge', { bev: 30, dp: 118 }] },
     practise: [{ q: 'A 135° drill point: each side?', a: '67.5°', k: '135 ÷ 2 =', v: 67.5 }, { q: 'Notch for a 45° bevel', a: '45°', k: '90 − 45 =', v: 45 }],
     check: [{ q: 'Notch for a 22.5° bevel', a: '67.5°', k: '90 − 22.5 =', v: 67.5 }, { q: '59° each side gives what point?', a: '118°', k: '59 × 2 =', v: 118 }] },
-  heat: { unit: 11, title: 'Heat input', hub: 'fab', page: U(11),
+  heat: { unit: 7, title: 'Heat input', hub: 'fab', page: U(7),
     goal: 'Work out heat input from volts, amps and travel speed.',
     recall: { q: 'What does distortion come from?', a: 'Heat: the hot zone shrinks as it cools.' },
     teach: [['The formula', ['H = 60 × V × A ÷ (1000 × S).', 'S in mm/min gives kJ/mm.', 'S in in/min gives kJ/in.', 'Leave out the 1000 for joules.']],
@@ -346,7 +346,7 @@ const LESSONS = {
     together: { q: '24 V, 150 A, 8 in/min. kJ/in?', a: '27 kJ/in', k: '60 × 24 × 150 ÷ ( 1000 × 8 ) =', v: 27, fig: ['heat', { hiV: 24, hiA: 150, hiL: 8, hiT: 60, hiU: 'in' }] },
     practise: [{ q: '22 V, 200 A, 250 mm/min', a: '1.056 kJ/mm', k: '60 × 22 × 200 ÷ ( 1000 × 250 ) =', v: 1.056 }, { q: '450 mm in 90 s. Speed?', a: '300 mm/min', k: '450 ÷ 90 × 60 =', v: 300 }],
     check: [{ q: '28 V, 250 A, 12 in/min', a: '35 kJ/in', k: '60 × 28 × 250 ÷ ( 1000 × 12 ) =', v: 35 }, { q: 'Travel twice as fast: heat input?', a: 'Halves.' }] },
-  wps: { unit: 11, title: 'Travel speed and WPS limits', hub: 'fab', page: U(11),
+  wps: { unit: 7, title: 'Travel speed and WPS limits', hub: 'fab', page: U(7),
     goal: 'Use a WPS heat input limit to find the slowest travel speed, and apply an efficiency factor when the code asks for one.',
     recall: { q: 'Heat input at 24 V, 180 A, 150 mm/min?', a: '1.728 kJ/mm' },
     teach: [['Turn it round', ['S = 60 × V × A ÷ (1000 × H).', 'H is the WPS maximum.', 'Any slower: over the limit.', 'Faster travel: less heat.']],
@@ -356,7 +356,7 @@ const LESSONS = {
     together: { q: 'The metric example with k = 0.8', a: '1.3824 kJ/mm', k: '60 × 24 × 180 ÷ ( 1000 × 150 ) × .8 =', v: 1.3824 },
     practise: [{ q: 'Max 1.2 kJ/mm at 22 V, 200 A. Slowest speed?', a: '220 mm/min', k: '60 × 22 × 200 ÷ ( 1000 × 1.2 ) =', v: 220 }, { q: 'GTAW arc energy 1.0 kJ/mm, k = 0.6. Heat input?', a: '0.6 kJ/mm', k: '1 × .6 =', v: 0.6 }],
     check: [{ q: 'Max 30 kJ/in at 25 V, 160 A. Slowest in/min?', a: '8 in/min', k: '60 × 25 × 160 ÷ ( 1000 × 30 ) =', v: 8 }, { q: 'Amps up 10%: heat input?', a: 'Up 10%.' }] },
-  rev711: { unit: 0, title: 'Review: Units 7 to 11', hub: 'fab', page: 'math-curriculum.html',
+  rev711: { unit: 0, title: 'Review: Units 12 to 7', hub: 'fab', page: 'math-curriculum.html',
     goal: 'Bring together rigging, angles, triangles, layout and heat input.',
     recall: { q: 'Throat of a 6 mm fillet?', a: '4.24 mm' },
     teach: [['Rigging and angles', ['Tension = load ÷ legs ÷ cos.', 'Table 15-3 reduces the WLL.', 'Groove = 2 × bevel on a V.', 'Bevel width = height × tan.']],
@@ -366,7 +366,7 @@ const LESSONS = {
     together: { q: 'Base 400 × 300, 60 deep: blank and diagonal?', a: '520 × 420; 668.4 mm', k: '520 x² + 420 x² = √', v: Math.hypot(520, 420), fig: ['pan', { L: 400, W: 300, d: 60 }] },
     practise: [{ q: '900 kg, two legs at 45°. Tension?', a: '636.4 kg', k: '900 ÷ 2 ÷ 45 cos =', v: 450 / Math.cos(45 * D) }, { q: '30 V, 220 A, 200 mm/min', a: '1.98 kJ/mm', k: '60 × 30 × 220 ÷ ( 1000 × 200 ) =', v: 1.98 }],
     check: [{ q: '45° V groove: bevel each side?', a: '22.5°', k: '45 ÷ 2 =', v: 22.5 }, { q: '500 ± 1, measured 501.2?', a: 'Reject (limit 501).' }] },
-  takeoff: { unit: 12, title: 'Taking off the steel', hub: 'vlm', page: U(12),
+  takeoff: { unit: 13, title: 'Taking off the steel', hub: 'vlm', page: U(13),
     goal: 'List every piece of a small job and find its total weight and the steel to buy.',
     recall: { q: 'W200x27 is how many kg/m?', a: '26.6' },
     teach: [['The takeoff', ['Every piece: size, length, how many.', 'Weight of each line.', 'Add the lines.', 'Check against the drawing.']],
@@ -376,7 +376,7 @@ const LESSONS = {
     together: { q: 'Four columns 3.6 m. Weight before wastage?', a: '439.56 kg', k: '4 × 3.6 × 26.6 + 4 × 14.13 =', v: 4 * 3.6 * 26.6 + 4 * 14.13, fig: ['column', { cCn: 4, cCl: 3.6, cBp: '20 x 300 x 300' }] },
     practise: [{ q: '439.56 kg with 10% wastage', a: '483.52 kg', k: '439.56 × 1.1 =', v: 483.516 }, { q: 'Base plate PL 25 × 350 × 350', a: '24.04 kg', k: '.35 × .35 × 25 × 7.85 =', v: 0.35 * 0.35 * 25 * 7.85 }],
     check: [{ q: 'Two columns 4 m + plates 14.13 kg each', a: '241.06 kg', k: '2 × 4 × 26.6 + 2 × 14.13 =', v: 241.06 }, { q: '200 kg with 15% wastage', a: '230 kg', k: '200 × 1.15 =', v: 230 }] },
-  price: { unit: 12, title: 'Pricing a job', hub: 'vlm', page: U(12),
+  price: { unit: 13, title: 'Pricing a job', hub: 'vlm', page: U(13),
     goal: 'Price the material, labour, consumables and transportation, and total the job.',
     recall: { q: '309.97 kg at $2/kg?', a: '$619.94' },
     teach: [['The cost lines', ['Material: kg to buy × $/kg.', 'Labour: hours × rate.', 'Consumables: kg × $/kg.', 'Transportation: flat.']],
@@ -386,7 +386,7 @@ const LESSONS = {
     together: { q: 'Labour at $72/h for 3 columns at 2.5 h?', a: '$540', k: '3 × 2.5 × 72 =', v: 540 },
     practise: [{ q: 'Four columns: labour at 2.5 h, $65/h', a: '$650', k: '4 × 2.5 × 65 =', v: 650 }, { q: 'Consumables 4 × 1.2 kg at $9', a: '$43.20', k: '4 × 1.2 × 9 =', v: 43.2 }],
     check: [{ q: '483.52 kg at $2.20/kg', a: '$1063.74', k: '483.52 × 2.2 =', v: 1063.744 }, { q: 'Total: $1063.74 + $650 + $43.20 + $150', a: '$1906.94', k: '1063.74 + 650 + 43.2 + 150 =', v: 1906.94 }] },
-  project: { unit: 12, title: 'Costing three columns: the project', hub: 'vlm', page: U(12),
+  project: { unit: 13, title: 'Costing three columns: the project', hub: 'vlm', page: U(13),
     goal: 'Cost the three-column job end to end from its specifications and fixed costs.',
     recall: { q: 'What are the four cost lines?', a: 'Material, labour, consumables, transportation.' },
     teach: [['The specification', ['3 × W200x27, 3.0 m.', 'Base plate PL 20 × 300 × 300 each.', 'Wastage 10%.', 'Steel $2.00/kg.']],
@@ -451,7 +451,7 @@ Object.assign(LESSONS, {
     together: { q: '300 × 200 parts from a 2400 × 1200 plate. How many?', a: '48 (8 × 6), no scrap', k: '( 2400 ÷ 300 ) × ( 1200 ÷ 200 ) =', v: 48, fig: ['nest', { L: 2400, W: 1200, a: 300, b: 200 }] },
     practise: [{ q: '500 × 350 parts from 2400 × 1200. How many (both ways)?', a: '12 either way (4 × 3, or turned 6 × 2)', k: '( 2400 ÷ 500 ) =', v: 4.8 }, { q: 'Scrap % for 12 parts of 500 × 350 on 2.88 m²', a: '27.1%', k: '( 1 − 12 × .5 × .35 ÷ 2.88 ) × 100 =', v: (1 - 2.1 / 2.88) * 100 }],
     check: [{ q: '400 × 400 parts from 2400 × 1200', a: '18 (6 × 3), no scrap', k: '2400 ÷ 400 × 3 =', v: 18 }, { q: '600 × 250 parts from 2400 × 1200 (both ways)?', a: '18 turned (9 × 2); the first way gives only 16 (4 × 4)', k: '( 2400 ÷ 250 ) =', v: 9.6 }] },
-  offset: { unit: 9, title: 'Pipe offsets with trig', hub: 'angles', page: U(9),
+  offset: { unit: 11, title: 'Pipe offsets with trig', hub: 'angles', page: U(11),
     goal: 'Work out the travel and run of a pipe offset from the offset and the fitting angle.',
     recall: { q: 'sin 45° = ?', a: '0.7071' },
     teach: [['The offset triangle', ['Offset: how far the line moves sideways.', 'Travel: the length of the angled piece, centre to centre.', 'Run: how far along it goes.', 'A right triangle: use trig.']],
@@ -471,7 +471,7 @@ Object.assign(LESSONS, {
     together: { q: '8 mm fillet, 5 m long. Weld metal?', a: '1.256 kg', k: '8 x² ÷ 2 × .00785 × 5 =', v: 32 * 0.00785 * 5, fig: ['fillet', { a: 8, b: 8 }] },
     practise: [{ q: '10 mm fillet, 3 m. Weld metal?', a: '1.1775 kg', k: '10 x² ÷ 2 × .00785 × 3 =', v: 50 * 0.00785 * 3 }, { q: 'Wire at 90% efficiency for 2.5 kg of weld metal', a: '2.78 kg', k: '2.5 ÷ .9 =', v: 2.5 / 0.9 }],
     check: [{ q: '5 mm fillet, 20 m. Weld metal?', a: '1.9625 kg', k: '5 x² ÷ 2 × .00785 × 20 =', v: 12.5 * 0.00785 * 20 }, { q: 'Electrodes at 60% for 1.9625 kg', a: '3.27 kg', k: '1.9625 ÷ .6 =', v: 1.9625 / 0.6 }] },
-  markup: { unit: 12, title: 'Markup and margin', hub: 'vlm', page: U(12),
+  markup: { unit: 13, title: 'Markup and margin', hub: 'vlm', page: U(13),
     goal: 'Tell markup from margin and set a price from the cost.',
     recall: { q: 'Total cost of the three columns?', a: '$1289.84' },
     teach: [['Markup', ['Profit as a percent of cost.', 'Price = cost × (1 + markup).', '20% markup on $1000 = $1200.', 'Used to set a price.']],
@@ -527,6 +527,46 @@ Object.assign(LESSONS, {
     check: [{ q: 'C = π × D. C = 942.5 mm. D?', a: 'About 300 mm', k: '942.5 ÷ π =', v: 942.5 / Math.PI }, { q: 'Volume = L × W × T. 2 m × 1 m × 0.01 m?', a: '0.02 m³', k: '2 × 1 × .01 =', v: 0.02 }] }
 });
 
+/* Unit 9: welding symbols in the math (AWS A2.4 conventions; sources on the Unit 9 page) */
+Object.assign(LESSONS, {
+  symread: { unit: 9, title: 'Reading the welding symbol', hub: 'fab', page: U(9),
+    goal: 'Read a welding symbol: which side, what size, how long, and turn it into a weld length.',
+    recall: { q: 'A size is 250 ± 1.5 mm. What is the largest it may be?', a: '251.5 mm' },
+    teach: [['The parts', ['Reference line: always horizontal.', 'The arrow points at the joint.', 'Below the line: arrow side. Above: other side.', 'Tail: process, WPS or a note.']],
+      ['Where the numbers go', ['Size to the left of the weld symbol.', 'Length, then pitch, to the right.', 'No length: weld the full joint.', 'Circle at the bend: all around. Flag: field weld.']]],
+    worked: { title: 'A 1/4″ fillet, all around a 4″ × 4″ tube', lines: ['1/4″ leg = 6.35 mm', 'All around = the whole perimeter: 4 × 4 = 16″', '16 × 25.4 = 406.4 mm of weld'], k: '4 × 4 × 25.4 =', v: 406.4, fig: ['wsym', { type: 'fillet', side: 'arrow', S: '1/4', around: 1 }] },
+    mistake: { q: 'The fillet symbol sits above the reference line. A learner welds the side the arrow touches. What is wrong?', a: 'Above the line means the other side: weld the side away from the arrow.' },
+    together: { q: 'A 6 mm fillet on both sides of a 300 mm stiffener. Total weld length?', a: '600 mm', k: '2 × 300 =', v: 600, fig: ['wsym', { type: 'fillet', side: 'both', S: '6' }] },
+    practise: [{ q: 'A fillet symbol shows 5/16 on the left and 8 on the right. Leg in mm, and weld length?', a: '7.94 mm leg (5/16 × 25.4), 8″ long', k: '5 ÷ 16 × 25.4 =', v: 5 / 16 * 25.4 },
+      { q: 'Weld all around a pipe, OD 168.3 mm, on a base plate. Weld length?', a: '528.7 mm', k: 'π × 168.3 =', v: Math.PI * 168.3 }],
+    check: [{ q: '3/8″ fillet, field weld, all around a 6″ × 4″ tube. Weld length?', a: '20″', k: '2 × ( 6 + 4 ) =', v: 20 },
+      { q: '8 mm fillet both sides, 450 mm long each side. Total weld?', a: '900 mm', k: '2 × 450 =', v: 900 }] },
+  symint: { unit: 9, title: 'Intermittent, spot and plug welds', hub: 'fab', page: U(9),
+    goal: 'Count intermittent segments, the gap between them and the weld laid down, straight from the symbol.',
+    recall: { q: 'A fillet symbol is below the reference line. Which side gets the weld?', a: 'The arrow side.' },
+    teach: [['Intermittent welds', ['Length-pitch to the right: 2-6.', 'Pitch is centre to centre.', 'Gap = pitch − length.', 'Chain: lined up. Staggered: offset.']],
+      ['Counting segments', ['(Joint − length) ÷ pitch, round down, + 1.', 'A segment at each end, unless the drawing says otherwise.', 'Last one short of the end? Add one more.', 'Spot and plug: the number is in brackets.']]],
+    worked: { title: '1/4 2-6 fillet on a 48″ joint, one side', lines: ['(48 − 2) ÷ 6 = 7.67 → 7, + 1 = 8', 'The last ends at 7 × 6 + 2 = 44″: add one → 9', '9 × 2 = 18″ of weld; gap 6 − 2 = 4″'], k: '( 48 − 2 ) ÷ 6 =', v: 46 / 6, fig: ['intermit', { L: 48, l: 2, p: 6, both: 0, stag: 0 }] },
+    mistake: { q: 'A learner reads 2-6 as 2″ welds with 6″ gaps. What is wrong?', a: '6 is the pitch, centre to centre. The gap is 6 − 2 = 4″.' },
+    together: { q: 'A 50-150 intermittent fillet on a 1200 mm joint, one side. Segments and weld?', a: '9 segments, 450 mm of weld', k: '( 1200 − 50 ) ÷ 150 =', v: 1150 / 150, fig: ['intermit', { L: 1200, l: 50, p: 150, both: 0, stag: 0 }] },
+    practise: [{ q: 'A 3-8 intermittent fillet on a 48″ joint, one side. Segments?', a: '7 (5 + 1 = 6, the last ends at 43″, add one)', k: '( 48 − 3 ) ÷ 8 =', v: 45 / 8 },
+      { q: 'A spot weld symbol shows (6) and a 40 mm pitch. First spot to last?', a: '200 mm (5 spaces × 40)', k: '( 6 − 1 ) × 40 =', v: 200 }],
+    check: [{ q: '2-6 chain intermittent fillet, both sides of a 48″ joint. Total weld?', a: '36″ (9 a side × 2″ × 2 sides)', k: '9 × 2 × 2 =', v: 36 },
+      { q: '75 mm segments at a 250 mm pitch. Gap?', a: '175 mm', k: '250 − 75 =', v: 175 }] },
+  symgroove: { unit: 9, title: 'Groove symbols and weld metal', hub: 'fab', page: U(9),
+    goal: 'Read a groove symbol, set the bevel from the groove angle, and work out the weld metal in a V with tan.',
+    recall: { q: 'tan 30° = ?', a: '0.5774' },
+    teach: [['Reading a groove symbol', ['Left: depth of preparation, then (groove weld size).', 'Inside: the root opening.', 'Beyond the open end: the groove angle.', 'V: groove angle = 2 × bevel angle.']],
+      ['Weld metal in a V', ['Area = gap × t + h² × tan(bevel).', 'h = bevel depth = t − land.', 'Single bevel: half the h² term.', 'kg per m = mm² × 0.00785.']]],
+    worked: { title: '12 mm plate, 60° V, 3 mm root opening, 2 mm land', lines: ['Bevel 60 ÷ 2 = 30°; h = 12 − 2 = 10 mm', 'Area = 3 × 12 + 10² × tan 30° = 93.7 mm²', 'Weld metal 93.7 × 0.00785 = 0.736 kg per m'], k: '3 × 12 + 10 x² × 30 tan =', v: 36 + 100 * Math.tan(30 * D), fig: ['groove', { t: 12, land: 2, gap: 3, ang: 30, type: 'V' }] },
+    mistake: { q: 'The symbol shows 60° on a V groove. A learner bevels each plate to 60°. What is wrong?', a: '60° is the groove (included) angle. Each plate gets 60 ÷ 2 = 30°.' },
+    together: { q: 'The symbol reads 3/4 (3/4), 60° V, 1/8 root opening, on 3/4″ plate with no land. Area in in²?', a: '0.419 in²', k: '.125 × .75 + .75 x² × 30 tan =', v: 0.125 * 0.75 + 0.5625 * Math.tan(30 * D), fig: ['wsym', { type: 'V', side: 'arrow', S: '3/4', E: '3/4', R: '1/8', A: '60' }] },
+    practise: [{ q: 'Single bevel 45°, 10 mm plate, no land, 2 mm root opening. Area?', a: '70 mm²', k: '2 × 10 + 10 x² × 45 tan ÷ 2 =', v: 70 },
+      { q: 'Weld metal for 2 m of the worked V (93.7 mm²)?', a: '1.47 kg', k: '93.7 × .00785 × 2 =', v: 93.7 * 0.00785 * 2 }],
+    check: [{ q: 'A V-groove symbol shows 70°. Bevel on each plate?', a: '35°', k: '70 ÷ 2 =', v: 35 },
+      { q: '60° V, 10 mm plate, no land, no root opening. Area?', a: '57.7 mm²', k: '10 x² × 30 tan =', v: 100 * Math.tan(30 * D) }] }
+});
+
 /* calculation practice and review blocks: mixed questions pulled from the lessons above */
 const mix = (id, title, goal, from, fig) => {
   const qs = []; from.forEach(k => { const L = LESSONS[k]; qs.push(L.practise[0], L.check[0]); });
@@ -538,26 +578,26 @@ const mix = (id, title, goal, from, fig) => {
 };
 LESSONS.mixA = mix('mixA', 'Mixed practice A: numbers and units', 'Work a mixed set on fractions, decimals, percentages and conversions, with an estimate for each.', ['fracadd', 'fdp', 'ftin', 'gas']);
 LESSONS.mixB = mix('mixB', 'Mixed practice B: area, volume and weight', 'Work a mixed set on area, volume and the weight of steel.', ['area', 'vol', 'wplate', 'wshape']);
-LESSONS.mixC = mix('mixC', 'Mixed practice C: rigging and heat input', 'Work a mixed set on load weight, sling angles and heat input.', ['cg', 'sling', 'heat', 'wps']);
+LESSONS.mixC = mix('mixC', 'Mixed practice C: symbols, rigging and heat input', 'Work a mixed set on welding symbols, sling angles and heat input.', ['symint', 'symgroove', 'sling', 'heat']);
 LESSONS.mixD = mix('mixD', 'Practice quiz', 'Work a practice quiz across the whole course, then check it in pairs.', ['frac', 'ratio', 'bevel', 'pyth', 'tol', 'takeoff']);
 LESSONS.revA = mix('revA', 'Review: number, units and ratio', 'Review Units 1 to 4 and fix the mistakes that are still coming up.', ['whole', 'fdp', 'ftin', 'ratio']);
-LESSONS.revB = mix('revB', 'Review: angles, triangles and layout', 'Review Units 8 to 10 with the drawings.', ['angles', 'pyth', 'trig', 'chain']);
+LESSONS.revB = mix('revB', 'Review: angles, triangles and layout', 'Review Units 10 to 8 with the drawings.', ['angles', 'pyth', 'trig', 'chain']);
 LESSONS.revD = mix('revD', 'Review: circles, nesting and weld metal', 'Review the new shop sums: rings, nesting, offsets and weld metal.', ['circ', 'nest', 'offset', 'deposit']);
 LESSONS.revE = mix('revE', 'Quiz preparation', 'Go over every formula the final quiz uses and fix the last mistakes.', ['estim', 'metric', 'gasuse', 'wps', 'markup']);
-LESSONS.mixE = mix('mixE', 'Mixed practice E: the whole course', 'A last mixed set across all twelve units, worked like the quiz.', ['frac', 'scale', 'circ', 'wshape', 'sling', 'heat']);
-LESSONS.revC = mix('revC', 'Review: rigging, heat input and costing', 'Review Units 7, 11 and 12 with a full lift and a full quote.', ['lift', 'heat', 'price']);
+LESSONS.mixE = mix('mixE', 'Mixed practice E: the whole course', 'A last mixed set across all thirteen units, worked like the quiz.', ['frac', 'scale', 'circ', 'wshape', 'symread', 'sling', 'heat']);
+LESSONS.revC = mix('revC', 'Review: rigging, heat input and costing', 'Review Units 12, 7 and 13 with a full lift and a full quote.', ['lift', 'heat', 'price']);
 
-/* the final quiz: twenty questions across all twelve units */
+/* the final quiz: twenty-two questions across all thirteen units */
 const QUIZ = [['frac', 0], ['fracadd', 0], ['fdp', 0], ['avg', 0], ['ftin', 0], ['gas', 0], ['ratio', 1], ['scale', 0], ['area', 0], ['vol', 0],
-  ['wplate', 0], ['wshape', 0], ['cg', 0], ['sling', 0], ['angles', 0], ['bevel', 1], ['pyth', 0], ['fillet', 0], ['tol', 0], ['heat', 0]]
+  ['wplate', 0], ['wshape', 0], ['cg', 0], ['sling', 0], ['angles', 0], ['bevel', 1], ['pyth', 0], ['fillet', 0], ['tol', 0], ['symint', 0], ['symgroove', 0], ['heat', 0]]
   .map(q => Object.assign({ from: q[0] }, LESSONS[q[0]].check[q[1]]));
 /* the quiz stands alone, so each question says in full what to find */
 const QTEXT = ['Reduce 14/16 to lowest terms.', 'Add 7/8″ + 3/16″. Give the answer in sixteenths.', 'Change 0.8125″ to sixteenths of an inch.', 'Four voltage readings: 22, 24, 23 and 25 V. What is the average?',
   'Change 1/2″ to millimetres.', 'A flowmeter reads 30 CFH. What is that in L/min?', 'Share 200 L of gas in the ratio 4 : 1.', 'On a 1 : 50 drawing a line measures 37 mm. What is the real length?',
   'What is the perimeter of a plate 450 × 250 mm?', 'What is the volume, in m³, of a 25 mm round bar 6 m long?', 'What does a 20 mm round bar 1.5 m long weigh?', 'What do six C200x17 channels, 4.5 m each, weigh? (C200x17 = 17.1 kg/m)',
   'A load has 100 kg at 0 m and 300 kg at 2 m. Where is its centre of gravity?', 'An 800 kg load hangs on two legs at 40° from vertical, each leg tagged 1000 kg. What is the tension in each leg, and is it within WorkSafeBC Table 15-3?', 'Three angles around a point: 120°, 95° and ?. Find the third.', '16 mm plate, 2 mm land, 30° bevels on both plates (single V), 3 mm root opening. How wide is the groove across the top?',
-  'A frame is 900 × 1200 mm. What should each diagonal measure?', 'What is the throat of a 3/8″ equal-leg fillet weld?', 'A size is 320 ± 2 mm. It measures 321.9 mm. Accept or reject?', 'Heat input at 28 V, 250 A and 12 in/min, in kJ/in?'];
+  'A frame is 900 × 1200 mm. What should each diagonal measure?', 'What is the throat of a 3/8″ equal-leg fillet weld?', 'A size is 320 ± 2 mm. It measures 321.9 mm. Accept or reject?', 'A 2-6 chain intermittent fillet is called for on both sides of a 48″ joint, with a segment at each end. How much weld in total?', 'A V-groove welding symbol shows a 70° groove angle. What bevel angle goes on each plate?', 'Heat input at 28 V, 250 A and 12 in/min, in kJ/in?'];
 QUIZ.forEach((q, i) => { q.q = QTEXT[i]; });
-LESSONS.final = { unit: 0, title: 'Final math quiz', hub: 'exam', page: 'math-curriculum.html', goal: 'Twenty questions across all twelve units. Show the working, the unit and an estimate for each.', quiz: QUIZ };
+LESSONS.final = { unit: 0, title: 'Final math quiz', hub: 'exam', page: 'math-curriculum.html', goal: 'Twenty-two questions across all thirteen units. Show the working, the unit and an estimate for each.', quiz: QUIZ };
 
 module.exports = { SCHEDULE, LESSONS, r };

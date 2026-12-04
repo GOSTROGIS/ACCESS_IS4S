@@ -143,10 +143,10 @@ if(k==='cfh')s=v+' CFH = '+(v*.4719).toFixed(2)+' L/min';else if(k==='lpm')s=v+'
     script: ''
   };
 
-  /* ===================== Unit 8 ===================== */
+  /* ===================== Unit 10 ===================== */
   const bw = 10 * Math.tan(30 * D);
   const u8 = {
-    file: 'unit-08-angles-and-bevels.html', n: 8, title: 'Angles, protractors and bevels',
+    file: 'unit-10-angles-and-bevels.html', n: 10, title: 'Angles, protractors and bevels',
     goal: 'Use the angle rules to find a missing angle, read degrees and minutes, and work out bevel and groove angles and bevel widths.',
     refs: 'Outline competency I4 task 1: angles and angle terms, basic theorems, read a protractor, calculate angles. B4: cut square (90°) or bevelled (37.5° or 30°).',
     sections: [
@@ -176,9 +176,9 @@ if(k==='cfh')s=v+' CFH = '+(v*.4719).toFixed(2)+' L/min';else if(k==='lpm')s=v+'
     script: ''
   };
 
-  /* ===================== Unit 9 ===================== */
+  /* ===================== Unit 11 ===================== */
   const u9 = {
-    file: 'unit-09-triangles-construction-exponents.html', n: 9, title: 'Right triangles, geometric construction, exponents and fillet throat',
+    file: 'unit-11-triangles-construction-exponents.html', n: 11, title: 'Right triangles, geometric construction, exponents and fillet throat',
     goal: 'Use Pythagoras and trig on right triangles, lay out the basic constructions, work with powers, and find the throat of a fillet weld.',
     refs: 'Outline competency I4 task 1: right angle triangles; apply geometric constructions; exponents.',
     sections: [
@@ -217,9 +217,9 @@ if(k==='cfh')s=v+' CFH = '+(v*.4719).toFixed(2)+' L/min';else if(k==='lpm')s=v+'
     script: ''
   };
 
-  /* ===================== Unit 10 ===================== */
+  /* ===================== Unit 8 ===================== */
   const u10 = {
-    file: 'unit-10-drawings-layout-tolerances.html', n: 10, title: 'Drawings, layout and tolerances',
+    file: 'unit-08-drawings-layout-tolerances.html', n: 8, title: 'Drawings, layout and tolerances',
     goal: 'Find a missing dimension, work out the limits a tolerance allows, and lay out a pan and a bevel gauge full size.',
     refs: 'Outline competency I3 task 6: types of dimensions, tolerance dimensions. I5 task 5: templates, dimensional tolerances, checking layout. A4 achievement: fabricate a welding bevel/drill point gauge; lay out a full-size pan.',
     sections: [
@@ -253,11 +253,11 @@ if(k==='cfh')s=v+' CFH = '+(v*.4719).toFixed(2)+' L/min';else if(k==='lpm')s=v+'
     script: `(function(){var $=function(i){return document.getElementById(i)};function go(){var s=+$('tlS').value,p=+$('tlP').value,m=+$('tlM').value,x=+$('tlX').value;var hi=s+p,lo=s-m;$('tlOut').textContent='Limits '+(+lo.toFixed(4))+' to '+(+hi.toFixed(4))+'. '+(x>=lo-1e-9&&x<=hi+1e-9?'Measured '+x+': accept.':'Measured '+x+': reject, '+(x<lo?'under by '+(+(lo-x).toFixed(4)):'over by '+(+(x-hi).toFixed(4)))+'.')}['tlS','tlP','tlM','tlX'].forEach(function(i){$(i).addEventListener('input',go)});go()})();`
   };
 
-  /* ===================== Unit 12 ===================== */
+  /* ===================== Unit 13 ===================== */
   const col = 3 * 3.0 * 26.6, bpl = 3 * 0.3 * 0.3 * 0.02 * STEEL, wt = col + bpl, waste = wt * 1.10;
   const mat = waste * 2.0, lab = 3 * 2.5 * 65, cons = 3 * 1.2 * 9, ship = 150, total = mat + lab + cons + ship;
   const u12 = {
-    file: 'unit-12-costing-three-columns.html', n: 12, title: 'Costing and estimating: three columns with base plates',
+    file: 'unit-13-costing-three-columns.html', n: 13, title: 'Costing and estimating: three columns with base plates',
     goal: 'Take off the steel for a small job, find its weight, allow for wastage, and price the material, labour, consumables and shipping into a total.',
     refs: 'Outline competency I7: identify project costs (materials by weight and wastage, labour, consumables, transportation, lead time); calculate the cost of a simple fabrication; achievement: cost 3 structural columns complete with base plates, given project specifications and fixed costs.',
     sections: [

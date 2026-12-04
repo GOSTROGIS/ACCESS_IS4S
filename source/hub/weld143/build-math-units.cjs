@@ -1,6 +1,6 @@
 'use strict';
 /* Builds the Welder Foundation Intake 143 math unit pages under programs/welding/intake-143/math/.
-   Unit 7: rigging math. Unit 11: heat input. Every number in the text is worked here, and every key sequence
+   Unit 12: rigging math. Unit 7: heat input. Every number in the text is worked here, and every key sequence
    is played on the TI-30Xa engine at build time and must show the answer the text gives.
    Run from the repo root: node source/hub/weld143/build-math-units.cjs */
 const fs = require('fs');
@@ -31,7 +31,7 @@ const src = list => '<ul>' + list.map(s => '<li><a href="' + esc(s[1]) + '" rel=
 const WSBC = 'https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-regulation/part-15-rigging';
 const OUTLINE = 'https://skilledtradesbc.ca/sites/default/files/2025-07/welder-foundation-program-outline-april-2020-harmonized.pdf';
 
-/* ===================== Unit 7: rigging ===================== */
+/* ===================== Unit 12: rigging ===================== */
 const STEEL = 7850;                                 /* kg per cubic metre */
 const plate = 2.4 * 1.2 * 0.012 * STEEL;            /* 271.296 kg */
 const wKgM = 26.6, wLen = 6, beam = wKgM * wLen;    /* W200x27, CISC table mass */
@@ -45,7 +45,7 @@ const swl45 = 500 * 0.70;
 const ihsa = [0, 30, 45, 60].map(a => [a, 500 / Math.cos(a * D)]);  /* angle from vertical, 1000 lb two legs */
 
 const u7 = {
-  file: 'unit-07-rigging.html', n: 7, title: 'Rigging math: load weight, centre of gravity, safe working load',
+  file: 'unit-12-rigging.html', n: 12, title: 'Rigging math: load weight, centre of gravity, safe working load',
   goal: 'Estimate what a load weighs, find where it balances, and check that the slings are rated for the load on each leg at the angle they hang.',
   refs: 'Outline competency A8: perform safe working load calculations; wire rope SWL; sling angles and rated capacity; centre of gravity; WorkSafeBC Part 15; plan a lift and estimate the weight of the load.',
   sections: [
@@ -113,11 +113,11 @@ if(!p){s+='Over 60° from vertical: not permitted unless part of an engineered l
 ['rgW','rgN','rgA','rgL'].forEach(function(i){$(i).addEventListener('input',go)});go()})();`
 };
 
-/* ===================== Unit 11: heat input ===================== */
+/* ===================== Unit 7: heat input ===================== */
 const hi1 = 60 * 24 * 180 / (1000 * 150);     /* welding.org.au example: kJ/mm */
 const hiIn = 60 * 24 * 150 / 8;                /* J/in */
 const u11 = {
-  file: 'unit-11-heat-input.html', n: 11, title: 'Heat input',
+  file: 'unit-07-heat-input.html', n: 7, title: 'Heat input',
   goal: 'Work out the heat a weld puts into the plate from the volts, the amps and the travel speed, and see what each setting does to it.',
   refs: 'Outline competency D5 task 2: distortion control, rate of heat input in joules; distribute the heat input as uniformly as possible.',
   sections: [
@@ -176,6 +176,7 @@ const style = '.wm-steps,.wm-prac{padding-left:0;list-style:none}.wm-steps li,.w
   '.wd-ln,.wd-leg{stroke:var(--ink);stroke-width:2.5;fill:none}.wd-bad{stroke:var(--red)}.wd-ext{stroke:var(--muted);stroke-width:1}.wd-dim{stroke:var(--slate);stroke-width:1.2}.wd-cl{stroke:var(--red);stroke-width:1.5;stroke-dasharray:8 4 2 4}.wd-arc{stroke:var(--red-text);stroke-width:1.5;fill:none}' +
   '.wd-steel{fill:var(--slate);stroke:var(--ink);stroke-width:1}.wd-plate{fill:var(--gold);stroke:var(--ink);stroke-width:1}.wd-sheet{fill:var(--gold-tint);stroke:var(--ink);stroke-width:1.5}.wd-weld{fill:var(--red);stroke:var(--ink);stroke-width:1}.wd-hole{fill:var(--bg)}.wd-hook{fill:none;stroke:var(--ink);stroke-width:3}.wd-cg{fill:var(--red);stroke:var(--surface);stroke-width:2}.wd-sq{fill:none;stroke:var(--ink)}' +
   '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-bend{stroke:var(--red);stroke-width:1.5;stroke-dasharray:6 4}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-okm{fill:var(--slate)}.wd-badm{fill:var(--red)}.wd-bar{fill:var(--slate)}.wd-avg{stroke:var(--red);stroke-width:2.5;stroke-dasharray:6 3}.wd-bead{fill:var(--red)}.wd-no{fill:var(--red);opacity:.18}.wd-pipe{fill:none;stroke:var(--slate);stroke-width:14;stroke-linejoin:round}' +
+  '.wd-ink{fill:var(--ink);stroke:var(--ink);stroke-width:1}.wd-cell{fill:var(--surface);stroke:var(--line);stroke-width:1}' +
   '.wd-tx,.wd-dt{font:600 14px var(--font-body);fill:var(--ink)}.wd-dt{font-size:13px;fill:var(--red-text)}.wd-sm{font-size:12px;font-weight:400}.wd-big{font-size:16px;font-weight:700}.wd-on{fill:var(--surface)}.wd-good{fill:var(--slate)}.wd-warn{fill:var(--red-text)}';
 
 const build = u => {
@@ -230,34 +231,35 @@ const sel = (k, label, opts, v) => '<label>' + esc(label) + ' <select data-k="' 
 const num = (k, label, v) => '<label>' + esc(label) + ' <input type="number" step="any" data-k="' + k + '" value="' + v + '"></label>';
 const fig = (name, cap, inputs, link) => '<figure class="wd" data-fig="' + name + '"' + (link ? ' data-link="' + link + '"' : '') + '>' + (inputs ? '<div class="wm-in">' + inputs + '</div>' : '') + '<div class="wd-svg"></div><figcaption>' + esc(cap) + '</figcaption></figure>';
 const FIGS = [
-  [7, 'angle', fig('sling', 'Change the angle, the load or the slings: the drawing, the tension and the Table 15-3 check follow.', num('a', 'Angle from vertical, °', 45) + num('w', 'Load, kg', 271.3) + sel('n', 'Legs', [['1', '1'], ['2', '2'], ['3', '3 (or more, counted as 3)']], '2') + num('wll', 'WLL on each tag, kg', 500))],
-  [7, 'cg', fig('cg', 'The column drawn lying down, base plate on the left. Change the sizes and watch the centre of gravity move.', num('L', 'Beam length, m', 6) + num('kgm', 'Beam kg/m', 26.6) + num('pt', 'Plate thickness, mm', 20) + num('pw', 'Plate width, mm', 300) + num('pl', 'Plate length, mm', 300))],
-  [11, 'try', fig('heat', 'Drawn from the inputs above.', '', 'hiV,hiA,hiL,hiT,hiU')],
+  [12, 'angle', fig('sling', 'Change the angle, the load or the slings: the drawing, the tension and the Table 15-3 check follow.', num('a', 'Angle from vertical, °', 45) + num('w', 'Load, kg', 271.3) + sel('n', 'Legs', [['1', '1'], ['2', '2'], ['3', '3 (or more, counted as 3)']], '2') + num('wll', 'WLL on each tag, kg', 500))],
+  [12, 'cg', fig('cg', 'The column drawn lying down, base plate on the left. Change the sizes and watch the centre of gravity move.', num('L', 'Beam length, m', 6) + num('kgm', 'Beam kg/m', 26.6) + num('pt', 'Plate thickness, mm', 20) + num('pw', 'Plate width, mm', 300) + num('pl', 'Plate length, mm', 300))],
+  [7, 'try', fig('heat', 'Drawn from the inputs above.', '', 'hiV,hiA,hiL,hiT,hiU')],
   [2, 'try', fig('avg', 'Each reading as a bar, with the average across them. Drawn from the readings above.', '', 'avIn')],
   [2, 'fd', fig('frac', 'A fraction drawn as equal parts, with its decimal and percentage on the scale.', num('n', 'Top (numerator)', 3) + num('d', 'Bottom (denominator)', 8))],
   [2, 'pct', fig('mix', 'A gas mix is a percentage split of what is in the cylinder.', num('pa', 'Argon, %', 75) + num('vol', 'Cylinder contents, L', 2265))],
   [3, 'gas', fig('gas', 'The flowmeter setting, what it is in litres per minute, and how long the cylinder lasts.', num('cfh', 'Flow, CFH', 20) + num('ft3', 'Cylinder, ft³', 80))],
   [4, 'ratio', fig('ratio', 'The amount cut into equal parts, then shared by the ratio.', num('a', 'First part', 3) + num('b', 'Second part', 1) + num('tot', 'Amount to share', 120))],
   [6, 'plate', fig('plate', 'A plate in 3D (isometric), with its weight worked from the sizes (mm).', num('t', 'Thickness', 12) + num('w', 'Width', 200) + num('l', 'Length', 450))],
-  [7, 'weight', fig('plate', 'The plate from step 1 in 3D. Change the sizes (mm) and the weight follows.', num('t', 'Thickness', 12) + num('w', 'Width', 1200) + num('l', 'Length', 2400))],
-  [7, 'wll', fig('curve', 'The tension multiplier rises slowly, then very fast. The bands are the Table 15-3 WLL reductions.', num('a', 'Angle from vertical, °', 45))],
-  [8, 'rules', fig('angles', 'Angles on a straight line add to 180°, and so do the angles in a triangle.', num('a', 'Angle a (line), and second triangle angle, °', 52) + num('c', 'First triangle angle, °', 90))],
-  [9, 'cons', fig('bisect', 'Bisecting a line with dividers, one step at a time.', sel('step', 'Step', [['1', '1: arcs from A'], ['2', '2: arcs from B'], ['3', '3: join the crossings']], '3'))],
-  [10, 'dims', fig('chain', 'A chain of dimensions: put ? for the missing one.', num('tot', 'Overall', 1200) + '<label>Chain, left to right <input type="text" data-k="parts" value="150, ?, 300, 150"></label>')],
-  [10, 'gauge', fig('gauge', 'The gauge plate: the bevel notch and the drill point notch.', num('bev', 'Bevel, °', 37.5) + num('dp', 'Drill point, °', 118))],
-  [11, 'try', fig('hcurve', 'Heat input falls as travel speed rises. Set a WPS maximum to see the slowest speed you may use.', num('max', 'WPS maximum, kJ per unit (0 = none)', 1.5), 'hiV,hiA,hiL,hiT')],
-  [12, 'try', fig('cost', 'Where the money goes, from the rates above.', '', 'cCn,cCl,cCk,cBp,cWa,cPr,cHr,cRt,cCo,cCp,cTr')],
+  [12, 'weight', fig('plate', 'The plate from step 1 in 3D. Change the sizes (mm) and the weight follows.', num('t', 'Thickness', 12) + num('w', 'Width', 1200) + num('l', 'Length', 2400))],
+  [12, 'wll', fig('curve', 'The tension multiplier rises slowly, then very fast. The bands are the Table 15-3 WLL reductions.', num('a', 'Angle from vertical, °', 45))],
+  [10, 'rules', fig('angles', 'Angles on a straight line add to 180°, and so do the angles in a triangle.', num('a', 'Angle a (line), and second triangle angle, °', 52) + num('c', 'First triangle angle, °', 90))],
+  [11, 'cons', fig('bisect', 'Bisecting a line with dividers, one step at a time.', sel('step', 'Step', [['1', '1: arcs from A'], ['2', '2: arcs from B'], ['3', '3: join the crossings']], '3'))],
+  [8, 'dims', fig('chain', 'A chain of dimensions: put ? for the missing one.', num('tot', 'Overall', 1200) + '<label>Chain, left to right <input type="text" data-k="parts" value="150, ?, 300, 150"></label>')],
+  [8, 'gauge', fig('gauge', 'The gauge plate: the bevel notch and the drill point notch.', num('bev', 'Bevel, °', 37.5) + num('dp', 'Drill point, °', 118))],
+  [7, 'try', fig('hcurve', 'Heat input falls as travel speed rises. Set a WPS maximum to see the slowest speed you may use.', num('max', 'WPS maximum, kJ per unit (0 = none)', 1.5), 'hiV,hiA,hiL,hiT')],
+  [13, 'try', fig('cost', 'Where the money goes, from the rates above.', '', 'cCn,cCl,cCk,cBp,cWa,cPr,cHr,cRt,cCo,cCp,cTr')],
   [3, 'mmin', fig('tape', 'An inch rule over a millimetre rule, to the same scale. Type a size in inches (up to 6).', num('in', 'Size, inches', 2.375))],
   [4, 'scale', fig('scale', 'The drawing length and the real length at the scale you pick.', num('d', 'On the drawing, mm', 45) + num('k', 'Scale 1 :', 10))],
   [6, 'shapes', fig('shape', 'The section, its mass per metre and the weight of the length you enter.', sel('shape', 'Section', [['W', 'W200x27'], ['HSS', 'HSS 102x102x6.4'], ['C', 'C200x17'], ['L', 'L102x102x9.5'], ['PIPE', 'NPS 6 Sch 40 pipe'], ['PL', 'PL 20 × 300']], 'W') + num('len', 'Length, m', 3))],
-  [8, 'width', fig('groove', 'The joint in section, drawn to scale from your sizes (mm).', num('t', 'Plate thickness', 12) + num('land', 'Land (root face)', 2) + num('gap', 'Root opening', 3) + num('ang', 'Bevel angle, °', 30) + sel('type', 'Joint', [['v', 'Single V (both bevelled)'], ['bevel', 'Single bevel (one bevelled)']], 'v'))],
-  [9, 'pyth', fig('tri', 'Type two sides; the drawing, the long side and the angle follow.', num('a', 'Rise (vertical side)', 1.2) + num('b', 'Run (horizontal side)', 1.6))],
-  [9, 'fillet', fig('fillet', 'A fillet weld in a T joint, drawn to scale. Make the legs unequal to see the throat change.', num('a', 'Vertical leg, mm', 6) + num('b', 'Horizontal leg, mm', 6))],
-  [10, 'tol', fig('tol', 'The tolerance band from the inputs above, with the measured size marked.', '', 'tlS,tlP,tlM,tlX')],
-  [10, 'pan', fig('pan', 'The flat blank, to scale: notches cut out, bend lines dashed.', num('L', 'Base length', 300) + num('W', 'Base width', 200) + num('d', 'Depth of sides', 50))],
-  [12, 'try', fig('column', 'The columns as priced above: change the count, the length or the plate.', '', 'cCn,cCl,cBp')]
+  [10, 'width', fig('groove', 'The joint in section, drawn to scale from your sizes (mm).', num('t', 'Plate thickness', 12) + num('land', 'Land (root face)', 2) + num('gap', 'Root opening', 3) + num('ang', 'Bevel angle, °', 30) + sel('type', 'Joint', [['v', 'Single V (both bevelled)'], ['bevel', 'Single bevel (one bevelled)']], 'v'))],
+  [11, 'pyth', fig('tri', 'Type two sides; the drawing, the long side and the angle follow.', num('a', 'Rise (vertical side)', 1.2) + num('b', 'Run (horizontal side)', 1.6))],
+  [11, 'fillet', fig('fillet', 'A fillet weld in a T joint, drawn to scale. Make the legs unequal to see the throat change.', num('a', 'Vertical leg, mm', 6) + num('b', 'Horizontal leg, mm', 6))],
+  [8, 'tol', fig('tol', 'The tolerance band from the inputs above, with the measured size marked.', '', 'tlS,tlP,tlM,tlX')],
+  [8, 'pan', fig('pan', 'The flat blank, to scale: notches cut out, bend lines dashed.', num('L', 'Base length', 300) + num('W', 'Base width', 200) + num('d', 'Depth of sides', 50))],
+  [13, 'try', fig('column', 'The columns as priced above: change the count, the length or the plate.', '', 'cCn,cCl,cBp')]
 ];
-const all = more.concat([u7, u11]);
+const sym = require('./units-symbols.cjs')({ calc, steps, tab, practice, r, D, OUTLINE, fig, num, sel });
+const all = more.concat([u7, u11], sym);
 FIGS.forEach(f => { const u = all.find(x => x.n === f[0]); const s = u && u.sections.find(x => x[0] === f[1]); if (!s) throw new Error('no section ' + f[0] + ' ' + f[1]); s[2] += f[2]; });
 all.forEach(build);
 console.log(keyCount, 'key sequences checked on the TI-30Xa engine');

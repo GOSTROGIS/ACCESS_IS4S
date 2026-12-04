@@ -15,7 +15,7 @@ const LOGO = (() => { const f = '/tmp/weld-deck-logo.png'; if (!fs.existsSync(f)
 
 const C = { dark: '111218', light: 'F7F8FC', white: 'FFFFFF', red: 'D2181F', deep: '940010', gold: 'FFBC00', slate: '4A4E54', line: 'D9DCE3', muted: '5B6068', panel: '2A1418' };
 const W = 13.333, H = 7.5, M = 0.45;
-const UNITNAME = { 0: 'Course review', 1: 'Unit 1: Whole numbers, fractions and the tape', 2: 'Unit 2: Decimals, percentages and averages', 3: 'Unit 3: Units and conversions', 4: 'Unit 4: Ratio and proportion', 5: 'Unit 5: Perimeter, area and volume', 6: 'Unit 6: Weight of steel', 7: 'Unit 7: Rigging math', 8: 'Unit 8: Angles and bevels', 9: 'Unit 9: Triangles, construction, exponents', 10: 'Unit 10: Drawings, layout and tolerances', 11: 'Unit 11: Heat input', 12: 'Unit 12: Costing three columns' };
+const UNITNAME = { 0: 'Course review', 1: 'Unit 1: Whole numbers, fractions and the tape', 2: 'Unit 2: Decimals, percentages and averages', 3: 'Unit 3: Units and conversions', 4: 'Unit 4: Ratio and proportion', 5: 'Unit 5: Perimeter, area and volume', 6: 'Unit 6: Weight of steel', 7: 'Unit 7: Heat input', 8: 'Unit 8: Drawings, layout and tolerances', 9: 'Unit 9: Welding symbols', 10: 'Unit 10: Angles and bevels', 11: 'Unit 11: Triangles, construction, exponents', 12: 'Unit 12: Rigging math', 13: 'Unit 13: Costing three columns' };
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -245,7 +245,7 @@ async function buildDay(dayNo, row, figs) {
     const x = M + i * (cw + 0.3), L = lessons[i];
     card(pres, s, x, 1.5, cw, 4.75);
     s.addText([{ text: range(mins(b[0]), mins(b[1])) + '  •  ' + (mins(b[1]) - mins(b[0])) + ' min\n', options: { bold: true, color: C.red, fontSize: 15 } }, { text: L.title, options: { bold: true, color: C.deep, fontSize: 14 } }], { x: x + 0.2, y: 1.6, w: cw - 0.4, h: 0.9, fontFace: 'Arial', margin: 0, fit: 'shrink', isTextBox: true });
-    if (L.quiz) { s.addText('Final math quiz: 20 questions. Calculator allowed. Hand in at ' + clock(mins(b[1]) - 5) + '.', { x: x + 0.2, y: 2.7, w: cw - 0.4, h: 2, fontFace: 'Arial', fontSize: 16, color: C.dark, margin: 0, isTextBox: true }); return; }
+    if (L.quiz) { s.addText('Final math quiz: ' + L.quiz.length + ' questions. Calculator allowed. Hand in at ' + clock(mins(b[1]) - 5) + '.', { x: x + 0.2, y: 2.7, w: cw - 0.4, h: 2, fontFace: 'Arial', fontSize: 16, color: C.dark, margin: 0, isTextBox: true }); return; }
     const sg = segments(mins(b[0]), mins(b[1]));
     const rows = Object.keys(sg).map(p => [{ text: range(sg[p][0], sg[p][1]), options: { fontSize: 11 } }, { text: p[0] + p.slice(1).toLowerCase(), options: { fontSize: 11, bold: true } }, { text: String(sg[p][1] - sg[p][0]), options: { fontSize: 11, align: 'right' } }]);
     s.addTable(rows, { x: x + 0.2, y: 2.6, w: cw - 0.4, colW: [(cw - 0.4) * 0.5, (cw - 0.4) * 0.35, (cw - 0.4) * 0.15], fontFace: 'Arial', color: C.dark, border: { type: 'solid', pt: 0.5, color: C.line }, rowH: 0.36 });
@@ -276,7 +276,7 @@ function quizSlides(pres, ctx, blk, L) {
   pres.addSection({ title: 'Final quiz' });
   const add = (title, kicker) => { const s = pres.addSlide({ sectionTitle: 'Final quiz' }); ctx.n++; frame(pres, s, { kicker: kicker || ('FINAL MATH QUIZ  •  ' + range(blk.start, blk.end)), title, links: ctx.links(L), foot: ctx.foot() }); return s; };
   let s = add('Final math quiz: how it works');
-  numbered(pres, s, ['Twenty questions from all twelve units.', 'Calculator allowed. Write the operation, the working and the unit.', 'Estimate each answer first; check it against the estimate.', 'Hand in at ' + clock(blk.end - 5) + '.'], M, 1.55, 12.4, 4.6, 2);
+  numbered(pres, s, ['Twenty-two questions from all thirteen units.', 'Calculator allowed. Write the operation, the working and the unit.', 'Estimate each answer first; check it against the estimate.', 'Hand in at ' + clock(blk.end - 5) + '.'], M, 1.55, 12.4, 4.6, 2);
   s.addNotes('Hand out paper. Answers are in the notes of each question slide.');
   L.quiz.forEach((q, i) => {
     s = add('Question ' + (i + 1) + ' of ' + L.quiz.length);
