@@ -1,5 +1,5 @@
 'use strict';
-/* Welder Foundation Intake 143: the daily math decks.
+/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks).
    SCHEDULE is the math and calculation-practice blocks from the Intake 143 timetable (25 Jan to 19 Mar 2027).
    LESSONS holds one entry per block. Every key sequence (k) is played on the TI-30Xa engine by the builder and must
    show v. Answers to practice and check questions go in the speaker notes, as in the Intake 142 decks.
@@ -11,26 +11,32 @@ const r = (x, dp) => +(+x).toFixed(dp === undefined ? 2 : dp);
 const SCHEDULE = [
   ['2027-01-28', 1, [['9:00 AM', '10:15 AM', 'Calculation Practice', 'calc'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'whole']]],
   ['2027-01-29', 1, [['9:00 AM', '10:15 AM', 'Math', 'frac'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'fracadd']]],
-  ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'fdp'], ['2:15 PM', '3:30 PM', 'Math', 'avg']]],
-  ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'ftin'], ['2:15 PM', '3:30 PM', 'Math', 'gas']]],
-  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'ratio'], ['2:15 PM', '3:30 PM', 'Math', 'scale']]],
-  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'area'], ['2:15 PM', '3:30 PM', 'Math', 'vol']]],
+  ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'estim'], ['2:15 PM', '3:30 PM', 'Math', 'fdp']]],
+  ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'avg'], ['2:15 PM', '3:30 PM', 'Math', 'metric']]],
+  ['2027-02-03', 2, [['2:15 PM', '3:30 PM', 'Math', 'ftin']]],
+  ['2027-02-04', 2, [['12:45 PM', '2:00 PM', 'Math', 'gas'], ['2:15 PM', '3:30 PM', 'Math', 'gasuse']]],
+  ['2027-02-05', 2, [['12:45 PM', '2:00 PM', 'Math', 'ratio'], ['2:15 PM', '3:30 PM', 'Math', 'scale']]],
+  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'area'], ['2:15 PM', '3:30 PM', 'Math', 'circ']]],
+  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'vol'], ['2:15 PM', '3:30 PM', 'Math', 'nest']]],
   ['2027-02-10', 3, [['12:45 PM', '2:00 PM', 'Math', 'wplate'], ['2:15 PM', '3:30 PM', 'Math', 'wshape']]],
   ['2027-02-11', 3, [['12:45 PM', '2:00 PM', 'Math', 'rev13'], ['2:15 PM', '3:30 PM', 'Math', 'rev46']]],
   ['2027-02-16', 4, [['12:45 PM', '2:00 PM', 'Math', 'angles'], ['2:15 PM', '3:30 PM', 'Math', 'bevel']]],
   ['2027-02-17', 4, [['12:45 PM', '2:00 PM', 'Math', 'pyth'], ['2:15 PM', '3:30 PM', 'Math', 'trig']]],
+  ['2027-02-19', 4, [['9:00 AM', '10:15 AM', 'Math', 'offset']]],
   ['2027-02-22', 5, [['12:45 PM', '2:00 PM', 'Math', 'fillet'], ['2:15 PM', '3:30 PM', 'Math', 'cons']]],
   ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'sling']]],
   ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'lift'], ['2:15 PM', '3:30 PM', 'Math', 'chain']]],
-  ['2027-03-01', 6, [['2:15 PM', '3:30 PM', 'Math', 'tol']]],
-  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'pan'], ['2:15 PM', '3:30 PM', 'Math', 'gauge']]],
-  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'heat'], ['2:15 PM', '3:30 PM', 'Math', 'wps']]],
-  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'rev711'], ['2:15 PM', '3:30 PM', 'Math', 'takeoff']]],
-  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'price']]],
-  ['2027-03-08', 7, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixA']]],
-  ['2027-03-09', 7, [['12:45 PM', '2:00 PM', 'Math', 'revA'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixB']]],
-  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'revB'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
-  ['2027-03-11', 7, [['12:45 PM', '2:00 PM', 'Math', 'revC'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixD']]],
+  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'tol']]],
+  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'deposit']]],
+  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'pan'], ['2:15 PM', '3:30 PM', 'Math', 'gauge']]],
+  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'heat'], ['2:15 PM', '3:30 PM', 'Math', 'wps']]],
+  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'rev711'], ['2:15 PM', '3:30 PM', 'Math', 'takeoff']]],
+  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'price'], ['2:15 PM', '3:30 PM', 'Math', 'markup']]],
+  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Math', 'revC']]],
+  ['2027-03-08', 7, [['12:45 PM', '2:00 PM', 'Math', 'revA'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixA']]],
+  ['2027-03-09', 7, [['12:45 PM', '2:00 PM', 'Math', 'revB'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixB']]],
+  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'revD'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
+  ['2027-03-11', 7, [['10:30 AM', '12:00 PM', 'Calculation Practice', 'mixD'], ['12:45 PM', '2:00 PM', 'Math', 'revE'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixE']]],
   ['2027-03-16', 8, [['9:00 AM', '10:15 AM', 'Quiz', 'final']]]
 ];
 
@@ -392,6 +398,91 @@ const LESSONS = {
     check: [{ q: 'Transport doubles. New total?', a: '$1439.84', k: '1289.84 + 150 =', v: 1439.84 }, { q: 'Five columns: steel to buy?', a: '516.62 kg', k: '( 5 × 3 × 26.6 + 5 × 14.13 ) × 1.1 =', v: (5 * 3 * 26.6 + 5 * 14.13) * 1.1 }] }
 };
 
+
+/* lessons added for the updated timetable */
+Object.assign(LESSONS, {
+  estim: { unit: 1, title: 'Estimating and rounding', hub: 'basics', page: 'math-curriculum.html#u1',
+    goal: 'Round to the precision a job needs and estimate an answer before keying it.',
+    recall: { q: 'How many 450 mm pieces from a 6 m bar?', a: '13, with a 150 mm offcut.' },
+    teach: [['Rounding', ['Find the place you are rounding to.', 'Look at the next digit: 5 or more rounds up.', 'Round the final answer, not each step.', 'Material and lifting: round up.']],
+      ['Estimating', ['Round each number to one or two digits.', 'Work it in your head.', 'Compare with the calculator.', 'Far apart: check the keys and the units.']]],
+    worked: { title: 'Estimate, then key', lines: ['48 × 21 ≈ 50 × 20 = 1000', 'Keyed: 48 × 21 = 1008', 'Close to the estimate: accept'], k: '48 × 21 =', v: 1008, fig: ['cutbar', { L: 6000, p: 450, kerf: 0 }] },
+    mistake: { q: 'A plate weighs 271.296 kg. A learner writes 271 kg on the lift plan. What should it say?', a: 'Round up for lifting: 272 kg (or 275 kg for a simple plan).' },
+    together: { q: 'Estimate 3.14 × 168.3, then key it.', a: 'Estimate 3 × 170 = 510; keyed 528.46', k: '3.14 × 168.3 =', v: 528.462 },
+    practise: [{ q: 'Round 18.437 to one decimal place.', a: '18.4', k: '18.437 =', v: 18.437 }, { q: 'Estimate 612 ÷ 29, then key it.', a: 'Estimate 600 ÷ 30 = 20; keyed 21.1', k: '612 ÷ 29 =', v: 612 / 29 }],
+    check: [{ q: 'Round 2.6875″ to the nearest 1/8″.', a: '2 3/4″ (0.6875 × 8 = 5.5 eighths, exactly halfway: round up to 6/8 = 3/4)', k: '.6875 × 8 =', v: 5.5 }, { q: 'Estimate 7.85 × 0.36 × 12.', a: 'Estimate 8 × 0.4 × 12 = 38; keyed 33.912', k: '7.85 × .36 × 12 =', v: 33.912 }] },
+  metric: { unit: 3, title: 'SI units and prefixes', hub: 'units', page: U(3),
+    goal: 'Use the SI prefixes to move between millimetres, metres, grams, kilograms, litres and cubic metres.',
+    recall: { q: 'Average of 9.6, 9.8 and 9.7 mm?', a: '9.7 mm' },
+    teach: [['The prefixes', ['kilo (k) = 1000.', 'centi (c) = 1/100.', 'milli (m) = 1/1000.', 'mega (M) = 1 000 000.']],
+      ['Moving between units', ['Bigger unit: divide.', 'Smaller unit: multiply.', 'm² ↔ mm²: × or ÷ 1 000 000.', '1 L = 1000 cm³; 1 m³ = 1000 L.']]],
+    worked: { title: '145 mm in centimetres and metres', lines: ['145 ÷ 10 = 14.5 cm', '145 ÷ 1000 = 0.145 m'], k: '145 ÷ 1000 =', v: 0.145, fig: ['tape', { in: 145 / 25.4 }] },
+    mistake: { q: 'A learner changes 0.03 m² to mm² by × 1000 and gets 30 mm². What is wrong?', a: 'Area is squared: × 1 000 000. 0.03 m² = 30 000 mm².' },
+    together: { q: 'A plate weighs 8478 g. How many kilograms?', a: '8.478 kg', k: '8478 ÷ 1000 =', v: 8.478 },
+    practise: [{ q: '0.75 m in mm', a: '750 mm', k: '.75 × 1000 =', v: 750 }, { q: '1.2 m² in mm²', a: '1 200 000 mm²', k: '1.2 × 10 ^ 6 =', v: 1200000 }],
+    check: [{ q: '3500 mL in L', a: '3.5 L', k: '3500 ÷ 1000 =', v: 3.5 }, { q: '0.002 m³ in L', a: '2 L', k: '.002 × 1000 =', v: 2 }] },
+  gasuse: { unit: 3, title: 'Gas use per job', hub: 'units', page: U(3),
+    goal: 'Work out the gas a job uses from the flow and the arc time, and how many jobs a cylinder covers.',
+    recall: { q: '20 CFH in L/min?', a: '9.44 L/min' },
+    teach: [['Gas used', ['Litres = L/min × minutes of arc.', 'CFH × hours = ft³.', 'Arc-on time, not shift time.', 'Add pre-flow and post-flow if asked.']],
+      ['Jobs per cylinder', ['Cylinder litres ÷ litres per job.', 'Round down: a part job does not finish.', '80 ft³ = 2265 L.', 'Order before it runs out.']]],
+    worked: { title: '15 L/min for 90 minutes of arc', lines: ['15 × 90 = 1350 L', 'Cylinder 2265 L ÷ 1350 = 1.68', 'One full job per cylinder'], k: '2265 ÷ ( 15 × 90 ) =', v: 2265 / 1350, fig: ['gas', { cfh: 32, ft3: 80 }] },
+    mistake: { q: 'A learner uses the 8-hour shift to work out gas: 15 × 480 = 7200 L. What is wrong?', a: 'Only arc-on time uses gas. Use the minutes the arc is lit.' },
+    together: { q: '25 CFH for 3.5 h of arc. How many ft³?', a: '87.5 ft³', k: '25 × 3.5 =', v: 87.5, fig: ['gas', { cfh: 25, ft3: 80 }] },
+    practise: [{ q: '12 L/min for 45 min of arc. Litres?', a: '540 L', k: '12 × 45 =', v: 540 }, { q: '3540 L cylinder, 540 L a job. Full jobs?', a: '6 (6.56)', k: '3540 ÷ 540 =', v: 3540 / 540 }],
+    check: [{ q: '18 L/min for 2 h of arc. Litres?', a: '2160 L', k: '18 × 120 =', v: 2160 }, { q: '125 ft³ in litres', a: '3540 L', k: '125 × 28.317 =', v: 3539.625 }] },
+  circ: { unit: 5, title: 'Circles, pipe and rolled rings', hub: 'vlm', page: 'math-curriculum.html#u5',
+    goal: 'Find the circumference and area of a circle, the weld length around a pipe and the stretchout of a rolled ring.',
+    recall: { q: 'Area of a 300 × 200 right-triangle gusset?', a: '30 000 mm²' },
+    teach: [['The circle', ['Circumference = π × D.', 'Area = π × r².', 'r = D ÷ 2.', 'Weld round a pipe = π × OD.']],
+      ['A rolled ring', ['Roll on the mean line.', 'MD = ID + t (or OD − t).', 'Stretchout = π × MD.', 'Inside or outside size gives the wrong length.']]],
+    worked: { title: 'Ring ID 210, 5 mm plate', lines: ['MD = 210 + 5 = 215', 'Stretchout = π × 215 = 675.4 mm'], k: 'π × 215 =', v: Math.PI * 215, fig: ['ring', { id: 210, t: 5 }] },
+    mistake: { q: 'A learner cuts the ring plate π × 220 (the OD). What happens?', a: 'It is 15.7 mm too long: the ends overlap. Use π × MD.' },
+    together: { q: 'Weld length around NPS 6 pipe, OD 168.3 mm.', a: '528.7 mm', k: 'π × 168.3 =', v: Math.PI * 168.3, fig: ['ring', { id: 154.08, t: 7.11 }] },
+    practise: [{ q: 'Ring ID 500, 10 mm plate. Stretchout?', a: '1602.2 mm', k: 'π × 510 =', v: Math.PI * 510 }, { q: 'Area of a 250 mm disc in mm²', a: '49 087 mm²', k: 'π × 125 x² =', v: Math.PI * 15625 }],
+    check: [{ q: 'Ring OD 400, 8 mm plate. Stretchout?', a: '1231.5 mm', k: 'π × ( 400 − 8 ) =', v: Math.PI * 392 }, { q: 'Circumference of a 60.3 mm pipe', a: '189.4 mm', k: 'π × 60.3 =', v: Math.PI * 60.3 }] },
+  nest: { unit: 5, title: 'Nesting parts and scrap', hub: 'vlm', page: 'math-curriculum.html#u5',
+    goal: 'Work out how many parts fit on a plate, both ways round, and the percentage of scrap.',
+    recall: { q: 'Area of a 1200 × 2400 plate in m²?', a: '2.88 m²' },
+    teach: [['How many fit', ['Plate length ÷ part length, whole number.', 'Plate width ÷ part width, whole number.', 'Multiply the two.', 'Try it turned 90° too.']],
+      ['Scrap', ['Area of parts ÷ area of plate = used.', 'Scrap % = 100 − used %.', 'Allow for kerf between parts.', 'Less scrap = lower cost.']]],
+    worked: { title: '450 × 250 parts from a 2400 × 1200 plate', lines: ['2400 ÷ 450 = 5;  1200 ÷ 250 = 4 → 20 parts', 'Turned: 2400 ÷ 250 = 9;  1200 ÷ 450 = 2 → 18', 'Used 20 × 0.1125 = 2.25 of 2.88 m² → scrap 21.9%'], k: '( 1 − 20 × .45 × .25 ÷ 2.88 ) × 100 =', v: (1 - 2.25 / 2.88) * 100, fig: ['nest', { L: 2400, W: 1200, a: 450, b: 250 }] },
+    mistake: { q: 'A learner divides the plate area by the part area: 2.88 ÷ 0.1125 = 25.6 parts. Why is that wrong?', a: 'Parts are whole rectangles: offcuts cannot be joined. Only 20 fit.' },
+    together: { q: '300 × 200 parts from a 2400 × 1200 plate. How many?', a: '48 (8 × 6), no scrap', k: '( 2400 ÷ 300 ) × ( 1200 ÷ 200 ) =', v: 48, fig: ['nest', { L: 2400, W: 1200, a: 300, b: 200 }] },
+    practise: [{ q: '500 × 350 parts from 2400 × 1200. How many (both ways)?', a: '12 either way (4 × 3, or turned 6 × 2)', k: '( 2400 ÷ 500 ) =', v: 4.8 }, { q: 'Scrap % for 12 parts of 500 × 350 on 2.88 m²', a: '27.1%', k: '( 1 − 12 × .5 × .35 ÷ 2.88 ) × 100 =', v: (1 - 2.1 / 2.88) * 100 }],
+    check: [{ q: '400 × 400 parts from 2400 × 1200', a: '18 (6 × 3), no scrap', k: '2400 ÷ 400 × 3 =', v: 18 }, { q: '600 × 250 parts from 2400 × 1200 (both ways)?', a: '18 turned (9 × 2); the first way gives only 16 (4 × 4)', k: '( 2400 ÷ 250 ) =', v: 9.6 }] },
+  offset: { unit: 9, title: 'Pipe offsets with trig', hub: 'angles', page: U(9),
+    goal: 'Work out the travel and run of a pipe offset from the offset and the fitting angle.',
+    recall: { q: 'sin 45° = ?', a: '0.7071' },
+    teach: [['The offset triangle', ['Offset: how far the line moves sideways.', 'Travel: the length of the angled piece, centre to centre.', 'Run: how far along it goes.', 'A right triangle: use trig.']],
+      ['The multipliers', ['Travel = offset ÷ sin(angle).', '45°: × 1.414.', '22.5°: × 2.613; 60°: × 1.155.', 'Run = offset ÷ tan(angle).']]],
+    worked: { title: 'A 300 mm offset with 45° fittings', lines: ['Travel = 300 ÷ sin 45° = 424.3 mm', 'Run = 300 ÷ tan 45° = 300 mm'], k: '300 ÷ 45 sin =', v: 300 / Math.sin(45 * D), fig: ['offset', { o: 300, a: 45 }] },
+    mistake: { q: 'A learner uses travel = 300 × sin 45° = 212 mm. What is wrong?', a: 'Travel is the long side: divide by sin. 300 ÷ 0.7071 = 424.3 mm.' },
+    together: { q: 'A 250 mm offset with 60° fittings. Travel?', a: '288.7 mm', k: '250 ÷ 60 sin =', v: 250 / Math.sin(60 * D), fig: ['offset', { o: 250, a: 60 }] },
+    practise: [{ q: '400 mm offset, 45°. Travel?', a: '565.7 mm', k: '400 ÷ 45 sin =', v: 400 / Math.sin(45 * D) }, { q: '200 mm offset, 22.5°. Travel?', a: '522.6 mm', k: '200 ÷ 22.5 sin =', v: 200 / Math.sin(22.5 * D) }],
+    check: [{ q: '350 mm offset, 45°. Run?', a: '350 mm', k: '350 ÷ 45 tan =', v: 350 }, { q: 'The 45° multiplier', a: '1.414', k: '45 sin 1/x', v: 1 / Math.sin(45 * D) }] },
+  deposit: { unit: 6, title: 'Weld metal and filler needed', hub: 'fab', page: U(6),
+    goal: 'Work out the weld metal in a fillet weld and the filler to order for a job.',
+    recall: { q: 'Area of a triangle with legs 6 and 6 mm?', a: '18 mm²' },
+    teach: [['Weld metal', ['An equal-leg fillet is a triangle: area = leg² ÷ 2.', 'Volume = area × length.', 'Steel: 7.85 g per cm³ = 0.00785 kg per mm² per m.', 'Convexity adds a little more.']],
+      ['Filler to order', ['Not all filler ends up in the weld.', 'Filler = weld metal ÷ deposition efficiency.', 'Use the efficiency the job or supplier gives.', 'This exercise uses 60% for stick electrodes.']]],
+    worked: { title: '6 mm fillet, 12 m of weld', lines: ['Area = 6² ÷ 2 = 18 mm²', 'Weld metal = 18 × 0.00785 × 12 = 1.70 kg', 'Electrodes at 60% = 1.70 ÷ 0.6 = 2.83 kg'], k: '6 x² ÷ 2 × .00785 × 12 ÷ .6 =', v: 18 * 0.00785 * 12 / 0.6, fig: ['fillet', { a: 6, b: 6 }] },
+    mistake: { q: 'A learner orders 1.70 kg of electrodes for 1.70 kg of weld metal. What happens?', a: 'Stubs, spatter and slag waste filler: the job runs out. Divide by the efficiency.' },
+    together: { q: '8 mm fillet, 5 m long. Weld metal?', a: '1.256 kg', k: '8 x² ÷ 2 × .00785 × 5 =', v: 32 * 0.00785 * 5, fig: ['fillet', { a: 8, b: 8 }] },
+    practise: [{ q: '10 mm fillet, 3 m. Weld metal?', a: '1.1775 kg', k: '10 x² ÷ 2 × .00785 × 3 =', v: 50 * 0.00785 * 3 }, { q: 'Wire at 90% efficiency for 2.5 kg of weld metal', a: '2.78 kg', k: '2.5 ÷ .9 =', v: 2.5 / 0.9 }],
+    check: [{ q: '5 mm fillet, 20 m. Weld metal?', a: '1.9625 kg', k: '5 x² ÷ 2 × .00785 × 20 =', v: 12.5 * 0.00785 * 20 }, { q: 'Electrodes at 60% for 1.9625 kg', a: '3.27 kg', k: '1.9625 ÷ .6 =', v: 1.9625 / 0.6 }] },
+  markup: { unit: 12, title: 'Markup and margin', hub: 'vlm', page: U(12),
+    goal: 'Tell markup from margin and set a price from the cost.',
+    recall: { q: 'Total cost of the three columns?', a: '$1289.84' },
+    teach: [['Markup', ['Profit as a percent of cost.', 'Price = cost × (1 + markup).', '20% markup on $1000 = $1200.', 'Used to set a price.']],
+      ['Margin', ['Profit as a percent of price.', 'Margin = profit ÷ price × 100.', '$200 profit on $1200 = 16.7%.', 'Same profit: margin is always less than markup.']]],
+    worked: { title: 'The three columns at 20% markup', lines: ['Cost $1289.84', 'Price = 1289.84 × 1.20 = $1547.81', 'Margin = 257.97 ÷ 1547.81 = 16.7%'], k: '1289.84 × 1.2 =', v: 1547.808, fig: ['cost', { cCn: 3, cCl: 3, cCk: 26.6, cBp: '20 x 300 x 300', cWa: 10, cPr: 2, cHr: 2.5, cRt: 65, cCo: 1.2, cCp: 9, cTr: 150 }] },
+    mistake: { q: 'The shop wants a 20% margin, so a learner adds 20% to the cost. Is the margin 20%?', a: 'No, 16.7%. For a 20% margin: price = cost ÷ 0.8 = $1612.30.' },
+    together: { q: 'Cost $850, markup 25%. Price and margin?', a: '$1062.50; margin 20%', k: '850 × 1.25 =', v: 1062.5 },
+    practise: [{ q: 'Cost $2400, markup 15%. Price?', a: '$2760', k: '2400 × 1.15 =', v: 2760 }, { q: 'Cost $2400, wanted margin 15%. Price?', a: '$2823.53', k: '2400 ÷ .85 =', v: 2400 / 0.85 }],
+    check: [{ q: 'Price $1500, cost $1200. Markup?', a: '25%', k: '( 1500 − 1200 ) ÷ 1200 × 100 =', v: 25 }, { q: 'Same job. Margin?', a: '20%', k: '( 1500 − 1200 ) ÷ 1500 × 100 =', v: 20 }] }
+});
+
 /* calculation practice and review blocks: mixed questions pulled from the lessons above */
 const mix = (id, title, goal, from, fig) => {
   const qs = []; from.forEach(k => { const L = LESSONS[k]; qs.push(L.practise[0], L.check[0]); });
@@ -407,6 +498,9 @@ LESSONS.mixC = mix('mixC', 'Mixed practice C: rigging and heat input', 'Work a m
 LESSONS.mixD = mix('mixD', 'Practice quiz', 'Work a practice quiz across the whole course, then check it in pairs.', ['frac', 'ratio', 'bevel', 'pyth', 'tol', 'takeoff']);
 LESSONS.revA = mix('revA', 'Review: number, units and ratio', 'Review Units 1 to 4 and fix the mistakes that are still coming up.', ['whole', 'fdp', 'ftin', 'ratio']);
 LESSONS.revB = mix('revB', 'Review: angles, triangles and layout', 'Review Units 8 to 10 with the drawings.', ['angles', 'pyth', 'trig', 'chain']);
+LESSONS.revD = mix('revD', 'Review: circles, nesting and weld metal', 'Review the new shop sums: rings, nesting, offsets and weld metal.', ['circ', 'nest', 'offset', 'deposit']);
+LESSONS.revE = mix('revE', 'Quiz preparation', 'Go over every formula the final quiz uses and fix the last mistakes.', ['estim', 'metric', 'gasuse', 'wps', 'markup']);
+LESSONS.mixE = mix('mixE', 'Mixed practice E: the whole course', 'A last mixed set across all twelve units, worked like the quiz.', ['frac', 'scale', 'circ', 'wshape', 'sling', 'heat']);
 LESSONS.revC = mix('revC', 'Review: rigging, heat input and costing', 'Review Units 7, 11 and 12 with a full lift and a full quote.', ['lift', 'heat', 'price']);
 
 /* the final quiz: twenty questions across all twelve units */

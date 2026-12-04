@@ -163,6 +163,37 @@
       b += ln(50, Y(av), 490, Y(av), 'wd-avg') + tx(490, Y(av) - 6, 'average ' + f(av, 3), 'wd-tx wd-big', 'end') + ln(50, 220, 490, 220, 'wd-dim');
       return svg(520, 240, b, a.length + ' readings, average ' + f(av, 3));
     },
+    /* Unit 5: a rolled ring, its three diameters and the stretchout on the mean line */
+    ring: function (g) {
+      var id = g('id'), t = g('t'), md = id + t, od = id + 2 * t, so = Math.PI * md, R = 95 / (od / 2), cx = 130, cy = 130, b = '';
+      b += circ(cx, cy, od / 2 * R, 'wd-steel') + circ(cx, cy, id / 2 * R, 'wd-hole') + '<circle cx="' + cx + '" cy="' + cy + '" r="' + f(md / 2 * R, 2) + '" class="wd-avg" fill="none"/>';
+      b += ln(cx - md / 2 * R, cy, cx + md / 2 * R, cy, 'wd-dim') + tx(cx, cy - 8, 'MD ' + f(md, 1), 'wd-dt');
+      var w = Math.min(250, so / Math.max(so, 1) * 250), h = Math.max(t * R, 6);
+      b += rect(250, 110, w, h, 'wd-plate') + dim(250, 110, 250 + w, 110, 'stretchout ' + f(so, 1), -22) + dim(250 + w, 110, 250 + w, 110 + h, 't ' + f(t, 1), 14);
+      b += tx(20, 262, 'ID ' + f(id, 1) + ' + t = MD ' + f(md, 1) + ' · π × ' + f(md, 1) + ' = ' + f(so, 1) + ' · OD ' + f(od, 1), 'wd-tx', 'start');
+      return svg(520, 280, b, 'Ring stretchout ' + f(so, 1));
+    },
+    /* Unit 9: a 45 degree pipe offset */
+    offset: function (g) {
+      var o = g('o'), a = Math.min(Math.max(g('a') || 45, 5), 85), tr = o / Math.sin(a * D), run = o / Math.tan(a * D), s = 170 / Math.max(o, 1), sx = Math.min(s, 300 / Math.max(run, 1)), sc = Math.min(s, sx);
+      var x0 = 60, y0 = 220, x1 = x0 + 80, x2 = x1 + run * sc, y1 = y0 - o * sc, b = '';
+      b += '<polyline points="' + [x0, y0, x1, y0, x2, y1, x2 + 80, y1].map(function (v) { return f(v, 2); }).join(' ') + '" class="wd-pipe" fill="none"/>';
+      b += ln(x1, y0, x2, y0, 'wd-ext') + ln(x2, y0, x2, y1, 'wd-ext');
+      b += dim(x1, y0, x2, y0, 'run ' + f(run, 1), 22) + dim(x2, y0, x2, y1, 'offset ' + f(o, 1), 22) + tx((x1 + x2) / 2 - 14, (y0 + y1) / 2 - 10, 'travel ' + f(tr, 1), 'wd-dt', 'end');
+      b += arc(x1, y0, 40, 0, -a) + tx(x1 + 46, y0 - 8, f(a, 1) + '°', 'wd-tx wd-sm', 'start');
+      b += tx(20, 30, 'Travel = offset ÷ sin ' + f(a, 1) + '° = ' + f(o, 1) + ' × ' + f(1 / Math.sin(a * D), 3) + ' = ' + f(tr, 1), 'wd-tx wd-big', 'start');
+      return svg(520, 270, b, 'Pipe offset, travel ' + f(tr, 1));
+    },
+    /* Unit 5 and 12: rectangles nested on a plate, both ways round */
+    nest: function (g) {
+      var L = g('L'), W = g('W'), a = g('a'), c = g('b');
+      var n1 = Math.floor(L / a) * Math.floor(W / c), n2 = Math.floor(L / c) * Math.floor(W / a), rot = n2 > n1, pa = rot ? c : a, pb = rot ? a : c, n = Math.max(n1, n2);
+      var s = Math.min(440 / L, 190 / W), b = rect(40, 40, L * s, W * s, 'wd-no'), nx = Math.floor(L / pa), ny = Math.floor(W / pb);
+      for (var i = 0; i < nx; i++) for (var j = 0; j < ny; j++) b += rect(40 + i * pa * s, 40 + j * pb * s, pa * s - 1, pb * s - 1, (i + j) % 2 ? 'wd-plate' : 'wd-sheet');
+      var used = n * a * c, scrap = (1 - used / (L * W)) * 100;
+      b += tx(20, 262, n + ' parts ' + a + ' × ' + c + ' (' + nx + ' × ' + ny + (rot ? ', turned' : '') + ') · scrap ' + f(scrap, 1) + '% (red)', 'wd-tx wd-big', 'start');
+      return svg(520, 280, b, n + ' parts from the plate');
+    },
     /* Unit 1: pieces cut from a bar, with the offcut */
     cutbar: function (g) {
       var L = g('L'), p = g('p'), k = g('kerf') || 0, n = Math.floor((L + k) / (p + k)), used = n * p + Math.max(n - 1, 0) * k, off = L - used - (n ? k : 0), s = 440 / L, b = '', x = 40;
