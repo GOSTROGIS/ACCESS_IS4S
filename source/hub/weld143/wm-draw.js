@@ -173,6 +173,136 @@
       b += tx(x0, 128, 'inches, marked to 1/16', 'wd-tx wd-sm', 'start') + tx(x0, 228, 'millimetres', 'wd-tx wd-sm', 'start');
       return svg(520, 240, b, f(v, 4) + ' inches is ' + f(v * 25.4, 2) + ' millimetres');
     },
+    /* Unit 2: a fraction as a bar of equal parts, its decimal and its percentage */
+    frac: function (g) {
+      var n = Math.max(0, Math.round(g('n'))), d = Math.min(Math.max(Math.round(g('d')), 1), 64), v = n / d, b = '', w = 440 / d;
+      for (var i = 0; i < d; i++) b += rect(40 + i * w, 50, w, 44, i < n ? 'wd-plate' : 'wd-sheet');
+      for (var k = 0; k <= 10; k++) { var x = 40 + k * 44; b += ln(x, 120, x, k % 5 ? 128 : 134, 'wd-ext') + tx(x, 150, k * 10 + '%', 'wd-tx wd-sm'); }
+      b += ln(40, 120, 480, 120, 'wd-dim') + poly([[40 + Math.min(v, 1) * 440, 118], [34 + Math.min(v, 1) * 440, 104], [46 + Math.min(v, 1) * 440, 104]], 'wd-badm');
+      b += tx(20, 30, n + '/' + d + ' = ' + n + ' ÷ ' + d + ' = ' + f(v, 4) + ' = ' + f(v * 100, 2) + '%', 'wd-tx wd-big', 'start');
+      b += tx(20, 185, 'Each part is 1/' + d + ' = ' + f(100 / d, 3) + '% of the whole', 'wd-tx', 'start');
+      return svg(520, 200, b, n + ' over ' + d + ' is ' + f(v * 100, 2) + ' percent');
+    },
+    /* Unit 2 and 3: a cylinder split by a gas mix, with its contents */
+    mix: function (g) {
+      var pa = Math.min(Math.max(g('pa'), 0), 100), vol = g('vol'), x0 = 200, y0 = 40, H = 200, Wc = 90, ha = H * pa / 100;
+      var b = '<rect x="' + x0 + '" y="' + y0 + '" width="' + Wc + '" height="' + H + '" rx="30" class="wd-sheet"/>';
+      b += rect(x0 + 4, y0 + H - ha, Wc - 8, ha - 4, 'wd-steel') + rect(x0 + 4, y0 + 20, Wc - 8, Math.max(H - ha - 20, 0), 'wd-plate') + rect(x0 + 30, y0 - 18, 30, 20, 'wd-steel');
+      b += tx(x0 + Wc + 16, y0 + H - ha / 2, 'argon ' + f(pa, 1) + '% = ' + f(vol * pa / 100, 1) + ' L', 'wd-tx', 'start');
+      b += tx(x0 + Wc + 16, y0 + 20 + (H - ha - 20) / 2, 'CO₂ ' + f(100 - pa, 1) + '% = ' + f(vol * (100 - pa) / 100, 1) + ' L', 'wd-tx', 'start');
+      b += tx(20, 275, 'Cylinder ' + f(vol, 0) + ' L of gas · ratio ' + f(pa, 1) + ' : ' + f(100 - pa, 1), 'wd-tx wd-big', 'start');
+      return svg(520, 290, b, 'Gas mix ' + f(pa, 1) + ' percent argon');
+    },
+    /* Unit 3: flowmeter and how long the cylinder lasts */
+    gas: function (g) {
+      var cfh = g('cfh'), ft3 = g('ft3'), lpm = cfh * 0.4719, L = ft3 * 28.317, hrs = ft3 / Math.max(cfh, 0.01), b = '';
+      b += rect(60, 40, 40, 200, 'wd-sheet');
+      for (var i = 0; i <= 60; i += 10) { var y = 240 - i / 60 * 200; b += ln(100, y, 112, y, 'wd-ext') + tx(118, y + 4, i + ' CFH', 'wd-tx wd-sm', 'start'); }
+      b += circ(80, 240 - Math.min(cfh, 60) / 60 * 200, 14, 'wd-cg');
+      b += tx(200, 70, cfh + ' CFH × 0.4719 = ' + f(lpm, 2) + ' L/min', 'wd-tx wd-big', 'start');
+      b += tx(200, 110, ft3 + ' ft³ × 28.317 = ' + f(L, 0) + ' L in the cylinder', 'wd-tx', 'start');
+      b += tx(200, 150, ft3 + ' ÷ ' + cfh + ' = ' + f(hrs, 2) + ' h of arc time', 'wd-tx wd-big', 'start');
+      var bw = Math.min(hrs / 12, 1) * 280; b += rect(200, 180, 280, 24, 'wd-sheet') + rect(200, 180, bw, 24, 'wd-bar') + tx(200, 228, '0 h', 'wd-tx wd-sm', 'start') + tx(480, 228, '12 h', 'wd-tx wd-sm', 'end');
+      return svg(520, 260, b, cfh + ' CFH, cylinder lasts ' + f(hrs, 2) + ' hours');
+    },
+    /* Unit 4: sharing an amount by a ratio */
+    ratio: function (g) {
+      var a = Math.max(g('a'), 0), c = Math.max(g('b'), 0), T = g('tot'), parts = a + c || 1, one = T / parts, b = '', pw = 440 / parts, x = 40;
+      for (var i = 0; i < Math.min(parts, 60); i++) { b += rect(40 + i * pw, 60, pw, 44, i < a ? 'wd-steel' : 'wd-plate'); }
+      b += dim(40, 104, 40 + a * pw, 104, f(a * one, 2), 20) + dim(40 + a * pw, 104, 480, 104, f(c * one, 2), 20);
+      b += tx(20, 34, f(a, 2) + ' : ' + f(c, 2) + ' → ' + f(parts, 2) + ' parts · one part = ' + f(T, 2) + ' ÷ ' + f(parts, 2) + ' = ' + f(one, 3), 'wd-tx wd-big', 'start');
+      return svg(520, 170, b, 'Ratio ' + a + ' to ' + c + ' of ' + T);
+    },
+    /* Unit 6: a plate in isometric with its sizes and weight */
+    plate: function (g) {
+      var t = g('t'), w = g('w'), l = g('l'), kg = t * w * l / 1e9 * 7850, k = 300 / Math.max(l, w, 1), c = Math.cos(30 * D), sn = 0.5;
+      var P = function (x, y, z) { return [150 + (x - y) * c * k * 0.8, 200 + (x + y) * sn * k * 0.8 - z * k * 0.8 - 60]; }, T = Math.max(t, 1);
+      var top = [P(0, 0, T), P(l, 0, T), P(l, w, T), P(0, w, T)], fr = [P(0, w, 0), P(l, w, 0), P(l, w, T), P(0, w, T)], sd = [P(l, 0, 0), P(l, w, 0), P(l, w, T), P(l, 0, T)];
+      var b = poly(top, 'wd-sheet') + poly(fr, 'wd-plate') + poly(sd, 'wd-steel');
+      b += tx((fr[0][0] + fr[1][0]) / 2, (fr[0][1] + fr[1][1]) / 2 + 22, 'l ' + f(l, 0), 'wd-dt') + tx((sd[1][0] + sd[0][0]) / 2 + 26, (sd[1][1] + sd[0][1]) / 2 + 14, 'w ' + f(w, 0), 'wd-dt', 'start') + tx(fr[0][0] - 8, fr[0][1], 't ' + f(t, 1), 'wd-dt', 'end');
+      b += tx(20, 260, f(l / 1000, 3) + ' × ' + f(w / 1000, 3) + ' × ' + f(t / 1000, 4) + ' m × 7850 = ' + f(kg, 2) + ' kg', 'wd-tx wd-big', 'start');
+      return svg(520, 280, b, 'Plate ' + t + ' by ' + w + ' by ' + l + ', ' + f(kg, 2) + ' kilograms');
+    },
+    /* Unit 7: load angle factor against sling angle */
+    curve: function (g) {
+      var a = Math.min(Math.max(g('a'), 0), 75), X = function (d) { return 50 + d / 75 * 420; }, Y = function (v) { return 240 - (v - 1) / 3 * 200; }, b = '', pts = [];
+      [[0, 30, 'wd-band'], [30, 45, 'wd-sheet'], [45, 60, 'wd-plate']].forEach(function (z) { b += rect(X(z[0]), 40, X(z[1]) - X(z[0]), 200, z[2]); });
+      b += rect(X(60), 40, X(75) - X(60), 200, 'wd-no');
+      for (var d = 0; d <= 75; d += 1) pts.push(f(X(d), 2) + ',' + f(Y(1 / Math.cos(d * D)), 2));
+      b += '<polyline points="' + pts.join(' ') + '" class="wd-leg"/>' + ln(50, 240, 470, 240, 'wd-dim') + ln(50, 40, 50, 240, 'wd-dim');
+      [0, 15, 30, 45, 60, 75].forEach(function (d) { b += tx(X(d), 258, d + '°', 'wd-tx wd-sm'); });
+      [1, 2, 3, 4].forEach(function (v) { b += tx(44, Y(v) + 4, String(v), 'wd-tx wd-sm', 'end'); });
+      var fa = 1 / Math.cos(a * D); b += circ(X(a), Y(fa), 7, 'wd-cg') + tx(X(a) + 10, Y(fa) - 10, '× ' + f(fa, 3), 'wd-tx wd-big', 'start');
+      b += tx(60, 58, '90%', 'wd-tx wd-sm', 'start') + tx(X(30) + 6, 58, '70%', 'wd-tx wd-sm', 'start') + tx(X(45) + 6, 58, '50%', 'wd-tx wd-sm', 'start') + tx(X(60) + 6, 58, 'not allowed', 'wd-tx wd-sm wd-warn', 'start');
+      b += tx(260, 282, 'Angle from vertical · curve = load angle factor (tension multiplier) · bands = Table 15-3 WLL', 'wd-tx wd-sm');
+      return svg(520, 292, b, 'Load angle factor ' + f(fa, 3) + ' at ' + a + ' degrees');
+    },
+    /* Unit 8: angles on a straight line and in a triangle */
+    angles: function (g) {
+      var a = Math.min(Math.max(g('a'), 1), 179), c = Math.min(Math.max(g('c'), 1), 178), b = '';
+      b += ln(30, 120, 230, 120) + ln(130, 120, 130 + 90 * Math.cos(-a * D), 120 + 90 * Math.sin(-a * D)) + arc(130, 120, 30, 0, -a) + arc(130, 120, 44, -a, -180);
+      b += tx(130 + 40 * Math.cos(-a / 2 * D), 120 + 40 * Math.sin(-a / 2 * D), f(a, 1) + '°', 'wd-tx wd-sm') + tx(130 + 56 * Math.cos(-(a + 180) / 2 * D), 120 + 56 * Math.sin(-(a + 180) / 2 * D), f(180 - a, 1) + '°', 'wd-dt');
+      b += tx(130, 160, 'a + b = 180°', 'wd-tx', 'middle');
+      var A = Math.max(1, Math.min(c, 178 - 1)), B = Math.max(1, Math.min(a, 179 - A)), C = 180 - A - B, base = 200, p0 = [290, 210], p1 = [490, 210];
+      var hx = base * Math.sin(B * D) / Math.sin(C * D), p2 = [p0[0] + hx * Math.cos(A * D), p0[1] - hx * Math.sin(A * D)];
+      var sc = Math.min(1, 170 / Math.max(p0[1] - p2[1], 1)); p2 = [p0[0] + (p2[0] - p0[0]) * sc, p0[1] - (p0[1] - p2[1]) * sc]; p1 = [p0[0] + base * sc, 210];
+      b += poly([p0, p1, p2], 'wd-sheet') + tx(p0[0] + 22, p0[1] - 6, f(A, 1) + '°', 'wd-tx wd-sm', 'start') + tx(p1[0] - 22, p1[1] - 6, f(B, 1) + '°', 'wd-tx wd-sm', 'end') + tx(p2[0], p2[1] + 26, f(C, 1) + '°', 'wd-dt');
+      b += tx(390, 240, f(A, 1) + ' + ' + f(B, 1) + ' + ' + f(C, 1) + ' = 180°', 'wd-tx');
+      return svg(520, 260, b, 'Angles on a line and in a triangle');
+    },
+    /* Unit 9: bisecting a line with dividers, step by step */
+    bisect: function (g) {
+      var st = Math.min(Math.max(Math.round(g('step')), 1), 3), A = [100, 150], B = [420, 150], r = 200, b = ln(A[0], A[1], B[0], B[1]) + circ(A[0], A[1], 4, 'wd-cg') + circ(B[0], B[1], 4, 'wd-cg') + tx(A[0], A[1] + 22, 'A', 'wd-tx') + tx(B[0], B[1] + 22, 'B', 'wd-tx');
+      var hm = Math.sqrt(r * r - 160 * 160), M = [260, 150 - hm], N = [260, 150 + hm];
+      if (st >= 1) b += arc(A[0], A[1], r, -60, -30) + arc(A[0], A[1], r, 30, 60);
+      if (st >= 2) b += arc(B[0], B[1], r, -150, -120) + arc(B[0], B[1], r, 120, 150) + circ(M[0], M[1], 4, 'wd-cg') + circ(N[0], N[1], 4, 'wd-cg');
+      if (st >= 3) b += ln(M[0], M[1] - 10, N[0], N[1] + 10, 'wd-cl') + rect(260, 136, 14, 14, 'wd-sq') + tx(270, 175, 'centre, at 90°', 'wd-dt', 'start');
+      var say = ['', 'Step 1: dividers set past half of AB; swing arcs from A above and below.', 'Step 2: same setting; swing arcs from B. They cross the first arcs.', 'Step 3: join the two crossings. That line halves AB at 90°.'][st];
+      b += tx(20, 290, say, 'wd-tx', 'start');
+      return svg(520, 305, b, say);
+    },
+    /* Unit 10: a chain of dimensions with one missing */
+    chain: function (g) {
+      var tot = g('tot'), parts = String(g('parts', true)).split(/[,\s]+/).filter(Boolean), known = 0, miss = -1;
+      parts.forEach(function (p, i) { if (p === '?') miss = i; else known += +p; });
+      var vals = parts.map(function (p) { return p === '?' ? tot - known : +p; }), s = 440 / Math.max(tot, 1), x = 40, b = rect(40, 70, 440, 30, 'wd-sheet');
+      vals.forEach(function (v, i) { var w = v * s; b += ln(x, 60, x, 110, 'wd-ext') + dim(x, 70, x + w, 70, (i === miss ? '? = ' : '') + f(v, 1), -20); if (i === miss) b += rect(x, 70, w, 30, 'wd-band'); x += w; });
+      b += ln(x, 60, x, 110, 'wd-ext') + dim(40, 100, 480, 100, 'overall ' + f(tot, 1), 30);
+      b += tx(20, 190, miss >= 0 ? 'Missing = ' + f(tot, 1) + ' − ' + f(known, 1) + ' = ' + f(tot - known, 1) : 'Chain adds to ' + f(known, 1) + (Math.abs(known - tot) > 1e-9 ? ', not ' + f(tot, 1) + ': check the drawing' : ''), 'wd-tx wd-big', 'start');
+      return svg(520, 210, b, 'Chain dimensions');
+    },
+    /* Unit 10: a bevel and drill point gauge */
+    gauge: function (g) {
+      var bev = g('bev'), dp = g('dp'), b = '', x0 = 60, y0 = 60;
+      b += poly([[x0, y0], [x0 + 400, y0], [x0 + 400, y0 + 150], [x0, y0 + 150]], 'wd-sheet');
+      var h = 70, wb = h / Math.tan((90 - bev) * D); b += poly([[x0 + 60, y0 + 150], [x0 + 60 + wb, y0 + 150 - h], [x0 + 60 + wb, y0 + 150]], 'wd-hole');
+      b += tx(x0 + 60 + wb + 8, y0 + 150 - h / 2, f(bev, 1) + '° bevel (notch ' + f(90 - bev, 1) + '°)', 'wd-dt', 'start');
+      var half = dp / 2, hh = 70, ww = hh * Math.tan(half * D), cx = x0 + 320;
+      b += poly([[cx - ww, y0], [cx, y0 + hh], [cx + ww, y0]], 'wd-hole') + ln(cx, y0 - 10, cx, y0 + hh + 20, 'wd-cl') + tx(cx, y0 + hh + 36, f(dp, 0) + '° point: ' + f(half, 1) + '° each side', 'wd-dt');
+      b += tx(20, 250, 'The gauge plate with the notches cut out. Hold the bevel or the drill in the notch: no light = the angle is right.', 'wd-tx wd-sm', 'start');
+      return svg(520, 265, b, 'Bevel and drill point gauge');
+    },
+    /* Unit 11: heat input against travel speed */
+    hcurve: function (g) {
+      var V = g('hiV'), A = g('hiA'), L = g('hiL'), T = g('hiT'), S = L / T * 60, H = 60 * V * A / (1000 * S), mx = g('max') || 0;
+      var s0 = Math.max(S * 0.3, 1), s1 = S * 2.5, h1 = 60 * V * A / (1000 * s0), X = function (v) { return 60 + (v - s0) / (s1 - s0) * 410; }, Y = function (v) { return 240 - v / h1 * 190; }, pts = [];
+      for (var i = 0; i <= 60; i++) { var v = s0 + (s1 - s0) * i / 60; pts.push(f(X(v), 2) + ',' + f(Y(60 * V * A / (1000 * v)), 2)); }
+      var b = ln(60, 240, 470, 240, 'wd-dim') + ln(60, 40, 60, 240, 'wd-dim') + '<polyline points="' + pts.join(' ') + '" class="wd-leg"/>';
+      if (mx > 0 && mx < h1) { b += ln(60, Y(mx), 470, Y(mx), 'wd-avg') + tx(470, Y(mx) - 6, 'WPS max ' + mx, 'wd-tx wd-sm wd-warn', 'end'); var smin = 60 * V * A / (1000 * mx); if (smin > s0 && smin < s1) b += ln(X(smin), Y(mx), X(smin), 240, 'wd-ext') + tx(X(smin), 256, 'slowest ' + f(smin, 0), 'wd-tx wd-sm'); }
+      b += circ(X(S), Y(H), 7, 'wd-cg') + tx(X(S) + 10, Y(H) - 10, f(H, 3) + ' at ' + f(S, 0), 'wd-tx wd-big', 'start');
+      b += tx(265, 285, 'Travel speed (length per minute) →   heat input ↑   faster travel, less heat', 'wd-tx wd-sm');
+      return svg(520, 295, b, 'Heat input against travel speed');
+    },
+    /* Unit 12: where the money goes */
+    cost: function (g) {
+      var n = g('cCn'), bp = String(g('cBp', true)).split(/[x×*\s]+/).filter(Boolean).map(Number); if (bp.length !== 3) bp = [20, 300, 300];
+      var w = n * g('cCl') * g('cCk') + n * bp[0] * bp[1] * bp[2] / 1e9 * 7850, buy = w * (1 + g('cWa') / 100);
+      var it = [['Material', buy * g('cPr'), 'wd-steel'], ['Labour', n * g('cHr') * g('cRt'), 'wd-plate'], ['Consumables', n * g('cCo') * g('cCp'), 'wd-weld'], ['Transport', g('cTr'), 'wd-bar']];
+      var T = it.reduce(function (a, q) { return a + q[1]; }, 0), x = 40, b = '';
+      it.forEach(function (q, i) { var wd = T > 0 ? q[1] / T * 440 : 0; b += rect(x, 50, wd, 50, q[2]); b += rect(40 + i * 110, 130, 16, 16, q[2]) + tx(62 + i * 110, 143, q[0], 'wd-tx wd-sm', 'start') + tx(40 + i * 110, 166, '$' + q[1].toFixed(2), 'wd-tx wd-sm', 'start') + tx(40 + i * 110, 184, f(T ? q[1] / T * 100 : 0, 1) + '%', 'wd-tx wd-sm', 'start'); x += wd; });
+      b += tx(20, 32, 'Total $' + T.toFixed(2), 'wd-tx wd-big', 'start') + tx(20, 214, 'Steel ' + f(w, 2) + ' kg + ' + g('cWa') + '% wastage = ' + f(buy, 2) + ' kg to buy', 'wd-tx', 'start');
+      return svg(520, 230, b, 'Cost breakdown, total ' + T.toFixed(2) + ' dollars');
+    },
     /* Unit 11: a timed run on a plate, coloured by heat input */
     heat: function (g) {
       var V = g('hiV'), A = g('hiA'), L = g('hiL'), T = g('hiT'), S = L / T * 60, H = 60 * V * A / (1000 * S), u = g('hiU', true);

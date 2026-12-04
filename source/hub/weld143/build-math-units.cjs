@@ -175,7 +175,7 @@ const style = '.wm-steps,.wm-prac{padding-left:0;list-style:none}.wm-steps li,.w
   '.wd{margin:12px 0 18px;padding:12px 14px;border:1px solid var(--line);border-left:6px solid var(--slate);border-radius:var(--radius);background:var(--surface)}.wd figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}.wd-svg svg{width:100%;height:auto;display:block;background:var(--bg);border-radius:var(--radius);margin-top:8px}' +
   '.wd-ln,.wd-leg{stroke:var(--ink);stroke-width:2.5;fill:none}.wd-bad{stroke:var(--red)}.wd-ext{stroke:var(--muted);stroke-width:1}.wd-dim{stroke:var(--slate);stroke-width:1.2}.wd-cl{stroke:var(--red);stroke-width:1.5;stroke-dasharray:8 4 2 4}.wd-arc{stroke:var(--red-text);stroke-width:1.5;fill:none}' +
   '.wd-steel{fill:var(--slate);stroke:var(--ink);stroke-width:1}.wd-plate{fill:var(--gold);stroke:var(--ink);stroke-width:1}.wd-sheet{fill:var(--gold-tint);stroke:var(--ink);stroke-width:1.5}.wd-weld{fill:var(--red);stroke:var(--ink);stroke-width:1}.wd-hole{fill:var(--bg)}.wd-hook{fill:none;stroke:var(--ink);stroke-width:3}.wd-cg{fill:var(--red);stroke:var(--surface);stroke-width:2}.wd-sq{fill:none;stroke:var(--ink)}' +
-  '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-bend{stroke:var(--red);stroke-width:1.5;stroke-dasharray:6 4}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-okm{fill:var(--slate)}.wd-badm{fill:var(--red)}.wd-bar{fill:var(--slate)}.wd-avg{stroke:var(--red);stroke-width:2.5;stroke-dasharray:6 3}.wd-bead{fill:var(--red)}' +
+  '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-bend{stroke:var(--red);stroke-width:1.5;stroke-dasharray:6 4}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-okm{fill:var(--slate)}.wd-badm{fill:var(--red)}.wd-bar{fill:var(--slate)}.wd-avg{stroke:var(--red);stroke-width:2.5;stroke-dasharray:6 3}.wd-bead{fill:var(--red)}.wd-no{fill:var(--red);opacity:.18}' +
   '.wd-tx,.wd-dt{font:600 14px var(--font-body);fill:var(--ink)}.wd-dt{font-size:13px;fill:var(--red-text)}.wd-sm{font-size:12px;font-weight:400}.wd-big{font-size:16px;font-weight:700}.wd-on{fill:var(--surface)}.wd-good{fill:var(--slate)}.wd-warn{fill:var(--red-text)}';
 
 const build = u => {
@@ -234,6 +234,19 @@ const FIGS = [
   [7, 'cg', fig('cg', 'The column drawn lying down, base plate on the left. Change the sizes and watch the centre of gravity move.', num('L', 'Beam length, m', 6) + num('kgm', 'Beam kg/m', 26.6) + num('pt', 'Plate thickness, mm', 20) + num('pw', 'Plate width, mm', 300) + num('pl', 'Plate length, mm', 300))],
   [11, 'try', fig('heat', 'Drawn from the inputs above.', '', 'hiV,hiA,hiL,hiT,hiU')],
   [2, 'try', fig('avg', 'Each reading as a bar, with the average across them. Drawn from the readings above.', '', 'avIn')],
+  [2, 'fd', fig('frac', 'A fraction drawn as equal parts, with its decimal and percentage on the scale.', num('n', 'Top (numerator)', 3) + num('d', 'Bottom (denominator)', 8))],
+  [2, 'pct', fig('mix', 'A gas mix is a percentage split of what is in the cylinder.', num('pa', 'Argon, %', 75) + num('vol', 'Cylinder contents, L', 2265))],
+  [3, 'gas', fig('gas', 'The flowmeter setting, what it is in litres per minute, and how long the cylinder lasts.', num('cfh', 'Flow, CFH', 20) + num('ft3', 'Cylinder, ft³', 80))],
+  [4, 'ratio', fig('ratio', 'The amount cut into equal parts, then shared by the ratio.', num('a', 'First part', 3) + num('b', 'Second part', 1) + num('tot', 'Amount to share', 120))],
+  [6, 'plate', fig('plate', 'A plate in 3D (isometric), with its weight worked from the sizes (mm).', num('t', 'Thickness', 12) + num('w', 'Width', 200) + num('l', 'Length', 450))],
+  [7, 'weight', fig('plate', 'The plate from step 1 in 3D. Change the sizes (mm) and the weight follows.', num('t', 'Thickness', 12) + num('w', 'Width', 1200) + num('l', 'Length', 2400))],
+  [7, 'wll', fig('curve', 'The tension multiplier rises slowly, then very fast. The bands are the Table 15-3 WLL reductions.', num('a', 'Angle from vertical, °', 45))],
+  [8, 'rules', fig('angles', 'Angles on a straight line add to 180°, and so do the angles in a triangle.', num('a', 'Angle a (line), and second triangle angle, °', 52) + num('c', 'First triangle angle, °', 90))],
+  [9, 'cons', fig('bisect', 'Bisecting a line with dividers, one step at a time.', sel('step', 'Step', [['1', '1: arcs from A'], ['2', '2: arcs from B'], ['3', '3: join the crossings']], '3'))],
+  [10, 'dims', fig('chain', 'A chain of dimensions: put ? for the missing one.', num('tot', 'Overall', 1200) + '<label>Chain, left to right <input type="text" data-k="parts" value="150, ?, 300, 150"></label>')],
+  [10, 'gauge', fig('gauge', 'The gauge plate: the bevel notch and the drill point notch.', num('bev', 'Bevel, °', 37.5) + num('dp', 'Drill point, °', 118))],
+  [11, 'try', fig('hcurve', 'Heat input falls as travel speed rises. Set a WPS maximum to see the slowest speed you may use.', num('max', 'WPS maximum, kJ per unit (0 = none)', 1.5), 'hiV,hiA,hiL,hiT')],
+  [12, 'try', fig('cost', 'Where the money goes, from the rates above.', '', 'cCn,cCl,cCk,cBp,cWa,cPr,cHr,cRt,cCo,cCp,cTr')],
   [3, 'mmin', fig('tape', 'An inch rule over a millimetre rule, to the same scale. Type a size in inches (up to 6).', num('in', 'Size, inches', 2.375))],
   [4, 'scale', fig('scale', 'The drawing length and the real length at the scale you pick.', num('d', 'On the drawing, mm', 45) + num('k', 'Scale 1 :', 10))],
   [6, 'shapes', fig('shape', 'The section, its mass per metre and the weight of the length you enter.', sel('shape', 'Section', [['W', 'W200x27'], ['HSS', 'HSS 102x102x6.4'], ['C', 'C200x17'], ['L', 'L102x102x9.5'], ['PIPE', 'NPS 6 Sch 40 pipe'], ['PL', 'PL 20 × 300']], 'W') + num('len', 'Length, m', 3))],
