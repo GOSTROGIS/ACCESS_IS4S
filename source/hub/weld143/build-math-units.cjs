@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '../../..');
 const OUTDIR = path.join(ROOT, 'programs/welding/intake-143/math');
+const DRAW_SRC = fs.readFileSync(path.join(__dirname, 'wm-draw.js'), 'utf8');
 const KIT_SRC = fs.readFileSync(path.join(ROOT, 'source/calc2/calc-kit.js'), 'utf8').replace(/<\/script/gi, '<\\/script');
 global.TI30 = require(path.join(ROOT, 'source/calc2/ti30.js'));
 
@@ -170,7 +171,12 @@ const style = '.wm-steps,.wm-prac{padding-left:0;list-style:none}.wm-steps li,.w
   '.wm-live{padding:12px 14px;border:2px solid var(--gold);border-radius:var(--radius);background:var(--surface);margin:0 0 16px}.wm-in{display:flex;flex-wrap:wrap;gap:12px}.wm-in label{display:flex;flex-direction:column;font-weight:600;gap:4px}' +
   '.wm-in input,.wm-in select{font:inherit;min-height:44px;padding:4px 8px;border:2px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);color:var(--ink);max-width:12rem}' +
   '.wm-ans{font-size:1.1rem;font-weight:700;margin:10px 0 0;padding:10px 12px;background:var(--gold-tint);border-radius:var(--radius)}' +
-  '.sl-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:8px}.sl-tk{padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--slate);border-radius:var(--radius);background:var(--surface)}.sl-tk[data-calc-model=el531xt]{border-left-color:var(--gold)}.sl-tk[data-calc-model=hp15c]{border-left-color:var(--red)}.sl-calc-note{margin:4px 0 0;font-size:.85rem;color:var(--muted)}.wm-steps .sl-calc b{display:inline}';
+  '.sl-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:8px}.sl-tk{padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--slate);border-radius:var(--radius);background:var(--surface)}.sl-tk[data-calc-model=el531xt]{border-left-color:var(--gold)}.sl-tk[data-calc-model=hp15c]{border-left-color:var(--red)}.sl-calc-note{margin:4px 0 0;font-size:.85rem;color:var(--muted)}.wm-steps .sl-calc b{display:inline}' +
+  '.wd{margin:12px 0 18px;padding:12px 14px;border:1px solid var(--line);border-left:6px solid var(--slate);border-radius:var(--radius);background:var(--surface)}.wd figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}.wd-svg svg{width:100%;height:auto;display:block;background:var(--bg);border-radius:var(--radius);margin-top:8px}' +
+  '.wd-ln,.wd-leg{stroke:var(--ink);stroke-width:2.5;fill:none}.wd-bad{stroke:var(--red)}.wd-ext{stroke:var(--muted);stroke-width:1}.wd-dim{stroke:var(--slate);stroke-width:1.2}.wd-cl{stroke:var(--red);stroke-width:1.5;stroke-dasharray:8 4 2 4}.wd-arc{stroke:var(--red-text);stroke-width:1.5;fill:none}' +
+  '.wd-steel{fill:var(--slate);stroke:var(--ink);stroke-width:1}.wd-plate{fill:var(--gold);stroke:var(--ink);stroke-width:1}.wd-sheet{fill:var(--gold-tint);stroke:var(--ink);stroke-width:1.5}.wd-weld{fill:var(--red);stroke:var(--ink);stroke-width:1}.wd-hole{fill:var(--bg)}.wd-hook{fill:none;stroke:var(--ink);stroke-width:3}.wd-cg{fill:var(--red);stroke:var(--surface);stroke-width:2}.wd-sq{fill:none;stroke:var(--ink)}' +
+  '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-bend{stroke:var(--red);stroke-width:1.5;stroke-dasharray:6 4}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-okm{fill:var(--slate)}.wd-badm{fill:var(--red)}.wd-bar{fill:var(--slate)}.wd-avg{stroke:var(--red);stroke-width:2.5;stroke-dasharray:6 3}.wd-bead{fill:var(--red)}' +
+  '.wd-tx,.wd-dt{font:600 14px var(--font-body);fill:var(--ink)}.wd-dt{font-size:13px;fill:var(--red-text)}.wd-sm{font-size:12px;font-weight:400}.wd-big{font-size:16px;font-weight:700}.wd-on{fill:var(--surface)}.wd-good{fill:var(--slate)}.wd-warn{fill:var(--red-text)}';
 
 const build = u => {
   const nav = u.sections.map(s => '<li><a href="#' + s[0] + '">' + esc(s[1].replace(/:.*/, '')) + '</a></li>').join('') + '<li><a href="#sources">Sources</a></li>';
@@ -209,6 +215,7 @@ ${KIT_SRC}
 <script>
 ${RENDER}
 ${u.script}
+${DRAW_SRC}
 </script>
 </body>
 </html>
@@ -218,5 +225,26 @@ ${u.script}
   console.log('wrote', path.relative(ROOT, path.join(OUTDIR, u.file)), page.length, 'bytes');
 };
 const more = require('./units-more.cjs')({ calc, steps, tab, practice, r, D, OUTLINE });
-more.concat([u7, u11]).forEach(build);
+/* dynamic drawings: [unit number, section id, figure name, caption, own inputs, linked input ids] */
+const sel = (k, label, opts, v) => '<label>' + esc(label) + ' <select data-k="' + k + '">' + opts.map(o => '<option value="' + esc(o[0]) + '"' + (o[0] === v ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('') + '</select></label>';
+const num = (k, label, v) => '<label>' + esc(label) + ' <input type="number" step="any" data-k="' + k + '" value="' + v + '"></label>';
+const fig = (name, cap, inputs, link) => '<figure class="wd" data-fig="' + name + '"' + (link ? ' data-link="' + link + '"' : '') + '>' + (inputs ? '<div class="wm-in">' + inputs + '</div>' : '') + '<div class="wd-svg"></div><figcaption>' + esc(cap) + '</figcaption></figure>';
+const FIGS = [
+  [7, 'angle', fig('sling', 'Change the angle, the load or the slings: the drawing, the tension and the Table 15-3 check follow.', num('a', 'Angle from vertical, °', 45) + num('w', 'Load, kg', 271.3) + sel('n', 'Legs', [['1', '1'], ['2', '2'], ['3', '3 (or more, counted as 3)']], '2') + num('wll', 'WLL on each tag, kg', 500))],
+  [7, 'cg', fig('cg', 'The column drawn lying down, base plate on the left. Change the sizes and watch the centre of gravity move.', num('L', 'Beam length, m', 6) + num('kgm', 'Beam kg/m', 26.6) + num('pt', 'Plate thickness, mm', 20) + num('pw', 'Plate width, mm', 300) + num('pl', 'Plate length, mm', 300))],
+  [11, 'try', fig('heat', 'Drawn from the inputs above.', '', 'hiV,hiA,hiL,hiT,hiU')],
+  [2, 'try', fig('avg', 'Each reading as a bar, with the average across them. Drawn from the readings above.', '', 'avIn')],
+  [3, 'mmin', fig('tape', 'An inch rule over a millimetre rule, to the same scale. Type a size in inches (up to 6).', num('in', 'Size, inches', 2.375))],
+  [4, 'scale', fig('scale', 'The drawing length and the real length at the scale you pick.', num('d', 'On the drawing, mm', 45) + num('k', 'Scale 1 :', 10))],
+  [6, 'shapes', fig('shape', 'The section, its mass per metre and the weight of the length you enter.', sel('shape', 'Section', [['W', 'W200x27'], ['HSS', 'HSS 102x102x6.4'], ['C', 'C200x17'], ['L', 'L102x102x9.5'], ['PIPE', 'NPS 6 Sch 40 pipe'], ['PL', 'PL 20 × 300']], 'W') + num('len', 'Length, m', 3))],
+  [8, 'width', fig('groove', 'The joint in section, drawn to scale from your sizes (mm).', num('t', 'Plate thickness', 12) + num('land', 'Land (root face)', 2) + num('gap', 'Root opening', 3) + num('ang', 'Bevel angle, °', 30) + sel('type', 'Joint', [['v', 'Single V (both bevelled)'], ['bevel', 'Single bevel (one bevelled)']], 'v'))],
+  [9, 'pyth', fig('tri', 'Type two sides; the drawing, the long side and the angle follow.', num('a', 'Rise (vertical side)', 1.2) + num('b', 'Run (horizontal side)', 1.6))],
+  [9, 'fillet', fig('fillet', 'A fillet weld in a T joint, drawn to scale. Make the legs unequal to see the throat change.', num('a', 'Vertical leg, mm', 6) + num('b', 'Horizontal leg, mm', 6))],
+  [10, 'tol', fig('tol', 'The tolerance band from the inputs above, with the measured size marked.', '', 'tlS,tlP,tlM,tlX')],
+  [10, 'pan', fig('pan', 'The flat blank, to scale: notches cut out, bend lines dashed.', num('L', 'Base length', 300) + num('W', 'Base width', 200) + num('d', 'Depth of sides', 50))],
+  [12, 'try', fig('column', 'The columns as priced above: change the count, the length or the plate.', '', 'cCn,cCl,cBp')]
+];
+const all = more.concat([u7, u11]);
+FIGS.forEach(f => { const u = all.find(x => x.n === f[0]); const s = u && u.sections.find(x => x[0] === f[1]); if (!s) throw new Error('no section ' + f[0] + ' ' + f[1]); s[2] += f[2]; });
+all.forEach(build);
 console.log(keyCount, 'key sequences checked on the TI-30Xa engine');
