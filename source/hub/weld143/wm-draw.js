@@ -163,6 +163,15 @@
       b += ln(50, Y(av), 490, Y(av), 'wd-avg') + tx(490, Y(av) - 6, 'average ' + f(av, 3), 'wd-tx wd-big', 'end') + ln(50, 220, 490, 220, 'wd-dim');
       return svg(520, 240, b, a.length + ' readings, average ' + f(av, 3));
     },
+    /* Unit 1: pieces cut from a bar, with the offcut */
+    cutbar: function (g) {
+      var L = g('L'), p = g('p'), k = g('kerf') || 0, n = Math.floor((L + k) / (p + k)), used = n * p + Math.max(n - 1, 0) * k, off = L - used - (n ? k : 0), s = 440 / L, b = '', x = 40;
+      for (var i = 0; i < n; i++) { b += rect(x, 70, p * s, 46, i % 2 ? 'wd-plate' : 'wd-sheet'); if (p * s > 26) b += tx(x + p * s / 2, 99, String(i + 1), 'wd-tx wd-sm'); x += (p + k) * s; }
+      if (off > 0) b += rect(40 + (L - off) * s, 70, off * s, 46, 'wd-no');
+      b += dim(40, 70, 480, 70, f(L, 0) + ' bar', -22) + dim(40, 116, 40 + p * s, 116, f(p, 0), 22);
+      b += tx(20, 200, n + ' pieces of ' + f(p, 0) + ' = ' + f(n * p, 0) + ' · offcut ' + f(Math.max(off, 0), 0) + (k ? ' (kerf ' + k + ' a cut)' : ''), 'wd-tx wd-big', 'start');
+      return svg(520, 220, b, n + ' pieces from the bar');
+    },
     /* Unit 3: an inch rule over a millimetre rule, with the size marked on both */
     tape: function (g) {
       var v = Math.max(0, Math.min(g('in'), 6)), x0 = 30, sc = 460 / 6, b = rect(x0, 40, 460, 60, 'wd-sheet') + rect(x0, 140, 460, 60, 'wd-sheet');
