@@ -1,0 +1,29 @@
+{
+  "local_targets_checked": 559,
+  "html_fragments_checked": 47,
+  "activity_count": 60,
+  "new_activities": 23,
+  "image_placements": 44,
+  "unique_image_files": 44,
+  "original_new_svgs": 13,
+  "pinned_consulting_documents": 5,
+  "pdfs": [
+    {
+      "file": "study-textbook.pdf",
+      "pages": 78,
+      "bytes": 8761234,
+      "sha256": "8dc630b760bac91d2a0fce4d3e4c0530cd801ad167b0d7347598c674f33fd82f",
+      "near_empty_pages": [],
+      "text_outside_page": []
+    },
+    {
+      "file": "answers.pdf",
+      "pages": 24,
+      "bytes": 203968,
+      "sha256": "6ec6551957c708fb815b852185e9cce25885e8f34c7d39882c43907ea7bdf310",
+      "near_empty_pages": [],
+      "text_outside_page": []
+    }
+  ],
+  "errors": []
+}
