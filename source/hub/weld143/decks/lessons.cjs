@@ -1,5 +1,5 @@
 'use strict';
-/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks).
+/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks). Sequence follows the carpentry intake arc (number, units, measurement, formulas, then angles, Pythagoras and trig late) and SkilledTradesBC Welder A3, A8 and I4: rigging comes after weight, angles and trig.
    SCHEDULE is the math and calculation-practice blocks from the Intake 143 timetable (25 Jan to 19 Mar 2027).
    LESSONS holds one entry per block. Every key sequence (k) is played on the TI-30Xa engine by the builder and must
    show v. Answers to practice and check questions go in the speaker notes, as in the Intake 142 decks.
@@ -10,32 +10,32 @@ const r = (x, dp) => +(+x).toFixed(dp === undefined ? 2 : dp);
 /* day: [date, week, [ [start, end, kind, lessonId], ... ] ]  kind: Math | Calculation Practice | Quiz */
 const SCHEDULE = [
   ['2027-01-28', 1, [['9:00 AM', '10:15 AM', 'Calculation Practice', 'calc'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'whole']]],
-  ['2027-01-29', 1, [['9:00 AM', '10:15 AM', 'Math', 'frac'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'fracadd']]],
-  ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'estim'], ['2:15 PM', '3:30 PM', 'Math', 'fdp']]],
-  ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'avg'], ['2:15 PM', '3:30 PM', 'Math', 'metric']]],
+  ['2027-01-29', 1, [['9:00 AM', '10:15 AM', 'Math', 'estim'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'order']]],
+  ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'roots'], ['2:15 PM', '3:30 PM', 'Math', 'frac']]],
+  ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'fracadd'], ['2:15 PM', '3:30 PM', 'Math', 'fracmul']]],
   ['2027-02-03', 2, [['2:15 PM', '3:30 PM', 'Math', 'ftin']]],
-  ['2027-02-04', 2, [['12:45 PM', '2:00 PM', 'Math', 'gas'], ['2:15 PM', '3:30 PM', 'Math', 'gasuse']]],
+  ['2027-02-04', 2, [['12:45 PM', '2:00 PM', 'Math', 'fdp'], ['2:15 PM', '3:30 PM', 'Math', 'avg']]],
   ['2027-02-05', 2, [['12:45 PM', '2:00 PM', 'Math', 'ratio'], ['2:15 PM', '3:30 PM', 'Math', 'scale']]],
-  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'area'], ['2:15 PM', '3:30 PM', 'Math', 'circ']]],
-  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'vol'], ['2:15 PM', '3:30 PM', 'Math', 'nest']]],
-  ['2027-02-10', 3, [['12:45 PM', '2:00 PM', 'Math', 'wplate'], ['2:15 PM', '3:30 PM', 'Math', 'wshape']]],
-  ['2027-02-11', 3, [['12:45 PM', '2:00 PM', 'Math', 'rev13'], ['2:15 PM', '3:30 PM', 'Math', 'rev46']]],
-  ['2027-02-16', 4, [['12:45 PM', '2:00 PM', 'Math', 'angles'], ['2:15 PM', '3:30 PM', 'Math', 'bevel']]],
-  ['2027-02-17', 4, [['12:45 PM', '2:00 PM', 'Math', 'pyth'], ['2:15 PM', '3:30 PM', 'Math', 'trig']]],
-  ['2027-02-19', 4, [['9:00 AM', '10:15 AM', 'Math', 'offset']]],
-  ['2027-02-22', 5, [['12:45 PM', '2:00 PM', 'Math', 'fillet'], ['2:15 PM', '3:30 PM', 'Math', 'cons']]],
-  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'sling']]],
-  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'lift'], ['2:15 PM', '3:30 PM', 'Math', 'chain']]],
-  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'tol']]],
-  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'deposit']]],
-  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'pan'], ['2:15 PM', '3:30 PM', 'Math', 'gauge']]],
-  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'heat'], ['2:15 PM', '3:30 PM', 'Math', 'wps']]],
-  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'rev711'], ['2:15 PM', '3:30 PM', 'Math', 'takeoff']]],
-  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'price'], ['2:15 PM', '3:30 PM', 'Math', 'markup']]],
-  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Math', 'revC']]],
+  ['2027-02-08', 3, [['12:45 PM', '2:00 PM', 'Math', 'metric'], ['2:15 PM', '3:30 PM', 'Math', 'gas']]],
+  ['2027-02-09', 3, [['12:45 PM', '2:00 PM', 'Math', 'gasuse'], ['2:15 PM', '3:30 PM', 'Math', 'formula']]],
+  ['2027-02-10', 3, [['12:45 PM', '2:00 PM', 'Math', 'area'], ['2:15 PM', '3:30 PM', 'Math', 'circ']]],
+  ['2027-02-11', 3, [['12:45 PM', '2:00 PM', 'Math', 'vol'], ['2:15 PM', '3:30 PM', 'Math', 'nest']]],
+  ['2027-02-16', 4, [['12:45 PM', '2:00 PM', 'Math', 'wplate'], ['2:15 PM', '3:30 PM', 'Math', 'wshape']]],
+  ['2027-02-17', 4, [['12:45 PM', '2:00 PM', 'Math', 'deposit'], ['2:15 PM', '3:30 PM', 'Math', 'heat']]],
+  ['2027-02-19', 4, [['9:00 AM', '10:15 AM', 'Math', 'wps']]],
+  ['2027-02-22', 5, [['12:45 PM', '2:00 PM', 'Math', 'chain'], ['2:15 PM', '3:30 PM', 'Math', 'tol']]],
+  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'takeoff'], ['2:15 PM', '3:30 PM', 'Math', 'price']]],
+  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'pan']]],
+  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'angles']]],
+  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'bevel']]],
+  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'gauge'], ['2:15 PM', '3:30 PM', 'Math', 'pyth']]],
+  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'cons'], ['2:15 PM', '3:30 PM', 'Math', 'trig']]],
+  ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'fillet'], ['2:15 PM', '3:30 PM', 'Math', 'offset']]],
+  ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'sling'], ['2:15 PM', '3:30 PM', 'Math', 'lift']]],
+  ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'project'], ['2:15 PM', '3:30 PM', 'Math', 'markup']]],
   ['2027-03-08', 7, [['12:45 PM', '2:00 PM', 'Math', 'revA'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixA']]],
   ['2027-03-09', 7, [['12:45 PM', '2:00 PM', 'Math', 'revB'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixB']]],
-  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'revD'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
+  ['2027-03-10', 7, [['12:45 PM', '2:00 PM', 'Math', 'revC'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixC']]],
   ['2027-03-11', 7, [['10:30 AM', '12:00 PM', 'Calculation Practice', 'mixD'], ['12:45 PM', '2:00 PM', 'Math', 'revE'], ['2:15 PM', '3:30 PM', 'Calculation Practice', 'mixE']]],
   ['2027-03-16', 8, [['9:00 AM', '10:15 AM', 'Quiz', 'final']]]
 ];
@@ -481,6 +481,50 @@ Object.assign(LESSONS, {
     together: { q: 'Cost $850, markup 25%. Price and margin?', a: '$1062.50; margin 20%', k: '850 × 1.25 =', v: 1062.5 },
     practise: [{ q: 'Cost $2400, markup 15%. Price?', a: '$2760', k: '2400 × 1.15 =', v: 2760 }, { q: 'Cost $2400, wanted margin 15%. Price?', a: '$2823.53', k: '2400 ÷ .85 =', v: 2400 / 0.85 }],
     check: [{ q: 'Price $1500, cost $1200. Markup?', a: '25%', k: '( 1500 − 1200 ) ÷ 1200 × 100 =', v: 25 }, { q: 'Same job. Margin?', a: '20%', k: '( 1500 − 1200 ) ÷ 1500 × 100 =', v: 20 }] }
+});
+
+/* foundation lessons added to match the carpentry intake pacing */
+Object.assign(LESSONS, {
+  order: { unit: 1, title: 'Order of operations (BEDMAS)', hub: 'basics', page: 'math-curriculum.html#u1',
+    goal: 'Work a cut-list line in the right order, by hand and on the calculator.',
+    recall: { q: 'Estimate 48 × 21.', a: 'About 50 × 20 = 1000.' },
+    teach: [['BEDMAS', ['Brackets first.', 'Exponents: squares and roots.', 'Division and multiplication, left to right.', 'Addition and subtraction, left to right.']],
+      ['On the calculator', ['The TI-30Xa follows this order by itself.', 'Use brackets to force the order you need.', 'Key a whole cut-list line in one go.', 'Check it with an estimate.']]],
+    worked: { title: 'Six 380 mm pieces with a 3 mm kerf from a 2400 mm bar', lines: ['Brackets first: 380 + 3 = 383', 'Multiply: 6 × 383 = 2298', 'Subtract: 2400 − 2298 = 102 mm offcut'], k: '2400 − 6 × ( 380 + 3 ) =', v: 102, fig: ['cutbar', { L: 2400, p: 380, kerf: 3 }] },
+    mistake: { q: 'A learner works 6000 − 4 × 450 from left to right: 5996 × 450. What is the right answer?', a: 'Multiply first: 4 × 450 = 1800, then 6000 − 1800 = 4200 mm left.' },
+    together: { q: 'Five 450 mm pieces with a 3 mm kerf from a 2400 mm bar. Offcut?', a: '135 mm', k: '2400 − 5 × ( 450 + 3 ) =', v: 135, fig: ['cutbar', { L: 2400, p: 450, kerf: 3 }] },
+    practise: [{ q: '12 + 8 × 3', a: '36', k: '12 + 8 × 3 =', v: 36 }, { q: 'A frame is 900 × 600 mm. Perimeter = 2 × (900 + 600).', a: '3000 mm', k: '2 × ( 900 + 600 ) =', v: 3000 }],
+    check: [{ q: '100 − 6 ÷ 2', a: '97', k: '100 − 6 ÷ 2 =', v: 97 }, { q: '3 × (250 + 2) + 40', a: '796', k: '3 × ( 250 + 2 ) + 40 =', v: 796 }] },
+  roots: { unit: 1, title: 'Squares, square roots and exponents', hub: 'basics', page: 'math-curriculum.html#u1',
+    goal: 'Square a number, find a square root and use exponents on the calculator.',
+    recall: { q: '2 × (600 + 400) = ?', a: '2000' },
+    teach: [['Squares and roots', ['5² = 5 × 5 = 25.', '√25 = 5: the number that squares to 25.', 'Square areas come from squaring a side.', 'Key x² and √ after the number.']],
+      ['Exponents', ['10³ = 10 × 10 × 10 = 1000.', 'Key 10 ^ 3 =.', '1 m² = 1000² = 1 000 000 mm².', 'Check: a root squared gives the number back.']]],
+    worked: { title: 'Side of a 90 000 mm² square gusset', lines: ['√90 000 = 300 mm', 'Check: 300² = 90 000'], k: '90000 √', v: 300, fig: ['square', { s: 300 }] },
+    mistake: { q: 'A learner says 6² = 12. What is wrong?', a: '6² means 6 × 6 = 36, not 6 × 2.' },
+    together: { q: 'A square tab has an area of 2500 mm². How long is each side?', a: '50 mm', k: '2500 √', v: 50, fig: ['square', { s: 50 }] },
+    practise: [{ q: '14²', a: '196', k: '14 x²', v: 196 }, { q: '√144', a: '12', k: '144 √', v: 12 }],
+    check: [{ q: '2⁵', a: '32', k: '2 ^ 5 =', v: 32 }, { q: '√(9² + 12²)', a: '15', k: '9 x² + 12 x² = √', v: 15 }] },
+  fracmul: { unit: 1, title: 'Repeated pieces and equal parts', hub: 'basics', page: 'math-curriculum.html#u1',
+    goal: 'Multiply and divide fractional sizes for repeated pieces and equal spaces.',
+    recall: { q: '5/16 + 3/8 = ?', a: '11/16' },
+    teach: [['Repeated pieces', ['Pieces × size = total.', '4 × 3/8″ = 12/8 = 1 1/2″.', 'Change mixed numbers to decimals to key them.', 'Add the kerf once per cut.']],
+      ['Equal parts', ['Total ÷ parts = each part.', 'A fraction of a length: 3/4 of 24″ = 18″.', 'Size ÷ piece = how many pieces.', 'Check: parts × size = total.']]],
+    worked: { title: 'Six pieces of 4 3/8″', lines: ['4 3/8 = 4.375', '6 × 4.375 = 26.25″ = 26 1/4″'], k: '6 × 4.375 =', v: 26.25, fig: ['frac', { n: 3, d: 8 }] },
+    mistake: { q: 'A learner cuts a 36″ bar into 1 1/2″ pieces: 36 ÷ 1 = 36, then ÷ 2 = 18 pieces. What is right?', a: '1 1/2 = 1.5, so 36 ÷ 1.5 = 24 pieces.' },
+    together: { q: 'Split 47 1/4″ into 5 equal spaces.', a: '9.45″, about 9 7/16″', k: '47.25 ÷ 5 =', v: 9.45 },
+    practise: [{ q: '8 × 2 3/4″', a: '22″', k: '8 × 2.75 =', v: 22 }, { q: '3/4 of 32″', a: '24″', k: '.75 × 32 =', v: 24 }],
+    check: [{ q: 'How many 3/8″ tabs from 15″?', a: '40', k: '15 ÷ .375 =', v: 40 }, { q: '5 × 1 5/8″', a: '8 1/8″', k: '5 × 1.625 =', v: 8.125 }] },
+  formula: { unit: 5, title: 'Formulas: substitute and rearrange', hub: 'vlm', page: 'math-curriculum.html#u5',
+    goal: 'Put numbers into a shop formula, rearrange it for the unknown, and check backwards.',
+    recall: { q: '√144 = ?', a: '12' },
+    teach: [['Substitute', ['Write the formula.', 'Put each number in place of its letter, with units.', 'Work it in BEDMAS order.', 'Write the answer with its unit.']],
+      ['Rearrange', ['Do the same to both sides.', 'A = L × W, so L = A ÷ W.', 'Check by putting the answer back in.', 'Make the units match before you start.']]],
+    worked: { title: 'Rearrange A = L × W', lines: ['A plate is 0.72 m² and 0.6 m wide.', 'L = A ÷ W = 0.72 ÷ 0.6 = 1.2 m', 'Check: 1.2 × 0.6 = 0.72'], k: '.72 ÷ .6 =', v: 1.2, fig: ['plate', { t: 10, w: 600, l: 1200 }] },
+    mistake: { q: 'P = 2 × (L + W). For a 1.2 × 0.6 m plate a learner keys 2 × 1.2 + 0.6 and gets 3.0 m. What is wrong?', a: 'Brackets first: 2 × (1.2 + 0.6) = 3.6 m.' },
+    together: { q: 'Weight = volume × 7850. A plate is 0.02 m³. kg?', a: '157 kg', k: '.02 × 7850 =', v: 157 },
+    practise: [{ q: 'A = L × W. A = 1.5 m², L = 2.5 m. W?', a: '0.6 m', k: '1.5 ÷ 2.5 =', v: 0.6 }, { q: 'P = 2 × (L + W) for 2400 × 1200 mm', a: '7200 mm', k: '2 × ( 2400 + 1200 ) =', v: 7200 }],
+    check: [{ q: 'C = π × D. C = 942.5 mm. D?', a: 'About 300 mm', k: '942.5 ÷ π =', v: 942.5 / Math.PI }, { q: 'Volume = L × W × T. 2 m × 1 m × 0.01 m?', a: '0.02 m³', k: '2 × 1 × .01 =', v: 0.02 }] }
 });
 
 /* calculation practice and review blocks: mixed questions pulled from the lessons above */

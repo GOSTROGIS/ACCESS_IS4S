@@ -3360,6 +3360,14 @@ if(window.CalcKit){window.CalcKit.mount({});window.CalcKit.onChange(function(){s
       b += tx(20, 262, n + ' parts ' + a + ' × ' + c + ' (' + nx + ' × ' + ny + (rot ? ', turned' : '') + ') · scrap ' + f(scrap, 1) + '% (red)', 'wd-tx wd-big', 'start');
       return svg(520, 280, b, n + ' parts from the plate');
     },
+    /* Unit 1: a square, its side and its area: squares and square roots */
+    square: function (g) {
+      var a = g('s'), A = a * a, S = 180, x = 170, y = 40, b = rect(x, y, S, S, 'wd-plate');
+      b += dim(x, y + S, x + S, y + S, 'side ' + f(a, 1), 22) + dim(x, y + S, x, y, 'side ' + f(a, 1), -22);
+      b += tx(x + S / 2, y + S / 2 + 6, 'A = ' + f(A, 1), 'wd-tx wd-big');
+      b += tx(20, 24, f(a, 1) + '² = ' + f(A, 1) + '  ·  √' + f(A, 1) + ' = ' + f(a, 1), 'wd-tx', 'start');
+      return svg(520, 280, b, 'Square side ' + f(a, 1) + ', area ' + f(A, 1));
+    },
     /* Unit 1: pieces cut from a bar, with the offcut */
     cutbar: function (g) {
       var L = g('L'), p = g('p'), k = g('kerf') || 0, n = Math.floor((L + k) / (p + k)), used = n * p + Math.max(n - 1, 0) * k, off = L - used - (n ? k : 0), s = 440 / L, b = '', x = 40;
