@@ -1,0 +1,1741 @@
+[
+ {
+  "id": "A1",
+  "name": "Maintains Safe Work Environment",
+  "objectives": [
+   "Manage workplace hazards.",
+   "Use WHMIS."
+  ],
+  "tasks": [
+   "Identify workplace hazards",
+   "Describe safety hazards when working at elevations",
+   "Describe safety precautions when working at elevations",
+   "Manage workplace hazards",
+   "Describe how site-specific safety policies are established"
+  ],
+  "content": [
+   [
+    "Short term hazards: Confined space; Elevations; Electrical; Compressed gas; Explosive/flammable material; Air quality",
+    "Long term hazards: Respiratory disease; Repetitive strain injuries; Hearing loss; Chemical exposure",
+    "Constant awareness of surroundings: Safe attitude; Housekeeping; Site conditions"
+   ],
+   [
+    "Floor openings",
+    "Weather: Wind; Snow; Lightning; Rain",
+    "Access equipment"
+   ],
+   [
+    "Fall restraint: Guard rails; Safety lines",
+    "Fall arrest",
+    "Personal Protective Equipment (PPE)"
+   ],
+   [
+    "Workplace Hazard Materials Identification System (WHMIS): Purpose; Safety Data Sheets (SDS); Labels; Symbols; Regulations",
+    "Transportation of Dangerous Goods (TDG)",
+    "Occupational Health and Safety (OHS) regulation: Rights and responsibilities; Inspections; General conditions",
+    "WorkSafeBC standards: Emergency shutoffs",
+    "Chemical hazard response: Eyewash facilities; Emergency shower",
+    "Evacuation plan: Marshalling/mustering areas; Emergency exits; Emergency contact/phone numbers"
+   ],
+   [
+    "Standards, acts and regulations",
+    "Hazard assessment: Safety policy; Site conditions; Working in isolation",
+    "Types of meetings: Tool box; Safety committee"
+   ]
+  ],
+  "practical": "The learner is aware of WHMIS and that it is a required certification."
+ },
+ {
+  "id": "A2",
+  "name": "Use Personal Protective Equipment (PPE) and Safety Equipment",
+  "objectives": [
+   "Use (and maintain) Personal Protective Equipment (PPE) and safety equipment."
+  ],
+  "tasks": [
+   "Describe Personal Protective Equipment (PPE)",
+   "Describe safety equipment",
+   "Use Personal Protective Equipment (PPE)"
+  ],
+  "content": [
+   [
+    "Safety footwear",
+    "Eye protection",
+    "Ear protection",
+    "Head protection",
+    "Arc flash protection",
+    "Respiratory protection: Positive pressure; Negative pressure",
+    "Clothing: High visibility workwear; Sun protection factor (SPF); Gloves; Fall protection"
+   ],
+   [
+    "Types: Fire extinguishers; First aid; Ventilation; Screens; Spill kits",
+    "Procedures",
+    "Storage",
+    "Limitations",
+    "Standards, acts and regulations"
+   ],
+   [
+    "Purpose",
+    "Selection",
+    "Operating procedures",
+    "Training requirements: WorkSafeBC requirements; Job site requirements",
+    "Inspection",
+    "Maintenance",
+    "Storage"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "A3",
+  "name": "Perform Lock-out and Tag-out Procedures",
+  "objectives": [
+   "Use lock-out and tag-out procedures."
+  ],
+  "tasks": [
+   "Identify energy sources",
+   "Describe lock-out and tag-out",
+   "Use lock-out and tag-out procedures"
+  ],
+  "content": [
+   [
+    "Electricity",
+    "Pressure",
+    "Kinetic"
+   ],
+   [
+    "System operation",
+    "Components",
+    "Lock-out condition requirements",
+    "Lock-out equipment: Locks; Tags, Identification requirements; Chains; Support blocks; Blind flanges; Spades; Spectacle blinds",
+    "Procedures"
+   ],
+   [
+    "Zero energy state: Disconnect; Depressurize; Isolate",
+    "Lock-out",
+    "Tag-out",
+    "Test"
+   ]
+  ],
+  "practical": "The learner will be able to perform electrical, mechanical and pressure lock-out with verification."
+ },
+ {
+  "id": "A4",
+  "name": "Practice Fire Prevention",
+  "objectives": [
+   "Identify classes of fires.",
+   "Select fire extinguishers for class of fire and relevant condition."
+  ],
+  "tasks": [
+   "Describe the conditions necessary to support a fire",
+   "Describe the classes of fires according to the materials being burned",
+   "Apply preventative fire safety precautions",
+   "Describe the considerations and steps to be taken prior to fighting a fire",
+   "Describe the procedure for using a fire extinguisher"
+  ],
+  "content": [
+   [
+    "Air",
+    "Fuel",
+    "Heat"
+   ],
+   [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Class D",
+    "Symbols and colours"
+   ],
+   [
+    "Hot work permit (site specific)",
+    "Handling and storage of flammable materials",
+    "Symbols",
+    "Fuels: Diesel; Gasoline; Propane; Natural Gas; Dust; Insulation",
+    "Ventilation, including purging",
+    "Lubricants",
+    "Oily rags",
+    "Combustible metals",
+    "Aerosols",
+    "Fire extinguisher: Expiry date; Fill level"
+   ],
+   [
+    "Warning others and fire department",
+    "Evacuation of others",
+    "Fire contained and not spreading",
+    "Personal method of egress",
+    "Training"
+   ],
+   [
+    "Extinguisher selection",
+    "P.A.S.S.: Pull; Aim; Squeeze; Sweep"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B1",
+  "name": "Use Hand Tools and Equipment",
+  "objectives": [
+   "Use hand and levelling tools."
+  ],
+  "tasks": [
+   "Describe hand tools",
+   "Use hand tools",
+   "Describe levelling tools",
+   "Use levelling tools"
+  ],
+  "content": [
+   [
+    "Types: Files; Metal saws; Taps and dies; Chisels, drifts, punches; Hammers; Woodworking tools; Gasket forming tools; Wrenches; Wheel and gear pullers; Pliers; Shears and snips; Screwdrivers; Tube benders; Flaring/swaging tools; Tube cutters; Hand pipe threader",
+    "Parts",
+    "Applications"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment",
+    "Inspection",
+    "Maintenance",
+    "Storage"
+   ],
+   [
+    "Types: Rules; Plumbs; Square; Levels, Laser; Chalk line; Tape measure",
+    "Applications: Levelling; Alignment"
+   ],
+   [
+    "Procedures",
+    "Inspection",
+    "Maintenance",
+    "Storage"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B2",
+  "name": "Use Portable and Stationary Power Tools",
+  "objectives": [
+   "Use power tools."
+  ],
+  "tasks": [
+   "Describe portable power tools",
+   "Describe stationary power tools",
+   "Use power tools"
+  ],
+  "content": [
+   [
+    "Types: Electric; Pneumatic",
+    "Cutting tools",
+    "Grinding and abrasive tools",
+    "Threading tools",
+    "Drilling, boring and coring tools",
+    "Grooving tools",
+    "Specialty tools: Fusion tools; Pressing tool (Pro press™); Extruded T (T-Drill™)",
+    "Accessories: Power cords; GFIs; Dust extraction"
+   ],
+   [
+    "Types: Cutting tools; Grinding and abrasive tools; Threading tools; Drilling and boring tools; Grooving tools; Specialty tools",
+    "Accessories",
+    "Parts",
+    "Guards",
+    "Applications"
+   ],
+   [
+    "Procedures",
+    "Capacities",
+    "Safety",
+    "Adjustment",
+    "Inspection",
+    "Maintenance",
+    "Storage"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B3",
+  "name": "Use Brazing and Soldering Equipment",
+  "objectives": [
+   "Use air-fuel and oxy-fuel equipment to braze and solder."
+  ],
+  "tasks": [
+   "Describe the brazing and soldering process",
+   "Describe the procedures for brazing and soldering",
+   "Describe air-fuel and oxy-fuel equipment",
+   "Use air-fuel and oxy-fuel equipment to braze and solder"
+  ],
+  "content": [
+   [
+    "Principles",
+    "Applications",
+    "Filler alloys",
+    "Equipment",
+    "Safety requirements: Fire protection equipment; Ventilation"
+   ],
+   [
+    "Joint preparation and design",
+    "Flux selection",
+    "Flame for brazing",
+    "Purging"
+   ],
+   [
+    "Cylinders",
+    "Regulators: Purging",
+    "Gauges",
+    "Flashback arrestors",
+    "Hoses",
+    "Spark arrestors",
+    "Torches",
+    "Torch attachments",
+    "Tips",
+    "Inspection",
+    "Maintenance",
+    "Storage",
+    "Transportation"
+   ],
+   [
+    "Safety: PPE; Delivery systems; Cylinder handling and storage; Hazards; Fire prevention equipment; Hot work permit",
+    "Flammable material recognition",
+    "Applications",
+    "Procedures: Setup; Take down; Tip selection; Alloy selection; Flux selection; Flux removal"
+   ]
+  ],
+  "practical": "The learner will be able to braze and solder."
+ },
+ {
+  "id": "B4",
+  "name": "Use Charging, Evacuation and Recovery Tools",
+  "objectives": [
+   "Use charging, evacuation and recovery tools.",
+   "Inspect and maintain charging, evacuation and recovery tools."
+  ],
+  "tasks": [
+   "Describe gauge manifold",
+   "Use gauge manifold",
+   "Describe vacuum pumps",
+   "Use vacuum pumps",
+   "Describe recovery/recycling equipment",
+   "Use recovery/recycling equipment"
+  ],
+  "content": [
+   [
+    "Types",
+    "Parts",
+    "Fittings: Schrader",
+    "Applications",
+    "Colour coding"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment: Zeroing gauges",
+    "Inspection: Cracked hoses and seals; Broken glasses and dials",
+    "Maintenance",
+    "Storage"
+   ],
+   [
+    "Types",
+    "Parts: Ballast valves, Gauge manifold, Micron gauge",
+    "Fittings",
+    "Applications"
+   ],
+   [
+    "Procedures: Dehydration techniques, Deep vacuum pumps, Measure deep vacuum, Triple evacuation, Pump performance, Capacities; Limiting factors; High-dry nitrogen; CFC code of practice; Schrader removal tool",
+    "Safety",
+    "Adjustment",
+    "Inspection/procedure",
+    "Maintenance: Oil, Clean, Levels; Clean and flush; Inspect and replace components | |, | Gauges | | --- | --- | --- | | |, | O-rings | | |, | Seals | | |, | Hoses | |",
+    "Verify and test | | | |: | Micron gauges | |",
+    "Storage: Secure position; Prevent oil spillage"
+   ],
+   [
+    "Types",
+    "Parts",
+    "Applications"
+   ],
+   [
+    "Manufacturer’s specifications",
+    "Procedures: Push/pull; Liquid and vapour recovery; Efficient recovery; Contaminated system recovery, Filter driers",
+    "Safety",
+    "Inspection |",
+    "Maintenance | | | | --- | --- | --- | | Clean and test: | | | |, | Recovery units | | |, | Hoses | | |, | Screens and filters | | | |, | Blockage | | |, | Proper | refrigerant filtration; Refrigerant cylinders, Certification, Storage, Secure |, | Certification | | | --- | --- | --- | |, | Storage | | | |, | Secure |, Upright, Temperature limits, WHMIS; Refrigerants, Mark and label, Condition, Clean and usable, Contaminated"
+   ]
+  ],
+  "practical": "The learner will be able to perform evacuation and refrigerant recovery."
+ },
+ {
+  "id": "B5",
+  "name": "Use Diagnostic and Measuring Tools and Equipment",
+  "objectives": [
+   "Use precision measuring tools.",
+   "Use temperature measuring instruments.",
+   "Use leak detectors.",
+   "Use electrical test meters."
+  ],
+  "tasks": [
+   "Describe precision measuring tools",
+   "Use precision measuring tools",
+   "Describe electrical test meters",
+   "Use electrical test meters",
+   "Describe temperature measuring instruments",
+   "Use temperature measuring instruments",
+   "Describe leak detectors",
+   "Use leak detectors"
+  ],
+  "content": [
+   [
+    "Types: Micrometers; Manometers, Accessories; Indicators; Vernier calipers; Feeler gauges; Tachometers; Mechanical gauges, Bourdon tube, Compound, Magnehelic",
+    "Parts",
+    "Applications",
+    "Scales",
+    "Accuracy"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment",
+    "Inspection",
+    "Maintenance: Certification; Calibration",
+    "Storage"
+   ],
+   [
+    "Types: Voltmeter; Ammeter; Ohmmeter; Megger; Capacitor tester",
+    "Ranges",
+    "Rated for applications",
+    "Accessories",
+    "Applications"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment",
+    "Inspection",
+    "Maintenance: Certification; Calibration",
+    "Storage"
+   ],
+   [
+    "Types: Thermometer; Pyrometer; Thermocouple; Thermistor",
+    "Parts",
+    "Ranges and scales",
+    "Applications"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment",
+    "Readings",
+    "Inspection",
+    "Maintenance: Certification; Calibration",
+    "Storage"
+   ],
+   [
+    "Types: Electronic; Refrigerant dye and UV light; Bubble solution; Ultrasonic",
+    "Parts",
+    "Ranges and scales",
+    "Applications"
+   ],
+   [
+    "Procedures",
+    "Safety",
+    "Adjustment",
+    "Inspection",
+    "Maintenance: Certification; Calibration",
+    "Storage"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B6",
+  "name": "Use Access Equipment",
+  "objectives": [
+   "Use ladders.",
+   "Describe the use of elevated platforms."
+  ],
+  "tasks": [
+   "Describe ladders and elevated platforms",
+   "Use ladders and elevated platforms",
+   "Describe scaffolds",
+   "Use scaffolds",
+   "Describe aerial lifts",
+   "Describe safe operation of aerial lifts"
+  ],
+  "content": [
+   [
+    "Types: Ladders; Platforms; Lifts",
+    "Applications",
+    "Safety: Fall arrest equipment; Fall restraint equipment; Hazard recognition",
+    "Standards, acts and regulations",
+    "Site certification requirements: Equipment certifications; Employer responsibilities"
+   ],
+   [
+    "Selections",
+    "Procedures",
+    "Limitations",
+    "Securing",
+    "Inspection",
+    "Maintenance",
+    "Storage"
+   ],
+   [
+    "Types: Tube and coupler; End frame; Baker’s",
+    "Parts: Outriggers; Guardrails; Wheels; Feet; Toe boards; Clips and locking devices; Coupling pins; Jacks; Platforms/planks; Tie backs",
+    "Certification"
+   ],
+   [
+    "Hazard recognition",
+    "Selection",
+    "Inspection",
+    "Safety regulations",
+    "Erecting and dismantling",
+    "Access",
+    "Fall arrest equipment",
+    "Operating procedures",
+    "Limitations",
+    "Securing",
+    "Maintenance",
+    "Manufacturer’s specifications",
+    "Selection",
+    "Limitations",
+    "Care and storage"
+   ],
+   [
+    "Types: Scissor and vertical lifts; Boom lifts, straight mast and articulated boom",
+    "Training requirements",
+    "Standards, acts and regulations",
+    "Parts: Base section; Elevating section; Platform section",
+    "Fuel types and batteries",
+    "Safety: Fulcrum point; Load capacity rating; Centre of gravity; Side slope and grade; Fall arrest equipment; Fall restraint equipment; Hazard recognition",
+    "Site certification requirements: Equipment certifications; Employer responsibilities"
+   ],
+   [
+    "Limitations",
+    "Pre-shift inspection: Log book/check off sheet; Manual; Machine certification",
+    "Loading the platform",
+    "Operating the lift",
+    "Working on the platform",
+    "Energized power lines",
+    "Care and storage"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B7",
+  "name": "Use Rigging, Hoisting, Lifting and Positioning Equipment",
+  "objectives": [
+   "Use hoisting, lifting and rigging equipment."
+  ],
+  "tasks": [
+   "Describe lifting and hoisting",
+   "Describe lifting and hoisting equipment",
+   "Describe rigging equipment",
+   "Describe lifting and hoisting communication",
+   "Select slings",
+   "Tie knots, bends and hitches",
+   "Use hoisting, lifting and rigging equipment"
+  ],
+  "content": [
+   [
+    "Principles: Mechanical advantage; Balance points; Safety; Estimation of weights; Equipment capacities; Equipment selection; Lifting location; Procedures; Communication/hand signals; Securing of loads",
+    "Certification requirements",
+    "Lift plan"
+   ],
+   [
+    "Boom trucks",
+    "Chain falls",
+    "Come-alongs",
+    "Cranes",
+    "Loaders",
+    "Tirfors",
+    "Winches",
+    "Inspection",
+    "Maintenance"
+   ],
+   [
+    "Chains",
+    "Shackles",
+    "Slings/chokes",
+    "Snatch blocks",
+    "Softeners",
+    "Spreader bars",
+    "Tag lines",
+    "Turnbuckles",
+    "Storage",
+    "Inspection",
+    "Disposal",
+    "Maintenance"
+   ],
+   [
+    "Hand signals",
+    "Audible signals",
+    "Communication with the operator",
+    "Communication with others"
+   ],
+   [
+    "Load: Load factor labels",
+    "Application: Sling angles; Sling lengths"
+   ],
+   [
+    "Types: Bowline; Rolling hitch; Trucker’s hitch",
+    "Purposes",
+    "Limitations"
+   ],
+   [
+    "Safety",
+    "Working load limit (WLL)",
+    "Lift plan",
+    "Communication/hand signals",
+    "Securing of loads: Pre lift; Post lift",
+    "Inspection",
+    "Maintenance",
+    "Storage",
+    "Disposal"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "B8",
+  "name": "Use Digital Technology",
+  "objectives": [
+   "Use electronic devices.",
+   "Describe digital technology."
+  ],
+  "tasks": [
+   "Describe electronic devices",
+   "Use electronic devices",
+   "Describe digital technology",
+   "Identify network protocols |",
+   "Identify network cable connectors |",
+   "Describe wireless communication devices"
+  ],
+  "content": [
+   [
+    "Types: Computers/laptops; Smart phones; Tablets; User interface modules",
+    "Applications: Monitoring; Diagnostics; System set-up; System back-up"
+   ],
+   [
+    "Connection: Manufacturer’s specfications",
+    "System set-up: Configuration",
+    "File back-up"
+   ],
+   [
+    "Types: Direct digital control; Programmable logic controller (PLC); Micro processor",
+    "Applications: System set-up; Diagnostics |"
+   ],
+   [
+    "| Modbus | | --- | --- | --- | | |",
+    "| BACnet | | |",
+    "| Local Operation Network (LON) | |"
+   ],
+   [
+    "| Types of connectors |: USB; 9 pin, 25 pin serial port; RJ45; RJ11"
+   ],
+   [
+    "WiFi",
+    "Bluetooth",
+    "Satellite",
+    "Cellular",
+    "2-way radios"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C1",
+  "name": "Apply Mathematics and Science",
+  "objectives": [
+   "Apply formulas.",
+   "Calculate piping measurements and offsets.",
+   "Perform conversions and heat transfer calculations."
+  ],
+  "tasks": [
+   "Apply calculator functions to trade related equations",
+   "Use formulas to calculate area",
+   "Use formulas to calculate volumes",
+   "Use formulas to calculate capacity",
+   "Transpose formulas",
+   "Perform conversions",
+   "Calculate piping measurements",
+   "Use the Pythagorean theorem of right angles",
+   "Calculate offsets using the applicable trigonometric function",
+   "Calculate the required measurements for a parallel piping offset",
+   "Describe the properties of matter",
+   "Use Pascal’s theory of pressure and force",
+   "Use Archimedes’ principles of displacement and floatation",
+   "Define mechanical advantage as it relates to fluid power",
+   "Describe factors that affect fluid flow in a piping system",
+   "Describe factors that affect gas volumes and pressures",
+   "Perform gas law calculations",
+   "Calculate the expansion and contraction of various piping materials due to heating and cooling",
+   "Define methods of heat transfer | |",
+   "Perform heat transfer | calculations |"
+  ],
+  "content": [
+   [
+    "Whole numbers",
+    "Fractions",
+    "Decimals",
+    "Percentages"
+   ],
+   [
+    "Cross sectional area of pipe"
+   ],
+   [
+    "Cylinders",
+    "Rectangular tanks"
+   ],
+   [
+    "Imperial gallons",
+    "US gallons",
+    "Litres"
+   ],
+   [
+    "Processes"
+   ],
+   [
+    "Length",
+    "Volume",
+    "Capacity",
+    "Area",
+    "Mass",
+    "Weight",
+    "Heat energy: Kilowatts; BTUh; Gigajoules",
+    "Temperature: Fahrenheit; Celsius; Kelvin; Rankine",
+    "Pressure: Absolute; Gauge"
+   ],
+   [
+    "Terms: Thread allowance; Fitting allowance; End to end; End to centre; Centre to centre; Face to face; End to back; Back to back; Socket depth",
+    "Calculations",
+    "Grades",
+    "Elevations",
+    "Benchmarks"
+   ],
+   [
+    "Hypotenuse",
+    "Side opposite",
+    "Side adjacent"
+   ],
+   [
+    "Calculator methods",
+    "Table-based methods"
+   ],
+   [
+    "Unequal spread",
+    "Equal spread",
+    "Jumper"
+   ],
+   [
+    "Substances: Elements; Compounds; Mixtures",
+    "Adhesion",
+    "Cohesion",
+    "Conductivity: Dieletric",
+    "Density",
+    "Ductility",
+    "Elasticity",
+    "Malleability",
+    "Tensile strength",
+    "Heat properties: BTUs; Gigajoules; Specific Heat; Kilowatts"
+   ],
+   [
+    "Pressure: Units of measure",
+    "Total Force: Pounds; Newtons"
+   ],
+   [
+    "Specific weight/gravity",
+    "Buoyancy"
+   ],
+   [
+    "Hydraulics",
+    "Hydrostatics"
+   ],
+   [
+    "Viscosity",
+    "Laminar flow",
+    "Turbulent flow",
+    "Velocity",
+    "Piping material",
+    "Fittings"
+   ],
+   [
+    "Boyle’s Law",
+    "Charles’ Law",
+    "Gay-Lussac’s Law",
+    "Dalton’s Law",
+    "Combined Gas Law (General Gas Law)",
+    "Bernoulli’s principle"
+   ],
+   [
+    "Boyle’s Law",
+    "Charles’ Law",
+    "Gay-Lussac’s Law",
+    "Dalton’s Law",
+    "Combined Gas Law (General Gas Law)",
+    "Temperature: Kelvin; Rankine",
+    "Pressures: Absolute; Gauge"
+   ],
+   [
+    "Ferrous",
+    "Non-ferrous",
+    "Thermoplastic |"
+   ],
+   [
+    "Conduction | | --- | --- | --- | | | |",
+    "Convection | | | |",
+    "Radiation | |"
+   ],
+   [
+    "Sensible |",
+    "Latent",
+    "Specific heat"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C2",
+  "name": "Interpret Drawings and Specifications",
+  "objectives": [
+   "Interpret information found on a set of drawings.",
+   "Use drafting symbols, lettering and line conventions.",
+   "Convert between orthographic and isometric projections.",
+   "Create an isometric drawing of a basic orothographic piping arrangement."
+  ],
+  "tasks": [
+   "Describe drafting tools and materials",
+   "Use scale rulers",
+   "Describe symbols",
+   "Describe lettering and dimensioning in drawings",
+   "Describe drawing projections",
+   "Use drawing projections",
+   "Describe types of drawings",
+   "Interpret mechanical drawings"
+  ],
+  "content": [
+   [
+    "Tools: Compasses; Dividers; Protractors; Scale rulers; Triangles",
+    "Erasers and shields",
+    "Pencils",
+    "Templates"
+   ],
+   [
+    "Dimensions: Imperial; Metric"
+   ],
+   [
+    "Pipe fittings",
+    "Components",
+    "Accessories",
+    "Electrical",
+    "Sheet metal",
+    "Architectural",
+    "Coordinates"
+   ],
+   [
+    "Lines: Border; Center; Dimension; Extension; Hidden; Object; Phantom",
+    "Lettering: Hierarchy",
+    "Legend",
+    "Title block"
+   ],
+   [
+    "Views: Elevation; Plan; Section; Isometric; Orthographic; Oblique"
+   ],
+   [
+    "Isometric",
+    "Orthographic",
+    "Conversion from one to the other"
+   ],
+   [
+    "Isometric",
+    "Orthographic",
+    "Process Flow Diagrams (PFD)",
+    "Piping and Instrumentation Diagrams (P & ID)",
+    "Sectional drawings",
+    "Detail drawings"
+   ],
+   [
+    "Specifications",
+    "Architectural prints"
+   ]
+  ],
+  "practical": "The learner will be able to create an isometric drawing from a set of orthographic drawings."
+ },
+ {
+  "id": "C3",
+  "name": "Use Codes, Regulations and Standards",
+  "objectives": [
+   "Identify codes, standards and organizations.",
+   "Describe code implications.",
+   "Interpret CSA B52 code requirements for refrigerants, receivers and pressure testing.",
+   "Complete the CFC/HCFC/HFC Control Training Program."
+  ],
+  "tasks": [
+   "Identify codes, standards and organizations",
+   "Describe code implications",
+   "Interpret sections of the CSA B52 code",
+   "Describe the CFC/HCFC/HFC Control Training Program"
+  ],
+  "content": [
+   [
+    "American Society of Mechanical Engineers (ASME)",
+    "American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE)",
+    "National Standard of Canada (NSC)",
+    "Canadian Commission on Building and Fire Codes (CCBFC)",
+    "Canadian Gas Association (CGA)",
+    "Canadian Standards Association (CSA): B52 Code; B149.1 Code; Amendments/bulletins",
+    "Canadian Electrical Code",
+    "National Building Code of Canada (NBC)",
+    "Underwriters Laboratories of Canada (ULC)",
+    "Municipal bylaws",
+    "Permits",
+    "Health Act",
+    "Safety Standards Act",
+    "Sheet Metal and Air Conditioning Contractors’ National Association (SMACNA)",
+    "Leadership in Energy and Environmental Design (LEED)",
+    "Technical Safety BC: Regulations; Bulletins"
+   ],
+   [
+    "Design",
+    "Planning",
+    "Installation",
+    "Maintenance",
+    "Decommissioning"
+   ],
+   [
+    "Refrigerants: Classifications, Group 1, Group 2, Group 3; Characteristics, Maximum quantities, Occupancies, Formula and number",
+    "Liquid receivers: Section 6; Section 9; Sizing",
+    "Pressure testing requirements: Field installed systems; Pressure relief devices"
+   ],
+   [
+    "Provincial requirements",
+    "Environment Canada requirements",
+    "Federal requirements"
+   ]
+  ],
+  "practical": "The learner will complete the CFC/HCFC/HFC Control Training Program."
+ },
+ {
+  "id": "C4",
+  "name": "Use Manufacturer and Supplier Documentation",
+  "objectives": [
+   "Describe manufacturer and supplier documentation.",
+   "Source manufacturer documentation."
+  ],
+  "tasks": [
+   "Describe manufacturer and supplier documentation",
+   "Source manufacturer documentation"
+  ],
+  "content": [
+   [
+    "Installation instructions and requirements",
+    "Operation and maintenance manuals",
+    "Product specifications: Certification agencies",
+    "Warranty information",
+    "Appliance rating plates",
+    "Electrical diagrams and schematics",
+    "Field wiring diagram"
+   ],
+   [
+    "Manufacturer websites",
+    "Contact manufacturer",
+    "Local agencies"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C5",
+  "name": "Organize Work and Maintain Records",
+  "objectives": [
+   "Describe record management."
+  ],
+  "tasks": [
+   "Describe record management"
+  ],
+  "content": [
+   [
+    "Technical training plan: Documentation; Scheduling",
+    "Job site documentation",
+    "Paper based filing",
+    "Electronic filing",
+    "Service reports",
+    "Invoices",
+    "Time sheets",
+    "Repair orders",
+    "Technical bulletins",
+    "Inspection forms",
+    "Purchase orders",
+    "Vehicle logs",
+    "Maintenance logs",
+    "Refrigerant logs",
+    "Inventory",
+    "Permits",
+    "Statements of completion",
+    "File backup"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C6",
+  "name": "Select Refrigerants, Compressed Gases and Oils",
+  "objectives": [
+   "Describe refrigerants.",
+   "Use pressure enthalpy (PE) charts.",
+   "Describe compressed gases."
+  ],
+  "tasks": [
+   "Describe refrigerants",
+   "Use pressure enthalpy (PE) charts",
+   "Describe compressed gases"
+  ],
+  "content": [
+   [
+    "Types: Hydrocarbons; CFC; HFC; HCFC; Blends",
+    "Saturation properties: Refrigerant tables",
+    "Solubility: Crankcase; Evaporator",
+    "Reactivity with metals: Compatibility; Combinations to avoid; Moisture",
+    "Toxicity: Physiological effect of halogenated refrigerants; Effect of long term exposure; Signs of over-exposure; Exposure to heat | |, | Flammability | | --- | --- | --- | | |, | Decomposition | | |, | Phosgene and chlorine | | |, | Acids | |",
+    "| Environmental regulations | | |",
+    "| Codes | | |",
+    "| Storage | | |",
+    "| Handling | | |",
+    "| Tools and equipment | | |"
+   ],
+   [
+    "| Pressure enthalpy charts | |: Use/purpose; Construction of chart",
+    "Plotting cycle diagrams",
+    "Calculations",
+    "Performance characteristics: Evaporator pressure; Condenser pressure; Compression ratio; Displacement per ton; Horsepower per ton; Discharge temperature; Applications",
+    "Migration"
+   ],
+   [
+    "Types",
+    "Properties",
+    "Compatibility",
+    "Pressures",
+    "Storage",
+    "Handling",
+    "Codes",
+    "Transportation: Transport Canada approved straps",
+    "Pressure/temperature relief devices",
+    "Toxicity",
+    "Safety"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C7",
+  "name": "Apply Sealants and Adhesives",
+  "objectives": [
+   "Apply sealants.",
+   "Apply adhesives."
+  ],
+  "tasks": [
+   "Select sealants",
+   "Select adhesives",
+   "Apply sealants and adhesives"
+  ],
+  "content": [
+   [
+    "Types: Silicone; Spray foam; Thread seal; Fire stop; Putties; Cork tape; Splicing tape",
+    "Applications",
+    "Manufacturer’s specifications",
+    "Codes and regulations"
+   ],
+   [
+    "Types: Insulation glues; Primers; Pipe adhesives",
+    "Applications",
+    "Manufacturer’s specifications",
+    "Code and regulations"
+   ],
+   [
+    "Safety: SDS; Flammability; Ventilation",
+    "Tools and equipment",
+    "Surface preparation",
+    "Procedures"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C8",
+  "name": "Select HVAC/R Components and Accessories",
+  "objectives": [
+   "Describe compressors, evaporators and condensers.",
+   "Identify metering devices."
+  ],
+  "tasks": [
+   "Describe compressors",
+   "Describe evaporators",
+   "Describe condensers",
+   "Identify metering devices"
+  ],
+  "content": [
+   [
+    "Types: Rotary; Reciprocating; Scroll; Centrifugal; Screw",
+    "Drives: Open; Semi-hermetic; Hermetic",
+    "Applications: Residential; Commercial; Industrial; Institutional",
+    "Characterisitcs: Performance; Capacity; Displacement; Limiting factors",
+    "Operation"
+   ],
+   [
+    "Types: Bare tube; Plate; Finned; Shell and tube; Coax; Brazed plate",
+    "Applications: High temp; Medium temp; Low temp; Blast",
+    "Requirements",
+    "Operation",
+    "Refrigerant management: Flooded; DX"
+   ],
+   [
+    "Types: Air cooled, Static, Fan-forced; Water cooled |, | Coaxial | | | --- | --- | --- | |, | Shell and tube | | |, | Brazed | plate | |, | Waste water | | |, | Closed loop | |; Evaporative; Split; Coil and shell",
+    "Applications: Ambient temperature; Heat recovery; Heat rejection",
+    "Requirements",
+    "Operation"
+   ],
+   [
+    "Types: Fixed orifice; Capillary tubes; Hand expansion valve; Automatic expansion valve; Thermostatic expansion valve; Electronic expansion valve; Low side float; High side float; Subcooling control valve"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C9",
+  "name": "Select Fasteners, Brackets and Hangers",
+  "objectives": [
+   "Select brackets, fasteners and hangers."
+  ],
+  "tasks": [
+   "Describe brackets, fasteners and hangers",
+   "Select brackets, fasteners and hangers"
+  ],
+  "content": [
+   [
+    "Hangers: Clevis; Split ring; Riser clamp; U-bolt; U-hook; U-channel strut; Strap; Threaded rod; Cushion clamps; Tear drop; Spring isolation",
+    "Fasteners: Screws; Coach screw rods; Lag screws; Bolts; Rod couplings; Beam clamps",
+    "Anchors: Wedge; Undercut; Drop-in",
+    "Seismic restraints"
+   ],
+   [
+    "Application",
+    "Spacing",
+    "Seismic requirements",
+    "Compatibility with piping",
+    "Weight ratings",
+    "Codes and regulations",
+    "Manufacturer’s specifications"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "C10",
+  "name": "Install Valves",
+  "objectives": [
+   "Describe valves.",
+   "Describe the installation of valves."
+  ],
+  "tasks": [
+   "Describe valves",
+   "Describe the installation of valves"
+  ],
+  "content": [
+   [
+    "Types: Butterfly; Plug; Ball; Gate; Globe; Needle; Check; Pressure reducing; Solenoid; Regulating",
+    "Application",
+    "Materials",
+    "Limitations: Pressure; Temperature",
+    "Seat design"
+   ],
+   [
+    "Code and regulations",
+    "Manufacturer’s specifications",
+    "Orientation",
+    "Relative placement"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "D1",
+  "name": "Use Communication Techniques",
+  "objectives": [
+   "Describe effective communication practices."
+  ],
+  "tasks": [
+   "Describe effective communication practices"
+  ],
+  "content": [
+   [
+    "Verbal",
+    "Non-verbal: Body language; Signals",
+    "Active listening: Hearing; Interpreting; Reflecting; Responding; Paraphrasing",
+    "Learning styles: See; Hear; Attempt",
+    "Workplace responsibilities: Personal, Attitude, Harassment, Discrimination; Supervisor; Human Resources (HR)",
+    "Toolbox meetings: Field Level Risk Assessment (FLRA), Site specific safety requirements"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "E1",
+  "name": "Use the Principles of Electricity and Electronics",
+  "objectives": [
+   "Describe electrical concepts.",
+   "Solve simple problems using Ohm’s and Kirchhoff’s Laws.",
+   "Describe single phase and three phase power supplies.",
+   "Identify transformers.",
+   "Describe switches and relays.",
+   "Install relays."
+  ],
+  "tasks": [
+   "Describe the fundamentals of electricity",
+   "Describe electrical circuits",
+   "Use laws and formulas",
+   "Describe single phase power characteristics",
+   "Describe three phase power characteristics",
+   "Identify transformers",
+   "Describe switches",
+   "Select relays",
+   "Install relays"
+  ],
+  "content": [
+   [
+    "Safety",
+    "Basic principles: Atomic theory; Electron flow; Conductors - insulators; Kinds of electricity, AC current, DC current, Static electricity",
+    "Properties of conductors: Resistance; Calculating resistance; Effect of temperature; Types of conductors and cables",
+    "Electrical sources: AC, Single phase, Three phase; DC"
+   ],
+   [
+    "Parts of a circuit: Source; Switch/disconnect; Load; Conductor",
+    "DC circuits and measurements: Ohm’s Law; Measurement of voltage and amperage; Resistors in parallel and series; Power and energy; Closing and opening DC circuits",
+    "AC circuits and measurements: Inductance; AC amperage; Resistance",
+    "Fundamentals of magnetism: Natural and artificial magnets; Magnetic fields; Strength of field; Force on two wires",
+    "Permeablility"
+   ],
+   [
+    "Ohm’s Law",
+    "Kirchoff’s Law",
+    "Solve simple problems"
+   ],
+   [
+    "AC power distribution: Generation and transmission; Voltage drop; Step-down transformer",
+    "Power available",
+    "Single phase power supply: 3-wire, dual voltage",
+    "Circuit protection: Fuses; Circuit breakers"
+   ],
+   [
+    "AC power distribution: Generation and transmission; Voltage drop; Step-down transformer",
+    "Power available",
+    "Three phase power supply: Delta; Wye"
+   ],
+   [
+    "Type of transformers: Step-up; Step-down; Isolation; Auto",
+    "Primary winding",
+    "Secondary winding",
+    "Tappings"
+   ],
+   [
+    "Manual",
+    "Temperature actuated",
+    "Pressure actuated",
+    "Liquid level actuated",
+    "Flow",
+    "Proximity/End",
+    "Auxiliary contacts"
+   ],
+   [
+    "Operation",
+    "Ratings",
+    "Coil voltages",
+    "Contacts: Normally open; Normally closed; Switching action"
+   ],
+   [
+    "Wiring base connections",
+    "Symbols",
+    "Terminal identification on wiring diagram",
+    "Enclosures"
+   ]
+  ],
+  "practical": "The learner will be able to install/wire a relay."
+ },
+ {
+  "id": "E2",
+  "name": "Use Electrical Wiring Diagrams and Schematics",
+  "objectives": [
+   "Interpret electrical diagrams.",
+   "Sketch a series and parallel circuit.",
+   "Describe common faults.",
+   "Troubleshoot simple circuits."
+  ],
+  "tasks": [
+   "Interpret electrical diagrams",
+   "Sketch a circuit",
+   "Describe common electrical faults",
+   "Troubleshoot simple circuits"
+  ],
+  "content": [
+   [
+    "Types of diagrams: Ladder; Schematic; Pictorial; Wiring",
+    "Symbols",
+    "Components",
+    "Function of circuit: Identify control circuits, Parallel circuits, Series circuits"
+   ],
+   [
+    "Parallel circuit",
+    "Series circuit"
+   ],
+   [
+    "Power surge",
+    "Insufficient voltage",
+    "Short circuits",
+    "Blown fuses",
+    "Damaged conductors",
+    "Corrosion",
+    "Dirty contacts",
+    "Loose termination",
+    "Incorrect wiring"
+   ],
+   [
+    "Safety",
+    "Sequence of operation",
+    "Component location",
+    "Testing: Voltage; Amperage; Resistance; Continuity",
+    "Readings: Manufacturer’s specifications; Previous readings; Expected data, Predicted readings; Unexpected data"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "E3",
+  "name": "Apply Motor and Motor Control Theory",
+  "objectives": [
+   "Describe single phase motors.",
+   "Describe three phase motors.",
+   "Describe motor protection.",
+   "Disassemble and reassemble single and three phase motors."
+  ],
+  "tasks": [
+   "Describe single phase motors",
+   "Describe three phase motors",
+   "Describe motor protection"
+  ],
+  "content": [
+   [
+    "AC theory: Electromagnetic theory; Induction motors; Voltage variations; Frequency",
+    "Split phase motors",
+    "Capacitor start motors",
+    "Capacitor run motors",
+    "Shaded pole motors",
+    "Dual voltage motors",
+    "Motor starting relays: Current; Potential; PTC; Centrifugal",
+    "Components",
+    "Chracterisitcs"
+   ],
+   [
+    "Three phase connections: Delta; Wye (Y)",
+    "Types: Squirrel cage; Wound rotor; Synchronous",
+    "Motor components: Windings; Bearings; Connections; Cooling fans",
+    "Characteristics: Speed and torque; Ratings; Applications",
+    "Operation: Three phase rotating field, Delta connected, Wye connected, Reduced voltage",
+    "Voltage imbalance",
+    "Current imbalance"
+   ],
+   [
+    "Motor protection: Inherent protectors; Line overloads; Heaters; Circuit breakers; Effects of ambient temperature",
+    "Magnetic contactors: Types; Operation; Application and ratings; Starters; Line voltage control, Start-stop control, Hand-off-auto control",
+    "Line voltage control: 115 volt; 230 volt; Voltage variations"
+   ]
+  ],
+  "practical": "The learner will be able to disassemble, reassemble and test windings for a single phase and a three phase motor."
+ },
+ {
+  "id": "E4",
+  "name": "Select Control Systems",
+  "objectives": [
+   "Describe control systems."
+  ],
+  "tasks": [
+   "Describe control systems"
+  ],
+  "content": [
+   [
+    "Types: Thermostats, Line voltage, Low-voltage; Pressure switches; Flow switches; Temperature switches, Mechanical high limit, Electronic, Bi-metal switch; Interlocks, End switches, Air proving switches, Gas pressure switches, Float switches; Timers",
+    "Terminology",
+    "Applications",
+    "Functions",
+    "Characteristics",
+    "Location"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "E5",
+  "name": "Apply Wiring Practices",
+  "objectives": [
+   "Describe wiring components.",
+   "Describe conductor installation.",
+   "Describe wire termination."
+  ],
+  "tasks": [
+   "Describe wiring components",
+   "Describe conductor installation",
+   "Describe conductor termination"
+  ],
+  "content": [
+   [
+    "Conductor types: Solid; Stranded; Armoured; Shielded",
+    "Connection types: Wire nuts; Crimp; Solder; Terminal strips/lug; Heat shrink sleeve",
+    "Conduit types: Metal conduit, Rigid metal conduit, Galvanized conduit; Non-metallic conduit; Flexible conduit",
+    "Fasteners",
+    "Junction box"
+   ],
+   [
+    "Cutting of flexible conduit",
+    "Conductor insulation removal",
+    "Wire nuts"
+   ],
+   [
+    "Wire nuts",
+    "Junction box",
+    "Terminal strips/lug",
+    "Mechanically secure",
+    "Heat shrink sleeve"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "F1",
+  "name": "Analyze Heat Pumps and Air Conditioning Systems",
+  "objectives": [
+   "Describe heat pumps.",
+   "Create a flow diagram for a heat pump."
+  ],
+  "tasks": [
+   "Describe heat pumps",
+   "Create a flow diagram for a heat pump"
+  ],
+  "content": [
+   [
+    "Terminology",
+    "Reverse-cycle operation: 4-way reversing valves, Fails to cool, Fails to heat; Check valves; Construction and operation; Applications",
+    "Heat pump operating cycles: Cooling cycle; Heating cycle; Defrost cycle",
+    "Air to air heat pumps: Basic theory; Performance"
+   ],
+   [
+    "Operating in heating mode",
+    "Operating in cooling mode"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "F2",
+  "name": "Analyze Refrigeration Systems",
+  "objectives": [
+   "Describe basic refrigeration systems.",
+   "Describe the PE chart in relation to refrigeration cycles.",
+   "Describe factors that limit performance."
+  ],
+  "tasks": [
+   "Describe basic refrigeration systems",
+   "Describe mechanical refrigeration cycles"
+  ],
+  "content": [
+   [
+    "Definition of refrigeration",
+    "Open cycle: Evaporative cooling; Expendable refrigerants",
+    "Closed cycle: Basic system components, Compressor, Metering device, Evaporator, Condenser; Refrigerant tables; Evaporation; Vapour compression; Condensing; Coefficient of performance"
+   ],
+   [
+    "Simple saturated cycle: R-134a cycle on PE chart",
+    "Variations in cycle using a PE chart: Superheating suction vapour; Subcooling the liquid; Using heat exchanger; Pressure drops; Change in suction pressure; Change in discharge pressure; Change in volumetric efficiency of compressor"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "G1",
+  "name": "Perform Work Site Preparation",
+  "objectives": [
+   "Describe work site preparation.",
+   "Describe material handling."
+  ],
+  "tasks": [
+   "Describe work site preparation",
+   "Describe material handling"
+  ],
+  "content": [
+   [
+    "Safety requirements: Access equipment safety, Certification, WorkSafe BC, Right to refuse unsafe work, Height safety; Working in isolation, Check in, Check out; Fire watch",
+    "Verify work requirements",
+    "Toolbox meetings",
+    "Determine site layout and conditions: Coordination with other trades; Escape routes",
+    "Locate: Tool crib; On site hazards; First aid station; Eye wash stations; Fire extinguishers; Deluge shower; Access equipment; Isolation points | |, | Water | | --- | --- | --- | | |, | Gas | | |, | Electrical | | |, | Utilities | |",
+    "| Identify field level risk assessment | | (FLRA): Machinery rooms; Asbestos; Lead; Silica; Refrigerants; Oxygen levels; Confined space protocols; Pressure vessels",
+    "Site/company policy compliance"
+   ],
+   [
+    "Verify and inspect: Packing slips; Documentation; Damages to materials; Completeness of order",
+    "Labelling: WHMIS",
+    "Secure",
+    "Storage",
+    "Waste disposal",
+    "Codes and regulations",
+    "Environmental awareness"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "G2",
+  "name": "Plan HVAC/R System Installation",
+  "objectives": [
+   "Describe piping design.",
+   "Describe medium temperature refrigeration systems.",
+   "Describe equipment placement."
+  ],
+  "tasks": [
+   "Describe piping design",
+   "Describe medium temperature systems",
+   "Describe equipment placement"
+  ],
+  "content": [
+   [
+    "Basic principles: Design factors; Use of tables",
+    "Common problems: Under-sized lines; Over-sized lines",
+    "Size suction lines: Evaporator piping; Risers and traps; Piping to compressor",
+    "Interconnecting multiple compressors: Equalizer lines; Oil level control",
+    "Size discharge piping: Single and multiple compressors; Risers and traps",
+    "Size liquid piping: Condenser return; Liquid line",
+    "Size condenser to receiver piping: Single condenser; Multiple condensers; Equalizer line applications",
+    "Head pressure control: Reasons for control; Flooded coil; Bypass circuits"
+   ],
+   [
+    "Types: Air cooled; Water cooled",
+    "Applications: Medium temp",
+    "Components: Evaporator; Condenser; Metering device; Compressor",
+    "Accessories: Service valves; Receiver; Filter drier; Sight glass; Pressure switches; Liquid line solenoid valve; Temperature control",
+    "Operation"
+   ],
+   [
+    "Drawings and specifications: Clearances",
+    "Location: Access to service; Indoors/outdoors",
+    "Site conditions: Utilities",
+    "Foundation",
+    "Levelling",
+    "Codes and regulations"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "H1",
+  "name": "Install HVAC/R Piping and Tubing",
+  "objectives": [
+   "Prepare, join and install piping and tubing."
+  ],
+  "tasks": [
+   "Describe piping and tubing",
+   "Describe methods of protecting piping and",
+   "Prepare piping and tubing",
+   "Describe piping and tubing jointing methods",
+   "Join piping and tubing",
+   "Describe factors affecting structure penetrations",
+   "Describe methods of structure penetrations",
+   "Describe pre-installation inspection of piping and tubing",
+   "Install piping and tubing"
+  ],
+  "content": [
+   [
+    "Codes and regulations",
+    "Manufacturer’s specifications",
+    "Schedules",
+    "Characteristics",
+    "Types: Steel, Carbon, Stainless, Galvanized; Copper, Types, Traps, Compressor, Minimum velocities, Maximum velocities, Slope; Application specific | |, | Polypropylene | | --- | --- | --- | | |, | PVC | | |, | CPVC | | |, | PEX | |"
+   ],
+   [
+    "| Codes and regulations | | | tubing | | | |",
+    "| Manufacturer’s specifications | | |",
+    "| Water treatment | | | | Softener: | |; pH/neutralizer; Iron filters",
+    "Frost protection: Eutectic; Insulation; Heat trace; Frost boxes; Circulating pumps",
+    "Corrosion protection: Coatings; Inhibitors; Tape; Cathodic; Dielectric; Sleeving",
+    "Mechanical damage: Protective plates/shield; Sleeving; Bollards"
+   ],
+   [
+    "Measurements",
+    "Cutting",
+    "Bending",
+    "Burr removal",
+    "Reaming",
+    "Threading",
+    "Sealant",
+    "Priming",
+    "Flaring",
+    "Sanding/filing",
+    "Flux",
+    "Beveling",
+    "Grooving"
+   ],
+   [
+    "Press-fit",
+    "Soldered",
+    "Brazed",
+    "Flanged",
+    "Compression",
+    "Swaged",
+    "Push-fit",
+    "Threaded",
+    "Crimped",
+    "Expanded"
+   ],
+   [
+    "Safe work practices",
+    "Codes and regulations",
+    "Manufacturer’s specifications",
+    "Fittings",
+    "Accessories",
+    "Tools and Equipment",
+    "Assembly"
+   ],
+   [
+    "Codes and regulations",
+    "Manufacturer’s specfications",
+    "Structural integrity",
+    "Fire separation",
+    "Interference with other building components and systems",
+    "Hidden components",
+    "Sleeve installation",
+    "Sealing"
+   ],
+   [
+    "Codes and regulations",
+    "Manufacturer’s specifications",
+    "Fire stopping",
+    "Fire rating requirements",
+    "Required gaps",
+    "Fastening and wrapping",
+    "Sealing"
+   ],
+   [
+    "Potential defects: Pin holes; Cracked fittings; Bent ends; Uneven casting; Damaged pipe and coatings",
+    "Environmental effects",
+    "Visual inspection",
+    "Interpretation of marking",
+    "Codes, regulations",
+    "Manufacturer’s specifications"
+   ],
+   [
+    "Codes and regulations",
+    "Manufacturer’s specifications",
+    "Safe work practices",
+    "Application",
+    "Tools and equipment",
+    "Layout",
+    "Supports",
+    "Penetrations"
+   ]
+  ],
+  "practical": "The learner will be able to prepare, join and install pipe."
+ },
+ {
+  "id": "H2",
+  "name": "Install HVAC/R Systems",
+  "objectives": [
+   "Describe the installation of medium temperature systems."
+  ],
+  "tasks": [
+   "Describe the installation of medium temperature systems"
+  ],
+  "content": [
+   [
+    "Codes and regulations",
+    "Drawings and specifications: Placement",
+    "Equipment",
+    "Components",
+    "Accessories",
+    "Site requirements",
+    "Tools and equipment",
+    "Supports: Seismic",
+    "Piping: Types; Design; Insulation; Traps; Minimum velocities; Maximum velocities; Slope",
+    "Pipe identification",
+    "Assembly: Equipment; Components; Accessories",
+    "Wiring",
+    "Testing: Pressure; Vacuum; Electrical",
+    "Evacuation: Manufacturer specifications; B52 code requirements",
+    "Charging: Zeotropic refrigerants; Azeotropic refrigerants"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "H3",
+  "name": "Install Control Systems",
+  "objectives": [
+   "Install control systems."
+  ],
+  "tasks": [
+   "Install control systems"
+  ],
+  "content": [
+   [
+    "Safety requirements",
+    "Drawings and specifications: Placement, Equipment, Components, Accessories",
+    "Codes and regulations",
+    "Manufacturer specifications",
+    "Tools and equipment",
+    "Assembly pre-check",
+    "Hardware configuration",
+    "Assembly",
+    "Mounting",
+    "Field wiring: Line voltage; Extra-low voltage; Thermostat connections; Cooler; Freezer; Residential",
+    "Termination designation: Wire nuts; Crimp connectors; Terminal strips; Lug connectors",
+    "Verification: Operating ranges"
+   ]
+  ],
+  "practical": ""
+ },
+ {
+  "id": "L1",
+  "name": "Maintain HVAC/R Systems",
+  "objectives": [
+   "Maintain system components and consumables."
+  ],
+  "tasks": [
+   "Maintain system components",
+   "Maintain system consumables"
+  ],
+  "content": [
+   [
+    "Safety requirements",
+    "Schedules: Seasonal conditions",
+    "Visual inspection: Error codes; Contactor points; Coils; Heat exchangers; Fans; Blowers; Mechanical drives; Condensate drain; Supply and return diffusers; Dampers; Compressors; Crank case heater",
+    "Tools and equipment",
+    "System test: ∆T",
+    "Manufacturer’s specifications",
+    "Isolate components",
+    "Clean components",
+    "Verification: Lubricants; Electrical connections; Safety devices",
+    "Conditions for repair/replacement: Temperature; Pressure; Leaks; Corrosion; Control malfunction; Vibration; Irregular movement",
+    "Adjustments",
+    "Test",
+    "Return to service",
+    "Documentation"
+   ],
+   [
+    "Types: Filters; Belts; Condensate treatment tablets; Grease; Lubricants",
+    "Inspection: Sensory; Diagnostic; Monitoring",
+    "Tools and equipment",
+    "Manufacturer’s specifications",
+    "Isolation",
+    "Clean/repair/replace",
+    "Adjustments",
+    "Test",
+    "Return to service",
+    "Documentation"
+   ]
+  ],
+  "practical": ""
+ }
+]

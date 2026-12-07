@@ -1,0 +1,30 @@
+/* Gabriel's Study textbook pages */
+.textbook .tb-layout{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:2rem;align-items:start;padding-top:1.5rem;padding-bottom:3rem}
+.tb-toc{position:sticky;top:1rem;max-height:calc(100dvh - 2rem);overflow:auto;font-size:.9rem;border-right:1px solid var(--line, #E5E0DA);padding-right:1rem}
+.tb-toc ol{padding-left:1.2rem;margin:.4rem 0}
+.tb-toc li{margin:.3rem 0}
+.tb-toc-h{font-weight:700;margin:.2rem 0}
+.tb-main{max-width:50rem;font-size:1.05rem;line-height:1.65}
+.tb-main h2{margin-top:2.6rem;padding-top:.6rem;border-top:3px solid var(--gold, #FFBC00);color:var(--red-text, #B5141B)}
+.tb-main h3{margin-top:1.8rem}
+.tb-main figure{margin:1.6rem 0;text-align:center}
+.tb-main figure img{max-width:100%;height:auto;border:1px solid var(--line, #E5E0DA);border-radius:6px;background:var(--surface, #FFFFFF)}
+.tb-main figcaption{font-size:.92rem;color:var(--muted, #625D58);margin-top:.5rem;text-align:left}
+.tb-main table{border-collapse:collapse;margin:1rem 0;font-size:.95rem;width:100%}
+.tb-main th,.tb-main td{border:1px solid var(--line, #E5E0DA);padding:.4rem .6rem;text-align:left;vertical-align:top}
+.tb-main th{background:var(--surface-2, #FBF9F7)}
+.box{border-left:5px solid var(--line-2, #CFC8C1);border-radius:6px;padding:.7rem 1rem;margin:1.2rem 0;background:var(--surface-2, #FBF9F7)}
+.box>:first-child{margin-top:0}.box>:last-child{margin-bottom:0}
+.box.objectives{border-color:var(--gold, #FFBC00);background:var(--gold-tint, #FFF8E6)}
+.box.keyterms{border-color:var(--slate, #4A4E54);background:var(--mist, #f4f5f6)}
+.box.example{border-color:var(--teal, #286864);background:var(--wash, #eef5f3)}
+.box.safety{border-color:var(--red, #D2181F);background:var(--red1, #FAE8E9)}
+.box.tip{border-color:var(--ok-ink, #1D5E2C);background:var(--ok-bg, #E8F3EA)}
+.box.exam{border-color:var(--gold-800, #BF8D00);background:var(--gold-tint, #FFF8E6)}
+.box.check{border-color:var(--blue, #16338c);background:var(--surface, #FFFFFF)}
+details.answers summary{cursor:pointer;font-weight:700}
+.tb-pn{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;flex-wrap:wrap}
+.tb-list{columns:2;padding-left:1.1rem;font-size:.92rem}
+.tb-dl .btn{margin-right:.5rem}
+math{font-size:1.05em}
+@media (max-width:768px){.textbook .tb-layout{grid-template-columns:minmax(0,1fr)}.tb-toc{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line, #E5E0DA);padding-bottom:1rem}.tb-list{columns:1}}
