@@ -78,6 +78,7 @@ export async function mount(el, name, opts = {}) {
   };
 
   const S = await mod.default(ctx);
+  if (S.minDistance != null) controls.minDistance = S.minDistance;     // bench-scale models need to come closer than the default
   const cam = S.camera || { pos: [8, 6, 10], target: [0, 1, 0], fov: 35 };
   const home = () => {
     camera.fov = cam.fov || 35;

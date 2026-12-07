@@ -99,6 +99,7 @@ export default function (ctx) {
   pose();
   return {
     camera: { pos: [0.12, 0.5, 1.12], target: [0, 0.29, 0], fov: 36 },
+    minDistance: 0.25,
     update(dt) { tt += dt; pose(); glow.update(glowNames(), tt); },
     info: {},
   };

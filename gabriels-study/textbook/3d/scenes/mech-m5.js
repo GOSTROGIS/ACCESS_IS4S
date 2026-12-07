@@ -152,7 +152,7 @@ export default function (ctx) {
     sP.t('Pitch ' + st.pitch + ' mm' + (st.starts === 2 ? ' · lead ' + lead + ' mm' : '')); sP.l.position.set(px + 0.02, 0.18 + rodR + 0.05, 0.04);
   };
 
-  const VIEWS = { ramp: { pos: [-0.05, 0.3, 0.86], target: [-0.05, 0.15, 0] }, wedge: { pos: [0, 0.3, 0.9], target: [0, 0.2, 0] }, screw: { pos: [-0.02, 0.26, 0.78], target: [-0.02, 0.16, 0] } };
+  const VIEWS = { ramp: { pos: [-0.05, 0.322, 0.985], target: [-0.05, 0.15, 0] }, wedge: { pos: [0.0, 0.327, 1.143], target: [0, 0.2, 0] }, screw: { pos: [-0.02, 0.287, 0.992], target: [-0.02, 0.16, 0] } };
   let shown = '';
   const pose = () => {
     const st = state();
@@ -169,6 +169,7 @@ export default function (ctx) {
   let tt = 0;
   return {
     camera: { ...VIEWS[state().tab], fov: 38 },
+    minDistance: 0.25,
     update(dt) { tt += dt; pose(); glow.update(glowNames(), tt); },
     info: {},
   };

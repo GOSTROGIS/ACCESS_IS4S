@@ -188,6 +188,7 @@ export default function (ctx) {
   let tt = 0;
   return {
     camera: { pos: [0.08, 0.5, 1.32], target: [0, 0.33, 0], fov: 38 },
+    minDistance: 0.25,
     update(dt) { tt += dt; pose(); glow.update(glowNames(), tt); },
     info: {},
   };
