@@ -483,6 +483,31 @@ primary connection. A control transformer in a rooftop unit may have a
 208 V tap and a 230 V tap. Connect it to the tap that matches the
 measured supply voltage, or the control voltage will be too high or too
 low.</p>
+<p>The live transformer below has a 50 turn primary tapped at 25 turns
+(120 V), 43 turns (208 V) and 50 turns (240 V), and a 5 turn secondary.
+It is fed from 240 V. On the 240 V tap the ratio is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>÷</mo><mn>5</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">50 \div 5 = 10</annotation></semantics></math>,
+so the secondary gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>240</mn><mo>÷</mo><mn>10</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">240 \div 10 = 24</annotation></semantics></math>
+V. At the full 40 VA load the secondary current is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67</annotation></semantics></math>
+A while the primary carries only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>240</mn><mo>=</mo><mn>0.17</mn></mrow><annotation encoding="application/x-tex">40 \div 240 = 0.17</annotation></semantics></math>
+A: the voltage went down by ten and the current went up by ten. Move the
+supply to the 208 V tap and the ratio drops to 8.6, so the secondary
+rises to about 27.9 V. Move it to the 120 V tap and the secondary
+doubles to 48 V. Blue dots in the core show the magnetic flux, which
+alternates with the supply. That changing flux is what induces the
+secondary voltage, and it is why a transformer will not work on DC.</p>
+<figure id="fig:e1-transformer-3d">
+<img src="figs3d/e1-control-transformer-240.png" style="width:100.0%"
+data-scene="e1-control-transformer" data-mode="240"
+alt="A tapped control transformer on a trainer board, fed from 240 V on its 240 V tap. Gold dots show current in the primary and secondary, blue dots the alternating flux in the core." />
+<figcaption aria-hidden="true">A tapped control transformer on a trainer
+board, fed from 240 V on its 240 V tap. Gold dots show current in the
+primary and secondary, blue dots the alternating flux in the
+core.</figcaption>
+</figure>
 <div class="example box">
 <p><strong>Worked example 6.</strong> A 40 VA control transformer steps
 120 V down to 24 V. What is the turns ratio, and what are the full load
