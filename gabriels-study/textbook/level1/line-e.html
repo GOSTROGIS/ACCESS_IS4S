@@ -858,6 +858,26 @@ alt="Measuring across each device. The open switch has the full supply voltage a
 <figcaption aria-hidden="true">Measuring across each device. The open
 switch has the full supply voltage across it.</figcaption>
 </figure>
+<p>The live board below is the circuit from worked example 2: R, the
+thermostat Y contact, the high pressure switch, the contactor coil and
+back to C. Choose where the meter leads go and switch the faults on and
+off. With the thermostat calling and the HPS tripped, the meter reads 24
+V across the HPS and 0 V everywhere else on the rung, because both sides
+of every closed contact sit at the same potential. Reset the HPS and the
+coil pulls in: now the full 24 V appears across the coil, the only load,
+and 0 V across each closed contact. Open both the thermostat and the HPS
+and the reading across either one falls to about 0 V, because the wire
+between them is not connected to R or to C. That floating section can
+show a small ghost reading on a high impedance meter, so never take a
+reading like that as proof that a contact is closed.</p>
+<figure id="fig:e2-voltage-3d">
+<img src="figs3d/e2-voltage-test-hps.png" style="width:100.0%"
+data-scene="e2-voltage-test" data-mode="hps"
+alt="Voltage testing a 24 V control rung. The meter across the tripped high pressure switch reads the full 24 V." />
+<figcaption aria-hidden="true">Voltage testing a 24 V control rung. The
+meter across the tripped high pressure switch reads the full 24
+V.</figcaption>
+</figure>
 <ul>
 <li><strong>Readings</strong>: compare them with <strong>manufacturer’s
 specifications</strong>, with <strong>previous readings</strong> from
