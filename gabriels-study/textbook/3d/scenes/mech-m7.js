@@ -8,7 +8,11 @@ export default function (ctx) {
   const { THREE, P, scene } = ctx;
   const m = P.mats();
   const V = M.V, MM = 0.0015;
-  const state = ctx.opts && ctx.opts.state ? ctx.opts.state : () => ({ d1: 20, d2: 80, F: 200, strokes: 12, sp: 18, rise: 30, per: 2.5, stroke: 40 });
+  // standing alone (the textbook) the scene keeps its own state, and a mode can set a worked example's bores
+  const own = { d1: 20, d2: 80, F: 200, strokes: 12, sp: 18, rise: 30, per: 2.5, stroke: 40 };
+  const EXAMPLES = { page: [20, 80], ex11: [25, 100] };
+  const setOwn = id => { const [d1, d2] = EXAMPLES[id] || EXAMPLES.page; own.d1 = d1; own.d2 = d2; own.per = own.stroke * (d1 / d2) ** 2; own.rise = own.strokes * own.per; };
+  const state = ctx.opts && ctx.opts.state ? ctx.opts.state : () => own;
   const glowNames = ctx.opts && ctx.opts.glow ? ctx.opts.glow : () => [];
   const glow = M.glowLink();
   const X1 = -0.2, X2 = 0.1, BASE = 0.04, TOP = 0.4;
@@ -99,6 +103,7 @@ export default function (ctx) {
   return {
     camera: { pos: [0.04, 0.58, 1.3], target: [-0.04, 0.27, 0], fov: 38 },
     minDistance: 0.25,
+    ...(ctx.opts && ctx.opts.state ? {} : { modes: [{ id: 'page', label: '20 and 80 mm' }, { id: 'ex11', label: 'Worked example 11' }], setMode(id) { setOwn(id); pose(0); } }),
     update(dt) { tt += dt; pose(dt); glow.update(glowNames(), tt); },
     info: {},
   };
