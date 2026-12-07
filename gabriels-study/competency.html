@@ -57,6 +57,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const sc = (state.quiz || {})[comp.id];
   if (qs) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'quiz.html?c=' + comp.id, text: 'Practise ' + qs + ' questions' }),
     document.createTextNode(sc ? '  Your score so far: ' + sc.right + ' of ' + sc.tried + '.' : '')]));
+  const acts = { E1: '#circuit', E2: '#ladder', E3: '#csr', E4: '#ladder' };
+  if (acts[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'circuits.html' + acts[comp.id], text: 'Electrical activities' })]));
   if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
 });
 </script>

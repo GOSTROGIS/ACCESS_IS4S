@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Electrical activities · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Electrical activities</h1>
+      <p class="lede">Line E practice: series and parallel circuits, ladder diagrams, compressor terminals, and motors and starting relays.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<section class="section" id="circuit">
+<h2>1 · Series and parallel circuits</h2>
+<p class="section-note">E1, E2. Work out the three values. Answers within 1% count.</p>
+<div id="c-fig"></div>
+<div class="answers">
+  <label>Total resistance (Ω) <input type="number" step="any" id="c-rt"></label>
+  <label>Total current (A) <input type="number" step="any" id="c-it"></label>
+  <label id="c-tl"><span></span> <input type="number" step="any" id="c-t"></label>
+</div>
+<p><button class="btn" id="c-check" type="button">Check</button> <button class="btn" id="c-new" type="button">New circuit</button></p>
+<div id="c-out"></div>
+</section>
+
+<section class="section" id="ladder">
+<h2>2 · Ladder diagram</h2>
+<p class="section-note">E2, E4. Contacts are drawn de-energized. Read the conditions, then tick what is running.</p>
+<div id="l-fig"></div>
+<p class="section-note">CR relay coil · C compressor contactor · IFR indoor fan relay · CCH crankcase heater · HPS high pressure switch (opens on high pressure)</p>
+<ul class="state" id="l-state"></ul>
+<div class="answers" id="l-pick"></div>
+<p><button class="btn" id="l-check" type="button">Check</button> <button class="btn" id="l-new" type="button">New conditions</button></p>
+<div id="l-out"></div>
+</section>
+
+<section class="section" id="csr">
+<h2>3 · Find common, start and run</h2>
+<p class="section-note">E3. Ohmmeter readings across the three terminals of a single-phase compressor.</p>
+<ul class="state" id="s-read"></ul>
+<div class="answers" id="s-pick"></div>
+<p><button class="btn" id="s-check" type="button">Check</button> <button class="btn" id="s-new" type="button">New compressor</button></p>
+<div id="s-out"></div>
+</section>
+
+<section class="section" id="motors">
+<h2>4 · Motors and starting devices</h2>
+<p class="section-note">E3. Pick the part that matches the description.</p>
+<div id="m-card"></div>
+<p><button class="btn" id="m-new" type="button">Next part</button> <span id="m-score"></span></p>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el } = window.Study;
+  const C = window.Circuits;
+  const result = (box, ok, lines) => { box.textContent = ''; box.append(el('div', { class: 'why ' + (ok ? 'ok' : 'no') }, [el('p', { text: ok ? 'Right.' : 'Not quite. Here is the working:' }), ...lines.map(t => el('p', { text: t }))])); };
+
+  // 1 circuits
+  let cp;
+  const cNew = () => {
+    cp = C.circuitProblem();
+    const fig = document.getElementById('c-fig'); fig.textContent = ''; fig.append(C.drawCircuit(cp));
+    document.querySelector('#c-tl span').textContent = cp.target.label;
+    for (const id of ['c-rt', 'c-it', 'c-t']) document.getElementById(id).value = '';
+    document.getElementById('c-out').textContent = '';
+  };
+  document.getElementById('c-new').addEventListener('click', cNew);
+  document.getElementById('c-check').addEventListener('click', () => {
+    const v = id => parseFloat(document.getElementById(id).value);
+    const ok = C.close(v('c-rt'), cp.Rt) && C.close(v('c-it'), cp.It) && C.close(v('c-t'), cp.target.value);
+    result(document.getElementById('c-out'), ok, cp.steps);
+  });
+
+  // 2 ladder
+  document.getElementById('l-fig').append(C.drawLadder());
+  const loads = [['cr', 'CR coil energized'], ['compressor', 'Compressor runs'], ['fan', 'Indoor fan runs'], ['heater', 'Crankcase heater on']];
+  const lp = document.getElementById('l-pick');
+  for (const [k, t] of loads) lp.append(el('label', {}, [el('input', { type: 'checkbox', 'data-k': k }), document.createTextNode(t)]));
+  let ls;
+  const lNew = () => {
+    ls = C.ladderState();
+    const ul = document.getElementById('l-state'); ul.textContent = '';
+    ul.append(el('li', { text: ls.calling ? 'Thermostat is calling for cooling (closed).' : 'Thermostat is satisfied (open).' }),
+              el('li', { text: ls.tripped ? 'Head pressure is too high: HPS has opened.' : 'Head pressure is normal: HPS is closed.' }),
+              el('li', { text: ls.fanOn ? 'Fan switch is set to ON (closed).' : 'Fan switch is set to AUTO (open).' }));
+    lp.querySelectorAll('input').forEach(i => { i.checked = false; });
+    document.getElementById('l-out').textContent = '';
+  };
+  document.getElementById('l-new').addEventListener('click', lNew);
+  document.getElementById('l-check').addEventListener('click', () => {
+    const a = C.ladderAnswer(ls);
+    const ok = [...lp.querySelectorAll('input')].every(i => i.checked === a[i.dataset.k]);
+    result(document.getElementById('l-out'), ok, [
+      `Rung 1: the thermostat and HPS are in series, so CR is ${a.cr ? 'energized' : 'off'}.`,
+      `Rung 2: the CR normally open contact is ${a.cr ? 'closed' : 'open'}, so the compressor is ${a.compressor ? 'running' : 'off'}.`,
+      `Rung 3: the fan runs if the fan switch OR the CR contact is closed, so the fan is ${a.fan ? 'running' : 'off'}.`,
+      `Rung 4: the CR normally closed contact opens when CR is energized, so the crankcase heater is ${a.heater ? 'on' : 'off'}.`]);
+  });
+
+  // 3 C S R
+  let sp;
+  const sPick = document.getElementById('s-pick');
+  for (const n of ['C', 'S', 'R']) {
+    const sel = el('select', { 'data-n': n }, [el('option', { value: '', text: 'choose' }), ...[1, 2, 3].map(t => el('option', { value: String(t), text: 'Terminal ' + t }))]);
+    sPick.append(el('label', {}, [document.createTextNode({ C: 'Common', S: 'Start', R: 'Run' }[n] + ' is'), sel]));
+  }
+  const sNew = () => {
+    sp = C.csrProblem();
+    const ul = document.getElementById('s-read'); ul.textContent = '';
+    for (const [pair, ohms] of sp.readings) ul.append(el('li', { text: `Terminals ${pair}: ${ohms} Ω` }));
+    sPick.querySelectorAll('select').forEach(s => { s.value = ''; });
+    document.getElementById('s-out').textContent = '';
+  };
+  document.getElementById('s-new').addEventListener('click', sNew);
+  document.getElementById('s-check').addEventListener('click', () => {
+    const ok = [...sPick.querySelectorAll('select')].every(s => Number(s.value) === sp.term[s.dataset.n]);
+    result(document.getElementById('s-out'), ok, [
+      `The highest reading (${sp.sr} Ω) is across start and run, both windings in series. The terminal left out of that pair is common: terminal ${sp.term.C}.`,
+      `From common, the higher reading (${sp.cs} Ω) goes to start: terminal ${sp.term.S}. The lower reading (${sp.cr} Ω) goes to run: terminal ${sp.term.R}.`,
+      `Check: ${sp.cr} + ${sp.cs} = ${sp.sr} Ω.`]);
+  });
+
+  // 4 motors
+  let right = 0, tried = 0, order = C.shuffle(C.PARTS), at = 0;
+  const mNew = () => {
+    if (at >= order.length) { order = C.shuffle(C.PARTS); at = 0; }
+    const [name, clue] = order[at++];
+    const box = document.getElementById('m-card'); box.textContent = '';
+    const card = el('div', { class: 'drill' }, [el('p', { class: 'prompt', text: clue })]);
+    const why = el('p', { class: 'why', hidden: '' });
+    const opts = el('div', { class: 'picker', role: 'group', 'aria-label': 'Parts' });
+    for (const [n] of C.shuffle(C.PARTS)) {
+      const b = el('button', { type: 'button', text: n });
+      b.addEventListener('click', () => {
+        if (card.dataset.done) return; card.dataset.done = '1';
+        const ok = n === name; tried++; if (ok) right++;
+        opts.querySelectorAll('button').forEach(x => { if (x.textContent === name) x.setAttribute('aria-pressed', 'true'); });
+        if (!ok) b.classList.add('wrong');
+        why.textContent = ok ? 'Right.' : 'This one is the ' + name + '.';
+        why.className = 'why ' + (ok ? 'ok' : 'no'); why.hidden = false;
+        document.getElementById('m-score').textContent = right + ' right of ' + tried;
+      });
+      opts.append(b);
+    }
+    card.append(opts, why); box.append(card);
+  };
+  document.getElementById('m-new').addEventListener('click', mNew);
+
+  cNew(); lNew(); sNew(); mNew();
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="circuits.js"></script>
+</body>
+</html>

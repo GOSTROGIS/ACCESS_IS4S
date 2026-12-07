@@ -34,3 +34,15 @@
 .rate button[aria-pressed="true"]{color:var(--surface)}
 .drill .why{margin-top:10px;font-size:16px}
 .picker button.wrong{background:var(--no-bg,#FAE8E9);border-color:var(--no-line,#E47479);text-decoration:line-through}
+.diagram{width:100%;max-width:560px;height:auto;display:block;margin:12px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.diagram .w{fill:none;stroke:var(--ink);stroke-width:2}
+.diagram .w.thick{stroke-width:3}
+.diagram .r{fill:var(--gold-tint);stroke:var(--ink);stroke-width:2}
+.diagram .gap{fill:var(--surface);stroke:none}
+.diagram .t{fill:var(--ink);font:600 13px var(--font-body)}
+.diagram .t.small{font-size:11px}
+.answers{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:10px 0}
+.answers label{display:grid;gap:4px;font-size:16px}
+.answers label:has(input[type=checkbox]){display:flex;gap:8px;align-items:center}
+.answers input[type=number],.answers select{font:inherit;padding:6px 8px;border:1px solid var(--line-strong);border-radius:6px;width:100%}
+.state{margin:6px 0 0;padding-left:20px}

@@ -1763,5 +1763,1145 @@ window.RAC1Q=[
 "A union vote"
 ],
 "why": "It covers the day’s hazards and plans."
+},
+{
+"id": "E1-01",
+"c": "E1",
+"q": "Ohm’s Law is:",
+"o": [
+"E = I × R",
+"E = I ÷ R",
+"P = I ÷ E",
+"R = E × I"
+],
+"why": "Voltage (E) equals current (I) times resistance (R). Rearranged: I = E ÷ R and R = E ÷ I."
+},
+{
+"id": "E1-02",
+"c": "E1",
+"q": "A 240 V heater has a resistance of 24 Ω. The current is:",
+"o": [
+"10 A",
+"5,760 A",
+"0.1 A",
+"264 A"
+],
+"why": "I = E ÷ R = 240 ÷ 24 = 10 A."
+},
+{
+"id": "E1-03",
+"c": "E1",
+"q": "A 120 V load draws 5 A. The power is:",
+"o": [
+"600 W",
+"24 W",
+"125 W",
+"115 W"
+],
+"why": "P = E × I = 120 × 5 = 600 W."
+},
+{
+"id": "E1-04",
+"c": "E1",
+"q": "Kirchhoff’s Voltage Law says that around a closed loop:",
+"o": [
+"The voltage drops add up to the source voltage",
+"The currents add to zero at the source",
+"The resistance is the same everywhere",
+"The voltage is the same across every part"
+],
+"why": "In a series loop the drops share the source voltage between them."
+},
+{
+"id": "E1-05",
+"c": "E1",
+"q": "Kirchhoff’s Current Law says that at a junction:",
+"o": [
+"Current flowing in equals current flowing out",
+"Voltage in equals voltage out",
+"Current doubles",
+"Resistance adds"
+],
+"why": "No charge is lost at a junction."
+},
+{
+"id": "E1-06",
+"c": "E1",
+"q": "In a series circuit the current is:",
+"o": [
+"The same through every component",
+"Divided between the branches",
+"Zero at the last load",
+"Highest at the largest resistor"
+],
+"why": "There is only one path, so one current."
+},
+{
+"id": "E1-07",
+"c": "E1",
+"q": "In a parallel circuit the voltage across each branch is:",
+"o": [
+"The same as the source voltage",
+"Divided between the branches",
+"Zero",
+"Proportional to the resistance"
+],
+"why": "Every branch connects across the same two points."
+},
+{
+"id": "E1-08",
+"c": "E1",
+"q": "As the temperature of a copper conductor rises, its resistance:",
+"o": [
+"Rises",
+"Falls",
+"Stays the same",
+"Drops to zero"
+],
+"why": "Most metals have a positive temperature coefficient."
+},
+{
+"id": "E1-09",
+"c": "E1",
+"q": "A longer wire of the same size has:",
+"o": [
+"More resistance",
+"Less resistance",
+"The same resistance",
+"No resistance"
+],
+"why": "Resistance rises with length and falls as the cross-section gets larger."
+},
+{
+"id": "E1-10",
+"c": "E1",
+"q": "A step-down transformer has:",
+"o": [
+"More turns on the primary than on the secondary",
+"More turns on the secondary",
+"The same turns on both",
+"No secondary"
+],
+"why": "The voltage ratio follows the turns ratio."
+},
+{
+"id": "E1-11",
+"c": "E1",
+"q": "A transformer has a 10:1 turns ratio and 240 V on the primary. The secondary voltage is:",
+"o": [
+"24 V",
+"2,400 V",
+"120 V",
+"10 V"
+],
+"why": "240 ÷ 10 = 24 V, the usual control voltage in HVAC."
+},
+{
+"id": "E1-12",
+"c": "E1",
+"q": "Transformers only work on:",
+"o": [
+"AC",
+"DC",
+"Static electricity",
+"Batteries"
+],
+"why": "A changing magnetic field is needed to induce voltage in the secondary."
+},
+{
+"id": "E1-13",
+"c": "E1",
+"q": "A residential 3-wire, single-phase supply gives:",
+"o": [
+"120 V from either line to neutral and 240 V line to line",
+"240 V line to neutral only",
+"208 V only",
+"480 V line to line"
+],
+"why": "Two hot lines and a neutral give dual voltage."
+},
+{
+"id": "E1-14",
+"c": "E1",
+"q": "In a 208/120 V wye system, line voltage equals phase voltage times:",
+"o": [
+"1.732",
+"2",
+"1.414",
+"3"
+],
+"why": "120 × 1.732 ≈ 208 V. 1.732 is the square root of 3."
+},
+{
+"id": "E1-15",
+"c": "E1",
+"q": "A normally open (NO) relay contact is:",
+"o": [
+"Open when the coil is not energized",
+"Closed when the coil is not energized",
+"Always closed",
+"Open when the coil is energized"
+],
+"why": "Energizing the coil closes NO contacts and opens NC contacts."
+},
+{
+"id": "E1-16",
+"c": "E1",
+"q": "A relay with one coil and two separate sets of contacts that each open or close one circuit is:",
+"o": [
+"Double pole, single throw (DPST)",
+"Single pole, single throw (SPST)",
+"Single pole, double throw (SPDT)",
+"Triple pole, double throw"
+],
+"why": "Poles are the number of separate circuits switched. Throw is the number of positions each pole can close to."
+},
+{
+"id": "E1-17",
+"c": "E1",
+"q": "When selecting a relay you must match:",
+"o": [
+"The coil voltage to the control circuit and the contact rating to the load",
+"Only the colour",
+"Only the coil voltage",
+"Only the physical size"
+],
+"why": "A 24 V coil on 120 V will burn out. Undersized contacts will pit and weld."
+},
+{
+"id": "E1-18",
+"c": "E1",
+"q": "A fuse protects a circuit by:",
+"o": [
+"Melting and opening the circuit on overcurrent",
+"Raising the voltage",
+"Storing charge",
+"Reversing current"
+],
+"why": "A breaker does the same job but can be reset."
+},
+{
+"id": "E2-01",
+"c": "E2",
+"q": "On a ladder diagram, the vertical lines at each side are:",
+"o": [
+"The power supply lines (L1 and L2)",
+"The loads",
+"The switches",
+"The ground wires"
+],
+"why": "The rungs between them are the control circuits."
+},
+{
+"id": "E2-02",
+"c": "E2",
+"q": "On a ladder diagram, each rung normally has:",
+"o": [
+"Switches or contacts in series with one load",
+"Two loads in series",
+"Only a switch",
+"Only a load"
+],
+"why": "Loads sit near the L2 side so each gets full voltage."
+},
+{
+"id": "E2-03",
+"c": "E2",
+"q": "Switches wired in series act as:",
+"o": [
+"AND logic: all must be closed for the load to run",
+"OR logic: any one runs the load",
+"NOT logic",
+"No logic"
+],
+"why": "Safety switches such as high and low pressure are wired in series."
+},
+{
+"id": "E2-04",
+"c": "E2",
+"q": "Switches wired in parallel act as:",
+"o": [
+"OR logic: any one closed runs the load",
+"AND logic",
+"NOT logic",
+"They cancel each other"
+],
+"why": "Each switch gives its own path."
+},
+{
+"id": "E2-05",
+"c": "E2",
+"q": "A diagram that shows how parts look and where they sit in the unit is:",
+"o": [
+"A pictorial diagram",
+"A ladder diagram",
+"A schematic",
+"A P&ID"
+],
+"why": "Ladder and schematic diagrams show how the circuit works, not where parts are."
+},
+{
+"id": "E2-06",
+"c": "E2",
+"q": "A diagram that shows the actual wire routes between terminals is:",
+"o": [
+"A wiring (connection) diagram",
+"A ladder diagram",
+"A block diagram",
+"A flow chart"
+],
+"why": "Use it when you need to find or connect actual wires."
+},
+{
+"id": "E2-07",
+"c": "E2",
+"q": "The symbol of two short parallel lines with a slash through them is:",
+"o": [
+"A normally closed contact",
+"A normally open contact",
+"A coil",
+"A fuse"
+],
+"why": "Two parallel lines without the slash is a normally open contact."
+},
+{
+"id": "E2-08",
+"c": "E2",
+"q": "A circle labelled CR on a ladder diagram is:",
+"o": [
+"A relay coil",
+"A capacitor",
+"A contact",
+"A fuse"
+],
+"why": "Contacts operated by that coil carry the same CR label."
+},
+{
+"id": "E2-09",
+"c": "E2",
+"q": "Contacts on a ladder diagram are always drawn:",
+"o": [
+"In their de-energized (shelf) position",
+"In their running position",
+"Open",
+"Closed"
+],
+"why": "Read the diagram as if the coil has no power."
+},
+{
+"id": "E2-10",
+"c": "E2",
+"q": "With power on, you read full supply voltage across a switch. The switch is:",
+"o": [
+"Open",
+"Closed",
+"Shorted",
+"Missing"
+],
+"why": "A closed switch reads close to 0 V. An open one has the whole supply across it."
+},
+{
+"id": "E2-11",
+"c": "E2",
+"q": "With power on, you read about 0 V across a closed switch. This means:",
+"o": [
+"The switch is passing current normally",
+"The switch is open",
+"The circuit has no power",
+"The switch is burnt"
+],
+"why": "A good closed contact has almost no voltage drop."
+},
+{
+"id": "E2-12",
+"c": "E2",
+"q": "A short circuit is:",
+"o": [
+"A low-resistance path that bypasses the load",
+"An open wire",
+"A loose connection",
+"A high-resistance load"
+],
+"why": "Current rises sharply and should open the fuse or breaker."
+},
+{
+"id": "E2-13",
+"c": "E2",
+"q": "An open circuit has:",
+"o": [
+"Infinite resistance and no current",
+"Zero resistance",
+"Too much current",
+"Normal current"
+],
+"why": "A broken wire, open switch or burnt fuse opens the circuit."
+},
+{
+"id": "E2-14",
+"c": "E2",
+"q": "Resistance and continuity must be measured:",
+"o": [
+"With the power off and the part isolated",
+"With the power on",
+"Only on live circuits",
+"Only with a clamp meter"
+],
+"why": "The meter supplies its own small voltage and can be damaged by line voltage."
+},
+{
+"id": "E2-15",
+"c": "E2",
+"q": "A loose termination often shows up as:",
+"o": [
+"Heat and discoloured insulation at the connection",
+"A lower bill",
+"Higher voltage at the load",
+"Faster motor speed"
+],
+"why": "The extra resistance turns current into heat."
+},
+{
+"id": "E2-16",
+"c": "E2",
+"q": "Low supply voltage to a motor under load causes it to:",
+"o": [
+"Draw more current and run hotter",
+"Draw less current",
+"Run faster",
+"Stop drawing current"
+],
+"why": "The motor tries to deliver the same power, so current rises."
+},
+{
+"id": "E2-17",
+"c": "E2",
+"q": "Before troubleshooting a circuit you should first know:",
+"o": [
+"Its sequence of operation",
+"The colour of the wires only",
+"The installer’s name",
+"The age of the building"
+],
+"why": "You can only judge a reading if you know what should happen next."
+},
+{
+"id": "E2-18",
+"c": "E2",
+"q": "Dirty or pitted contacts cause:",
+"o": [
+"Voltage drop across the contact and heat",
+"Lower resistance",
+"Higher voltage at the load",
+"Better contact"
+],
+"why": "Pitting adds resistance where the current passes."
+},
+{
+"id": "E2-19",
+"c": "E2",
+"q": "A reading that does not match the manufacturer’s specification or previous readings is:",
+"o": [
+"Unexpected data that points you to the fault",
+"Normal",
+"A meter fault every time",
+"Not important"
+],
+"why": "Comparing to expected readings is the core of troubleshooting."
+},
+{
+"id": "E2-20",
+"c": "E2",
+"q": "Two 10 Ω resistors in series have a total resistance of:",
+"o": [
+"20 Ω",
+"5 Ω",
+"10 Ω",
+"100 Ω"
+],
+"why": "Series resistances add."
+},
+{
+"id": "E2-21",
+"c": "E2",
+"q": "Two 10 Ω resistors in parallel have a total resistance of:",
+"o": [
+"5 Ω",
+"20 Ω",
+"10 Ω",
+"0 Ω"
+],
+"why": "Equal resistors in parallel: R ÷ number of resistors. Total is always less than the smallest."
+},
+{
+"id": "E2-22",
+"c": "E2",
+"q": "A 120 V series circuit has 20 Ω and 40 Ω resistors. The voltage across the 40 Ω resistor is:",
+"o": [
+"80 V",
+"40 V",
+"60 V",
+"120 V"
+],
+"why": "I = 120 ÷ 60 = 2 A. Drop = 2 × 40 = 80 V."
+},
+{
+"id": "E2-23",
+"c": "E2",
+"q": "To measure current with an in-line meter, the meter is connected:",
+"o": [
+"In series with the load",
+"In parallel with the load",
+"Across the supply",
+"To ground"
+],
+"why": "A clamp meter avoids breaking the circuit."
+},
+{
+"id": "E3-01",
+"c": "E3",
+"q": "In a split phase motor, the start winding is taken out of the circuit by:",
+"o": [
+"A centrifugal switch as the motor comes up to speed",
+"A capacitor",
+"A thermostat",
+"A contactor"
+],
+"why": "The start winding has thinner wire and overheats if left in the circuit."
+},
+{
+"id": "E3-02",
+"c": "E3",
+"q": "The start winding compared with the run winding has:",
+"o": [
+"Higher resistance",
+"Lower resistance",
+"The same resistance",
+"No resistance"
+],
+"why": "Smaller wire and more turns give higher resistance."
+},
+{
+"id": "E3-03",
+"c": "E3",
+"q": "A PSC motor is:",
+"o": [
+"A permanent split capacitor motor with a run capacitor that stays in the circuit",
+"A motor with a start capacitor only",
+"A three-phase motor",
+"A shaded pole motor"
+],
+"why": "PSC motors have low starting torque and are common in fans and small compressors."
+},
+{
+"id": "E3-04",
+"c": "E3",
+"q": "A CSR motor has:",
+"o": [
+"A start capacitor and a run capacitor, giving high starting torque",
+"No capacitors",
+"Only a run capacitor",
+"A shading coil"
+],
+"why": "Capacitor start, capacitor run."
+},
+{
+"id": "E3-05",
+"c": "E3",
+"q": "A shaded pole motor:",
+"o": [
+"Has low starting torque and low efficiency, used for small fans",
+"Has high starting torque",
+"Needs a start capacitor",
+"Is three phase"
+],
+"why": "A copper shading coil on part of each pole creates the starting field."
+},
+{
+"id": "E3-06",
+"c": "E3",
+"q": "A current relay’s coil is wired:",
+"o": [
+"In series with the run winding",
+"Across the start winding",
+"Across the line",
+"In series with the start capacitor only"
+],
+"why": "High starting current closes its normally open contacts. As current drops, they open."
+},
+{
+"id": "E3-07",
+"c": "E3",
+"q": "A current relay’s contacts are normally:",
+"o": [
+"Open",
+"Closed",
+"Welded",
+"Not used"
+],
+"why": "They close only on the high current at start."
+},
+{
+"id": "E3-08",
+"c": "E3",
+"q": "A potential relay’s coil is wired:",
+"o": [
+"Between the start and common terminals",
+"In series with the run winding",
+"In series with the line",
+"Across the capacitor only"
+],
+"why": "The voltage across the start winding rises as the motor speeds up and pulls the contacts open."
+},
+{
+"id": "E3-09",
+"c": "E3",
+"q": "A potential relay’s contacts are normally:",
+"o": [
+"Closed",
+"Open",
+"Not used",
+"Shorted"
+],
+"why": "They open once the motor is near speed."
+},
+{
+"id": "E3-10",
+"c": "E3",
+"q": "A PTC starting device works because its resistance:",
+"o": [
+"Rises sharply as it heats up",
+"Falls as it heats",
+"Stays constant",
+"Is always zero"
+],
+"why": "Once hot, it almost stops current to the start winding."
+},
+{
+"id": "E3-11",
+"c": "E3",
+"q": "On a single-phase hermetic compressor, the highest resistance reading is between:",
+"o": [
+"Start and Run",
+"Common and Run",
+"Common and Start",
+"Common and ground"
+],
+"why": "S–R is the two windings in series, so S–R = C–S + C–R."
+},
+{
+"id": "E3-12",
+"c": "E3",
+"q": "On a single-phase hermetic compressor, the lowest resistance reading is between:",
+"o": [
+"Common and Run",
+"Common and Start",
+"Start and Run",
+"Run and ground"
+],
+"why": "The run winding has the heaviest wire."
+},
+{
+"id": "E3-13",
+"c": "E3",
+"q": "To reverse a three-phase motor:",
+"o": [
+"Swap any two of the three line leads",
+"Swap all three leads",
+"Reverse the capacitor",
+"Change the frequency"
+],
+"why": "Swapping two leads reverses the rotating field."
+},
+{
+"id": "E3-14",
+"c": "E3",
+"q": "The synchronous speed of a 4-pole motor on 60 Hz is:",
+"o": [
+"1,800 rpm",
+"3,600 rpm",
+"1,200 rpm",
+"900 rpm"
+],
+"why": "Speed = 120 × f ÷ poles = 120 × 60 ÷ 4."
+},
+{
+"id": "E3-15",
+"c": "E3",
+"q": "An induction motor runs slightly slower than synchronous speed because of:",
+"o": [
+"Slip",
+"Voltage drop",
+"Friction only",
+"The capacitor"
+],
+"why": "The rotor must lag the field for current to be induced in it."
+},
+{
+"id": "E3-16",
+"c": "E3",
+"q": "A squirrel cage rotor is made of:",
+"o": [
+"Bars shorted together by end rings",
+"Windings with slip rings and brushes",
+"Permanent magnets",
+"A commutator"
+],
+"why": "Wound rotors use slip rings."
+},
+{
+"id": "E3-17",
+"c": "E3",
+"q": "A dual-voltage motor runs on the higher voltage when its windings are connected in:",
+"o": [
+"Series",
+"Parallel",
+"Delta only",
+"Not connected"
+],
+"why": "Parallel windings suit the lower voltage."
+},
+{
+"id": "E3-18",
+"c": "E3",
+"q": "A motor’s internal (inherent) protector opens when:",
+"o": [
+"The motor gets too hot or draws too much current",
+"The thermostat is satisfied",
+"The pressure is low",
+"The capacitor is new"
+],
+"why": "It resets once the motor cools."
+},
+{
+"id": "E3-19",
+"c": "E3",
+"q": "Overload heaters in a motor starter are sized by the motor’s:",
+"o": [
+"Full load amps",
+"Locked rotor amps",
+"Horsepower only",
+"Voltage only"
+],
+"why": "They trip if current stays above the setting too long."
+},
+{
+"id": "E3-20",
+"c": "E3",
+"q": "A replacement run capacitor must have:",
+"o": [
+"The same microfarad rating and an equal or higher voltage rating",
+"Any microfarad rating",
+"A lower voltage rating",
+"Twice the microfarads"
+],
+"why": "The wrong µF changes winding current. Too low a voltage rating can fail."
+},
+{
+"id": "E3-21",
+"c": "E3",
+"q": "Voltage imbalance on a three-phase motor causes:",
+"o": [
+"Current imbalance and overheating",
+"Faster running",
+"Better torque",
+"Nothing"
+],
+"why": "A small voltage imbalance causes a much larger current imbalance."
+},
+{
+"id": "E3-22",
+"c": "E3",
+"q": "Voltage imbalance (%) is calculated as:",
+"o": [
+"Largest deviation from the average voltage ÷ average voltage × 100",
+"Highest voltage − lowest voltage",
+"Average voltage ÷ highest voltage",
+"Lowest voltage ÷ 3"
+],
+"why": "Measure all three line-to-line voltages first."
+},
+{
+"id": "E3-23",
+"c": "E3",
+"q": "In a start-stop control circuit, the holding (seal-in) contact is wired:",
+"o": [
+"In parallel with the start button",
+"In series with the stop button only",
+"Across the motor",
+"In series with the overload heaters"
+],
+"why": "It keeps the coil energized after the start button is released."
+},
+{
+"id": "E3-24",
+"c": "E3",
+"q": "A Hand-Off-Auto switch in Auto lets the motor run:",
+"o": [
+"From the automatic control, such as a thermostat or float",
+"All the time",
+"Never",
+"Only from the start button"
+],
+"why": "Hand runs it manually. Off stops it."
+},
+{
+"id": "E4-01",
+"c": "E4",
+"q": "On a standard thermostat, the R terminal is:",
+"o": [
+"24 V power from the transformer",
+"Cooling",
+"Heating",
+"Fan"
+],
+"why": "R is the hot side of the 24 V control circuit."
+},
+{
+"id": "E4-02",
+"c": "E4",
+"q": "The Y terminal on a thermostat calls for:",
+"o": [
+"Cooling or the compressor",
+"Heat",
+"The fan only",
+"Common"
+],
+"why": "Y energizes the compressor contactor."
+},
+{
+"id": "E4-03",
+"c": "E4",
+"q": "The W terminal on a thermostat calls for:",
+"o": [
+"Heat",
+"Cooling",
+"The fan only",
+"Power"
+],
+"why": "W1 and W2 are first and second stage heat."
+},
+{
+"id": "E4-04",
+"c": "E4",
+"q": "The G terminal on a thermostat controls:",
+"o": [
+"The indoor fan",
+"The compressor",
+"The heat",
+"Common"
+],
+"why": "G energizes the blower relay."
+},
+{
+"id": "E4-05",
+"c": "E4",
+"q": "The C terminal on a thermostat is:",
+"o": [
+"The common side of the 24 V transformer",
+"Cooling",
+"Compressor",
+"Ceiling fan"
+],
+"why": "Electronic thermostats need C for continuous power."
+},
+{
+"id": "E4-06",
+"c": "E4",
+"q": "A line voltage thermostat:",
+"o": [
+"Switches the load directly at line voltage, such as an electric baseboard heater",
+"Runs on 24 V only",
+"Has no contacts",
+"Controls only fans"
+],
+"why": "Low-voltage thermostats switch a relay or contactor instead."
+},
+{
+"id": "E4-07",
+"c": "E4",
+"q": "A low pressure switch opens on:",
+"o": [
+"Falling pressure",
+"Rising pressure",
+"High temperature",
+"High current"
+],
+"why": "It protects against loss of charge and is used for pump down."
+},
+{
+"id": "E4-08",
+"c": "E4",
+"q": "A high pressure switch opens on:",
+"o": [
+"Rising pressure",
+"Falling pressure",
+"Low temperature",
+"Low voltage"
+],
+"why": "It stops the compressor if head pressure gets too high."
+},
+{
+"id": "E4-09",
+"c": "E4",
+"q": "The difference between a pressure switch’s cut-in and cut-out settings is the:",
+"o": [
+"Differential",
+"Range",
+"Setpoint",
+"Offset"
+],
+"why": "The range is how far the whole setting can be moved."
+},
+{
+"id": "E4-10",
+"c": "E4",
+"q": "In a pump-down cycle, the thermostat closes the:",
+"o": [
+"Liquid line solenoid, and the compressor runs until the low pressure switch opens",
+"Compressor contactor directly",
+"Discharge valve",
+"Condenser fan"
+],
+"why": "Refrigerant is stored on the high side during the off cycle."
+},
+{
+"id": "E4-11",
+"c": "E4",
+"q": "A flow switch on a chiller proves:",
+"o": [
+"Water is flowing before the compressor can run",
+"The refrigerant charge",
+"The voltage",
+"The thermostat setting"
+],
+"why": "No flow could freeze the evaporator."
+},
+{
+"id": "E4-12",
+"c": "E4",
+"q": "An air proving switch in a furnace proves:",
+"o": [
+"The inducer or blower is moving air before ignition",
+"The gas pressure",
+"The flame",
+"The thermostat call"
+],
+"why": "It is an interlock that protects against unsafe combustion."
+},
+{
+"id": "E4-13",
+"c": "E4",
+"q": "A condensate float switch:",
+"o": [
+"Shuts off cooling when the drain pan or pump starts to overflow",
+"Measures refrigerant level",
+"Controls the fan speed",
+"Opens the gas valve"
+],
+"why": "It prevents water damage."
+},
+{
+"id": "E4-14",
+"c": "E4",
+"q": "A bimetal switch works because:",
+"o": [
+"Two metals expand at different rates and the strip bends with temperature",
+"It changes resistance",
+"It makes a voltage",
+"It contains mercury only"
+],
+"why": "The bending strip opens or closes the contacts."
+},
+{
+"id": "E4-15",
+"c": "E4",
+"q": "A furnace high limit switch opens when:",
+"o": [
+"The temperature gets too high",
+"The temperature gets too low",
+"The pressure drops",
+"The thermostat calls"
+],
+"why": "It cuts the heat source before the heat exchanger overheats."
+},
+{
+"id": "E4-16",
+"c": "E4",
+"q": "An interlock is:",
+"o": [
+"A control that stops one device from running until another condition is proven",
+"A type of thermostat",
+"A wire nut",
+"A fuse"
+],
+"why": "End switches, air proving switches and flow switches are interlocks."
+},
+{
+"id": "E4-17",
+"c": "E4",
+"q": "An anti-short-cycle timer:",
+"o": [
+"Delays compressor restarts to protect it from rapid on-off cycling",
+"Shortens run time",
+"Speeds up defrost",
+"Controls the fan speed"
+],
+"why": "Quick restarts against high head pressure stress the compressor."
+},
+{
+"id": "E4-18",
+"c": "E4",
+"q": "An NTC thermistor’s resistance:",
+"o": [
+"Falls as temperature rises",
+"Rises as temperature rises",
+"Never changes",
+"Is always zero"
+],
+"why": "NTC means negative temperature coefficient."
+},
+{
+"id": "E4-19",
+"c": "E4",
+"q": "A thermostat should be mounted:",
+"o": [
+"On an inside wall, away from drafts, sun and supply registers",
+"Above the stove",
+"On an outside wall",
+"In direct sunlight"
+],
+"why": "False readings cause short cycling or comfort complaints."
+},
+{
+"id": "E4-20",
+"c": "E4",
+"q": "An end switch on a zone damper motor:",
+"o": [
+"Closes when the damper is fully open, to start the equipment",
+"Measures air temperature",
+"Shuts off power to the building",
+"Controls humidity"
+],
+"why": "It proves the damper position."
+},
+{
+"id": "E4-21",
+"c": "E4",
+"q": "The control transformer in most residential HVAC equipment supplies:",
+"o": [
+"24 V AC",
+"120 V DC",
+"240 V AC",
+"12 V DC"
+],
+"why": "It steps line voltage down for the thermostat and control circuit."
+},
+{
+"id": "E4-22",
+"c": "E4",
+"q": "A manual reset safety switch:",
+"o": [
+"Must be reset by hand after it trips, so someone checks the cause",
+"Resets itself",
+"Never trips",
+"Is only used on fans"
+],
+"why": "High pressure and high limit switches often have manual reset."
+},
+{
+"id": "E5-01",
+"c": "E5",
+"q": "Compared with solid conductor, stranded conductor is:",
+"o": [
+"More flexible",
+"Stiffer",
+"Unable to carry current",
+"Only used for ground"
+],
+"why": "Use stranded where there is movement or vibration."
+},
+{
+"id": "E5-02",
+"c": "E5",
+"q": "On the AWG wire scale, a smaller gauge number means:",
+"o": [
+"A larger wire",
+"A smaller wire",
+"A longer wire",
+"Aluminum wire"
+],
+"why": "14 AWG is smaller than 12 AWG."
+},
+{
+"id": "E5-03",
+"c": "E5",
+"q": "Shielded cable is used to:",
+"o": [
+"Protect signal and communication wiring from electrical noise",
+"Carry more current",
+"Replace conduit",
+"Make cable fireproof"
+],
+"why": "The shield is grounded at one end as the manufacturer specifies."
+},
+{
+"id": "E5-04",
+"c": "E5",
+"q": "When stripping insulation, you must avoid:",
+"o": [
+"Nicking or cutting the conductor strands",
+"Using a stripper",
+"Measuring the strip length",
+"Twisting the strands"
+],
+"why": "A nicked conductor can break and overheat."
+},
+{
+"id": "E5-05",
+"c": "E5",
+"q": "Wire splices must be made:",
+"o": [
+"Inside an approved box that stays accessible",
+"Inside the wall with no box",
+"Taped and left loose",
+"Anywhere convenient"
+],
+"why": "The electrical code requires splices to be enclosed and accessible."
+},
+{
+"id": "E5-06",
+"c": "E5",
+"q": "Flexible conduit is often used to connect:",
+"o": [
+"Motors and equipment that vibrate or move",
+"Underground services",
+"Main panels only",
+"Gas lines"
+],
+"why": "It stops vibration cracking rigid connections."
+},
+{
+"id": "E5-07",
+"c": "E5",
+"q": "A crimp connector must be installed with:",
+"o": [
+"The correct size of connector and the right crimping tool",
+"Pliers only",
+"Solder only",
+"Tape only"
+],
+"why": "A poor crimp is a loose, hot connection."
+},
+{
+"id": "E5-08",
+"c": "E5",
+"q": "Heat shrink sleeve on a splice:",
+"o": [
+"Insulates and seals the joint when heated",
+"Conducts current",
+"Replaces the connector",
+"Holds the wire to the wall"
+],
+"why": "Some types also hold a sealant for wet locations."
 }
 ]
