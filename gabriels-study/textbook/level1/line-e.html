@@ -1339,6 +1339,29 @@ alt="Common low voltage thermostat terminals. R is the 24 V supply, C is common,
 R is the 24 V supply, C is common, Y calls cooling, G the indoor fan and
 W heat. Heat pumps add O or B for the reversing valve.</figcaption>
 </figure>
+<p>The trainer board below wires a thermostat to an air handler control
+board and an outdoor contactor, using the usual cable colours (R red, C
+blue, G green, Y yellow, W white). The 24 V transformer secondary
+connects to R and C on the board. Inside the thermostat, R is switched
+to the terminal that is calling. On a cooling call R goes to Y and G: G
+energizes the fan relay on the board, which starts the indoor blower,
+and Y travels out to the outdoor unit, through the contactor coil and
+back on C, so the contactor pulls in and starts the compressor and
+condenser fan. On a heating call R goes to W and G and the heat relay
+energizes the electric strip. Every coil returns on C, so a broken C
+wire stops every coil, even though a thermostat that runs on batteries
+may still show a normal display. The relays and the contactor switch
+line voltage to the blower, the strip and the outdoor unit. Those line
+voltage circuits are not drawn here.</p>
+<figure id="fig:e4-tstat-3d">
+<img src="figs3d/e4-thermostat-wiring-cool.png" style="width:100.0%"
+data-scene="e4-thermostat-wiring" data-mode="cool"
+alt="Thermostat wiring on a trainer board, shown calling for cooling. The current leaves the transformer on R, returns on C, and energizes the fan relay and the outdoor contactor coil." />
+<figcaption aria-hidden="true">Thermostat wiring on a trainer board,
+shown calling for cooling. The current leaves the transformer on R,
+returns on C, and energizes the fan relay and the outdoor contactor
+coil.</figcaption>
+</figure>
 <p><strong>Pressure switches</strong> sense refrigerant, oil, water or
 air pressure through a bellows or diaphragm.</p>
 <ul>

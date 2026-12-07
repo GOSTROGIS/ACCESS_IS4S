@@ -229,7 +229,7 @@ export function pushbutton(color = 'green', label = 'START') {
 
 // ---------------------------------------------------------------- contactor: coil terminals A1, A2 on the top corners,
 // line terminals on top, load terminals on the bottom. The carrier pulls in when the coil is energized.
-export function contactor() {
+export function contactor(coilText = '120 V coil') {
   const g = new THREE.Group();
   const m = P.mats();
   const body = P.box(0.16, 0.2, 0.08, phys({ color: 0x3a3d42, roughness: 0.5, clearcoat: 0.3 }), 0.01); body.position.z = 0.04; g.add(body);
@@ -237,7 +237,7 @@ export function contactor() {
   const carrier = P.box(0.07, 0.04, 0.012, phys({ color: 0xe8e4da, roughness: 0.45, clearcoat: 0.4 }), 0.004); carrier.position.z = 0.09; g.add(carrier);
   const flagMat = new THREE.MeshStandardMaterial({ color: 0x202020, emissive: 0x000000, roughness: 0.5 });
   const flag = P.box(0.03, 0.012, 0.004, flagMat, 0.002); flag.position.set(0, 0.0, 0.097); g.add(flag);
-  const np = P.nameplate(['M', 'Contactor 120 V coil'], 0.1, 0.03); np.position.set(0, -0.05, 0.081); g.add(np);
+  const np = P.nameplate(['M', 'Contactor, ' + coilText], 0.1, 0.03); np.position.set(0, -0.05, 0.081); g.add(np);
   const pts = { A1: [-0.065, 0.085], A2: [0.065, 0.085], L1: [-0.02, 0.085], L2: [0.02, 0.085], T1: [-0.02, -0.085], T2: [0.02, -0.085] };
   Object.values(pts).forEach(([x, y]) => { const t = terminal(); t.position.set(x, y, 0.08); g.add(t); });
   const c = coil(0.016, 0.02); c.position.set(0, 0.04, 0.083); g.add(c);
