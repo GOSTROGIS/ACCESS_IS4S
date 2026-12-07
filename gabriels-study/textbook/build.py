@@ -44,7 +44,8 @@ def check(level):
     for f in files:
         text = f.read_text(encoding='utf-8')
         for i, line in enumerate(text.splitlines(), 1):
-            if BANNED.search(line) and not line.lstrip().startswith('$'):
+            # quoted wording (prescribed WHMIS statements) keeps its own punctuation
+            if BANNED.search(re.sub(r'"[^"]*"', '', line)) and not line.lstrip().startswith('$'):
                 errs.append(f'{f.name}:{i}: semicolon or dash character')
             if '<' in line and re.search(r'<[a-zA-Z/]', line) and not line.strip().startswith('$'):
                 errs.append(f'{f.name}:{i}: raw HTML is not allowed')
@@ -103,6 +104,8 @@ def check(level):
         if first is None or not first.tag.endswith('title'):
             errs.append(f'figs/{s.name}: first child must be <title>')
         txt = s.read_text(encoding='utf-8')
+        if s.name.startswith('a1-whmis'):   # prescribed WHMIS wording keeps its punctuation inside <text>
+            txt = re.sub(r'<text[^>]*>.*?</text>', '', txt)
         if BANNED.search(txt):
             errs.append(f'figs/{s.name}: semicolon or dash character (use attributes, not style="a;b")')
         if re.search(r'<image|<script|href="http', txt):

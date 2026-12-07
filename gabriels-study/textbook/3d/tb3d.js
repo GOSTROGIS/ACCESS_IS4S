@@ -118,6 +118,16 @@ export async function mount(el, name, opts = {}) {
     const b = btn(tg.label, tg.title || tg.label, () => { tg.on = !tg.on; b.classList.toggle('on', tg.on); S.setToggle(tg.id, tg.on); });
     b.classList.toggle('on', !!tg.on);
   });
+  (S.sliders || []).forEach(sl => {
+    const w = document.createElement('label');
+    w.className = 'tb3d-slider';
+    w.innerHTML = '<span>' + sl.label + '</span><input type="range" min="' + sl.min + '" max="' + sl.max + '" step="' + (sl.step || 1) + '" value="' + sl.value + '"><b></b>';
+    const inp = w.querySelector('input'), out = w.querySelector('b');
+    const show = () => { out.textContent = (sl.fmt ? sl.fmt(+inp.value) : inp.value + (sl.unit || '')); };
+    inp.addEventListener('input', () => { S.setSlider(sl.id, +inp.value); show(); });
+    show();
+    (S.sliderBox ||= (() => { const d = document.createElement('div'); d.className = 'tb3d-sliders'; el.appendChild(d); return d; })()).appendChild(w);
+  });
   const pb = btn('❚❚', 'Pause or play the animation', () => { playing = !playing; pb.textContent = playing ? '❚❚' : '▶'; });
   const lb = btn('Labels', 'Show or hide labels', () => {
     showLabels = !showLabels; lb.classList.toggle('on', showLabels);

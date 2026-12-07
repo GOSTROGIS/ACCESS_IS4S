@@ -24,3 +24,8 @@
 .tb3d-legend i{width:.6rem;height:.6rem;border-radius:50%;display:inline-block}
 @media (max-width:640px){.tb3d-host{aspect-ratio:4/5}.tb3d-label .txt{font-size:.65rem;padding:.12rem .45rem}.tb3d-info{width:auto;left:.75rem;top:auto;bottom:2.1rem}.tb3d-hint{display:none}}
 @media print{.tb3d-ui,.tb3d-hint,.tb3d-info{display:none}}
+.tb3d-sliders{position:absolute;left:.6rem;top:3rem;display:grid;gap:.35rem;z-index:3;background:var(--surface,#FFFFFF);border:1px solid var(--line-2,#CFC8C1);border-radius:var(--r,.5rem);padding:.5rem .7rem;font:.75rem var(--font-body,Arial,sans-serif);color:var(--ink,#1A1512);box-shadow:var(--shadow)}
+.tb3d-slider{display:grid;grid-template-columns:auto 8rem 3.5rem;gap:.5rem;align-items:center}
+.tb3d-slider input{width:100%;accent-color:var(--red,#D2181F)}
+.tb3d-slider b{font-variant-numeric:tabular-nums;text-align:right}
+body.render .tb3d-sliders{display:none}
