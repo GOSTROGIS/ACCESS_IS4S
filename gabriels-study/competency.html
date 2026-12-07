@@ -63,6 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (acts[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'circuits.html' + acts[comp.id], text: 'Electrical activities' })]));
   const lab = { B4: 'vacuum', C6: 'oil', C8: 'recip', F1: 'scroll', H1: 'centpump', L1: 'vacuum' };
   if (lab[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: '../skills/numeracy/hvac-lab/index.html#' + lab[comp.id], text: 'Pumps and compressors in the HVAC/R Lab' })]));
+  if (['E1', 'E2', 'E3', 'E4', 'E5'].includes(comp.id)) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: '../skills/numeracy/hvac-lab/circuits.html', text: 'Find the fault in a live A/C circuit' })]));
   if (['C1', 'E1', 'F2', 'H1', 'B5'].includes(comp.id)) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: '../skills/numeracy/hub/#hvac', text: 'HVAC trades math in the Numeracy Hub' })]));
   if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
 });

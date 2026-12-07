@@ -48,3 +48,33 @@
 .levels th{background:var(--gold-tint)}
 .levels td:first-child{font-weight:700;white-space:nowrap}
 @media (max-width:640px){.levels th,.levels td{display:block;width:100%}.levels tr{display:block;margin-bottom:12px}.levels thead{display:none}}
+.ck-fig{max-width:700px}
+.diagram .ck-w{fill:none;stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.diagram .ck-w.hot1,.diagram .ck-w.hot2{stroke:var(--hi)}
+.diagram .ck-w.lvr,.diagram .ck-w.lvc{stroke:var(--gold)}
+.diagram .ck-w.lvc{stroke-dasharray:8 5}
+.diagram .ck-w.hot2{stroke-dasharray:8 5}
+.diagram .ck-w.dead{stroke:#B8BDC2}
+.diagram .ck-w.jump{stroke:var(--ink);stroke-width:2}
+.diagram .ck-sw{stroke:var(--ink);stroke-width:4;stroke-linecap:round}
+.diagram .ck-dot{fill:var(--ink)}
+.diagram .ck-box{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-dash{fill:none;stroke:var(--slate);stroke-width:1.5;stroke-dasharray:5 4}
+.diagram .ck-fuse{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-fuse.open,.diagram .ck-load.open{fill:var(--no-bg,#FAE8E9);stroke:var(--red);stroke-dasharray:3 3}
+.diagram .ck-load{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-load.run{fill:var(--gold-tint);stroke:var(--red);stroke-width:3}
+.diagram .ck-break{stroke:var(--red);stroke-width:4}
+.diagram .t.tiny{font-size:10px}
+.diagram .t.b{font-weight:700}
+.diagram .ck-tp{cursor:pointer}
+.diagram .ck-tp circle{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.diagram .ck-tp:hover circle,.diagram .ck-tp:focus circle{stroke:var(--red);stroke-width:3}
+.diagram .ck-tp.red circle{fill:var(--red)}
+.diagram .ck-tp.black circle{fill:var(--ink)}
+.ck-status{list-style:none;padding:0;margin:6px 0}
+.ck-log{font-family:var(--font-mono,monospace);font-size:14px;margin:6px 0 6px 20px;padding:0}
+.ck-fb{font-weight:600}
+.ck-fb.ok{color:#1D5E2C}.ck-fb.no{color:var(--red-text)}
+.ctrl label{font-weight:600}
+@media (min-width:1024px){.stage.wide{grid-template-columns:minmax(0,700px) minmax(0,1fr)}}
