@@ -29,3 +29,8 @@
 .tasks label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:9px 12px;cursor:pointer}
 .tasks input{margin-top:4px;width:18px;height:18px}
 @media (max-width:640px){.blue-row{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}.blue-row .bar{grid-column:1/-1}.comp-list li{grid-template-columns:minmax(0,3em) minmax(0,1fr)}.comp-list .rate,.comp-list .q{grid-column:2}}
+.picker button,.rate button{color:var(--ink)}
+.picker button[aria-pressed="true"]{color:var(--ink)}
+.rate button[aria-pressed="true"]{color:var(--surface)}
+.drill .why{margin-top:10px;font-size:16px}
+.picker button.wrong{background:var(--no-bg,#FAE8E9);border-color:var(--no-line,#E47479);text-decoration:line-through}

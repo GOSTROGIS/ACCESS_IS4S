@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice quiz · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Practice quiz</h1>
+      <p class="lede">Multiple-choice questions by competency or line, with the reason for every answer.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<div class="picker" id="scope" role="group" aria-label="What to practise"></div>
+<p class="section-note" id="pool"></p>
+<div id="quiz"></div>
+<p><button class="btn" id="next" type="button">Ten more questions</button> <span id="score"></span></p>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el, state, save } = window.Study;
+  state.quiz = state.quiz || {};
+  const ALL = window.RAC1Q;
+  const lineOf = id => id.replace(/[0-9]+$/, '');
+  const params = new URLSearchParams(location.search);
+  let scope = params.get('c') || params.get('line') || 'all';
+  const scopes = ['all', ...new Set(ALL.map(q => lineOf(q.c)))];
+  if (params.get('c')) scopes.push(params.get('c'));
+  const box = document.getElementById('scope');
+  function drawScopes() {
+    box.textContent = '';
+    for (const s of scopes) {
+      const b = el('button', { type: 'button', 'aria-pressed': String(s === scope), text: s === 'all' ? 'Everything' : (s.length === 1 ? 'Line ' + s : s) });
+      b.addEventListener('click', () => { scope = s; drawScopes(); deal(); });
+      box.append(b);
+    }
+  }
+  const inScope = q => scope === 'all' || q.c === scope || lineOf(q.c) === scope;
+  let right = 0, tried = 0;
+  function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function deal() {
+    const pool = ALL.filter(inScope);
+    document.getElementById('pool').textContent = pool.length + ' questions in this set.';
+    const quiz = document.getElementById('quiz');
+    quiz.textContent = '';
+    for (const q of shuffle(pool).slice(0, 10)) {
+      const card = el('div', { class: 'drill' }, [el('p', { class: 'section-note', text: q.c }), el('p', { class: 'prompt', text: q.q })]);
+      const why = el('p', { class: 'why', hidden: '' });
+      const opts = el('div', { class: 'picker', role: 'group', 'aria-label': 'Answers' });
+      for (const o of shuffle(q.o)) {
+        const b = el('button', { type: 'button', text: o });
+        b.addEventListener('click', () => {
+          if (card.dataset.done) return;
+          card.dataset.done = '1';
+          const ok = o === q.o[0];
+          tried++; if (ok) right++;
+          const r = state.quiz[q.c] || { right: 0, tried: 0 };
+          r.tried++; if (ok) r.right++;
+          state.quiz[q.c] = r; save();
+          opts.querySelectorAll('button').forEach(x => { if (x.textContent === q.o[0]) x.setAttribute('aria-pressed', 'true'); });
+          if (!ok) b.classList.add('wrong');
+          why.textContent = (ok ? 'Right. ' : 'The answer is: ' + q.o[0] + '. ') + q.why;
+          why.className = 'why ' + (ok ? 'ok' : 'no'); why.hidden = false;
+          document.getElementById('score').textContent = right + ' right of ' + tried + (tried ? ' (' + Math.round(100 * right / tried) + '%)' : '');
+        });
+        opts.append(b);
+      }
+      card.append(opts, why);
+      quiz.append(card);
+    }
+  }
+  document.getElementById('next').addEventListener('click', deal);
+  drawScopes(); deal();
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="questions.js"></script>
+</body>
+</html>

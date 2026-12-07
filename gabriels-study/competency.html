@@ -53,6 +53,10 @@ document.addEventListener('DOMContentLoaded', () => {
     tk.append(el('li', {}, [el('label', {}, [box, el('span', { text: t })])]));
   });
   const drills = { C1: 'math', E1: 'electrical', C6: 'heat' };
+  const qs = (window.RAC1Q || []).filter(q => q.c === comp.id).length;
+  const sc = (state.quiz || {})[comp.id];
+  if (qs) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'quiz.html?c=' + comp.id, text: 'Practise ' + qs + ' questions' }),
+    document.createTextNode(sc ? '  Your score so far: ' + sc.right + ' of ' + sc.tried + '.' : '')]));
   if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
 });
 </script>
@@ -64,5 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </footer>
 <script src="level1-data.js"></script>
 <script src="study.js"></script>
+<script src="questions.js"></script>
 </body>
 </html>
