@@ -19455,4 +19455,28 @@ window.SC_BRAND = {"name": "ACCESS Indigenous Skills4Success"}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })(window);
 </script>
+<!-- solid3d -->
+<script>
+/* Shape Canvas: the 3D model card for the selected solid (solid3d.js beside this page, which also carries its styles).
+   It needs WebGL and the page served from the site, where three.js sits at gabriels-study/textbook/vendor/three/.
+   Opened as a single downloaded file, the canvas works as before and the card stays away. */
+(function () {
+  'use strict';
+  var D = document, W = window;
+  var webgl = (function () { try { var c = D.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+  if (!webgl || !/^https?:/.test(location.protocol) || !W.URL) return;
+  var ROOT = new URL('../../../', location.href).href;   // the canvas lives at skills/numeracy/shape-canvas/
+  var THREE_DIR = ROOT + 'gabriels-study/textbook/vendor/three/';
+  var map = D.createElement('script'); map.type = 'importmap';
+  map.textContent = JSON.stringify({ imports: { three: THREE_DIR + 'three.module.min.js', 'three/addons/': THREE_DIR + 'addons/' } });
+  D.head.appendChild(map);
+  function go() {
+    import(new URL('solid3d.js', location.href).href)
+      .then(function (m) { m.start({ W: W, D: D }); })
+      .catch(function (err) { if (W.console) console.warn('3D model card: ' + err.message); });
+  }
+  if (D.readyState === 'complete') go(); else W.addEventListener('load', go);
+})();
+</script>
+<!-- /solid3d -->
 </body></html>
