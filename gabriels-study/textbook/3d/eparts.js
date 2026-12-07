@@ -257,3 +257,37 @@ export function motorFan() {
   g.userData.fan = fan;
   return g;
 }
+
+// ---------------------------------------------------------------- digital multimeter with two probes and hanging leads.
+// kit.place([x,y,z], [x,y,z], dirR, dirB) moves the red and black probe tips. dir is the rotation.x of each probe.
+export function meterKit(root, pos, { scale = 1 } = {}) {
+  const m = P.mats();
+  const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+  const meter = new THREE.Group(); meter.position.copy(pos); meter.scale.setScalar(scale); root.add(meter);
+  meter.add(P.box(0.11, 0.18, 0.035, phys({ color: 0xf0b400, roughness: 0.45, clearcoat: 0.4 }), 0.012));
+  const face = P.box(0.085, 0.15, 0.006, m.charcoal, 0.006); face.position.z = 0.018; meter.add(face);
+  const lcd = P.box(0.07, 0.04, 0.004, new THREE.MeshStandardMaterial({ color: 0xa9bba4, roughness: 0.35 }), 0.002); lcd.position.set(0, 0.045, 0.022); meter.add(lcd);
+  const dial = P.cyl(0.024, 0.01, m.plastic, 40); dial.rotation.x = Math.PI / 2; dial.position.set(0, -0.015, 0.024); meter.add(dial);
+  const jackR = V3(0.025 * scale, -0.06 * scale, 0.03).add(pos), jackB = V3(-0.025 * scale, -0.06 * scale, 0.03).add(pos);
+  const probe = col => {
+    const g = new THREE.Group(); root.add(g);
+    const body = P.cyl(0.006, 0.07, phys({ color: col, roughness: 0.4, clearcoat: 0.4 }), 16); body.position.y = 0.045; g.add(body);
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.003, 0.014, 12), m.chrome); tip.rotation.x = Math.PI; tip.position.y = 0.004; g.add(tip);
+    return g;
+  };
+  const pR = probe(0xc21a1a), pB = probe(0x1c1c1e);
+  const mats2 = [wireMat(0xc21a1a), wireMat(0x1c1c1e)];
+  let leads = [];
+  const place = (a, b, dirR = 1.94, dirB = 1.94) => {
+    pR.position.set(...a); pB.position.set(...b); pR.rotation.set(dirR, 0, 0); pB.rotation.set(dirB, 0, 0);
+    leads.forEach(l => { root.remove(l); l.geometry.dispose(); });
+    leads = [[jackR, pR, mats2[0]], [jackB, pB, mats2[1]]].map(([jack, pr, mat]) => {
+      pr.updateMatrixWorld();
+      const top = pr.localToWorld(V3(0, 0.082, 0)), back = pr.localToWorld(V3(0, 0.13, 0));
+      const mid = jack.clone().lerp(top, 0.5).add(V3(0, -0.06, 0.16));
+      const curve = new THREE.CatmullRomCurve3([jack, jack.clone().add(V3(0, -0.04, 0.03)), mid, back, top]);
+      const mesh = new THREE.Mesh(new THREE.TubeGeometry(curve, 80, 0.0032, 8), mat); mesh.castShadow = true; root.add(mesh); return mesh;
+    });
+  };
+  return { meter, place, pR, pB };
+}
