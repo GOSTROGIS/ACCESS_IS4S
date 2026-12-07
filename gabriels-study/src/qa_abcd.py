@@ -42,7 +42,7 @@ Q = [
 # B3
 ('B3','Why flow dry nitrogen through copper while brazing?',['To stop oxide scale forming inside the pipe','To cool the joint faster','To pressure test while brazing','To clean the flux off'],'Without oxygen inside the tube, copper oxide flakes do not form and later plug filters and valves.'),
 ('B3','Brazing is joining with a filler metal that melts above:',['840 °F (450 °C)','212 °F (100 °C)','450 °F (232 °C)','1,500 °F (816 °C)'],'The AWS line between soldering and brazing is 840 °F (450 °C). The base metal does not melt in either.'),
-('B3','Copper to copper joints with a copper-phosphorus (BCuP) alloy:',['Need no flux','Always need flux','Need acid flux','Cannot be brazed'],'Phosphorus acts as the flux on copper. Brass or steel joints need flux.'),
+('B3','Copper to copper joints with a copper-phosphorus (BCuP) alloy:',['Need no flux','Always need flux','Need acid flux','Cannot be brazed'],'Phosphorus acts as the flux on copper. Copper to brass with BCuP needs flux. Never use BCuP on steel: use a silver (BAg) alloy with flux.'),
 ('B3','The maximum working pressure for acetylene is:',['15 psig','50 psig','100 psig','5 psig'],'Acetylene becomes unstable above 15 psig.'),
 ('B3','Acetylene cylinders are stored and used:',['Upright','On their side','Upside down','Any way'],'They hold acetone. Used on their side, acetone can be drawn out.'),
 ('B3','A flashback arrestor:',['Stops a flame travelling back into the hoses and regulator','Measures gas flow','Lights the torch','Cleans the tip'],'It stops reverse flow and flashback at the torch or regulator.'),

@@ -21,7 +21,7 @@ Q = [
 ('E1','A fuse protects a circuit by:',['Melting and opening the circuit on overcurrent','Raising the voltage','Storing charge','Reversing current'],'A breaker does the same job but can be reset.'),
 # E2
 ('E2','On a ladder diagram, the vertical lines at each side are:',['The power supply lines (L1 and L2)','The loads','The switches','The ground wires'],'The rungs between them are the control circuits.'),
-('E2','On a ladder diagram, each rung normally has:',['Switches or contacts in series with one load','Two loads in series','Only a switch','Only a load'],'Loads sit near the L2 side so each gets full voltage.'),
+('E2','On a ladder diagram, each rung normally has:',['Switches or contacts in series with one load','Two loads in series','Only a switch','Only a load'],'One load per rung, so each load gets full voltage. Switches go on the L1 side and the load connects to L2, so an open switch leaves the load dead.'),
 ('E2','Switches wired in series act as:',['AND logic: all must be closed for the load to run','OR logic: any one runs the load','NOT logic','No logic'],'Safety switches such as high and low pressure are wired in series.'),
 ('E2','Switches wired in parallel act as:',['OR logic: any one closed runs the load','AND logic','NOT logic','They cancel each other'],'Each switch gives its own path.'),
 ('E2','A diagram that shows how parts look and where they sit in the unit is:',['A pictorial diagram','A ladder diagram','A schematic','A P&ID'],'Ladder and schematic diagrams show how the circuit works, not where parts are.'),
@@ -78,7 +78,7 @@ Q = [
 ('E4','A low pressure switch opens on:',['Falling pressure','Rising pressure','High temperature','High current'],'It protects against loss of charge and is used for pump down.'),
 ('E4','A high pressure switch opens on:',['Rising pressure','Falling pressure','Low temperature','Low voltage'],'It stops the compressor if head pressure gets too high.'),
 ('E4','The difference between a pressure switch’s cut-in and cut-out settings is the:',['Differential','Range','Setpoint','Offset'],'The range is how far the whole setting can be moved.'),
-('E4','In a pump-down cycle, the thermostat closes the:',['Liquid line solenoid, and the compressor runs until the low pressure switch opens','Compressor contactor directly','Discharge valve','Condenser fan'],'Refrigerant is stored on the high side during the off cycle.'),
+('E4','In a pump-down cycle, the thermostat controls the:',['Liquid line solenoid, and the compressor runs until the low pressure switch opens','Compressor contactor directly','Discharge valve','Condenser fan'],'On a call the solenoid opens and the low pressure switch starts the compressor. When the thermostat is satisfied the solenoid closes, and the compressor runs until the low pressure switch opens, storing refrigerant on the high side.'),
 ('E4','A flow switch on a chiller proves:',['Water is flowing before the compressor can run','The refrigerant charge','The voltage','The thermostat setting'],'No flow could freeze the evaporator.'),
 ('E4','An air proving switch in a furnace proves:',['The inducer or blower is moving air before ignition','The gas pressure','The flame','The thermostat call'],'It is an interlock that protects against unsafe combustion.'),
 ('E4','A condensate float switch:',['Shuts off cooling when the drain pan or pump starts to overflow','Measures refrigerant level','Controls the fan speed','Opens the gas valve'],'It prevents water damage.'),

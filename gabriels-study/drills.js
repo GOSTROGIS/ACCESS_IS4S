@@ -99,8 +99,8 @@
     },
     'Pythagoras': () => {
       const a1 = r(6, 60), b1 = r(6, 60); const c = Math.hypot(a1, b1);
-      return { prompt: `A rolling run needs ${a1} in of rise and ${b1} in of spread. How long is the diagonal?`, answer: c, unit: 'in',
-        work: `c = √(a² + b²) = √(${a1}² + ${b1}²) = √${a1 * a1 + b1 * b1} = ${f(c, 2)} in` };
+      return { prompt: `A rolling offset has ${a1} in of rise and ${b1} in of spread. What is the true offset (the diagonal of rise and spread)?`, answer: c, unit: 'in',
+        work: `c = √(a² + b²) = √(${a1}² + ${b1}²) = √${a1 * a1 + b1 * b1} = ${f(c, 2)} in. This is the true offset. Travel = true offset × the fitting constant.` };
     },
   };
   window.Drills = { topics: Object.keys(G), make: t => Object.assign({ topic: t }, G[t]()) };

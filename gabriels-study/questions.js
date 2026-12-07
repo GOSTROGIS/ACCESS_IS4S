@@ -430,7 +430,7 @@ window.RAC1Q=[
 "Need acid flux",
 "Cannot be brazed"
 ],
-"why": "Phosphorus acts as the flux on copper. Brass or steel joints need flux."
+"why": "Phosphorus acts as the flux on copper. Copper to brass with BCuP needs flux. Never use BCuP on steel: use a silver (BAg) alloy with flux."
 },
 {
 "id": "B3-04",
@@ -2002,7 +2002,7 @@ window.RAC1Q=[
 "Only a switch",
 "Only a load"
 ],
-"why": "Loads sit near the L2 side so each gets full voltage."
+"why": "One load per rung, so each load gets full voltage. Switches go on the L1 side and the load connects to L2, so an open switch leaves the load dead."
 },
 {
 "id": "E2-03",
@@ -2655,14 +2655,14 @@ window.RAC1Q=[
 {
 "id": "E4-10",
 "c": "E4",
-"q": "In a pump-down cycle, the thermostat closes the:",
+"q": "In a pump-down cycle, the thermostat controls the:",
 "o": [
 "Liquid line solenoid, and the compressor runs until the low pressure switch opens",
 "Compressor contactor directly",
 "Discharge valve",
 "Condenser fan"
 ],
-"why": "Refrigerant is stored on the high side during the off cycle."
+"why": "On a call the solenoid opens and the low pressure switch starts the compressor. When the thermostat is satisfied the solenoid closes, and the compressor runs until the low pressure switch opens, storing refrigerant on the high side."
 },
 {
 "id": "E4-11",
