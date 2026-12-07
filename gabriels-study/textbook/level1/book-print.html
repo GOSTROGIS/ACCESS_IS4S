@@ -7329,6 +7329,26 @@ alt="A potential relay and start capacitor on a CSR compressor." />
 <figcaption aria-hidden="true">A potential relay and start capacitor on
 a CSR compressor.</figcaption>
 </figure>
+<p>The board below wires the same CSR circuit. L1 goes to C and L2 to R.
+The run capacitor sits between R and S and stays in circuit all the
+time. The start capacitor is in series with relay contacts 1 and 2,
+which are normally closed, so at the instant of starting both capacitors
+feed the start winding and the motor gets a strong push. The relay coil
+is connected from 2 to 5, which puts it across the start winding. As the
+motor speeds up, the voltage induced across the start winding rises
+above line voltage. When it reaches the relay’s pick up voltage the coil
+pulls in, contacts 1-2 open and the start capacitor drops out. The coil
+stays energized while the motor runs, holding the contacts open. Turn on
+the start animation in the live figure to watch the speed and the start
+winding voltage climb and the relay drop the start capacitor out.</p>
+<figure id="fig:e3-potential-3d">
+<img src="figs3d/e3-potential-relay-start.png" style="width:100.0%"
+data-scene="e3-potential-relay" data-mode="start"
+alt="A potential relay and start capacitor on a CSR compressor, at the instant of starting. Contacts 1-2 are closed and current flows through the start capacitor." />
+<figcaption aria-hidden="true">A potential relay and start capacitor on
+a CSR compressor, at the instant of starting. Contacts 1-2 are closed
+and current flows through the start capacitor.</figcaption>
+</figure>
 </section>
 <section id="e3-windings" class="level3">
 <h3>Testing single phase windings</h3>
