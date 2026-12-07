@@ -61,7 +61,7 @@ export async function mount(el, name, opts = {}) {
   const labels = [];
   const picks = [];
   const ctx = {
-    THREE, P, scene, camera, renderer, controls, render,
+    THREE, P, scene, camera, renderer, controls, render, opts,
     label(text, pos, opts2 = {}) {
       const d = document.createElement('div');
       d.className = 'tb3d-label' + (opts2.cls ? ' ' + opts2.cls : '');
