@@ -419,7 +419,7 @@
   const svg = s('svg', { viewBox: '0 0 360 310', class: 'diagram lab-fig', role: 'img' });
   const fig = stage.querySelector('.fig');
   // 3D cutaway when WebGL works and the machine has a model. The 2D diagram stays one tap away.
-  const MODELS = ['centcomp', 'centpump'];
+  const MODELS = ['recip', 'rotary', 'scroll', 'screw', 'centcomp', 'centpump', 'oil', 'vacuum'];
   const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
   const host = document.createElement('div');
   host.className = 'tb3d-host lab3d';

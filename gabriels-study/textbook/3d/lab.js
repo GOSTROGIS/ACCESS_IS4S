@@ -101,3 +101,19 @@ export function motor(len = 0.3, r = 0.11, plate = ['MOTOR', '1 PH 60 Hz']) {
   const np = P.nameplate(plate, 0.1, 0.05); np.position.set(-len * 0.1, r + 0.006, 0); np.rotation.x = -Math.PI / 2; g.add(np);
   return g;
 }
+
+// cutaway trainer look: the front (z > cutZ) is sliced off, cast metal outside, yellow paint on the cut inside
+export function cutaway(geo, outer, cutZ = 0) {
+  const plane = [new THREE.Plane(new THREE.Vector3(0, 0, -1), cutZ)];
+  const o = outer.clone(); o.side = THREE.FrontSide; o.clippingPlanes = plane;
+  const i = new THREE.MeshStandardMaterial({ color: 0xf0b400, roughness: 0.55, metalness: 0.05, side: THREE.BackSide, clippingPlanes: plane });
+  const g = new THREE.Group();
+  const a = new THREE.Mesh(geo, o), b = new THREE.Mesh(geo, i);
+  a.castShadow = true; a.receiveShadow = true;
+  g.add(a, b);
+  return g;
+}
+export const castIron = () => new THREE.MeshPhysicalMaterial({ color: 0x4a5058, roughness: 0.62, metalness: 0.55, clearcoat: 0.2 });
+
+// pressure model shared with the 2D lab: suction 1, head 3 (absolute, arbitrary units)
+export const frac = p => (p - 1) / 2;
