@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flashcards · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Flashcards</h1>
+      <p class="lede">Level 1 terms and acronyms, with spaced repetition.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<p class="about">Say the meaning out loud, then turn the card. Cards you know move up a box and come back less often. Cards you miss go back to box 1.</p>
+<div class="picker" id="f-lines" role="group" aria-label="Lines"></div>
+<div class="boxes" id="f-boxes"></div>
+<div class="drill card-flip" id="f-card" aria-live="polite"></div>
+<p id="f-actions"></p>
+<p><button class="btn" id="f-reset" type="button">Start again with every card in box 1</button></p>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el, state, save } = window.Study;
+  const T = window.RAC1T;
+  const NAMES = { A: 'Safety', B: 'Tools', C: 'Refrigeration science', E: 'Electrical', F: 'Systems', G: 'Planning', H: 'Installation', L: 'Service' };
+  const GAP = [1, 2, 4, 8, 16];   // box n is reviewed every GAP[n-1] sessions
+  state.cards = state.cards || { session: 1, box: {}, due: {}, seen: {} };
+  state.cards.seen = state.cards.seen || {};
+  const C = state.cards;
+  let line = 'all', current = null, shown = false;
+  const boxOf = id => C.box[id] || 1;
+  const pool = () => T.filter(t => line === 'all' || t.line === line);
+  function due() {
+    const p = pool().filter(t => (C.due[t.id] || 0) <= C.session);
+    p.sort((a, b) => boxOf(a.id) - boxOf(b.id) || (C.seen[a.id] || 0) - (C.seen[b.id] || 0));
+    return p;
+  }
+  function drawBoxes() {
+    const b = document.getElementById('f-boxes'); b.textContent = '';
+    for (let n = 1; n <= 5; n++) b.append(el('span', { text: 'Box ' + n + ': ' + pool().filter(t => boxOf(t.id) === n).length }));
+    b.append(el('span', { text: 'Session ' + C.session }));
+  }
+  function next() {
+    const d = due();
+    const card = document.getElementById('f-card'), act = document.getElementById('f-actions');
+    card.textContent = ''; act.textContent = ''; shown = false;
+    if (!d.length) {
+      card.append(el('p', { class: 'prompt', text: 'All cards for this session are done.' }));
+      const b = el('button', { class: 'btn', type: 'button', text: 'Start the next session' });
+      b.addEventListener('click', () => { C.session++; save(); drawBoxes(); next(); });
+      act.append(b); return;
+    }
+    current = d[0];
+    card.append(el('p', { class: 'section-note', text: 'Line ' + current.line + ' · ' + NAMES[current.line] + ' · box ' + boxOf(current.id) + ' · ' + d.length + ' left' }), el('p', { class: 'term', text: current.term }));
+    const turn = el('button', { class: 'btn', type: 'button', text: 'Turn the card' });
+    turn.addEventListener('click', show); act.append(turn);
+  }
+  function show() {
+    if (shown) return; shown = true;
+    document.getElementById('f-card').append(el('p', { text: current.def }));
+    const act = document.getElementById('f-actions'); act.textContent = '';
+    const knew = el('button', { class: 'btn', type: 'button', text: 'I knew it' });
+    const miss = el('button', { class: 'btn', type: 'button', text: 'I missed it' });
+    knew.addEventListener('click', () => grade(true)); miss.addEventListener('click', () => grade(false));
+    act.append(knew, document.createTextNode(' '), miss);
+  }
+  function grade(ok) {
+    const b = ok ? Math.min(5, boxOf(current.id) + 1) : 1;
+    C.box[current.id] = b;
+    C.due[current.id] = ok ? C.session + GAP[b - 1] : C.session;
+    C.seen[current.id] = Date.now();
+    save(); drawBoxes(); next();
+  }
+  const lines = document.getElementById('f-lines');
+  for (const l of ['all', ...Object.keys(NAMES)]) {
+    const b = el('button', { type: 'button', 'aria-pressed': String(l === line), text: l === 'all' ? 'All lines' : 'Line ' + l + ' · ' + NAMES[l] });
+    b.addEventListener('click', () => { line = l; lines.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawBoxes(); next(); });
+    lines.append(b);
+  }
+  document.getElementById('f-reset').addEventListener('click', () => { Object.assign(C, { session: 1, box: {}, due: {}, seen: {} }); state.cards = C; save(); drawBoxes(); next(); });
+  drawBoxes(); next();
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="terms.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mock exam · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Mock exam</h1>
+      <p class="lede">A timed 100-question Level 1 practice exam with a 70% pass line.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<p class="about">100 questions in the same proportions as the Level 1 exam blueprint. The real exam allows no code book and needs 70% to pass. Answers are hidden until you submit. The clock only counts how long you take.</p>
+<div id="x-start">
+  <p id="x-last"></p>
+  <p><button class="btn" id="x-go" type="button">Start a mock exam</button></p>
+</div>
+<div id="x-run" hidden>
+  <div class="exam-bar"><span id="x-clock">0:00</span><span id="x-count">0 of 100 answered</span><button class="btn" id="x-submit" type="button">Submit</button></div>
+  <div id="x-qs"></div>
+  <p><button class="btn" id="x-submit2" type="button">Submit</button></p>
+</div>
+<div id="x-result" hidden></div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el, state, save } = window.Study;
+  const Q = window.RAC1Q, D = window.RAC1;
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const fmt = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  state.exams = state.exams || [];
+  const last = state.exams[state.exams.length - 1];
+  if (last) document.getElementById('x-last').textContent = 'Last mock exam: ' + last.score + '% (' + (last.score >= 70 ? 'pass' : 'not yet') + ') in ' + fmt(last.secs) + ', ' + new Date(last.at).toLocaleDateString() + '. Mock exams taken: ' + state.exams.length + '.';
+  let paper = [], picks = {}, t0 = 0, timer = 0;
+  function build() {
+    paper = [];
+    for (const line of D.lines) for (const c of line.competencies) {
+      const bank = shuffle(Q.filter(q => q.c === c.id)).slice(0, c.questions);
+      for (const q of bank) paper.push({ q, line: line.id, opts: shuffle(q.o) });
+    }
+    paper = shuffle(paper);
+  }
+  function start() {
+    build(); picks = {};
+    const box = document.getElementById('x-qs'); box.textContent = '';
+    paper.forEach((p, i) => {
+      const f = el('fieldset', { class: 'exam-q' }, [el('legend', { class: 'num', text: 'Question ' + (i + 1) + ' · ' + p.q.c }), el('p', { class: 'prompt', text: p.q.q })]);
+      p.opts.forEach(o => {
+        const r = el('input', { type: 'radio', name: 'q' + i, value: o });
+        r.addEventListener('change', () => { picks[i] = o; document.getElementById('x-count').textContent = Object.keys(picks).length + ' of ' + paper.length + ' answered'; });
+        f.append(el('label', {}, [r, document.createTextNode(o)]));
+      });
+      box.append(f);
+    });
+    document.getElementById('x-start').hidden = true; document.getElementById('x-result').hidden = true; document.getElementById('x-run').hidden = false;
+    document.getElementById('x-count').textContent = '0 of ' + paper.length + ' answered';
+    t0 = Date.now(); clearInterval(timer);
+    timer = setInterval(() => { document.getElementById('x-clock').textContent = fmt(Math.round((Date.now() - t0) / 1000)); }, 1000);
+    window.scrollTo(0, 0);
+  }
+  function submit() {
+    const left = paper.length - Object.keys(picks).length;
+    if (left && !confirm(left + ' questions are not answered. Submit anyway?')) return;
+    clearInterval(timer);
+    const secs = Math.round((Date.now() - t0) / 1000);
+    const byLine = {};
+    let right = 0;
+    const wrong = [];
+    paper.forEach((p, i) => {
+      const ok = picks[i] === p.q.o[0];
+      byLine[p.line] = byLine[p.line] || { right: 0, total: 0 };
+      byLine[p.line].total++;
+      if (ok) { right++; byLine[p.line].right++; } else wrong.push({ p, pick: picks[i] });
+      const r = (state.quiz = state.quiz || {})[p.q.c] || { right: 0, tried: 0 };
+      r.tried++; if (ok) r.right++; state.quiz[p.q.c] = r;
+    });
+    const score = Math.round(100 * right / paper.length);
+    state.exams.push({ at: Date.now(), score, secs, byLine });
+    save();
+    const out = document.getElementById('x-result'); out.textContent = '';
+    out.append(el('p', { class: 'verdict ' + (score >= 70 ? 'ok' : 'no'), text: score + '% · ' + (score >= 70 ? 'Pass' : 'Not yet: 70% needed') }),
+               el('p', { text: right + ' right of ' + paper.length + ' in ' + fmt(secs) + '.' }));
+    const tb = el('tbody');
+    for (const line of D.lines) {
+      const b = byLine[line.id]; if (!b) continue;
+      tb.append(el('tr', {}, [el('td', { text: line.id + ' · ' + line.name }), el('td', { text: b.right + ' of ' + b.total }), el('td', { text: Math.round(100 * b.right / b.total) + '%' })]));
+    }
+    out.append(el('table', { class: 'res-table' }, [el('thead', {}, [el('tr', {}, [el('th', { text: 'Line' }), el('th', { text: 'Right' }), el('th', { text: 'Score' })])]), tb]));
+    if (wrong.length) {
+      out.append(el('h2', { text: 'Review: ' + wrong.length + ' to go over' }));
+      for (const w of wrong) out.append(el('div', { class: 'drill' }, [
+        el('p', { class: 'section-note', text: w.p.q.c }), el('p', { class: 'prompt', text: w.p.q.q }),
+        el('p', { class: 'why no', text: 'Your answer: ' + (w.pick || 'not answered') }),
+        el('p', { class: 'why ok', text: 'Right answer: ' + w.p.q.o[0] + '. ' + w.p.q.why })]));
+    }
+    const again = el('button', { class: 'btn', type: 'button', text: 'Take another mock exam' });
+    again.addEventListener('click', start); out.append(el('p', {}, [again]));
+    document.getElementById('x-run').hidden = true; out.hidden = false; window.scrollTo(0, 0);
+  }
+  document.getElementById('x-go').addEventListener('click', start);
+  document.getElementById('x-submit').addEventListener('click', submit);
+  document.getElementById('x-submit2').addEventListener('click', submit);
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="questions.js"></script>
+</body>
+</html>

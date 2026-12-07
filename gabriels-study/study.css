@@ -64,3 +64,15 @@
 .key span::before{content:"";display:inline-block;width:26px;height:5px;margin-right:6px;vertical-align:middle;background:var(--k)}
 .facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:8px 0}
 .facts dt{font-weight:700}
+.card-flip{min-height:180px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:20px}
+.card-flip .term{font:700 28px var(--font-display)}
+.boxes{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.boxes span{border:1px solid var(--line);border-radius:6px;padding:4px 10px;background:var(--surface);font-size:15px}
+.exam-bar{position:sticky;top:0;z-index:2;display:flex;gap:16px;align-items:center;justify-content:space-between;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:12px}
+.exam-q{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:12px 16px;margin:10px 0}
+.exam-q label{display:flex;gap:10px;align-items:flex-start;padding:4px 0;font-size:17px}
+.exam-q .num{color:var(--muted);font-size:14px}
+.res-table{border-collapse:collapse;width:100%;max-width:560px}
+.res-table th,.res-table td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.verdict{font:700 26px var(--font-display);margin:8px 0}
+.verdict.ok{color:var(--ok-ink,#1D5E2C)}.verdict.no{color:var(--red-text)}
