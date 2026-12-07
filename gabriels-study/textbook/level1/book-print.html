@@ -7522,11 +7522,15 @@ pumps are central to BC’s push for low carbon heating.</p>
 <section id="f1-cycles" class="level3">
 <h3>Operating cycles</h3>
 <figure id="fig:f1-cool">
-<img src="figs/f1-heat-pump-cooling.svg" style="width:95.0%"
-alt="Cooling mode. The indoor coil is the evaporator. The reversing valve sends discharge gas to the outdoor coil." />
-<figcaption aria-hidden="true">Cooling mode. The indoor coil is the
-evaporator. The reversing valve sends discharge gas to the outdoor
-coil.</figcaption>
+<img src="figs3d/f1-heat-pump-cool.png" style="width:100.0%"
+data-scene="f1-heat-pump" data-mode="cool"
+alt="Cooling mode. The reversing valve sends hot gas to the outdoor coil, which condenses it. The indoor piston meters liquid into the indoor coil, which is the evaporator, and the outdoor piston lets liquid pass freely. In the web version, switch between cooling, heating and defrost and watch the flow, the valve slide, the fans and the air change." />
+<figcaption aria-hidden="true">Cooling mode. The reversing valve sends
+hot gas to the outdoor coil, which condenses it. The indoor piston
+meters liquid into the indoor coil, which is the evaporator, and the
+outdoor piston lets liquid pass freely. In the web version, switch
+between cooling, heating and defrost and watch the flow, the valve
+slide, the fans and the air change.</figcaption>
 </figure>
 <p><strong>Cooling cycle.</strong> The reversing valve sends hot
 discharge gas to the outdoor coil, which acts as the condenser. Liquid
@@ -7535,11 +7539,14 @@ device) to the indoor metering device, then into the indoor coil, which
 acts as the evaporator and absorbs heat from the house. Vapour returns
 through the reversing valve to the compressor suction.</p>
 <figure id="fig:f1-heat">
-<img src="figs/f1-heat-pump-heating.svg" style="width:95.0%"
-alt="Heating mode. The reversing valve sends discharge gas to the indoor coil, which becomes the condenser." />
-<figcaption aria-hidden="true">Heating mode. The reversing valve sends
-discharge gas to the indoor coil, which becomes the
-condenser.</figcaption>
+<img src="figs3d/f1-heat-pump-heat.png" style="width:100.0%"
+data-scene="f1-heat-pump" data-mode="heat"
+alt="Heating mode. The reversing valve slide has moved, so hot gas goes up the vapour line to the indoor coil, which is now the condenser. The flow in the liquid line reverses, the outdoor piston meters, and the outdoor coil becomes the evaporator and starts to frost." />
+<figcaption aria-hidden="true">Heating mode. The reversing valve slide
+has moved, so hot gas goes up the vapour line to the indoor coil, which
+is now the condenser. The flow in the liquid line reverses, the outdoor
+piston meters, and the outdoor coil becomes the evaporator and starts to
+frost.</figcaption>
 </figure>
 <p><strong>Heating cycle.</strong> The reversing valve sends discharge
 gas to the indoor coil, which acts as the condenser and heats the house.
@@ -7557,6 +7564,14 @@ outdoor coil and melts the frost,</li>
 <li>turns on supplementary heat indoors, so the house does not get a
 blast of cold air.</li>
 </ol>
+<figure id="fig:f1-defrost">
+<img src="figs3d/f1-heat-pump-defrost.png" style="width:100.0%"
+data-scene="f1-heat-pump" data-mode="defrost"
+alt="Defrost. The valve returns to the cooling position so hot gas melts the frost on the outdoor coil, the outdoor fan stops, and the electric heat strips warm the supply air." />
+<figcaption aria-hidden="true">Defrost. The valve returns to the cooling
+position so hot gas melts the frost on the outdoor coil, the outdoor fan
+stops, and the electric heat strips warm the supply air.</figcaption>
+</figure>
 <p>Defrost is started by a timer, by temperature and time, or by demand
 controls that sense the frost. It ends on outdoor coil temperature or on
 a time limit.</p>
@@ -7693,10 +7708,16 @@ continuously.</p>
 <section id="f2-closed" class="level3">
 <h3>The closed vapour compression cycle</h3>
 <figure id="fig:f2-basic">
-<img src="figs/f2-basic-cycle.svg" style="width:95.0%"
-alt="The four basic components and the lines that join them." />
-<figcaption aria-hidden="true">The four basic components and the lines
-that join them.</figcaption>
+<img src="figs3d/f2-basic-cycle.png" style="width:100.0%"
+data-scene="f2-basic-cycle"
+alt="The vapour compression cycle on an R-134a trainer, evaporating at -10°C and condensing at 40°C. Hot gas leaves the compressor, condenses in the condenser, is stored in the receiver, passes the filter drier, sight glass and solenoid, and is metered by the TXV into the evaporator. In the web version, turn the model, switch between the refrigerant view and the as-built view, and tap any part." />
+<figcaption aria-hidden="true">The vapour compression cycle on an R-134a
+trainer, evaporating at -10°C and condensing at 40°C. Hot gas leaves the
+compressor, condenses in the condenser, is stored in the receiver,
+passes the filter drier, sight glass and solenoid, and is metered by the
+TXV into the evaporator. In the web version, turn the model, switch
+between the refrigerant view and the as-built view, and tap any
+part.</figcaption>
 </figure>
 <p><strong>Basic system components.</strong></p>
 <ul>

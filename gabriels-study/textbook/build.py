@@ -139,7 +139,7 @@ def to_html(files, extra=()):
     if out.returncode:
         raise SystemExit(out.stderr)
     # sources sit in level<N>/src and say ../figs; pages sit in level<N>/ beside figs/
-    return out.stdout.replace('src="../figs/', 'src="figs/')
+    return out.stdout.replace('src="../figs/', 'src="figs/').replace('src="../figs3d/', 'src="figs3d/')
 
 
 def sub_toc(frag):
@@ -158,6 +158,9 @@ def page(level, title, body, toc_html, prev_next, rel='../../..'):
 <link rel="stylesheet" href="{rel}/brand/site.css">
 <link rel="stylesheet" href="{rel}/brand/access-project.css">
 <link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{{ "imports": {{ "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" }} }}</script>
+<script type="module">import {{ upgradePage }} from '../3d/tb3d.js'; upgradePage();</script>
 </head>
 <body class="textbook">
 <header class="site-head">
@@ -181,6 +184,23 @@ def page(level, title, body, toc_html, prev_next, rel='../../..'):
 </body>
 </html>
 '''
+
+
+def render_scenes(level, force=False):
+    """Render each 3D scene a page uses to level<N>/figs3d/<scene>.png for print, Word and the poster."""
+    root = HERE / f'level{level}'
+    out = root / 'figs3d'
+    out.mkdir(exist_ok=True)
+    engine = max((HERE / '3d' / f).stat().st_mtime for f in ('tb3d.js', 'parts.js'))
+    jobs = []
+    for f in sorted((root / 'src').glob('*.md')):
+        for scene, mode in re.findall(r'scene=([\w-]+)(?:\s+mode=([\w-]+))?', f.read_text(encoding='utf-8')):
+            js = HERE / '3d' / 'scenes' / f'{scene}.js'
+            png = out / f'{scene}{"-" + mode if mode else ""}.png'
+            if force or not png.exists() or png.stat().st_mtime < max(js.stat().st_mtime, engine):
+                jobs.append(f'{scene}={png}' + (f'@{mode}' if mode else ''))
+    if jobs:
+        subprocess.run(['node', str(HERE / '3d' / 'shot.cjs'), '--batch', *sorted(set(jobs))], check=True, cwd=HERE)
 
 
 def build(level):
@@ -228,6 +248,7 @@ def build_docx(level, files, out, lv):
     (tmp / 'figs').mkdir()
     for s in (HERE / f'level{level}' / 'figs').glob('*.svg'):
         subprocess.run(['rsvg-convert', '-w', '1600', '-b', 'white', str(s), '-o', str(tmp / 'figs' / (s.stem + '.png'))], check=True)
+    shutil.copytree(HERE / f'level{level}' / 'figs3d', tmp / 'figs3d')
     (tmp / 'src').mkdir()
     for f in files:
         t = f.read_text(encoding='utf-8')
@@ -245,7 +266,10 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--level', type=int, default=1)
     ap.add_argument('--check', action='store_true')
+    ap.add_argument('--render', action='store_true', help='render 3D scenes for print before checking')
     a = ap.parse_args()
+    if not a.check or a.render:
+        render_scenes(a.level)
     ok = check(a.level)
     if a.check:
         sys.exit(0 if ok else 1)
