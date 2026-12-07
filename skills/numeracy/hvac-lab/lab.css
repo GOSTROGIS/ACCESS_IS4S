@@ -78,3 +78,8 @@
 .ck-fb.ok{color:#1D5E2C}.ck-fb.no{color:var(--red-text)}
 .ctrl label{font-weight:600}
 @media (min-width:1024px){.stage.wide{grid-template-columns:minmax(0,700px) minmax(0,1fr)}}
+
+.lab3d{margin:0 0 6px}
+.lab3d[hidden]{display:none}
+.lab-flip{font:600 13px var(--font-body);padding:5px 10px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;margin:4px 0}
+.lab-flip[hidden]{display:none}

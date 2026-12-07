@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="../../../brand/access-project.css">
 <link rel="stylesheet" href="../../../gabriels-study/study.css">
 <link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="../../../gabriels-study/textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../../../gabriels-study/textbook/vendor/three/three.module.min.js", "three/addons/": "../../../gabriels-study/textbook/vendor/three/addons/" } }</script>
 </head>
 <body>
 <header class="site-head">
@@ -79,6 +81,12 @@
 <p class="section-note">Source: <a href="https://skilledtradesbc.ca/media/2710/download" target="_blank" rel="noopener">SkilledTradesBC Refrigeration and Air Conditioning Mechanic Program Outline</a>.</p>
 </section>
 </main>
+<script type="module">
+// 3D cutaway models for the machines that have one. pumps.js keeps the 2D diagram as a fallback.
+import { mount } from '../../../gabriels-study/textbook/3d/tb3d.js';
+window.HVAC3D = { mount };
+window.dispatchEvent(new Event('hvac3d'));
+</script>
 <script src="pumps.js"></script>
 </body>
 </html>

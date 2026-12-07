@@ -417,7 +417,37 @@
   let cur = null, t = 0, playing = !reduce, speed = 0.25, last = 0;
 
   const svg = s('svg', { viewBox: '0 0 360 310', class: 'diagram lab-fig', role: 'img' });
-  stage.querySelector('.fig').appendChild(svg);
+  const fig = stage.querySelector('.fig');
+  // 3D cutaway when WebGL works and the machine has a model. The 2D diagram stays one tap away.
+  const MODELS = ['centcomp', 'centpump'];
+  const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+  const host = document.createElement('div');
+  host.className = 'tb3d-host lab3d';
+  const flip = document.createElement('button');
+  flip.type = 'button'; flip.className = 'lab-flip';
+  let view3d = webgl, live = null, mountId = 0;
+  fig.appendChild(host); fig.appendChild(svg); fig.appendChild(flip);
+  function layout() {
+    const has = webgl && cur && MODELS.includes(cur.id);
+    const on = has && view3d;
+    host.hidden = !on; svg.style.display = on ? 'none' : '';
+    flip.hidden = !has;
+    flip.textContent = on ? 'Show the 2D diagram' : 'Show the 3D model';
+  }
+  async function mount3d(m) {
+    const id = ++mountId;
+    if (live) { live.destroy(); live = null; }
+    layout();
+    if (!webgl || !MODELS.includes(m.id) || !view3d) return;
+    if (!window.HVAC3D) return;                      // module still loading: the hvac3d event retries
+    try {
+      const v = await window.HVAC3D.mount(host, 'lab-' + m.id, { noPlay: true });
+      if (id !== mountId) { v.destroy(); return; }
+      live = v; render();
+    } catch (err) { console.error(err); view3d = false; layout(); }
+  }
+  flip.addEventListener('click', () => { view3d = !view3d; mount3d(cur); });
+  window.addEventListener('hvac3d', () => { if (cur) mount3d(cur); });
   const play = document.getElementById('pump-play');
   const slide = document.getElementById('pump-step');
   const spd = document.getElementById('pump-speed');
@@ -440,9 +470,11 @@
     picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.id === m.id)));
     try { history.replaceState(null, '', '#' + m.id); } catch (e) { /* file:// pages can refuse */ }
     render();
+    mount3d(m);
   }
   function render() {
     const r = cur.draw(cur.o, t);
+    if (live && live.S.phase) live.S.phase(t, r);
     slide.value = Math.round(t * 100);
     let pr;
     if (r.vacuum) pr = r.p > PS + 0.85 * (PD - PS) ? 'Pushed above atmosphere to open the exhaust' : 'Deep vacuum on the intake side';

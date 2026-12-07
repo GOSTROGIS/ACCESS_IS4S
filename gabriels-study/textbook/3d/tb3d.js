@@ -129,7 +129,7 @@ export async function mount(el, name, opts = {}) {
     sl.sync = v => { inp.value = v; show(); };   // lets a scene move its own slider, for presets
     (S.sliderBox ||= (() => { const d = document.createElement('div'); d.className = 'tb3d-sliders'; el.appendChild(d); return d; })()).appendChild(w);
   });
-  const pb = btn('❚❚', 'Pause or play the animation', () => { playing = !playing; pb.textContent = playing ? '❚❚' : '▶'; });
+  if (!opts.noPlay) { const pb = btn('❚❚', 'Pause or play the animation', () => { playing = !playing; pb.textContent = playing ? '❚❚' : '▶'; }); }   // pages with their own transport hide this
   const lb = btn('Labels', 'Show or hide labels', () => {
     showLabels = !showLabels; lb.classList.toggle('on', showLabels);
     labels.forEach(o => { o.visible = showLabels; });
@@ -189,7 +189,7 @@ export async function mount(el, name, opts = {}) {
   }
 
   const clock = new THREE.Clock();
-  let t = 0;
+  let t = 0, alive = true;
   const frame = () => {
     const dt = Math.min(clock.getDelta(), 0.05);
     if (visible) {
@@ -198,7 +198,7 @@ export async function mount(el, name, opts = {}) {
       renderer.render(scene, camera);
       labelR.render(scene, camera);
     }
-    if (!render) requestAnimationFrame(frame);
+    if (!render && alive) requestAnimationFrame(frame);
   };
   if (render) {
     // advance the animation to a representative moment, then draw once
@@ -213,7 +213,14 @@ export async function mount(el, name, opts = {}) {
   } else {
     requestAnimationFrame(frame);
   }
-  return { scene, camera, renderer, S };
+  // destroy: stop the loop and give the WebGL context back, for pages that swap scenes in one box
+  const destroy = () => {
+    alive = false;
+    scene.traverse(o => { if (o.geometry) o.geometry.dispose(); });
+    renderer.dispose(); renderer.forceContextLoss();
+    el.innerHTML = '';
+  };
+  return { scene, camera, renderer, S, destroy };
 }
 
 // Page hook: every <img data-scene="name"> becomes a live 3D figure when WebGL works.
