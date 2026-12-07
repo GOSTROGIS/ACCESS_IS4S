@@ -4,7 +4,7 @@ import { openProjects } from './store.mjs';
 const $ = id => document.getElementById(id);
 const frame = $('editor');
 const query = new URLSearchParams(location.search);
-const publicBase = document.documentElement.dataset.distribution === 'pages' ? new URL('./', location.href) : null;
+const publicBase = document.documentElement.dataset.distribution === 'pages' ? new URL(document.documentElement.dataset.appsBase || './', location.href) : null;
 const skill = Object.hasOwn(SKILLS, query.get('skill')) ? query.get('skill') : 'digital';
 const context = SKILLS[skill];
 let store, project, application, installed, currentDocument, pendingDocument;
