@@ -126,6 +126,7 @@ export async function mount(el, name, opts = {}) {
     const show = () => { out.textContent = (sl.fmt ? sl.fmt(+inp.value) : inp.value + (sl.unit || '')); };
     inp.addEventListener('input', () => { S.setSlider(sl.id, +inp.value); show(); });
     show();
+    sl.sync = v => { inp.value = v; show(); };   // lets a scene move its own slider, for presets
     (S.sliderBox ||= (() => { const d = document.createElement('div'); d.className = 'tb3d-sliders'; el.appendChild(d); return d; })()).appendChild(w);
   });
   const pb = btn('❚❚', 'Pause or play the animation', () => { playing = !playing; pb.textContent = playing ? '❚❚' : '▶'; });
