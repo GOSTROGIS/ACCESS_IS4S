@@ -29,6 +29,6 @@
 .tb3d-slider input{width:100%;accent-color:var(--red,#D2181F)}
 .tb3d-slider b{font-variant-numeric:tabular-nums;text-align:right}
 body.render .tb3d-sliders{display:none}
-.tb3d-host.live3d{margin:0 0 .4rem}
+.tb3d-host.live3d{margin:0 0 .4rem;max-width:62rem}
 .tb3d-host.live3d[hidden],.tb3d-flip[hidden]{display:none}
 .tb3d-flip{font:600 .8rem var(--font-body,Arial,sans-serif);padding:.35rem .7rem;border:1px solid var(--line-2,#CFC8C1);border-radius:2rem;background:var(--surface,#FFFFFF);color:var(--ink,#1A1512);cursor:pointer;margin:.25rem 0 .6rem}

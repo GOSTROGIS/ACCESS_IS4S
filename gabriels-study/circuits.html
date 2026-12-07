@@ -8,6 +8,10 @@
 <link rel="stylesheet" href="../brand/site.css">
 <link rel="stylesheet" href="../brand/access-project.css">
 <link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "./textbook/vendor/three/three.module.min.js", "three/addons/": "./textbook/vendor/three/addons/" } }</script>
+<script type="module">import { mount } from './textbook/3d/tb3d.js'; window.TB3D = { mount }; window.dispatchEvent(new Event('tb3d'));</script>
+<script src="live3d.js"></script>
 </head>
 <body>
 <header class="site-head">
@@ -69,15 +73,18 @@ document.addEventListener('DOMContentLoaded', () => {
   const result = (box, ok, lines) => { box.textContent = ''; box.append(el('div', { class: 'why ' + (ok ? 'ok' : 'no') }, [el('p', { text: ok ? 'Right.' : 'Not quite. Here is the working:' }), ...lines.map(t => el('p', { text: t }))])); };
 
   // 1 circuits
-  let cp;
+  let cp, c3d = null;
   const cNew = () => {
     cp = C.circuitProblem();
     const fig = document.getElementById('c-fig'); fig.textContent = ''; fig.append(C.drawCircuit(cp));
+    if (c3d && c3d.live) c3d.live.S.setProblem(cp);
     document.querySelector('#c-tl span').textContent = cp.target.label;
     for (const id of ['c-rt', 'c-it', 'c-t']) document.getElementById(id).value = '';
     document.getElementById('c-out').textContent = '';
   };
   document.getElementById('c-new').addEventListener('click', cNew);
+  // 3D: the same circuit on a trainer board, rebuilt for every new problem
+  c3d = window.Live3D.attach(document.getElementById('c-fig'), 'drill-resistors', { noPlay: true, onLive: v => { if (cp) v.S.setProblem(cp); } });
   document.getElementById('c-check').addEventListener('click', () => {
     const v = id => parseFloat(document.getElementById(id).value);
     const ok = C.close(v('c-rt'), cp.Rt) && C.close(v('c-it'), cp.It) && C.close(v('c-t'), cp.target.value);
