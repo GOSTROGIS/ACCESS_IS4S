@@ -1,0 +1,31 @@
+/* Gabriel's Study: layout on top of brand/site.css */
+.blue-row{display:grid;grid-template-columns:minmax(0,3.2em) minmax(0,1fr) minmax(0,8em);gap:6px 12px;align-items:center;padding:8px 12px;border-top:1px solid var(--line)}
+.blue-row:first-child{border-top:0}
+.blueprint{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);max-width:1100px}
+.blueprint .k{font-family:var(--font-display);font-weight:700;color:var(--red-text)}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar>span{display:block;height:100%;background:var(--gold)}
+.bar.done>span{background:var(--success,#166342)}
+.comp-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px;grid-column:1/-1}
+.comp-list li{display:grid;grid-template-columns:minmax(0,3.5em) minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;font-size:15px}
+.comp-list .q{color:var(--slate);font-size:14px;white-space:nowrap}
+.rate{display:inline-flex;gap:4px}
+.rate button{font:inherit;font-size:13px;padding:3px 8px;border:1px solid var(--line);border-radius:999px;background:var(--surface);cursor:pointer}
+.rate button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.rate button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.readiness{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:8px 0 18px}
+.readiness .big{font-family:var(--font-display);font-size:40px;font-weight:800;line-height:1}
+.readiness .bar{flex:1 1 260px;height:16px}
+.drill{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:16px 18px;max-width:900px;margin:0 0 14px}
+.drill .prompt{font-size:18px;margin:0 0 10px}
+.drill input{font:inherit;font-size:18px;padding:6px 10px;width:12em;border:1px solid var(--line-2,#CFC8C1);border-radius:6px}
+.drill button,.btn{font:inherit;font-weight:700;padding:7px 14px;border-radius:6px;border:0;background:var(--btn,#D2181F);color:#fff;cursor:pointer;margin-left:6px}
+.drill .work{margin-top:10px;color:var(--slate);white-space:pre-wrap;font-family:var(--font-mono,monospace);font-size:15px}
+.ok{color:var(--success,#166342);font-weight:700}.no{color:var(--red-text);font-weight:700}
+.picker{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+.picker button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold)}
+.tasks{list-style:none;padding:0;margin:0;display:grid;gap:6px;max-width:900px}
+.tasks label{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:9px 12px;cursor:pointer}
+.tasks input{margin-top:4px;width:18px;height:18px}
+@media (max-width:640px){.blue-row{grid-template-columns:minmax(0,2.4em) minmax(0,1fr)}.blue-row .bar{grid-column:1/-1}.comp-list li{grid-template-columns:minmax(0,3em) minmax(0,1fr)}.comp-list .rate,.comp-list .q{grid-column:2}}

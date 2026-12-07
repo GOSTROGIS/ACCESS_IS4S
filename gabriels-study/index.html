@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gabriel’s Study · RAC Mechanic Level 1</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../index.html">← IS4S Skills for Success</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Level 1 challenge</h1>
+      <p class="lede">Refrigeration and Air Conditioning Mechanic, Level 1: the exam, the blueprint, and practice for every competency.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<section id="exam"><h2>The Level 1 challenge</h2>
+<dl class="facts">
+<dt>Exam</dt><dd>Level 1 Standardized Level Exam: 100 questions. No code book.<sup><a href="#src-2">[2]</a></sup></dd>
+<dt>Pass mark</dt><dd>70%. Two attempts at most, with at least 30 days between them. No fee.<sup><a href="#src-4">[4]</a></sup><sup><a href="#src-5">[5]</a></sup></dd>
+<dt>Hours to challenge Level 1</dt><dd>1,800 hours of work-based training.<sup><a href="#src-4">[4]</a></sup> Your 6,210 registered hours are the full total the trade asks for.<sup><a href="#src-3">[3]</a></sup></dd>
+<dt>Order</dt><dd>Since August 1, 2026, challengers in compulsory trades write the level exams in sequence: Level 1 first, then 2, then 3.<sup><a href="#src-4">[4]</a></sup></dd>
+<dt>How to apply</dt><dd>Registered apprentice, then a Level Placement Exam Application signed by your sponsor, sent to customerservice@skilledtradesbc.ca. Processing takes about 30 business days.<sup><a href="#src-4">[4]</a></sup></dd>
+<dt>What a pass gives you</dt><dd>Credit for Level 1 technical training (180 hours).<sup><a href="#src-3">[3]</a></sup><sup><a href="#src-5">[5]</a></sup></dd>
+</dl></section>
+<section id="ready"><h2>Readiness</h2>
+<p class="section-note">Rate each competency below. Readiness weights your ratings by how many exam questions each competency carries.</p>
+<div class="readiness"><span class="big" id="ready-pct">0%</span><div class="bar" id="ready-bar"><span style="width:0%"></span></div><span id="ready-note"></span></div>
+</section>
+<section id="blueprint"><h2>The exam blueprint</h2>
+<p class="section-note">Questions per line and competency, from the SkilledTradesBC Level 1 breakdown. Open a competency to study its objectives and tick off its learning tasks.<sup><a href="#src-2">[2]</a></sup></p>
+<div class="blueprint" id="bp"></div></section>
+<section id="activities"><h2>Activities</h2><div class="grid">
+<article class="card gold"><h3><a href="drills.html">Calculation drills</a></h3><p>Endless generated problems with worked answers: temperature, absolute pressure, heat units, tank capacity, Ohm’s law, series and parallel, gas laws, sensible and latent heat, Pascal, offsets and Pythagoras.</p><ul class="links"><li><a href="drills.html">Open</a></li></ul></article>
+</div></section>
+<section id="sources"><h2>Sources</h2><ol class="sources" id="src"></ol></section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el, rater, readiness } = window.Study;
+  const D = window.RAC1;
+  function refresh() {
+    const p = readiness();
+    document.getElementById('ready-pct').textContent = p + '%';
+    document.querySelector('#ready-bar span').style.width = p + '%';
+    document.getElementById('ready-bar').classList.toggle('done', p >= 70);
+    document.getElementById('ready-note').textContent = p >= 70 ? 'At or above the 70% pass line.' : (70 - p) + ' points below the 70% pass line.';
+  }
+  const bp = document.getElementById('bp');
+  for (const l of D.lines) {
+    const q = l.competencies.reduce((s, c) => s + c.questions, 0);
+    const row = el('div', { class: 'blue-row' }, [
+      el('span', { class: 'k', text: l.id }),
+      el('strong', { text: l.name }),
+      el('span', { class: 'q', text: q + (q === 1 ? ' question' : ' questions') }),
+    ]);
+    const list = el('ul', { class: 'comp-list' });
+    for (const c of l.competencies) {
+      list.append(el('li', {}, [
+        el('span', { class: 'k', text: c.id }),
+        el('a', { href: 'competency.html?c=' + c.id, text: c.name }),
+        el('span', { class: 'q', text: c.questions + ' Q' }),
+        rater(c.id, refresh),
+      ]));
+    }
+    row.append(list);
+    bp.append(row);
+  }
+  const src = document.getElementById('src');
+  D.meta.sources.forEach((s, i) => src.append(el('li', { id: 'src-' + (i + 1) }, [el('a', { href: s.url, text: s.label }), document.createTextNode('. Checked ' + D.meta.checked + '.')])));
+  refresh();
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+</body>
+</html>

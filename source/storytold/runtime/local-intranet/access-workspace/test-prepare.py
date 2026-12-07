@@ -71,6 +71,7 @@ class ContextLinks(unittest.TestCase):
                 'index.html': 'Skills',
                 'processing-tools/?skill=digital&app=wordcraft': 'Processing Tools',
                 'assistant/public/': 'AI assistant',
+                'gabriels-study/': 'Gabriel’s Study',
             })
             self.assertIn('data-skill="writing" data-application="wordcraft"', writing)
             self.assertIn('>Learn</a>', writing)

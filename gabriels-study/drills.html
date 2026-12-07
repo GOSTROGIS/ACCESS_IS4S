@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculation drills · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Calculation drills</h1>
+      <p class="lede">Generated Level 1 calculations with worked answers: C1 Apply mathematics and science and E1 Use the principles of electricity.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<p class="about">Pick topics, then work each problem on your calculator. Answers within 1% count as right. Every answer shows the worked steps.</p>
+<div class="picker" id="pick" role="group" aria-label="Topics"></div>
+<p><span id="score">0 right of 0</span></p>
+<div id="drills"></div>
+<p><button class="btn" id="more" type="button">Five more problems</button></p>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el } = window.Study;
+  const D = window.Drills;
+  const groups = { math: ['temperature', 'gauge and absolute pressure', 'tank capacity', 'piping offsets', 'Pythagoras', 'pressure and force', 'gas laws'],
+                   electrical: ['Ohm’s law and power', 'series and parallel resistance'],
+                   heat: ['heat energy units', 'sensible and latent heat', 'gas laws'] };
+  const on = new Set(groups[location.hash.slice(1)] || D.topics);
+  const pick = document.getElementById('pick');
+  for (const t of D.topics) {
+    const b = el('button', { type: 'button', 'aria-pressed': String(on.has(t)), text: t });
+    b.addEventListener('click', () => { on.has(t) ? on.delete(t) : on.add(t); if (!on.size) on.add(t); b.setAttribute('aria-pressed', String(on.has(t))); });
+    pick.append(b);
+  }
+  let right = 0, tried = 0;
+  const score = () => document.getElementById('score').textContent = right + ' right of ' + tried;
+  function add() {
+    const p = D.make([...on][Math.floor(Math.random() * on.size)]);
+    const inp = el('input', { type: 'text', inputmode: 'decimal', 'aria-label': 'Your answer in ' + p.unit });
+    const res = el('span', { 'aria-live': 'polite' });
+    const work = el('div', { class: 'work', hidden: '' });
+    const go = el('button', { type: 'button', text: 'Check' });
+    let done = false;
+    function check() {
+      if (done) return;
+      const v = parseFloat(inp.value.replace(/,/g, ''));
+      if (isNaN(v)) { res.textContent = ' Type a number.'; return; }
+      done = true; tried++;
+      const ok = Math.abs(v - p.answer) <= Math.abs(p.answer) * 0.01 + 1e-9;
+      if (ok) right++;
+      res.className = ok ? 'ok' : 'no';
+      res.textContent = ok ? ' Right.' : ' Not quite.';
+      work.textContent = p.work; work.hidden = false; score();
+    }
+    go.addEventListener('click', check);
+    inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+    document.getElementById('drills').append(el('div', { class: 'drill' }, [
+      el('p', { class: 'section-note', text: p.topic }), el('p', { class: 'prompt', text: p.prompt }),
+      inp, el('span', { text: ' ' + p.unit + ' ' }), go, res, work]));
+  }
+  document.getElementById('more').addEventListener('click', () => { for (let i = 0; i < 5; i++) add(); });
+  for (let i = 0; i < 5; i++) add();
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="drills.js"></script>
+</body>
+</html>

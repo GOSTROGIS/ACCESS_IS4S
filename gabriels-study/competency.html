@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Competency · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Study a competency</h1>
+      <p class="lede">Objectives, learning tasks and practice for one Level 1 competency.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<p class="crumb"><a href="index.html">← All Level 1 competencies</a></p>
+<section><h2 id="c-title">Competency</h2><p class="section-note" id="c-meta"></p>
+<p id="c-rate"></p>
+<h3>Objectives</h3><ul id="c-obj"></ul>
+<h3>Learning tasks</h3><p class="section-note">Tick each task when you can explain it without notes.</p><ul class="tasks" id="c-tasks"></ul>
+<div id="c-extra"></div>
+<p class="section-note">Objectives and tasks are from the SkilledTradesBC program outline. <a href="https://skilledtradesbc.ca/media/2710/download">Open the outline</a> for the full content list.</p>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el, rater, state, save } = window.Study;
+  const id = new URLSearchParams(location.search).get('c') || 'A1';
+  let line, comp;
+  for (const l of window.RAC1.lines) for (const c of l.competencies) if (c.id === id) { line = l; comp = c; }
+  if (!comp) { document.getElementById('c-title').textContent = 'Competency not found'; return; }
+  document.title = comp.id + ' ' + comp.name + ' · Gabriel’s Study';
+  document.getElementById('c-title').textContent = comp.id + ' · ' + comp.name;
+  document.getElementById('c-meta').textContent = 'Line ' + line.id + ', ' + line.name + '. ' + comp.questions + ' of 100 exam questions.';
+  document.getElementById('c-rate').append('How well do you know it? ', rater(comp.id));
+  const ob = document.getElementById('c-obj');
+  comp.objectives.forEach(o => ob.append(el('li', { text: o })));
+  const tk = document.getElementById('c-tasks');
+  comp.tasks.forEach((t, i) => {
+    const key = comp.id + '.' + i;
+    const box = el('input', { type: 'checkbox' });
+    box.checked = !!state.tasks[key];
+    box.addEventListener('change', () => { state.tasks[key] = box.checked; save(); });
+    tk.append(el('li', {}, [el('label', {}, [box, el('span', { text: t })])]));
+  });
+  const drills = { C1: 'math', E1: 'electrical', C6: 'heat' };
+  if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+</body>
+</html>

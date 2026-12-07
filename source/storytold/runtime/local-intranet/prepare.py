@@ -126,7 +126,8 @@ def browser_links(site, apps, include_learners=True):
                        'aria-label="Learning and tools">'
                        '<a href="index.html" aria-current="page">Skills</a>'
                        '<a data-tools-link href="processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a>'
-                       '<a data-assistant-link href="assistant/public/">AI assistant</a></nav>')
+                       '<a data-assistant-link href="assistant/public/">AI assistant</a>'
+                       '<a href="gabriels-study/">Gabriel’s Study</a></nav>')
         else:
             practice = '<a href="storytold-labs.md">Practice guide</a>' if page.endswith('visual-studio/index.html') else ''
             navigation = ('<nav id="access-studio" class="access-learning-tabs" aria-label="Learning and tools" '
