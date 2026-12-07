@@ -98,7 +98,7 @@ export default function (ctx) {
     noFloor: true,
     sliders,
     setSlider(id, v) { if (id === 'te') te = v; if (id === 'tc') tc = v; if (id === 'sh') sh = v; if (id === 'sc') sc = v; build(); },
-    modes: [{ id: 'base', label: 'Saturated' }, { id: 'sub', label: '10 K subcooling' }, { id: 'sh', label: '10 K superheat' }, { id: 'low', label: 'Suction -20°C' }, { id: 'high', label: 'Condensing 50°C' }],
+    modes: [{ id: 'base', label: 'Saturated' }, { id: 'sub', label: '10 K subcooling' }, { id: 'sh', label: '10 K superheat' }, { id: 'low', label: 'Suction -20°C' }, { id: 'high', label: 'Condensing 50°C' }, { id: 'c6', label: '5 K superheat and subcooling' }],
     setMode(id) { [te, tc, sh, sc] = presets[id]; sliders.forEach((s, i) => { if (s.sync) s.sync([te, tc, sh, sc][i]); }); build(); },
     legend: [['hg', 'Hot gas'], ['hc', 'Condensing'], ['hl', 'Liquid'], ['mix', 'Liquid and flash gas'], ['lv', 'Suction vapour']],
     update(dt) { if (flowG) flowG.userData.update(dt); },
