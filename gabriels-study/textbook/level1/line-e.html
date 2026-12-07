@@ -232,6 +232,31 @@ control, so any one of them can stop it.</p>
 </ul>
 <p>Loads are wired in parallel so each gets full voltage and can run on
 its own.</p>
+<p>The trainer board below puts both circuits side by side with three
+identical 100 W, 120 V lamps. Each lamp is treated as a fixed resistance
+of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msup><mi>E</mi><mn>2</mn></msup><mo>÷</mo><mi>P</mi><mo>=</mo><msup><mn>120</mn><mn>2</mn></msup><mo>÷</mo><mn>100</mn><mo>=</mo><mn>144</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">R = E^2 \div P = 120^2 \div 100 = 144\ \Omega</annotation></semantics></math>.
+In the series string the three lamps share the supply:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>120</mn><mo>÷</mo><mn>432</mn><mo>=</mo><mn>0.28</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">I = 120 \div 432 = 0.28\ \text{A}</annotation></semantics></math>,
+each lamp gets 40 V and gives only 11 W, so the three glow dull orange.
+In the parallel bank each lamp gets the full 120 V, draws 0.83 A and
+gives its full 100 W, and the clamp meter on the supply lead reads the
+sum, 2.50 A. The gold dots show conventional current, and they move
+faster where more amperes flow, so you can watch the current split at
+each branch and join again on the return. In the live figure, remove
+lamp 2: the series string goes dark because its only path is open, while
+the parallel bank keeps two lamps lit and the total drops to 1.67 A. A
+real tungsten filament has a lower resistance when it is cool, so the
+dim series lamps draw somewhat more than this fixed-resistance model
+predicts.</p>
+<figure id="fig:e1-sp-3d">
+<img src="figs3d/e1-series-parallel.png" style="width:100.0%"
+data-scene="e1-series-parallel"
+alt="Series and parallel lamp circuits on a 120 V trainer board. Gold dots show conventional current, and their speed follows the amperes in each part of the circuit." />
+<figcaption aria-hidden="true">Series and parallel lamp circuits on a
+120 V trainer board. Gold dots show conventional current, and their
+speed follows the amperes in each part of the circuit.</figcaption>
+</figure>
 <div class="example box">
 <p><strong>Worked example 2. Series.</strong> Resistors of 10 Ω, 20 Ω
 and 30 Ω are in series across 120 V. Find the total resistance, current,
@@ -1166,6 +1191,26 @@ alt="Three wire start-stop control. The holding contact keeps the coil energized
 <figcaption aria-hidden="true">Three wire start-stop control. The
 holding contact keeps the coil energized after the start button is
 released.</figcaption>
+</figure>
+<p>The same circuit built on a trainer board shows why it is called
+three-wire control. Follow the control rung from L1: through the
+overload contact, through the STOP button, then through either the START
+button or the holding contact beside it, through coil M and back on the
+neutral. Hold START and the coil pulls in, which closes both the main
+contacts (the motor starts) and the holding contact. Release START and
+the current simply takes the other path, through the holding contact, so
+the coil stays energized. Press STOP, or let the overload trip, and the
+rung opens. The coil drops out, the holding contact opens with it, and
+the motor stays off even when the button is released or the power comes
+back. That last point is the safety reason for three-wire control: after
+a power failure the motor does not restart by itself.</p>
+<figure id="fig:e3-startstop-3d">
+<img src="figs3d/e3-start-stop-running.png" style="width:100.0%"
+data-scene="e3-start-stop" data-mode="running"
+alt="Three-wire start-stop control on a trainer board, shown running. The current reaches coil M through the holding contact because START has been released." />
+<figcaption aria-hidden="true">Three-wire start-stop control on a
+trainer board, shown running. The current reaches coil M through the
+holding contact because START has been released.</figcaption>
 </figure>
 </section>
 <section id="e3-line-voltage" class="level3">

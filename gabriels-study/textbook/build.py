@@ -194,7 +194,7 @@ def render_scenes(level, force=False):
     root = HERE / f'level{level}'
     out = root / 'figs3d'
     out.mkdir(exist_ok=True)
-    engine = max((HERE / '3d' / f).stat().st_mtime for f in ('tb3d.js', 'parts.js'))
+    engine = max((HERE / '3d' / f).stat().st_mtime for f in ('tb3d.js', 'parts.js', 'eparts.js'))
     jobs = []
     for f in sorted((root / 'src').glob('*.md')):
         for scene, mode in re.findall(r'scene=([\w-]+)(?:\s+mode=([\w-]+))?', f.read_text(encoding='utf-8')):
