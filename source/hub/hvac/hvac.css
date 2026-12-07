@@ -1,0 +1,16 @@
+/* HVAC trades math tab. Blue = low pressure, red = high pressure, as in the HVAC/R Lab. */
+.hv-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.hv-card h3{margin:0 0 4px}
+.hv-formula{font:600 15px var(--f-mono);background:var(--gold-soft);border-left:4px solid var(--gold);padding:6px 10px;border-radius:4px;margin:6px 0}
+.hv-q{margin:8px 0}
+.hv-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hv-row input{font:600 16px var(--f-body);padding:8px 10px;border:1.5px solid var(--line-2);border-radius:6px;width:9em;min-height:44px;background:var(--surface);color:var(--ink)}
+.hv-unit{font-weight:600;color:var(--muted)}
+.hv-fb{font-weight:600;min-height:1.4em;margin:8px 0 0}
+.hv-fb.ok{color:var(--ok-ink)}
+.hv-fb.no{color:var(--no-ink)}
+.hv-work{background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:8px 8px 8px 30px;margin:8px 0;font-family:var(--f-mono)}
+.hv-note{font-family:var(--f-body);color:var(--muted)}
+.hv-link{margin:8px 0 0;font-size:14px}
+.hv-lohi{display:inline-block;width:26px;height:10px;border-radius:2px;vertical-align:middle;margin:0 4px 0 10px}
+.hv-lohi.lo{background:#16338C}.hv-lohi.hi{background:#D2181F}

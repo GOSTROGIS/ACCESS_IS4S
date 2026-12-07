@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="../conops/base.css">
+<link rel="stylesheet" href="hvac.css">
+</head>
+<body>
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}window.addEventListener("message",function(e){var d=e.data;if(d&&d.shell==="zoom"&&typeof d.z==="number"){document.documentElement.style.zoom=String(d.z)}})</script>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-text">
+      <p class="eyebrow">Indigenous Skills4Success · Numeracy · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>HVAC Trades Math</h1>
+      <p class="lead">The formulas on the refrigeration mechanic formula sheet, with new numbers every time and the working shown. In the diagrams, <span class="hv-lohi lo"></span>blue is low pressure and <span class="hv-lohi hi"></span>red is high pressure.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="bar" aria-label="Progress and controls">
+    <div class="meter">
+      <div class="meter-label"><span>Your progress on this device</span><span><b id="hv-n">0</b> of <span id="hv-total">0</span> formulas right at least once</span></div>
+      <div class="track" aria-hidden="true"><div class="fill" id="hv-fill"></div></div>
+    </div>
+    <div class="ctrls">
+      <button class="btn" id="hv-reset" type="button">Reset progress</button>
+    </div>
+  </section>
+
+  <p class="howto">Type numbers like <code>32,400</code> or <code>8.4</code>. Answers within half a percent are marked right. See the machines move in the <a data-rel="../hvac-lab/index.html" href="../../../skills/numeracy/hvac-lab/index.html">HVAC/R Lab</a>, and study each competency in <a data-rel="../../../gabriels-study/index.html" href="../../../gabriels-study/index.html">Gabriel’s Study</a>.</p>
+
+  <div id="hv-tasks"></div>
+
+  <section class="part" aria-labelledby="hv-src">
+    <h2 id="hv-src">Sources</h2>
+    <ul>
+      <li>SkilledTradesBC refrigeration and air conditioning mechanic formula sheet and acronym sheets (exam reference material).</li>
+      <li><a href="https://skilledtradesbc.ca/media/2710/download" target="_blank" rel="noopener">SkilledTradesBC Refrigeration and Air Conditioning Mechanic Program Outline</a>.</li>
+      <li>Litres to US gallons uses 3.785 L per US gallon. The formula sheet line “L → USG 0.2200” is the imperial gallon factor, so it is not used here.</li>
+    </ul>
+  </section>
+</main>
+<script src="hvac.js"></script>
+</body>
+</html>

@@ -61,6 +61,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const cyc = { F1: '#heatpump', F2: '#cycle' };
   if (cyc[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'cycle.html' + cyc[comp.id], text: 'Cycle and heat pump activity' })]));
   if (acts[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'circuits.html' + acts[comp.id], text: 'Electrical activities' })]));
+  const lab = { B4: 'vacuum', C6: 'oil', C8: 'recip', F1: 'scroll', H1: 'centpump', L1: 'vacuum' };
+  if (lab[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: '../skills/numeracy/hvac-lab/index.html#' + lab[comp.id], text: 'Pumps and compressors in the HVAC/R Lab' })]));
+  if (['C1', 'E1', 'F2', 'H1', 'B5'].includes(comp.id)) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: '../skills/numeracy/hub/#hvac', text: 'HVAC trades math in the Numeracy Hub' })]));
   if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
 });
 </script>
