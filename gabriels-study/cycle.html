@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refrigeration cycle and heat pump · Gabriel’s Study</title>
+<link rel="icon" href="../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../brand/site.css">
+<link rel="stylesheet" href="../brand/access-project.css">
+<link rel="stylesheet" href="study.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../index.html"><img class="lockup" src="../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="index.html">← Gabriel’s Study</a></p>
+      <p class="eyebrow">Gabriel’s Study · Refrigeration and Air Conditioning Mechanic</p>
+      <h1>Refrigeration cycle and heat pump</h1>
+      <p class="lede">Line F: tap the parts of the cycle, then run a heat pump through cooling, heating and defrost.</p>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
+<section class="section" id="cycle">
+<h2>1 · The refrigeration cycle</h2>
+<p class="section-note">F2. Tap a part or a numbered point.</p>
+<p class="key"><span style="--k:var(--red)">High pressure vapour</span><span style="--k:var(--gold)">High pressure liquid</span><span style="--k:var(--slate)">Low pressure</span></p>
+<div id="cy-fig"></div>
+<div id="cy-info" class="drill" aria-live="polite"><p class="prompt">Tap the compressor, a coil, the metering device or a point.</p></div>
+<h3>Name the point</h3>
+<div id="cy-quiz"></div>
+<p><button class="btn" id="cy-next" type="button">Next</button> <span id="cy-score"></span></p>
+</section>
+
+<section class="section" id="heatpump">
+<h2>2 · Heat pump modes</h2>
+<p class="section-note">F1. Pick a mode, read the diagram, then answer.</p>
+<div class="picker" id="hp-mode" role="group" aria-label="Mode"></div>
+<p class="key"><span style="--k:var(--red)">Hot gas</span><span style="--k:var(--gold)">Liquid</span><span style="--k:var(--slate)">Suction</span></p>
+<div id="hp-fig"></div>
+<dl class="facts" id="hp-facts"></dl>
+<div id="hp-quiz"></div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const { el } = window.Study;
+  const Y = window.Cycle;
+  const info = document.getElementById('cy-info');
+  const show = (kind, key) => {
+    info.textContent = '';
+    if (kind === 'part') { const [n, t] = Y.PARTS[key]; info.append(el('p', { class: 'prompt', text: n }), el('p', { text: t })); }
+    else { const p = Y.POINTS[key]; info.append(el('p', { class: 'prompt', text: 'Point ' + p.n + ': ' + p.name }), el('p', { text: p.state })); }
+  };
+  document.getElementById('cy-fig').append(Y.drawCycle(show));
+
+  const choices = (box, q, options, answer, why, done) => {
+    box.textContent = '';
+    const card = el('div', { class: 'drill' }, [el('p', { class: 'prompt', text: q })]);
+    const w = el('p', { class: 'why', hidden: '' });
+    const opts = el('div', { class: 'picker', role: 'group', 'aria-label': 'Answers' });
+    for (const o of options) {
+      const b = el('button', { type: 'button', text: o });
+      b.addEventListener('click', () => {
+        if (card.dataset.done) return; card.dataset.done = '1';
+        const ok = o === answer;
+        opts.querySelectorAll('button').forEach(x => { if (x.textContent === answer) x.setAttribute('aria-pressed', 'true'); });
+        if (!ok) b.classList.add('wrong');
+        w.textContent = (ok ? 'Right. ' : 'The answer is ' + answer + '. ') + why;
+        w.className = 'why ' + (ok ? 'ok' : 'no'); w.hidden = false;
+        if (done) done(ok);
+      });
+      opts.append(b);
+    }
+    card.append(opts, w); box.append(card);
+  };
+
+  let right = 0, tried = 0;
+  const cyNext = () => {
+    const p = Y.POINTS[Math.floor(Math.random() * 4)];
+    choices(document.getElementById('cy-quiz'), 'Where is the refrigerant: ' + p.state.toLowerCase() + '?',
+      Y.POINTS.map(x => 'Point ' + x.n + ' · ' + x.name), 'Point ' + p.n + ' · ' + p.name,
+      'Follow the flow: compressor (1), condenser (2), metering device (3), evaporator (4).',
+      ok => { tried++; if (ok) right++; document.getElementById('cy-score').textContent = right + ' right of ' + tried; });
+  };
+  document.getElementById('cy-next').addEventListener('click', cyNext);
+  cyNext();
+
+  const modeBox = document.getElementById('hp-mode');
+  const setMode = mode => {
+    modeBox.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === mode)));
+    const fig = document.getElementById('hp-fig'); fig.textContent = ''; fig.append(Y.drawHeatPump(mode));
+    const m = Y.MODES[mode];
+    const facts = document.getElementById('hp-facts'); facts.textContent = '';
+    for (const [k, v] of [['Reversing valve', m.valve], ['Indoor coil', m.indoor], ['Outdoor coil', m.outdoor], ['Outdoor fan', m.ofan], ['Auxiliary heat', m.aux]])
+      facts.append(el('dt', { text: k }), el('dd', { text: v }));
+    const qbox = document.getElementById('hp-quiz'); qbox.textContent = '';
+    for (const q of Y.HP_QUESTIONS(mode)) { const d = el('div'); qbox.append(d); choices(d, q.q, q.o, q.a, q.why); }
+  };
+  for (const [m, t] of [['cooling', 'Cooling'], ['heating', 'Heating'], ['defrost', 'Defrost']]) {
+    const b = el('button', { type: 'button', text: t, 'data-m': m }); b.addEventListener('click', () => setMode(m)); modeBox.append(b);
+  }
+  setMode('cooling');
+});
+</script>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
+  </div>
+</footer>
+<script src="level1-data.js"></script>
+<script src="study.js"></script>
+<script src="cycle.js"></script>
+</body>
+</html>

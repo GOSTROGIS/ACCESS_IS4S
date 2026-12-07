@@ -2903,5 +2903,1145 @@ window.RAC1Q=[
 "Holds the wire to the wall"
 ],
 "why": "Some types also hold a sealant for wet locations."
+},
+{
+"id": "F1-01",
+"c": "F1",
+"q": "In heating mode, the outdoor coil of an air-to-air heat pump acts as the:",
+"o": [
+"Evaporator",
+"Condenser",
+"Receiver",
+"Accumulator"
+],
+"why": "It absorbs heat from the outdoor air. The indoor coil is the condenser and gives heat to the house."
+},
+{
+"id": "F1-02",
+"c": "F1",
+"q": "In cooling mode, the indoor coil of a heat pump acts as the:",
+"o": [
+"Evaporator",
+"Condenser",
+"Compressor",
+"Reversing valve"
+],
+"why": "It absorbs heat from the house, the same as an air conditioner."
+},
+{
+"id": "F1-03",
+"c": "F1",
+"q": "The four-way reversing valve:",
+"o": [
+"Changes the direction of refrigerant flow through the coils",
+"Changes the direction of the compressor",
+"Meters refrigerant into the evaporator",
+"Stores refrigerant"
+],
+"why": "The compressor always pumps the same way. The valve swaps which coil gets the hot gas."
+},
+{
+"id": "F1-04",
+"c": "F1",
+"q": "On a reversing valve, the single tube on one side connects to the:",
+"o": [
+"Compressor discharge",
+"Compressor suction",
+"Indoor coil",
+"Outdoor coil"
+],
+"why": "On the three-tube side, the middle tube is the suction to the compressor and the outer two go to the coils."
+},
+{
+"id": "F1-05",
+"c": "F1",
+"q": "A heat pump that cools fine but will not heat probably has:",
+"o": [
+"A reversing valve stuck in the cooling position",
+"A valve stuck in heating",
+"Too much airflow",
+"A clean coil"
+],
+"why": "Check the coil voltage, the solenoid and the valve slide."
+},
+{
+"id": "F1-06",
+"c": "F1",
+"q": "On a thermostat, the O terminal energizes the reversing valve in:",
+"o": [
+"Cooling",
+"Heating",
+"Defrost only",
+"Fan only"
+],
+"why": "Some manufacturers use B instead, which energizes it in heating. Check the equipment."
+},
+{
+"id": "F1-07",
+"c": "F1",
+"q": "During defrost, a heat pump:",
+"o": [
+"Switches to cooling mode and stops the outdoor fan, so hot gas melts frost off the outdoor coil",
+"Shuts off the compressor",
+"Runs the outdoor fan faster",
+"Bypasses the outdoor coil"
+],
+"why": "Auxiliary heat usually comes on so cold air is not blown into the house."
+},
+{
+"id": "F1-08",
+"c": "F1",
+"q": "Check valves in a heat pump are used to:",
+"o": [
+"Let refrigerant bypass the metering device that is not in use for that mode",
+"Stop the compressor",
+"Reverse the fan",
+"Measure flow"
+],
+"why": "Each coil has a metering device that only works in one flow direction."
+},
+{
+"id": "F1-09",
+"c": "F1",
+"q": "A heat pump’s coefficient of performance (COP) is:",
+"o": [
+"Heat delivered ÷ energy used to run it",
+"Energy used ÷ heat delivered",
+"Always less than 1",
+"The same as SEER"
+],
+"why": "A COP above 1 means it moves more heat than the electrical energy it uses."
+},
+{
+"id": "F1-10",
+"c": "F1",
+"q": "As outdoor temperature falls, a heat pump’s heating capacity:",
+"o": [
+"Drops",
+"Rises",
+"Stays the same",
+"Doubles"
+],
+"why": "There is less heat to absorb and the compressor moves less refrigerant mass."
+},
+{
+"id": "F2-01",
+"c": "F2",
+"q": "Refrigeration is:",
+"o": [
+"The removal of heat from a space or substance",
+"Adding cold to a space",
+"Making air colder by adding refrigerant",
+"Compressing air"
+],
+"why": "Cold is only the absence of heat."
+},
+{
+"id": "F2-02",
+"c": "F2",
+"q": "In an open refrigeration cycle, the refrigerant is:",
+"o": [
+"Used once and released, such as dry ice or liquid nitrogen",
+"Recovered and reused",
+"Recompressed",
+"Condensed"
+],
+"why": "A closed cycle reuses the refrigerant in a sealed system."
+},
+{
+"id": "F2-03",
+"c": "F2",
+"q": "On a pressure enthalpy chart, the area inside the dome is:",
+"o": [
+"A mixture of liquid and vapour (saturated)",
+"Subcooled liquid",
+"Superheated vapour",
+"Solid"
+],
+"why": "Left of the dome is subcooled liquid. Right of the dome is superheated vapour."
+},
+{
+"id": "F2-04",
+"c": "F2",
+"q": "On a PE chart, the metering device is shown as a:",
+"o": [
+"Vertical line, because enthalpy stays the same",
+"Horizontal line",
+"Line sloping up and right",
+"Curve around the dome"
+],
+"why": "Pressure drops with no heat added or removed."
+},
+{
+"id": "F2-05",
+"c": "F2",
+"q": "Superheat is:",
+"o": [
+"The temperature of a vapour above its saturation temperature at that pressure",
+"The temperature of a liquid below saturation",
+"The discharge temperature",
+"The difference between condenser and evaporator"
+],
+"why": "Superheat at the evaporator outlet shows the coil is fully fed but not flooded."
+},
+{
+"id": "F2-06",
+"c": "F2",
+"q": "Subcooling is:",
+"o": [
+"The temperature of a liquid below its saturation temperature at that pressure",
+"The temperature above saturation",
+"The suction temperature",
+"The outdoor temperature"
+],
+"why": "Subcooled liquid reaches the metering device with no flash gas."
+},
+{
+"id": "F2-07",
+"c": "F2",
+"q": "The refrigeration effect is the:",
+"o": [
+"Heat absorbed per pound of refrigerant in the evaporator",
+"Total heat rejected by the condenser",
+"Work done by the compressor",
+"Pressure drop in the liquid line"
+],
+"why": "On a PE chart it is the enthalpy leaving the evaporator minus the enthalpy entering it."
+},
+{
+"id": "F2-08",
+"c": "F2",
+"q": "The condenser rejects:",
+"o": [
+"The heat absorbed in the evaporator plus the heat of compression",
+"Only the heat of compression",
+"Only the evaporator heat",
+"No heat"
+],
+"why": "That is why the condenser is larger than the evaporator load."
+},
+{
+"id": "F2-09",
+"c": "F2",
+"q": "Lowering the suction pressure, with everything else the same:",
+"o": [
+"Raises the compression ratio and lowers capacity",
+"Raises capacity",
+"Lowers the discharge temperature",
+"Has no effect"
+],
+"why": "Lower density suction gas means less refrigerant mass per stroke."
+},
+{
+"id": "F2-10",
+"c": "F2",
+"q": "A suction line heat exchanger:",
+"o": [
+"Subcools the liquid and superheats the suction vapour",
+"Adds refrigerant",
+"Removes oil",
+"Cools the compressor motor directly"
+],
+"why": "Warm liquid gives heat to the cold suction line."
+},
+{
+"id": "G1-01",
+"c": "G1",
+"q": "When working alone in BC, the employer must have:",
+"o": [
+"A check-in procedure at set intervals",
+"No procedure",
+"Only a phone",
+"A second worker on site at all times"
+],
+"why": "WorkSafeBC requires a check-in system for workers in isolation."
+},
+{
+"id": "G1-02",
+"c": "G1",
+"q": "A fire watch is required:",
+"o": [
+"During and after hot work, to catch smouldering fires",
+"Only at night",
+"Only in the rain",
+"Before work starts only"
+],
+"why": "Sparks can smoulder unseen in walls and debris."
+},
+{
+"id": "G1-03",
+"c": "G1",
+"q": "When a delivery arrives on site, you should first:",
+"o": [
+"Check it against the packing slip and inspect it for damage",
+"Sign for it without looking",
+"Install it immediately",
+"Leave it outside"
+],
+"why": "Report shortages and damage before signing."
+},
+{
+"id": "G1-04",
+"c": "G1",
+"q": "Before starting work in a new site, you should locate:",
+"o": [
+"Eye wash stations, fire extinguishers, first aid, escape routes and isolation points",
+"Only the parking",
+"Only the washroom",
+"Only the lunch room"
+],
+"why": "Knowing them before an emergency saves time."
+},
+{
+"id": "G2-01",
+"c": "G2",
+"q": "An oversized suction line can:",
+"o": [
+"Fail to carry oil back up risers to the compressor",
+"Cause too much pressure drop",
+"Starve the evaporator",
+"Raise head pressure"
+],
+"why": "The vapour velocity is too low to move oil."
+},
+{
+"id": "G2-02",
+"c": "G2",
+"q": "An undersized suction line causes:",
+"o": [
+"High pressure drop and lost capacity",
+"Better oil return with no downside",
+"Lower compression ratio",
+"Higher suction pressure at the compressor"
+],
+"why": "Pressure drop lowers the pressure the compressor sees."
+},
+{
+"id": "G2-03",
+"c": "G2",
+"q": "A trap at the bottom of a suction riser:",
+"o": [
+"Collects oil so the vapour can carry it up the riser",
+"Stops refrigerant flow",
+"Holds liquid refrigerant for the compressor",
+"Replaces the filter drier"
+],
+"why": "Oil builds in the trap until the gas lifts it."
+},
+{
+"id": "G2-04",
+"c": "G2",
+"q": "Horizontal suction lines should be pitched:",
+"o": [
+"Toward the compressor",
+"Away from the compressor",
+"Level only",
+"Upward to the evaporator"
+],
+"why": "This helps oil drain back to the compressor."
+},
+{
+"id": "G2-05",
+"c": "G2",
+"q": "A filter drier is installed in the:",
+"o": [
+"Liquid line",
+"Discharge line only",
+"Condenser",
+"Suction riser trap"
+],
+"why": "It catches moisture and debris before the metering device. Suction line driers are used for cleanup after a burnout."
+},
+{
+"id": "G2-06",
+"c": "G2",
+"q": "A sight glass with a moisture indicator is usually placed:",
+"o": [
+"In the liquid line after the filter drier",
+"In the suction line",
+"On the compressor",
+"Before the condenser"
+],
+"why": "Bubbles can mean low charge or flash gas. The indicator colour shows moisture."
+},
+{
+"id": "G2-07",
+"c": "G2",
+"q": "A receiver:",
+"o": [
+"Stores liquid refrigerant leaving the condenser",
+"Compresses vapour",
+"Measures superheat",
+"Removes oil"
+],
+"why": "It allows for charge changes and pump down."
+},
+{
+"id": "G2-08",
+"c": "G2",
+"q": "Head pressure control is needed on air-cooled systems in cold weather because:",
+"o": [
+"Head pressure falls too low to feed the metering device properly",
+"Head pressure rises too high",
+"The compressor stops",
+"Oil freezes"
+],
+"why": "Common methods are fan cycling and flooding the condenser with liquid."
+},
+{
+"id": "G2-09",
+"c": "G2",
+"q": "A medium temperature refrigeration system typically keeps product:",
+"o": [
+"Just above freezing, such as in a walk-in cooler",
+"Frozen solid",
+"At room temperature",
+"Above 30 °C"
+],
+"why": "Low temperature systems are for freezers."
+},
+{
+"id": "G2-10",
+"c": "G2",
+"q": "Equipment must be set level because:",
+"o": [
+"Oil return, drainage and compressor operation depend on it",
+"It looks better",
+"It reduces the charge",
+"It speeds up evacuation"
+],
+"why": "Follow the manufacturer’s levelling and clearance requirements."
+},
+{
+"id": "H1-01",
+"c": "H1",
+"q": "Of copper water tube types K, L and M, the one with the thickest wall is:",
+"o": [
+"Type K",
+"Type L",
+"Type M",
+"They are all the same"
+],
+"why": "Type M has the thinnest wall."
+},
+{
+"id": "H1-02",
+"c": "H1",
+"q": "ACR copper tubing is sized by its:",
+"o": [
+"Outside diameter",
+"Inside diameter",
+"Nominal size",
+"Weight"
+],
+"why": "Water tube uses nominal size, which is 1/8 in less than the outside diameter."
+},
+{
+"id": "H1-03",
+"c": "H1",
+"q": "ACR tubing is supplied:",
+"o": [
+"Cleaned, dried and capped to keep it clean inside",
+"Painted",
+"Filled with water",
+"Open ended"
+],
+"why": "Keep the caps on until you are ready to make the joint."
+},
+{
+"id": "H1-04",
+"c": "H1",
+"q": "For steel pipe of the same size, a higher schedule number means:",
+"o": [
+"A thicker wall",
+"A thinner wall",
+"A larger outside diameter",
+"A different material"
+],
+"why": "Schedule 80 has a thicker wall than schedule 40."
+},
+{
+"id": "H1-05",
+"c": "H1",
+"q": "Joining copper to steel in a water line needs:",
+"o": [
+"A dielectric union or fitting to stop galvanic corrosion",
+"Only thread tape",
+"A brazed joint only",
+"Nothing"
+],
+"why": "Two different metals in water create a galvanic cell."
+},
+{
+"id": "H1-06",
+"c": "H1",
+"q": "Thread sealant or tape goes on:",
+"o": [
+"The male threads only",
+"The female threads only",
+"Both, heavily",
+"Neither"
+],
+"why": "Keep it off the first thread so it does not get into the system."
+},
+{
+"id": "H1-07",
+"c": "H1",
+"q": "In a soldered joint, the filler metal is drawn into the joint by:",
+"o": [
+"Capillary action",
+"Gravity only",
+"Pressure",
+"The flux"
+],
+"why": "Heat the fitting so the solder flows toward the heat."
+},
+{
+"id": "H1-08",
+"c": "H1",
+"q": "Before soldering copper, the tube and fitting should be:",
+"o": [
+"Cleaned to bright metal and fluxed",
+"Painted",
+"Oiled",
+"Left as they are"
+],
+"why": "Oxide stops the filler from wetting the metal."
+},
+{
+"id": "H1-09",
+"c": "H1",
+"q": "Insulation on a refrigeration suction line:",
+"o": [
+"Stops heat gain and condensation",
+"Is decorative",
+"Raises superheat on purpose",
+"Protects from fire"
+],
+"why": "Sweating lines drip and damage buildings."
+},
+{
+"id": "H1-10",
+"c": "H1",
+"q": "Heat trace on a pipe is used for:",
+"o": [
+"Frost protection",
+"Cooling",
+"Leak detection",
+"Supporting the pipe"
+],
+"why": "Insulation and recirculation are other ways to protect from freezing."
+},
+{
+"id": "H1-11",
+"c": "H1",
+"q": "Cathodic protection protects buried metal pipe by:",
+"o": [
+"Using a sacrificial anode or applied current so the pipe does not corrode",
+"Painting it",
+"Insulating it",
+"Burying it deeper"
+],
+"why": "The anode corrodes instead of the pipe."
+},
+{
+"id": "H1-12",
+"c": "H1",
+"q": "A rolled or cut groove on the pipe end is used for:",
+"o": [
+"Grooved mechanical couplings",
+"Brazing",
+"Flaring",
+"Threading"
+],
+"why": "The coupling gasket and housing lock into the groove."
+},
+{
+"id": "H1-13",
+"c": "H1",
+"q": "Pipe that passes through a fire-rated wall must be:",
+"o": [
+"Sealed with a listed firestop system",
+"Left with an open gap",
+"Taped only",
+"Painted"
+],
+"why": "The firestop restores the wall’s fire rating."
+},
+{
+"id": "H1-14",
+"c": "H1",
+"q": "A sleeve installed where pipe passes through a wall or floor:",
+"o": [
+"Protects the pipe and allows movement",
+"Holds the pipe rigidly",
+"Is only decorative",
+"Replaces the hanger"
+],
+"why": "Seal the sleeve as the code and specifications require."
+},
+{
+"id": "H1-15",
+"c": "H1",
+"q": "Before installing pipe, inspect it for:",
+"o": [
+"Pin holes, cracked fittings, bent ends and damaged coatings",
+"Colour only",
+"Its price",
+"The brand of the box"
+],
+"why": "A defect found before installation costs far less to fix."
+},
+{
+"id": "H1-16",
+"c": "H1",
+"q": "Bollards are installed to protect equipment and piping from:",
+"o": [
+"Vehicle impact",
+"Corrosion",
+"Freezing",
+"Vibration"
+],
+"why": "They are a form of mechanical damage protection."
+},
+{
+"id": "H2-01",
+"c": "H2",
+"q": "A new refrigeration system is pressure tested with:",
+"o": [
+"Dry nitrogen",
+"Oxygen",
+"Compressed air from a shop compressor",
+"Water"
+],
+"why": "Oxygen can explode with oil. Shop air carries moisture."
+},
+{
+"id": "H2-02",
+"c": "H2",
+"q": "After pressure testing, the system is evacuated to:",
+"o": [
+"Remove air and moisture",
+"Add oil",
+"Test the electrical circuit",
+"Charge the system"
+],
+"why": "Evacuate to the manufacturer’s vacuum level and confirm it holds."
+},
+{
+"id": "H2-03",
+"c": "H2",
+"q": "A vacuum decay (standing) test is done by:",
+"o": [
+"Isolating the pump and watching whether the vacuum rises",
+"Running the compressor",
+"Adding refrigerant",
+"Opening the service valves"
+],
+"why": "A steady rise to atmosphere means a leak. A rise that levels off can mean moisture still boiling off."
+},
+{
+"id": "H2-04",
+"c": "H2",
+"q": "Zeotropic (400-series) refrigerants are charged:",
+"o": [
+"As a liquid",
+"As a vapour only",
+"As a solid",
+"Any way"
+],
+"why": "Throttle liquid into the low side slowly so it flashes before reaching the compressor."
+},
+{
+"id": "H2-05",
+"c": "H2",
+"q": "Azeotropic (500-series) refrigerants:",
+"o": [
+"Behave like a single compound and do not fractionate",
+"Must always be charged as liquid",
+"Have a large temperature glide",
+"Cannot be recovered"
+],
+"why": "Their components boil together at one temperature."
+},
+{
+"id": "H2-06",
+"c": "H2",
+"q": "The amount of refrigerant to charge is found from:",
+"o": [
+"The nameplate, the manufacturer’s charging chart or method, and the line length",
+"Guesswork",
+"Filling until the sight glass is full",
+"The size of the cylinder"
+],
+"why": "Weighing in the charge with a scale is the most accurate start."
+},
+{
+"id": "H2-07",
+"c": "H2",
+"q": "A system with a TXV is normally charged using:",
+"o": [
+"Subcooling",
+"Superheat only",
+"Suction pressure only",
+"Amperage only"
+],
+"why": "A fixed orifice system is normally charged by superheat. Follow the manufacturer."
+},
+{
+"id": "H2-08",
+"c": "H2",
+"q": "Leak testing should be done:",
+"o": [
+"Before the piping is insulated",
+"After insulation",
+"After charging only",
+"Only if a leak is suspected"
+],
+"why": "Insulation hides leaks."
+},
+{
+"id": "H2-09",
+"c": "H2",
+"q": "In BC, equipment and piping supports must account for:",
+"o": [
+"Seismic restraint requirements",
+"Snow only",
+"Paint colour",
+"Noise only"
+],
+"why": "BC is a seismic zone and the building code covers restraints."
+},
+{
+"id": "H2-10",
+"c": "H2",
+"q": "Refrigerant piping should be identified with:",
+"o": [
+"Labels showing the refrigerant and direction of flow",
+"Nothing",
+"Paint only",
+"The installer’s name"
+],
+"why": "Identification helps service and emergency response."
+},
+{
+"id": "H2-11",
+"c": "H2",
+"q": "In a suction line riser, the vapour velocity must be high enough to:",
+"o": [
+"Carry the oil up the riser",
+"Carry liquid refrigerant up",
+"Cool the compressor",
+"Make noise"
+],
+"why": "Too low a velocity and the oil stays at the bottom."
+},
+{
+"id": "H2-12",
+"c": "H2",
+"q": "Liquid refrigerant entering the compressor at start-up is called:",
+"o": [
+"Flood back or slugging",
+"Superheat",
+"Subcooling",
+"Short cycling"
+],
+"why": "Crankcase heaters and accumulators help prevent it."
+},
+{
+"id": "H2-13",
+"c": "H2",
+"q": "A system is evacuated through:",
+"o": [
+"Both the high and low sides",
+"Only the low side",
+"Only the high side",
+"The condenser drain"
+],
+"why": "Evacuating both sides is faster and more complete."
+},
+{
+"id": "H2-14",
+"c": "H2",
+"q": "Large-diameter, short hoses and removing Schrader cores during evacuation:",
+"o": [
+"Speed up evacuation",
+"Slow it down",
+"Have no effect",
+"Release refrigerant"
+],
+"why": "Restrictions limit how fast the pump can pull vapour out."
+},
+{
+"id": "H2-15",
+"c": "H2",
+"q": "Before starting a new system, check:",
+"o": [
+"Wiring, voltage, rotation, oil level, valve positions and that the crankcase heater has run if required",
+"Only the thermostat",
+"Only the paint",
+"Nothing, just turn it on"
+],
+"why": "Follow the manufacturer’s start-up checklist."
+},
+{
+"id": "H2-16",
+"c": "H2",
+"q": "A double suction riser is used where:",
+"o": [
+"The load varies a lot and one riser cannot return oil at low load",
+"The system is small",
+"There is no riser",
+"The compressor is a scroll only"
+],
+"why": "The smaller riser carries oil at low load while the larger one traps oil until load rises."
+},
+{
+"id": "H2-17",
+"c": "H2",
+"q": "The discharge line from a compressor to a condenser mounted above it should have:",
+"o": [
+"A trap or loop so liquid and oil cannot drain back into the compressor",
+"No support",
+"A filter drier",
+"A sight glass"
+],
+"why": "Condensed refrigerant in the discharge line can run back during the off cycle."
+},
+{
+"id": "H2-18",
+"c": "H2",
+"q": "Before installing a component, check that:",
+"o": [
+"It is the right type and rating for the refrigerant and pressure",
+"It is the cheapest",
+"It is the same colour as the old one",
+"It fits the box"
+],
+"why": "Valves and components carry pressure and refrigerant ratings."
+},
+{
+"id": "H2-19",
+"c": "H2",
+"q": "Pressure test results and evacuation readings should be:",
+"o": [
+"Recorded",
+"Thrown out",
+"Guessed",
+"Only kept by the supplier"
+],
+"why": "Records prove the work and help later service."
+},
+{
+"id": "H3-01",
+"c": "H3",
+"q": "Thermostat wiring in a residential system is usually:",
+"o": [
+"Extra-low voltage, from a 24 V transformer",
+"Line voltage",
+"Three phase",
+"Direct current from a battery only"
+],
+"why": "In Canada, extra-low voltage is 30 V or less."
+},
+{
+"id": "H3-02",
+"c": "H3",
+"q": "Extra-low voltage control wiring and line voltage wiring should be:",
+"o": [
+"Kept separate unless the code allows them to share",
+"Twisted together",
+"Run in the same box with no barrier",
+"Spliced together"
+],
+"why": "Separation prevents line voltage reaching the control circuit."
+},
+{
+"id": "H3-03",
+"c": "H3",
+"q": "Before mounting a control, check that:",
+"o": [
+"Its voltage and rating match the circuit",
+"It is the right colour",
+"The box is new",
+"It is lightweight"
+],
+"why": "This is the assembly pre-check."
+},
+{
+"id": "H3-04",
+"c": "H3",
+"q": "A common wire colour for the R (24 V hot) conductor in thermostat cable is:",
+"o": [
+"Red",
+"Blue",
+"Green",
+"White"
+],
+"why": "Colours are a convention, not a rule. Always confirm at both ends."
+},
+{
+"id": "H3-05",
+"c": "H3",
+"q": "A common wire colour for the Y (cooling) conductor in thermostat cable is:",
+"o": [
+"Yellow",
+"Red",
+"White",
+"Green"
+],
+"why": "Confirm the terminals at the equipment."
+},
+{
+"id": "H3-06",
+"c": "H3",
+"q": "A walk-in cooler thermostat usually senses:",
+"o": [
+"Box or return air temperature",
+"Outdoor temperature",
+"Discharge line temperature",
+"Room humidity only"
+],
+"why": "It cycles the liquid line solenoid or the compressor."
+},
+{
+"id": "H3-07",
+"c": "H3",
+"q": "A freezer control system usually also needs:",
+"o": [
+"Defrost control and defrost termination",
+"No controls",
+"Only a fan switch",
+"A humidifier"
+],
+"why": "Frost builds on low temperature coils and must be cleared."
+},
+{
+"id": "H3-08",
+"c": "H3",
+"q": "Terminal strips are used to:",
+"o": [
+"Make neat, labelled connections that are easy to trace",
+"Replace fuses",
+"Hold conduit",
+"Store wire"
+],
+"why": "Label each terminal to match the wiring diagram."
+},
+{
+"id": "H3-09",
+"c": "H3",
+"q": "A lug connector is used to:",
+"o": [
+"Terminate a larger conductor under a bolt or screw",
+"Splice thermostat wire",
+"Hold conduit",
+"Seal pipe"
+],
+"why": "Use the right size lug and tighten to the specification."
+},
+{
+"id": "H3-10",
+"c": "H3",
+"q": "After installing controls, verify:",
+"o": [
+"That they operate within their set ranges, such as cut-in and cut-out",
+"Only that they are mounted",
+"Only the colour",
+"Nothing"
+],
+"why": "Run the system through its sequence and check each setting."
+},
+{
+"id": "H3-11",
+"c": "H3",
+"q": "A thermostat should not be mounted:",
+"o": [
+"Near supply registers, sunlight or heat sources",
+"On an inside wall",
+"At a reachable height",
+"Away from drafts"
+],
+"why": "False readings cause short cycling."
+},
+{
+"id": "H3-12",
+"c": "H3",
+"q": "Control wiring should be terminated:",
+"o": [
+"As shown on the wiring diagram and manufacturer’s instructions",
+"Wherever it reaches",
+"On any free terminal",
+"With tape only"
+],
+"why": "Terminal designations must match the drawings."
+},
+{
+"id": "H3-13",
+"c": "H3",
+"q": "Field wiring for equipment is sized using the:",
+"o": [
+"Nameplate minimum circuit ampacity (MCA) and the electrical code",
+"Compressor colour",
+"Thermostat brand",
+"Length of the pipe"
+],
+"why": "The nameplate also gives the maximum overcurrent protection."
+},
+{
+"id": "L1-01",
+"c": "L1",
+"q": "Pitted or burnt contactor points should be:",
+"o": [
+"Replaced",
+"Filed smooth and reused forever",
+"Ignored",
+"Oiled"
+],
+"why": "Pitted points cause voltage drop, heat and welding."
+},
+{
+"id": "L1-02",
+"c": "L1",
+"q": "A dirty condenser coil causes:",
+"o": [
+"High head pressure and higher power use",
+"Low head pressure",
+"Lower amperage",
+"Better efficiency"
+],
+"why": "Heat cannot be rejected, so pressure and temperature rise."
+},
+{
+"id": "L1-03",
+"c": "L1",
+"q": "A dirty air filter or low airflow over an evaporator can cause:",
+"o": [
+"Low suction pressure and coil icing",
+"High suction pressure",
+"Higher capacity",
+"A clean coil"
+],
+"why": "Less heat reaches the coil, so it gets colder."
+},
+{
+"id": "L1-04",
+"c": "L1",
+"q": "Measuring ΔT across a coil means measuring the:",
+"o": [
+"Temperature difference between the air entering and leaving",
+"Pressure difference",
+"Voltage difference",
+"Time difference"
+],
+"why": "Compare it with the manufacturer’s expected range."
+},
+{
+"id": "L1-05",
+"c": "L1",
+"q": "A crankcase heater is checked because it:",
+"o": [
+"Keeps refrigerant from migrating into the compressor oil during the off cycle",
+"Heats the house",
+"Defrosts the coil",
+"Cools the motor"
+],
+"why": "Liquid in the oil causes foaming and poor lubrication at start-up."
+},
+{
+"id": "L1-06",
+"c": "L1",
+"q": "A blocked condensate drain can cause:",
+"o": [
+"Water overflow and damage",
+"Higher head pressure",
+"Low voltage",
+"Faster defrost"
+],
+"why": "Clean the drain, trap and pan as part of maintenance."
+},
+{
+"id": "L1-07",
+"c": "L1",
+"q": "When checking a belt drive, inspect:",
+"o": [
+"Belt tension, wear and pulley alignment",
+"Only the colour",
+"Only the motor nameplate",
+"Nothing"
+],
+"why": "Loose belts slip. Misaligned pulleys wear belts and bearings."
+},
+{
+"id": "L1-08",
+"c": "L1",
+"q": "Before cleaning or servicing a component, you must:",
+"o": [
+"Isolate it and lock it out",
+"Run it at full speed",
+"Only turn the thermostat down",
+"Tell the customer only"
+],
+"why": "Isolation protects you from stored and live energy."
+},
+{
+"id": "L1-09",
+"c": "L1",
+"q": "Safety devices such as pressure switches and limits should be:",
+"o": [
+"Tested to confirm they open at their settings",
+"Bypassed during maintenance and left that way",
+"Ignored",
+"Removed"
+],
+"why": "A safety device that does not trip gives no protection."
+},
+{
+"id": "L1-10",
+"c": "L1",
+"q": "Unusual vibration during operation can mean:",
+"o": [
+"Loose mounts, a worn bearing or an unbalanced fan",
+"Normal operation",
+"A full charge",
+"Clean coils"
+],
+"why": "Find the cause before parts fail."
+},
+{
+"id": "L1-11",
+"c": "L1",
+"q": "An error code flashing on a control board:",
+"o": [
+"Points to the fault the board detected; look it up in the manufacturer’s literature",
+"Is decorative",
+"Means normal operation always",
+"Should be ignored"
+],
+"why": "Codes speed up diagnosis."
+},
+{
+"id": "L1-12",
+"c": "L1",
+"q": "Electrical connections should be checked during maintenance for:",
+"o": [
+"Tightness, heat damage and corrosion",
+"Colour",
+"Length only",
+"Brand"
+],
+"why": "Loose connections are a common cause of failures."
+},
+{
+"id": "L1-13",
+"c": "L1",
+"q": "After maintenance, the system is returned to service by:",
+"o": [
+"Restoring power, running it and verifying normal operation",
+"Leaving it off",
+"Asking the customer to turn it on",
+"Only closing the panels"
+],
+"why": "Record your readings for the next visit."
 }
 ]

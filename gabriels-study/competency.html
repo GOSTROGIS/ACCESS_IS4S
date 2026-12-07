@@ -58,6 +58,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (qs) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'quiz.html?c=' + comp.id, text: 'Practise ' + qs + ' questions' }),
     document.createTextNode(sc ? '  Your score so far: ' + sc.right + ' of ' + sc.tried + '.' : '')]));
   const acts = { E1: '#circuit', E2: '#ladder', E3: '#csr', E4: '#ladder' };
+  const cyc = { F1: '#heatpump', F2: '#cycle' };
+  if (cyc[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'cycle.html' + cyc[comp.id], text: 'Cycle and heat pump activity' })]));
   if (acts[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'circuits.html' + acts[comp.id], text: 'Electrical activities' })]));
   if (drills[comp.id]) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'drills.html#' + drills[comp.id], text: 'Practise the calculations' })]));
 });
