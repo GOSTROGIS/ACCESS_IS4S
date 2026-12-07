@@ -40,7 +40,8 @@ export function pipeRun(points, hi, r = 0.022) {
 }
 
 // glowing particles that ride a path. Colour blends from f0 to f1 along it. update(dt, on)
-export function stream(points, { f0 = 0, f1 = 0, fs = null, n = 26, size = 0.009, speed = 0.35, closed = false } = {}) {
+// color: one fixed colour instead of the pressure blend (water, air)
+export function stream(points, { f0 = 0, f1 = 0, fs = null, n = 26, size = 0.009, speed = 0.35, closed = false, color = null } = {}) {
   const pts = points.map(p => p.isVector3 ? p : new THREE.Vector3(...p));
   const curve = pts.length > 2 ? new THREE.CatmullRomCurve3(pts, closed, 'centripetal') : new THREE.LineCurve3(pts[0], pts[1]);
   // fs: one pressure fraction per input point, spread along the path by distance
@@ -61,7 +62,7 @@ export function stream(points, { f0 = 0, f1 = 0, fs = null, n = 26, size = 0.009
       dummy.position.copy(curve.getPointAt(u[i]));
       dummy.scale.setScalar(fade);
       dummy.updateMatrix(); mesh.setMatrixAt(i, dummy.matrix);
-      mesh.setColorAt(i, pcol(fAt(u[i]), c));
+      mesh.setColorAt(i, color != null ? c.set(color) : pcol(fAt(u[i]), c));
     }
     mesh.instanceMatrix.needsUpdate = true; if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
   };
