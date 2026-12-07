@@ -6592,6 +6592,26 @@ a centre tapped transformer. Either hot to neutral is 120 V. Hot to hot
 is 240 V. Condensing units, heat pumps and electric heat use 240 V.
 Thermostats on furnaces get their 120 V primary from one hot and the
 neutral.</p>
+<p>On the live board below, the meter reads 120 V from either hot to the
+neutral, because each is half the secondary winding, and 240 V hot to
+hot across the whole winding. Switch the loads on and off and watch the
+current readings. A 100 W lamp from L1 to N draws 0.83 A, and with
+nothing on L2 all of that returns on the neutral. Add an identical lamp
+from L2 to N and the neutral current falls to zero: the two halves of
+the winding push in opposite directions at the neutral, so balanced 120
+V loads cancel there and the current simply flows from L1 through both
+lamps to L2. The 1500 W heater is connected L1 to L2 and draws
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1500</mn><mo>÷</mo><mn>240</mn><mo>=</mo><mn>6.25</mn></mrow><annotation encoding="application/x-tex">1500 \div 240 = 6.25</annotation></semantics></math>
+A in both hots and nothing in the neutral. This is why a 240 V
+condensing unit needs no neutral conductor.</p>
+<figure id="fig:e1-1ph-3d">
+<img src="figs3d/e1-single-phase-3wire-l1l2.png" style="width:100.0%"
+data-scene="e1-single-phase-3wire" data-mode="l1l2"
+alt="Single phase three wire service on a trainer board, with the meter across L1 and L2. With only the L1 lamp on, the neutral carries its full 0.83 A." />
+<figcaption aria-hidden="true">Single phase three wire service on a
+trainer board, with the meter across L1 and L2. With only the L1 lamp
+on, the neutral carries its full 0.83 A.</figcaption>
+</figure>
 <p><strong>Circuit protection.</strong> Overcurrent devices open the
 circuit when current is too high, from an overload or a short
 circuit.</p>
