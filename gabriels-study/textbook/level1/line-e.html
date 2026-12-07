@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line E · Apply electrical concepts · RAC Mechanic Level 1 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=1">← Gabriel’s Study, Level 1</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 1 textbook</p>
+      <h1>Line E · Apply electrical concepts</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line E · Apply electrical concepts</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-e" class="level1">
+<h1>Line E · Apply electrical concepts</h1>
+<p>Every refrigeration and air conditioning system is an electrical
+machine as much as a mechanical one. Compressors and fans are driven by
+motors, controls are switched by thermostats and pressure switches, and
+most service calls end with a meter in your hand. In BC, a large share
+of the faults a refrigeration mechanic finds are electrical: a failed
+capacitor, a pitted contactor, a burnt wire, a tripped overload.</p>
+<p>Line E builds your electrical knowledge from the atom upward. E1
+covers the principles of electricity, circuits, power systems,
+transformers, switches and relays. E2 teaches you to read wiring
+diagrams and troubleshoot. E3 covers motors and motor control. E4 covers
+control devices, and E5 covers wiring practices.</p>
+<section id="e1" class="level2">
+<h2>E1 · Use the principles of electricity and electronics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>explain electricity from atomic theory and describe conductors,
+insulators and resistance</li>
+<li>solve circuit problems with Ohm’s Law, the power formula and
+Kirchhoff’s laws</li>
+<li>describe magnetism, inductance and AC measurements</li>
+<li>describe single phase and three phase power, and fuses and
+breakers</li>
+<li>identify transformers and their windings and taps</li>
+<li>describe switches, and select, wire and install relays</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> electron, valence, conductor, insulator,
+voltage, current, resistance, ohm, Ohm’s Law, watt, kilowatt hour,
+series, parallel, Kirchhoff, AC, DC, RMS, inductance, permeability,
+single phase, three phase, wye, delta, transformer, primary, secondary,
+tap, relay, NO, NC, pole, throw</p>
+</div>
+<section id="e1-safety" class="level3">
+<h3>Safety first</h3>
+<p>Current through the body is what injures and kills. A current of only
+a few tens of milliamps across the chest can stop the heart. Wet skin,
+sweat and standing on a wet roof all lower your body’s resistance and
+raise the current. Most of the voltages in our trade, 120 V, 240 V, 208
+V and 600 V, can kill.</p>
+<p>Work de-energized and locked out whenever possible (A3). When you
+must take live readings, use a properly rated meter and leads, wear the
+PPE your employer’s procedure calls for, keep one hand away from
+grounded metal, and stand on a dry surface. In BC, electrical
+installation work beyond the control and equipment wiring of your own
+trade is done under the rules of the Safety Standards Act and its
+electrical regulation, and often needs a permit and a licensed
+contractor.</p>
+</section>
+<section id="e1-principles" class="level3">
+<h3>Basic principles</h3>
+<p><strong>Atomic theory.</strong> All matter is made of atoms. Each
+atom has a nucleus of positive protons and neutral neutrons, surrounded
+by negative electrons in shells. The electrons in the outer shell, the
+<strong>valence</strong> electrons, decide how a material behaves
+electrically.</p>
+<figure id="fig:e1-atom">
+<img src="figs/e1-atom.svg" style="width:90.0%"
+alt="Copper has a single valence electron that is easily freed, which is why copper is the standard conductor." />
+<figcaption aria-hidden="true">Copper has a single valence electron that
+is easily freed, which is why copper is the standard
+conductor.</figcaption>
+</figure>
+<p><strong>Electron flow.</strong> When a voltage is applied to a
+conductor, free electrons drift from atom to atom toward the positive
+terminal. That flow of charge is electric current. Electron flow runs
+from negative to positive. Many textbooks and diagrams use conventional
+current, drawn from positive to negative. Either works for calculations,
+as long as you are consistent.</p>
+<p><strong>Conductors and insulators.</strong> Conductors such as
+copper, aluminum and silver have one to three loosely held valence
+electrons, so current flows easily. Insulators such as rubber, PVC,
+glass and dry air hold their electrons tightly. Semiconductors such as
+silicon fall in between and are the basis of electronic controls.</p>
+<p><strong>Kinds of electricity.</strong></p>
+<ul>
+<li><strong>AC (alternating current)</strong> reverses direction many
+times a second. In North America the frequency is 60 Hz. Utility power
+is AC.</li>
+<li><strong>DC (direct current)</strong> flows in one direction only.
+Batteries, solar panels and the DC stage inside electronic controls and
+variable speed drives provide it.</li>
+<li><strong>Static electricity</strong> is a charge built up on a
+surface, for example by friction, that discharges in a spark. It can
+damage electronic circuit boards, so touch a grounded surface before
+handling a control board.</li>
+</ul>
+</section>
+<section id="e1-conductors" class="level3">
+<h3>Properties of conductors</h3>
+<p><strong>Resistance</strong> is the opposition to current, measured in
+ohms (Ω). A conductor’s resistance depends on its material, length,
+cross sectional area and temperature.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mi>ρ</mi><mo>×</mo><mi>L</mi></mrow><mi>A</mi></mfrac></mrow><annotation encoding="application/x-tex">R = \frac{\rho \times L}{A}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
+(rho) is the resistivity of the material. Copper’s resistivity is about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.72</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>8</mn></mrow></msup></mrow><annotation encoding="application/x-tex">1.72 \times 10^{-8}</annotation></semantics></math>
+Ω·m.</p>
+<ul>
+<li><strong>Longer</strong> wire has more resistance.</li>
+<li><strong>Larger</strong> wire has less resistance.</li>
+<li><strong>Effect of temperature</strong>: the resistance of copper
+rises as it gets hotter, by about 0.4 percent per degree Celsius. A
+motor winding reads higher resistance hot than cold.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1.</strong> A condensing unit is 30 m from its
+panel. The circuit uses 14 AWG copper with a cross sectional area of
+2.08 mm². What is the resistance of the two conductors, and what is the
+voltage drop at 12 A on a 120 V circuit?</p>
+<p>Step 1. Total length out and back:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>60</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">m</mtext></mrow><annotation encoding="application/x-tex">30 \times 2 = 60\ \text{m}</annotation></semantics></math><br />
+Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mfrac><mrow><mn>1.72</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>8</mn></mrow></msup><mo>×</mo><mn>60</mn></mrow><mrow><mn>2.08</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>0.496</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">R = \frac{1.72 \times 10^{-8} \times 60}{2.08 \times 10^{-6}} = 0.496\ \Omega</annotation></semantics></math><br />
+Step 3. Voltage drop:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mo>×</mo><mi>R</mi><mo>=</mo><mn>12</mn><mo>×</mo><mn>0.496</mn><mo>=</mo><mn>5.95</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">V = I \times R = 12 \times 0.496 = 5.95\ \text{V}</annotation></semantics></math><br />
+Step 4. As a percentage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.95</mn><mo>÷</mo><mn>120</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>4.96</mn><mspace width="0.222em"></mspace><mi>%</mi></mrow><annotation encoding="application/x-tex">5.95 \div 120 \times 100 = 4.96\ \%</annotation></semantics></math></p>
+<p><strong>Answer:</strong> About 0.5 Ω and a drop of about 6 V, which
+is about 5 percent. That is too high for most circuits, so a larger
+conductor would be needed. The electrical code sets the limits.</p>
+</div>
+<p><strong>Types of conductors and cables.</strong> Conductors are solid
+or stranded, copper or aluminum, with insulation rated for temperature
+and location. Common Canadian cable types include non-metallic sheathed
+cable (NMD90) in houses, armoured cable (AC90) and TECK90 cable in
+commercial and industrial work, and individual conductors (such as T90
+or RW90) pulled in conduit. Control wiring often uses multi-conductor
+thermostat cable.</p>
+</section>
+<section id="e1-sources" class="level3">
+<h3>Electrical sources</h3>
+<ul>
+<li><strong>AC single phase</strong> power comes from one alternating
+voltage. It supplies houses and small equipment.</li>
+<li><strong>AC three phase</strong> power comes from three alternating
+voltages, 120° apart. It supplies commercial and industrial buildings
+and larger motors.</li>
+<li><strong>DC</strong> sources include batteries, power supplies and
+the rectifier inside electronic equipment.</li>
+</ul>
+</section>
+<section id="e1-circuit-parts" class="level3">
+<h3>Parts of a circuit</h3>
+<p>Every working circuit needs four parts:</p>
+<ol type="1">
+<li>a <strong>source</strong> of voltage, such as a transformer or the
+utility supply,</li>
+<li>a <strong>switch or disconnect</strong> to control it,</li>
+<li>a <strong>load</strong> that does work, such as a motor, heater or
+coil,</li>
+<li><strong>conductors</strong> that make a complete path from the
+source, through the load and back.</li>
+</ol>
+<p>An <strong>open circuit</strong> has a break in the path, so no
+current flows. A <strong>short circuit</strong> is a path that bypasses
+the load, so current rises dangerously until a fuse or breaker
+opens.</p>
+</section>
+<section id="e1-ohms-law" class="level3">
+<h3>Ohm’s Law</h3>
+<p>Ohm’s Law relates voltage (E or V, in volts), current (I, in amperes)
+and resistance (R, in ohms):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>I</mi><mo>×</mo><mi>R</mi><mspace width="2.0em"></mspace><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mspace width="2.0em"></mspace><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac></mrow><annotation encoding="application/x-tex">E = I \times R \qquad I = \frac{E}{R} \qquad R = \frac{E}{I}</annotation></semantics></math></p>
+<p><strong>Power</strong> is the rate of doing work, in watts (W):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>E</mi><mo>×</mo><mi>I</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mo>×</mo><mi>R</mi><mo>=</mo><mfrac><msup><mi>E</mi><mn>2</mn></msup><mi>R</mi></mfrac></mrow><annotation encoding="application/x-tex">P = E \times I = I^2 \times R = \frac{E^2}{R}</annotation></semantics></math></p>
+<p><strong>Energy</strong> is power over time, in kilowatt hours (kWh).
+It is what the utility bills you for.</p>
+<p><strong>Measurement.</strong> Voltage is measured across a component
+(in parallel). Current is measured through it (in series, or with a
+clamp around one conductor). See B5.</p>
+</section>
+<section id="e1-series-parallel" class="level3">
+<h3>Series and parallel circuits</h3>
+<figure id="fig:e1-series-parallel">
+<img src="figs/e1-series-parallel.svg" style="width:95.0%"
+alt="A series circuit has one path. A parallel circuit has several, each with the full supply voltage." />
+<figcaption aria-hidden="true">A series circuit has one path. A parallel
+circuit has several, each with the full supply voltage.</figcaption>
+</figure>
+<p><strong>Series circuits</strong> have only one path:</p>
+<ul>
+<li>the current is the same everywhere:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><msub><mi>I</mi><mn>1</mn></msub><mo>=</mo><msub><mi>I</mi><mn>2</mn></msub><mo>=</mo><msub><mi>I</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">I_T = I_1 = I_2 = I_3</annotation></semantics></math></li>
+<li>the resistances add:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub><mo>+</mo><msub><mi>R</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">R_T = R_1 + R_2 + R_3</annotation></semantics></math></li>
+<li>the voltage drops add up to the source voltage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>T</mi></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>+</mo><msub><mi>E</mi><mn>2</mn></msub><mo>+</mo><msub><mi>E</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">E_T = E_1 + E_2 + E_3</annotation></semantics></math></li>
+</ul>
+<p>Switches and safety controls are wired in series with the load they
+control, so any one of them can stop it.</p>
+<p><strong>Parallel circuits</strong> have several paths:</p>
+<ul>
+<li>the voltage is the same across each branch:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>T</mi></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>=</mo><msub><mi>E</mi><mn>2</mn></msub><mo>=</mo><msub><mi>E</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">E_T = E_1 = E_2 = E_3</annotation></semantics></math></li>
+<li>the branch currents add:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><msub><mi>I</mi><mn>1</mn></msub><mo>+</mo><msub><mi>I</mi><mn>2</mn></msub><mo>+</mo><msub><mi>I</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">I_T = I_1 + I_2 + I_3</annotation></semantics></math></li>
+<li>the total resistance is less than the smallest branch:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><msub><mi>R</mi><mi>T</mi></msub></mfrac><mo>=</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>1</mn></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>2</mn></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>3</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{R_T} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3}</annotation></semantics></math></li>
+</ul>
+<p>Loads are wired in parallel so each gets full voltage and can run on
+its own.</p>
+<div class="example box">
+<p><strong>Worked example 2. Series.</strong> Resistors of 10 Ω, 20 Ω
+and 30 Ω are in series across 120 V. Find the total resistance, current,
+each voltage drop and the power.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><mn>10</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>30</mn><mo>=</mo><mn>60</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">R_T = 10 + 20 + 30 = 60\ \Omega</annotation></semantics></math><br />
+Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>120</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">I = 120 \div 60 = 2\ \text{A}</annotation></semantics></math><br />
+Step 3. Drops:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>20</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">2 \times 10 = 20\ \text{V}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>40</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">2 \times 20 = 40\ \text{V}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>60</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">2 \times 30 = 60\ \text{V}</annotation></semantics></math><br />
+Step 4. Check:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>120</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">20 + 40 + 60 = 120\ \text{V}</annotation></semantics></math><br />
+Step 5.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>120</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>240</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">P = 120 \times 2 = 240\ \text{W}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 60 Ω, 2 A, drops of 20 V, 40 V and 60 V, and
+240 W.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 3. Parallel.</strong> Resistors of 20 Ω, 30 Ω
+and 60 Ω are in parallel across 120 V. Find each branch current, the
+total current and the total resistance.</p>
+<p>Step 1. Branch currents:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>÷</mo><mn>20</mn><mo>=</mo><mn>6</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">120 \div 20 = 6\ \text{A}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>÷</mo><mn>30</mn><mo>=</mo><mn>4</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">120 \div 30 = 4\ \text{A}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">120 \div 60 = 2\ \text{A}</annotation></semantics></math><br />
+Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>T</mi></msub><mo>=</mo><mn>6</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>12</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">I_T = 6 + 4 + 2 = 12\ \text{A}</annotation></semantics></math><br />
+Step 3.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>T</mi></msub><mo>=</mo><mn>120</mn><mo>÷</mo><mn>12</mn><mo>=</mo><mn>10</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">R_T = 120 \div 12 = 10\ \Omega</annotation></semantics></math>.
+Check:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>30</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>60</mn></mfrac><mo>=</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mn>2</mn><mo>+</mo><mn>1</mn></mrow><mn>60</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>10</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{20} + \frac{1}{30} + \frac{1}{60} = \frac{3 + 2 + 1}{60} = \frac{1}{10}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 6 A, 4 A and 2 A, a total of 12 A, and 10 Ω
+total.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 4. Energy.</strong> A 3.5 kW heat pump runs 8
+hours a day for 30 days. Electricity costs $0.10 per kWh. What does it
+cost to run?</p>
+<p>Step 1. Energy:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.5</mn><mo>×</mo><mn>8</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>840</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kWh</mtext></mrow><annotation encoding="application/x-tex">3.5 \times 8 \times 30 = 840\ \text{kWh}</annotation></semantics></math><br />
+Step 2. Cost:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>840</mn><mo>×</mo><mn>0.10</mn><mo>=</mo><mi>$</mi><mn>84</mn></mrow><annotation encoding="application/x-tex">840 \times 0.10 = \$84</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 840 kWh, about $84.</p>
+</div>
+<p><strong>Closing and opening DC circuits.</strong> When a circuit with
+a coil (an inductive load such as a relay coil or solenoid) is opened,
+the collapsing magnetic field produces a high voltage spike that can arc
+across switch contacts and damage electronics. This is why DC contacts
+are rated lower than AC contacts, and why many control coils have
+suppression diodes or snubbers.</p>
+</section>
+<section id="e1-kirchhoff" class="level3">
+<h3>Kirchhoff’s laws</h3>
+<ul>
+<li><strong>Kirchhoff’s voltage law</strong>: around any closed loop,
+the voltage drops add up to the source voltage. In worked example 2,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>60</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">20 + 40 + 60 = 120</annotation></semantics></math>
+V.</li>
+<li><strong>Kirchhoff’s current law</strong>: the current flowing into
+any junction equals the current flowing out. In worked example 3, the 12
+A that enters the junction splits into 6 A, 4 A and 2 A.</li>
+</ul>
+<p>These laws are the basis of troubleshooting with a meter: a voltage
+drop where there should be none, or a current that does not add up,
+points to the fault.</p>
+</section>
+<section id="e1-magnetism" class="level3">
+<h3>Magnetism</h3>
+<ul>
+<li><strong>Natural and artificial magnets</strong>: natural magnets
+(lodestone) occur in nature. Artificial magnets are made by magnetizing
+steel or special alloys. Electromagnets are made by passing current
+through a coil and lose their magnetism when the current stops.</li>
+<li><strong>Magnetic fields</strong>: lines of force run from the north
+pole to the south pole outside the magnet. Like poles repel and unlike
+poles attract.</li>
+<li><strong>Strength of field</strong>: an electromagnet’s strength
+increases with more current, more turns of wire and an iron core.</li>
+<li><strong>Force on two wires</strong>: two parallel wires carrying
+current in the same direction attract each other. Currents in opposite
+directions repel. This force is what turns a motor.</li>
+<li><strong>Permeability</strong> is how easily a material carries
+magnetic lines of force. Iron and silicon steel have high permeability,
+which is why motor and transformer cores are made of laminated
+steel.</li>
+</ul>
+</section>
+<section id="e1-ac" class="level3">
+<h3>AC circuits and measurements</h3>
+<ul>
+<li><strong>Inductance</strong>: a coil opposes any change in current
+through it. In an AC circuit this opposition is called inductive
+reactance, and it causes the current to lag behind the voltage. Motors,
+transformers, solenoids and relay coils are inductive loads.</li>
+<li><strong>AC amperage</strong>: AC voltage and current are stated as
+RMS (root mean square) values, the value that does the same heating work
+as DC. A 120 V RMS supply peaks at about 170 V. Meters read RMS.</li>
+<li><strong>Resistance</strong> in AC circuits behaves as in DC for
+heaters and other resistive loads: current and voltage rise and fall
+together.</li>
+</ul>
+<p>The combination of resistance and reactance means that in a motor
+circuit, volts times amps (apparent power, VA) is larger than the real
+power in watts. The ratio is the power factor.</p>
+</section>
+<section id="e1-single-phase" class="level3">
+<h3>Single phase power</h3>
+<p><strong>AC power distribution.</strong></p>
+<ul>
+<li><strong>Generation and transmission</strong>: in BC most electricity
+is generated at hydroelectric dams. Voltage is stepped up for
+transmission over long distances, because higher voltage means lower
+current for the same power, and lower current means lower losses in the
+lines.</li>
+<li><strong>Voltage drop</strong>: every conductor has resistance, so
+voltage falls along its length. Long runs need larger conductors.</li>
+<li><strong>Step down transformers</strong> near the customer reduce the
+voltage to the level used.</li>
+</ul>
+<p><strong>Power available</strong>: a service can deliver up to its
+voltage times its rated current. A 200 A, 240 V residential service can
+supply about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>240</mn><mo>×</mo><mn>200</mn><mo>=</mo><mn>48</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">240 \times 200 = 48\,000</annotation></semantics></math>
+VA.</p>
+<figure id="fig:e1-1ph">
+<img src="figs/e1-single-phase-3wire.svg" style="width:95.0%"
+alt="Single phase three wire service. The centre tap of the transformer becomes the grounded neutral." />
+<figcaption aria-hidden="true">Single phase three wire service. The
+centre tap of the transformer becomes the grounded neutral.</figcaption>
+</figure>
+<p><strong>Single phase, 3 wire, dual voltage.</strong> Homes and small
+buildings get two hot conductors (L1 and L2) and a grounded neutral from
+a centre tapped transformer. Either hot to neutral is 120 V. Hot to hot
+is 240 V. Condensing units, heat pumps and electric heat use 240 V.
+Thermostats on furnaces get their 120 V primary from one hot and the
+neutral.</p>
+<p><strong>Circuit protection.</strong> Overcurrent devices open the
+circuit when current is too high, from an overload or a short
+circuit.</p>
+<ul>
+<li><strong>Fuses</strong> have a metal link that melts. Time delay
+(dual element) fuses allow a motor’s brief starting current without
+blowing, while still opening on a short circuit.</li>
+<li><strong>Circuit breakers</strong> trip on overcurrent and can be
+reset. Thermal magnetic breakers trip slowly on moderate overloads
+(thermal) and instantly on short circuits (magnetic).</li>
+</ul>
+<p>The rating plate on HVAC/R equipment gives the maximum overcurrent
+protection (MOCP) or the maximum fuse or breaker size (C4).</p>
+</section>
+<section id="e1-three-phase" class="level3">
+<h3>Three phase power</h3>
+<p>A three phase generator has three sets of windings spaced 120° apart,
+producing three voltages that peak one after another. Three phase power
+is smoother, and motors running on it start themselves and are smaller
+and more efficient for the same output.</p>
+<p><strong>Distribution</strong> follows the same pattern as single
+phase: generation, high voltage transmission, voltage drop on long runs,
+and step down transformers at the building.</p>
+<figure id="fig:e1-wye-delta">
+<img src="figs/e1-wye-delta.svg" style="width:95.0%"
+alt="Wye and delta connections." />
+<figcaption aria-hidden="true">Wye and delta connections.</figcaption>
+</figure>
+<ul>
+<li><strong>Wye (star)</strong>: one end of each winding is joined at a
+common point, which becomes the neutral. Line to line voltage is 1.732
+times the line to neutral voltage. Common Canadian wye systems are
+120/208 V and 347/600 V.</li>
+<li><strong>Delta</strong>: the windings are joined end to end in a
+triangle with no neutral. Line voltage equals phase voltage. Common
+examples are 240 V and 600 V delta.</li>
+</ul>
+<p><strong>Power available</strong> in a three phase circuit:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>1.732</mn><mo>×</mo><msub><mi>E</mi><mrow><mi>l</mi><mi>i</mi><mi>n</mi><mi>e</mi></mrow></msub><mo>×</mo><msub><mi>I</mi><mrow><mi>l</mi><mi>i</mi><mi>n</mi><mi>e</mi></mrow></msub><mo>×</mo><mi>P</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">P = 1.732 \times E_{line} \times I_{line} \times PF</annotation></semantics></math></p>
+<div class="example box">
+<p><strong>Worked example 5.</strong> A three phase rooftop unit draws
+20 A per line at 208 V with a power factor of 0.85. What is the real
+power?</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>1.732</mn><mo>×</mo><mn>208</mn><mo>×</mo><mn>20</mn><mo>×</mo><mn>0.85</mn><mo>=</mo><mn>6125</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">P = 1.732 \times 208 \times 20 \times 0.85 = 6125\ \text{W}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> About 6.1 kW. Note also that on a 120/208 V
+wye system,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>×</mo><mn>1.732</mn><mo>=</mo><mn>208</mn></mrow><annotation encoding="application/x-tex">120 \times 1.732 = 208</annotation></semantics></math>
+V.</p>
+</div>
+</section>
+<section id="e1-transformers" class="level3">
+<h3>Transformers</h3>
+<p>A transformer transfers AC power from one coil to another through a
+shared iron core, by magnetic induction. It only works on AC.</p>
+<figure id="fig:e1-transformer">
+<img src="figs/e1-control-transformer.svg" style="width:90.0%"
+alt="A step down control transformer." />
+<figcaption aria-hidden="true">A step down control
+transformer.</figcaption>
+</figure>
+<ul>
+<li>The <strong>primary winding</strong> is connected to the
+supply.</li>
+<li>The <strong>secondary winding</strong> supplies the load.</li>
+<li>The voltage ratio equals the turns ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>E</mi><mi>p</mi></msub><msub><mi>E</mi><mi>s</mi></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mi>p</mi></msub><msub><mi>N</mi><mi>s</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{E_p}{E_s} = \frac{N_p}{N_s}</annotation></semantics></math></li>
+<li>Power in equals power out (ignoring small losses), so current
+changes the opposite way to voltage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>p</mi></msub><mo>×</mo><msub><mi>I</mi><mi>p</mi></msub><mo>=</mo><msub><mi>E</mi><mi>s</mi></msub><mo>×</mo><msub><mi>I</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">E_p \times I_p = E_s \times I_s</annotation></semantics></math></li>
+</ul>
+<p><strong>Types.</strong></p>
+<ul>
+<li><strong>Step up</strong>: more turns on the secondary, so the
+voltage rises. Used at generating stations.</li>
+<li><strong>Step down</strong>: fewer turns on the secondary. The 120 V
+or 240 V to 24 V control transformer in every furnace and air handler is
+a step down transformer.</li>
+<li><strong>Isolation</strong>: a 1 to 1 transformer that separates the
+secondary from the supply for safety or noise reduction.</li>
+<li><strong>Auto</strong>: a single winding with a tap, sharing part of
+the winding between primary and secondary. Compact, but not isolated.
+Used for voltage adjustment and some motor starting.</li>
+</ul>
+<p><strong>Tappings.</strong> Many transformers have more than one
+primary connection. A control transformer in a rooftop unit may have a
+208 V tap and a 230 V tap. Connect it to the tap that matches the
+measured supply voltage, or the control voltage will be too high or too
+low.</p>
+<div class="example box">
+<p><strong>Worked example 6.</strong> A 40 VA control transformer steps
+120 V down to 24 V. What is the turns ratio, and what are the full load
+secondary and primary currents?</p>
+<p>Step 1. Ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">120 \div 24 = 5</annotation></semantics></math>,
+so 5 to 1.<br />
+Step 2. Secondary current:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67\ \text{A}</annotation></semantics></math><br />
+Step 3. Primary current:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>120</mn><mo>=</mo><mn>0.33</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">40 \div 120 = 0.33\ \text{A}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 5 to 1, 1.67 A on the secondary and 0.33 A
+on the primary.</p>
+</div>
+</section>
+<section id="e1-switches" class="level3">
+<h3>Switches</h3>
+<p>A switch opens or closes a circuit. Switches are grouped by what
+operates them.</p>
+<ul>
+<li><strong>Manual</strong>: toggle switches, push buttons, selector
+switches and disconnects, operated by a person.</li>
+<li><strong>Temperature actuated</strong>: thermostats and temperature
+switches, using a bimetal strip, a sealed bulb and bellows, or an
+electronic sensor.</li>
+<li><strong>Pressure actuated</strong>: high and low pressure controls
+and oil pressure switches, using a bellows or diaphragm.</li>
+<li><strong>Liquid level actuated</strong>: float switches in condensate
+pans and receivers.</li>
+<li><strong>Flow</strong>: paddle or differential pressure switches that
+prove water or air is moving.</li>
+<li><strong>Proximity and end</strong> (limit) switches: detect the
+position of a damper, valve or door, either by contact or by a magnetic
+or electronic sensor.</li>
+<li><strong>Auxiliary contacts</strong>: extra contacts on a contactor
+or starter that change state with it, used for holding circuits,
+interlocks and signals.</li>
+</ul>
+</section>
+<section id="e1-relays" class="level3">
+<h3>Relays</h3>
+<p>A relay is an electrically operated switch. A small current through
+its coil creates a magnetic field that pulls an armature and moves one
+or more sets of contacts. Relays let a low voltage control circuit
+switch a higher voltage load.</p>
+<figure id="fig:e1-relay">
+<img src="figs/e1-relay-wiring.svg" style="width:95.0%"
+alt="A 24 V thermostat energizes the relay coil CR. The CR contacts close and run the 240 V fan motor." />
+<figcaption aria-hidden="true">A 24 V thermostat energizes the relay
+coil CR. The CR contacts close and run the 240 V fan motor.</figcaption>
+</figure>
+<p><strong>Selecting a relay.</strong></p>
+<ul>
+<li><strong>Operation</strong>: general purpose, time delay, latching
+and plug in relays.</li>
+<li><strong>Ratings</strong>: contacts are rated for voltage and
+current, often with separate ratings for resistive loads and for motor
+(inductive) loads, and sometimes in horsepower. The contact rating must
+exceed the load.</li>
+<li><strong>Coil voltages</strong>: the coil must match the control
+voltage, such as 24 V AC, 120 V AC or 24 V DC. A 24 V coil on 120 V
+burns out. A 120 V coil on 24 V will not pull in.</li>
+<li><strong>Contacts</strong>: <strong>normally open (NO)</strong>
+contacts are open when the coil is not energized and close when it is.
+<strong>Normally closed (NC)</strong> contacts are closed when the coil
+is not energized and open when it is. “Normal” always means the
+de-energized state, as the relay sits on the shelf.</li>
+<li><strong>Switching action</strong>: described by poles and throws. A
+pole is a separate circuit the relay switches. A throw is a position
+each pole can close. SPST (single pole, single throw) switches one
+circuit on or off. SPDT has one common contact that switches between an
+NO and an NC contact. DPDT switches two separate circuits, each with NO
+and NC contacts.</li>
+</ul>
+</section>
+<section id="e1-install-relays" class="level3">
+<h3>Installing relays</h3>
+<ul>
+<li><strong>Wiring base connections</strong>: plug in relays sit in a
+socket base with screw terminals. The relay body and the base show which
+terminals are the coil and which are each set of contacts. Check the
+diagram printed on the relay rather than assuming a pin layout.</li>
+<li><strong>Symbols</strong>: the coil is drawn as a circle with its
+designation, such as CR. Its contacts are drawn as NO or NC symbols with
+the same designation, wherever they are in the diagram.</li>
+<li><strong>Terminal identification on the wiring diagram</strong>: wire
+numbers and terminal numbers on the diagram must match the labels on the
+relay and base. Label your wires as you install them.</li>
+<li><strong>Enclosures</strong>: install relays inside a suitable
+enclosure, with line voltage and low voltage wiring separated as the
+code requires. Enclosure types are rated for where they go, for example
+general indoor use, outdoor rain tight, or wash down locations.</li>
+</ul>
+<div class="tip box">
+<p><strong>Field tip.</strong> To prove a relay, energize the coil and
+check each contact set with your meter. NO contacts should show
+continuity only with the coil energized, NC contacts only with it
+de-energized. Listen for the click, but never trust the click alone.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Expect Ohm’s Law and power calculations,
+series and parallel rules, Kirchhoff’s two laws, the 1.732 relationship
+in wye systems, transformer ratio and current calculations, and the
+meaning of NO and NC. A classic trap: “normally” means de-energized, not
+“the way it usually runs”.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>A 24 V circuit draws 0.5 A. What is the resistance and the
+power?</li>
+<li>Three 40 Ω resistors are in parallel. What is the total
+resistance?</li>
+<li>Two resistors in series drop 70 V and 50 V. What is the source
+voltage, and which law did you use?</li>
+<li>What happens to the resistance of copper as it heats up?</li>
+<li>What is the line to line voltage of a 347/600 V wye system?</li>
+<li>A transformer has a 240 V primary and a 24 V secondary. If the
+secondary current is 2 A, what is the primary current?</li>
+<li>What do the letters SPDT mean?</li>
+<li>Name four kinds of actuated switches.</li>
+<li>Why are fuses for motor circuits often time delay types?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>24</mn><mo>÷</mo><mn>0.5</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">R = 24 \div 0.5 = 48</annotation></semantics></math>
+Ω, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>24</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">P = 24 \times 0.5 = 12</annotation></semantics></math>
+W. 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>13.3</mn></mrow><annotation encoding="application/x-tex">40 \div 3 = 13.3</annotation></semantics></math>
+Ω. 3.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>70</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">70 + 50 = 120</annotation></semantics></math>
+V, Kirchhoff’s voltage law. 4. It increases. 5. 600 V. 6. Power is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>×</mo><mn>2</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">24 \times 2 = 48</annotation></semantics></math>
+VA, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>48</mn><mo>÷</mo><mn>240</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">48 \div 240 = 0.2</annotation></semantics></math>
+A. 7. Single pole, double throw. 8. Any four: temperature, pressure,
+liquid level, flow, proximity or end. 9. Motors draw a high starting
+current for a short time, and a time delay fuse rides through it while
+still protecting against shorts.</p>
+</details>
+</section>
+</section>
+<section id="e2" class="level2">
+<h2>E2 · Use electrical wiring diagrams and schematics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>interpret ladder, schematic, pictorial and wiring diagrams and their
+symbols</li>
+<li>sketch series and parallel circuits</li>
+<li>describe common electrical faults</li>
+<li>troubleshoot a simple circuit with a meter, following the sequence
+of operation</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> ladder diagram, schematic, pictorial
+diagram, wiring diagram, rung, line side, load side, sequence of
+operation, continuity, voltage drop, open, short, ground fault</p>
+</div>
+<section id="e2-types" class="level3">
+<h3>Types of diagrams</h3>
+<ul>
+<li><strong>Ladder diagrams</strong> draw the supply as two vertical
+rails, L1 on the left and L2 or neutral on the right, with each circuit
+as a horizontal rung. Switches and contacts sit on the left of each rung
+and the load at the right end. Ladder diagrams show how a circuit works,
+not where the wires physically run. They are the best diagram for
+troubleshooting.</li>
+<li><strong>Schematic diagrams</strong> show the electrical connections
+with symbols, in a layout chosen for clarity. A ladder diagram is one
+style of schematic.</li>
+<li><strong>Pictorial diagrams</strong> show components as pictures,
+roughly as they look in the unit. They help you find parts.</li>
+<li><strong>Wiring diagrams</strong> (connection diagrams) show where
+each wire physically connects, with wire colours and terminal numbers.
+They help you install and trace wires.</li>
+</ul>
+<p>Many equipment panels carry both a ladder schematic and a wiring
+diagram on the same label, often with a legend of symbols and a sequence
+of operation.</p>
+</section>
+<section id="e2-symbols" class="level3">
+<h3>Symbols and components</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symbol</th>
+<th>Component</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>two short parallel bars</td>
+<td>normally open contacts</td>
+</tr>
+<tr class="even">
+<td>two bars with a diagonal slash</td>
+<td>normally closed contacts</td>
+</tr>
+<tr class="odd">
+<td>circle with letters, such as C, CR or M</td>
+<td>coil of a contactor, relay or starter, or a motor</td>
+</tr>
+<tr class="even">
+<td>zigzag</td>
+<td>resistor or heater element</td>
+</tr>
+<tr class="odd">
+<td>small rectangle in the line</td>
+<td>fuse</td>
+</tr>
+<tr class="even">
+<td>two facing coils</td>
+<td>transformer</td>
+</tr>
+<tr class="odd">
+<td>pivoted line with a dot</td>
+<td>switch</td>
+</tr>
+<tr class="even">
+<td>stacked lines of decreasing length</td>
+<td>ground</td>
+</tr>
+</tbody>
+</table>
+<p>Each contact carries the same designation as the coil that operates
+it. When coil C is energized, every contact marked C changes state,
+wherever it appears in the diagram.</p>
+</section>
+<section id="e2-function" class="level3">
+<h3>Function of the circuit</h3>
+<p>Learn to look at a ladder diagram and sort it into:</p>
+<ul>
+<li><strong>Control circuits</strong>: the low voltage or line voltage
+circuits that decide when things run, made of switches, controls and
+coils.</li>
+<li><strong>Power (load) circuits</strong>: the contacts that carry
+motor and heater current.</li>
+<li><strong>Series circuits</strong>: devices one after another in a
+rung. All must be closed for the load to run. Safety controls are in
+series.</li>
+<li><strong>Parallel circuits</strong>: separate rungs or branches. Each
+load gets full voltage and runs on its own.</li>
+</ul>
+<figure id="fig:e2-ladder">
+<img src="figs/e2-ladder-cooling.svg" style="width:95.0%"
+alt="A simple condensing unit. Rung 3 is the 24 V control circuit. Its contactor C closes the contacts that run the compressor and condenser fan on rungs 1 and 2." />
+<figcaption aria-hidden="true">A simple condensing unit. Rung 3 is the
+24 V control circuit. Its contactor C closes the contacts that run the
+compressor and condenser fan on rungs 1 and 2.</figcaption>
+</figure>
+<p><strong>Reading the sequence of operation.</strong> In the figure,
+the thermostat closes Y on a call for cooling. If the high pressure
+switch (HPS) is closed (pressure normal) and the low pressure switch
+(LPS) is closed (enough pressure), the contactor coil C energizes. The C
+contacts close on rungs 1 and 2, and the compressor and condenser fan
+motor (CFM) start. If either pressure switch opens, coil C drops out and
+both motors stop.</p>
+</section>
+<section id="e2-sketch" class="level3">
+<h3>Sketching circuits</h3>
+<p>When you sketch a circuit, draw it as a ladder: rails first, then one
+rung per load. Put the loads at the right, the controls in series to
+their left, and label every device and wire.</p>
+<ul>
+<li>A <strong>series circuit</strong> sketch has one path, for example a
+thermostat, a high limit and a fan relay coil in one rung.</li>
+<li>A <strong>parallel circuit</strong> sketch has several rungs, for
+example three heater elements each with its own sequencer contact.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1.</strong> Sketch, in words, a ladder for an
+evaporator fan motor that must run whenever a manual switch is on, and a
+compressor contactor coil that needs the manual switch, a thermostat and
+a low pressure switch.</p>
+<p>Rung 1: L1, manual switch, evaporator fan motor, L2.<br />
+Rung 2: L1, manual switch contact (or the same switch in a common feed),
+thermostat, low pressure switch, contactor coil, L2.</p>
+<p><strong>Answer:</strong> The fan and the contactor coil are in
+parallel (separate rungs). The controls for the compressor are in series
+in rung 2.</p>
+</div>
+</section>
+<section id="e2-faults" class="level3">
+<h3>Common electrical faults</h3>
+<ul>
+<li><strong>Power surge</strong>: a brief high voltage, from lightning
+or utility switching, that can damage electronic boards and motor
+insulation.</li>
+<li><strong>Insufficient voltage</strong>: low voltage makes motors draw
+more current, run hot and fail to start, and makes contactors
+chatter.</li>
+<li><strong>Short circuits</strong>: a low resistance path between
+conductors or to ground that bypasses the load, tripping
+protection.</li>
+<li><strong>Blown fuses</strong>: the result of a short or overload.
+Always find the cause before replacing a fuse.</li>
+<li><strong>Damaged conductors</strong>: insulation cut, rubbed through
+or chewed by rodents, or conductors burned by overheating.</li>
+<li><strong>Corrosion</strong> on terminals and contacts raises
+resistance and creates heat, especially outdoors and near the sea.</li>
+<li><strong>Dirty contacts</strong>: pitted or burned contactor points
+cause a voltage drop and heat, and can single phase a three phase
+motor.</li>
+<li><strong>Loose termination</strong>: a loose connection heats up,
+burns the terminal and can start a fire.</li>
+<li><strong>Incorrect wiring</strong>: wrong terminals, reversed
+rotation, or wrong transformer tap after an installation or repair.</li>
+</ul>
+</section>
+<section id="e2-troubleshoot" class="level3">
+<h3>Troubleshooting simple circuits</h3>
+<ul>
+<li><strong>Safety</strong>: use a properly rated meter, prove it before
+and after (live, dead, live), and wear the right PPE. Take resistance
+readings only with power off and locked out.</li>
+<li><strong>Sequence of operation</strong>: know what should happen and
+in what order. Watch the system to see where the sequence stops.</li>
+<li><strong>Component location</strong>: use the pictorial and wiring
+diagrams to find the parts the ladder diagram names.</li>
+<li><strong>Testing</strong>:
+<ul>
+<li><strong>Voltage</strong>: with the circuit energized, measure from
+one rail across each device. A closed switch or contact shows about 0 V
+across it. An open switch or contact shows the full supply voltage
+across it, because no current flows and there is no drop in the rest of
+the circuit.</li>
+<li><strong>Amperage</strong>: compare the measured current to the
+rating plate. High current points to a mechanical or electrical
+overload. Zero current means an open circuit.</li>
+<li><strong>Resistance</strong>: check coils, windings and heaters for
+their expected values, and check for shorts to ground.</li>
+<li><strong>Continuity</strong>: with power off, a beep or near zero
+ohms across a switch, fuse or conductor means it is closed or
+intact.</li>
+</ul></li>
+</ul>
+<figure id="fig:e2-voltage">
+<img src="figs/e2-voltage-test.svg" style="width:95.0%"
+alt="Measuring across each device. The open switch has the full supply voltage across it." />
+<figcaption aria-hidden="true">Measuring across each device. The open
+switch has the full supply voltage across it.</figcaption>
+</figure>
+<ul>
+<li><strong>Readings</strong>: compare them with <strong>manufacturer’s
+specifications</strong>, with <strong>previous readings</strong> from
+the service history, and with <strong>expected data</strong> you predict
+from the diagram and the laws in E1. When a reading is
+<strong>unexpected</strong>, stop and ask why. That reading is usually
+the clue.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2.</strong> A 24 V contactor coil will not
+pull in on a call for cooling. You measure 24 V from R to C at the
+transformer. Across the thermostat Y contacts you read 0 V, across the
+HPS you read 24 V, and across the coil you read 0 V. Where is the
+fault?</p>
+<p>The thermostat contacts are closed (0 V across them). The HPS has
+full voltage across it, so it is open. The coil has no voltage because
+the HPS blocks the circuit.</p>
+<p><strong>Answer:</strong> The high pressure switch is open. Next, find
+out why: check the head pressure, the condenser fan and a dirty coil
+before suspecting the switch itself, and check whether it is a manual
+reset type that needs resetting.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the four diagram types and what
+each is best for, that safety controls are in series and loads in
+parallel, that an open device in a live circuit reads full supply
+voltage across it, and the list of common faults. A classic trap is
+replacing a blown fuse without finding the cause.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Which diagram type is best for troubleshooting, and why?</li>
+<li>Which diagram shows wire colours and terminal locations?</li>
+<li>In a live circuit, what voltage do you read across a closed
+switch?</li>
+<li>Why are safety controls wired in series with the load?</li>
+<li>What effect does low supply voltage have on a motor?</li>
+<li>Name three causes of heat at an electrical connection.</li>
+<li>What should you do before replacing a blown fuse?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The ladder diagram, because it shows how
+each circuit works and the order of devices. 2. The wiring (connection)
+diagram. 3. About 0 V. 4. So any one of them can open the circuit and
+stop the load. 5. It draws more current, runs hot and may not start. 6.
+Any three: loose terminations, corrosion, dirty or pitted contacts,
+undersized conductors. 7. Find and fix the cause of the overcurrent.</p>
+</details>
+</section>
+</section>
+<section id="e3" class="level2">
+<h2>E3 · Apply motor and motor control theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>explain how induction motors work and how voltage and frequency
+affect them</li>
+<li>describe single phase motor types and starting relays</li>
+<li>describe three phase motors, wye and delta connections, and voltage
+and current imbalance</li>
+<li>describe motor protection, contactors and starters, and line voltage
+control</li>
+<li>test the windings of single phase and three phase motors</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> induction motor, stator, rotor, squirrel
+cage, synchronous speed, slip, start winding, run winding, centrifugal
+switch, PSC, shaded pole, current relay, potential relay, PTC, wound
+rotor, synchronous motor, voltage imbalance, inherent protector,
+overload, contactor, starter, holding contact, HOA</p>
+</div>
+<section id="e3-theory" class="level3">
+<h3>AC motor theory</h3>
+<p><strong>Electromagnetic theory.</strong> A current in a coil produces
+a magnetic field. A changing magnetic field passing through a conductor
+induces a voltage in it. Motors use both effects.</p>
+<p><strong>Induction motors.</strong> The stationary part, the
+<strong>stator</strong>, holds windings that create a magnetic field
+when AC flows through them. The rotating part, the
+<strong>rotor</strong>, is usually a <strong>squirrel cage</strong>:
+aluminum or copper bars joined by end rings, set in a laminated steel
+core. The stator field sweeps past the rotor bars, induces current in
+them, and that current creates the rotor’s own field, which is dragged
+around by the stator field. No electrical connection to the rotor is
+needed.</p>
+<p>The speed of the stator field is the <strong>synchronous
+speed</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mo>×</mo><mi>f</mi></mrow><mi>P</mi></mfrac></mrow><annotation encoding="application/x-tex">N_s = \frac{120 \times f}{P}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is the frequency in hertz and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+is the number of poles. An induction motor always runs a little slower
+than synchronous speed, because the rotor must slip behind the field for
+current to be induced. This difference is called
+<strong>slip</strong>.</p>
+<div class="example box">
+<p><strong>Worked example 1.</strong> What is the synchronous speed of a
+4 pole motor on 60 Hz, and what is the slip if it runs at 1750 rpm?</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>s</mi></msub><mo>=</mo><mfrac><mrow><mn>120</mn><mo>×</mo><mn>60</mn></mrow><mn>4</mn></mfrac><mo>=</mo><mn>1800</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">rpm</mtext></mrow><annotation encoding="application/x-tex">N_s = \frac{120 \times 60}{4} = 1800\ \text{rpm}</annotation></semantics></math><br />
+Step 2. Slip:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>1800</mn><mo>−</mo><mn>1750</mn></mrow><mn>1800</mn></mfrac><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.8</mn><mspace width="0.222em"></mspace><mi>%</mi></mrow><annotation encoding="application/x-tex">\frac{1800 - 1750}{1800} \times 100 = 2.8\ \%</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 1800 rpm synchronous and about 2.8 percent
+slip. A 2 pole motor would be 3600 rpm and a 6 pole motor 1200 rpm.</p>
+</div>
+<p><strong>Voltage variations.</strong> Motors are designed to run
+within a range around their nameplate voltage, commonly about plus or
+minus 10 percent. Low voltage reduces starting torque and raises running
+current and heat. High voltage stresses insulation and raises
+magnetizing current.</p>
+<p><strong>Frequency.</strong> Speed is set by frequency. A variable
+frequency drive changes a motor’s speed by changing the frequency it
+supplies.</p>
+</section>
+<section id="e3-single-phase" class="level3">
+<h3>Single phase motors</h3>
+<p>A single phase winding alone produces a field that pulses back and
+forth but does not rotate, so a single phase motor needs a way to start.
+Each type below solves this differently. Each has its own
+<strong>components</strong> and <strong>characteristics</strong>.</p>
+<figure id="fig:e3-1ph">
+<img src="figs/e3-single-phase-motors.svg" style="width:95.0%"
+alt="Split phase, capacitor start and PSC circuits drawn as ladders." />
+<figcaption aria-hidden="true">Split phase, capacitor start and PSC
+circuits drawn as ladders.</figcaption>
+</figure>
+<ul>
+<li><strong>Split phase</strong>: a second <strong>start
+winding</strong>, with fewer turns of finer wire and so more resistance,
+is placed at an angle to the <strong>run winding</strong>. The different
+resistance shifts the start winding’s current in time, creating a
+rotating field. A <strong>centrifugal switch</strong> opens the start
+winding at roughly three quarters of full speed. Moderate starting
+torque. Used on small fans and pumps.</li>
+<li><strong>Capacitor start</strong>: a start capacitor in series with
+the start winding gives a much larger phase shift and high starting
+torque. The capacitor and start winding are switched out as the motor
+comes up to speed. Used on compressors and belt drives that start under
+load.</li>
+<li><strong>Capacitor run</strong> (permanent split capacitor, PSC): a
+run capacitor stays in series with the auxiliary winding all the time.
+Quiet and efficient, with low starting torque. The standard motor for
+condenser fans and blowers, and, with the right capacitor, for many
+hermetic compressors. Capacitor start, capacitor run (CSCR) motors use
+both a start capacitor and a run capacitor.</li>
+<li><strong>Shaded pole</strong>: each pole has a copper shading ring
+around part of it, which delays the field in that part and gives a weak
+rotating field. Very low starting torque and low efficiency. Used on
+small fans such as evaporator fans in reach-in coolers.</li>
+<li><strong>Dual voltage</strong>: the run winding is in two sections.
+Connected in series they run on 240 V. Connected in parallel they run on
+120 V. Follow the connection diagram on the motor.</li>
+</ul>
+</section>
+<section id="e3-starting-relays" class="level3">
+<h3>Motor starting relays</h3>
+<p>Hermetic compressors cannot use a centrifugal switch inside the
+shell, so external relays switch the start winding.</p>
+<ul>
+<li><strong>Current relay</strong>: the coil is in series with the run
+winding. On start the high locked rotor current pulls the relay in,
+closing its normally open contacts to the start winding. As the motor
+speeds up the current drops and the contacts open. Used on small
+fractional horsepower compressors, mounted in a set position because
+gravity opens the contacts.</li>
+<li><strong>Potential relay</strong>: the coil is connected across the
+start winding. Its contacts are normally closed, so the start capacitor
+is in circuit at start. As the motor speeds up, the voltage across the
+start winding rises well above line voltage, which pulls the coil in and
+opens the contacts. Used with larger single phase compressors with a
+start capacitor. The common terminal numbers are 1, 2 and 5.</li>
+<li><strong>PTC (positive temperature coefficient) starter</strong>: a
+ceramic thermistor in series with the start winding. Cold, it has low
+resistance and passes start current. It heats up in a second or two, its
+resistance rises sharply, and it effectively removes the start winding.
+It must cool before the next start.</li>
+<li><strong>Centrifugal switch</strong>: inside open motors, as
+described above.</li>
+</ul>
+<figure id="fig:e3-potential">
+<img src="figs/e3-potential-relay.svg" style="width:95.0%"
+alt="A potential relay and start capacitor on a CSR compressor." />
+<figcaption aria-hidden="true">A potential relay and start capacitor on
+a CSR compressor.</figcaption>
+</figure>
+</section>
+<section id="e3-windings" class="level3">
+<h3>Testing single phase windings</h3>
+<p>A single phase compressor has three terminals: common (C), start (S)
+and run (R). With power off and locked out, read the resistance between
+each pair.</p>
+<figure id="fig:e3-windings">
+<img src="figs/e3-winding-resistance.svg" style="width:90.0%"
+alt="The highest reading is across S and R. The run winding has the lowest resistance." />
+<figcaption aria-hidden="true">The highest reading is across S and R.
+The run winding has the lowest resistance.</figcaption>
+</figure>
+<ul>
+<li>R to S is the highest reading, both windings in series.</li>
+<li>C to S is the start winding.</li>
+<li>C to R is the run winding, the lowest reading.</li>
+<li>C to S plus C to R should equal R to S.</li>
+<li>Each terminal to the shell (ground) should read infinite. A low
+reading means the winding is grounded.</li>
+<li>An infinite reading between two terminals means an open winding. On
+a hot compressor, the internal overload may be open: let it cool and
+test again before condemning it.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2.</strong> You read 2.4 Ω, 5.0 Ω and 7.4 Ω
+between the three unlabelled terminals of a compressor. Which is
+which?</p>
+<p>Step 1. The highest reading (7.4 Ω) is between S and R, so the third
+terminal is C.<br />
+Step 2. From C, the lower reading (2.4 Ω) is to R and the higher (5.0 Ω)
+is to S.<br />
+Step 3. Check:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.4</mn><mo>+</mo><mn>5.0</mn><mo>=</mo><mn>7.4</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">2.4 + 5.0 = 7.4\ \Omega</annotation></semantics></math></p>
+<p><strong>Answer:</strong> The terminal shared by the 2.4 Ω and 5.0 Ω
+readings is C. The 2.4 Ω terminal is R and the 5.0 Ω terminal is S.</p>
+</div>
+</section>
+<section id="e3-three-phase" class="level3">
+<h3>Three phase motors</h3>
+<p><strong>Operation: the three phase rotating field.</strong> Three
+windings, each fed by one phase 120° apart, create a magnetic field that
+rotates smoothly on its own. Three phase motors start without capacitors
+or switches and run smoothly. To reverse a three phase motor, swap any
+two of the three supply leads.</p>
+<p><strong>Three phase connections.</strong> The three windings are
+connected in <strong>delta</strong> or <strong>wye (Y)</strong>, just
+like the supply (E1). Many motors have six, nine or twelve leads so they
+can be connected for two voltages, such as 230 V and 460 V, or for
+wye-delta starting. Use the motor nameplate diagram.</p>
+<p><strong>Types.</strong></p>
+<ul>
+<li><strong>Squirrel cage</strong> induction motors are by far the most
+common: simple, rugged and nearly maintenance free.</li>
+<li><strong>Wound rotor</strong> motors have rotor windings brought out
+through slip rings to external resistors. Changing the resistance
+controls starting current and speed.</li>
+<li><strong>Synchronous</strong> motors run exactly at synchronous
+speed, using a magnetized rotor. They are used where constant speed or
+power factor correction is needed.</li>
+</ul>
+<p><strong>Motor components</strong>: stator <strong>windings</strong>,
+rotor, shaft and <strong>bearings</strong> (sleeve or ball), the
+terminal box with its <strong>connections</strong>, and <strong>cooling
+fans</strong> that blow air over the frame (on open drip proof and
+totally enclosed fan cooled motors).</p>
+<p><strong>Characteristics.</strong> Speed depends on poles and
+frequency. Torque is the turning force: starting torque, full load
+torque and breakdown torque are shown on motor curves.
+<strong>Ratings</strong> on the nameplate include horsepower or
+kilowatts, voltage, full load amps (FLA), speed, frame, service factor,
+insulation class and enclosure. <strong>Applications</strong>:
+compressors, pumps, fans and cooling towers in commercial and industrial
+buildings.</p>
+<p><strong>Reduced voltage starting.</strong> Starting a large motor
+across the line draws several times its full load current, which dips
+the building voltage. Reduced voltage starters (wye-delta, part winding,
+autotransformer and electronic soft starters) limit that inrush.
+<strong>Delta connected</strong> motors can be started in wye and
+switched to delta. <strong>Wye connected</strong> motors can use part
+winding or soft starting.</p>
+</section>
+<section id="e3-imbalance" class="level3">
+<h3>Voltage and current imbalance</h3>
+<p>A three phase motor needs nearly equal voltage on all three phases. A
+small voltage imbalance causes a much larger current imbalance and
+overheats the windings.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>%</mi><mspace width="0.222em"></mspace><mtext mathvariant="normal">imbalance</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">maximum deviation from the average</mtext><mtext mathvariant="normal">average</mtext></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\%\ \text{imbalance} = \frac{\text{maximum deviation from the average}}{\text{average}} \times 100</annotation></semantics></math></p>
+<p>A common guideline is to keep voltage imbalance under 2 percent.
+Check the equipment manufacturer’s limit.</p>
+<div class="example box">
+<p><strong>Worked example 3.</strong> Line voltages read 230 V, 236 V
+and 227 V. What is the voltage imbalance?</p>
+<p>Step 1. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>230</mn><mo>+</mo><mn>236</mn><mo>+</mo><mn>227</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>231</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">(230 + 236 + 227) \div 3 = 231\ \text{V}</annotation></semantics></math><br />
+Step 2. Deviations: 1 V, 5 V and 4 V. The maximum is 5 V.<br />
+Step 3. Imbalance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>÷</mo><mn>231</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.16</mn><mspace width="0.222em"></mspace><mi>%</mi></mrow><annotation encoding="application/x-tex">5 \div 231 \times 100 = 2.16\ \%</annotation></semantics></math></p>
+<p><strong>Answer:</strong> About 2.2 percent, above the usual
+guideline. Report it so the supply can be checked before the motor is
+damaged.</p>
+</div>
+<p><strong>Current imbalance</strong> is calculated the same way using
+the three line currents. If the current imbalance follows the supply
+leads when you roll them one position at the motor, the problem is in
+the supply. If it stays with the same motor lead, the problem is in the
+motor.</p>
+<p><strong>Single phasing</strong> is the loss of one phase, from a
+blown fuse or a burnt contact. A running motor keeps turning on two
+phases but draws excessive current and burns out unless the overloads
+trip. A stopped motor will not start and just hums.</p>
+</section>
+<section id="e3-protection" class="level3">
+<h3>Motor protection</h3>
+<ul>
+<li><strong>Inherent protectors</strong> are built into the motor. In
+hermetic compressors an internal line break or winding thermostat opens
+when the windings get too hot and resets when they cool.</li>
+<li><strong>Line overloads</strong> are external protectors in series
+with the motor line, often a bimetal disc that reacts to both current
+and heat.</li>
+<li><strong>Heaters</strong> are the thermal elements in a motor
+starter’s overload relay. The motor current flows through them, and if
+it stays too high they heat a bimetal or melting alloy that opens the
+overload contact in the control circuit. Heaters are sized to the
+motor’s full load amps.</li>
+<li><strong>Circuit breakers</strong> and fuses protect the circuit
+conductors from short circuits and ground faults. They are sized larger
+than the motor current so they do not trip on starting.</li>
+<li><strong>Effects of ambient temperature</strong>: thermal overloads
+in a hot location trip sooner, and in a cold location trip later.
+Ambient compensated overloads correct for this.</li>
+</ul>
+</section>
+<section id="e3-contactors" class="level3">
+<h3>Magnetic contactors and starters</h3>
+<p>A <strong>contactor</strong> is a heavy duty relay for switching
+motor and heater power. A coil pulls in an armature that closes the main
+contacts.</p>
+<ul>
+<li><strong>Types</strong>: definite purpose contactors are made for
+HVAC/R equipment and are rated in full load and locked rotor amps.
+General purpose contactors are rated by NEMA size or IEC utilization
+category.</li>
+<li><strong>Operation</strong>: the coil runs on control voltage,
+commonly 24 V, 120 V or 208/240 V. When it is energized, the contacts
+close. Most have one, two or three poles. Some have auxiliary
+contacts.</li>
+<li><strong>Application and ratings</strong>: the contact rating must
+exceed the motor’s full load and locked rotor current. The coil voltage
+must match the control circuit.</li>
+<li><strong>Starters</strong>: a starter is a contactor plus an overload
+relay. The overload contact is wired in series with the coil, so an
+overload drops the coil out.</li>
+<li><strong>Line voltage control</strong>: the control circuit runs at
+line voltage, for example a line voltage thermostat directly switching a
+contactor coil or a small motor.</li>
+<li><strong>Start-stop control</strong> uses a normally closed stop
+button, a normally open start button, and a holding (seal in) auxiliary
+contact in parallel with the start button.</li>
+<li><strong>Hand-off-auto (HOA) control</strong> uses a selector switch.
+Hand runs the motor continuously, off stops it, and auto lets a control
+such as a thermostat or controller run it.</li>
+</ul>
+<figure id="fig:e3-startstop">
+<img src="figs/e3-start-stop.svg" style="width:95.0%"
+alt="Three wire start-stop control. The holding contact keeps the coil energized after the start button is released." />
+<figcaption aria-hidden="true">Three wire start-stop control. The
+holding contact keeps the coil energized after the start button is
+released.</figcaption>
+</figure>
+</section>
+<section id="e3-line-voltage" class="level3">
+<h3>Line voltage control</h3>
+<ul>
+<li><strong>115 volt</strong> (120 V) control circuits are common on
+commercial refrigeration, with line voltage thermostats, defrost timers
+and solenoid valves.</li>
+<li><strong>230 volt</strong> (240 V) control circuits switch contactor
+coils and loads directly from the supply on some equipment.</li>
+<li><strong>Voltage variations</strong>: line voltage controls are
+exposed to the same sags and surges as the supply. Contactors chatter
+and drop out when voltage sags too far. Check the coil voltage while the
+motor starts, not just at rest.</li>
+</ul>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Expect synchronous speed calculations,
+matching single phase motor types to their features (PSC has a run
+capacitor and low starting torque, shaded pole is the weakest), starting
+relay operation (current relay NO and in series with run, potential
+relay NC and across start), the CSR resistance rules, voltage imbalance
+calculations, reversing a three phase motor, and the holding contact in
+a start-stop circuit.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What is the synchronous speed of a 6 pole motor on 60 Hz?</li>
+<li>Which single phase motor type uses a copper ring on part of each
+pole?</li>
+<li>Which starting relay has its coil in series with the run
+winding?</li>
+<li>Why does a potential relay coil pull in as the motor reaches
+speed?</li>
+<li>A compressor reads infinite resistance between C and R and between C
+and S when hot. What might it be, and what do you do?</li>
+<li>How do you reverse a three phase motor?</li>
+<li>Line currents read 18.2 A, 17.6 A and 19.0 A. What is the current
+imbalance?</li>
+<li>What is the purpose of the holding contact in a start-stop
+circuit?</li>
+<li>What are overload heaters sized to?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>×</mo><mn>60</mn><mo>÷</mo><mn>6</mn><mo>=</mo><mn>1200</mn></mrow><annotation encoding="application/x-tex">120 \times 60 \div 6 = 1200</annotation></semantics></math>
+rpm. 2. Shaded pole. 3. The current relay. 4. The start winding
+generates back EMF that rises with speed, and the higher voltage across
+the coil pulls it in. 5. The internal overload may be open. Let the
+compressor cool and test again. 6. Swap any two supply leads. 7. Average
+18.27 A, maximum deviation 0.73 A, so about 4.0 percent. 8. It keeps the
+coil energized after the start button is released. 9. The motor’s full
+load current.</p>
+</details>
+</section>
+</section>
+<section id="e4" class="level2">
+<h2>E4 · Select control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the controls used in HVAC/R systems and what each one
+senses</li>
+<li>use control terminology: setpoint, cut in, cut out, differential and
+range</li>
+<li>explain where controls are applied and how location affects
+them</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> operating control, safety control,
+setpoint, cut in, cut out, differential, range, anticipator, manual
+reset, automatic reset, interlock, air proving switch, float switch,
+defrost timer, anti short cycle</p>
+</div>
+<section id="e4-terms" class="level3">
+<h3>Control terminology</h3>
+<ul>
+<li><strong>Operating controls</strong> cycle equipment in normal use,
+such as a thermostat. <strong>Safety (limit) controls</strong> stop
+equipment when a condition becomes unsafe, such as a high pressure
+switch. Safety controls are wired in series with what they protect.</li>
+<li><strong>Setpoint</strong>: the value the control is set to
+hold.</li>
+<li><strong>Cut in</strong> and <strong>cut out</strong>: the values at
+which the contacts close and open.</li>
+<li><strong>Differential</strong>: the difference between cut in and cut
+out. A small differential gives tight control but more cycling. A large
+differential gives fewer starts but wider swings.</li>
+<li><strong>Range</strong>: the span of setpoints the control can be
+adjusted through.</li>
+<li><strong>Manual reset</strong> controls must be reset by a person
+after they trip. They are used where the trip means a problem that
+someone should look at, such as a high pressure trip. <strong>Automatic
+reset</strong> controls reset themselves when the condition returns to
+normal.</li>
+<li><strong>Anticipator</strong>: a small heater in older mechanical
+heating thermostats that warms the bimetal during a call, so the
+thermostat shuts the burner off a little early and the room does not
+overshoot.</li>
+</ul>
+<figure id="fig:e4-diff">
+<img src="figs/e4-pressure-differential.svg" style="width:95.0%"
+alt="A low pressure control. The compressor starts at cut in and stops at cut out. The differential is the gap between them." />
+<figcaption aria-hidden="true">A low pressure control. The compressor
+starts at cut in and stops at cut out. The differential is the gap
+between them.</figcaption>
+</figure>
+</section>
+<section id="e4-types" class="level3">
+<h3>Types of controls</h3>
+<p><strong>Thermostats</strong> sense air temperature.</p>
+<ul>
+<li><strong>Line voltage</strong> thermostats switch 120 V or 240 V
+directly, for example baseboard heaters, unit heaters and some walk-in
+coolers. They carry the full load current or a contactor coil.</li>
+<li><strong>Low voltage</strong> thermostats switch a 24 V control
+circuit. Residential and light commercial systems use them, with
+terminals named by function.</li>
+</ul>
+<figure id="fig:e4-tstat">
+<img src="figs/e4-thermostat-wiring.svg" style="width:95.0%"
+alt="Common low voltage thermostat terminals. R is the 24 V supply, C is common, Y calls cooling, G the indoor fan and W heat. Heat pumps add O or B for the reversing valve." />
+<figcaption aria-hidden="true">Common low voltage thermostat terminals.
+R is the 24 V supply, C is common, Y calls cooling, G the indoor fan and
+W heat. Heat pumps add O or B for the reversing valve.</figcaption>
+</figure>
+<p><strong>Pressure switches</strong> sense refrigerant, oil, water or
+air pressure through a bellows or diaphragm.</p>
+<ul>
+<li>A <strong>low pressure</strong> switch can act as a safety (low
+charge, frozen coil) or as an operating control that cycles the
+compressor on suction pressure in commercial refrigeration.</li>
+<li>A <strong>high pressure</strong> switch stops the compressor if
+discharge pressure gets too high, for example when a condenser fan
+fails.</li>
+<li>An <strong>oil pressure</strong> safety switch stops a compressor
+that has lost oil pressure, after a time delay to allow for start
+up.</li>
+</ul>
+<p><strong>Flow switches</strong> prove that water or air is flowing,
+for example through a chiller barrel or a water cooled condenser.
+Equipment must not run without flow.</p>
+<p><strong>Temperature switches</strong> sense the temperature of a
+surface or fluid.</p>
+<ul>
+<li><strong>Mechanical high limit</strong>: a sealed bulb or bimetal
+control that shuts off a heat source if it overheats, such as on a
+furnace or duct heater.</li>
+<li><strong>Electronic</strong> temperature switches use a thermistor or
+RTD sensor and an adjustable controller.</li>
+<li><strong>Bi-metal switch</strong>: two metals with different
+expansion rates bonded together bend as temperature changes, snapping a
+contact. Used in defrost terminations, fan controls and motor
+protectors.</li>
+</ul>
+<p><strong>Interlocks</strong> prevent one device from running unless
+another condition is proven.</p>
+<ul>
+<li><strong>End switches</strong> on damper motors or zone valves close
+only when the damper or valve is fully open, allowing the boiler or fan
+to start.</li>
+<li><strong>Air proving switches</strong> sense the pressure difference
+created by a blower or draft inducer. The burner cannot light until
+airflow is proven.</li>
+<li><strong>Gas pressure switches</strong> prove that gas pressure is
+within limits on larger burners.</li>
+<li><strong>Float switches</strong> sense a liquid level, for example to
+stop the cooling system before a condensate pan overflows.</li>
+</ul>
+<p><strong>Timers</strong> control by time.</p>
+<ul>
+<li><strong>Defrost timers</strong> start defrost cycles at set
+intervals and end them on time or on temperature.</li>
+<li><strong>Delay timers</strong> such as anti short cycle and delay on
+break timers keep a compressor off for a few minutes after it stops, so
+pressures can equalize before restart.</li>
+</ul>
+</section>
+<section id="e4-application" class="level3">
+<h3>Applications, functions, characteristics and location</h3>
+<ul>
+<li><strong>Applications</strong> link each control to its system:
+thermostats for space temperature, pressure controls for refrigeration,
+flow and proving switches for water and air, limits for heating.</li>
+<li><strong>Functions</strong>: operate, protect, prove or time.</li>
+<li><strong>Characteristics</strong>: the control’s range, differential,
+contact rating, reset type, and whether its contacts open or close on a
+rise.</li>
+<li><strong>Location</strong> matters as much as the setting. Mount a
+room thermostat on an inside wall at a height where it reads the
+occupied space, commonly about 1.5 m above the floor or as accessibility
+rules require, away from sunlight, supply air, exterior walls, lights
+and other heat sources. Mount pressure controls where they will not see
+pulsation or liquid, and strap temperature sensors firmly to the surface
+they sense, then insulate them.</li>
+</ul>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know cut in, cut out and differential,
+the thermostat terminal letters (R, C, Y, G, W), the difference between
+an operating and a safety control, manual versus automatic reset, what
+an air proving switch proves, and good thermostat locations.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>A low pressure control cuts in at 210 kPa and cuts out at 120 kPa.
+What is the differential?</li>
+<li>Which thermostat terminal energizes the compressor contactor in a
+typical system?</li>
+<li>Why is a high pressure switch often manual reset?</li>
+<li>What does an end switch on a damper motor prove?</li>
+<li>Name two poor locations for a room thermostat.</li>
+<li>What does an anti short cycle timer do?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>210</mn><mo>−</mo><mn>120</mn><mo>=</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">210 - 120 = 90</annotation></semantics></math>
+kPa. 2. Y. 3. A high pressure trip means something is wrong, so a person
+should find the cause before the system restarts. 4. That the damper is
+fully open. 5. Any two: on an outside wall, in direct sun, near a supply
+diffuser, near a lamp or appliance, in a draft. 6. Keeps the compressor
+off for a set time after it stops, so pressures equalize before it
+restarts.</p>
+</details>
+</section>
+</section>
+<section id="e5" class="level2">
+<h2>E5 · Apply wiring practices</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe conductor, connector, conduit, fastener and box types</li>
+<li>describe how to cut armoured cable and flex conduit and strip
+insulation</li>
+<li>make terminations that are correct and mechanically secure</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> solid, stranded, armoured cable, shielded
+cable, wire nut, crimp connector, terminal strip, lug, heat shrink, EMT,
+rigid conduit, liquid tight, anti short bushing, junction box</p>
+</div>
+<section id="e5-components" class="level3">
+<h3>Wiring components</h3>
+<p><strong>Conductor types.</strong></p>
+<ul>
+<li><strong>Solid</strong> conductors are one wire. They are used in
+building wiring and terminate well under screws.</li>
+<li><strong>Stranded</strong> conductors are many fine wires twisted
+together. They bend easily and resist vibration, so they are used for
+equipment and control wiring. Twist strands tightly, and use a ferrule
+or crimp terminal where the terminal calls for one.</li>
+<li><strong>Armoured</strong> cables, such as AC90 and TECK90, have a
+metal armour that protects the conductors. TECK90 also has an outer
+jacket.</li>
+<li><strong>Shielded</strong> cables have a foil or braid shield around
+the conductors that blocks electrical noise. They are used for sensors
+and communication wiring, with the shield grounded at one end only, as
+the manufacturer directs.</li>
+</ul>
+<p><strong>Connection types.</strong></p>
+<ul>
+<li><strong>Wire nuts</strong> (twist on connectors) join conductors in
+a box. They are sized by the number and gauge of wires they can
+hold.</li>
+<li><strong>Crimp</strong> connectors (spade, ring and butt splices) are
+pressed onto the conductor with the correct crimping tool and die. A
+good crimp passes a firm tug test.</li>
+<li><strong>Solder</strong> joins conductors in electronics and some
+splices, usually covered with heat shrink.</li>
+<li><strong>Terminal strips and lugs</strong>: screw or clamp terminals
+in a row on a control panel, and lugs for larger conductors at
+disconnects and contactors.</li>
+<li><strong>Heat shrink sleeve</strong>: insulating tube that shrinks
+tightly over a splice or termination when heated.</li>
+</ul>
+<p><strong>Conduit types.</strong></p>
+<ul>
+<li><strong>Metal conduit</strong>: <strong>rigid metal conduit</strong>
+is thick walled and threaded, used where strong protection is needed.
+Electrical metallic tubing (EMT) is thin walled with set screw or
+compression fittings. <strong>Galvanized</strong> coatings resist
+corrosion outdoors.</li>
+<li><strong>Non-metallic conduit</strong>: rigid PVC conduit is
+corrosion proof and used underground and in wet locations.</li>
+<li><strong>Flex conduit</strong>: flex metal conduit (FMC) and liquid
+tight flex conduit allow movement and absorb vibration, so they make the
+final connection to condensing units, motors and other vibrating
+equipment. Liquid tight is used outdoors and in wet locations.</li>
+</ul>
+<p><strong>Fasteners</strong>: straps, clips, staples and supports
+approved for the cable or conduit, spaced as the electrical code
+requires.</p>
+<p><strong>Junction box</strong>: every splice must be inside an
+approved box with a cover, and the box must stay accessible. Do not
+overfill a box. The electrical code sets the number of conductors
+allowed for each box size.</p>
+</section>
+<section id="e5-installation" class="level3">
+<h3>Conductor installation</h3>
+<ul>
+<li><strong>Cutting flex conduit and armoured cable</strong>: use an
+armoured cable cutter (rotary cutter) or cut across one convolution with
+a fine tooth hacksaw at a slight angle, taking care not to cut the
+conductors inside. Remove the cut armour, then install an anti short
+bushing in armoured cable to protect the insulation from the sharp edge,
+and use the correct connector at the box.</li>
+<li><strong>Conductor insulation removal</strong>: use wire strippers
+set to the right gauge. A nicked conductor is weaker and can break or
+overheat at the nick. Strip only as much as the terminal needs, so no
+bare conductor shows outside the terminal.</li>
+<li><strong>Wire nuts</strong>: strip to the length marked on the
+package, hold the conductors with ends even, twist the connector on
+clockwise until tight, and tug each conductor to check.</li>
+</ul>
+</section>
+<section id="e5-termination" class="level3">
+<h3>Conductor termination</h3>
+<ul>
+<li><strong>Wire nuts</strong> are used for splices inside a
+<strong>junction box</strong>.</li>
+<li><strong>Terminal strips and lugs</strong>: insert the conductor
+fully, tighten to the torque the manufacturer specifies, and never put
+two conductors under a terminal made for one.</li>
+<li><strong>Mechanically secure</strong>: every connection must be tight
+enough that it does not move when tugged. A loose connection heats up
+and fails, and it is a common cause of fires and burned contactors.</li>
+<li><strong>Heat shrink sleeve</strong>: slide it on before making the
+splice, then shrink it over the joint for insulation and strain
+relief.</li>
+</ul>
+<p>Label control wires at both ends to match the wiring diagram. Keep
+low voltage and line voltage wiring separated, and use bushings or
+grommets wherever wire passes through sheet metal.</p>
+<div class="safety box">
+<p><strong>Safety.</strong> Turn off and lock out the circuit before any
+wiring work. Verify with a proven tester. Wiring that goes beyond the
+equipment and control connections of our trade may need an electrical
+permit and a licensed electrical contractor in BC.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know when stranded conductors are used,
+what an anti short bushing does, why liquid tight flex conduit is used
+for the final connection to a condensing unit, and that splices must be
+in an accessible box.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why is stranded wire preferred for equipment connections?</li>
+<li>What does an anti short bushing protect?</li>
+<li>Which conduit makes the final connection to an outdoor condensing
+unit?</li>
+<li>Why must a stripped conductor never be nicked?</li>
+<li>Where must every wire nut splice be?</li>
+<li>How should the shield of a sensor cable usually be grounded?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. It bends easily and resists breaking
+from vibration. 2. The conductor insulation from the sharp cut edge of
+the armour. 3. Liquid tight flex conduit. 4. A nick weakens the
+conductor and can make it overheat or break. 5. Inside an approved,
+accessible junction box with a cover. 6. At one end only, as the
+manufacturer directs.</p>
+</details>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-d.html">← Line D · Use communication and mentoring techniques</a><span></span><a class="btn" href="line-f.html">Line F · Analyze HVAC/R systems →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

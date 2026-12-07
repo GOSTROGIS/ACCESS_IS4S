@@ -46,6 +46,7 @@
 <p class="section-note">Posts from apprentices and journeypersons on Reddit and HVAC-Talk, mostly about the Red Seal and Ontario 313A exams. Their memories, not official content. Use them to aim your study.</p>
 <ul class="chatter" id="chat"></ul></section>
 <section id="activities"><h2>Activities</h2><div class="grid">
+<article class="card gold" id="tb-card" hidden><h3><a href="textbook/level1/index.html">Textbook</a></h3><p>The full Level 1 textbook: every competency from Line A to Line L, with worked examples, diagrams, circuits and check questions. Read it here or download it.</p><ul class="links"><li><a href="textbook/level1/index.html">Read online</a></li><li><a href="textbook/level1/RAC-Mechanic-Level-1-Textbook.pdf">PDF</a></li><li><a href="textbook/level1/RAC-Mechanic-Level-1-Textbook.docx">Word</a></li></ul></article>
 <article class="card gold"><h3><a href="exam.html">Mock exam</a></h3><p>100 questions in the exam blueprint’s proportions, timed, with a 70% pass line, a score for each line and a review of every miss.</p><ul class="links"><li><a href="exam.html">Open</a></li></ul></article>
 <article class="card gold"><h3><a href="flashcards.html">Flashcards</a></h3><p>Level 1 terms and acronyms. Cards you know come back less often. Cards you miss come back first.</p><ul class="links"><li><a href="flashcards.html">Open</a></li></ul></article>
 <article class="card gold"><h3><a href="quiz.html">Practice quiz</a></h3><p>Multiple-choice questions by competency or by line, each with the reason for the answer. Your scores are kept per competency.</p><ul class="links"><li><a href="quiz.html">Open</a></li></ul></article>
@@ -119,5 +120,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </footer>
 <script src="levels.js"></script>
 <script src="study.js"></script>
+<script>(function(){var c=document.getElementById('tb-card');var books={1:'level1'};var b=books[window.RACLEVEL];if(!c||!b)return;c.querySelectorAll('a').forEach(function(a){a.setAttribute('href',a.getAttribute('href').replace('level1',b));});c.hidden=false;})();</script>
 </body>
 </html>

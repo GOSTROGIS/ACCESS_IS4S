@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line F · Analyze HVAC/R systems · RAC Mechanic Level 1 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=1">← Gabriel’s Study, Level 1</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 1 textbook</p>
+      <h1>Line F · Analyze HVAC/R systems</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line F · Analyze HVAC/R systems</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-f" class="level1">
+<h1>Line F · Analyze HVAC/R systems</h1>
+<p>Line F puts the pieces together. You have studied compressors,
+condensers, metering devices, evaporators and controls one at a time.
+Here you see how they work as a system, first in the heat pump, which
+can run its cycle in either direction, and then in the basic
+refrigeration cycle, analysed on the pressure enthalpy chart.</p>
+<p>The skill this line builds is reasoning: if one thing in the cycle
+changes, what happens to everything else? That reasoning is the heart of
+diagnosis, and it starts here.</p>
+<section id="f1" class="level2">
+<h2>F1 · Analyze heat pumps and air conditioning systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>use heat pump terminology and explain reverse cycle operation</li>
+<li>describe the reversing valve, check valves and the faults that make
+a heat pump fail to heat or cool</li>
+<li>describe the cooling, heating and defrost cycles of an air to air
+heat pump</li>
+<li>draw a flow diagram of a heat pump in heating and cooling mode</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> heat pump, reverse cycle, reversing
+valve, pilot solenoid, check valve, indoor coil, outdoor coil, defrost,
+balance point, supplementary heat, COP, HSPF, SEER</p>
+</div>
+<section id="f1-terms" class="level3">
+<h3>Terminology</h3>
+<p>A <strong>heat pump</strong> is a refrigeration system that moves
+heat from a cooler place to a warmer place, and that can reverse its
+direction to heat or cool. In summer it is an air conditioner. In winter
+it pulls heat from the outdoor air (or the ground or water) and delivers
+it indoors.</p>
+<ul>
+<li>Because a heat pump can reverse, its coils are named by location,
+<strong>indoor coil</strong> and <strong>outdoor coil</strong>, not by
+function. Each coil is the evaporator in one mode and the condenser in
+the other.</li>
+<li><strong>Coefficient of performance (COP)</strong> is the heat
+delivered divided by the electrical energy used. A heating COP of 3
+means 3 kW of heat delivered for each 1 kW of electricity.</li>
+<li><strong>Heating Seasonal Performance Factor (HSPF)</strong> and
+<strong>Seasonal Energy Efficiency Ratio (SEER)</strong> rate seasonal
+heating and cooling efficiency.</li>
+<li><strong>Balance point</strong> is the outdoor temperature at which
+the heat pump’s output exactly matches the building’s heat loss. Below
+it, <strong>supplementary heat</strong> (electric strips or a furnace)
+makes up the difference.</li>
+</ul>
+</section>
+<section id="f1-reverse" class="level3">
+<h3>Reverse cycle operation</h3>
+<p><strong>4-way reversing valves.</strong> The reversing valve switches
+the direction of refrigerant flow through the coils. Its four ports
+are:</p>
+<ul>
+<li>the discharge line from the compressor (always in),</li>
+<li>the suction line to the compressor (always out),</li>
+<li>the line to the indoor coil,</li>
+<li>the line to the outdoor coil.</li>
+</ul>
+<p><strong>Construction and operation.</strong> Inside the main valve
+body a sliding port moves from one end to the other. A small
+<strong>pilot solenoid</strong> valve directs pressure to one end of the
+slide or the other, and the pressure difference between discharge and
+suction pushes the slide across. Because it needs that pressure
+difference, the valve only shifts while the compressor is running.
+Depending on the manufacturer, the solenoid is energized for cooling
+(often the O terminal) or for heating (the B terminal). Read the wiring
+diagram.</p>
+<p><strong>Check valves.</strong> Each coil has a metering device that
+works in one direction. A <strong>check valve</strong> beside each
+metering device lets liquid bypass it when flow runs the other way. In
+cooling mode, the indoor metering device feeds the indoor coil and the
+outdoor check valve opens to let liquid bypass the outdoor device. In
+heating mode the roles swap. Some systems use bi-flow TXVs or a floating
+piston in its housing instead of separate check valves.</p>
+<p><strong>Fails to cool</strong> and <strong>fails to heat</strong>. If
+the valve will not shift, the heat pump runs in the wrong mode, for
+example heating when cooling is called for. Possible causes include a
+failed solenoid coil, no control voltage, a sludged or stuck slide, or
+too little pressure difference because of a low charge. If the slide
+stops partway, hot discharge gas leaks straight into the suction. The
+suction line runs warm, capacity is poor and the compressor runs hot.
+Diagnose by checking the coil voltage, the line temperatures at the
+valve and the operating pressures before condemning the valve.</p>
+<p><strong>Applications.</strong> Air to air heat pumps heat and cool
+houses and small buildings. Ductless mini splits and variable
+refrigerant flow systems are heat pumps. Water source and ground source
+heat pumps use water or the earth as their heat source and sink. Heat
+pumps are central to BC’s push for low carbon heating.</p>
+</section>
+<section id="f1-cycles" class="level3">
+<h3>Operating cycles</h3>
+<figure id="fig:f1-cool">
+<img src="figs/f1-heat-pump-cooling.svg" style="width:95.0%"
+alt="Cooling mode. The indoor coil is the evaporator. The reversing valve sends discharge gas to the outdoor coil." />
+<figcaption aria-hidden="true">Cooling mode. The indoor coil is the
+evaporator. The reversing valve sends discharge gas to the outdoor
+coil.</figcaption>
+</figure>
+<p><strong>Cooling cycle.</strong> The reversing valve sends hot
+discharge gas to the outdoor coil, which acts as the condenser. Liquid
+flows through the outdoor check valve (bypassing the outdoor metering
+device) to the indoor metering device, then into the indoor coil, which
+acts as the evaporator and absorbs heat from the house. Vapour returns
+through the reversing valve to the compressor suction.</p>
+<figure id="fig:f1-heat">
+<img src="figs/f1-heat-pump-heating.svg" style="width:95.0%"
+alt="Heating mode. The reversing valve sends discharge gas to the indoor coil, which becomes the condenser." />
+<figcaption aria-hidden="true">Heating mode. The reversing valve sends
+discharge gas to the indoor coil, which becomes the
+condenser.</figcaption>
+</figure>
+<p><strong>Heating cycle.</strong> The reversing valve sends discharge
+gas to the indoor coil, which acts as the condenser and heats the house.
+Liquid bypasses the indoor metering device through its check valve and
+is metered into the outdoor coil, which acts as the evaporator and
+absorbs heat from the outdoor air. Even air at -10°C holds heat that a
+refrigerant boiling at -20°C can absorb.</p>
+<p><strong>Defrost cycle.</strong> In heating mode the outdoor coil runs
+below freezing, and moisture from the air freezes on it. Frost blocks
+airflow and cuts capacity. During defrost the control:</p>
+<ol type="1">
+<li>shifts the reversing valve to cooling mode, so hot gas flows to the
+outdoor coil and melts the frost,</li>
+<li>stops the outdoor fan, so the heat stays in the coil,</li>
+<li>turns on supplementary heat indoors, so the house does not get a
+blast of cold air.</li>
+</ol>
+<p>Defrost is started by a timer, by temperature and time, or by demand
+controls that sense the frost. It ends on outdoor coil temperature or on
+a time limit.</p>
+</section>
+<section id="f1-performance" class="level3">
+<h3>Air to air heat pumps: theory and performance</h3>
+<p><strong>Basic theory.</strong> A heat pump uses the same vapour
+compression cycle as an air conditioner. The heat delivered indoors in
+heating mode is the heat absorbed outdoors plus the heat of compression.
+That is why a heat pump delivers more heat than the electricity it
+uses.</p>
+<p><strong>Performance.</strong> As the outdoor temperature falls:</p>
+<ul>
+<li>the evaporating temperature and pressure fall,</li>
+<li>the suction vapour gets less dense, so the compressor moves less
+refrigerant,</li>
+<li>capacity and COP drop, while the building’s heat loss rises.</li>
+</ul>
+<p>At the balance point, supplementary heat starts to make up the
+shortfall. Cold climate heat pumps with variable speed compressors keep
+useful capacity at much lower outdoor temperatures than older single
+speed units.</p>
+<div class="example box">
+<p><strong>Worked example 1.</strong> A heat pump delivers 9.0 kW of
+heat while drawing 3.0 kW of electricity. What is its heating COP, and
+how much heat comes from the outdoor air?</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mn>9.0</mn><mo>÷</mo><mn>3.0</mn><mo>=</mo><mn>3.0</mn></mrow><annotation encoding="application/x-tex">COP = 9.0 \div 3.0 = 3.0</annotation></semantics></math><br />
+Step 2. Heat from outdoors:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.0</mn><mo>−</mo><mn>3.0</mn><mo>=</mo><mn>6.0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">9.0 - 3.0 = 6.0\ \text{kW}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> COP of 3.0. 6 kW comes from the outdoor air,
+and the other 3 kW is the electrical energy turned into heat.</p>
+</div>
+</section>
+<section id="f1-flow-diagram" class="level3">
+<h3>Drawing a heat pump flow diagram</h3>
+<p>To draw a flow diagram for either mode:</p>
+<ol type="1">
+<li>Draw the compressor, the reversing valve, the indoor coil and the
+outdoor coil, and a liquid line between the coils with a metering device
+and check valve at each coil.</li>
+<li>Decide the mode. In <strong>heating</strong>, discharge goes to the
+indoor coil. In <strong>cooling</strong>, discharge goes to the outdoor
+coil.</li>
+<li>Draw the discharge line as a solid red line from the compressor
+through the reversing valve to the condensing coil.</li>
+<li>Draw the liquid line as a red dashed line from the condensing coil,
+through that coil’s open check valve, to the other coil’s metering
+device.</li>
+<li>Draw the line after the metering device as a blue dashed line into
+the evaporating coil.</li>
+<li>Draw the suction line as a solid blue line from the evaporating coil
+through the reversing valve to the compressor.</li>
+<li>Add arrows for flow and label each coil with its function in that
+mode.</li>
+</ol>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know which coil is the condenser in each
+mode, what the check valves do, the three things that happen during
+defrost (valve to cooling, outdoor fan off, supplementary heat on), and
+the symptoms of a reversing valve stuck partway (warm suction, poor
+capacity). The balance point and COP are also common questions.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>In heating mode, which coil is the condenser?</li>
+<li>Why does the reversing valve only shift while the compressor
+runs?</li>
+<li>What does the check valve beside the outdoor metering device do in
+cooling mode?</li>
+<li>During defrost, why is the outdoor fan stopped?</li>
+<li>What is the balance point?</li>
+<li>A heat pump has a COP of 2.5 and draws 4 kW. How much heat does it
+deliver?</li>
+<li>A heat pump heats when cooling is called for. Name two possible
+causes.</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The indoor coil. 2. The slide is moved
+by the pressure difference between discharge and suction, which only
+exists with the compressor running. 3. It opens and lets liquid bypass
+the outdoor metering device. 4. So the hot gas heat stays in the coil
+and melts the frost. 5. The outdoor temperature at which heat pump
+output equals the building’s heat loss. 6.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">2.5 \times 4 = 10</annotation></semantics></math>
+kW. 7. Any two: failed solenoid coil, no control voltage to the coil,
+stuck slide, low pressure difference from low charge, wrong thermostat
+setting for O or B.</p>
+</details>
+</section>
+</section>
+<section id="f2" class="level2">
+<h2>F2 · Analyze refrigeration systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>define refrigeration and describe open and closed cycles</li>
+<li>describe the components and processes of the vapour compression
+cycle and its COP</li>
+<li>plot a simple saturated R-134a cycle on a P-h chart</li>
+<li>explain how superheat, subcooling, heat exchangers, pressure drops,
+suction and discharge pressure, and volumetric efficiency change the
+cycle</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> refrigeration, open cycle, expendable
+refrigerant, closed cycle, vapour compression, simple saturated cycle,
+useful superheat, liquid suction heat exchanger, pressure drop, flash
+gas, volumetric efficiency</p>
+</div>
+<section id="f2-definition" class="level3">
+<h3>What refrigeration is</h3>
+<p><strong>Refrigeration</strong> is the removal of heat from a space or
+a substance, and its rejection somewhere it does no harm. Cold is not
+added. Heat is moved. Heat naturally flows from warm to cold. A
+refrigeration system makes it flow the other way by using energy.</p>
+<p><strong>Open cycle</strong> systems use the refrigerant once and lose
+it.</p>
+<ul>
+<li><strong>Evaporative cooling</strong>: water evaporating into dry air
+absorbs its latent heat and cools the air. Evaporative coolers and
+cooling towers use this.</li>
+<li><strong>Expendable refrigerants</strong>: liquid nitrogen or dry ice
+(solid carbon dioxide) absorb heat as they boil or sublimate and are
+released to the air. They are used in food transport, blast freezing and
+laboratories.</li>
+</ul>
+<p><strong>Closed cycle</strong> systems reuse the same refrigerant
+continuously.</p>
+</section>
+<section id="f2-closed" class="level3">
+<h3>The closed vapour compression cycle</h3>
+<figure id="fig:f2-basic">
+<img src="figs/f2-basic-cycle.svg" style="width:95.0%"
+alt="The four basic components and the lines that join them." />
+<figcaption aria-hidden="true">The four basic components and the lines
+that join them.</figcaption>
+</figure>
+<p><strong>Basic system components.</strong></p>
+<ul>
+<li><strong>Compressor</strong>: draws low pressure vapour from the
+evaporator and compresses it to a high pressure and temperature.</li>
+<li><strong>Condenser</strong>: rejects heat so the high pressure vapour
+condenses to liquid.</li>
+<li><strong>Metering device</strong>: drops the pressure of the liquid
+and controls flow to the evaporator.</li>
+<li><strong>Evaporator</strong>: liquid boils at low pressure and
+absorbs heat from the space or product.</li>
+</ul>
+<p><strong>Refrigerant tables</strong> link each pressure to its
+saturation temperature, so the pressures you read tell you the
+temperatures at which the refrigerant is boiling and condensing.</p>
+<p>The four processes:</p>
+<ul>
+<li><strong>Evaporation</strong>: low pressure liquid boils and absorbs
+latent heat. This is the refrigeration effect.</li>
+<li><strong>Vapour compression</strong>: the compressor raises the
+pressure and adds the heat of compression.</li>
+<li><strong>Condensing</strong>: the vapour is desuperheated, condensed
+and subcooled, rejecting all the heat it carries.</li>
+<li><strong>Metering</strong> (expansion): the pressure drop lets the
+refrigerant boil at a low temperature. Some liquid flashes to vapour to
+cool the rest down to the evaporating temperature.</li>
+</ul>
+<p>The <strong>coefficient of performance</strong> of a refrigeration
+cycle is the refrigeration effect divided by the heat of compression
+(the work):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mfrac><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">COP = \frac{h_1 - h_4}{h_2 - h_1}</annotation></semantics></math></p>
+</section>
+<section id="f2-saturated" class="level3">
+<h3>The simple saturated cycle</h3>
+<p>A <strong>simple saturated cycle</strong> is the idealized starting
+point for analysis. It assumes:</p>
+<ul>
+<li>saturated vapour (no superheat) enters the compressor,</li>
+<li>saturated liquid (no subcooling) leaves the condenser,</li>
+<li>compression is ideal (constant entropy),</li>
+<li>there are no pressure drops in the lines.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1. R-134a simple saturated cycle.</strong>
+Evaporating at -10°C and condensing at 40°C, R-134a property data gives:
+suction pressure 200.6 kPa absolute, discharge pressure 1016.6 kPa
+absolute,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mn>392.7</mn></mrow><annotation encoding="application/x-tex">h_1 = 392.7</annotation></semantics></math>
+kJ/kg (saturated vapour at -10°C),
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>426.5</mn></mrow><annotation encoding="application/x-tex">h_2 = 426.5</annotation></semantics></math>
+kJ/kg (after ideal compression, at about 46°C), and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>3</mn></msub><mo>=</mo><msub><mi>h</mi><mn>4</mn></msub><mo>=</mo><mn>256.4</mn></mrow><annotation encoding="application/x-tex">h_3 = h_4 = 256.4</annotation></semantics></math>
+kJ/kg (saturated liquid at 40°C). The suction vapour has a specific
+volume of 0.0996 m³/kg. Find the refrigeration effect, the heat of
+compression, the COP, the compression ratio and the mass flow and
+displacement needed for 1 kW of cooling.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>E</mi><mo>=</mo><mn>392.7</mn><mo>−</mo><mn>256.4</mn><mo>=</mo><mn>136.3</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ/kg</mtext></mrow><annotation encoding="application/x-tex">RE = 392.7 - 256.4 = 136.3\ \text{kJ/kg}</annotation></semantics></math><br />
+Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>O</mi><mi>C</mi><mo>=</mo><mn>426.5</mn><mo>−</mo><mn>392.7</mn><mo>=</mo><mn>33.8</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ/kg</mtext></mrow><annotation encoding="application/x-tex">HOC = 426.5 - 392.7 = 33.8\ \text{kJ/kg}</annotation></semantics></math><br />
+Step 3.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mn>136.3</mn><mo>÷</mo><mn>33.8</mn><mo>=</mo><mn>4.03</mn></mrow><annotation encoding="application/x-tex">COP = 136.3 \div 33.8 = 4.03</annotation></semantics></math><br />
+Step 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>R</mi><mo>=</mo><mn>1016.6</mn><mo>÷</mo><mn>200.6</mn><mo>=</mo><mn>5.07</mn></mrow><annotation encoding="application/x-tex">CR = 1016.6 \div 200.6 = 5.07</annotation></semantics></math><br />
+Step 5. Mass flow for 1 kW:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>÷</mo><mn>136.3</mn><mo>=</mo><mn>0.00734</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">1 \div 136.3 = 0.00734\ \text{kg/s}</annotation></semantics></math><br />
+Step 6. Displacement:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.00734</mn><mo>×</mo><mn>0.0996</mn><mo>=</mo><mn>0.000731</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m</mtext><mn>3</mn></msup><mi>/</mi><mtext mathvariant="normal">s</mtext><mo>=</mo><mn>0.73</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">L/s</mtext></mrow><annotation encoding="application/x-tex">0.00734 \times 0.0996 = 0.000731\ \text{m}^3/\text{s} = 0.73\ \text{L/s}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> RE 136.3 kJ/kg, HOC 33.8 kJ/kg, COP 4.03, CR
+5.07, and 0.73 L/s of compressor displacement per kW of cooling. Compare
+this with the C6 example, which had superheat and subcooling.</p>
+</div>
+</section>
+<section id="f2-variations" class="level3">
+<h3>Variations in the cycle</h3>
+<p>Real systems differ from the saturated cycle. The P-h chart shows the
+effect of each difference.</p>
+<figure id="fig:f2-variations">
+<img src="figs/f2-pe-variations.svg" style="width:95.0%"
+alt="The base cycle (black), 10 K of subcooling (green), and a lower suction pressure (blue)." />
+<figcaption aria-hidden="true">The base cycle (black), 10 K of
+subcooling (green), and a lower suction pressure (blue).</figcaption>
+</figure>
+<p>The table summarizes the effect of each change on the R-134a example,
+calculated from property data:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th>RE, kJ/kg</th>
+<th>Discharge temp, °C</th>
+<th>COP</th>
+<th>Displacement, L/s per kW</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Base: -10°C / 40°C, saturated</td>
+<td>136.3</td>
+<td>46.3</td>
+<td>4.03</td>
+<td>0.73</td>
+</tr>
+<tr class="even">
+<td>10 K subcooling</td>
+<td>150.9</td>
+<td>46.3</td>
+<td>4.46</td>
+<td>0.66</td>
+</tr>
+<tr class="odd">
+<td>10 K useful superheat</td>
+<td>144.8</td>
+<td>55.8</td>
+<td>4.07</td>
+<td>0.72</td>
+</tr>
+<tr class="even">
+<td>Suction lowered to -20°C</td>
+<td>130.1</td>
+<td>48.6</td>
+<td>3.06</td>
+<td>1.13</td>
+</tr>
+<tr class="odd">
+<td>Condensing raised to 50°C</td>
+<td>121.0</td>
+<td>57.1</td>
+<td>3.08</td>
+<td>0.82</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Superheating the suction vapour.</strong> Superheat picked
+up inside the evaporator, where it cools the space, is useful and adds
+to the refrigeration effect. Superheat picked up in the suction line
+outside the space does no useful cooling. Either way, superheat makes
+the suction vapour less dense and raises the discharge temperature. Some
+superheat is needed to protect the compressor from liquid.</li>
+<li><strong>Subcooling the liquid.</strong> Each degree of subcooling
+moves point 3 and point 4 to the left, so less liquid flashes at the
+metering device and more is left to absorb heat. Refrigeration effect
+and COP go up with no extra compressor work. Subcooling also keeps flash
+gas out of the liquid line.</li>
+<li><strong>Using a heat exchanger.</strong> A liquid suction heat
+exchanger transfers heat from the warm liquid line to the cold suction
+line. It subcools the liquid and superheats the suction. It is used
+where extra subcooling is valuable and to make sure no liquid reaches
+the compressor, especially in low temperature systems. It raises the
+discharge temperature.</li>
+<li><strong>Pressure drops.</strong> A suction line pressure drop lowers
+the pressure at the compressor inlet, so the vapour is less dense and
+capacity falls. A discharge line pressure drop makes the compressor work
+against a higher pressure. A liquid line pressure drop, from a long
+riser or a restriction, can lower the pressure below saturation and
+cause flash gas before the metering device, which starves the
+evaporator.</li>
+<li><strong>Change in suction pressure.</strong> A lower suction
+pressure (lower evaporating temperature) reduces refrigeration effect,
+makes the suction vapour much less dense, raises the compression ratio
+and the discharge temperature, and lowers capacity and COP. In the
+table, dropping from -10°C to -20°C cut the COP from 4.03 to 3.06 and
+needed 55 percent more displacement for the same capacity.</li>
+<li><strong>Change in discharge pressure.</strong> A higher discharge
+(condensing) pressure moves point 3 to the right, reducing refrigeration
+effect, and increases compressor work. Capacity and COP fall and
+discharge temperature rises. Dirty condensers and failed fans cause
+this.</li>
+<li><strong>Change in volumetric efficiency.</strong> If the
+compressor’s volumetric efficiency falls, for example from worn or
+broken valves or a higher compression ratio, it pumps less refrigerant
+per revolution. Capacity drops even though the cycle on the chart looks
+the same.</li>
+</ul>
+<div class="tip box">
+<p><strong>Field tip.</strong> Every service reading connects to this
+chart. A high head pressure, a low suction pressure, a high superheat or
+a low subcooling each moves a point on the P-h diagram. When you learn
+to picture the chart while reading your gauges, diagnosis becomes
+logical rather than guesswork.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the definition of refrigeration,
+open versus closed cycles, the four components and processes, the
+assumptions of a simple saturated cycle, and the direction of each
+variation: subcooling raises RE and COP, lower suction pressure lowers
+capacity and COP and raises the compression ratio, higher head pressure
+lowers RE and COP. Questions may give enthalpies and ask for RE, HOC or
+COP.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Define refrigeration in one sentence.</li>
+<li>Give an example of an expendable refrigerant.</li>
+<li>What are the four assumptions of a simple saturated cycle?</li>
+<li>Why does subcooling increase the refrigeration effect?</li>
+<li>What happens to capacity, COP and compression ratio when suction
+pressure falls?</li>
+<li>Why does a suction line pressure drop reduce capacity?</li>
+<li>A cycle has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mn>395</mn></mrow><annotation encoding="application/x-tex">h_1 = 395</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>430</mn></mrow><annotation encoding="application/x-tex">h_2 = 430</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>3</mn></msub><mo>=</mo><msub><mi>h</mi><mn>4</mn></msub><mo>=</mo><mn>250</mn></mrow><annotation encoding="application/x-tex">h_3 = h_4 = 250</annotation></semantics></math>
+kJ/kg. Find RE, HOC and COP.</li>
+<li>What does a liquid suction heat exchanger do to the liquid and to
+the suction vapour?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Removing heat from a space or substance
+and rejecting it where it does no harm. 2. Liquid nitrogen or dry ice.
+3. Saturated vapour into the compressor, saturated liquid out of the
+condenser, ideal compression and no pressure drops. 4. Less liquid
+flashes to vapour at the metering device, so more liquid remains to
+absorb heat. 5. Capacity and COP fall, and the compression ratio rises.
+6. The vapour entering the compressor is at lower pressure and less
+dense, so less refrigerant is pumped. 7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>E</mi><mo>=</mo><mn>395</mn><mo>−</mo><mn>250</mn><mo>=</mo><mn>145</mn></mrow><annotation encoding="application/x-tex">RE = 395 - 250 = 145</annotation></semantics></math>
+kJ/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>O</mi><mi>C</mi><mo>=</mo><mn>430</mn><mo>−</mo><mn>395</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">HOC = 430 - 395 = 35</annotation></semantics></math>
+kJ/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mn>145</mn><mo>÷</mo><mn>35</mn><mo>=</mo><mn>4.14</mn></mrow><annotation encoding="application/x-tex">COP = 145 \div 35 = 4.14</annotation></semantics></math>.
+8. It subcools the liquid and superheats the suction vapour.</p>
+</details>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-e.html">← Line E · Apply electrical concepts</a><span></span><a class="btn" href="line-g.html">Line G · Plan HVAC/R installations →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
