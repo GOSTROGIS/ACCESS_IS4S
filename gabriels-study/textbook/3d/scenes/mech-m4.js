@@ -27,44 +27,13 @@ export default function (ctx) {
     rig.children.slice().forEach(o => { rig.remove(o); o.traverse(x => { if (x.geometry) x.geometry.dispose(); }); });
   };
 
-  // ---------------------------------------------------------------- gears: same profile, module and phase as the page
-  const gearShape = (N, mod) => {
-    const R = mod * N / 2, Ra = R + mod, Rr = R - 1.25 * mod, al = 2 * Math.PI / N, s = new THREE.Shape();
-    const pt = (r, a) => [r * Math.cos(a) * S, -r * Math.sin(a) * S];     // y flips: the page draws y down
-    for (let k = 0; k < N; k++) {
-      const c = k * al;
-      [[Rr, c - 0.5 * al], [Rr, c - 0.25 * al], [Ra, c - 0.11 * al], [Ra, c + 0.11 * al], [Rr, c + 0.25 * al]].forEach(([r, a], i) => { const [x, y] = pt(r, a); if (k === 0 && i === 0) s.moveTo(x, y); else s.lineTo(x, y); });
-    }
-    s.closePath();
-    const hub = Math.max(5, Math.min(11, R * 0.18)) * S;
-    const h = new THREE.Path(); h.absarc(0, 0, hub, 0, Math.PI * 2, true); s.holes.push(h);
-    if (R > 40) for (let i = 0; i < 4; i++) { const a = (i * 90 + 45) * Math.PI / 180, p = new THREE.Path(); p.absarc(R * 0.5 * Math.cos(a) * S, -R * 0.5 * Math.sin(a) * S, R * 0.13 * S, 0, Math.PI * 2, true); s.holes.push(p); }
-    return s;
-  };
+  // ---------------------------------------------------------------- gears: same profile, module and phase as the page (mech.js)
   const buildGears = st => {
     const Ns = st.idl ? [st.Na, st.NI, st.Nb] : [st.Na, st.Nb], letters = st.idl ? 'AIB' : 'AB';
-    const W = 480, tot = Ns.reduce((a, b) => a + b, 0), mod = Math.min(5.4, (W - 40) / (tot + 2));
-    const maxR = Math.max(...Ns) * mod / 2, cy = 34 + maxR + mod + 26;
-    // centres and meshing phase, exactly as the page's gearRow
-    const row = []; let x = 0;
-    Ns.forEach((N, i) => { const R = mod * N / 2; if (i === 0) x = (W - (tot + 2) * mod) / 2 + R + mod; else x += row[i - 1].R + R; row.push({ N, R, cx: x, cy, th0: 0 }); });
-    for (let j = 1; j < row.length; j++) {
-      const a = row[j - 1], b = row[j], alA = 2 * Math.PI / a.N, alB = 2 * Math.PI / b.N;
-      let f = ((0 - a.th0) / alA) % 1; if (f < 0) f += 1;
-      b.th0 = Math.PI - (0.5 - f) * alB;
-    }
+    const { mod, row, W } = M.gearRow(Ns);
     const cyS = BASE + 0.25;
     const gears = row.map((g, i) => {
-      const grp = new THREE.Group(); grp.position.set((g.cx - W / 2) * S, cyS, 0); rig.add(grp);
-      const mat = new THREE.MeshPhysicalMaterial({ color: i === 0 ? 0xf0b400 : 0xc8ccd2, metalness: i === 0 ? 0.55 : 0.95, roughness: 0.28, clearcoat: 0.4, emissive: 0x000000 });
-      const body = new THREE.Group(); grp.add(body);
-      const plate = new THREE.Mesh(new THREE.ExtrudeGeometry(gearShape(g.N, mod), { depth: 0.024, bevelEnabled: true, bevelSize: 0.0012, bevelThickness: 0.0012, bevelSegments: 2, curveSegments: 24 }), mat);
-      plate.geometry.translate(0, 0, -0.012); plate.castShadow = true; body.add(plate);
-      const mark = P.cyl(3.6 * S, 0.004, m.redPaint, 16); mark.rotation.x = Math.PI / 2; mark.position.set((g.R - 1.25 * mod - 7) * S, 0, 0.0145); body.add(mark);
-      const boss = P.cyl(Math.max(5, Math.min(11, g.R * 0.18)) * S * 1.6, 0.034, m.steel, 32); boss.rotation.x = Math.PI / 2; body.add(boss);
-      const shaft = P.cyl(Math.max(5, Math.min(11, g.R * 0.18)) * S, 0.1, m.chrome, 24); shaft.rotation.x = Math.PI / 2; shaft.position.z = -0.03; grp.add(shaft);
-      const nut = P.hexNut(Math.max(5, Math.min(11, g.R * 0.18)) * S * 1.5, 0.008, m.brass); nut.rotation.x = Math.PI / 2; nut.position.z = 0.022; grp.add(nut);
-      const bearing = P.cyl(g.R * S * 0.35, 0.02, m.charcoal, 32); bearing.rotation.x = Math.PI / 2; bearing.position.z = -0.032; grp.add(bearing);
+      const { grp, body, mat } = M.spurGear(g, mod, S, i === 0); grp.position.set((g.cx - W / 2) * S, cyS, 0); rig.add(grp);
       glow.add('g-' + letters[i], [mat]);
       // direction of turn, the driver in red
       const arr = M.turnArrow((g.R + mod + 10) * S, 2.0, i === 0 ? M.RED : 0x4a4e54, 0.0042);
