@@ -8,6 +8,10 @@
 <link rel="stylesheet" href="../brand/site.css">
 <link rel="stylesheet" href="../brand/access-project.css">
 <link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "./textbook/vendor/three/three.module.min.js", "three/addons/": "./textbook/vendor/three/addons/" } }</script>
+<script type="module">import { mount } from './textbook/3d/tb3d.js'; window.TB3D = { mount }; window.dispatchEvent(new Event('tb3d'));</script>
+<script src="live3d.js"></script>
 </head>
 <body>
 <header class="site-head">
@@ -54,6 +58,10 @@ document.addEventListener('DOMContentLoaded', () => {
     else { const p = Y.POINTS[key]; info.append(el('p', { class: 'prompt', text: 'Point ' + p.n + ': ' + p.name }), el('p', { text: p.state })); }
   };
   document.getElementById('cy-fig').append(Y.drawCycle(show));
+  // 3D: the same cycle built from real parts. Tapping a main part also fills the card below.
+  const PICK = { comp: 'compressor', cond: 'condenser', txv: 'metering', evap: 'evaporator' };
+  window.Live3D.attach(document.getElementById('cy-fig'), 'f2-basic-cycle', { onPick: id => { if (PICK[id]) show('part', PICK[id]); } });
+  const hp3d = window.Live3D.attach(document.getElementById('hp-fig'), 'f1-heat-pump', { mode: 'cool' });
 
   const choices = (box, q, options, answer, why, done) => {
     box.textContent = '';
@@ -91,6 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const setMode = mode => {
     modeBox.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.m === mode)));
     const fig = document.getElementById('hp-fig'); fig.textContent = ''; fig.append(Y.drawHeatPump(mode));
+    if (hp3d.setMode) hp3d.setMode({ cooling: 'cool', heating: 'heat', defrost: 'defrost' }[mode]);
     const m = Y.MODES[mode];
     const facts = document.getElementById('hp-facts'); facts.textContent = '';
     for (const [k, v] of [['Reversing valve', m.valve], ['Indoor coil', m.indoor], ['Outdoor coil', m.outdoor], ['Outdoor fan', m.ofan], ['Auxiliary heat', m.aux]])

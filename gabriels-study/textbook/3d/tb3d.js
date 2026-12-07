@@ -165,6 +165,7 @@ export async function mount(el, name, opts = {}) {
     const hit = ray.intersectObjects(picks, false)[0];
     const id = hit && hit.object.userData.pick;
     if (S.onPick) { if (id) S.onPick(id); return; }   // scenes that own their clicks (test points, buttons)
+    if (id && opts.onPick) opts.onPick(id);          // pages can follow taps too (the info card still shows)
     if (id && S.info && S.info[id]) {
       info.innerHTML = '<button type="button" class="x" aria-label="Close">×</button><h4>' + S.info[id][0] + '</h4><p>' + S.info[id][1] + '</p>';
       info.hidden = false;
@@ -221,7 +222,9 @@ export async function mount(el, name, opts = {}) {
     renderer.dispose(); renderer.forceContextLoss();
     el.innerHTML = '';
   };
-  return { scene, camera, renderer, S, destroy };
+  // page-driven mode change that keeps the toolbar in step
+  const setMode = id => { if (S.setMode) S.setMode(id); modeBtns.forEach(x => x.classList.toggle('on', x.dataset.id === id)); };
+  return { scene, camera, renderer, S, destroy, setMode };
 }
 
 // Page hook: every <img data-scene="name"> becomes a live 3D figure when WebGL works.
