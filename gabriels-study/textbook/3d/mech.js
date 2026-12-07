@@ -97,6 +97,27 @@ export function glowLink() {
   };
 }
 
+// sawn timber: long grain lines with a few knots, drawn once and shared
+let woodMap = null;
+export function wood(tint = 0xffffff) {
+  if (!woodMap) {
+    const hex = n => '#' + n.toString(16).padStart(6, '0');
+    const c = document.createElement('canvas'); c.width = 512; c.height = 128; const g = c.getContext('2d');
+    g.fillStyle = hex(0xc08a52); g.fillRect(0, 0, 512, 128);
+    let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 46; i++) {
+      g.strokeStyle = hex(rnd() < 0.5 ? 0x9c6b3a : 0xd09a62); g.lineWidth = 1 + rnd() * 2.5; g.globalAlpha = 0.55;
+      const y0 = rnd() * 128; g.beginPath(); g.moveTo(0, y0);
+      for (let x = 0; x <= 512; x += 32) g.lineTo(x, y0 + Math.sin(x / 70 + i) * 3 + (rnd() - 0.5) * 2);
+      g.stroke();
+    }
+    g.globalAlpha = 0.7;
+    for (let k = 0; k < 3; k++) { const x = 60 + rnd() * 400, y = 20 + rnd() * 88; g.fillStyle = hex(0x6e4523); g.beginPath(); g.ellipse(x, y, 9, 4, 0, 0, Math.PI * 2); g.fill(); }
+    woodMap = new THREE.CanvasTexture(c); woodMap.wrapS = woodMap.wrapT = THREE.RepeatWrapping; woodMap.colorSpace = THREE.SRGBColorSpace;
+  }
+  return new THREE.MeshPhysicalMaterial({ map: woodMap, color: tint, roughness: 0.72, clearcoat: 0.2, emissive: 0x000000 });
+}
+
 // a page label that keeps its text in step, without touching the DOM every frame
 export function liveText(label) {
   let last = null;
