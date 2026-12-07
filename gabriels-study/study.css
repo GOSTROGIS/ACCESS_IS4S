@@ -76,3 +76,12 @@
 .res-table th,.res-table td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
 .verdict{font:700 26px var(--font-display);margin:8px 0}
 .verdict.ok{color:var(--ok-ink,#1D5E2C)}.verdict.no{color:var(--red-text)}
+
+.lv-switch{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lv-switch a{padding:6px 12px;border:1px solid var(--line, #E5E0DA);border-radius:999px;text-decoration:none;font-weight:600;font-size:.9rem;background:var(--surface, #FFFFFF);color:inherit}
+.lv-switch a[aria-current="page"]{background:var(--red, #D2181F);border-color:var(--red, #D2181F);color:var(--on-red, #FFFFFF)}
+.content-list{margin:.25rem 0 .5rem 1.6rem;font-size:.92rem;color:var(--muted, #625D58)}
+.content-list li{margin:.1rem 0}
+.practical{border-left:4px solid var(--gold, #FFBC00);padding:.4rem .8rem;background:var(--gold-tint, #FFF8E6)}
+.chatter{max-width:900px}
+.chatter li{margin:.45rem 0}

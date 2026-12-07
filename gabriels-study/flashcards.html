@@ -33,7 +33,15 @@
 document.addEventListener('DOMContentLoaded', () => {
   const { el, state, save } = window.Study;
   const T = window.RAC1T;
-  const NAMES = { A: 'Safety', B: 'Tools', C: 'Refrigeration science', E: 'Electrical', F: 'Systems', G: 'Planning', H: 'Installation', L: 'Service' };
+  const NAMES1 = { A: 'Safety', B: 'Tools', C: 'Refrigeration science', E: 'Electrical', F: 'Systems', G: 'Planning', H: 'Installation', L: 'Service' };
+  /* Level 1 keeps its short names. Other levels name each line from the level map, in the order the deck uses. */
+  const NAMES = {};
+  if (window.RAC1.meta.level === 1) Object.assign(NAMES, NAMES1);
+  else {
+    const all = {};
+    for (const l of [...window.RAC1.lines, ...(window.RAC1.training || [])]) all[l.id.replace(/^T/, '')] = all[l.id.replace(/^T/, '')] || l.name;
+    for (const t of T) if (!NAMES[t.line]) NAMES[t.line] = all[t.line] || t.line;
+  }
   const GAP = [1, 2, 4, 8, 16];   // box n is reviewed every GAP[n-1] sessions
   state.cards = state.cards || { session: 1, box: {}, due: {}, seen: {} };
   state.cards.seen = state.cards.seen || {};
@@ -98,8 +106,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
   </div>
 </footer>
-<script src="level1-data.js"></script>
+<script src="levels.js" data-needs="terms"></script>
 <script src="study.js"></script>
-<script src="terms.js"></script>
 </body>
 </html>

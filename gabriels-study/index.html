@@ -24,7 +24,7 @@
 <main class="wrap">
 <nav id="access-studio" class="access-learning-tabs hub-tools" aria-label="Learning and tools"><a href="../index.html">Skills</a><a data-tools-link href="../processing-tools/?skill=digital&amp;app=wordcraft">Processing Tools</a><a data-assistant-link href="../assistant/public/">AI assistant</a><a href="index.html" aria-current="page">Gabriel’s Study</a></nav>
 <section id="exam"><h2>The Level 1 challenge</h2>
-<dl class="facts">
+<dl class="facts" id="facts">
 <dt>Exam</dt><dd>Level 1 Standardized Level Exam: 100 questions. No code book.<sup><a href="#src-2">[2]</a></sup></dd>
 <dt>Pass mark</dt><dd>70%. Two attempts at most, with at least 30 days between them. No fee.<sup><a href="#src-4">[4]</a></sup><sup><a href="#src-5">[5]</a></sup></dd>
 <dt>Hours to challenge Level 1</dt><dd>1,800 hours of work-based training.<sup><a href="#src-4">[4]</a></sup> Your 6,210 registered hours are the full total the trade asks for.<sup><a href="#src-3">[3]</a></sup></dd>
@@ -37,8 +37,14 @@
 <div class="readiness"><span class="big" id="ready-pct">0%</span><div class="bar" id="ready-bar"><span style="width:0%"></span></div><span id="ready-note"></span></div>
 </section>
 <section id="blueprint"><h2>The exam blueprint</h2>
-<p class="section-note">Questions per line and competency, from the SkilledTradesBC Level 1 breakdown. Open a competency to study its objectives and tick off its learning tasks.<sup><a href="#src-2">[2]</a></sup></p>
+<p class="section-note" id="bp-note">Questions per line and competency, from the SkilledTradesBC Level 1 breakdown. Open a competency to study its objectives and tick off its learning tasks.<sup><a href="#src-2">[2]</a></sup></p>
 <div class="blueprint" id="bp"></div></section>
+<section id="training" hidden><h2>Level 4 technical training</h2>
+<p class="section-note">The Level 4 competencies from the SkilledTradesBC program outline: gas code and CEC, ammonia, CO2 and absorption systems, gas piping, regulators, venting, air supply, commissioning, combustion analysis and DDC controls. The Red Seal exam draws on all of it.<sup><a href="#src-4">[4]</a></sup></p>
+<div class="blueprint" id="tr"></div></section>
+<section id="chatter" hidden><h2>What people who wrote it say</h2>
+<p class="section-note">Posts from apprentices and journeypersons on Reddit and HVAC-Talk, mostly about the Red Seal and Ontario 313A exams. Their memories, not official content. Use them to aim your study.</p>
+<ul class="chatter" id="chat"></ul></section>
 <section id="activities"><h2>Activities</h2><div class="grid">
 <article class="card gold"><h3><a href="exam.html">Mock exam</a></h3><p>100 questions in the exam blueprint’s proportions, timed, with a 70% pass line, a score for each line and a review of every miss.</p><ul class="links"><li><a href="exam.html">Open</a></li></ul></article>
 <article class="card gold"><h3><a href="flashcards.html">Flashcards</a></h3><p>Level 1 terms and acronyms. Cards you know come back less often. Cards you miss come back first.</p><ul class="links"><li><a href="flashcards.html">Open</a></li></ul></article>
@@ -62,26 +68,44 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('ready-bar').classList.toggle('done', p >= 70);
     document.getElementById('ready-note').textContent = p >= 70 ? 'At or above the 70% pass line.' : (70 - p) + ' points below the 70% pass line.';
   }
-  const bp = document.getElementById('bp');
-  for (const l of D.lines) {
+  if (D.meta.facts) {
+    const dl = document.getElementById('facts');
+    dl.textContent = '';
+    for (const [k, v, refs] of D.meta.facts) {
+      const dd = el('dd', { text: v });
+      for (const r of refs || []) dd.append(el('sup', {}, [el('a', { href: '#src-' + r, text: '[' + r + ']' })]));
+      dl.append(el('dt', { text: k }), dd);
+    }
+  }
+  if (D.meta.blueprintNote) document.getElementById('bp-note').firstChild.nodeValue = D.meta.blueprintNote + ' Open a task to study its sub-tasks.';
+  function block(target, lines, rate) {
+  for (const l of lines) {
     const q = l.competencies.reduce((s, c) => s + c.questions, 0);
     const row = el('div', { class: 'blue-row' }, [
-      el('span', { class: 'k', text: l.id }),
+      el('span', { class: 'k', text: l.id.replace(/^T/, '') }),
       el('strong', { text: l.name }),
-      el('span', { class: 'q', text: q + (q === 1 ? ' question' : ' questions') }),
+      el('span', { class: 'q', text: q ? q + (q === 1 ? ' question' : ' questions') : l.timePct + '% of time' }),
     ]);
     const list = el('ul', { class: 'comp-list' });
     for (const c of l.competencies) {
       list.append(el('li', {}, [
-        el('span', { class: 'k', text: c.id }),
+        el('span', { class: 'k', text: c.id.replace(/^T/, '') }),
         el('a', { href: 'competency.html?c=' + c.id, text: c.name }),
-        el('span', { class: 'q', text: c.questions + ' Q' }),
-        rater(c.id, refresh),
+        el('span', { class: 'q', text: rate ? c.questions + ' Q' : c.tasks.length + ' tasks' }),
+        rate ? rater(c.id, refresh) : el('span'),
       ]));
     }
     row.append(list);
-    bp.append(row);
+    target.append(row);
   }
+  }
+  block(document.getElementById('bp'), D.lines, true);
+  if (D.meta.chatter) {
+    document.getElementById('chatter').hidden = false;
+    const ul = document.getElementById('chat');
+    for (const [t, u] of D.meta.chatter) ul.append(el('li', {}, [document.createTextNode(t + ' '), el('a', { href: u, text: new URL(u).hostname.replace('www.', '') })]));
+  }
+  if (D.training) { document.getElementById('training').hidden = false; block(document.getElementById('tr'), D.training, false); }
   const src = document.getElementById('src');
   D.meta.sources.forEach((s, i) => src.append(el('li', { id: 'src-' + (i + 1) }, [el('a', { href: s.url, text: s.label }), document.createTextNode('. Checked ' + D.meta.checked + '.')])));
   refresh();
@@ -93,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
   </div>
 </footer>
-<script src="level1-data.js"></script>
+<script src="levels.js"></script>
 <script src="study.js"></script>
 </body>
 </html>

@@ -29,18 +29,22 @@
 <h3>Objectives</h3><ul id="c-obj"></ul>
 <h3>Learning tasks</h3><p class="section-note">Tick each task when you can explain it without notes.</p><ul class="tasks" id="c-tasks"></ul>
 <div id="c-extra"></div>
-<p class="section-note">Objectives and tasks are from the SkilledTradesBC program outline. <a href="https://skilledtradesbc.ca/media/2710/download">Open the outline</a> for the full content list.</p>
+<p class="section-note" id="c-src">Objectives, learning tasks and content are from the SkilledTradesBC program outline. <a href="https://skilledtradesbc.ca/media/2710/download">Open the outline</a>.</p>
 </section>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const { el, rater, state, save } = window.Study;
   const id = new URLSearchParams(location.search).get('c') || 'A1';
-  let line, comp;
-  for (const l of window.RAC1.lines) for (const c of l.competencies) if (c.id === id) { line = l; comp = c; }
+  const hit = window.Study.find(id);
+  const line = hit && hit.line, comp = hit && hit.comp;
+  const M = window.RAC1.meta;
   if (!comp) { document.getElementById('c-title').textContent = 'Competency not found'; return; }
-  document.title = comp.id + ' ' + comp.name + ' · Gabriel’s Study';
-  document.getElementById('c-title').textContent = comp.id + ' · ' + comp.name;
-  document.getElementById('c-meta').textContent = 'Line ' + line.id + ', ' + line.name + '. ' + comp.questions + ' of 100 exam questions.';
+  document.title = comp.id.replace(/^T/, '') + ' ' + comp.name + ' · Gabriel’s Study';
+  document.getElementById('c-title').textContent = comp.id.replace(/^T/, '') + ' · ' + comp.name;
+  document.getElementById('c-meta').textContent = hit.training
+    ? 'Level 4 technical training, line ' + line.id.replace(/^T/, '') + ', ' + line.name + '. The Red Seal exam tests this through its tasks, not by this competency.'
+    : 'Line ' + line.id + ', ' + line.name + '. ' + comp.questions + ' of ' + M.examQuestions + ' exam questions.';
+  if (M.level === 4 && !hit.training) document.getElementById('c-src').innerHTML = 'Task and sub-tasks are from the Red Seal task matrix (2024 standard). <a href="https://red-seal.ca/eng/trades/refrig-ac-mech/exam-weightings.shtml">Open the task matrix</a>.';
   document.getElementById('c-rate').append('How well do you know it? ', rater(comp.id));
   const ob = document.getElementById('c-obj');
   comp.objectives.forEach(o => ob.append(el('li', { text: o })));
@@ -50,9 +54,14 @@ document.addEventListener('DOMContentLoaded', () => {
     const box = el('input', { type: 'checkbox' });
     box.checked = !!state.tasks[key];
     box.addEventListener('change', () => { state.tasks[key] = box.checked; save(); });
-    tk.append(el('li', {}, [el('label', {}, [box, el('span', { text: t })])]));
+    const li = el('li', {}, [el('label', {}, [box, el('span', { text: t })])]);
+    const items = (comp.content || [])[i] || [];
+    if (items.length) li.append(el('ul', { class: 'content-list' }, items.map(x => el('li', { text: x }))));
+    tk.append(li);
   });
-  const drills = { C1: 'math', E1: 'electrical', C6: 'heat' };
+  if (comp.practical) document.getElementById('c-extra').append(el('p', { class: 'practical' }, [el('strong', { text: 'Practical assessment: ' }), document.createTextNode(comp.practical)]));
+  const L1 = M.level === 1;
+  const drills = L1 ? { C1: 'math', E1: 'electrical', C6: 'heat' } : {};
   const qs = (window.RAC1Q || []).filter(q => q.c === comp.id).length;
   const sc = (state.quiz || {})[comp.id];
   if (qs) document.getElementById('c-extra').append(el('p', {}, [el('a', { class: 'btn', href: 'quiz.html?c=' + comp.id, text: 'Practise ' + qs + ' questions' }),
@@ -74,8 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <p>Gabriel’s Study. Your ratings and ticks are saved in this browser only.</p>
   </div>
 </footer>
-<script src="level1-data.js"></script>
+<script src="levels.js" data-needs="questions"></script>
 <script src="study.js"></script>
-<script src="questions.js"></script>
 </body>
 </html>
