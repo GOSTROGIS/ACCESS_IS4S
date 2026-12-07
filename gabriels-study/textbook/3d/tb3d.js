@@ -164,6 +164,7 @@ export async function mount(el, name, opts = {}) {
     ray.setFromCamera(ptr, camera);
     const hit = ray.intersectObjects(picks, false)[0];
     const id = hit && hit.object.userData.pick;
+    if (S.onPick) { if (id) S.onPick(id); return; }   // scenes that own their clicks (test points, buttons)
     if (id && S.info && S.info[id]) {
       info.innerHTML = '<button type="button" class="x" aria-label="Close">×</button><h4>' + S.info[id][0] + '</h4><p>' + S.info[id][1] + '</p>';
       info.hidden = false;

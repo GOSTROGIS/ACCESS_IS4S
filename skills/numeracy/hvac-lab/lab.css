@@ -83,3 +83,4 @@
 .lab3d[hidden]{display:none}
 .lab-flip{font:600 13px var(--font-body);padding:5px 10px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer;margin:4px 0}
 .lab-flip[hidden]{display:none}
+.ck3d{aspect-ratio:16/11}

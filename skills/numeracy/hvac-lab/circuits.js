@@ -144,6 +144,21 @@
   });
 
   const out = document.getElementById('ck-meter'), stat = document.getElementById('ck-status');
+  // 3D panel: same solver, real parts. Test points in 3D call probe() just like the 2D ones.
+  const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+  const host = document.createElement('div'); host.className = 'tb3d-host lab3d ck3d';
+  const flip = document.createElement('button'); flip.type = 'button'; flip.className = 'lab-flip';
+  svg.parentNode.insertBefore(host, svg); svg.parentNode.appendChild(flip);
+  let live = null, view3d = webgl, last = null;
+  function layout() { host.hidden = !(webgl && view3d); svg.style.display = webgl && view3d ? 'none' : ''; flip.hidden = !webgl; flip.textContent = view3d ? 'Show the 2D schematic' : 'Show the 3D panel'; }
+  async function mount3d() {
+    layout();
+    if (!webgl || !view3d || live || !window.HVAC3D) return;
+    try { live = await window.HVAC3D.mount(host, 'lab-circuit', { noPlay: true }); live.S.bind(k => probe(k)); if (last) live.S.paint(last); }
+    catch (err) { console.error(err); view3d = false; layout(); }
+  }
+  flip.addEventListener('click', () => { view3d = !view3d; if (!view3d && live) { live.destroy(); live = null; } mount3d(); });
+  window.addEventListener('hvac3d', mount3d);
   function paint() {
     const st = solve();
     Object.entries(W).forEach(([n, segs]) => {
@@ -166,6 +181,8 @@
     stat.textContent = '';
     [['Contactor', st.contactor ? 'pulled in' : 'open'], ['Compressor', st.comp ? 'running' : 'off'], ['Condenser fan', st.fan ? 'running' : 'off'], ['Indoor blower', st.ifr ? 'running' : 'off']]
       .forEach(([a, b]) => { const li = document.createElement('li'); li.innerHTML = '<b></b> '; li.firstChild.textContent = a + ':'; li.append(b); stat.appendChild(li); });
+    last = { st, fault, call, reveal, lead: lead.slice() };
+    if (live) live.S.paint(last);
     return st;
   }
   let reveal = false;
@@ -174,7 +191,7 @@
     Object.values(TP).forEach(g => g.classList.remove('red', 'black'));
     if (lead[0]) TP[lead[0]].classList.add('red');
     if (lead[1]) TP[lead[1]].classList.add('black');
-    if (lead.length < 2) { out.textContent = 'Red lead on ' + NAMES[lead[0]] + '. Now pick the black lead point.'; return; }
+    if (lead.length < 2) { out.textContent = 'Red lead on ' + NAMES[lead[0]] + '. Now pick the black lead point.'; paint(); return; }
     const r = volts(paint(), lead[0], lead[1]);
     out.textContent = NAMES[lead[0]] + ' to ' + NAMES[lead[1]] + ': ' + r;
     const log = document.getElementById('ck-log'), li = document.createElement('li');
@@ -205,4 +222,5 @@
   });
   window.HVACCircuit = { solve, volts, set: (f, c) => { fault = f; call = c; paint(); }, FAULTS };
   newFault();
+  mount3d();
 })();
