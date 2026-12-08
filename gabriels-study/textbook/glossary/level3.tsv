@@ -243,3 +243,21 @@ steam trap	A device that lets condensate and air out while holding steam in.
 condensate return	The piping that returns condensed steam to the boiler.
 feed water	Water fed into a boiler to replace what has left it.
 absorption refrigerator	A refrigerator driven by heat that circulates ammonia, water and hydrogen with no compressor.
+condensate pump	A small reservoir with a float switch and pump that lifts condensate to a drain when there is no drain low enough for gravity flow.
+equipment pad	A level base, usually concrete, that carries ground-mounted equipment and spreads its weight.
+equipment schedule	The table on the mechanical drawings that names each piece of equipment and its required performance.
+equipment selection	Choosing equipment from the load at the site's design conditions, the manufacturer's data, the utilities and the placement.
+line set	A pre-insulated pair of refrigerant lines sold in set lengths for split systems.
+material take-off	A list of every item needed to install a system, counted from the drawings and specifications.
+maximum overcurrent protection (MOP)	The largest breaker or fuse allowed for a unit, from its nameplate.
+minimum circuit ampacity (MCA)	The current from a unit's nameplate that the supply conductors are sized for.
+nameplate	The label on equipment giving its model, serial number, electrical data, refrigerant and charge.
+nominal capacity	A rounded size label, such as 3 tons, used to sell equipment. Real capacity depends on the operating conditions.
+oversizing	Choosing equipment much bigger than the load. In cooling it causes short cycling and poor moisture removal.
+roof curb	A frame on the roof structure that carries a rooftop unit, seals the roof opening and spreads the load.
+seismic restraint	Anchors, snubbers and braces that hold equipment and its connections in place during an earthquake.
+service clearance	The space the manufacturer and codes require around equipment for maintenance and repair.
+structural load	The weight and forces a piece of equipment puts on the building structure.
+submittal	Manufacturer data sent for approval before equipment is bought, showing capacity, dimensions, weight and electrical data.
+ton of refrigeration	A unit of cooling capacity equal to 12 000 Btu/h, about 3.517 kW.
+waste factor	An allowance added to measured quantities for cuts, offcuts and mistakes.

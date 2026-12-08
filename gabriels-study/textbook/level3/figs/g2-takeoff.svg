@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" width="720" height="490"><title>Example material take-off for a split heat pump grouped by section</title><rect width="720" height="490" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Material take-off for a split heat pump (example list)</text>
+<rect x="40" y="50" width="640" height="28" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="50" y="69" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#FFFFFF">item</text>
+<text x="300" y="69" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#FFFFFF">quantity</text>
+<text x="390" y="69" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#FFFFFF">unit</text>
+<text x="450" y="69" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#FFFFFF">note</text>
+<rect x="40" y="81" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="96" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Equipment</text>
+<text x="60" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">heat pump outdoor unit</text>
+<text x="300" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">ea</text>
+<text x="450" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">per schedule</text>
+<text x="60" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">air handler</text>
+<text x="300" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">ea</text>
+<text x="450" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">per schedule</text>
+<rect x="40" y="159" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="174" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Refrigerant piping</text>
+<text x="60" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">line set, pre-insulated</text>
+<text x="300" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">19.8</text>
+<text x="390" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">m</text>
+<text x="450" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">18 m + 10%, order 20 m</text>
+<text x="60" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">added refrigerant</text>
+<text x="300" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">315</text>
+<text x="390" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">g</text>
+<text x="450" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">(18 - 7.5) m x 30 g/m</text>
+<rect x="40" y="237" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Condensate</text>
+<text x="60" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">drain pipe and trap</text>
+<text x="300" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">lot</text>
+<text x="450" y="278" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">slope 1 in 100</text>
+<rect x="40" y="289" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Electrical and controls</text>
+<text x="60" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">disconnect, thermostat wire</text>
+<text x="300" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">lot</text>
+<text x="450" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">MCA and MOP from nameplate</text>
+<rect x="40" y="341" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Supports and restraint</text>
+<text x="60" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">pad or stand, line hangers</text>
+<text x="300" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">lot</text>
+<text x="450" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">seismic where required</text>
+<rect x="40" y="393" width="640" height="22" rx="0" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="50" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">Consumables and rentals</text>
+<text x="60" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">brazing rod, nitrogen, sealant</text>
+<text x="300" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<text x="390" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">lot</text>
+<text x="450" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">plus lift if needed</text>
+<text x="40" y="468" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Measure to scale, count fittings at every change of direction, add a waste factor, check twice.</text>
+</svg>

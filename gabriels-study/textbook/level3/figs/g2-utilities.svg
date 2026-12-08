@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460"><title>Nameplate MCA and MOP, disconnect, gas supply, and condensate drain or pump</title><rect width="720" height="460" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Verifying utilities and condensate drainage</text>
+<rect x="40" y="60" width="250" height="150" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="165" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">unit nameplate</text>
+<text x="56" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">voltage, phase, frequency</text>
+<text x="56" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">MCA: sizes the conductors</text>
+<text x="56" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">MOP: largest breaker or fuse</text>
+<text x="56" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">gas type and input</text>
+<text x="56" y="188" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">refrigerant and charge</text>
+<rect x="330" y="60" width="350" height="150" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="505" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">confirm before ordering</text>
+<text x="346" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">supply matches the nameplate (electrician)</text>
+<text x="346" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">disconnect within sight of the unit</text>
+<text x="346" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">gas pressure and pipe capacity (gas fitter)</text>
+<text x="346" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">water and drains where needed</text>
+<text x="346" y="188" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">a place for the condensate to go</text>
+<rect x="60" y="250" width="120" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="120" y="285" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">coil pan</text>
+<path d="M 180 290 L 200 290 L 200 320 L 218 320 L 218 290 L 232 290" stroke="#16338C" stroke-width="3" fill="none"/>
+<text x="209" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#16338C">trap</text>
+<line x1="232" y1="290" x2="560" y2="330" stroke="#16338C" stroke-width="3"/>
+<text x="400" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">slope at least 1 in 100</text>
+<line x1="232" y1="360" x2="560" y2="360" stroke="#625D58" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="400" y="378" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">12 m run, fall at least 120 mm</text>
+<rect x="560" y="316" width="60" height="30" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="590" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">drain</text>
+<text x="60" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">No drain low enough? A condensate pump: chosen for at least 4.7 L/h and the lift,</text>
+<text x="60" y="428" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">with its float safety switch wired to stop the cooling if the water rises.</text>
+<text x="60" y="450" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Example values from worked example 3.</text>
+</svg>

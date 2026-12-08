@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Rooftop unit on a curb with clearances, restraint, condensate trap, disconnect and gas</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Placing a rooftop unit</text>
+<rect x="40" y="330" width="640" height="22" rx="0" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="60" y="346" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">roof deck</text>
+<rect x="112" y="352" width="16" height="80" rx="0" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<rect x="352" y="352" width="16" height="80" rx="0" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<rect x="592" y="352" width="16" height="80" rx="0" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="446" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">roof structure (joists or beams) carries the load</text>
+<rect x="220" y="290" width="280" height="40" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">roof curb, shimmed level</text>
+<rect x="200" y="150" width="320" height="140" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="215" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">rooftop unit</text>
+<text x="360" y="235" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">450 kg operating weight</text>
+<line x1="210" y1="290" x2="192" y2="330" stroke="#D2181F" stroke-width="3"/>
+<line x1="510" y1="290" x2="492" y2="330" stroke="#D2181F" stroke-width="3"/>
+<line x1="190" y1="372" x2="206" y2="326" stroke="#D2181F" stroke-width="1.5" marker-end="url(#arrD2181F)"/>
+<text x="140" y="386" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">seismic restraint and</text>
+<text x="140" y="400" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">anchors as designed</text>
+<line x1="200" y1="120" x2="120" y2="120" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<line x1="520" y1="120" x2="600" y2="120" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<text x="360" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">service clearance on the sides the manufacturer names</text>
+<line x1="120" y1="110" x2="120" y2="140" stroke="#16338C" stroke-width="2"/>
+<line x1="600" y1="110" x2="600" y2="140" stroke="#16338C" stroke-width="2"/>
+<path d="M 520 270 L 548 270 L 548 300 L 566 300 L 566 270 L 580 270 L 600 280" stroke="#16338C" stroke-width="3" fill="none"/>
+<text x="610" y="270" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">condensate trap</text>
+<text x="610" y="284" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#16338C">and drain</text>
+<rect x="560" y="180" width="46" height="56" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="583" y="212" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">disc.</text>
+<text x="612" y="200" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">disconnect</text>
+<text x="612" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">within sight</text>
+<line x1="200" y1="200" x2="160" y2="200" stroke="#FFBC00" stroke-width="4"/>
+<line x1="160" y1="200" x2="160" y2="330" stroke="#FFBC00" stroke-width="4"/>
+<text x="96" y="176" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">gas connection</text>
+<text x="96" y="190" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">by gas fitter</text>
+<rect x="40" y="150" width="40" height="180" rx="0" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="60" y="142" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">safe access</text>
+<line x1="40" y1="170" x2="80" y2="170" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="192" x2="80" y2="192" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="214" x2="80" y2="214" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="236" x2="80" y2="236" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="258" x2="80" y2="258" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="280" x2="80" y2="280" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="302" x2="80" y2="302" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="40" y1="324" x2="80" y2="324" stroke="#1A1512" stroke-width="1.5"/>
+<text x="360" y="70" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">level within the manufacturer limit, curb in before roofing</text>
+</svg>
