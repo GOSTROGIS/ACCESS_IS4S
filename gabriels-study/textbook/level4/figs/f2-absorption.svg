@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Single effect lithium bromide absorption chiller</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker><marker id="arrFFBC00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#FFBC00"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Lithium bromide absorption chiller</text>
+<rect x="60" y="60" width="600" height="120" rx="30" fill="#FFF5F5" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="80" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">upper shell</text>
+<rect x="100" y="95" width="220" height="70" rx="4" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="210.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">generator</text>
+<text x="210.0" y="146.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">heat boils water out of the solution</text>
+<rect x="400" y="95" width="220" height="70" rx="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
+<text x="510.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">condenser</text>
+<text x="510.0" y="146.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">tower water condenses the vapour</text>
+<rect x="60" y="210" width="600" height="130" rx="30" fill="#F0F4FF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">lower shell (deep vacuum)</text>
+<rect x="400" y="245" width="220" height="75" rx="4" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
+<text x="510.0" y="282.5" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">evaporator</text>
+<text x="510.0" y="298.5" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">water boils near 4 °C at 0.84 kPa</text>
+<rect x="100" y="245" width="220" height="75" rx="4" fill="#FFFFFF" stroke="#FFBC00" stroke-width="2"/>
+<text x="210.0" y="282.5" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">absorber</text>
+<text x="210.0" y="298.5" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">strong LiBr absorbs the vapour</text>
+<line x1="510" y1="165" x2="510" y2="245" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="520" y="205" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#16338C">refrigerant water</text>
+<line x1="400" y1="282" x2="320" y2="282" stroke="#16338C" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr16338C)"/>
+<line x1="150" y1="245" x2="150" y2="165" stroke="#FFBC00" stroke-width="3" marker-end="url(#arrFFBC00)"/>
+<text x="145" y="225" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#FFBC00">pump: weak up</text>
+<line x1="270" y1="165" x2="270" y2="245" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<text x="280" y="222" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#D2181F">strong down</text>
+<rect x="165" y="186" width="95" height="16" rx="2" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="212" y="198" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">solution HX</text>
+<rect x="300" y="350" width="120" height="40" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="360.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">purge</text>
+<text x="360.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">non-condensables out</text>
+<text x="360" y="412" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">Crystallization: solution too strong or too cold, most often from cold cooling water. Controls limit heat input.</text>
+<text x="360" y="426" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">From Carrier 16JB and York literature.</text>
+</svg>

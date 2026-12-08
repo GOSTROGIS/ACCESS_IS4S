@@ -81,3 +81,33 @@ refrigerant detector	A device that senses refrigerant in the air and actuates al
 sequencer	A time delay switch that brings electric heat stages on one after another.
 voltage imbalance	The maximum deviation of the three line voltages from their average, as a percentage of the average.
 wye delta starter	A starter that starts a delta-wound motor in wye, then reconnects it in delta.
+absorber	The part of an absorption machine where the absorbent solution takes up the refrigerant vapour.
+absorption	A refrigeration cycle that uses an absorbent solution and heat, in place of a compressor, to move the refrigerant vapour to the condenser.
+auto cascade	A single compressor system using a refrigerant mixture, separating and condensing its parts internally to reach very low temperatures.
+brine	A salt solution, such as calcium chloride, used as a secondary fluid.
+cascade heat exchanger	The heat exchanger in a cascade system that is the condenser of the low stage and the evaporator of the high stage.
+cascade system	Two separate refrigeration circuits in series, the low stage rejecting heat into the high stage.
+compound system	A system with one refrigerant compressed in two stages, usually with an intercooler between them.
+compression ratio	Absolute discharge pressure divided by absolute suction pressure.
+critical point	The temperature and pressure above which a fluid has no separate liquid and vapour. For CO₂, 31.0 °C and 7377 kPa absolute.
+crystallization	Lithium bromide coming out of solution as crystals when the solution is too strong or too cold, blocking flow.
+flash tank	In a CO₂ system, the vessel after the high pressure valve that separates liquid from flash gas.
+freeze point	The temperature at which a secondary fluid begins to freeze, set by its concentration.
+gas cooler	The heat exchanger that cools CO₂ above its critical point, in place of condensing it.
+generator	The part of an absorption machine where heat drives the refrigerant out of the solution.
+glycol	Ethylene or propylene glycol, mixed with water and inhibitors as a secondary fluid.
+indirect system	A system in which the refrigerant cools a secondary fluid that is pumped to the load.
+inhibitor	A chemical added to a secondary fluid to slow corrosion.
+intercooler	A vessel or heat exchanger between the stages of a compound system that cools the low stage discharge gas.
+liquid recirculation	Pumping more liquid refrigerant through the evaporators than they evaporate, returning the wet mixture to a separator.
+lithium bromide	The salt used as the absorbent in water-refrigerant absorption chillers.
+non-condensable gas	Air or other gas in a system that will not condense and raises the condensing pressure.
+oil pot	A vessel at a low point of an ammonia system where oil collects and is drained.
+pump recirculator	The separator vessel in a liquid recirculation system that feeds the refrigerant pump and sends dry vapour to the compressor.
+purge	Removing non-condensable gases from a refrigeration or absorption system.
+secondary fluid	A fluid such as brine or glycol that carries heat between the load and the refrigeration system.
+standstill pressure	The pressure a system reaches when it is off and warms to room temperature.
+subcritical	Operating with all heat rejection below the critical point, so the refrigerant condenses.
+surge drum	A low side vessel that separates liquid from vapour so only vapour reaches the compressor.
+transcritical	Operating with heat rejection above the critical point and evaporation below it.
+triple point	The pressure and temperature at which solid, liquid and vapour coexist. For CO₂, about 518 kPa absolute and −56.6 °C.

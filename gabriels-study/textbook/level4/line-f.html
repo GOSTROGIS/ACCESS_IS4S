@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line F · Apply refrigeration and air conditioning theory · RAC Mechanic Level 4 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=4">← Gabriel’s Study, Level 4</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 4 textbook</p>
+      <h1>Line F · Apply refrigeration and air conditioning theory</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line F · Apply refrigeration and air conditioning theory</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-f" class="level1">
+<h1>Line F · Apply refrigeration and air conditioning theory</h1>
+<p>The systems in Levels 1 to 3 were single-stage vapour compression
+systems with a halocarbon refrigerant, the refrigerant going straight to
+the coil that does the cooling. Line F covers the systems that are built
+differently: indirect systems that cool a secondary fluid, ultra-low
+temperature systems that use two stages or two refrigerants, absorption
+systems that use heat instead of a compressor, and the two natural
+refrigerants that dominate large industrial and commercial plants,
+ammonia and CO₂.</p>
+<p>Property values in this chapter are calculated with CoolProp, an
+open-source property library, and are absolute pressures unless marked
+gauge. A real job uses the manufacturer’s data and the design for that
+plant.</p>
+<section id="f2" class="level2">
+<h2>F2 · Analyze refrigeration systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe indirect systems and the secondary fluids they use, and
+select and maintain a fluid</li>
+<li>describe cascade, compound and auto cascade systems, and compare
+their pressure ratios with a single stage</li>
+<li>describe the lithium bromide absorption cycle, crystallization and
+purging, and the ammonia absorption cycle</li>
+<li>describe the parts and operation of an ammonia plant: valves, oil
+control, purging, relief, liquid recirculation and safety</li>
+<li>describe subcritical and transcritical CO₂ systems and their safety
+precautions</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> indirect system, secondary fluid, brine,
+glycol, inhibitor, freeze point, cascade system, cascade heat exchanger,
+compound system, intercooler, auto cascade, compression ratio,
+absorption, absorber, generator, lithium bromide, crystallization,
+purge, oil pot, non-condensable gas, liquid recirculation, pump
+recirculator, surge drum, triple point, critical point, subcritical,
+transcritical, gas cooler, flash tank, standstill pressure</p>
+</div>
+<section id="f2-indirect" class="level3">
+<h3>Indirect systems and secondary fluids</h3>
+<p>In an <strong>indirect system</strong> the refrigerant cools a
+<strong>secondary fluid</strong> in a heat exchanger, and the secondary
+fluid is pumped to the coils or process that need cooling. The
+refrigerant stays in the machinery room. CSA B52 classifies systems by
+how the refrigerant could reach an occupied space, as direct or indirect
+systems with their subtypes. Use the code’s definitions when you plan a
+system.</p>
+<p><strong>Types of secondary fluid.</strong></p>
+<ul>
+<li><strong>Salt based (brines)</strong>: calcium chloride and sodium
+chloride solutions. Low cost and good heat transfer, but corrosive.</li>
+<li><strong>Glycol based</strong>: ethylene glycol and propylene glycol
+solutions, used with corrosion inhibitors. Propylene glycol is chosen
+where contact with food or drinking water is possible.</li>
+<li><strong>Alcohol based</strong>: solutions such as methanol or
+ethanol. Low freeze points and low viscosity, but flammable.</li>
+</ul>
+<p><strong>Selection of medium.</strong> The freeze point must be well
+below the lowest temperature the fluid will see, with a margin. Lower
+freeze points need stronger solutions, which have higher viscosity and
+lower specific heat, so they cost pump power and capacity. Check
+compatibility with the system materials and the product being
+cooled.</p>
+<p><strong>Chemistry and corrosion.</strong> Glycols break down over
+time into acids that attack metals, and inhibitors are used up. Salt
+brines corrode unless they are inhibited and their pH is controlled. Air
+entering an open system speeds corrosion.</p>
+<p><strong>Preparing and maintaining.</strong> Mix the fluid with good
+quality water at the concentration the design calls for, never
+automotive antifreeze in an HVAC/R system. Check the concentration (with
+a refractometer or by specific gravity), the pH and the inhibitor level
+on a schedule, and adjust as the fluid manufacturer directs.</p>
+<div class="example box">
+<p><strong>Worked example 1: glycol freeze point.</strong> CoolProp’s
+property data for propylene glycol and ethylene glycol in water gives
+these freezing points by mass fraction:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Solution</th>
+<th>30%</th>
+<th>40%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Propylene glycol</td>
+<td>−12.8 °C</td>
+<td>−20.6 °C</td>
+</tr>
+<tr class="even">
+<td>Ethylene glycol</td>
+<td>−14.6 °C</td>
+<td>−23.8 °C</td>
+</tr>
+</tbody>
+</table>
+<p>A propylene glycol loop runs at a lowest fluid temperature of −9 °C,
+and the design wants the freeze point at least 5 K below that. Which
+concentration from the table works?</p>
+<p>Step 1. Required freeze point:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>9</mn><mo>−</mo><mn>5</mn><mo>=</mo><mo>−</mo><mn>14</mn></mrow><annotation encoding="application/x-tex">-9 - 5 = -14</annotation></semantics></math>
+°C or lower<br />
+Step 2. 30% propylene glycol freezes at −12.8 °C, which is not low
+enough. 40% freezes at −20.6 °C.</p>
+<p><strong>Answer:</strong> 40% propylene glycol. The stronger solution
+costs some capacity and pump power, which is the trade-off of a wider
+freeze margin. Use the fluid manufacturer’s data for the product
+actually installed.</p>
+</div>
+</section>
+<section id="f2-ultralow" class="level3">
+<h3>Ultra-low temperature systems</h3>
+<p>As the evaporating temperature falls, a single stage has to lift the
+vapour across a large pressure ratio. The discharge temperature rises,
+the volumetric efficiency falls and the oil breaks down. Ultra-low
+systems split the lift.</p>
+<ul>
+<li><strong>Cascade systems</strong> use two separate circuits. The low
+stage evaporates at the low temperature and rejects its heat into a
+<strong>cascade heat exchanger</strong>, which is the evaporator of the
+high stage. Each circuit can use the refrigerant that suits its
+temperatures, for example CO₂ in the low stage and ammonia or a
+halocarbon in the high stage. Sequence of operation: the high stage
+starts first so the cascade heat exchanger is cold before the low stage
+starts. Service precaution: on a long shutdown the low stage warms and
+its pressure rises, so it needs an expansion tank or a standstill
+cooling unit, as described for CO₂ below.</li>
+<li><strong>Compound systems</strong> use one refrigerant compressed in
+two stages, low stage to an <strong>intercooler</strong> and high stage
+to the condenser. The intercooler cools the low stage discharge gas and
+often subcools the liquid. On the P-h chart the cycle shows two
+compression lines with the intercooler between them.</li>
+<li><strong>Auto cascade systems</strong> use one compressor and a
+refrigerant mixture with different boiling points. After the condenser,
+a phase separator splits the condensed high-boiling part from the vapour
+of the low-boiling part. The liquid is expanded to cool and condense the
+vapour in an internal heat exchanger, and the condensed low-boiling part
+is then expanded to the very low evaporating temperature. Service
+precaution: the charge is a precise mixture, so it is weighed in as the
+manufacturer specifies.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2: single stage versus cascade.</strong> A
+plant evaporates at −40 °C and condenses at 35 °C. Compare the
+compression ratio of a single ammonia stage with a cascade: CO₂ low
+stage from −40 °C to −5 °C, and ammonia high stage from −10 °C to 35 °C
+(a 5 K cascade heat exchanger approach). Saturation pressures from
+CoolProp, kPa absolute: ammonia 71.6 at −40 °C, 290.6 at −10 °C, 1350 at
+35 °C. CO₂ 1004.5 at −40 °C, 3045.9 at −5 °C. (Example design.)</p>
+<p>Step 1. Single stage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1350</mn><mo>÷</mo><mn>71.6</mn><mo>=</mo><mn>18.9</mn></mrow><annotation encoding="application/x-tex">1350 \div 71.6 = 18.9</annotation></semantics></math><br />
+Step 2. Cascade low stage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3045.9</mn><mo>÷</mo><mn>1004.5</mn><mo>=</mo><mn>3.03</mn></mrow><annotation encoding="application/x-tex">3045.9 \div 1004.5 = 3.03</annotation></semantics></math><br />
+Step 3. Cascade high stage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1350</mn><mo>÷</mo><mn>290.6</mn><mo>=</mo><mn>4.65</mn></mrow><annotation encoding="application/x-tex">1350 \div 290.6 = 4.65</annotation></semantics></math></p>
+<div class="keys" data-seq="1350 ÷ 71.6 ="
+data-label="single stage ratio">
+<p><strong>On the calculator: single stage ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1350</span> <span
+class="k">÷</span> <span class="k">71.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18.8547486</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1350</span> <span
+class="k">÷</span> <span class="k">71.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18.8547486</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 18.9 for one stage, against 3.0 and
+4.6 for the two cascade stages. Note also that ammonia at −40 °C is
+below atmospheric pressure (71.6 kPa absolute), so a single stage would
+draw air in at any leak.</p>
+</div>
+</section>
+<section id="f2-absorption" class="level3">
+<h3>Absorption systems</h3>
+<p>An absorption system replaces the compressor with a chemical one: an
+<strong>absorber</strong> where a solution soaks up the refrigerant
+vapour, a pump, and a <strong>generator</strong> where heat drives the
+refrigerant back out.</p>
+<p><strong>Lithium bromide cycle.</strong> Water is the refrigerant and
+lithium bromide solution the absorbent. Carrier’s 16JB service
+literature describes the cycle:</p>
+<ul>
+<li><strong>Evaporator</strong>: in a deep vacuum, water boils at a low
+temperature, about 4 °C at 6.4 mm of mercury absolute, and chills the
+water from the system.</li>
+<li><strong>Absorber</strong>: strong lithium bromide solution absorbs
+the water vapour, which keeps the pressure low.</li>
+<li><strong>Generator</strong>: the diluted solution is pumped up and
+heated (by steam, hot water or a burner) to boil the water back
+out.</li>
+<li><strong>Condenser</strong>: cooling tower water condenses that
+vapour for reuse.</li>
+<li>A <strong>solution heat exchanger</strong> improves economy. On the
+lithium bromide equilibrium chart, solution temperature and
+concentration plot against water vapour pressure, and the cycle stays to
+the safe side of the crystallization line.</li>
+</ul>
+<p><strong>Crystallization.</strong> If the strong solution gets too
+concentrated or too cold, salt crystals form and block the solution
+circuit. York identifies the most common cause as loss of control of the
+cooling water temperature, which cools the solution in the absorber
+below the crystallization point. Chiller controls limit the heat input
+near crystallization. Carrier’s 16JB has an overflow pipe that returns
+blocked strong solution to the absorber, where hot solution
+decrystallizes the heat exchanger.</p>
+<p><strong>Purging.</strong> Because the machine runs below atmospheric
+pressure, air and other non-condensables can leak in. Johnson Controls
+notes they reduce performance and cause corrosion, so a
+<strong>purge</strong> system removes them, continuously by eductors in
+many designs, with a vacuum pump to exhaust what is collected.</p>
+<p><strong>Ammonia absorption.</strong> Ammonia is the refrigerant and
+water the absorbent, so the system runs above atmospheric pressure and
+can cool below 0 °C. Because water vapour boils off with the ammonia in
+the generator, a rectifier removes it before the condenser. Applications
+include small gas-fired units and industrial plants with waste heat.</p>
+<div class="example box">
+<p><strong>Worked example 3: why a lithium bromide chiller runs in a
+vacuum.</strong> Water boils at 4.4 °C at a saturation pressure of 0.84
+kPa absolute (CoolProp). How does that compare with atmospheric
+pressure, 101.3 kPa?</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.84</mn><mo>÷</mo><mn>101.3</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>0.83</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.84 \div 101.3 \times 100 = 0.83\%</annotation></semantics></math>
+of atmospheric pressure</p>
+<div class="keys" data-seq=".84 ÷ 101.3 × 100 ="
+data-label="percent of atmosphere">
+<p><strong>On the calculator: percent of atmosphere</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.84</span> <span
+class="k">÷</span> <span class="k">101.3</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.829220138</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.84</span> <span
+class="k">÷</span> <span class="k">101.3</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.829220138</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> under 1% of atmospheric pressure. Any leak
+lets air in, which is why the purge system matters and why a rising
+purge rate is a sign of a leak.</p>
+</div>
+</section>
+<section id="f2-ammonia" class="level3">
+<h3>Ammonia systems</h3>
+<p>Ammonia (R-717) is toxic and, in some concentrations, flammable
+(safety group B2L). Large ammonia plants are covered by CSA B52, the
+IIAR standards, WorkSafeBC regulations and, for pressure vessels,
+Technical Safety BC.</p>
+<ul>
+<li><strong>System valves.</strong> Stop valves isolate each component
+for service and are labelled with their function. Valves on liquid lines
+must never trap liquid between two closed valves without relief, because
+liquid ammonia expands with temperature.</li>
+<li><strong>Refrigerant control.</strong> Flow is controlled by float
+valves and electronic or hand expansion valves. Surge drums and
+accumulators protect compressors from liquid slugs, with traps to catch
+liquid.</li>
+<li><strong>Control of oil.</strong> Common compressor oils are not
+miscible with ammonia, and the oil is heavier than liquid ammonia, so it
+settles at the low points of the system (Danfoss, IIAR). Oil separators
+on the compressor discharge return most of it. The rest collects in
+vessels and evaporators and is drained from <strong>oil pots</strong>.
+IIAR training notes that a buildup of oil in an oil pot below freezing
+shows as an absence of frost. Oil draining is hazardous: follow the
+written procedure, use a shut-off valve in series with a self-closing
+valve (IIAR 9), and dispose of the oil as the authority having
+jurisdiction requires.</li>
+<li><strong>Purging.</strong> Air and other non-condensable gases raise
+the condensing pressure. They are removed with an automatic purger or by
+manual purging at the condenser drain points (IIAR 9).</li>
+<li><strong>Surge drum.</strong> A vessel on the low side that separates
+liquid from vapour, so only vapour reaches the compressor.</li>
+<li><strong>Safety valves.</strong> Pressure relief valves protect every
+vessel and part that can be isolated, as the code requires, and are
+piped to discharge safely.</li>
+<li><strong>Distillers.</strong> An oil still (distiller) separates
+ammonia from collected oil and water by heating, returning the ammonia
+to the system.</li>
+<li><strong>Compressor cooling.</strong> Water jackets, oil coolers
+(water cooled or thermosyphon), and desuperheaters on the
+discharge.</li>
+<li><strong>Liquid recirculation systems.</strong> A pump draws liquid
+from the <strong>pump recirculator</strong> (separator) and feeds the
+evaporators with more liquid than they evaporate. Danfoss gives a common
+circulation rate of 3 to 1, a third of the flow evaporated. The wet
+return goes back to the separator, which sends dry vapour to the
+compressor. Advantages: efficient fully wetted evaporators and no
+superheat needed.</li>
+<li><strong>Plant operation.</strong> Written start-up and shut-down
+procedures, oil handling, preventive maintenance, brine analysis
+(ammonia, pH, iron, dissolved solids) on a schedule, non-destructive
+testing of vessels, and isolation and depressurization procedures.
+Ammonia work needs the training, the PPE and the emergency plan the
+regulations and the employer require.</li>
+</ul>
+</section>
+<section id="f2-co2" class="level3">
+<h3>CO₂ systems</h3>
+<p>CO₂ (R-744) is non-flammable and low in toxicity, but it runs at
+pressures far above other refrigerants. CoolProp gives its critical
+point as 31.0 °C and 7377 kPa absolute, and its triple point as −56.6 °C
+and 518 kPa absolute.</p>
+<ul>
+<li><strong>Subcritical systems</strong> keep CO₂ below the critical
+point. They condense it like any refrigerant, often as the low stage of
+a cascade.</li>
+<li><strong>Transcritical systems</strong> reject heat above the
+critical point when it is warm out. There is no condensation: a
+<strong>gas cooler</strong> cools the supercritical fluid, a high
+pressure valve throttles it into a <strong>flash tank</strong>, and a
+flash gas bypass valve controls the flash tank pressure (Danfoss, LMP).
+In cold weather the same system runs subcritically.</li>
+<li><strong>Applications.</strong> Supermarket booster systems serve
+medium and low temperature cases from one rack (multi-temperature), with
+heat reclaim.</li>
+<li><strong>Limitations.</strong> Efficiency falls in hot weather, when
+the system runs transcritical. Components and piping must carry high
+pressures, and the high pressure side of a booster system is commonly
+protected at around 120 bar (1740 psi in one manufacturer’s
+manual).</li>
+<li><strong>Standstill pressure.</strong> With the system off, the
+pressure rises toward the saturation pressure at room temperature:
+Danfoss gives 34.9 bar at 0 °C and 57.2 bar at 20 °C. Systems use an
+auxiliary condensing unit or relief to hold standstill pressure
+down.</li>
+<li><strong>Charging considerations.</strong> Below the triple point
+pressure (5.2 bar absolute) liquid CO₂ cannot exist. Charging liquid
+into an evacuated system forms dry ice. Break the vacuum and charge with
+vapour until the pressure is above the triple point, then charge liquid
+(Danfoss, LMP).</li>
+<li><strong>Relief.</strong> Relief valves on liquid lines are connected
+where the pressure stays above the triple point, and their outlets are
+kept short, because liquid released below the triple point turns partly
+to solid and can block the outlet.</li>
+<li><strong>Tools and equipment.</strong> Gauges, hoses and recovery
+equipment rated for CO₂ pressures, and CO₂ detection in the machinery
+room, as in Line E.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 4: is the cycle transcritical?</strong> A CO₂
+system’s gas cooler runs at 9000 kPa absolute on a hot day, and its
+medium temperature evaporators at −5 °C (3045.9 kPa absolute, CoolProp).
+Is the high side above the critical pressure, and what is the medium
+temperature compression ratio? (Example values.)</p>
+<p>Step 1. Critical pressure 7377 kPa absolute. 9000 is above it, so the
+cycle is transcritical.<br />
+Step 2. Compression ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9000</mn><mo>÷</mo><mn>3045.9</mn><mo>=</mo><mn>2.95</mn></mrow><annotation encoding="application/x-tex">9000 \div 3045.9 = 2.95</annotation></semantics></math></p>
+<div class="keys" data-seq="9000 ÷ 3045.9 ="
+data-label="compression ratio">
+<p><strong>On the calculator: compression ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">9000</span> <span
+class="k">÷</span> <span class="k">3045.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.954791687</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">9000</span> <span
+class="k">÷</span> <span class="k">3045.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.954791687</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> transcritical, with a ratio of about 2.95.
+The pressure is low in ratio but very high in absolute terms, which is
+why every part on the high side must be rated for it.</p>
+</div>
+<figure id="fig:f2-cascade">
+<img src="figs/f2-cascade.svg" style="width:95.0%"
+alt="A CO₂ and ammonia cascade with worked example 2 values: the low stage rejecting heat into the cascade heat exchanger, which is the high stage’s evaporator." />
+<figcaption aria-hidden="true">A CO₂ and ammonia cascade with worked
+example 2 values: the low stage rejecting heat into the cascade heat
+exchanger, which is the high stage’s evaporator.</figcaption>
+</figure>
+<figure id="fig:f2-cascade-3d">
+<img src="figs3d/l4f-cascade-run.jpg" style="width:100.0%"
+data-scene="l4f-cascade" data-mode="run"
+alt="The cascade in 3D. Switch between normal running and a standstill, when the high stage is off and the CO₂ side’s pressure rises." />
+<figcaption aria-hidden="true">The cascade in 3D. Switch between normal
+running and a standstill, when the high stage is off and the CO₂ side’s
+pressure rises.</figcaption>
+</figure>
+<figure id="fig:f2-absorption">
+<img src="figs/f2-absorption.svg" style="width:95.0%"
+alt="A single-effect lithium bromide absorption chiller: evaporator and absorber in the lower shell, generator and condenser in the upper shell, the solution heat exchanger, and the purge." />
+<figcaption aria-hidden="true">A single-effect lithium bromide
+absorption chiller: evaporator and absorber in the lower shell,
+generator and condenser in the upper shell, the solution heat exchanger,
+and the purge.</figcaption>
+</figure>
+<figure id="fig:f2-absorption-3d">
+<img src="figs3d/l4f-absorption-run.jpg" style="width:100.0%"
+data-scene="l4f-absorption" data-mode="run"
+alt="The absorption chiller in 3D. Switch between normal running and crystallization, when cold cooling water lets the strong solution crystallize." />
+<figcaption aria-hidden="true">The absorption chiller in 3D. Switch
+between normal running and crystallization, when cold cooling water lets
+the strong solution crystallize.</figcaption>
+</figure>
+<figure id="fig:f2-ammonia">
+<img src="figs/f2-ammonia.svg" style="width:95.0%"
+alt="An ammonia liquid recirculation system: compressor with oil separator, condenser, receiver, pump recirculator with its oil pot, the pump, and the evaporators fed at 3 to 1." />
+<figcaption aria-hidden="true">An ammonia liquid recirculation system:
+compressor with oil separator, condenser, receiver, pump recirculator
+with its oil pot, the pump, and the evaporators fed at 3 to
+1.</figcaption>
+</figure>
+<figure id="fig:f2-ammonia-3d">
+<img src="figs3d/l4f-ammonia-run.jpg" style="width:100.0%"
+data-scene="l4f-ammonia" data-mode="run"
+alt="The ammonia plant in 3D. Switch between normal running and an oil drain at the oil pot." />
+<figcaption aria-hidden="true">The ammonia plant in 3D. Switch between
+normal running and an oil drain at the oil pot.</figcaption>
+</figure>
+<figure id="fig:f2-co2">
+<img src="figs/f2-co2.svg" style="width:95.0%"
+alt="A transcritical CO₂ cycle on the P-h chart beside a subcritical one, with the critical point at 31.0 °C and 7377 kPa and the triple point at 518 kPa marked." />
+<figcaption aria-hidden="true">A transcritical CO₂ cycle on the P-h
+chart beside a subcritical one, with the critical point at 31.0 °C and
+7377 kPa and the triple point at 518 kPa marked.</figcaption>
+</figure>
+<figure id="fig:f2-co2-3d">
+<img src="figs3d/l4f-co2-trans.jpg" style="width:100.0%"
+data-scene="l4f-co2" data-mode="trans"
+alt="A CO₂ booster rack in 3D. Switch between subcritical operation in cold weather and transcritical operation on a hot day, and watch the gas cooler and the high pressure valve." />
+<figcaption aria-hidden="true">A CO₂ booster rack in 3D. Switch between
+subcritical operation in cold weather and transcritical operation on a
+hot day, and watch the gas cooler and the high pressure
+valve.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What is an indirect system?</li>
+<li>Why is propylene glycol chosen over ethylene glycol in some
+applications?</li>
+<li>Why is a cascade system used at very low temperatures?</li>
+<li>In a cascade, which stage starts first, and why?</li>
+<li>What is the refrigerant and the absorbent in a lithium bromide
+chiller?</li>
+<li>What is the most common cause of crystallization?</li>
+<li>Why does oil collect at the low points of an ammonia system?</li>
+<li>What does a pump recirculator do?</li>
+<li>What makes a CO₂ cycle transcritical?</li>
+<li>Why is a CO₂ system charged with vapour first?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. One where the refrigerant cools a
+secondary fluid, which is pumped to the load. 2. Where contact with food
+or drinking water is possible. 3. To split the large pressure ratio into
+two smaller ones, with refrigerants suited to each temperature range. 4.
+The high stage, so the cascade heat exchanger is cold before the low
+stage starts. 5. Water is the refrigerant, lithium bromide solution the
+absorbent. 6. Loss of control of the cooling water temperature, which
+cools the solution below its crystallization point. 7. Common oils are
+not miscible with ammonia and are heavier than liquid ammonia. 8. It
+separates liquid from vapour, supplies liquid to the pump and dry vapour
+to the compressor. 9. Rejecting heat above the critical point (31.0 °C,
+7377 kPa absolute). 10. To get the pressure above the triple point
+before liquid is charged, so no dry ice forms.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know secondary fluid types and their
+maintenance, cascade, compound and auto cascade systems and why they are
+used, the lithium bromide cycle with crystallization and purging,
+ammonia plant components (oil pots, purgers, surge drums, relief, liquid
+recirculation), ammonia oil behaviour, the CO₂ critical and triple
+points, subcritical and transcritical operation, standstill pressure,
+and CO₂ charging and relief precautions.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-e.html">← Line E · Apply electrical concepts</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
