@@ -11,6 +11,8 @@
 <link rel="stylesheet" href="../3d/tb3d.css">
 <script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
 <script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
 </head>
 <body class="textbook">
 <header class="site-head">
@@ -273,6 +275,80 @@ is 45°C saturated.</p>
 <li>Compression ratio = (1958 + 101) ÷ (385 + 101) =
 <strong>4.2</strong></li>
 </ul>
+<div class="keys" data-seq="1 +⇄− − 7 +⇄− ="
+data-label="superheat, −1 − (−7)">
+<p><strong>On the calculator: superheat, −1 − (−7)</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1</span> <span
+class="k">+⇄−</span> <span class="k">−</span> <span class="k">7</span>
+<span class="k">+⇄−</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">+/−</span> <span
+class="k">1</span> <span class="k">−</span> <span class="k">+/−</span>
+<span class="k">7</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="( 1958 + 101 ) ÷ ( 385 + 101 ) ="
+data-label="compression ratio">
+<p><strong>On the calculator: compression ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">1958</span> <span class="k">+</span> <span
+class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">385</span> <span
+class="k">+</span> <span class="k">101</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.236625514</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">1958</span> <span class="k">+</span> <span
+class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">385</span> <span
+class="k">+</span> <span class="k">101</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.236625514</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p>These are example values for one system. Whether they are normal for
 a given unit depends on the design evaporator TD, the design condenser
 split and the superheat setting in the manufacturer’s data. In this
@@ -304,6 +380,47 @@ design split in Example 1.</li>
 <li>Compression ratio = (2484 + 101) ÷ (385 + 101) =
 <strong>5.3</strong>, up from 4.2.</li>
 </ul>
+<div class="keys" data-seq="( 2484 + 101 ) ÷ ( 385 + 101 ) ="
+data-label="compression ratio, dirty condenser">
+<p><strong>On the calculator: compression ratio, dirty
+condenser</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">2484</span> <span class="k">+</span> <span
+class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">385</span> <span
+class="k">+</span> <span class="k">101</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.318930041</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">2484</span> <span class="k">+</span> <span
+class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">385</span> <span
+class="k">+</span> <span class="k">101</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.318930041</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p>The compressor is working harder for less capacity, the discharge
 temperature is higher, and the current is higher. After cleaning the
 condenser, the split should return close to design.</p>
@@ -592,6 +709,42 @@ every defrost runs to fail safe:</p>
 <li>defrost time = 4 × 40 = <strong>160 min</strong> = 2.67 h</li>
 <li>time left to refrigerate = 24 − 2.67 = <strong>21.3 h</strong></li>
 </ul>
+<div class="keys" data-seq="24 − 4 × 40 ÷ 60 ="
+data-label="hours left to refrigerate">
+<p><strong>On the calculator: hours left to refrigerate</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">24</span> <span
+class="k">−</span> <span class="k">4</span> <span class="k">×</span>
+<span class="k">40</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21.33333333</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">24</span> <span
+class="k">−</span> <span class="k">4</span> <span class="k">×</span>
+<span class="k">40</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21.33333333</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p>If the box load calculation (F3) assumed 18 h of run time a day,
 there is margin. If termination has failed and every defrost runs the
 full 40 minutes, the coil also puts more heat into the box than the
@@ -634,6 +787,34 @@ swing.</p>
 down low pressure control is set to cut in at 210 kPa(g) and cut out at
 70 kPa(g).</p>
 <p>Differential = 210 − 70 = <strong>140 kPa</strong>.</p>
+<div class="keys" data-seq="210 − 70 =" data-label="differential">
+<p><strong>On the calculator: differential</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">210</span> <span
+class="k">−</span> <span class="k">70</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">140.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">210</span> <span
+class="k">−</span> <span class="k">70</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">140.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p>The cut out must be low enough to pump the evaporator down and above
 the minimum the compressor manufacturer allows. The cut in must be high
 enough that a little leakage past the solenoid does not restart the

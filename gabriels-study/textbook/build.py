@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BOXES = {'objectives', 'keyterms', 'example', 'safety', 'tip', 'exam', 'check', 'answers'}
+BOXES = {'keys', 'objectives', 'keyterms', 'example', 'safety', 'tip', 'exam', 'check', 'answers'}
 BOX_LABEL = {'safety': 'Safety', 'tip': 'Field tip', 'exam': 'Exam focus', 'example': 'Worked example',
              'check': 'Check your understanding', 'answers': 'Answers', 'objectives': 'Objectives', 'keyterms': 'Key terms'}
 BANNED = re.compile('[;–—]')
@@ -110,7 +110,14 @@ def check(level):
             errs.append(f'figs/{s.name}: semicolon or dash character (use attributes, not style="a;b")')
         if re.search(r'<image|<script|href="http', txt):
             errs.append(f'figs/{s.name}: external content or script')
-    print(f'{len(files)} files, {n_words} words, {n_figs} figure references, {len(ids)} ids')
+    texts = {f.name: f.read_text(encoding='utf-8') for f in files}
+    blocks = {n: key_blocks([t]) for n, t in texts.items()}
+    allseq = [b['seq'] for bl in blocks.values() for b in bl if b.get('seq')]
+    if allseq:
+        cache = key_cache(allseq)
+        for n, bl in blocks.items():
+            errs += key_errors(n, bl, cache)
+    print(f'{len(files)} files, {n_words} words, {n_figs} figure references, {len(ids)} ids, {len(allseq)} key blocks')
     for e in errs:
         print('ERROR', e)
     return not errs
@@ -118,6 +125,113 @@ def check(level):
 
 # ---------------------------------------------------------------- HTML
 
+
+
+# ---------------------------------------------------------------- calculator key blocks
+# A worked step carries   ::: {.keys seq="TI-30Xa keys" ans="answer as printed" label="what it works out"}
+#                         :::
+# The build works out the keys and the display on the TI-30Xa and the Sharp EL-531XT with CalcKit (calc/keys.cjs,
+# cached in calc/keys-cache.json), checks the display against ans, and writes the block out as a table of key chips.
+# On the web the table is upgraded to live CalcKit key blocks that play on the calculator.
+KEYS_RE = re.compile(r'^:::+\s*\{\.keys\s+([^}]*)\}\s*\n:::+\s*$', re.M)
+ATTR_RE = re.compile(r'([\w-]+)="([^"]*)"')
+CACHE = HERE / 'calc' / 'keys-cache.json'
+MODELS = (('ti30xa', 'TI-30Xa'), ('el531xt', 'Sharp EL-531XT'))
+SHIFT = {'2nd': '2nd', '2ndf': '2ndF'}
+
+
+def sync_kit():
+    src = HERE.parent.parent / 'source' / 'calc2' / 'calc-kit.js'
+    dst = HERE / 'vendor' / 'calc-kit.js'
+    if src.exists() and (not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime):
+        t = src.read_text(encoding='utf-8')
+        old = 'function models() { return MODELS.map('
+        if old not in t:
+            raise SystemExit('calc-kit.js changed: update the model filter in build.py sync_kit')
+        t = t.replace(old, "function models() { return MODELS.filter(function (m) { return m.id !== 'hp15c'; }).map(")
+        dst.write_text('/* Copied by build.py from source/calc2/calc-kit.js. Model menu limited to the TI-30Xa and Sharp EL-531XT. */\n' + t, encoding='utf-8')
+
+
+def key_blocks(texts):
+    """All key blocks in the given texts, as dicts of their attributes."""
+    return [dict(ATTR_RE.findall(m.group(1))) for t in texts for m in KEYS_RE.finditer(t)]
+
+
+def key_cache(seqs):
+    cache = json.loads(CACHE.read_text(encoding='utf-8')) if CACHE.exists() else {}
+    new = sorted(set(s for s in seqs if s not in cache))
+    if new:
+        sync_kit()
+        tmp = Path(tempfile.mkdtemp())
+        (tmp / 'in.json').write_text(json.dumps(new), encoding='utf-8')
+        subprocess.run(['node', str(HERE / 'calc' / 'keys.cjs'), str(tmp / 'in.json'), str(tmp / 'out.json')], check=True)
+        cache.update(json.loads((tmp / 'out.json').read_text(encoding='utf-8')))
+        CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding='utf-8')
+        shutil.rmtree(tmp)
+    return cache
+
+
+def display_value(r):
+    main = re.sub(r"[’',\s]", '', r['main']).rstrip('.')
+    return float(main) * (10 ** int(r['exp']) if r.get('exp') else 1)
+
+
+def key_errors(name, blocks, cache):
+    errs = []
+    for b in blocks:
+        seq, ans = b.get('seq'), b.get('ans')
+        if not seq or not ans:
+            errs.append(f'{name}: key block needs seq and ans: {b}')
+            continue
+        res = cache.get(seq, {})
+        for mid, mname in MODELS:
+            r = res.get(mid, {})
+            if 'error' in r or 'main' not in r:
+                errs.append(f'{name}: {mname} cannot run "{seq}": {r.get("error", "no result")}')
+                continue
+            a = ans.replace(',', '').replace('−', '-')
+            dp = len(a.split('.')[1]) if '.' in a else 0
+            try:
+                v = display_value(r)
+            except ValueError:
+                errs.append(f'{name}: {mname} display "{r["main"]}" for "{seq}" is not a number')
+                continue
+            if abs(round(v, dp) - float(a)) > 10 ** -dp / 2 + 1e-12:
+                errs.append(f'{name}: "{seq}" gives {r["main"]} on the {mname}, the text says {ans}')
+    return errs
+
+
+def chip(k):
+    return ' '.join(f'[{SHIFT.get(x, x)}]{{.k}}' for x in k)
+
+
+def expand_keys(text, cache):
+    def one(m):
+        b = dict(ATTR_RE.findall(m.group(1)))
+        seq, lab = b['seq'], b.get('label', '')
+        rows = []
+        for mid, mname in MODELS:
+            r = cache[seq][mid]
+            disp = r['main'] + (f' ×10^{r["exp"]}^' if r.get('exp') else '')
+            rows.append(f'| {mname} | {" ".join(chip(k) for k in r["keys"])} | [{disp}]{{.lcd}} |')
+        head = f'**On the calculator: {lab}**' if lab else '**On the calculator**'
+        return (f'::: {{.keys data-seq="{html.escape(seq, quote=True)}" data-label="{html.escape(lab, quote=True)}"}}\n{head}\n\n'
+                f'| Calculator | Keys | Display |\n|:--|:--|--:|\n' + '\n'.join(rows) + '\n:::')
+    return KEYS_RE.sub(one, text)
+
+
+def prep(level, files):
+    """Copies of the sources with key blocks written out, in level<N>/.prep so ../figs still resolves."""
+    out = HERE / f'level{level}' / '.prep'
+    out.mkdir(exist_ok=True)
+    texts = {f: f.read_text(encoding='utf-8') for f in files}
+    cache = key_cache([b['seq'] for b in key_blocks(texts.values()) if b.get('seq')])
+    paths = []
+    for f, t in texts.items():
+        q = out / f.name
+        q.write_text(expand_keys(t, cache), encoding='utf-8')
+        paths.append(q)
+    return paths
 
 
 def chapters(level):
@@ -164,6 +278,8 @@ def page(level, title, body, toc_html, prev_next, rel='../../..'):
 <link rel="stylesheet" href="../3d/tb3d.css">
 <script type="importmap">{{ "imports": {{ "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" }} }}</script>
 <script type="module">import {{ upgradePage }} from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
 </head>
 <body class="textbook">
 <header class="site-head">
@@ -211,6 +327,8 @@ def build(level):
     chs = chapters(level)
     lv = TITLES.get(level, f'Level {level}')
     # chapter pages
+    for ch in chs:
+        ch['files'] = prep(level, ch['files'])
     for i, ch in enumerate(chs):
         frag = to_html(ch['files'])
         frag = re.sub(r'<h1 id="[^"]+">.*?</h1>', '', frag, count=1, flags=re.S)

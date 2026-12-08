@@ -28,3 +28,17 @@ details.answers summary{cursor:pointer;font-weight:700}
 .tb-dl .btn{margin-right:.5rem}
 math{font-size:1.05em}
 @media (max-width:768px){.textbook .tb-layout{grid-template-columns:minmax(0,1fr)}.tb-toc{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line, #E5E0DA);padding-bottom:1rem}.tb-list{columns:1}}
+
+/* ---------- calculator key blocks ---------- */
+.keys { margin: 12px 0 4px; padding: 10px 12px; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: var(--radius); background: var(--surface); }
+.keys > p:first-child { margin: 0 0 6px; }
+.keys table { width: 100%; border-collapse: collapse; margin: 0; }
+.keys th, .keys td { padding: 6px 8px; border-top: 1px solid var(--line); vertical-align: middle; text-align: left; }
+.keys td:last-child, .keys th:last-child { text-align: right; white-space: nowrap; }
+.k { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 24px; padding: 0 6px; margin: 2px 2px 2px 0; font: 600 12.5px/1 var(--font-mono, ui-monospace, monospace); border-radius: 5px; border: 1px solid #1A1A1A; box-shadow: 0 2px 0 #1A1A1A; background: #F4F5F6; color: #1A1A1A; white-space: nowrap; }
+.lcd { display: inline-block; padding: 3px 10px; border-radius: 5px; background: #C4CEBA; color: #181C16; font: 600 15px/1.3 var(--font-mono, ui-monospace, monospace); }
+.keys.is-live table { display: none; }
+.keys-live { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.keys-live .tikeys { margin-top: 0; }
+.keys-note { margin: 4px 0 0; font-size: .85rem; color: var(--muted); }
+@media print { .keys.is-live table { display: table; } .keys-live { display: none; } }

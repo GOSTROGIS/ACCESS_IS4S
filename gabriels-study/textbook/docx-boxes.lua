@@ -9,3 +9,9 @@ function Div(el)
     end
   end
 end
+
+-- calculator key chips print as monospace keys, the display in bold
+function Span(el)
+  if el.classes:includes('k') then return pandoc.Code(pandoc.utils.stringify(el)) end
+  if el.classes:includes('lcd') then return pandoc.Strong(pandoc.Code(pandoc.utils.stringify(el))) end
+end
