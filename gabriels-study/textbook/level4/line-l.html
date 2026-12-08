@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line L · Service refrigeration and air conditioning systems · RAC Mechanic Level 4 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=4">← Gabriel’s Study, Level 4</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 4 textbook</p>
+      <h1>Line L · Service refrigeration and air conditioning systems</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line L · Service refrigeration and air conditioning systems</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-l" class="level1">
+<h1>Line L · Service refrigeration and air conditioning systems</h1>
+<p>Level 4 Line L takes service to the water side of HVAC/R systems: the
+hydronic loops that carry heat to and from the equipment, and the
+cooling towers that reject a building’s heat to the air. The service
+method is the same as for refrigeration: work safely, verify the
+complaint, inspect and test, find the cause, repair, return to service
+and document.</p>
+<section id="l2" class="level2">
+<h2>L2 · Service HVAC/R systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>troubleshoot and repair hydronic systems, including pumps, expansion
+tanks, relief valves and make-up water</li>
+<li>use the flow, temperature difference and pump head relationships to
+check a hydronic system</li>
+<li>troubleshoot and repair cooling towers, including water treatment,
+blowdown and Legionella control</li>
+<li>document service and return equipment to service</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> hydronic system, ΔT, differential
+pressure, pump curve, feet of head, expansion tank, pre-charge,
+waterlogged, pressure relief valve, make-up water feed valve, backflow
+preventer, air eliminator, strainer, water treatment, cooling tower,
+range, evaporation, drift, blowdown, cycles of concentration, make-up,
+fill, drift eliminator, Legionella, water management plan, maintenance
+log</p>
+</div>
+<section id="l2-method" class="level3">
+<h3>The service method</h3>
+<ul>
+<li><strong>Safe work practices.</strong> Hot water and steam, system
+pressure, rotating equipment, chemicals and working at height on towers.
+Read the safety data sheets for the treatment chemicals before handling
+them.</li>
+<li><strong>Lockout/tagout.</strong> Isolate and lock out electrical
+supply to pumps, fans and controls, and isolate and relieve the pressure
+on any part of the water system before opening it. Allow hot systems to
+cool first. Bell &amp; Gossett’s expansion tank instructions say to
+reduce system pressure to zero or isolate the vessel, and to let the
+system cool below 100 °F, before servicing.</li>
+<li><strong>Verify the reported problem.</strong> Insufficient heat or
+inadequate cooling: talk to on-site personnel, look at the conditions
+before changing anything, and read the service history and logs.</li>
+<li><strong>Inspect and test.</strong> Use the senses (sound, smell,
+leaks, heat) and then instruments: temperatures, pressures, electrical
+tests, and water tests.</li>
+<li><strong>Conditions for repair or replacement.</strong> Temperature,
+leaks, corrosion, malfunction, vibration or irregular movement. Get the
+owner’s approval with a cost estimate before work beyond the service
+call.</li>
+<li><strong>Isolate, repair or replace</strong>, deciding whether the
+failure was electrical, mechanical or operator error.</li>
+<li><strong>Return to service</strong> and confirm correct operation,
+then look for the <strong>contributing causes</strong> so the failure
+does not repeat.</li>
+<li><strong>Document</strong> the work on paper or electronically in a
+<strong>service report</strong> and, for towers, the <strong>log
+book</strong>.</li>
+</ul>
+</section>
+<section id="l2-hydronic" class="level3">
+<h3>Hydronic systems</h3>
+<p><strong>Flow and temperature difference.</strong> A hydronic system
+carries heat in its water. Bell &amp; Gossett give the relationship
+as:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">gpm</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">Btu/h</mtext><mrow><mn>500</mn><mo>×</mo><mi>Δ</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{gpm} = \frac{\text{Btu/h}}{500 \times \Delta t}</annotation></semantics></math></p>
+<p>where 500 comes from 8.33 lb/gal × 60 min/h × 1 Btu/lb·°F. At a 20 °F
+Δt, each gpm carries 10 000 Btu/h. A measured Δt much larger than design
+at full load points to low flow. A Δt much smaller can point to too much
+flow or too little load.</p>
+<p><strong>Pump head.</strong> Gauges on the pump suction and discharge
+give the pump’s <strong>differential pressure</strong>. Multiplied by
+2.31 ft per psi for water, it is the pump head in feet, which can be
+read on the pump curve to find the flow. Bell &amp; Gossett’s example: a
+12.9 psi differential is about 30 ft of head. The pump curve works for
+water at any temperature.</p>
+<div class="example box">
+<p><strong>Worked example 1: checking the flow.</strong> A boiler loop
+is designed for 200 000 Btu/h at a 20 °F Δt. What is the design flow? At
+full fire the measured Δt is 30 °F. What flow does that suggest?
+(Example values.)</p>
+<p>Step 1. Design flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>500</mn><mo>×</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">200\,000 \div (500 \times 20) = 20</annotation></semantics></math>
+gpm<br />
+Step 2. Flow at 30 °F:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>500</mn><mo>×</mo><mn>30</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>13.3</mn></mrow><annotation encoding="application/x-tex">200\,000 \div (500 \times 30) = 13.3</annotation></semantics></math>
+gpm</p>
+<div class="keys" data-seq="200000 ÷ ( 500 × 30 ) ="
+data-label="flow, gpm">
+<p><strong>On the calculator: flow, gpm</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">200000</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">500</span>
+<span class="k">×</span> <span class="k">30</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">13.33333333</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">200000</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">500</span>
+<span class="k">×</span> <span class="k">30</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">13.33333333</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 20 gpm design, but only about 13.3 gpm is
+flowing. Check the pump head against its curve, the strainer, the
+balancing valves, closed or partly closed valves, and air in the
+system.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 2: pump head from gauges.</strong> The pump’s
+suction gauge reads 12 psi and its discharge gauge 20 psi. What is the
+pump head? (Example values.)</p>
+<p>Step 1. Differential:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>−</mo><mn>12</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">20 - 12 = 8</annotation></semantics></math>
+psi<br />
+Step 2. Head:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><mn>2.31</mn><mo>=</mo><mn>18.5</mn></mrow><annotation encoding="application/x-tex">8 \times 2.31 = 18.5</annotation></semantics></math>
+ft</p>
+<div class="keys" data-seq="( 20 − 12 ) × 2.31 ="
+data-label="pump head, ft">
+<p><strong>On the calculator: pump head, ft</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">20</span> <span class="k">−</span> <span class="k">12</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">2.31</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18.48</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">20</span> <span class="k">−</span> <span class="k">12</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">2.31</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18.48</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 18.5 ft of head. Find 18.5 ft on the
+manufacturer’s pump curve for the impeller size to read the flow, and
+compare it with the design.</p>
+</div>
+<p><strong>Expansion tanks.</strong> A diaphragm or bladder tank absorbs
+the water’s expansion as it heats. When the tank is
+<strong>waterlogged</strong> (the air charge lost or the diaphragm
+failed), the system pressure swings widely with temperature and the
+relief valve may lift. Bell &amp; Gossett list the causes of unexpected
+relief valve discharge: dirt in the valve seat, a flooded or undersized
+tank, a pre-charge set too high or too low, and operating temperature or
+pressure higher than expected. They note a pre-charge tank can lose 1 to
+2 psi per year normally. To check the pre-charge, isolate the tank and
+drain its water side (or bring the system to zero pressure) and read the
+air pressure with a tire gauge. Signs of external leakage or corrosion
+mean the tank must be replaced.</p>
+<p><strong>Make-up water feed valve.</strong> If the system pressure
+creeps up, Bell &amp; Gossett’s check is to close the shut-off ahead of
+the fill valve, draw the system down to its set pressure, reopen the
+shut-off and watch for pressure build-up over several hours. A build-up
+beyond the set pressure means the fill valve is passing and must be
+replaced. Also check for domestic water entering through a failed
+tankless coil or indirect tank.</p>
+<p><strong>Relief valves.</strong> If a relief valve drips at normal
+pressure, Bell &amp; Gossett say to flush it by quickly raising the
+lever several times. If it still drips, replace it. A relief valve too
+close to the pump discharge can see the pump’s pressure as well as the
+fill pressure.</p>
+<p><strong>Other checks:</strong></p>
+<ul>
+<li><strong>Air eliminators</strong> and vents working, so air does not
+block flow or make noise.</li>
+<li><strong>Strainers</strong> clean (a dirty strainer shows as a high
+pressure drop and low flow).</li>
+<li><strong>Backflow preventer</strong> on the make-up water, tested as
+the water authority requires.</li>
+<li><strong>Water tests</strong>: pH and inhibitor levels, a check for
+corrosion products, and the treatment the manufacturer or water
+treatment supplier specifies. Glycol systems are checked for
+concentration and inhibitor (Line F).</li>
+<li><strong>Pressure drop tests</strong> across coils, heat exchangers
+and strainers compared with design.</li>
+<li><strong>Pressure spikes</strong> and water hammer from quick closing
+valves or air.</li>
+<li><strong>Electrical tests</strong> on pumps and controls.</li>
+</ul>
+<p>Repair procedures include <strong>cleaning</strong> strainers and
+heat exchangers, <strong>purging</strong> air from the system after it
+is refilled, and <strong>isolating</strong> components with their valves
+so the rest of the system stays in service.</p>
+<figure id="fig:l2-hydronic">
+<img src="figs/l2-hydronic.svg" style="width:95.0%"
+alt="A hydronic loop with the boiler, pump with suction and discharge gauges, expansion tank, relief valve, fill valve with backflow preventer, air eliminator and strainer, labelled with worked examples 1 and 2." />
+<figcaption aria-hidden="true">A hydronic loop with the boiler, pump
+with suction and discharge gauges, expansion tank, relief valve, fill
+valve with backflow preventer, air eliminator and strainer, labelled
+with worked examples 1 and 2.</figcaption>
+</figure>
+<figure id="fig:l2-hydronic-3d">
+<img src="figs3d/l4l-hydronic-normal.jpg" style="width:100.0%"
+data-scene="l4l-hydronic" data-mode="normal"
+alt="The hydronic loop in 3D. Switch between normal operation and a waterlogged expansion tank, when the pressure swings up as the water heats and the relief valve lifts." />
+<figcaption aria-hidden="true">The hydronic loop in 3D. Switch between
+normal operation and a waterlogged expansion tank, when the pressure
+swings up as the water heats and the relief valve lifts.</figcaption>
+</figure>
+</section>
+<section id="l2-towers" class="level3">
+<h3>Cooling towers</h3>
+<p>A cooling tower cools condenser water by evaporating part of it into
+the air passing through the <strong>fill</strong>. Its water balance,
+from the US Department of Energy and EPA:</p>
+<ul>
+<li><strong>Evaporation</strong> is the cooling. It is roughly 1% of the
+circulating flow for every 10 °F of <strong>range</strong> (the drop in
+water temperature across the tower).</li>
+<li><strong>Drift</strong> is the fine spray carried out in the air,
+limited by <strong>drift eliminators</strong>.</li>
+<li><strong>Blowdown</strong> (bleed-off) removes water whose dissolved
+solids have concentrated as water evaporated, to control scale and
+corrosion.</li>
+<li><strong>Make-up</strong> replaces all of these: make-up =
+evaporation + blowdown (with blowdown taken to include drift and
+leaks).</li>
+<li><strong>Cycles of concentration</strong> is the ratio of the
+dissolved solids (conductivity) in the tower water to that in the
+make-up water, and is about equal to make-up divided by blowdown.
+Blowdown = evaporation ÷ (cycles − 1).</li>
+</ul>
+<p>Higher cycles save water but raise the risk of scale and corrosion,
+so the water treatment program sets the cycles the tower can run at.</p>
+<div class="example box">
+<p><strong>Worked example 3: tower water balance.</strong> A tower
+circulates 500 gpm with a 10 °F range and runs at 4 cycles of
+concentration. Estimate the evaporation, blowdown and make-up. (Rule of
+thumb from the DOE and EPA guides, drift neglected. Example values.)</p>
+<p>Step 1. Evaporation: 1% per 10 °F, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>0.01</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">500 \times 0.01 = 5</annotation></semantics></math>
+gpm<br />
+Step 2. Blowdown:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">5 \div (4 - 1) = 1.67</annotation></semantics></math>
+gpm<br />
+Step 3. Make-up:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>+</mo><mn>1.67</mn><mo>=</mo><mn>6.67</mn></mrow><annotation encoding="application/x-tex">5 + 1.67 = 6.67</annotation></semantics></math>
+gpm</p>
+<div class="keys" data-seq="5 ÷ ( 4 − 1 ) + 5 ="
+data-label="make-up, gpm">
+<p><strong>On the calculator: make-up, gpm</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4</span>
+<span class="k">−</span> <span class="k">1</span> <span
+class="k">)</span> <span class="k">+</span> <span class="k">5</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.666666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4</span>
+<span class="k">−</span> <span class="k">1</span> <span
+class="k">)</span> <span class="k">+</span> <span class="k">5</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.666666667</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 5 gpm evaporated, 1.7 gpm blown down,
+and 6.7 gpm of make-up. If the blowdown valve fails closed, the cycles
+keep rising until scale forms.</p>
+</div>
+<p><strong>Inspection and testing.</strong> For towers the checks
+include:</p>
+<ul>
+<li><strong>sediment</strong> in the basin and <strong>scale</strong> on
+the fill and heat exchange surfaces</li>
+<li><strong>condition of the fill</strong> and the drift
+eliminators</li>
+<li><strong>blowdown</strong> operation, conductivity controller and
+make-up float or valve</li>
+<li><strong>ΔT</strong> (range) and <strong>ΔP</strong> across the
+condenser, compared with design</li>
+<li><strong>strainers</strong>, <strong>pumps</strong>, water leaks and
+<strong>air eliminators</strong></li>
+<li><strong>freeze protection</strong> for winter operation: basin
+heaters, heat traced piping, or draining</li>
+<li><strong>site conditions</strong>: blocked air intakes, recirculation
+of discharge air, nearby exhausts</li>
+<li><strong>water tests</strong>, pH and the <strong>chemical
+treatment</strong> program, including biocide</li>
+</ul>
+<p><strong>Legionella.</strong> Cooling towers can spread Legionella
+bacteria in their drift. In Vancouver, the Building By-law requires
+every cooling tower and evaporative condenser to have an
+<strong>operating permit</strong>, a <strong>maintenance log</strong>,
+offline cleaning and disinfection at least once a calendar year and at
+any start-up, and a Legionella pneumophila test at start-up and every
+calendar month of operation. Results of 10 CFU/mL or more require a
+response within 24 hours, and results over 1000 CFU/mL must be reported
+immediately to the City and the medical health officer, with aerosol
+production stopped. New systems since January 1, 2021 must have a water
+treatment system, a maintenance contract, a drift eliminator, a sampling
+port and maintenance access. The maintenance log records inspections,
+chemical treatments, water quality results and corrective actions for
+the last 24 months. Other jurisdictions have their own rules. Check what
+applies where you work.</p>
+<figure id="fig:l2-tower">
+<img src="figs/l2-tower.svg" style="width:95.0%"
+alt="A cooling tower water balance from worked example 3: 500 gpm at a 10 °F range, 5 gpm evaporation, 1.7 gpm blowdown at 4 cycles, 6.7 gpm make-up." />
+<figcaption aria-hidden="true">A cooling tower water balance from worked
+example 3: 500 gpm at a 10 °F range, 5 gpm evaporation, 1.7 gpm blowdown
+at 4 cycles, 6.7 gpm make-up.</figcaption>
+</figure>
+<figure id="fig:l2-tower-3d">
+<img src="figs3d/l4l-tower-normal.jpg" style="width:100.0%"
+data-scene="l4l-tower" data-mode="normal"
+alt="The cooling tower in 3D. Switch between normal operation and a blowdown fault, when the cycles climb and scale builds on the fill." />
+<figcaption aria-hidden="true">The cooling tower in 3D. Switch between
+normal operation and a blowdown fault, when the cycles climb and scale
+builds on the fill.</figcaption>
+</figure>
+<figure id="fig:l2-legionella">
+<img src="figs/l2-legionella.svg" style="width:95.0%"
+alt="Vancouver’s Legionella pneumophila response for cooling towers, from the City’s response flowchart and Building By-law." />
+<figcaption aria-hidden="true">Vancouver’s Legionella pneumophila
+response for cooling towers, from the City’s response flowchart and
+Building By-law.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What must be done to a hydronic system before an expansion tank is
+serviced?</li>
+<li>A loop carries 150 000 Btu/h at a 20 °F Δt. What is the flow?</li>
+<li>A pump shows a 10 psi differential. What is the head?</li>
+<li>Name three causes of a relief valve discharging unexpectedly.</li>
+<li>How do you check whether a make-up water feed valve is passing?</li>
+<li>What is the range of a cooling tower?</li>
+<li>A tower evaporates 6 gpm at 3 cycles. What is the blowdown?</li>
+<li>What happens if a tower’s blowdown stops?</li>
+<li>In Vancouver, how often must a cooling tower be tested for
+Legionella pneumophila?</li>
+<li>What does a tower maintenance log record?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Reduce the system pressure to zero or
+isolate the tank, and let the system cool. 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>500</mn><mo>×</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">150\,000 \div (500 \times 20) = 15</annotation></semantics></math>
+gpm. 3.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><mn>2.31</mn><mo>=</mo><mn>23.1</mn></mrow><annotation encoding="application/x-tex">10 \times 2.31 = 23.1</annotation></semantics></math>
+ft. 4. Any three of: dirt in the seat, a waterlogged or undersized tank,
+the wrong pre-charge, operating temperature or pressure too high, a
+passing fill valve. 5. Close the shut-off ahead of it, draw the pressure
+down to set pressure, reopen and watch for a build-up over several
+hours. 6. The drop in water temperature across the tower. 7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">6 \div (3 - 1) = 3</annotation></semantics></math>
+gpm. 8. The cycles of concentration rise and scale and corrosion follow.
+9. At start-up and every calendar month of operation. 10. Inspections,
+maintenance, chemical treatments, water quality and Legionella results,
+disruptions and corrective actions, for the last 24 months.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the service method from complaint
+to documentation, the 500 × gpm × Δt relationship, pump head from gauge
+differential, expansion tank, relief valve and fill valve faults,
+hydronic water tests, the cooling tower water balance with cycles of
+concentration and blowdown, tower inspection items, and Legionella
+control and record keeping.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-k.html">← Line K · Commission systems</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

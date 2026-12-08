@@ -228,3 +228,28 @@ termination	Closing off a gas outlet with a cap or plug when an appliance is dis
 test gauge	A gauge used for pressure testing, with a range and increments that suit the test pressure.
 tightness of closure	Proof that a closed gas valve does not pass gas.
 turn-down	Reducing the gas to a pilot to prove it stays lit and holds the pilot safety at low flow.
+Legionella	Bacteria that grow in warm water and can cause a serious pneumonia when breathed in as fine spray, such as cooling tower drift.
+air eliminator	A device that separates air from the water in a hydronic system and vents it.
+backflow preventer	A device that stops system water from flowing back into the drinking water supply.
+blowdown	Water drained from a cooling tower to remove concentrated dissolved solids, also called bleed-off.
+cooling tower	Equipment that cools condenser water by evaporating part of it into air drawn through the tower.
+cycles of concentration	The ratio of dissolved solids in cooling tower water to those in the make-up water, about make-up divided by blowdown.
+differential pressure	The difference between two pressures, such as across a pump or a strainer.
+drift	Fine water droplets carried out of a cooling tower in the air leaving it.
+drift eliminator	Baffles at a cooling tower outlet that catch water droplets before they leave in the air.
+evaporation	In a cooling tower, the water turned to vapour that carries the heat away, about 1% of the flow per 10 °F of range.
+expansion tank	A tank with an air cushion that absorbs the expansion of water in a closed hydronic system as it heats.
+feet of head	Pump pressure expressed as the height of a column of the fluid, 2.31 ft per psi for water.
+fill	The packing in a cooling tower that spreads the water into thin films to contact the air.
+hydronic system	A heating or cooling system that carries heat in circulating water or glycol.
+maintenance log	The record of inspections, treatments, test results and repairs kept for equipment such as a cooling tower.
+make-up	Water added to a system to replace water lost through evaporation, blowdown, drift and leaks.
+make-up water feed valve	A pressure reducing valve that fills a closed hydronic system and holds its fill pressure.
+pre-charge	The air pressure set in a diaphragm or bladder expansion tank before it is connected to the system.
+pump curve	The manufacturer's chart of a pump's head against its flow for each impeller size.
+range	The drop in water temperature across a cooling tower.
+strainer	A screen in a pipeline that catches debris before it reaches pumps and valves.
+water management plan	A written program for controlling the growth and spread of Legionella and other hazards in a building's water systems.
+water treatment	Chemical and mechanical treatment that controls scale, corrosion and biological growth in a water system.
+waterlogged	An expansion tank that has lost its air cushion and filled with water, so it no longer absorbs expansion.
+ΔT	The temperature difference between two points, such as supply and return water.

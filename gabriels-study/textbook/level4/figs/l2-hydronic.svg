@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Hydronic loop with its service points</title><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Hydronic loop service points (worked examples 1 and 2)</text>
+<rect x="80" y="90" width="560" height="230" rx="0" fill="none" stroke="#D2181F" stroke-width="2"/>
+<line x1="80" y1="320" x2="640" y2="320" stroke="#16338C" stroke-width="4"/>
+<line x1="80" y1="90" x2="640" y2="90" stroke="#D2181F" stroke-width="4"/>
+<rect x="30" y="150" width="100" height="110" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="80.0" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">boiler</text>
+<text x="80.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">200 MBH</text>
+<rect x="590" y="150" width="100" height="110" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="640.0" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">load</text>
+<text x="640.0" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">terminal units</text>
+<circle cx="300" cy="90" r="20" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="300" y="95" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">P</text>
+<circle cx="255" cy="65" r="12" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="255" y="69" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">12</text>
+<circle cx="345" cy="65" r="12" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="345" y="69" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">20</text>
+<text x="300" y="48" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">pump: 8 psi × 2.31 = 18.5 ft</text>
+<rect x="190" y="82" width="26" height="16" rx="2" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="203" y="118" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">strainer</text>
+<rect x="400" y="76" width="24" height="28" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="412" y="118" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">air eliminator</text>
+<circle cx="180" cy="360" r="24" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<line x1="180" y1="336" x2="180" y2="320" stroke="#1A1512" stroke-width="2"/>
+<text x="215" y="365" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">expansion tank (pre-charge)</text>
+<rect x="470" y="335" width="30" height="20" rx="2" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<line x1="485" y1="335" x2="485" y2="320" stroke="#1A1512" stroke-width="2"/>
+<text x="510" y="350" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">fill valve + backflow preventer</text>
+<rect x="120" y="70" width="16" height="20" rx="2" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="128" y="62" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">relief valve</text>
+<text x="360" y="140" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">supply</text>
+<text x="360" y="310" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">return</text>
+<rect x="230" y="170" width="260" height="100" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="360" y="195" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">gpm = Btu/h ÷ (500 × Δt)</text>
+<text x="360" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">design: 200 000 ÷ (500 × 20) = 20 gpm</text>
+<text x="360" y="245" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#D2181F">measured Δt 30 °F: 13.3 gpm, low flow</text>
+<text x="360" y="418" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">Formula and head conversion from Bell and Gossett. Example values.</text>
+</svg>
