@@ -45,6 +45,23 @@ air conditioning theory</a>
 <li><a href="#f2" id="toc-f2">F2 · Analyze refrigeration
 systems</a></li>
 </ul></li>
+<li><a href="#line-j" id="toc-line-j">Line J · Install gas-fired
+systems</a>
+<ul>
+<li><a href="#j3" id="toc-j3">J3 · Install gas piping and tubing
+systems</a></li>
+<li><a href="#j4" id="toc-j4">J4 · Install regulators, valves and valve
+train components</a></li>
+<li><a href="#j5" id="toc-j5">J5 · Install gas controls</a></li>
+<li><a href="#j6" id="toc-j6">J6 · Install air supply systems</a></li>
+<li><a href="#j7" id="toc-j7">J7 · Install gas venting systems</a></li>
+<li><a href="#j8" id="toc-j8">J8 · Install draft control
+systems</a></li>
+<li><a href="#j10" id="toc-j10">J10 · Install LPG, LNG, CNG, vaporizing
+and mixing systems</a></li>
+<li><a href="#j11" id="toc-j11">J11 · Plan gas-fired appliance system
+installations</a></li>
+</ul></li>
 <li><a href="#glossary" id="toc-glossary">Glossary and formulas</a>
 <ul>
 <li><a href="#glossary-tier1" id="toc-glossary-tier1">Tier 1:
@@ -2131,6 +2148,1016 @@ and CO₂ charging and relief precautions.</p>
 </section>
 </section>
 </section>
+<section id="line-j" class="level1">
+<h1>Line J · Install gas-fired systems</h1>
+<p>Level 2 sized low pressure piping by the longest length method and
+introduced gas appliances. Line J at Level 4 goes further: elevated
+pressure systems with line regulators, regulator selection and venting,
+limits and interlocks, the air an appliance needs, vent categories,
+draft control, propane storage, conversions, and the planning and
+paperwork that close out an installation.</p>
+<p>In Canada, gas installations are governed by CSA B149.1 (natural gas
+and propane installations) and B149.2 (propane storage and handling) as
+adopted by the province, with Technical Safety BC as the authority in
+British Columbia. Several worked examples in this chapter use formulas
+and rules published in the US fuel gas codes (NFPA 54 and the
+International Fuel Gas Code) because they are openly published and show
+how the calculation works. They are labelled as such. On a Canadian job,
+use the B149 tables, methods and clearances, and the manufacturer’s
+instructions.</p>
+<section id="j3" class="level2">
+<h2>J3 · Install gas piping and tubing systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe low pressure and 2 psig (14 kPa) piping systems and where
+each is used</li>
+<li>explain why a 2 psig system needs smaller piping than a low pressure
+system for the same load</li>
+<li>size the elevated pressure part of a 2 psig system with a published
+high pressure formula</li>
+<li>describe the installation requirements for gas piping and
+tubing</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> low pressure system, 2 psig system,
+elevated pressure, line pressure regulator, allowable pressure drop,
+CSST, drip leg, dirt pocket, fire stopping, protection plate, appliance
+connector</p>
+</div>
+<section id="j3-pressures" class="level3">
+<h3>Low pressure and 2 psig systems</h3>
+<p><strong>Low pressure systems</strong> deliver gas at the pressure the
+appliances use, typically around 7 in. w.c. for natural gas in a house.
+The whole drop from the meter to the farthest appliance must fit in a
+small allowance, commonly 0.5 in. w.c. in the sizing tables. That makes
+the pipe large on long runs or heavy loads.</p>
+<p><strong>2 psig (14 kPa) systems</strong> deliver gas at elevated
+pressure to a <strong>line pressure regulator</strong> near the
+appliances, which reduces it to the low pressure the appliance
+regulators need. Maxitrol’s 325-L series, for example, is certified to
+ANSI Z21.80/CSA 6.22 for a 2 psi inlet and an outlet range of 7 to 11
+in. w.c., factory set to 8 in. w.c. for natural gas. Because the
+allowable drop on the elevated part is much larger (sizing for a 2 psig
+inlet commonly allows a 1 psi drop), a much smaller pipe or tubing size
+carries the same load. That is why 2 psig systems are common with CSST
+in larger houses.</p>
+<p><strong>High pressure</strong> systems above 2 psig are used for
+commercial and industrial loads and need regulators with overpressure
+protection, covered in J4.</p>
+</section>
+<section id="j3-factors" class="level3">
+<h3>Sizing factors</h3>
+<p>Every sizing method uses the same inputs:</p>
+<ul>
+<li><strong>Appliance rating</strong>: the input from each rating plate,
+converted to flow.</li>
+<li><strong>Distance</strong>: the length of the run, plus fittings as
+the method requires.</li>
+<li><strong>Allowable pressure drop</strong>: set by the inlet pressure
+and what the downstream regulator or appliance needs.</li>
+<li><strong>Piping or tubing type</strong>: steel pipe, copper tubing,
+CSST and PE each have their own tables, because their inside diameters
+and roughness differ. CSST is sized from the manufacturer’s tables for
+that product.</li>
+<li><strong>Type of gas</strong>: natural gas and propane have different
+specific gravity and heating value.</li>
+<li><strong>Fittings</strong>: each adds equivalent length, unless the
+table already allows for them.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1: the elevated pressure section.</strong> A
+house has a 100 MBH furnace, a 150 MBH boiler, a 65 MBH range and a 40
+MBH water heater on natural gas (1000 Btu/ft³). The meter delivers 2
+psig. A run of schedule 40 steel pipe 50 ft long carries the gas to a
+line regulator in the mechanical room, allowing a 1 psi drop. What size
+is this run? Compare with a low pressure system. (Example design. The
+capacities below come from the IFGC high pressure formula for natural
+gas,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>2237</mn><mspace width="0.167em"></mspace><msup><mi>D</mi><mn>2.623</mn></msup><msup><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>P</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>P</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>Y</mi></mrow><mrow><msub><mi>C</mi><mi>r</mi></msub><mspace width="0.167em"></mspace><mi>L</mi></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mn>0.541</mn></msup></mrow><annotation encoding="application/x-tex">Q = 2237\,D^{2.623}\left[\frac{(P_1^2 - P_2^2)\,Y}{C_r\,L}\right]^{0.541}</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mn>0.9992</mn></mrow><annotation encoding="application/x-tex">Y = 0.9992</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>r</mi></msub><mo>=</mo><mn>0.6094</mn></mrow><annotation encoding="application/x-tex">C_r = 0.6094</annotation></semantics></math>.
+B149.1 publishes its own tables for use in Canada.)</p>
+<p>Step 1. Load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>150</mn><mo>+</mo><mn>65</mn><mo>+</mo><mn>40</mn><mo>=</mo><mn>355</mn></mrow><annotation encoding="application/x-tex">100 + 150 + 65 + 40 = 355</annotation></semantics></math>
+ft³/h<br />
+Step 2. Absolute pressures (atmosphere 14.7 psia):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><mo>+</mo><mn>14.7</mn><mo>=</mo><mn>16.7</mn></mrow><annotation encoding="application/x-tex">P_1 = 2 + 14.7 = 16.7</annotation></semantics></math>
+psia,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><mn>16.7</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>15.7</mn></mrow><annotation encoding="application/x-tex">P_2 = 16.7 - 1 = 15.7</annotation></semantics></math>
+psia<br />
+Step 3.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>P</mi><mn>1</mn><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>P</mi><mn>2</mn><mn>2</mn></msubsup><mo>=</mo><mn>278.89</mn><mo>−</mo><mn>246.49</mn><mo>=</mo><mn>32.4</mn></mrow><annotation encoding="application/x-tex">P_1^2 - P_2^2 = 278.89 - 246.49 = 32.4</annotation></semantics></math></p>
+<div class="keys" data-seq="16.7 x² − 15.7 x² ="
+data-label="P1 squared minus P2 squared">
+<p><strong>On the calculator: P1 squared minus P2 squared</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">16.7</span> <span
+class="k">x²</span> <span class="k">−</span> <span class="k">15.7</span>
+<span class="k">x²</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">32.4</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">16.7</span> <span
+class="k">x²</span> <span class="k">−</span> <span class="k">15.7</span>
+<span class="k">x²</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">32.4</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 4. Capacities at 50 ft from the formula: 1/2 in carries 665
+ft³/h, 3/4 in carries 1391. The 1/2 in pipe carries the 355 ft³/h
+load.<br />
+Step 5. Compare: in the Level 2 low pressure example table (0.5 in. w.c.
+drop) at 50 ft, 1 in carries only 284 ft³/h, so the same run at low
+pressure would need 1-1/4 in (583).</p>
+<p><strong>Answer:</strong> 1/2 in at 2 psig against 1-1/4 in at low
+pressure. Downstream of the line regulator, the short runs to each
+appliance are sized as a low pressure system from the regulator
+outlet.</p>
+</div>
+</section>
+<section id="j3-install" class="level3">
+<h3>Installing piping and tubing</h3>
+<p>B149.1 sets the requirements for the points below. Learn them from
+the code edition your province has adopted, together with the
+manufacturer’s instructions for tubing systems.</p>
+<ul>
+<li><strong>Identification.</strong> Gas piping is identified as the
+code requires, including any marking of elevated pressure piping so that
+no one connects a low pressure appliance to it.</li>
+<li><strong>Fittings and valves.</strong> Only certified fittings and
+valves for the material and pressure. Threaded joints use a sealant
+approved for gas on the male threads.</li>
+<li><strong>Prohibited practice.</strong> Piping must not be used as an
+electrical ground or support for other things, and must not run where
+the code prohibits it, such as in air ducts or chimneys.</li>
+<li><strong>Structural penetrations.</strong> Where piping passes
+through a fire separation, the opening is fire stopped with a listed
+system.</li>
+<li><strong>Concealment.</strong> Concealed tubing is protected where
+nails or screws could reach it, typically with <strong>protection
+plates</strong> at studs and joists, as the CSST manufacturer
+specifies.</li>
+<li><strong>In concrete and underground.</strong> Piping in concrete or
+underground is protected against corrosion with an approved coating or
+sleeve, and underground PE carries a tracer wire.</li>
+<li><strong>Drip legs and dirt pockets.</strong> A dirt pocket (a capped
+nipple at the bottom of a tee) ahead of the appliance catches debris
+before it reaches the controls.</li>
+<li><strong>Between buildings.</strong> Piping between buildings is run
+and protected as the code requires, usually underground.</li>
+<li><strong>Support.</strong> Pipe and tubing are supported at the
+intervals the code and the manufacturer set, so no weight hangs on
+fittings or appliances.</li>
+<li><strong>Connectors.</strong> Appliance connectors are certified,
+limited in length, and not concealed or run through walls.</li>
+<li><strong>CSST bonding.</strong> CSST is bonded as its manufacturer
+and the code require, to reduce the risk of damage from lightning.</li>
+</ul>
+</section>
+</section>
+<section id="j4" class="level2">
+<h2>J4 · Install regulators, valves and valve train components</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the installation of manual shut-off valves and gas pressure
+regulators</li>
+<li>explain regulator venting, vent limiters and overpressure
+protection</li>
+<li>describe regulator types and how to size a regulator from the
+manufacturer’s tables</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> manual shut-off valve, lever acting
+regulator, direct operated regulator, combination control, zero
+governor, lockup, regulator vent, vent limiter, overpressure protection
+device, droop</p>
+</div>
+<section id="j4-valves" class="level3">
+<h3>Manual shut-off valves</h3>
+<p>A certified manual shut-off valve is installed ahead of each
+appliance, accessible and within the distance the code sets. Two piece
+ball valves are installed so the body is not stressed as the piping is
+made up: hold the valve body with a second wrench on the side being
+tightened, and follow the manufacturer’s torque and orientation
+instructions.</p>
+</section>
+<section id="j4-types" class="level3">
+<h3>Regulator types</h3>
+<ul>
+<li><strong>Direct operated</strong> regulators use the outlet pressure
+on a diaphragm against a spring to position the valve directly. Simple
+and fast.</li>
+<li><strong>Lever acting</strong> regulators connect the diaphragm to
+the valve through a lever, which multiplies the diaphragm force for
+tighter control and positive lockup. Maxitrol’s 325 series uses a lever
+linkage of this kind for dead end lockup.</li>
+<li><strong>Integrated or combination</strong> regulators are built into
+the appliance’s combination gas valve.</li>
+<li><strong>Zero governors</strong> hold their outlet at atmospheric
+pressure. They are used on premix burners, where the fan’s suction draws
+gas through the governor in proportion to the air.</li>
+</ul>
+<p><strong>Lockup</strong> is the pressure at which a regulator closes
+off fully when the flow stops. A regulator that locks up tight protects
+the downstream controls. <strong>Droop</strong> is the fall in outlet
+pressure as the flow rises toward the regulator’s capacity.</p>
+</section>
+<section id="j4-vent" class="level3">
+<h3>Venting and overpressure protection</h3>
+<p>A regulator’s spring chamber breathes through a vent. If the
+diaphragm fails, gas escapes through that vent. So:</p>
+<ul>
+<li><strong>Vent lines</strong> run to the outdoors where a failed
+diaphragm would cause a hazard, sized as the regulator manufacturer
+specifies, terminated away from openings and turned down or capped
+against rain and insects. Each regulator has its own vent unless the
+code and authority allow a manifold.</li>
+<li><strong>Vent limiters</strong> are certified devices that limit the
+escape from a failed diaphragm to the amount the ANSI Z21.80/CSA 6.22
+standard allows. Maxitrol gives this as 2.5 ft³/h for natural gas and
+1.0 ft³/h for propane. A regulator with a certified vent limiter can be
+installed indoors without a vent line where the code allows. Maxitrol
+requires the vent limiter to be threaded directly into the regulator’s
+vent, with no pipe or fittings between them. The regulator must also be
+mounted horizontal and upright, because a tilted ball check rolls to its
+limiting position and causes high lockup.</li>
+<li><strong>Limiting orifices and surge arrestors</strong> are other
+vent attachments used as the manufacturer specifies.</li>
+<li><strong>Overpressure protection (OPP).</strong> Where the supply
+exceeds 2 psi, the line regulator standard requires an overpressure
+protection device that limits the downstream pressure to 2 psi if the
+regulator fails (Maxitrol, citing ANSI Z21.80/CSA 6.22).</li>
+</ul>
+</section>
+<section id="j4-sizing" class="level3">
+<h3>Sizing a regulator</h3>
+<p>Regulators are sized from the manufacturer’s capacity tables, not by
+pipe size. The tables give the flow for a given inlet pressure, outlet
+pressure and droop, for each orifice and spring. To size one:</p>
+<ol type="1">
+<li>Find the total load in ft³/h for the gas being used (correct the
+capacity for propane if the table is for natural gas).</li>
+<li>Find the minimum inlet pressure the regulator will see.</li>
+<li>Choose the outlet pressure and spring range.</li>
+<li>Select the smallest regulator and orifice whose capacity at those
+pressures meets the load.</li>
+</ol>
+<p>A regulator is often a smaller connection size than the piping around
+it. Do not size it by matching the pipe.</p>
+</section>
+</section>
+<section id="j5" class="level2">
+<h2>J5 · Install gas controls</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the limits and interlocks on gas-fired equipment</li>
+<li>describe the permissives that start an appliance</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> limit, interlock, permissive, high limit,
+aquastat, flame rollout switch, spill switch, air proving switch, gas
+pressure switch, end switch</p>
+</div>
+<p>A <strong>limit</strong> opens on an unsafe condition. An
+<strong>interlock</strong> proves that something has happened before the
+next step can start. A <strong>permissive</strong> is the call that
+allows the appliance to run.</p>
+<p><strong>Limits and interlocks:</strong></p>
+<ul>
+<li><strong>Pressure switches</strong> prove combustion air flow (the
+inducer pressure switch on a furnace) or watch gas pressure. Low and
+high gas pressure switches on larger burners lock out if the gas
+pressure leaves its range.</li>
+<li><strong>Flow switches</strong> prove water flow through a boiler
+before the burner fires.</li>
+<li><strong>Temperature switches</strong>: the mechanical high limit
+(furnace or boiler), the aquastat on a boiler, electronic sensors read
+by the control board, the <strong>flame rollout switch</strong> that
+opens if flame rolls out of the burner area, and the <strong>spill
+switch</strong> that opens if flue gas spills at a draft hood or
+barometric damper. Field Controls recommends a spillage switch with its
+barometric draft controls to guard against continued spillage from
+downdrafts or a negative building.</li>
+<li><strong>End switches</strong> on motorized dampers or louvres prove
+the device is fully open before the burner can fire.</li>
+<li><strong>Air proving switches</strong> on fans and power
+venters.</li>
+</ul>
+<p><strong>Permissives</strong> are the thermostat, the aquastat on a
+boiler, contacts from a DDC (building automation) system, and timers. A
+permissive starts the sequence. The limits and interlocks must all be
+proven before the burner lights and stay made while it runs. Manual
+reset limits are reset only after the cause is found.</p>
+</section>
+<section id="j6" class="level2">
+<h2>J6 · Install air supply systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the purposes of the air supplied to a gas appliance</li>
+<li>size a passive air supply opening from the total input and louvre
+free area</li>
+<li>describe passive and mechanical air supply installation</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> combustion air, primary air, secondary
+air, excess air, dilution air, ventilation air, free area, louvre,
+passive air supply, mechanical air supply</p>
+</div>
+<section id="j6-purposes" class="level3">
+<h3>Purposes of the air</h3>
+<ul>
+<li><strong>Combustion air</strong> is the total air the burner needs.
+<strong>Primary air</strong> is mixed with the gas before the burner
+ports, <strong>secondary air</strong> is drawn in around the flame, and
+<strong>excess air</strong> is the amount above the chemically correct
+quantity, to make sure all the fuel burns.</li>
+<li><strong>Dilution air</strong> enters at the draft hood or barometric
+damper and mixes with the flue gas.</li>
+<li><strong>Ventilation air</strong> keeps the appliance room from
+overheating.</li>
+</ul>
+</section>
+<section id="j6-passive" class="level3">
+<h3>Passive air supply</h3>
+<p>A passive air supply brings outdoor air through permanent openings or
+ducts. B149.1 gives the method for sizing it, with different
+requirements for a combined input up to and including 400 MBH and above
+400 MBH, and for the category of appliance and draft control. The ideas
+are common to all fuel gas codes:</p>
+<ul>
+<li>The opening size is based on the <strong>total input</strong> of all
+appliances in the space.</li>
+<li>The size is the <strong>net free area</strong>, so a louvre or
+grille is larger than the free area it gives. Where the free area of a
+louvre is not known, the US fuel gas codes assume 25% for wood louvres
+and 75% for metal louvres and grilles.</li>
+<li>Ducts have minimum dimensions, the same area as the opening they
+serve, and termination and weather protection requirements. Ductwork is
+assembled with drive cleats and S cleats, sealed, and fire stopped where
+it passes through a fire separation.</li>
+<li>Openings are located where they will not be blocked, frozen or cause
+freezing of piping.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2: free area of an outdoor air
+opening.</strong> An enclosure holds a 150 MBH boiler and a 50 MBH water
+heater. Using the US fuel gas code two opening method, where each
+opening communicates directly with the outdoors and must give 1 in² of
+free area per 4000 Btu/h of total input, what free area does each
+opening need, and what gross size of metal louvre of unknown free area?
+(US code method for illustration. In Canada use the B149.1 method and
+table.)</p>
+<p>Step 1. Total input:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>+</mo><mn>50</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">150\,000 + 50\,000 = 200\,000</annotation></semantics></math>
+Btu/h<br />
+Step 2. Free area each opening:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>4000</mn><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">200\,000 \div 4000 = 50</annotation></semantics></math>
+in²<br />
+Step 3. Metal louvre at 75% free area:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>÷</mo><mn>0.75</mn><mo>=</mo><mn>66.7</mn></mrow><annotation encoding="application/x-tex">50 \div 0.75 = 66.7</annotation></semantics></math>
+in²</p>
+<div class="keys" data-seq="200000 ÷ 4000 ÷ .75 ="
+data-label="gross louvre area, in²">
+<p><strong>On the calculator: gross louvre area, in²</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">200000</span> <span
+class="k">÷</span> <span class="k">4000</span> <span class="k">÷</span>
+<span class="k">.75</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">66.66666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">200000</span> <span
+class="k">÷</span> <span class="k">4000</span> <span class="k">÷</span>
+<span class="k">0.75</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">66.66666667</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 50 in² of free area for each opening, or a
+metal louvre of at least 66.7 in² gross. A wood louvre at 25% would need
+200 in². The louvre manufacturer’s stated free area, where known, is
+used instead of the assumed percentage.</p>
+</div>
+</section>
+<section id="j6-mechanical" class="level3">
+<h3>Mechanical air supply</h3>
+<p>A mechanical air supply uses a fan to bring in outdoor air. The fan,
+duct sizes and locations follow the code, the manufacturer’s
+documentation or an engineered design. The key requirement is the
+<strong>interlock</strong>: the burner must not fire unless the air
+supply fan is proven running, and must shut down if the air flow fails.
+The US fuel gas codes require motorized louvres to be proven fully open
+before main burner ignition in the same way.</p>
+</section>
+</section>
+<section id="j7" class="level2">
+<h2>J7 · Install gas venting systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the four vent categories of gas appliances</li>
+<li>describe the sizing of Category I vents and the sources for special
+venting</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> vent category, Category I, Category II,
+Category III, Category IV, Type B vent, special gas vent, vent
+connector, common vent</p>
+</div>
+<section id="j7-categories" class="level3">
+<h3>Vent categories</h3>
+<p>Vented gas appliances are classified for vent selection by two
+questions: is the vent static pressure positive, and is the vent gas
+temperature low enough to cause excessive condensate in the vent?</p>
+<table>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Vent pressure</th>
+<th>Condensate in vent</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I</td>
+<td>non-positive</td>
+<td>avoided</td>
+</tr>
+<tr class="even">
+<td>II</td>
+<td>non-positive</td>
+<td>may occur</td>
+</tr>
+<tr class="odd">
+<td>III</td>
+<td>positive</td>
+<td>avoided</td>
+</tr>
+<tr class="even">
+<td>IV</td>
+<td>positive</td>
+<td>occurs</td>
+</tr>
+</tbody>
+</table>
+<p>Category I appliances, including draft hood and fan-assisted
+appliances, use Type B vent, listed chimney liners or chimneys as the
+code allows. Category II, III and IV appliances use special gas vents or
+the vent materials the appliance manufacturer specifies, sized and
+installed as the manufacturer’s instructions direct (UL, Hart &amp;
+Cooley, IFGC). A high efficiency condensing furnace or boiler is
+normally Category IV.</p>
+</section>
+<section id="j7-sizing" class="level3">
+<h3>Sizing Category I venting</h3>
+<p>Category I vents are sized from the vent tables in B149.1 or the vent
+manufacturer’s tables. The tables use:</p>
+<ul>
+<li>the <strong>appliance type</strong>: draft hood or fan-assisted
+(fan-assisted appliances have a minimum as well as a maximum capacity,
+because an oversized vent can condense)</li>
+<li>the <strong>vent height</strong> and <strong>lateral</strong>
+run</li>
+<li>the <strong>vent connector</strong> size and rise</li>
+<li>for <strong>common vents</strong>, the combined input and each
+connector</li>
+</ul>
+<p>Building type and the National Building Code set where vents may run
+and how they are enclosed. Special venting for Category II, III and IV
+appliances, and engineered or mechanical venting systems, come from the
+manufacturer’s documentation and, where required, an engineered design
+registered with the authority.</p>
+</section>
+</section>
+<section id="j8" class="level2">
+<h2>J8 · Install draft control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the types of draft control</li>
+<li>describe the installation and commissioning of a barometric
+damper</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> draft, draft hood, draft diverter,
+barometric damper, single acting, double acting, bull head tee, power
+venter, draft inducer</p>
+</div>
+<section id="j8-types" class="level3">
+<h3>Types</h3>
+<ul>
+<li><strong>Draft hoods (diverters)</strong> on atmospheric appliances
+isolate the burner from changes in chimney draft and let flue gas spill
+during a downdraft.</li>
+<li><strong>Barometric dampers</strong> (draft controls) are weighted
+gates in the vent connector that open to admit room air and hold a
+steady draft.</li>
+<li><strong>Mechanical and thermal dampers</strong> close the vent when
+the appliance is off to reduce heat loss. They are interlocked so the
+burner cannot fire until they prove open.</li>
+<li><strong>Fans</strong>: draft inducers and power venters create the
+draft mechanically.</li>
+</ul>
+</section>
+<section id="j8-acting" class="level3">
+<h3>Single and double acting</h3>
+<p>Field Controls explains the difference. A <strong>single
+acting</strong> control opens inward only to hold a uniform draft. A
+<strong>double acting</strong> control also opens outward, letting
+combustion products spill if the vent is blocked or a downdraft occurs.
+Gas-fired furnaces and boilers with power burners generally need a
+double acting control, and Field Controls specifies a double acting
+control for gas equipment with a draft inducer, and a single acting
+control with a power vented system.</p>
+</section>
+<section id="j8-commission" class="level3">
+<h3>Installing and commissioning a barometric damper</h3>
+<p>From Field Controls’ instructions:</p>
+<ol type="1">
+<li>Locate the control in the room with the appliance, never in a
+separate room, and never in the chimney below the flue entry. For gas
+equipment the preferred location is a <strong>bull head
+tee</strong>.</li>
+<li>Mount the control so its face is <strong>plumb</strong> and its
+bearing surfaces are <strong>level</strong>, checked with a spirit
+level, whether the pipe is horizontal, vertical or sloping.</li>
+<li>Run the burner for at least <strong>10 minutes</strong> to reach
+full chimney draft.</li>
+<li>Measure the draft with a draft gauge at the appliance outlet, and
+analyze the flue gas for CO₂ and CO against the appliance
+instructions.</li>
+<li>Adjust by adding or removing the washer weights on the chain. Do not
+move the factory balance weight on the gate. Field Controls gives a rule
+of thumb of 0.01 to 0.03 in. w.c. draft at the appliance outlet, and
+says to check the equipment’s requirement.</li>
+</ol>
+<p>Too little draft lets flue gas spill. Too much draft pulls heat up
+the vent and can lift the flame. Both are found with the gauge and the
+analyzer, not by eye.</p>
+<figure id="fig:j8-barometric">
+<img src="figs/j8-barometric.svg" style="width:95.0%"
+alt="A double acting barometric damper on a bull head tee, with the draft gauge at the appliance outlet and the spill switch." />
+<figcaption aria-hidden="true">A double acting barometric damper on a
+bull head tee, with the draft gauge at the appliance outlet and the
+spill switch.</figcaption>
+</figure>
+<figure id="fig:j8-barometric-3d">
+<img src="figs3d/l4j-baro-draft.jpg" style="width:100.0%"
+data-scene="l4j-baro" data-mode="draft"
+alt="The barometric damper in 3D. Switch between normal draft, with the gate admitting room air, and a downdraft, when the double acting gate swings outward and the spill switch trips." />
+<figcaption aria-hidden="true">The barometric damper in 3D. Switch
+between normal draft, with the gate admitting room air, and a downdraft,
+when the double acting gate swings outward and the spill switch
+trips.</figcaption>
+</figure>
+</section>
+</section>
+<section id="j10" class="level2">
+<h2>J10 · Install LPG, LNG, CNG, vaporizing and mixing systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe propane cylinders and tanks and their components</li>
+<li>explain how temperature and fill level affect pressure and
+vaporization</li>
+<li>estimate a tank’s vaporization capacity</li>
+<li>describe cylinder inspection and requalification</li>
+<li>describe natural gas and propane appliance conversions, including
+clocking the meter</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> cylinder, tank, vapour withdrawal, liquid
+withdrawal, wetted surface, vaporization rate, fill density, fixed
+liquid level gauge, requalification, excess flow valve, relief valve,
+conversion kit, clocking</p>
+</div>
+<section id="j10-storage" class="level3">
+<h3>Storage</h3>
+<p>Propane is stored as a liquid under its own vapour pressure.
+<strong>Cylinders</strong> are portable containers built to Transport
+Canada (TC) or US DOT specifications and filled by weight.
+<strong>Tanks</strong> are larger containers built to the ASME code and
+filled at the site. Most residential systems draw
+<strong>vapour</strong> from the top of the container.
+<strong>Liquid</strong> withdrawal is used for vaporizers and some
+industrial loads. Each container carries a rating plate or stamping that
+identifies its specification, capacity and dates.</p>
+<p><strong>Temperature and pressure.</strong> The pressure in the
+container is the vapour pressure of propane at the liquid temperature.
+From CoolProp:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Liquid temperature</th>
+<th>−30 °C</th>
+<th>−20 °C</th>
+<th>0 °C</th>
+<th>20 °C</th>
+<th>30 °C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pressure, kPa(g)</td>
+<td>67</td>
+<td>143</td>
+<td>373</td>
+<td>735</td>
+<td>978</td>
+</tr>
+</tbody>
+</table>
+<p>So a cold container gives much less pressure, and the regulators must
+still deliver.</p>
+<p><strong>Fill level.</strong> A container is never filled with liquid.
+Flagro describes a full tank as only 80% full: the vapour space lets the
+liquid expand as it warms, and the relief valve would open if the liquid
+filled the container.</p>
+</section>
+<section id="j10-vapor" class="level3">
+<h3>Vaporization</h3>
+<p>Natural vaporization uses heat from the air passing through the
+container wall into the liquid. Only the <strong>wetted surface</strong>
+(the part of the wall in contact with liquid) transfers much heat. So
+the vaporization rate falls as the container empties and as the air gets
+colder. In cold weather with a low liquid level the tank can frost over,
+and the frost insulates it further (Flagro). LB White points out that a
+long, small diameter tank vaporizes better than a short, large diameter
+tank of the same capacity, because it has more surface.</p>
+<div class="example box">
+<p><strong>Worked example 3: will the tank keep up?</strong> LB White’s
+rule of thumb estimates a tank’s vaporization rate at 0 °F as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>×</mo><mi>L</mi><mo>×</mo><mi>K</mi></mrow><annotation encoding="application/x-tex">D \times L \times K</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+in inches and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">K = 60</annotation></semantics></math>
+at 20% full. Its multiplier at −10 °F is 0.50. A 500 gal tank is 37 in
+by 119 in. Can it supply a 170 000 Btu/h load at 20% full on a −10 °F
+day? (Rule of thumb, imperial units as published. Size real
+installations with the supplier.)</p>
+<p>Step 1. At 0 °F:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>37</mn><mo>×</mo><mn>119</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>264</mn><mspace width="0.167em"></mspace><mn>180</mn></mrow><annotation encoding="application/x-tex">37 \times 119 \times 60 = 264\,180</annotation></semantics></math>
+Btu/h<br />
+Step 2. At −10 °F:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>264</mn><mspace width="0.167em"></mspace><mn>180</mn><mo>×</mo><mn>0.50</mn><mo>=</mo><mn>132</mn><mspace width="0.167em"></mspace><mn>090</mn></mrow><annotation encoding="application/x-tex">264\,180 \times 0.50 = 132\,090</annotation></semantics></math>
+Btu/h</p>
+<div class="keys" data-seq="37 × 119 × 60 × .5 ="
+data-label="vaporization at -10 °F">
+<p><strong>On the calculator: vaporization at -10 °F</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">37</span> <span
+class="k">×</span> <span class="k">119</span> <span class="k">×</span>
+<span class="k">60</span> <span class="k">×</span> <span
+class="k">.5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">132090.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">37</span> <span
+class="k">×</span> <span class="k">119</span> <span class="k">×</span>
+<span class="k">60</span> <span class="k">×</span> <span
+class="k">0.5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">132’090.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 132 000 Btu/h, less than the 170 000
+Btu/h load. The tank would fall behind on a cold day near refill.
+Options are a larger tank or more tanks, a higher refill point, or a
+vaporizer.</p>
+</div>
+</section>
+<section id="j10-install" class="level3">
+<h3>Installation</h3>
+<p>B149.2 governs propane storage and B149.1 the piping from it. Their
+requirements cover:</p>
+<ul>
+<li><strong>Location and clearances</strong> of cylinders and tanks from
+building openings, air intakes, doors, windows, flue terminations, dryer
+vents and sources of ignition.</li>
+<li><strong>Placement, support and protection</strong>, including
+protection from vehicles, and <strong>security and fencing</strong>
+where required.</li>
+<li><strong>Access</strong> for filling and maintenance, and for the
+filling vehicle.</li>
+<li><strong>Regulators</strong>: commonly a first stage regulator at the
+container and a second stage regulator at the building, with their vents
+pointed down and protected.</li>
+<li><strong>Safety shut-off valves</strong>: <strong>excess flow
+valves</strong> close if the flow exceeds a set rate, as from a broken
+line, and pneumatic actuators close larger valves in an emergency.</li>
+<li><strong>Relief valves</strong> at the pressures set for the
+container, with discharge outlets located as the code requires, away
+from openings and ignition sources.</li>
+</ul>
+</section>
+<section id="j10-inspect" class="level3">
+<h3>Inspection and requalification</h3>
+<p>Inspect cylinders for damage, dents, corrosion and fire damage, and
+check the valves and relief valves. The Canadian Propane Association
+explains the stamps on a cylinder collar: the month and year of
+manufacture, and requalification stamps such as <code>05 PD3 13 E</code>
+(month, the requalifier’s mark registered with Transport Canada, year,
+and the procedure symbol, E for external visual inspection). Cylinders
+need to be requalified or replaced every ten years, and it is against
+the law to fill an expired or damaged cylinder. Transport Canada
+confirms that only cylinders within their requalification period and
+service life can be filled. Requalification is done by a facility
+registered with Transport Canada.</p>
+</section>
+<section id="j10-conversion" class="level3">
+<h3>Conversions</h3>
+<p>An appliance is converted between natural gas and propane only with
+the manufacturer’s certified conversion kit and instructions. The
+conversion typically includes:</p>
+<ul>
+<li><strong>Orifices</strong> sized for the new gas, at the size the kit
+or the manufacturer’s table gives.</li>
+<li>The <strong>regulator spring</strong> or a regulator conversion in
+the gas valve.</li>
+<li>The <strong>manifold pressure</strong> set to the value on the
+rating plate or conversion label.</li>
+<li><strong>Flame adjustment</strong> and a combustion test.</li>
+<li>The <strong>conversion label</strong> completed and attached.</li>
+</ul>
+<p><strong>Clocking the meter</strong> checks the firing rate on natural
+gas. With every other appliance off and the appliance at high fire, time
+one revolution of the meter’s test dial. The input is the heating value
+times 3600, divided by the seconds per cubic foot (Beckett, APR Supply).
+Time two or three revolutions and average them. Never let the measured
+input exceed the rating plate.</p>
+<div class="example box">
+<p><strong>Worked example 4: clocking a furnace.</strong> A furnace
+rated at 100 000 Btu/h is clocked on a 1 ft³ test dial. One revolution
+takes 34 s. The gas supplier gives a heating value of 1000 Btu/ft³. What
+is the input? (Example values.)</p>
+<p>Step 1. Input
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1000</mn><mo>×</mo><mn>3600</mn><mo>÷</mo><mn>34</mn><mo>=</mo><mn>105</mn><mspace width="0.167em"></mspace><mn>882</mn></mrow><annotation encoding="application/x-tex">= 1000 \times 3600 \div 34 = 105\,882</annotation></semantics></math>
+Btu/h</p>
+<div class="keys" data-seq="1000 × 3600 ÷ 34 ="
+data-label="input, Btu/h">
+<p><strong>On the calculator: input, Btu/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">3600</span> <span class="k">÷</span>
+<span class="k">34</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">105882.3529</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">3600</span> <span class="k">÷</span>
+<span class="k">34</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span
+class="lcd">105’882.3529</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 105 900 Btu/h, about 6% over the 100
+000 Btu/h rating. The furnace is overfired. Check the manifold pressure
+against the rating plate and the orifice size, correct it, and clock it
+again. For a 100 000 Btu/h input at 1000 Btu/ft³ the dial should take 36
+s.</p>
+</div>
+<figure id="fig:j10-vaporization">
+<img src="figs/j10-vaporization.svg" style="width:95.0%"
+alt="A propane tank’s vaporization estimate by fill level at 0 °F, from LB White’s rule of thumb for the 500 gal tank, with the −10 °F value and the example load." />
+<figcaption aria-hidden="true">A propane tank’s vaporization estimate by
+fill level at 0 °F, from LB White’s rule of thumb for the 500 gal tank,
+with the −10 °F value and the example load.</figcaption>
+</figure>
+<figure id="fig:j10-vaporization-3d">
+<img src="figs3d/l4j-propane-full.jpg" style="width:100.0%"
+data-scene="l4j-propane" data-mode="full"
+alt="The propane tank in 3D. Switch between a full tank in mild weather and a tank near refill on a cold day, when the wetted surface shrinks and frost forms on the shell." />
+<figcaption aria-hidden="true">The propane tank in 3D. Switch between a
+full tank in mild weather and a tank near refill on a cold day, when the
+wetted surface shrinks and frost forms on the shell.</figcaption>
+</figure>
+</section>
+</section>
+<section id="j11" class="level2">
+<h2>J11 · Plan gas-fired appliance system installations</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>plan a residential gas piping installation from load to material
+take-off</li>
+<li>describe the commissioning documentation for a high efficiency
+furnace and a condensing boiler</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> connected load, isometric drawing,
+material take-off, commissioning report, statement of completion,
+as-built drawing</p>
+</div>
+<section id="j11-plan" class="level3">
+<h3>Planning the piping</h3>
+<ol type="1">
+<li><strong>Determine the load.</strong> List every appliance from its
+rating plate and the manufacturer’s documentation, including appliances
+planned for the future, and convert to flow.</li>
+<li><strong>Lay out the system.</strong> Choose the supply pressure (7
+to 14 in. w.c. or 2 psig), the location of any system regulator, the
+routing, valve locations, drip legs and dirt pockets, and hangers and
+supports. Sketch an <strong>isometric</strong> drawing with every length
+and fitting.</li>
+<li><strong>Size the system.</strong> Use the piping material, lengths,
+gas type and pressure drop with the correct B149.1 or manufacturer’s
+table, section by section.</li>
+<li><strong>Take off the materials.</strong> List pipe and tubing by
+size and length, fittings, valves, regulators, hangers and supports, and
+consumables such as thread sealant and test gauges.</li>
+</ol>
+</section>
+<section id="j11-commission" class="level3">
+<h3>Commissioning documentation</h3>
+<p>For a high efficiency furnace or a condensing boiler, the
+commissioning documentation records that the appliance was installed and
+set up as its manufacturer requires:</p>
+<ul>
+<li>the <strong>commissioning report</strong> with the manufacturer’s
+start-up checklist: gas pressures, measured input, combustion analysis
+results, temperature rise or flow, condensate disposal, vent and air
+intake checks, and the operation of every safety control</li>
+<li>the <strong>statement of completion</strong> and any permit or
+declaration the authority requires, which is the installer’s
+<strong>regulatory responsibility</strong></li>
+<li><strong>as-built drawings</strong> and the <strong>operator
+manuals</strong> left with the owner</li>
+<li><strong>instructions to the customer</strong> on operation, the
+location of shut-off valves, maintenance, and what to do if they smell
+gas</li>
+</ul>
+<figure id="fig:j3-2psi">
+<img src="figs/j3-2psi.svg" style="width:95.0%"
+alt="A 2 psig system from worked example 1: the meter at 2 psig, 1/2 in steel pipe to the line regulator with its vent limiter, and low pressure branches to the four appliances." />
+<figcaption aria-hidden="true">A 2 psig system from worked example 1:
+the meter at 2 psig, 1/2 in steel pipe to the line regulator with its
+vent limiter, and low pressure branches to the four
+appliances.</figcaption>
+</figure>
+<figure id="fig:j3-2psi-3d">
+<img src="figs3d/l4j-2psi-run.jpg" style="width:100.0%"
+data-scene="l4j-2psi" data-mode="run"
+alt="The 2 psig system in 3D. Switch between normal running and a diaphragm failure, when the vent limiter holds the escape to the standard’s limit." />
+<figcaption aria-hidden="true">The 2 psig system in 3D. Switch between
+normal running and a diaphragm failure, when the vent limiter holds the
+escape to the standard’s limit.</figcaption>
+</figure>
+<figure id="fig:j6-air">
+<img src="figs/j6-air.svg" style="width:95.0%"
+alt="An appliance enclosure with two outdoor air openings from worked example 2, each with 50 in² free area, through 66.7 in² metal louvres." />
+<figcaption aria-hidden="true">An appliance enclosure with two outdoor
+air openings from worked example 2, each with 50 in² free area, through
+66.7 in² metal louvres.</figcaption>
+</figure>
+<figure id="fig:j6-air-3d">
+<img src="figs3d/l4j-air-passive.jpg" style="width:100.0%"
+data-scene="l4j-air" data-mode="passive"
+alt="The enclosure in 3D. Switch between the two passive openings and a mechanical air supply, with the fan interlocked to the burner." />
+<figcaption aria-hidden="true">The enclosure in 3D. Switch between the
+two passive openings and a mechanical air supply, with the fan
+interlocked to the burner.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why can a 2 psig system use smaller piping than a low pressure
+system?</li>
+<li>What does a line pressure regulator do in a 2 psig system?</li>
+<li>What does a vent limiter do, and how must it be installed on a
+Maxitrol regulator?</li>
+<li>When is an overpressure protection device required on a line
+regulator?</li>
+<li>What is the difference between a limit and an interlock?</li>
+<li>Name four purposes of the air supplied to a gas appliance.</li>
+<li>A metal louvre of unknown free area must give 40 in². What gross
+area is needed under the US code assumption?</li>
+<li>What two questions decide a vent category?</li>
+<li>What does a double acting barometric damper do that a single acting
+one does not?</li>
+<li>Why does a propane tank’s vaporization rate fall as it empties?</li>
+<li>A furnace takes 40 s per cubic foot on 1000 Btu/ft³ gas. What is its
+input?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. The elevated part is allowed a much
+larger pressure drop (commonly 1 psi), so a smaller size carries the
+same flow. 2. It reduces the 2 psig supply to the low pressure the
+appliance regulators need, 7 to 11 in. w.c. on the Maxitrol 325-L. 3. It
+limits gas escape from a failed diaphragm so no outdoor vent line is
+needed where the code allows. It must be threaded directly into the
+regulator vent, with the regulator horizontal and upright. 4. Where the
+supply exceeds 2 psi. 5. A limit opens on an unsafe condition. An
+interlock proves something has happened before the next step. 6. Any
+four of: combustion (primary, secondary, excess), dilution, ventilation.
+7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>0.75</mn><mo>=</mo><mn>53.3</mn></mrow><annotation encoding="application/x-tex">40 \div 0.75 = 53.3</annotation></semantics></math>
+in². 8. Is the vent pressure positive, and will the vent gas cause
+excessive condensate? 9. It also opens outward to spill flue gas during
+a blockage or downdraft. 10. Less of the wall is wetted by liquid, so
+less heat reaches the liquid. 11.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>3600</mn><mo>÷</mo><mn>40</mn><mo>=</mo><mn>90</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">1000 \times 3600 \div 40 = 90\,000</annotation></semantics></math>
+Btu/h.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know low pressure and 2 psig systems and
+sizing factors, regulator types, venting, vent limiters and OPP, limits,
+interlocks and permissives, the purposes of air and free area
+calculations, the four vent categories, barometric damper types and
+commissioning, propane pressure, fill and vaporization, cylinder
+requalification, conversions and clocking, and the planning and
+commissioning documents for an installation.</p>
+</div>
+</section>
+</section>
+</section>
 <section id="glossary" class="level1">
 <h1>Glossary and formulas</h1>
 <p>Tier 1 is the SkilledTradesBC glossary for this level, printed
@@ -2402,6 +3429,17 @@ chapters.</p>
 </section>
 <section id="glossary-terms" class="level2">
 <h2>Tier 2: Textbook terms</h2>
+<section id="glossary-0to9" class="level3">
+<h3>0 to 9</h3>
+<dl>
+<dt><strong>2 psig system</strong></dt>
+<dd>
+A gas piping system that carries gas at 2 psig (14 kPa) to a line
+pressure regulator, which reduces it to low pressure for the appliances.
+(<a href="#j3">J3</a>)
+</dd>
+</dl>
+</section>
 <section id="glossary-a" class="level3">
 <h3>A</h3>
 <dl>
@@ -2426,6 +3464,17 @@ back what you understood. (<a href="#d1">D1</a>)
 A switch that proves air is moving across a duct heater or coil before
 the heat can be energized. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>air proving switch</strong></dt>
+<dd>
+A pressure or flow switch that proves a fan is moving air before the
+burner can fire. (<a href="#j5">J5</a>)
+</dd>
+<dt><strong>allowable pressure drop</strong></dt>
+<dd>
+The pressure loss a piping system may have between the supply and the
+farthest appliance, set by the sizing table or method. (<a
+href="#j3">J3</a>)
+</dd>
 <dt><strong>annex</strong></dt>
 <dd>
 Material at the back of a standard, such as the vent sizing tables in
@@ -2437,6 +3486,21 @@ href="#c3">C3</a>)
 Explanatory notes at the back of a code. CEC Appendix B notes explain
 the intent of a rule, but the rule is what must be met. (<a
 href="#c3">C3</a>)
+</dd>
+<dt><strong>appliance connector</strong></dt>
+<dd>
+A certified short connector between the gas piping and an appliance,
+limited in length. (<a href="#j3">J3</a>)
+</dd>
+<dt><strong>aquastat</strong></dt>
+<dd>
+A temperature control that senses boiler water temperature to operate or
+limit the burner. (<a href="#j5">J5</a>)
+</dd>
+<dt><strong>as-built drawing</strong></dt>
+<dd>
+A drawing that shows the installation as it was actually built. (<a
+href="#j11">J11</a>)
 </dd>
 <dt><strong>as-built drawings</strong></dt>
 <dd>
@@ -2474,6 +3538,11 @@ networks. (<a href="#e4">E4</a>)
 A circuit that compares a controller’s signal with a motor’s position
 feedback and drives the motor until they balance. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>barometric damper</strong></dt>
+<dd>
+A weighted gate in the vent connector that admits room air to hold a
+steady draft. (<a href="#j8">J8</a>)
+</dd>
 <dt><strong>branch circuit</strong></dt>
 <dd>
 The part of a wiring system between the final overcurrent device and the
@@ -2489,6 +3558,12 @@ A salt solution, such as calcium chloride, used as a secondary fluid.
 One simple circuit, such as a rung ending in a coil, that a complex
 schematic is made from. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>bull head tee</strong></dt>
+<dd>
+A tee in the vent connector where the flow enters the side, the
+preferred location for a barometric damper on gas equipment. (<a
+href="#j8">J8</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-c" class="level3">
@@ -2503,6 +3578,35 @@ stage and the evaporator of the high stage. (<a href="#f2">F2</a>)
 <dd>
 Two separate refrigeration circuits in series, the low stage rejecting
 heat into the high stage. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>Category I</strong></dt>
+<dd>
+A vented appliance with non-positive vent pressure and a vent gas
+temperature that avoids excessive condensate in the vent. (<a
+href="#j7">J7</a>)
+</dd>
+<dt><strong>Category II</strong></dt>
+<dd>
+A vented appliance with non-positive vent pressure and a vent gas
+temperature that may cause excessive condensate in the vent. (<a
+href="#j7">J7</a>)
+</dd>
+<dt><strong>Category III</strong></dt>
+<dd>
+A vented appliance with positive vent pressure and a vent gas
+temperature that avoids excessive condensate in the vent. (<a
+href="#j7">J7</a>)
+</dd>
+<dt><strong>Category IV</strong></dt>
+<dd>
+A vented appliance with positive vent pressure and a vent gas
+temperature that causes condensate in the vent, such as a condensing
+furnace. (<a href="#j7">J7</a>)
+</dd>
+<dt><strong>clocking</strong></dt>
+<dd>
+Timing the gas meter test dial to measure an appliance’s actual input.
+(<a href="#j10">J10</a>)
 </dd>
 <dt><strong>closed transition</strong></dt>
 <dd>
@@ -2520,15 +3624,29 @@ How a code is organized: scope, definitions, numbered sections and
 rules, tables, appendices or annexes, and an index. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>combination control</strong></dt>
+<dd>
+A gas valve that combines the regulator, safety shut-off and operating
+valves in one body. (<a href="#j4">J4</a>)
+</dd>
 <dt><strong>combustible gas detector</strong></dt>
 <dd>
 A detector that alarms at a percentage of a gas’s lower flammability
 limit. (<a href="#e4">E4</a>)
 </dd>
+<dt><strong>combustion air</strong></dt>
+<dd>
+The total air a burner needs to burn its fuel, made up of primary,
+secondary and excess air. (<a href="#j6">J6</a>)
+</dd>
 <dt><strong>commissioning report</strong></dt>
 <dd>
 The record of a system’s checks, readings, settings and safety tests at
 start-up, used as a baseline for later service. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>common vent</strong></dt>
+<dd>
+A vent that serves more than one appliance. (<a href="#j7">J7</a>)
 </dd>
 <dt><strong>communication interface device</strong></dt>
 <dd>
@@ -2550,6 +3668,11 @@ intercooler between them. (<a href="#f2">F2</a>)
 Absolute discharge pressure divided by absolute suction pressure. (<a
 href="#f2">F2</a>)
 </dd>
+<dt><strong>connected load</strong></dt>
+<dd>
+The total input of all appliances connected to a gas system. (<a
+href="#j11">J11</a>)
+</dd>
 <dt><strong>constructive feedback</strong></dt>
 <dd>
 Feedback that says what was right, what to change and how. (<a
@@ -2564,6 +3687,11 @@ href="#c3">C3</a>)
 <dd>
 The part of a circuit, often 24 V, that operates coils and controls
 rather than the loads. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>conversion kit</strong></dt>
+<dd>
+The manufacturer’s certified parts and instructions to convert an
+appliance between natural gas and propane. (<a href="#j10">J10</a>)
 </dd>
 <dt><strong>coordination</strong></dt>
 <dd>
@@ -2597,6 +3725,11 @@ How a mechanic deals with clients: punctual, clear, honest about
 findings and options, and with the work written down. (<a
 href="#d1">D1</a>)
 </dd>
+<dt><strong>cylinder</strong></dt>
+<dd>
+A portable propane container built to Transport Canada or DOT
+specifications and filled by weight. (<a href="#j10">J10</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-d" class="level3">
@@ -2618,10 +3751,85 @@ Showing a skill: understanding who, what, where, when, why and how, then
 explaining, showing, encouraging and following up. (<a
 href="#d2">D2</a>)
 </dd>
+<dt><strong>dilution air</strong></dt>
+<dd>
+Air that enters at the draft hood or barometric damper and mixes with
+the flue gas. (<a href="#j6">J6</a>)
+</dd>
+<dt><strong>direct operated regulator</strong></dt>
+<dd>
+A regulator in which the outlet pressure on the diaphragm positions the
+valve directly against a spring. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>dirt pocket</strong></dt>
+<dd>
+A capped nipple at the bottom of a tee ahead of an appliance that
+collects debris before the controls. (<a href="#j3">J3</a>)
+</dd>
+<dt><strong>double acting</strong></dt>
+<dd>
+A barometric damper that opens inward to hold draft and outward to let
+flue gas spill in a downdraft or blockage. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>draft</strong></dt>
+<dd>
+The difference in pressure that moves flue gas up the vent, measured in
+inches of water column. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>draft diverter</strong></dt>
+<dd>
+Another name for a draft hood. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>draft hood</strong></dt>
+<dd>
+A device on an atmospheric appliance that isolates the burner from
+changes in vent draft and lets flue gas spill in a downdraft. (<a
+href="#j8">J8</a>)
+</dd>
+<dt><strong>draft inducer</strong></dt>
+<dd>
+A fan on an appliance that pulls flue gas through the heat exchanger to
+create draft. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>drip leg</strong></dt>
+<dd>
+A short capped pipe at a low point or ahead of an appliance where
+condensate and debris collect. (<a href="#j3">J3</a>)
+</dd>
+<dt><strong>droop</strong></dt>
+<dd>
+The fall in a regulator’s outlet pressure as the flow rises toward its
+capacity. (<a href="#j4">J4</a>)
+</dd>
 <dt><strong>duct heater</strong></dt>
 <dd>
 Electric resistance heating elements mounted in a duct, with limits and
 an airflow switch. (<a href="#e2">E2</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-e" class="level3">
+<h3>E</h3>
+<dl>
+<dt><strong>elevated pressure</strong></dt>
+<dd>
+A gas supply pressure above the usual low pressure delivered to
+appliances, such as 2 psig. (<a href="#j3">J3</a>)
+</dd>
+<dt><strong>end switch</strong></dt>
+<dd>
+A switch on a motorized damper or louvre that proves it is fully open
+before the burner can fire. (<a href="#j5">J5</a>)
+</dd>
+<dt><strong>excess air</strong></dt>
+<dd>
+The air supplied to a burner above the chemically correct amount, to
+make sure all the fuel burns. (<a href="#j6">J6</a>)
+</dd>
+<dt><strong>excess flow valve</strong></dt>
+<dd>
+A valve that closes when the flow exceeds a set rate, such as from a
+broken line. (<a href="#j10">J10</a>)
 </dd>
 </dl>
 </section>
@@ -2638,6 +3846,26 @@ a 24 V control board. (<a href="#e2">E2</a>)
 Information about how work was done and what should change, given or
 received. (<a href="#d1">D1</a>)
 </dd>
+<dt><strong>fill density</strong></dt>
+<dd>
+The weight of propane in a container compared with the weight of water
+the container could hold. (<a href="#j10">J10</a>)
+</dd>
+<dt><strong>fire stopping</strong></dt>
+<dd>
+A listed system that seals an opening in a fire separation where pipe or
+duct passes through. (<a href="#j3">J3</a>)
+</dd>
+<dt><strong>fixed liquid level gauge</strong></dt>
+<dd>
+A small bleeder valve with a tube set to the maximum liquid level, used
+to stop filling at that level. (<a href="#j10">J10</a>)
+</dd>
+<dt><strong>flame rollout switch</strong></dt>
+<dd>
+A temperature switch near the burner that opens if flame rolls out of
+the combustion area. (<a href="#j5">J5</a>)
+</dd>
 <dt><strong>flash tank</strong></dt>
 <dd>
 In a CO₂ system, the vessel after the high pressure valve that separates
@@ -2652,6 +3880,11 @@ it anywhere in between. (<a href="#e2">E2</a>)
 <dd>
 An instrument that measures the flow of a fluid, such as differential
 pressure, magnetic, ultrasonic or turbine types. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>free area</strong></dt>
+<dd>
+The open area through a louvre, grille or screen that air can actually
+pass through. (<a href="#j6">J6</a>)
 </dd>
 <dt><strong>freeze point</strong></dt>
 <dd>
@@ -2677,6 +3910,11 @@ Table 44 or 45. (<a href="#c3">C3</a>)
 <dd>
 The heat exchanger that cools CO₂ above its critical point, in place of
 condensing it. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>gas pressure switch</strong></dt>
+<dd>
+A switch that opens if gas pressure leaves its set range on a burner.
+(<a href="#j5">J5</a>)
 </dd>
 <dt><strong>gateway</strong></dt>
 <dd>
@@ -2724,6 +3962,11 @@ href="#d1">D1</a>)
 A refrigerant motor-compressor with the compressor and motor sealed in
 the same housing. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>high limit</strong></dt>
+<dd>
+A temperature switch that shuts the burner off if the appliance
+overheats. (<a href="#j5">J5</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-i" class="level3">
@@ -2749,6 +3992,11 @@ cools the low stage discharge gas. (<a href="#f2">F2</a>)
 A connection that makes one device depend on another, such as a pump
 proving flow before a compressor starts. (<a href="#e3">E3</a>)
 </dd>
+<dt><strong>isometric drawing</strong></dt>
+<dd>
+A three dimensional piping sketch with lengths and fittings marked. (<a
+href="#j11">J11</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-j" class="level3">
@@ -2769,16 +4017,36 @@ closed. (<a href="#c5">C5</a>)
 What the learner will be able to do at the end of a lesson, and why it
 matters. (<a href="#d2">D2</a>)
 </dd>
+<dt><strong>lever acting regulator</strong></dt>
+<dd>
+A regulator in which a lever multiplies the diaphragm force on the valve
+for tighter control and lockup. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>limit</strong></dt>
+<dd>
+A control that opens the circuit on an unsafe condition. (<a
+href="#j5">J5</a>)
+</dd>
 <dt><strong>limited independence</strong></dt>
 <dd>
 The practice condition in which the apprentice performs the skill with
 the mentor nearby to help. (<a href="#d2">D2</a>)
+</dd>
+<dt><strong>line pressure regulator</strong></dt>
+<dd>
+A regulator in a 2 psig system that reduces the supply to the low
+pressure the appliance regulators need. (<a href="#j3">J3</a>)
 </dd>
 <dt><strong>liquid recirculation</strong></dt>
 <dd>
 Pumping more liquid refrigerant through the evaporators than they
 evaporate, returning the wet mixture to a separator. (<a
 href="#f2">F2</a>)
+</dd>
+<dt><strong>liquid withdrawal</strong></dt>
+<dd>
+Drawing liquid propane from the bottom of a container, for a vaporizer
+or liquid load. (<a href="#j10">J10</a>)
 </dd>
 <dt><strong>lithium bromide</strong></dt>
 <dd>
@@ -2796,10 +4064,25 @@ The current marked for a stalled motor or, where none is marked, six
 times its full load current rating under CEC Section 28. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>lockup</strong></dt>
+<dd>
+The outlet pressure at which a regulator closes off completely when the
+flow stops. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>louvre</strong></dt>
+<dd>
+A slatted cover for an air opening, with less free area than its gross
+size. (<a href="#j6">J6</a>)
+</dd>
 <dt><strong>lower flammability limit (LFL)</strong></dt>
 <dd>
 The lowest concentration of a gas in air that can burn. (<a
 href="#e4">E4</a>)
+</dd>
+<dt><strong>low pressure system</strong></dt>
+<dd>
+A gas piping system that delivers gas at the pressure the appliances
+use, with a small allowable drop. (<a href="#j3">J3</a>)
 </dd>
 </dl>
 </section>
@@ -2821,6 +4104,21 @@ log to record the work. (<a href="#c5">C5</a>)
 <dd>
 A backup high temperature limit that stays open until it is reset by
 hand. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>manual shut-off valve</strong></dt>
+<dd>
+A certified hand valve installed ahead of an appliance to shut off its
+gas. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>material take-off</strong></dt>
+<dd>
+A list of all pipe, fittings, valves, supports and consumables needed
+for an installation. (<a href="#j11">J11</a>)
+</dd>
+<dt><strong>mechanical air supply</strong></dt>
+<dd>
+A fan system that brings outdoor air to an appliance space, interlocked
+with the burner. (<a href="#j6">J6</a>)
 </dd>
 <dt><strong>mentoring</strong></dt>
 <dd>
@@ -2883,6 +4181,11 @@ href="#c3">C3</a>)
 A device that protects a motor from running overloaded, rated or set as
 a percentage of the motor current. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>overpressure protection device</strong></dt>
+<dd>
+A device that limits the pressure downstream of a regulator if the
+regulator fails. (<a href="#j4">J4</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-p" class="level3">
@@ -2892,6 +4195,16 @@ a percentage of the motor current. (<a href="#c3">C3</a>)
 <dd>
 A starter that connects one part of a split motor winding, then the rest
 after a short time delay. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>passive air supply</strong></dt>
+<dd>
+Air for an appliance space supplied through permanent openings or ducts
+without a fan. (<a href="#j6">J6</a>)
+</dd>
+<dt><strong>permissive</strong></dt>
+<dd>
+A call that allows an appliance to run, such as a thermostat or
+aquastat. (<a href="#j5">J5</a>)
 </dd>
 <dt><strong>phase to phase test</strong></dt>
 <dd>
@@ -2908,6 +4221,16 @@ href="#d2">D2</a>)
 The part of a circuit that carries current to the loads, such as heaters
 and motors. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>power venter</strong></dt>
+<dd>
+A fan at or near the vent outlet that creates the draft for an
+appliance. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>primary air</strong></dt>
+<dd>
+Air mixed with the gas before it leaves the burner ports. (<a
+href="#j6">J6</a>)
+</dd>
 <dt><strong>primary resistor starter</strong></dt>
 <dd>
 A reduced voltage starter with resistors in series with the motor lines
@@ -2922,6 +4245,11 @@ href="#d2">D2</a>)
 <dd>
 The final communication on a job: the documents and the instruction
 session that turn the system over to the owner. (<a href="#d1">D1</a>)
+</dd>
+<dt><strong>protection plate</strong></dt>
+<dd>
+A steel plate that protects concealed tubing from nails and screws where
+it passes through framing. (<a href="#j3">J3</a>)
 </dd>
 <dt><strong>pump recirculator</strong></dt>
 <dd>
@@ -2969,6 +4297,21 @@ ventilation at a set point. (<a href="#e4">E4</a>)
 A refrigerant compressing section and motor as one appliance, covered by
 CEC Rules 28-700 to 28-714. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>regulator vent</strong></dt>
+<dd>
+The opening that lets a regulator’s spring chamber breathe, and where
+gas escapes if the diaphragm fails. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>relief valve</strong></dt>
+<dd>
+A valve that opens to release pressure from a container or system above
+its set pressure. (<a href="#j10">J10</a>)
+</dd>
+<dt><strong>requalification</strong></dt>
+<dd>
+Inspecting and testing a cylinder at set intervals so it may continue to
+be filled. (<a href="#j10">J10</a>)
+</dd>
 <dt><strong>respectful workplace</strong></dt>
 <dd>
 A workplace free of harassment and discrimination, where people
@@ -2988,6 +4331,10 @@ href="#c3">C3</a>)
 <dd>
 The opening part of a code or section that says what its requirements
 apply to. (<a href="#c3">C3</a>)
+</dd>
+<dt><strong>secondary air</strong></dt>
+<dd>
+Air drawn in around the flame at the burner. (<a href="#j6">J6</a>)
 </dd>
 <dt><strong>secondary fluid</strong></dt>
 <dd>
@@ -3009,6 +4356,21 @@ another. (<a href="#e2">E2</a>)
 A multiplier on a motor’s rated horsepower giving the load it can carry
 continuously at rated voltage and frequency. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>single acting</strong></dt>
+<dd>
+A barometric damper that opens inward only to hold a steady draft. (<a
+href="#j8">J8</a>)
+</dd>
+<dt><strong>special gas vent</strong></dt>
+<dd>
+A listed vent for Category II, III and IV appliances. (<a
+href="#j7">J7</a>)
+</dd>
+<dt><strong>spill switch</strong></dt>
+<dd>
+A temperature switch at a draft hood or barometric damper that shuts the
+burner off if flue gas spills. (<a href="#j5">J5</a>)
+</dd>
 <dt><strong>standstill pressure</strong></dt>
 <dd>
 The pressure a system reaches when it is off and warms to room
@@ -3018,6 +4380,11 @@ temperature. (<a href="#f2">F2</a>)
 <dd>
 The readings and settings taken when a system is first started. (<a
 href="#c5">C5</a>)
+</dd>
+<dt><strong>statement of completion</strong></dt>
+<dd>
+A document the installer completes to declare an installation finished
+and meeting the code. (<a href="#j11">J11</a>)
 </dd>
 <dt><strong>subcritical</strong></dt>
 <dd>
@@ -3039,6 +4406,11 @@ reaches the compressor. (<a href="#f2">F2</a>)
 <section id="glossary-t" class="level3">
 <h3>T</h3>
 <dl>
+<dt><strong>tank</strong></dt>
+<dd>
+A larger propane container built to the ASME code and filled at the
+site. (<a href="#j10">J10</a>)
+</dd>
 <dt><strong>transcritical</strong></dt>
 <dd>
 Operating with heat rejection above the critical point and evaporation
@@ -3049,11 +4421,46 @@ below it. (<a href="#f2">F2</a>)
 The pressure and temperature at which solid, liquid and vapour coexist.
 For CO₂, about 518 kPa absolute and −56.6 °C. (<a href="#f2">F2</a>)
 </dd>
+<dt><strong>Type B vent</strong></dt>
+<dd>
+A listed double wall vent for Category I and draft hood appliances. (<a
+href="#j7">J7</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-v" class="level3">
 <h3>V</h3>
 <dl>
+<dt><strong>vaporization rate</strong></dt>
+<dd>
+The rate at which a propane container can boil off vapour, in Btu/h, set
+by wetted surface and temperature. (<a href="#j10">J10</a>)
+</dd>
+<dt><strong>vapour withdrawal</strong></dt>
+<dd>
+Drawing propane vapour from the top of a container to supply appliances.
+(<a href="#j10">J10</a>)
+</dd>
+<dt><strong>vent category</strong></dt>
+<dd>
+The classification of a vented appliance by vent pressure and
+condensate, from Category I to IV. (<a href="#j7">J7</a>)
+</dd>
+<dt><strong>vent connector</strong></dt>
+<dd>
+The pipe that connects an appliance to the vent or chimney. (<a
+href="#j7">J7</a>)
+</dd>
+<dt><strong>ventilation air</strong></dt>
+<dd>
+Air supplied to keep an appliance room from overheating. (<a
+href="#j6">J6</a>)
+</dd>
+<dt><strong>vent limiter</strong></dt>
+<dd>
+A certified device in a regulator vent that limits gas escape if the
+diaphragm fails. (<a href="#j4">J4</a>)
+</dd>
 <dt><strong>voltage imbalance</strong></dt>
 <dd>
 The maximum deviation of the three line voltages from their average, as
@@ -3069,10 +4476,25 @@ a percentage of the average. (<a href="#e3">E3</a>)
 Registering equipment with its manufacturer so the warranty applies. (<a
 href="#c5">C5</a>)
 </dd>
+<dt><strong>wetted surface</strong></dt>
+<dd>
+The part of a propane container’s wall in contact with liquid. (<a
+href="#j10">J10</a>)
+</dd>
 <dt><strong>wye delta starter</strong></dt>
 <dd>
 A starter that starts a delta-wound motor in wye, then reconnects it in
 delta. (<a href="#e3">E3</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-z" class="level3">
+<h3>Z</h3>
+<dl>
+<dt><strong>zero governor</strong></dt>
+<dd>
+A regulator that holds its outlet at atmospheric pressure, used on
+premix burners. (<a href="#j4">J4</a>)
 </dd>
 </dl>
 </section>

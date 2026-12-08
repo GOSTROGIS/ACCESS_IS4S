@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Double acting barometric damper on a bull head tee</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Double acting barometric damper</text>
+<rect x="60" y="250" width="140" height="120" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="130.0" y="315.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">appliance</text>
+<rect x="115" y="150" width="30" height="100" rx="0" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<rect x="115" y="120" width="300" height="30" rx="0" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<rect x="415" y="60" width="30" height="320" rx="0" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="430" y="50" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">vent / chimney</text>
+<circle cx="300" cy="135" r="22" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="270" y="95" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="bold" fill="#1A1512">damper on bull head tee</text>
+<line x1="300" y1="157" x2="300" y2="195" stroke="#1A1512" stroke-width="1"/>
+<text x="300" y="210" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">face plumb, bearings level</text>
+<line x1="255" y1="135" x2="285" y2="135" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<text x="250" y="113" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#16338C">opens in: admits room air</text>
+<line x1="320" y1="128" x2="350" y2="105" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="355" y="92" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#D2181F">opens out: spills</text>
+<circle cx="160" cy="165" r="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="170" y="185" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">draft gauge at outlet</text>
+<rect x="330" y="160" width="26" height="14" rx="2" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="172" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">spill switch</text>
+<rect x="470" y="200" width="230" height="150" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="485" y="225" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">Commissioning (Field Controls):</text>
+<text x="485" y="247" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="None" fill="#1A1512">run burner 10 min first</text>
+<text x="485" y="269" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="None" fill="#1A1512">read draft at appliance outlet</text>
+<text x="485" y="291" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="None" fill="#1A1512">rule of thumb 0.01 to 0.03 in. w.c.</text>
+<text x="485" y="313" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="None" fill="#1A1512">adjust with chain washers only</text>
+<text x="485" y="335" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="None" fill="#1A1512">check CO2 and CO with analyzer</text>
+</svg>

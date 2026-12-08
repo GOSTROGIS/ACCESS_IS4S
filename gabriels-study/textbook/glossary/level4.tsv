@@ -111,3 +111,78 @@ subcritical	Operating with all heat rejection below the critical point, so the r
 surge drum	A low side vessel that separates liquid from vapour so only vapour reaches the compressor.
 transcritical	Operating with heat rejection above the critical point and evaporation below it.
 triple point	The pressure and temperature at which solid, liquid and vapour coexist. For CO₂, about 518 kPa absolute and −56.6 °C.
+2 psig system	A gas piping system that carries gas at 2 psig (14 kPa) to a line pressure regulator, which reduces it to low pressure for the appliances.
+Category I	A vented appliance with non-positive vent pressure and a vent gas temperature that avoids excessive condensate in the vent.
+Category II	A vented appliance with non-positive vent pressure and a vent gas temperature that may cause excessive condensate in the vent.
+Category III	A vented appliance with positive vent pressure and a vent gas temperature that avoids excessive condensate in the vent.
+Category IV	A vented appliance with positive vent pressure and a vent gas temperature that causes condensate in the vent, such as a condensing furnace.
+Type B vent	A listed double wall vent for Category I and draft hood appliances.
+air proving switch	A pressure or flow switch that proves a fan is moving air before the burner can fire.
+allowable pressure drop	The pressure loss a piping system may have between the supply and the farthest appliance, set by the sizing table or method.
+appliance connector	A certified short connector between the gas piping and an appliance, limited in length.
+aquastat	A temperature control that senses boiler water temperature to operate or limit the burner.
+as-built drawing	A drawing that shows the installation as it was actually built.
+barometric damper	A weighted gate in the vent connector that admits room air to hold a steady draft.
+bull head tee	A tee in the vent connector where the flow enters the side, the preferred location for a barometric damper on gas equipment.
+clocking	Timing the gas meter test dial to measure an appliance's actual input.
+combination control	A gas valve that combines the regulator, safety shut-off and operating valves in one body.
+combustion air	The total air a burner needs to burn its fuel, made up of primary, secondary and excess air.
+common vent	A vent that serves more than one appliance.
+connected load	The total input of all appliances connected to a gas system.
+conversion kit	The manufacturer's certified parts and instructions to convert an appliance between natural gas and propane.
+cylinder	A portable propane container built to Transport Canada or DOT specifications and filled by weight.
+dilution air	Air that enters at the draft hood or barometric damper and mixes with the flue gas.
+direct operated regulator	A regulator in which the outlet pressure on the diaphragm positions the valve directly against a spring.
+dirt pocket	A capped nipple at the bottom of a tee ahead of an appliance that collects debris before the controls.
+double acting	A barometric damper that opens inward to hold draft and outward to let flue gas spill in a downdraft or blockage.
+draft	The difference in pressure that moves flue gas up the vent, measured in inches of water column.
+draft diverter	Another name for a draft hood.
+draft hood	A device on an atmospheric appliance that isolates the burner from changes in vent draft and lets flue gas spill in a downdraft.
+draft inducer	A fan on an appliance that pulls flue gas through the heat exchanger to create draft.
+drip leg	A short capped pipe at a low point or ahead of an appliance where condensate and debris collect.
+droop	The fall in a regulator's outlet pressure as the flow rises toward its capacity.
+elevated pressure	A gas supply pressure above the usual low pressure delivered to appliances, such as 2 psig.
+end switch	A switch on a motorized damper or louvre that proves it is fully open before the burner can fire.
+excess air	The air supplied to a burner above the chemically correct amount, to make sure all the fuel burns.
+excess flow valve	A valve that closes when the flow exceeds a set rate, such as from a broken line.
+fill density	The weight of propane in a container compared with the weight of water the container could hold.
+fire stopping	A listed system that seals an opening in a fire separation where pipe or duct passes through.
+fixed liquid level gauge	A small bleeder valve with a tube set to the maximum liquid level, used to stop filling at that level.
+flame rollout switch	A temperature switch near the burner that opens if flame rolls out of the combustion area.
+free area	The open area through a louvre, grille or screen that air can actually pass through.
+gas pressure switch	A switch that opens if gas pressure leaves its set range on a burner.
+high limit	A temperature switch that shuts the burner off if the appliance overheats.
+isometric drawing	A three dimensional piping sketch with lengths and fittings marked.
+lever acting regulator	A regulator in which a lever multiplies the diaphragm force on the valve for tighter control and lockup.
+limit	A control that opens the circuit on an unsafe condition.
+line pressure regulator	A regulator in a 2 psig system that reduces the supply to the low pressure the appliance regulators need.
+liquid withdrawal	Drawing liquid propane from the bottom of a container, for a vaporizer or liquid load.
+lockup	The outlet pressure at which a regulator closes off completely when the flow stops.
+louvre	A slatted cover for an air opening, with less free area than its gross size.
+low pressure system	A gas piping system that delivers gas at the pressure the appliances use, with a small allowable drop.
+manual shut-off valve	A certified hand valve installed ahead of an appliance to shut off its gas.
+material take-off	A list of all pipe, fittings, valves, supports and consumables needed for an installation.
+mechanical air supply	A fan system that brings outdoor air to an appliance space, interlocked with the burner.
+overpressure protection device	A device that limits the pressure downstream of a regulator if the regulator fails.
+passive air supply	Air for an appliance space supplied through permanent openings or ducts without a fan.
+permissive	A call that allows an appliance to run, such as a thermostat or aquastat.
+power venter	A fan at or near the vent outlet that creates the draft for an appliance.
+primary air	Air mixed with the gas before it leaves the burner ports.
+protection plate	A steel plate that protects concealed tubing from nails and screws where it passes through framing.
+regulator vent	The opening that lets a regulator's spring chamber breathe, and where gas escapes if the diaphragm fails.
+relief valve	A valve that opens to release pressure from a container or system above its set pressure.
+requalification	Inspecting and testing a cylinder at set intervals so it may continue to be filled.
+secondary air	Air drawn in around the flame at the burner.
+single acting	A barometric damper that opens inward only to hold a steady draft.
+special gas vent	A listed vent for Category II, III and IV appliances.
+spill switch	A temperature switch at a draft hood or barometric damper that shuts the burner off if flue gas spills.
+statement of completion	A document the installer completes to declare an installation finished and meeting the code.
+tank	A larger propane container built to the ASME code and filled at the site.
+vaporization rate	The rate at which a propane container can boil off vapour, in Btu/h, set by wetted surface and temperature.
+vapour withdrawal	Drawing propane vapour from the top of a container to supply appliances.
+vent category	The classification of a vented appliance by vent pressure and condensate, from Category I to IV.
+vent connector	The pipe that connects an appliance to the vent or chimney.
+vent limiter	A certified device in a regulator vent that limits gas escape if the diaphragm fails.
+ventilation air	Air supplied to keep an appliance room from overheating.
+wetted surface	The part of a propane container's wall in contact with liquid.
+zero governor	A regulator that holds its outlet at atmospheric pressure, used on premix burners.
