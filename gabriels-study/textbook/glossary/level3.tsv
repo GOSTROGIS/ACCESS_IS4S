@@ -261,3 +261,44 @@ structural load	The weight and forces a piece of equipment puts on the building 
 submittal	Manufacturer data sent for approval before equipment is bought, showing capacity, dimensions, weight and electrical data.
 ton of refrigeration	A unit of cooling capacity equal to 12 000 Btu/h, about 3.517 kW.
 waste factor	An allowance added to measured quantities for cuts, offcuts and mistakes.
+ACR tubing	Copper tubing for air conditioning and refrigeration, cleaned, dried and capped at the factory and sized by outside diameter.
+P-trap	A short U-shaped dip at the base of a suction riser that collects oil until the vapour lifts it up the riser.
+as-built control schematic	A control drawing updated to show the system as it was actually wired, including changes from the design.
+assembly pre-check	Checking control parts against the take-off and submittal, and setting any switches or jumpers, before mounting them.
+azeotropic refrigerant	A blend that boils at one temperature at a given pressure and keeps its composition as a vapour.
+bonnet sensor	A temperature sensor in the supply plenum (bonnet) above a furnace or air handler.
+bubble point	The temperature at which a zeotropic blend starts to boil at a given pressure. Subcooling is measured from it.
+changeover control	Switching a system between heating and cooling, manually, automatically or on outdoor temperature.
+control take-off	A list of every control item needed for a job, counted from the drawings, control schematic and specification.
+decay test	Isolating the vacuum pump and watching the micron gauge to tell a tight system from a wet or leaking one.
+defrost frequency	How often a heat pump control checks for or starts a defrost.
+discharge line	The line carrying hot gas and oil from the compressor to the condenser.
+double suction riser	Two suction risers in parallel, so the small one lifts oil at low load and both carry the flow at full load.
+equipment staging	Adding stages of heating or cooling in order as the load grows, with time delays between them.
+freeze protection	A control function that keeps a minimum temperature or starts heat or pumps to stop freezing.
+heat anticipation	Ending a heating call slightly early so stored heat does not overshoot the set point.
+liquid charging	Adding refrigerant from the cylinder as liquid, required for zeotropic blends so the mix stays correct.
+liquid line	The line carrying subcooled liquid from the condenser or receiver to the metering device.
+low ambient lockout	A control that stops a compressor below a set outdoor temperature.
+micron	One thousandth of a millimetre of mercury, about 0.133 Pa, used to measure deep vacuum.
+night setback	Lowering the heating set point, or raising the cooling one, during unoccupied hours.
+nitrogen purge	A slow flow of dry nitrogen through tubing while brazing, so no oxide scale forms inside.
+oil return	The carrying of compressor oil back to the compressor by the refrigerant flow.
+outdoor air sensor	A temperature sensor outside the building, usually on the north side out of the sun.
+outdoor reset	A control that lowers the hydronic supply temperature as the outdoor temperature rises, along a set line.
+pipe identification	Labels on piping that show its contents and direction of flow.
+pipe slope	The fall given to horizontal refrigerant lines so oil drains in the direction of flow.
+refrigerant velocity	The speed of refrigerant in a line, which sets oil return, noise and pressure drop.
+room sensor	A sensor that reads the space temperature for a controller.
+standing pressure test	Pressurizing a system with dry nitrogen and watching for a drop, corrected for temperature.
+start-up sheet	A record of the readings and settings taken when equipment is commissioned.
+suction line	The line returning vapour and oil from the evaporator to the compressor.
+suction riser	A vertical section of suction line where the vapour must lift the oil upward.
+temperature glide	The difference between the dew point and the bubble point of a zeotropic blend at one pressure.
+terminations	The points where conductors are connected to devices, terminals or other conductors.
+thermostat cable	Multi-conductor low voltage cable, named by gauge and conductor count, such as 18/8.
+triple evacuation	Evacuating, breaking the vacuum with dry nitrogen, and evacuating again to sweep out moisture.
+vacation mode	A thermostat setting that holds a set point for a set period while a building is empty.
+voltage drop	The loss of voltage along a conductor, equal to the current times the conductor resistance.
+wireless access point	The network device a communicating thermostat or sensor connects to.
+zeotropic refrigerant	A blend whose parts boil at different temperatures, giving a temperature glide.

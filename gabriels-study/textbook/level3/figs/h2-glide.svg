@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Temperature along an evaporator for R-407C with glide and near-azeotropic R-410A</title><defs><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Temperature glide in the evaporator</text>
+<line x1="90" y1="350" x2="660" y2="350" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="90" y1="350" x2="90" y2="70" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="85" y1="350.0" x2="90" y2="350.0" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">-4</text>
+<line x1="85" y1="318.8888888888889" x2="90" y2="318.8888888888889" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="322.8888888888889" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">-2</text>
+<line x1="85" y1="287.77777777777777" x2="90" y2="287.77777777777777" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="291.77777777777777" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">0</text>
+<line x1="85" y1="256.6666666666667" x2="90" y2="256.6666666666667" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="260.6666666666667" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">2</text>
+<line x1="85" y1="225.55555555555554" x2="90" y2="225.55555555555554" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="229.55555555555554" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">4</text>
+<line x1="85" y1="194.44444444444443" x2="90" y2="194.44444444444443" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="198.44444444444443" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">6</text>
+<line x1="85" y1="163.33333333333334" x2="90" y2="163.33333333333334" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="167.33333333333334" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">8</text>
+<line x1="85" y1="132.22222222222223" x2="90" y2="132.22222222222223" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="136.22222222222223" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">10</text>
+<line x1="85" y1="101.11111111111111" x2="90" y2="101.11111111111111" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="105.11111111111111" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">12</text>
+<line x1="85" y1="70.0" x2="90" y2="70.0" stroke="#1A1512" stroke-width="2"/>
+<text x="81" y="74.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">14</text>
+<text x="30" y="60" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">°C</text>
+<text x="90" y="370" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">inlet</text>
+<text x="600" y="370" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">all vapour</text>
+<text x="650" y="370" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">bulb</text>
+<text x="345.0" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">along the evaporator</text>
+<path d="M 90.0 301.9 L 115.5 297.1 L 141.0 292.3 L 166.5 287.5 L 192.0 282.7 L 217.5 278.0 L 243.0 273.2 L 268.5 268.4 L 294.0 263.6 L 319.5 258.9 L 345.0 254.1 L 370.5 249.3 L 396.0 244.5 L 421.5 239.7 L 447.0 235.0 L 472.5 230.2 L 498.0 225.4 L 523.5 220.6 L 549.0 215.8 L 574.5 211.1 L 600.0 206.3 L 650.0 101.1" stroke="#D2181F" stroke-width="3" fill="none"/>
+<text x="243.0" y="295.1896073751335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">R-407C at 450 kPa(g): bubble -0.9°C to dew 5.2°C, glide 6.1 K</text>
+<line x1="90" y1="175.77777777777777" x2="600" y2="174.22222222222223" stroke="#16338C" stroke-width="3"/>
+<text x="100.2" y="164.22222222222223" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#16338C">R-410A: about 0.1 K glide (at 900 kPa(g), its own temperature)</text>
+<circle cx="650" cy="101.11111111111111" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<line x1="630" y1="206.2719830971418" x2="630" y2="105.11111111111111" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<text x="620" y="76.22222222222217" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#1A1512">superheat</text>
+<text x="620" y="90.22222222222217" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">12.0 - 5.2 = 6.8 K</text>
+<line x1="600" y1="206.2719830971418" x2="640" y2="206.2719830971418" stroke="#625D58" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="90" y="412" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Measure superheat from the dew point and subcooling from the bubble point. Computed with CoolProp. Example values.</text>
+</svg>

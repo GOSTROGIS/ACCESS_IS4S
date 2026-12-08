@@ -57,6 +57,12 @@ air conditioning installations</a>
 <li><a href="#g2" id="toc-g2">G2 · Plan HVAC/R system
 installation</a></li>
 </ul></li>
+<li><a href="#line-h" id="toc-line-h">Line H · Install refrigeration and
+air conditioning systems</a>
+<ul>
+<li><a href="#h2" id="toc-h2">H2 · Install HVAC/R systems</a></li>
+<li><a href="#h3" id="toc-h3">H3 · Install control systems</a></li>
+</ul></li>
 <li><a href="#glossary" id="toc-glossary">Glossary and formulas</a>
 <ul>
 <li><a href="#glossary-tier1" id="toc-glossary-tier1">Tier 1:
@@ -5504,6 +5510,897 @@ waste factor.</p>
 </section>
 </section>
 </section>
+<section id="line-h" class="level1">
+<h1>Line H · Install refrigeration and air conditioning systems</h1>
+<p>Line G planned the job. Line H builds it. H2 is the installation of
+the HVAC system itself: setting the equipment, running and supporting
+the refrigerant piping at the right sizes and slopes, wiring it, testing
+it, evacuating it and charging it. H3 is the control system that runs
+it: the take-off for the controls, then mounting, wiring, programming,
+checking and documenting them.</p>
+<p>Everything in this line happens with pressure, electricity and
+refrigerant in play. Use nitrogen, never oxygen or compressed air, for
+pressure testing, always through a regulator. Lock out every circuit
+before you wire. Treat every refrigerant as the safety data sheet says,
+and follow the room limits for the refrigerant in the CSA B52 edition
+your jurisdiction has adopted.</p>
+<section id="h2" class="level2">
+<h2>H2 · Install HVAC/R systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the installation of HVAC systems from the drawings,
+specifications, codes and manufacturer’s instructions</li>
+<li>describe supports, seismic restraint, and the types, design,
+insulation, traps, slope and velocities of refrigerant piping</li>
+<li>describe pipe identification, assembly and wiring</li>
+<li>describe pressure, vacuum and electrical testing, evacuation to
+manufacturer and code requirements, and charging with zeotropic and
+azeotropic refrigerants</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> suction line, discharge line, liquid
+line, suction riser, oil return, refrigerant velocity, P-trap, double
+suction riser, pipe slope, ACR tubing, pipe identification, standing
+pressure test, nitrogen purge, micron, decay test, triple evacuation,
+zeotropic refrigerant, azeotropic refrigerant, temperature glide, bubble
+point, dew point, liquid charging</p>
+</div>
+<section id="h2-codes" class="level3">
+<h3>Codes, drawings and site requirements</h3>
+<p>The installation follows the documents from Line G: the drawings and
+specification for placement, the equipment schedule, the manufacturer’s
+installation instructions, and the codes: the BC Building Code (or the
+Vancouver Building Bylaw), CSA B52 for refrigeration systems, the gas
+code for gas-fired equipment and the electrical code for the power
+wiring. Where the manufacturer’s instructions are stricter than the
+code, follow the instructions. Where they conflict with the code, the
+code wins and an RFI goes to the engineer.</p>
+<p><strong>Equipment, components and accessories.</strong> Equipment is
+the major units: the outdoor unit, the air handler or furnace, the
+rooftop unit. Components are the parts that make the circuit: the
+metering device, filter drier, sight glass, service valves, solenoid
+valves. Accessories are added for the job: crankcase heaters, low
+ambient kits, hard start kits, condensate pumps, isolation pads. Check
+every item against the submittal before it is installed.</p>
+<p><strong>Site requirements and tools.</strong> Confirm the site is
+ready: curbs and pads in place, power and gas roughed in, access for
+lifting, and a clean dry place to store tubing with its ends capped. The
+tools for the job include tubing cutters, deburring tools, benders, a
+brazing torch with nitrogen purge, flaring and press tools where the
+manufacturer allows them, a nitrogen regulator, a micron gauge and
+vacuum pump, a refrigerant scale, gauges or a digital manifold, and a
+meter.</p>
+</section>
+<section id="h2-supports" class="level3">
+<h3>Supports and seismic restraint</h3>
+<p>Refrigerant lines are supported at the spacing the manufacturer and
+the specification give, with clamps or hangers that will not cut the
+insulation or wear through the tube. Isolate the tube from steel
+supports with cushioned clamps so the vibration from the compressor does
+not wear a hole in it. Support the line near every change of direction
+and near valves so their weight does not hang on a brazed joint.</p>
+<p>On engineered jobs the seismic restraint of piping and equipment is
+designed by the engineer (Line G2). Install the restraints, bracing and
+anchors exactly as shown. Leave the movement the design calls for at
+connections to equipment on vibration isolators.</p>
+</section>
+<section id="h2-piping" class="level3">
+<h3>Refrigerant piping</h3>
+<p><strong>Types.</strong> Refrigerant piping is ACR copper: cleaned,
+dried and capped at the factory, sized by outside diameter. It comes
+hard drawn in straight lengths (type L or K) and soft annealed in coils.
+Type M is not used for refrigerant. The tubing and fittings must be
+rated for the pressure of the refrigerant, which matters most for high
+pressure refrigerants such as R-410A and R-32.</p>
+<p><strong>Design.</strong> Each line has a job:</p>
+<ul>
+<li>The <strong>suction line</strong> returns vapour and oil from the
+evaporator to the compressor. It must be big enough that the pressure
+drop does not starve the compressor, and small enough that the vapour
+moves fast enough to carry the oil.</li>
+<li>The <strong>discharge line</strong> carries hot gas and oil from the
+compressor to the condenser. It must not let oil or liquid drain back to
+the compressor when it stops.</li>
+<li>The <strong>liquid line</strong> delivers subcooled liquid to the
+metering device without flashing. Too much pressure drop or lift lets it
+flash before the valve.</li>
+</ul>
+<p><strong>Velocities.</strong> The ASHRAE Refrigeration Handbook gives
+these recommended velocities for halocarbon systems:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Recommended velocity</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Suction line</td>
+<td>4.5 to 20 m/s</td>
+</tr>
+<tr class="even">
+<td>Discharge line</td>
+<td>10 to 18 m/s</td>
+</tr>
+<tr class="odd">
+<td>Liquid line with solenoid valves</td>
+<td>below 1.5 m/s, to limit liquid hammer</td>
+</tr>
+<tr class="even">
+<td>Condenser drain line to the receiver</td>
+<td>0.5 m/s or less</td>
+</tr>
+</tbody>
+</table>
+<p>The minimum velocity in a suction line is set by oil return, and the
+maximum by noise and pressure drop. Compressor and equipment makers
+publish their own minimums for oil return. Copeland’s long-standing
+guidance, for example, is about 700 fpm (3.6 m/s) in horizontal suction
+lines and 1500 fpm (7.6 m/s) in suction risers, noting that the riser
+velocity really depends on the line size and evaporating temperature.
+Other makers give different figures. Always use the line sizes from the
+equipment manufacturer’s piping tables, which already account for
+this.</p>
+<p><strong>Traps.</strong> A <strong>P-trap</strong> at the bottom of a
+suction riser collects oil until the vapour carries it up as a slug.
+Manufacturers commonly call for another trap every 6 m (20 ft) or so of
+vertical rise. Keep traps short and shallow so they do not hold a large
+amount of oil. A suction line leaving an evaporator above the compressor
+is looped up before it drops, so liquid does not drain into the
+compressor when it stops.</p>
+<p><strong>Double suction risers.</strong> A compressor that unloads, or
+a variable speed system, may run so slowly that a riser sized for full
+load no longer lifts the oil. A <strong>double suction riser</strong>
+uses two risers: the smaller one carries the oil at low load, and at
+full load both carry the flow. Only build one where the engineer or the
+manufacturer calls for it.</p>
+<p><strong>Slope.</strong> Horizontal suction lines slope down toward
+the compressor and discharge lines slope down toward the condenser, so
+oil drains in the direction of flow. One manufacturer’s figure is at
+least 6 mm per 3 m (¼ in. per 10 ft). Use the slope the manufacturer
+gives.</p>
+<p><strong>Insulation.</strong> Suction lines are insulated to stop
+sweating and heat gain. Insulation outdoors must resist UV light or be
+jacketed. Seal the seams and joints so moisture cannot get under it. On
+heat pumps the vapour line is hot in heating, so it is insulated for
+that too.</p>
+<figure id="fig:h2-piping">
+<img src="figs/h2-piping.svg" style="width:95.0%"
+alt="Refrigerant piping practice: suction line sloped toward the compressor, a P-trap at the base of the riser and every 6 m of rise, insulation, cushioned supports, and the recommended velocity ranges for each line." />
+<figcaption aria-hidden="true">Refrigerant piping practice: suction line
+sloped toward the compressor, a P-trap at the base of the riser and
+every 6 m of rise, insulation, cushioned supports, and the recommended
+velocity ranges for each line.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: suction line velocity.</strong> A 10.5 kW
+R-410A split system evaporates at 5°C with 5 K superheat and condenses
+at 40°C with 5 K subcooling. The suction line is ⅞ in. type L copper,
+with an inside diameter of 19.94 mm. Find the suction velocity at full
+load and at 50% load. (Example values. Properties from CoolProp.)</p>
+<p>Step 1. Refrigeration effect: suction gas $h_1 = $ at 5°C saturation
+plus 5 K, liquid
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>h</mi><mn>3</mn></msub><annotation encoding="application/x-tex">h_3</annotation></semantics></math>
+at 40°C minus 5 K, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>3</mn></msub><mo>=</mo><mn>171.6</mn></mrow><annotation encoding="application/x-tex">h_1 - h_3 = 171.6</annotation></semantics></math>
+kJ/kg<br />
+Step 2. Mass flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10.5</mn><mo>÷</mo><mn>171.6</mn><mo>=</mo><mn>0.0612</mn></mrow><annotation encoding="application/x-tex">10.5 \div 171.6 = 0.0612</annotation></semantics></math>
+kg/s<br />
+Step 3. Suction gas specific volume: 0.0289 m³/kg, so volume flow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.0612</mn><mo>×</mo><mn>0.0289</mn><mo>=</mo><mn>0.00177</mn></mrow><annotation encoding="application/x-tex">= 0.0612 \times 0.0289 = 0.00177</annotation></semantics></math>
+m³/s<br />
+Step 4. Area:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>×</mo><msup><mn>0.01994</mn><mn>2</mn></msup><mo>÷</mo><mn>4</mn><mo>=</mo><mn>0.000312</mn></mrow><annotation encoding="application/x-tex">\pi \times 0.01994^2 \div 4 = 0.000312</annotation></semantics></math>
+m²<br />
+Step 5. Velocity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.00177</mn><mo>÷</mo><mn>0.000312</mn><mo>=</mo><mn>5.66</mn></mrow><annotation encoding="application/x-tex">0.00177 \div 0.000312 = 5.66</annotation></semantics></math>
+m/s at full load, and 2.83 m/s at 50% load</p>
+<div class="keys"
+data-seq="10.5 ÷ 171.6 × .0289 ÷ ( π × .01994 x² ÷ 4 ) ="
+data-label="velocity, m/s">
+<p><strong>On the calculator: velocity, m/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">10.5</span> <span
+class="k">÷</span> <span class="k">171.6</span> <span class="k">×</span>
+<span class="k">.0289</span> <span class="k">÷</span> <span
+class="k">(</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">.01994</span> <span class="k">x²</span> <span
+class="k">÷</span> <span class="k">4</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.662779732</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">10.5</span> <span
+class="k">÷</span> <span class="k">171.6</span> <span class="k">×</span>
+<span class="k">0.0289</span> <span class="k">÷</span> <span
+class="k">(</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">0.01994</span> <span class="k">x²</span> <span
+class="k">÷</span> <span class="k">4</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.662779732</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 5.7 m/s at full load (about 1115 fpm),
+inside the ASHRAE range and above a 3.6 m/s horizontal minimum, but
+below a 7.6 m/s riser guideline. At 50% load it falls to about 2.8 m/s.
+If this line rose more than a short distance, or the system unloaded,
+the riser size would come from the manufacturer’s piping table. A 1⅛ in.
+line here would run at only 3.3 m/s at full load.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 2: liquid line velocity.</strong> The same
+system has a ⅜ in. type L liquid line (inside diameter 8.00 mm) with a
+solenoid valve. The liquid at 35°C has a density of 1009 kg/m³. Is the
+velocity below 1.5 m/s? (Example values. Properties from CoolProp.)</p>
+<p>Step 1. Volume flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0612</mn><mo>÷</mo><mn>1009</mn><mo>=</mo><mn>0.0000607</mn></mrow><annotation encoding="application/x-tex">0.0612 \div 1009 = 0.0000607</annotation></semantics></math>
+m³/s<br />
+Step 2. Area:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>×</mo><msup><mn>0.008</mn><mn>2</mn></msup><mo>÷</mo><mn>4</mn><mo>=</mo><mn>0.0000503</mn></mrow><annotation encoding="application/x-tex">\pi \times 0.008^2 \div 4 = 0.0000503</annotation></semantics></math>
+m²<br />
+Step 3. Velocity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0000607</mn><mo>÷</mo><mn>0.0000503</mn><mo>=</mo><mn>1.21</mn></mrow><annotation encoding="application/x-tex">0.0000607 \div 0.0000503 = 1.21</annotation></semantics></math>
+m/s</p>
+<div class="keys" data-seq=".0612 ÷ 1009 ÷ ( π × .008 x² ÷ 4 ) ="
+data-label="velocity, m/s">
+<p><strong>On the calculator: velocity, m/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.0612</span> <span
+class="k">÷</span> <span class="k">1009</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">π</span> <span
+class="k">×</span> <span class="k">.008</span> <span class="k">x²</span>
+<span class="k">÷</span> <span class="k">4</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.206675238</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.0612</span> <span
+class="k">÷</span> <span class="k">1009</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">π</span> <span
+class="k">×</span> <span class="k">0.008</span> <span
+class="k">x²</span> <span class="k">÷</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.206675238</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1.2 m/s, below the 1.5 m/s limit for
+lines with solenoid valves, so liquid hammer should not be a problem
+when the valve closes.</p>
+</div>
+</section>
+<section id="h2-assembly" class="level3">
+<h3>Pipe identification, assembly and wiring</h3>
+<p><strong>Pipe identification.</strong> Label refrigerant piping with
+its contents and the direction of flow, as the specification and the
+codes that apply require, so the next technician can tell the suction
+from the discharge and the liquid line at a glance. Label the system
+with the refrigerant type and the total charge.</p>
+<p><strong>Assembly.</strong> Set the equipment level on its supports.
+Cut tube with a cutter, never a saw, and deburr it. Braze with a slow
+flow of dry nitrogen through the line so no copper oxide scale forms
+inside to plug the metering device and contaminate the oil. Wrap or
+heat-sink valves and sight glasses the manufacturer says to protect.
+Install the filter drier last, just before evacuation, so it does not
+soak up moisture while the system is open. Keep every open end
+capped.</p>
+<p><strong>Wiring.</strong> The electrician runs the power wiring to the
+disconnect under the electrical code and permit. The mechanic usually
+runs the low voltage control wiring between the thermostat, the air
+handler and the outdoor unit, to the manufacturer’s diagram. Keep low
+voltage and line voltage apart, secure the wiring away from hot lines
+and sharp edges, and check every termination is tight.</p>
+</section>
+<section id="h2-testing" class="level3">
+<h3>Testing</h3>
+<p><strong>Pressure test.</strong> Pressurize the system with dry
+nitrogen through a regulator, to the test pressure the manufacturer and
+the code require for that system, and never above the lowest rated
+pressure of any component in it. Check every joint with leak solution,
+then let the pressure stand and watch it. A falling pressure is a leak,
+or a change in temperature.</p>
+<p>Nitrogen in a closed system follows the gas law: its absolute
+pressure changes in proportion to its absolute temperature. A test that
+starts in the afternoon sun and ends in the cool evening will drop with
+no leak at all. Record the temperature with the pressure, and correct
+for it.</p>
+<div class="example box">
+<p><strong>Worked example 3: temperature and a standing pressure
+test.</strong> A system is pressurized to 2800 kPa(g) with nitrogen at
+25°C. Overnight it cools to 15°C. What gauge pressure would it read with
+no leak? (Example values. Use the test pressure the manufacturer and
+code set.)</p>
+<p>Step 1. Absolute pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2800</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>2901.3</mn></mrow><annotation encoding="application/x-tex">2800 + 101.3 = 2901.3</annotation></semantics></math>
+kPa<br />
+Step 2. Absolute temperatures:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>298.15</mn></mrow><annotation encoding="application/x-tex">25 + 273.15 = 298.15</annotation></semantics></math>
+K and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>288.15</mn></mrow><annotation encoding="application/x-tex">15 + 273.15 = 288.15</annotation></semantics></math>
+K<br />
+Step 3. New absolute pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2901.3</mn><mo>×</mo><mn>288.15</mn><mo>÷</mo><mn>298.15</mn><mo>=</mo><mn>2804.0</mn></mrow><annotation encoding="application/x-tex">2901.3 \times 288.15 \div 298.15 = 2804.0</annotation></semantics></math>
+kPa<br />
+Step 4. Gauge pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2804.0</mn><mo>−</mo><mn>101.3</mn><mo>=</mo><mn>2702.7</mn></mrow><annotation encoding="application/x-tex">2804.0 - 101.3 = 2702.7</annotation></semantics></math>
+kPa(g)</p>
+<div class="keys" data-seq="2901.3 × 288.15 ÷ 298.15 − 101.3 ="
+data-label="pressure, kPa(g)">
+<p><strong>On the calculator: pressure, kPa(g)</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2901.3</span> <span
+class="k">×</span> <span class="k">288.15</span> <span
+class="k">÷</span> <span class="k">298.15</span> <span
+class="k">−</span> <span class="k">101.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2702.689921</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2901.3</span> <span
+class="k">×</span> <span class="k">288.15</span> <span
+class="k">÷</span> <span class="k">298.15</span> <span
+class="k">−</span> <span class="k">101.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span
+class="lcd">2’702.689921</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 2703 kPa(g), a drop of about 97 kPa
+caused only by the cooling. A drop much larger than the temperature
+explains is a leak.</p>
+</div>
+<p><strong>Vacuum test.</strong> After evacuation, isolate the pump and
+watch the micron gauge (the decay test, below). A rise that keeps going
+is a leak. A rise that levels off is moisture boiling out.</p>
+<p><strong>Electrical testing.</strong> Before power is applied: check
+the supply voltage at the disconnect against the nameplate, check the
+insulation resistance of the compressor windings where the manufacturer
+calls for it, check continuity and that the equipment is bonded to
+ground, and check the control circuit for shorts. Then check the running
+current against the nameplate once the system runs.</p>
+</section>
+<section id="h2-evacuation" class="level3">
+<h3>Evacuation</h3>
+<p>Evacuation removes air and moisture. Air in the system raises the
+head pressure. Moisture reacts with POE oil and refrigerant to form
+acids and sludge, and can freeze at the metering device.</p>
+<p><strong>Manufacturer specifications.</strong> The manufacturer states
+the vacuum the system must reach and how it must hold. A common
+requirement is 500 microns of mercury (67 Pa absolute) or lower, held
+within a set rise after the pump is isolated. One micron is 0.001 mm of
+mercury, or 0.1333 Pa.</p>
+<p><strong>B52 code requirements.</strong> CSA B52 sets requirements for
+the testing and evacuation of refrigerating systems. Follow the edition
+your jurisdiction has adopted together with the manufacturer’s
+instructions, and record the readings.</p>
+<p><strong>Good practice.</strong></p>
+<ul>
+<li>Use large, short hoses and remove the valve cores from the service
+ports so the pump can do its work.</li>
+<li>Measure the vacuum with a micron gauge at the system, not at the
+pump.</li>
+<li><strong>Triple evacuation</strong>: pull a vacuum, break it with dry
+nitrogen, and pull it again, to sweep out moisture.</li>
+<li><strong>Decay test</strong>: isolate the pump and watch the micron
+gauge. A reading that rises and levels off means moisture is still
+boiling out, so keep evacuating. A reading that keeps rising toward
+atmosphere means a leak.</li>
+</ul>
+<figure id="fig:h2-evacuation">
+<img src="figs/h2-evacuation.svg" style="width:95.0%"
+alt="Vacuum decay test: after the pump is isolated, a tight dry system holds, a wet system rises and levels off, and a leaking system keeps rising. Illustrative curves, not data." />
+<figcaption aria-hidden="true">Vacuum decay test: after the pump is
+isolated, a tight dry system holds, a wet system rises and levels off,
+and a leaking system keeps rising. Illustrative curves, not
+data.</figcaption>
+</figure>
+</section>
+<section id="h2-charging" class="level3">
+<h3>Charging</h3>
+<p>Charge to the manufacturer’s method: by weight (the factory charge
+plus the extra for the line length, Line G worked example 4), then check
+by superheat for a fixed metering device or subcooling for a TXV or EEV,
+at the conditions the manufacturer gives.</p>
+<p><strong>Azeotropic refrigerants</strong> boil at one temperature at a
+given pressure, like a single refrigerant, and keep their composition as
+a vapour. R-500 and R-502 are true azeotropes.
+<strong>Near-azeotropic</strong> blends such as R-410A have so little
+temperature glide that they behave almost the same way.</p>
+<p><strong>Zeotropic refrigerants</strong> are blends whose parts boil
+at different temperatures. At one pressure they start to boil at the
+<strong>bubble point</strong> and finish at the higher <strong>dew
+point</strong>. The difference is the <strong>temperature
+glide</strong>. R-407C is a zeotropic blend with a large glide.</p>
+<p>Because the vapour of a zeotropic blend has a different composition
+from its liquid, a zeotropic blend must be charged as liquid from the
+cylinder, so the right mix goes into the system. Charge the liquid
+slowly into the suction side through a metering device or the
+manufacturer’s charging method, so liquid does not reach the compressor.
+Refrigerant and equipment makers say to charge the 400 series blends,
+including R-410A, as liquid.</p>
+<p>With glide, use the right saturation temperature:</p>
+<ul>
+<li><strong>Superheat</strong> is measured from the <strong>dew
+point</strong> temperature at the suction pressure.</li>
+<li><strong>Subcooling</strong> is measured from the <strong>bubble
+point</strong> temperature at the liquid pressure.</li>
+</ul>
+<p>Pressure-temperature charts for zeotropic blends list both. Using the
+wrong one gives a superheat or subcooling that is off by the glide.</p>
+<div class="example box">
+<p><strong>Worked example 4: superheat with a zeotropic blend.</strong>
+An R-407C system has a suction pressure of 450 kPa(g). At that pressure
+R-407C has a bubble point of −0.9°C and a dew point of 5.2°C. The
+suction line temperature at the bulb is 12.0°C. What is the superheat?
+What would it read if the bubble point were used by mistake? (Example
+values. Computed with CoolProp for the R-407C composition of 23% R-32,
+25% R-125 and 52% R-134a by mass.)</p>
+<p>Step 1. Glide:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5.2</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>0.9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6.1</mn></mrow><annotation encoding="application/x-tex">5.2 - (-0.9) = 6.1</annotation></semantics></math>
+K<br />
+Step 2. Superheat from the dew point:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.0</mn><mo>−</mo><mn>5.2</mn><mo>=</mo><mn>6.8</mn></mrow><annotation encoding="application/x-tex">12.0 - 5.2 = 6.8</annotation></semantics></math>
+K<br />
+Step 3. From the bubble point by mistake:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.0</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>0.9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>12.9</mn></mrow><annotation encoding="application/x-tex">12.0 - (-0.9) = 12.9</annotation></semantics></math>
+K</p>
+<div class="keys" data-seq="12 − 5.24 =" data-label="superheat, K">
+<p><strong>On the calculator: superheat, K</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">12</span> <span
+class="k">−</span> <span class="k">5.24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.76</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">12</span> <span
+class="k">−</span> <span class="k">5.24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.76</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the superheat is about 6.8 K. Using the
+bubble point would read 12.9 K, high by the full 6.1 K glide, and could
+lead a technician to overcharge the system. For R-410A at 900 kPa(g),
+the same calculation gives a glide of only about 0.1 K.</p>
+</div>
+<figure id="fig:h2-glide">
+<img src="figs/h2-glide.svg" style="width:95.0%"
+alt="Temperature glide: along the evaporator, R-407C warms from its bubble point to its dew point as it boils, while near-azeotropic R-410A boils at almost one temperature. Superheat is measured from the dew point. Worked example 4 values." />
+<figcaption aria-hidden="true">Temperature glide: along the evaporator,
+R-407C warms from its bubble point to its dew point as it boils, while
+near-azeotropic R-410A boils at almost one temperature. Superheat is
+measured from the dew point. Worked example 4 values.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What two things set the size of a suction line?</li>
+<li>What are the ASHRAE recommended velocity ranges for suction and
+discharge lines?</li>
+<li>Why is a P-trap put at the bottom of a suction riser?</li>
+<li>Which way should a horizontal suction line slope?</li>
+<li>Why braze with a flow of nitrogen through the tube?</li>
+<li>A nitrogen test drops 100 kPa overnight as the system cools 10 K. Is
+that a leak?</li>
+<li>During a decay test the micron gauge rises and levels off. What does
+that mean?</li>
+<li>Why must a zeotropic blend be charged as liquid?</li>
+<li>Superheat in a zeotropic system is measured from which saturation
+temperature?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. Enough velocity to carry the oil back,
+and a low enough pressure drop not to starve the compressor. 2. Suction
+4.5 to 20 m/s, discharge 10 to 18 m/s. 3. To collect oil until the
+vapour lifts it up the riser as a slug. 4. Down toward the compressor.
+5. So no copper oxide scale forms inside to plug the metering device and
+contaminate the oil. 6. Not necessarily: a 10 K drop in temperature
+alone explains a drop of that size (worked example 3). Correct for
+temperature before calling it a leak. 7. Moisture is still boiling out.
+Keep evacuating. 8. Its vapour has a different composition from its
+liquid, so charging vapour puts the wrong mix in the system. 9. The dew
+point.</p>
+</div>
+</section>
+</section>
+<section id="h3" class="level2">
+<h2>H3 · Install control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>create a control system material take-off</li>
+<li>install HVAC control systems, including their sensors, field wiring,
+terminations, programming, verification and documentation</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> control take-off, thermostat cable,
+outdoor air sensor, room sensor, bonnet sensor, assembly pre-check,
+wireless access point, terminations, vacation mode, freeze protection,
+night setback, heat anticipation, low ambient lockout, changeover
+control, defrost frequency, equipment staging, outdoor reset, start-up
+sheet, as-built control schematic, voltage drop</p>
+</div>
+<section id="h3-takeoff" class="level3">
+<h3>Creating a control system material take-off</h3>
+<p>The control take-off follows the same method as the equipment
+take-off in Line G: count every item from the drawings, the control
+schematic and the specification, and group the list.</p>
+<ul>
+<li><strong>Terminology.</strong> Name items as the supplier does:
+thermostat cable by gauge and conductor count (18/8 is 18 AWG, eight
+conductors), sensors by type and range, relays by coil voltage and
+contact rating, transformers by VA and voltages.</li>
+<li><strong>Lists.</strong> Group by controllers and thermostats,
+sensors, relays and transformers, wire and cable, conduit and boxes,
+mounting hardware, and network devices.</li>
+<li><strong>Site considerations.</strong> Wall construction, cable
+routes, wireless coverage, outdoor sensor location out of the sun and
+away from exhausts, access for future service.</li>
+<li><strong>Application.</strong> Devices must suit the equipment: a
+heat pump thermostat for a heat pump, the right number of stages, a
+sensor with the range and output the controller reads.</li>
+<li><strong>Serviceability.</strong> Spare conductors in every cable,
+labelled terminations, accessible controllers.</li>
+<li><strong>Scheduling and time.</strong> Control wire must be pulled
+before the drywall goes up, and the controls tested before
+start-up.</li>
+<li><strong>Material selection and codes.</strong> Cable must suit its
+location (plenum-rated cable in a return air plenum) and meet the
+electrical code for Class 2 wiring.</li>
+<li><strong>Engineered and customer specifications.</strong> On a
+designed job the controls specification names the products, the sequence
+of operation and the BAS integration. A customer may have a preferred
+thermostat brand or app.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 5: voltage drop on a 24 V control
+run.</strong> A thermostat is 30 m of cable from the air handler. The
+control circuit draws 1.0 A. The cable is 18 AWG copper, with a
+resistance of about 20.9 Ω per kilometre of conductor. What is the
+voltage drop on the round trip, and what percentage of 24 V is it?
+(Example values. Check the equipment’s limit in its instructions.)</p>
+<p>Step 1. Conductor length out and back:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">2 \times 30 = 60</annotation></semantics></math>
+m
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.060</mn></mrow><annotation encoding="application/x-tex">= 0.060</annotation></semantics></math>
+km<br />
+Step 2. Resistance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.060</mn><mo>×</mo><mn>20.9</mn><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">0.060 \times 20.9 = 1.25</annotation></semantics></math>
+Ω<br />
+Step 3. Voltage drop:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mo>×</mo><mn>1.25</mn><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">1.0 \times 1.25 = 1.25</annotation></semantics></math>
+V<br />
+Step 4. Percentage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>÷</mo><mn>24</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>5.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1.25 \div 24 \times 100 = 5.2\%</annotation></semantics></math></p>
+<div class="keys" data-seq="2 × 30 ÷ 1000 × 20.9 × 1 ÷ 24 × 100 ="
+data-label="drop, %">
+<p><strong>On the calculator: drop, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">30</span> <span class="k">÷</span>
+<span class="k">1000</span> <span class="k">×</span> <span
+class="k">20.9</span> <span class="k">×</span> <span class="k">1</span>
+<span class="k">÷</span> <span class="k">24</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.225</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">30</span> <span class="k">÷</span>
+<span class="k">1000</span> <span class="k">×</span> <span
+class="k">20.9</span> <span class="k">×</span> <span class="k">1</span>
+<span class="k">÷</span> <span class="k">24</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.225</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1.25 V, or 5.2% of 24 V. On long runs,
+or with several relays in the circuit, the coils at the end may get too
+little voltage to pull in reliably. Use a heavier gauge, a shorter
+route, or a relay near the load.</p>
+</div>
+</section>
+<section id="h3-install" class="level3">
+<h3>Installing HVAC control systems</h3>
+<p><strong>Safety requirements.</strong> Lock out the equipment before
+opening a control panel. Some control panels carry line voltage as well
+as 24 V. Test before you touch.</p>
+<p><strong>Drawings, specifications, codes and manufacturer’s
+instructions.</strong> The drawings show where the thermostats, sensors
+and controllers go, and the control schematic shows how they connect.
+The manufacturer’s instructions give the wiring, the settings and the
+mounting rules.</p>
+<p><strong>Assembly pre-check.</strong> Before mounting anything, check
+the parts against the take-off and the submittal: the right model, the
+right voltage, the right number of stages, and any settings the device
+needs before it is installed, such as DIP switches or jumpers.</p>
+<p><strong>Hardware configuration and wireless access.</strong>
+Communicating and Wi-Fi thermostats need the network name and
+credentials from the customer, and a strong enough signal where they are
+mounted. Wireless sensors are paired to their controller. Record what
+was configured, and never write the customer’s network password on the
+equipment.</p>
+<p><strong>Assembly and mounting.</strong> Mount a room thermostat or
+sensor on an inside wall at the height the instructions give, away from
+supply air, sunlight, lamps, outside doors and the heat of other
+equipment. Seal the hole in the wall behind it so drafts in the wall
+cavity do not fool it.</p>
+<p><strong>Field wiring of sensors.</strong></p>
+<ul>
+<li>An <strong>outdoor air sensor</strong> goes on the north side of the
+building where possible, out of the sun, away from exhaust vents and
+dryer outlets, and above the snow line.</li>
+<li>A <strong>room sensor</strong> reads the space temperature for the
+controller, mounted like a thermostat.</li>
+<li>A <strong>bonnet sensor</strong> reads the supply air temperature in
+the plenum (bonnet) above a furnace or air handler, placed where the air
+is well mixed and out of direct radiant heat from the heat
+exchanger.</li>
+</ul>
+<p><strong>Load requirements and terminations.</strong> Check that the
+transformer has enough VA for every coil and device on it (Line E2), and
+that each relay contact is rated for the load it switches. Strip to the
+right length, make every termination tight, and label both ends of every
+conductor.</p>
+<figure id="fig:h3-wiring">
+<img src="figs/h3-wiring.svg" style="width:95.0%"
+alt="Control field wiring: the thermostat or controller, outdoor air sensor, room sensor and bonnet sensor, the 24 V transformer, and the thermostat cable run with its round trip voltage drop. Worked example 5 values." />
+<figcaption aria-hidden="true">Control field wiring: the thermostat or
+controller, outdoor air sensor, room sensor and bonnet sensor, the 24 V
+transformer, and the thermostat cable run with its round trip voltage
+drop. Worked example 5 values.</figcaption>
+</figure>
+</section>
+<section id="h3-programming" class="level3">
+<h3>Programming</h3>
+<p>The thermostat or controller is programmed for the equipment and the
+customer:</p>
+<ul>
+<li><strong>Vacation mode</strong> holds a set point for a set period
+while the building is empty.</li>
+<li><strong>Freeze protection</strong> keeps a minimum temperature, or
+starts the heat or a pump when a sensor approaches freezing, so the
+building and its water piping are protected.</li>
+<li><strong>Night setback</strong> lowers the heating set point (or
+raises the cooling one) during unoccupied hours, with a recovery that
+brings the space back by the time it is occupied.</li>
+<li><strong>Heat anticipation</strong> shuts off the heat slightly
+before the set point is reached so the heat still in the system does not
+overshoot it. On older mechanical thermostats it is a small heater set
+to the current of the heating circuit. Electronic controls do it with a
+cycle rate setting.</li>
+<li><strong>Low ambient lockout</strong> stops a compressor below an
+outdoor temperature where it should not run, such as cooling on a cold
+day or a heat pump below its balance point.</li>
+<li><strong>Changeover control</strong> switches the system between
+heating and cooling: manually, automatically with a dead band, or on
+outdoor temperature.</li>
+<li><strong>Defrost frequency</strong> sets how often a heat pump checks
+or starts defrost, on time and temperature or on demand (Line F2).</li>
+<li><strong>Equipment staging</strong> adds stages of heating or cooling
+as the load grows, with time delays between stages.</li>
+</ul>
+<p><strong>Outdoor reset.</strong> A hydronic boiler control lowers the
+supply water temperature as the weather warms, along a straight line
+between two points set by the designer. It saves fuel and makes the
+heating more even.</p>
+<div class="example box">
+<p><strong>Worked example 6: outdoor reset.</strong> A reset curve gives
+70°C supply water at −7°C outdoors and 30°C at 18°C outdoors. What
+supply temperature does it call for at 5°C outdoors? (Example values.
+The designer sets the curve.)</p>
+<p>Step 1. Range: supply changes by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>70</mn><mo>−</mo><mn>30</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">70 - 30 = 40</annotation></semantics></math>
+K over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">18 - (-7) = 25</annotation></semantics></math>
+K of outdoor temperature, which is 1.6 K per K<br />
+Step 2. From the warm end:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">18 - 5 = 13</annotation></semantics></math>
+K colder than 18°C<br />
+Step 3. Supply:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>+</mo><mn>1.6</mn><mo>×</mo><mn>13</mn><mo>=</mo><mn>50.8</mn></mrow><annotation encoding="application/x-tex">30 + 1.6 \times 13 = 50.8</annotation></semantics></math>°C</p>
+<div class="keys" data-seq="30 + 40 ÷ 25 × 13 ="
+data-label="supply, °C">
+<p><strong>On the calculator: supply, °C</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">+</span> <span class="k">40</span> <span class="k">÷</span>
+<span class="k">25</span> <span class="k">×</span> <span
+class="k">13</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">50.8</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">+</span> <span class="k">40</span> <span class="k">÷</span>
+<span class="k">25</span> <span class="k">×</span> <span
+class="k">13</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">50.8</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 50.8°C supply water at 5°C
+outdoors.</p>
+</div>
+<figure id="fig:h3-reset">
+<img src="figs/h3-reset.svg" style="width:95.0%"
+alt="An outdoor reset curve: supply water temperature falls along a straight line from 70°C at −7°C outdoors to 30°C at 18°C outdoors. Worked example 6 values." />
+<figcaption aria-hidden="true">An outdoor reset curve: supply water
+temperature falls along a straight line from 70°C at −7°C outdoors to
+30°C at 18°C outdoors. Worked example 6 values.</figcaption>
+</figure>
+</section>
+<section id="h3-verify" class="level3">
+<h3>Verification and documentation</h3>
+<p><strong>Verification.</strong> Run the system through every mode and
+check that each works as programmed and within its operating range: the
+stages come on in order with their delays, changeover works, the
+lockouts work at their settings, the safeties open and the equipment
+stops. Compare the sensor readings with a calibrated thermometer.</p>
+<p><strong>Documentation.</strong> Leave the job documented:</p>
+<ul>
+<li><strong>Service reports</strong> for the work done.</li>
+<li><strong>Start-up sheets</strong> with the readings at commissioning:
+voltages, currents, pressures, temperatures, superheat and subcooling,
+and the settings.</li>
+<li><strong>Customer manuals</strong> for the equipment and the
+thermostat, and a walk-through with the customer.</li>
+<li><strong>Labelling</strong> of the controls, wires, sensors and
+disconnects.</li>
+<li><strong>As-built control schematics</strong> that show the system as
+it was actually wired, including every change from the design.</li>
+</ul>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What does 18/8 thermostat cable mean?</li>
+<li>Name three places a room thermostat must not be mounted.</li>
+<li>Where does an outdoor air sensor go?</li>
+<li>What does a bonnet sensor read?</li>
+<li>What is the purpose of heat anticipation?</li>
+<li>What does a low ambient lockout do on a heat pump?</li>
+<li>On an outdoor reset curve, does the supply temperature rise or fall
+as the weather warms?</li>
+<li>Name four documents left at the end of a control installation.</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. 18 AWG, eight conductors. 2. Any three
+of: in supply air, in sunlight, near lamps or other heat, on an outside
+wall, near an outside door. 3. On the north side where possible, out of
+the sun, away from exhausts, above the snow line. 4. The supply air
+temperature in the plenum above the furnace or air handler. 5. To shut
+off the heat slightly early so the space does not overshoot the set
+point. 6. Stops the compressor below a set outdoor temperature. 7. It
+falls. 8. Any four of: service reports, start-up sheets, customer
+manuals, labels, as-built control schematics.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the job of each refrigerant line,
+the ASHRAE velocity ranges and why oil return sets the suction minimum,
+traps and double risers, slope toward the compressor, nitrogen brazing,
+the effect of temperature on a pressure test, the micron and decay test,
+zeotropic and azeotropic blends with liquid charging and dew point
+superheat, the control take-off, sensor locations, the programming
+features listed in H3, outdoor reset, and the documents a start-up
+leaves behind.</p>
+</div>
+</section>
+</section>
+</section>
 <section id="glossary" class="level1">
 <h1>Glossary and formulas</h1>
 <p>Tier 1 is the SkilledTradesBC glossary for this level, printed
@@ -5808,6 +6705,12 @@ acknowledge or change a monitored system. (<a href="#b8">B8</a>)
 The authority a BAS user has, from view only to administrator. (<a
 href="#e4">E4</a>)
 </dd>
+<dt><strong>ACR tubing</strong></dt>
+<dd>
+Copper tubing for air conditioning and refrigeration, cleaned, dried and
+capped at the factory and sized by outside diameter. (<a
+href="#h2">H2</a>)
+</dd>
 <dt><strong>agreement</strong></dt>
 <dd>
 The signed contract that names the parties, the work, the price, the
@@ -5853,10 +6756,25 @@ saturation line. (<a href="#f1">F1</a>)
 A control that senses water temperature, used as an operating control or
 a high limit on a boiler. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>as-built control schematic</strong></dt>
+<dd>
+A control drawing updated to show the system as it was actually wired,
+including changes from the design. (<a href="#h3">H3</a>)
+</dd>
+<dt><strong>assembly pre-check</strong></dt>
+<dd>
+Checking control parts against the take-off and submittal, and setting
+any switches or jumpers, before mounting them. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>average load</strong></dt>
 <dd>
 The load averaged over a day or a season. It decides energy use and part
 load running. (<a href="#b8">B8</a>)
+</dd>
+<dt><strong>azeotropic refrigerant</strong></dt>
+<dd>
+A blend that boils at one temperature at a given pressure and keeps its
+composition as a vapour. (<a href="#h2">H2</a>)
 </dd>
 </dl>
 </section>
@@ -5878,6 +6796,11 @@ building’s heat loss. (<a href="#f1">F1</a>)
 The voltage across a depletion region that a forward bias must overcome.
 About 0.6 to 0.7 V for silicon. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>bonnet sensor</strong></dt>
+<dd>
+A temperature sensor in the supply plenum (bonnet) above a furnace or
+air handler. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>branch box</strong></dt>
 <dd>
 A VRF valve box that connects each indoor unit to the right gas line for
@@ -5897,6 +6820,11 @@ current always flows the same way. (<a href="#e1">E1</a>)
 <dd>
 A brine sprayed over a running coil that absorbs moisture so frost does
 not form. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>bubble point</strong></dt>
+<dd>
+The temperature at which a zeotropic blend starts to boil at a given
+pressure. Subcooling is measured from it. (<a href="#h2">H2</a>)
 </dd>
 <dt><strong>building automation system (BAS)</strong></dt>
 <dd>
@@ -5952,6 +6880,11 @@ organization and marked to show it. (<a href="#c3">C3</a>)
 <dd>
 A signed agreement between owner and contractor that changes the work,
 the price or the time. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>changeover control</strong></dt>
+<dd>
+Switching a system between heating and cooling, manually, automatically
+or on outdoor temperature. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>closely spaced tees</strong></dt>
 <dd>
@@ -6029,6 +6962,11 @@ outputs. (<a href="#e4">E4</a>)
 A plain-language description of how a system is controlled, step by
 step, tied to the wiring diagram. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>control take-off</strong></dt>
+<dd>
+A list of every control item needed for a job, counted from the
+drawings, control schematic and specification. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>converter</strong></dt>
 <dd>
 The rectifier stage of a VFD that turns the incoming AC to DC. (<a
@@ -6065,10 +7003,20 @@ they pump nothing. (<a href="#c8">C8</a>)
 The filtered DC stage inside a VFD between the converter and the
 inverter. (<a href="#e3">E3</a>)
 </dd>
+<dt><strong>decay test</strong></dt>
+<dd>
+Isolating the vacuum pump and watching the micron gauge to tell a tight
+system from a wet or leaking one. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>defrost cycle</strong></dt>
 <dd>
 The period during which frost is removed from an evaporator. (<a
 href="#f2">F2</a>)
+</dd>
+<dt><strong>defrost frequency</strong></dt>
+<dd>
+How often a heat pump control checks for or starts a defrost. (<a
+href="#h3">H3</a>)
 </dd>
 <dt><strong>defrost termination</strong></dt>
 <dd>
@@ -6125,6 +7073,11 @@ actuators as its inputs and outputs. (<a href="#e4">E4</a>)
 An instruction from a provincial safety manager on how the rules are to
 be applied. It must be followed. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>discharge line</strong></dt>
+<dd>
+The line carrying hot gas and oil from the compressor to the condenser.
+(<a href="#h2">H2</a>)
+</dd>
 <dt><strong>discrete input</strong></dt>
 <dd>
 A PLC or controller input that reads on or off, such as a switch. (<a
@@ -6149,6 +7102,11 @@ A numbered group of related work in MasterFormat. Division 23 is HVAC.
 <dd>
 Adding a tiny controlled amount of another element to a semiconductor
 crystal to give it free electrons or holes. (<a href="#e1">E1</a>)
+</dd>
+<dt><strong>double suction riser</strong></dt>
+<dd>
+Two suction risers in parallel, so the small one lifts oil at low load
+and both carry the flow at full load. (<a href="#h2">H2</a>)
 </dd>
 <dt><strong>drain line heater</strong></dt>
 <dd>
@@ -6226,6 +7184,11 @@ Choosing equipment from the load at the site’s design conditions, the
 manufacturer’s data, the utilities and the placement. (<a
 href="#g2">G2</a>)
 </dd>
+<dt><strong>equipment staging</strong></dt>
+<dd>
+Adding stages of heating or cooling in order as the load grows, with
+time delays between them. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>evaporator pressure regulator (EPR)</strong></dt>
 <dd>
 A valve that holds an evaporator pressure above a setting so it does not
@@ -6285,6 +7248,11 @@ a risk of floodback. (<a href="#c8">C8</a>)
 <dd>
 Positive on the anode and negative on the cathode. The junction conducts
 above its barrier voltage. (<a href="#e1">E1</a>)
+</dd>
+<dt><strong>freeze protection</strong></dt>
+<dd>
+A control function that keeps a minimum temperature or starts heat or
+pumps to stop freezing. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>front end</strong></dt>
 <dd>
@@ -6361,6 +7329,11 @@ Pressure expressed as a height of liquid, or the pressure a pump adds.
 <dd>
 Controls that hold condensing pressure up when the outdoor temperature
 is low. (<a href="#c8">C8</a>)
+</dd>
+<dt><strong>heat anticipation</strong></dt>
+<dd>
+Ending a heating call slightly early so stored heat does not overshoot
+the set point. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>heat gain</strong></dt>
 <dd>
@@ -6506,6 +7479,16 @@ and protects the drive from spikes. (<a href="#e3">E3</a>)
 A pre-insulated pair of refrigerant lines sold in set lengths for split
 systems. (<a href="#g2">G2</a>)
 </dd>
+<dt><strong>liquid charging</strong></dt>
+<dd>
+Adding refrigerant from the cylinder as liquid, required for zeotropic
+blends so the mix stays correct. (<a href="#h2">H2</a>)
+</dd>
+<dt><strong>liquid line</strong></dt>
+<dd>
+The line carrying subcooled liquid from the condenser or receiver to the
+metering device. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>liquid suction heat exchanger</strong></dt>
 <dd>
 An exchanger in which warm liquid gives heat to cold suction gas. (<a
@@ -6530,6 +7513,11 @@ demand. (<a href="#e4">E4</a>)
 <dd>
 A change in the load from weather, sun, occupancy, product or the number
 of evaporators running. (<a href="#c8">C8</a>)
+</dd>
+<dt><strong>low ambient lockout</strong></dt>
+<dd>
+A control that stops a compressor below a set outdoor temperature. (<a
+href="#h3">H3</a>)
 </dd>
 <dt><strong>low load</strong></dt>
 <dd>
@@ -6596,6 +7584,11 @@ href="#g2">G2</a>)
 The average wet bulb temperature at the times a given design dry bulb
 occurs. (<a href="#b8">B8</a>)
 </dd>
+<dt><strong>micron</strong></dt>
+<dd>
+One thousandth of a millimetre of mercury, about 0.133 Pa, used to
+measure deep vacuum. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>minimum circuit ampacity (MCA)</strong></dt>
 <dd>
 The current from a unit’s nameplate that the supply conductors are sized
@@ -6640,6 +7633,16 @@ The title of CSA B149.1. (<a href="#c3">C3</a>)
 The pressure margin above boiling at a pump inlet needed to avoid
 cavitation. (<a href="#f4">F4</a>)
 </dd>
+<dt><strong>night setback</strong></dt>
+<dd>
+Lowering the heating set point, or raising the cooling one, during
+unoccupied hours. (<a href="#h3">H3</a>)
+</dd>
+<dt><strong>nitrogen purge</strong></dt>
+<dd>
+A slow flow of dry nitrogen through tubing while brazing, so no oxide
+scale forms inside. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>nominal capacity</strong></dt>
 <dd>
 A rounded size label, such as 3 tons, used to sell equipment. Real
@@ -6675,6 +7678,11 @@ melt the frost. (<a href="#f2">F2</a>)
 The steady difference between set point and measured value left by
 proportional-only control. Also called droop. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>oil return</strong></dt>
+<dd>
+The carrying of compressor oil back to the compressor by the refrigerant
+flow. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>operating control</strong></dt>
 <dd>
 A control that cycles equipment in normal running, such as a thermostat.
@@ -6688,6 +7696,16 @@ Where the pump curve crosses the system curve. (<a href="#f4">F4</a>)
 <dd>
 The share of outdoor air in the mixed air entering a coil. (<a
 href="#f1">F1</a>)
+</dd>
+<dt><strong>outdoor air sensor</strong></dt>
+<dd>
+A temperature sensor outside the building, usually on the north side out
+of the sun. (<a href="#h3">H3</a>)
+</dd>
+<dt><strong>outdoor reset</strong></dt>
+<dd>
+A control that lowers the hydronic supply temperature as the outdoor
+temperature rises, along a set line. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>oversizing</strong></dt>
 <dd>
@@ -6717,6 +7735,16 @@ href="#e3">E3</a>)
 <dd>
 A condition that must be proven before the next step is allowed, such as
 a pressure switch proving the inducer. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>pipe identification</strong></dt>
+<dd>
+Labels on piping that show its contents and direction of flow. (<a
+href="#h2">H2</a>)
+</dd>
+<dt><strong>pipe slope</strong></dt>
+<dd>
+The fall given to horizontal refrigerant lines so oil drains in the
+direction of flow. (<a href="#h2">H2</a>)
 </dd>
 <dt><strong>P-N junction</strong></dt>
 <dd>
@@ -6762,6 +7790,11 @@ state point and plot processes. (<a href="#f1">F1</a>)
 The study of the properties of moist air and the processes that change
 them. (<a href="#b8">B8</a>)
 </dd>
+<dt><strong>P-trap</strong></dt>
+<dd>
+A short U-shaped dip at the base of a suction riser that collects oil
+until the vapour lifts it up the riser. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>P-type</strong></dt>
 <dd>
 Silicon doped with a three-electron element. Its free carriers are
@@ -6802,6 +7835,11 @@ A circuit of diodes that changes AC into DC. (<a href="#e1">E1</a>)
 <dt><strong>refnet joint</strong></dt>
 <dd>
 Another name for a VRF branch fitting or Y-pipe. (<a href="#f1">F1</a>)
+</dd>
+<dt><strong>refrigerant velocity</strong></dt>
+<dd>
+The speed of refrigerant in a line, which sets oil return, noise and
+pressure drop. (<a href="#h2">H2</a>)
 </dd>
 <dt><strong>regenerative heat exchanger</strong></dt>
 <dd>
@@ -6862,6 +7900,11 @@ roof opening and spreads the load. (<a href="#g2">G2</a>)
 <dd>
 A packaged heating and cooling unit installed on a roof curb. (<a
 href="#f1">F1</a>)
+</dd>
+<dt><strong>room sensor</strong></dt>
+<dd>
+A sensor that reads the space temperature for a controller. (<a
+href="#h3">H3</a>)
 </dd>
 <dt><strong>RSI</strong></dt>
 <dd>
@@ -6977,6 +8020,16 @@ href="#f4">F4</a>)
 The volume of air per kilogram of dry air, in cubic metres per kilogram.
 (<a href="#f1">F1</a>)
 </dd>
+<dt><strong>standing pressure test</strong></dt>
+<dd>
+Pressurizing a system with dry nitrogen and watching for a drop,
+corrected for temperature. (<a href="#h2">H2</a>)
+</dd>
+<dt><strong>start-up sheet</strong></dt>
+<dd>
+A record of the readings and settings taken when equipment is
+commissioned. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>starving</strong></dt>
 <dd>
 A metering device feeding too little refrigerant, giving high superheat
@@ -7007,6 +8060,16 @@ structure. (<a href="#g2">G2</a>)
 Manufacturer data sent for approval before equipment is bought, showing
 capacity, dimensions, weight and electrical data. (<a href="#g2">G2</a>)
 </dd>
+<dt><strong>suction line</strong></dt>
+<dd>
+The line returning vapour and oil from the evaporator to the compressor.
+(<a href="#h2">H2</a>)
+</dd>
+<dt><strong>suction riser</strong></dt>
+<dd>
+A vertical section of suction line where the vapour must lift the oil
+upward. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>supervisory controller</strong></dt>
 <dd>
 A BAS controller that links equipment controllers, runs building-wide
@@ -7036,6 +8099,21 @@ href="#f4">F4</a>)
 <dd>
 The independent organization that administers the Safety Standards Act
 for gas and other regulated technologies in BC. (<a href="#c3">C3</a>)
+</dd>
+<dt><strong>temperature glide</strong></dt>
+<dd>
+The difference between the dew point and the bubble point of a zeotropic
+blend at one pressure. (<a href="#h2">H2</a>)
+</dd>
+<dt><strong>terminations</strong></dt>
+<dd>
+The points where conductors are connected to devices, terminals or other
+conductors. (<a href="#h3">H3</a>)
+</dd>
+<dt><strong>thermostat cable</strong></dt>
+<dd>
+Multi-conductor low voltage cable, named by gauge and conductor count,
+such as 18/8. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>three pipe defrost</strong></dt>
 <dd>
@@ -7073,6 +8151,11 @@ value. (<a href="#e4">E4</a>)
 A device that works like two SCRs back to back with one gate, so it can
 switch AC. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>triple evacuation</strong></dt>
+<dd>
+Evacuating, breaking the vacuum with dry nitrogen, and evacuating again
+to sweep out moisture. (<a href="#h2">H2</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-u" class="level3">
@@ -7088,6 +8171,11 @@ It is 1 divided by the RSI. (<a href="#f1">F1</a>)
 <section id="glossary-v" class="level3">
 <h3>V</h3>
 <dl>
+<dt><strong>vacation mode</strong></dt>
+<dd>
+A thermostat setting that holds a set point for a set period while a
+building is empty. (<a href="#h3">H3</a>)
+</dd>
 <dt><strong>variable frequency drive (VFD)</strong></dt>
 <dd>
 A device that runs an AC induction motor at variable speed by varying
@@ -7113,6 +8201,11 @@ listed in the regulation schedule. (<a href="#c3">C3</a>)
 <dd>
 The heating or cooling needed to bring outdoor ventilation air to indoor
 conditions. (<a href="#f1">F1</a>)
+</dd>
+<dt><strong>voltage drop</strong></dt>
+<dd>
+The loss of voltage along a conductor, equal to the current times the
+conductor resistance. (<a href="#h3">H3</a>)
 </dd>
 <dt><strong>voltage regulator</strong></dt>
 <dd>
@@ -7166,6 +8259,11 @@ The temperature read by a thermometer with a wet wick in moving air. It
 is lower than dry bulb unless the air is saturated. (<a
 href="#b8">B8</a>)
 </dd>
+<dt><strong>wireless access point</strong></dt>
+<dd>
+The network device a communicating thermostat or sensor connects to. (<a
+href="#h3">H3</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-y" class="level3">
@@ -7181,6 +8279,11 @@ A manufactured fitting that splits VRF refrigerant lines into branches.
 <section id="glossary-z" class="level3">
 <h3>Z</h3>
 <dl>
+<dt><strong>zeotropic refrigerant</strong></dt>
+<dd>
+A blend whose parts boil at different temperatures, giving a temperature
+glide. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>zero-cross switching</strong></dt>
 <dd>
 Turning a load on only as the AC wave passes through zero, to cut
