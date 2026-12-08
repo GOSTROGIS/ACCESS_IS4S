@@ -1,0 +1,473 @@
+# Level 1 Tier 2 glossary: term<TAB>definition. Written for this book.
+AXV	Automatic expansion valve: a metering device that holds a constant evaporator pressure.
+Class 2 circuit	A power-limited circuit, 100 VA or less, such as a 24 V thermostat circuit.
+crankcase heater	A heater that keeps compressor oil warm so refrigerant does not migrate into it during the off cycle.
+current relay	A start relay with its coil in series with the run winding and normally open contacts that close on starting current.
+FLRA	Field level risk assessment: a written check of site hazards and controls done before a task and updated as conditions change.
+MERV	Minimum efficiency reporting value: a filter rating scale where a higher number traps smaller particles.
+potential relay	A start relay with its coil across the start winding and normally closed contacts that open on back EMF.
+PTC	Positive temperature coefficient: resistance rises as temperature rises. Used in PTC start devices and some sensors.
+pump down	A control method where the thermostat closes the liquid solenoid and the low pressure control stops the compressor.
+seismic restraint	Bracing that keeps equipment and pipes in place during an earthquake.
+temperature glide	The change in boiling temperature of a zeotropic blend as it evaporates at constant pressure.
+voltage imbalance	Largest deviation from average voltage divided by the average, times 100.
+4 to 1 rule	The ladder angle rule: set the foot out 1 unit from the wall for every 4 units of height to the top support point.
+AC	Alternating current: current that reverses direction many times a second. In North America the frequency is 60 Hz.
+ACR tubing	Copper tubing made for air conditioning and refrigeration work, sized by its actual outside diameter and supplied clean, dry and capped.
+B	Class B fire: a fire in flammable liquids and gases such as gasoline, oil, solvents and propane.
+BACnet	Building Automation and Control Networks: the open building automation protocol developed by ASHRAE. It runs over Ethernet (BACnet/IP) or twisted pair serial wiring (BACnet MS/TP).
+Baker's scaffold	A small, narrow rolling scaffold for indoor work at modest heights.
+Bluetooth	A short range wireless link that connects phones and tablets to nearby wireless gauges, temperature clamps and equipment.
+Bourdon tube	A curved, flattened tube that straightens as pressure rises and moves the pointer of a mechanical pressure gauge.
+C	Class C fire: a fire involving energized electrical equipment. Once the power is off it becomes a Class A or B fire.
+CAT rating	The overvoltage category marked on a meter and its leads (CAT II, III or IV). It shows the electrical location where the meter can safely be used.
+CFC	Chlorofluorocarbon: a refrigerant such as R-12 made of chlorine, fluorine and carbon, with a high ozone depletion potential.
+COP	Coefficient of performance: heat moved (or delivered) divided by the electrical energy used. A heating COP of 3 delivers 3 kW of heat for each 1 kW of electricity.
+CSA B52	The CSA Mechanical Refrigeration Code. It sets the safety rules for refrigerants, system design, machinery rooms, receivers and pressure testing.
+Class A	A fire in ordinary combustibles such as wood, paper, cloth, cardboard and some insulation.
+Code of Practice	The Environmental Code of Practice for the Elimination of Fluorocarbon Emissions from Refrigeration and Air Conditioning Systems, published by Environment and Climate Change Canada.
+D and K	Class D fires burn combustible metals such as magnesium. Class K fires burn cooking oils and fats in commercial kitchens.
+DC	Direct current: current that flows in one direction only, as from batteries, solar panels and the DC stage of electronic controls.
+DDC	Direct digital control: microprocessor control of HVAC equipment from sensors and programmed logic. It is the basis of building automation systems.
+DWV	Drain, waste and vent copper tube, marked in yellow, used only for drainage and venting and never for refrigerant.
+EEV	Electronic expansion valve: a metering device driven by a stepper motor and an electronic controller that reads pressure and temperature sensors to hold superheat.
+EMT	Electrical metallic tubing: thin walled conduit joined with set screw or compression fittings.
+G	The thermostat terminal that calls for the indoor fan.
+GFCI	Ground fault circuit interrupter: a device that trips when current leaks to ground, protecting workers from shock in wet or outdoor locations.
+GWP	Global warming potential: how much heat a gas traps compared with the same mass of carbon dioxide over a set period, usually 100 years.
+HCFC	Hydrochlorofluorocarbon: a refrigerant such as R-22 that contains hydrogen, so it breaks down sooner in the atmosphere and has a lower, but not zero, ozone depletion potential.
+HFO	Hydrofluoroolefin: a refrigerant such as R-1234yf or R-1234ze with very low global warming potential, often mildly flammable (A2L).
+HOA	Hand-off-auto: a selector switch that runs a motor by hand, stops it, or lets the automatic control run it.
+HSPF	Heating Seasonal Performance Factor: a rating of a heat pump's heating efficiency over a whole season.
+Kirchhoff	Kirchhoff's laws: the currents entering a junction equal the currents leaving it, and the voltage drops around any closed loop add up to the source voltage.
+L	Type L copper tube: medium wall water tube, sized by nominal size, used for water lines and marked in blue.
+M	Type M copper tube: thin wall water tube, sized by nominal size, marked in red.
+MCA	Minimum circuit ampacity: the smallest conductor ampacity allowed for the circuit feeding a unit, taken from its nameplate.
+MOCP	Maximum overcurrent protection: the largest fuse or breaker rating allowed for the circuit feeding a unit, taken from its nameplate.
+Magnehelic	A diaphragm gauge with a magnetic linkage that reads low differential pressures, such as across a filter or between a duct and a room.
+Modbus	A simple, older communication protocol from industrial controls. It runs over serial wiring (Modbus RTU) or Ethernet (Modbus TCP).
+NC	Normally closed: contacts that are closed when the coil is not energized and open when it is.
+NO	Normally open: contacts that are open when the coil is not energized and close when it is.
+NPT	National Pipe Taper: the tapered thread cut on steel pipe, which seals as the joint is tightened.
+O and M manual	The operation and maintenance manual supplied with equipment, covering start-up, operation, maintenance schedules and parts.
+O/B terminals	The heat pump thermostat terminal that energizes the reversing valve. O energizes it in cooling and B energizes it in heating, depending on the manufacturer.
+ODP	Ozone depletion potential: how much a substance damages the ozone layer compared with R-11, which is rated 1.
+Ohm's Law	Voltage equals current times resistance (E = I × R).
+P&ID	Piping and instrumentation diagram: a drawing of all piping, valves, instruments and controls with their tag numbers.
+P-h chart	Pressure enthalpy chart: a chart of a refrigerant's pressure against its heat content, used to plot and analyze the refrigeration cycle.
+P-trap	A short trap at the bottom of a rising suction line that collects oil until the vapour flow carries it up the riser.
+PASS	The fire extinguisher method: Pull the pin, Aim at the base of the fire, Squeeze the handle, Sweep side to side.
+PEX	Cross linked polyethylene tubing for potable water and hydronic heating, including radiant floors.
+PFD	Process flow diagram: a drawing of the main process flow and major equipment, without every valve and instrument.
+PVC	Polyvinyl chloride pipe, used for cold water, drains and condensate lines.
+R	The thermostat terminal that carries 24 V from the control transformer.
+RJ11	A small modular plug with up to six positions, used for telephone style and some controller communication cables.
+RJ45	The eight position modular plug used on Ethernet network cables.
+Rankine	An absolute temperature scale with Fahrenheit sized degrees. °R = °F + 459.67.
+SEER	Seasonal Energy Efficiency Ratio: a rating of cooling efficiency over a whole season.
+SPF	Sun protection factor: the rating of a sunscreen's protection against ultraviolet light.
+Schrader valve	A spring loaded service valve core, like a tire valve, that opens when a hose fitting presses its pin.
+T-drill	An extruded tee tool that pulls a collar out of a copper pipe wall so a branch can be brazed straight in without a tee fitting.
+Technical Safety BC	The independent organization that administers the Safety Standards Act in BC, issuing permits and licences and inspecting regulated equipment such as gas, electrical and pressure systems.
+Type K	The heaviest wall copper water tube, sized by nominal size and marked in green.
+US gallon	A unit of capacity equal to 3.785 L, smaller than the imperial gallon of 4.546 L.
+USB	Universal Serial Bus: the flat or small reversible plug used to connect a laptop to a controller service port and for firmware updates.
+VOC	Volatile organic compound: a carbon based chemical that evaporates at room temperature, such as the solvents in some sealants and adhesives.
+W	The thermostat terminal that calls for heat.
+WHMIS label	A label on a hazardous product, either a supplier label or a workplace label, that identifies the product and its hazards and refers to the SDS.
+Y	The thermostat terminal that calls for the compressor.
+absolute pressure	Pressure measured from a perfect vacuum. Absolute pressure equals gauge pressure plus atmospheric pressure.
+active listening	Listening so you understand the message, by hearing it, interpreting it, reflecting on it and responding, often by paraphrasing it back.
+adhesive	A product that bonds two surfaces together, such as insulation glue or pipe cement.
+air proving switch	A pressure switch that senses the pressure difference made by a blower or draft inducer and proves airflow before a burner or heater can start.
+anti short bushing	A plastic bushing fitted into the cut end of armoured cable to protect the conductors from the sharp edge of the armour.
+anti short cycle	A delay timer that keeps a compressor off for a few minutes after it stops so pressures can equalize before it restarts.
+anticipator	A small heater in an older thermostat that warms the bulb or bimetal during a heating call so the burner shuts off before the room overshoots the set point.
+approved person	Under BC's Ozone Depleting Substances and Other Halocarbons Regulation, a person allowed to service air conditioning and refrigeration equipment because they hold the right trade credentials or are a registered apprentice.
+arc flash	An explosion of light, heat and pressure caused by an electrical fault through air.
+arc rated	Protective clothing, face shields and gloves rated in cal/cm² for the heat energy of an arc flash.
+armoured cable	Insulated conductors inside a flexible, interlocked metal armour.
+automatic reset	A control that resets itself when the condition returns to normal.
+azeotrope	A refrigerant blend that boils and condenses at one temperature at a given pressure and behaves like a single substance. Azeotropes are numbered in the 500 series.
+azeotropic	Describes a blend that behaves like a single refrigerant, with no temperature glide, so it can be charged as vapour or liquid.
+back-up	A saved copy of controller settings or files so they can be restored after a failure.
+balance point	The outdoor temperature at which a heat pump's output exactly matches the building's heat loss.
+ball	A quarter turn valve that opens and closes with a ball that has a hole through it.
+ballast	The vacuum pump valve that lets a small amount of air in early in the evacuation so water vapour does not condense in the pump oil.
+basket	A basket hitch: a sling passed under the load with both eyes on the hook.
+beam clamp	A clamp that grips the flange of a structural beam to hang pipe or equipment without drilling or welding the steel.
+belt deflection	How far a drive belt moves when pressed midway between the pulleys. It is the usual check of belt tension.
+benchmark	A fixed reference point with a known elevation, set by a surveyor.
+blend	A refrigerant made by mixing two or more refrigerants.
+blind flange	A solid flange bolted onto the end of a pipe or valve to block it, used to isolate a line for lockout.
+body language	The non-verbal messages sent by posture, gestures and facial expression.
+boom lift	An aerial work platform on an arm that reaches up and out, either straight (telescopic) or articulated.
+brazed plate	A compact heat exchanger made of stamped stainless steel plates brazed together, with refrigerant and water flowing in alternate passages.
+brazing	Joining metals with a filler alloy that melts above 450°C (842°F) but below the melting point of the base metals.
+buoyancy	The upward force on an object in a fluid, equal to the weight of the fluid it displaces (Archimedes' principle).
+butterfly	A quarter turn valve with a disc that turns in the flow path, used mostly on large water lines.
+calibration	Checking an instrument against a known standard and adjusting it to read correctly.
+capillary action	The flow of molten filler metal into the narrow gap of a joint, drawn by surface tension.
+capillary tube	A fixed metering device made of a long, small bore tube that creates the pressure drop from the high side to the low side.
+cathodic protection	Corrosion protection that uses a sacrificial anode, or an applied current, so the anode corrodes instead of the pipe.
+centre of gravity	The point where the weight of a load acts. A lifted load hangs with its centre of gravity directly below the hook.
+centre to centre	A piping measurement from the centre of one fitting to the centre of the next.
+centrifugal	A dynamic compressor that uses a high speed impeller to fling vapour outward and convert velocity into pressure.
+centrifugal switch	A speed operated switch inside a motor that opens the start winding at about three quarters of full speed.
+certification mark	A mark such as CSA or ULC that shows a product has been tested and certified to a standard.
+certified person	Under the federal halocarbon regulations, a person certified to install or service systems and recover refrigerant.
+chalk line	A string coated in chalk that is snapped to mark a long straight line.
+check	A valve that lets flow pass in one direction only. A swing check has a hinged disc.
+check in	The working alone procedure in which a worker contacts a designated person at set intervals and at the end of the shift.
+check valve	A one way valve. On a torch it stops reverse gas flow that could create a mixture in the hose.
+choker	A choker hitch: a sling wrapped around the load and passed through its own eye so it tightens as the load is lifted.
+clamp ammeter	A meter that measures current from the magnetic field around one conductor without breaking the circuit.
+clevis hanger	A U shaped hanger on threaded rod that supports horizontal pipe and adjusts for height.
+closed cycle	A refrigeration cycle that reuses the same refrigerant over and over, as in the vapour compression system.
+coaxial	A tube in tube heat exchanger, with water in one tube and refrigerant in the other.
+code	A set of rules for safe design and installation, such as CSA B52 or the Canadian Electrical Code, that becomes law when a jurisdiction adopts it.
+compound gauge	The low side gauge on a manifold, which reads both vacuum and positive pressure.
+compression fitting	A mechanical fitting that seals by squeezing a ferrule or sleeve onto the tube as the nut is tightened.
+compression ratio	Absolute discharge pressure divided by absolute suction pressure.
+condensate line	In refrigeration piping, the condenser return line that carries liquid from the condenser to the receiver. In air conditioning, the drain line that carries condensed water away from the coil.
+condensate treatment	Tablets placed in a condensate pan to slow the growth of algae and slime that block drains.
+conductor	A material, usually a metal such as copper, whose loosely held outer electrons let current flow easily.
+configuration	The settings that tell a controller or device how to run. Save the existing configuration before changing it.
+confined space	An enclosed area not designed for continuous occupancy, with limited entry and exit, where the air can become low in oxygen, toxic or flammable.
+contactor	A heavy duty relay that switches power to a motor or heater when its coil is energized.
+contactor points	The contacts of a contactor, checked during maintenance for pitting, burning and welding.
+continuity	An unbroken path for current. A continuity test checks that a conductor or contact is not open.
+core drill	A drill with a hollow, round bit that cuts round holes through concrete walls and slabs for piping.
+cork tape	A soft, sticky insulating tape wrapped around fittings and sensing bulbs to stop sweating or hold a bulb in contact with the pipe.
+crimp connector	A spade, ring or butt splice connector pressed onto a conductor with the correct crimping tool and die.
+cure time	How long a sealant or adhesive takes to reach full strength after it is applied.
+current	The flow of electric charge, measured in amperes. Current through the body is what injures and kills.
+cushion clamp	A pipe clamp with a rubber or plastic insert that holds copper tube to steel strut, damps vibration and prevents galvanic corrosion.
+cut in	The value at which a control closes its contacts and starts the equipment.
+cut out	The value at which a control opens its contacts and stops the equipment.
+decay test	A standing vacuum test: the vacuum pump is isolated and the micron gauge is watched to see whether the pressure rises from a leak or from moisture.
+deep vacuum	Evacuation to a low absolute pressure, measured in microns with a micron gauge, to remove air and boil off moisture. A common target for a dry, tight system is 500 microns or lower.
+defrost	The cycle that removes frost from an outdoor or evaporator coil, on a heat pump by briefly reversing to cooling mode.
+defrost timer	A control that starts defrost cycles at set intervals and ends them on time or on temperature.
+delta	A three phase connection in which the windings are joined end to end in a triangle. Common examples are 240 V and 600 V delta.
+density	Mass per unit volume, for example kilograms per cubic metre.
+detail	A drawing that shows one part at a larger scale so small features can be read.
+dial indicator	A gauge that shows small movements of a plunger on a dial.
+die	A tool that cuts external threads on pipe, rod or bolts.
+dielectric union	A fitting with an insulating gasket and sleeve that separates copper from steel to stop galvanic corrosion.
+differential	The difference between the cut in and cut out values of a control.
+discrimination	Unfair treatment of a person because of a protected characteristic such as race, sex, religion or disability.
+displacement	The volume of vapour a compressor sweeps per stroke or per revolution, or per unit of time.
+documentation	The written record of work, such as service reports, maintenance logs and refrigerant logs.
+double insulated	A power tool built with two layers of insulation, marked with a square inside a square, that needs no ground prong.
+double riser	A suction riser made of a small riser and a large riser with a trap between them, so oil returns at low load through the small riser and full load flows through both.
+drift	A tapered steel tool driven through aligned holes to line them up or to drive out pins.
+drop-in anchor	A concrete anchor set flush in the hole with a setting tool, leaving an internal thread for threaded rod.
+electron	A negatively charged particle that orbits the nucleus of an atom. Moving electrons make an electric current.
+elevation	On drawings, a side view showing heights. In layout, the height of a point above a reference level.
+emissivity	How well a surface gives off infrared energy. An infrared thermometer is accurate only when its emissivity setting matches the surface.
+end frame	A scaffold made of prefabricated welded frames joined by cross braces.
+energy isolating device	A device such as a disconnect switch or valve that physically stops the flow of energy to equipment and can be locked.
+enthalpy	The total heat content of a substance per unit mass, in kJ/kg or Btu/lb.
+equalizer line	A pipe between compressor crankcases or oil sumps that lets oil levels balance.
+error code	A fault code shown by a control board or thermostat that points to the cause of a problem.
+escape route	The planned path out of a work area in an emergency.
+evaporative condenser	A condenser that sprays water over the coil while a fan moves air through it, so evaporating water removes the heat.
+evaporator TD	The difference between the air temperature entering the evaporator (often the box temperature) and the saturated evaporating temperature.
+expendable refrigerant	A refrigerant used once and released, as in an open cycle, rather than circulated in a closed system.
+extension ladder	A ladder with two or more sliding sections that leans against a support.
+extinguisher rating	The letters and numbers on a fire extinguisher label showing which classes of fire it can fight and its relative size.
+extra-low voltage	Voltage of 30 V or less, such as the 24 V control circuit of a thermostat.
+fall arrest	A system that lets a fall begin and then stops it, using a harness, lanyard or lifeline and an anchor.
+fall restraint	A system that keeps a worker from reaching the fall edge, preferred over fall arrest when practical.
+feeler gauge	A set of thin blades of known thickness used to measure small gaps.
+field level risk assessment (FLRA)	A hazard assessment done at the work location, by the people doing the work, just before the work starts.
+field wiring diagram	A diagram showing the wiring the installer runs on site between components and units.
+filler alloy	The metal that melts and flows into a joint during brazing or soldering.
+filter	A consumable that traps dust and particles from the air, replaced or cleaned during maintenance.
+fire triangle	The three things a fire needs: heat, fuel and oxygen. Remove any one and the fire goes out.
+fire watch	A person who watches for sparks and smouldering during hot work and for a set time afterward.
+firestop	A tested material or system that restores the fire rating of a wall or floor where pipes pass through it.
+fit test	A test that proves a tight fitting respirator model and size seals on the wearer's face.
+fitting allowance	The part of a centre to centre length taken up by a fitting, also called take out.
+flare	A cone shaped end formed on soft copper tube to seal in a flare fitting.
+flash gas	Liquid refrigerant that boils into vapour as its pressure drops, mostly right after the metering device.
+flashback arrestor	A device that stops a flame travelling back up the hose into the regulator and cylinder.
+float	A metering device that uses a float to keep a liquid level, either on the low side (low side float) or high side (high side float).
+float switch	A switch that senses a liquid level, for example to stop cooling before a condensate pan overflows.
+flooded	An evaporator kept full of liquid refrigerant, with vapour drawn off the top.
+flooded condenser	A head pressure control method that backs liquid up into the condenser in cold weather to cut its active surface.
+flow arrow	The arrow on a valve body showing the direction the valve must be installed.
+flux	A paste or powder that cleans the metal and keeps oxides from forming while a joint is heated.
+fulcrum	The point on which a boom or lever pivots.
+full port	A ball valve whose bore is the same size as the pipe, so it causes almost no pressure drop.
+fusion tool	A tool that heats and joins plastic pipe such as polypropylene and polyethylene.
+galvanic corrosion	Corrosion that happens when two different metals, such as copper and steel, touch in the presence of moisture.
+gate	A valve with a wedge or gate that rises out of the flow path, used fully open or fully closed for isolation.
+gauge manifold	A set of gauges, valves and hoses used to read system pressures and to charge, evacuate and recover.
+gauge pressure	Pressure that reads zero at atmospheric pressure, in kPa gauge or psig.
+glide	The temperature change of a zeotropic blend as it boils or condenses at constant pressure.
+globe	A valve whose disc closes against a seat in a globe shaped body, good for throttling flow.
+grade	The slope of a pipe, given as a drop per unit length or a percentage.
+ground fault	An unintended path from a live conductor to ground.
+guard	A cover or barrier on a power tool that keeps the hands away from the moving part.
+harassment	Unwelcome conduct, comments or actions that a person knew or should have known would humiliate or intimidate.
+hasp	A device that lets several workers each put a lock on one isolating device.
+hazard	Anything that can cause injury, illness or damage.
+head pressure control	A method of keeping condensing pressure high enough in cold weather for the metering device to feed properly.
+heat of compression	The heat added to the refrigerant by the compressor, shown as the rise in enthalpy across the compressor.
+heat of rejection	The total heat the condenser must give off: the heat absorbed in the evaporator plus the heat of compression.
+heat pump	A refrigeration system that can reverse to move heat into a building for heating as well as out of it for cooling.
+heat shrink	Plastic tubing that shrinks tightly over a splice or connection when heated.
+heat trace	Electric heating cable run along a pipe to keep it from freezing.
+hermetic	A compressor with the motor and compressor sealed in a welded steel shell.
+holdback valve	A pressure regulating valve at the condenser outlet that closes as head pressure falls so liquid backs up in the condenser.
+holding contact	An auxiliary contact on a starter that keeps the coil energized after the START button is released.
+hot work permit	A permit that authorizes work with flame, sparks or heat and records the location, precautions and fire watch.
+hydrocarbon	A refrigerant made of hydrogen and carbon, such as R-290 (propane) or R-600a (isobutane), with very low GWP but highly flammable (A3).
+hypotenuse	The longest side of a right triangle, opposite the right angle.
+imperial gallon	A unit of capacity equal to 4.546 L, used in Canada before metric.
+indoor coil	The heat pump coil inside the building. It is the evaporator in cooling and the condenser in heating.
+inductance	The property of a coil that opposes any change in current, measured in henries.
+induction motor	An AC motor in which the rotating magnetic field of the stator induces current in the rotor, which turns it.
+inherent protector	An overload protector built into a motor that opens on high temperature or current.
+installation instructions	The manufacturer's directions for installing equipment, including clearances, wiring, piping and start-up.
+insulator	A material whose electrons are tightly held, so it resists the flow of current.
+interlock	A control arrangement that prevents one device from running unless another condition is proven.
+isolation point	A valve, disconnect or other device where an energy source or utility can be shut off and locked.
+isometric	A pictorial drawing with the three axes drawn 120° apart, used for piping layouts.
+joint health and safety committee	A committee of worker and employer representatives that helps identify hazards and improve workplace safety.
+junction box	An enclosure where conductors are spliced or connected.
+kelvin	The absolute temperature scale with Celsius sized degrees. K = °C + 273.15.
+kilowatt hour	A unit of energy equal to 1 kW of power used for 1 hour.
+king valve	The service valve at the receiver outlet, used to isolate the liquid line and pump the refrigerant down into the receiver.
+ladder diagram	A diagram that draws the supply as two vertical rails, L1 on the left and L2 or neutral on the right, with each circuit as a horizontal rung. It shows how a circuit works, not where the wires run.
+ladder grade	The CSA duty rating of a ladder, which sets the load it is built to carry. Trade work needs a grade rated for industrial or construction use.
+laminar	Smooth flow in layers, with the fastest layer at the centre of the pipe.
+latent heat	Heat that changes the state of a substance, such as boiling or condensing, without changing its temperature.
+learning style	The way a person learns best: by seeing, by hearing, or by attempting the task.
+legend	The table on a drawing set that defines the symbols used.
+level	A tool with a bubble vial, or a laser, used to set work horizontal or vertical.
+lift plan	A written plan that records the load weight, centre of gravity, rigging, equipment, lift path, landing area, signals and who does what.
+limit of approach	The minimum distance workers and equipment must keep from energized power lines, set in Part 19 of the OHS Regulation. It is 3 m for lines up to 75 kV and more for higher voltages.
+line side	The supply side of a switch, contactor or disconnect, which stays live when the device is open.
+line sizing	Choosing refrigerant pipe diameters that keep pressure drop low while keeping velocity high enough to return oil.
+line voltage	The supply voltage of a building, such as 120 V or 240 V, as opposed to extra-low control voltage.
+liquid charging	Adding refrigerant as liquid, done for zeotropic blends so the blend composition stays correct.
+liquid suction heat exchanger	A heat exchanger that moves heat from the warm liquid line to the cold suction line, subcooling the liquid and superheating the suction vapour.
+liquid tight	Flexible metal conduit with a watertight plastic jacket, used outdoors and in wet locations for connections to vibrating equipment.
+load side	The output side of a switch, contactor or disconnect, which goes dead when the device opens.
+lock-out	Placing a personal lock on an energy isolating device so the equipment cannot be operated while someone works on it.
+lug	A terminal that clamps a larger conductor, used at disconnects and contactors.
+manometer	An instrument for low pressures and pressure differences. A U-tube manometer reads the difference in liquid height in inches or millimetres of water column.
+manual reset	A control that must be reset by a person after it trips.
+mechanical advantage	The ratio of the load lifted to the effort applied, gained with levers, pulleys or hydraulics.
+medium temperature	A refrigeration application holding fresh products above freezing, such as a walk-in cooler.
+megohmmeter	An insulation resistance tester that applies a high DC test voltage and reads very high resistances in megohms. Also called a megger.
+micrometer	A precision tool that measures outside dimensions to 0.001 in or 0.01 mm.
+micron	A unit of absolute pressure equal to one thousandth of a millimetre of mercury, used to measure deep vacuum.
+microprocessor	A small computer on a chip that runs the program in an electronic control.
+migration	The movement of refrigerant to the coldest part of the system during the off cycle, often into the compressor crankcase, which causes oil dilution and liquid slugging at start up.
+mineral oil	A refrigeration oil refined from petroleum, used with CFC and HCFC refrigerants.
+multimeter	A meter that measures voltage, current and resistance. Many also measure capacitance, frequency and temperature.
+needle	A valve with a fine tapered needle in a small seat for precise control of small flows.
+negative pressure respirator	A respirator in which breathing in draws air through the filter, such as a disposable dust mask or a half face or full face cartridge respirator.
+neutral flame	An oxy-fuel flame with balanced fuel and oxygen, used for brazing.
+nitrogen purge	A small flow of dry nitrogen through tubing while it is brazed, so no copper oxide scale forms inside the pipe.
+nominal pipe size	The trade size by which steel pipe is ordered, which is not its actual outside or inside diameter.
+non-verbal	Communication without words, such as body language, gestures and signals.
+normally closed	A valve that is closed when its coil is not energized and opens when energized. Most refrigeration solenoids are normally closed.
+oblique	A pictorial drawing with the front face shown true size and the depth drawn at an angle.
+occupancy	The use of a building or space under the code, which helps set the refrigerant quantity allowed.
+offset	A change in the direction of a pipe run so it can pass an obstruction and continue parallel to its original line.
+ohm	The unit of electrical resistance.
+oil return	Bringing the oil that leaves the compressor back to it, by keeping refrigerant velocity high enough and pitching lines correctly.
+open	A break in a circuit so current cannot flow.
+open cycle	A refrigeration process that uses the refrigerant once and loses it.
+open drive	A compressor driven by a separate motor through a shaft and shaft seal. Ammonia compressors must be open drive because ammonia attacks copper motor windings.
+open time	How long an adhesive stays workable after it is applied, before the parts must be joined.
+operating control	A control that cycles equipment in normal use, such as a thermostat.
+orthographic	A drawing that shows an object in separate flat views, such as top, front and side.
+outdoor coil	The heat pump coil outside the building. It is the condenser in cooling and the evaporator in heating.
+outrigger	An arm that extends from a scaffold or lift to widen its base for stability.
+overload	A device that opens the circuit when a motor draws too much current or gets too hot.
+packing slip	The list shipped with an order, checked against the purchase order and the material actually received.
+parallel	Components connected across the same two points, so each gets the full source voltage. Voltage is measured in parallel.
+paraphrasing	Repeating a message back in your own words to confirm you understood it.
+permeability	How easily a material carries magnetic lines of force. Iron and silicon steel have high permeability.
+permit	Written authorization from the authority having jurisdiction to install or alter regulated equipment.
+phos-copper	A copper phosphorus brazing alloy that fluxes itself on copper to copper joints but needs flux on brass or steel.
+pictorial diagram	A wiring diagram that shows components as pictures, roughly as they look in the unit.
+pilot solenoid	The small solenoid valve on a reversing valve that directs pressure to one end of the slide so the discharge to suction pressure difference moves it.
+pipe identification	Labels and colour bands that show what a pipe carries and the direction of flow.
+plan	A drawing viewed from above.
+planned maintenance	Scheduled inspection, cleaning, testing and replacement of consumables, done before failures happen.
+plug	A quarter turn valve with a tapered or round plug that has a port through it.
+plumb	Exactly vertical. A plumb bob hangs on a line to find vertical.
+pneumatic	Powered by compressed air.
+pole	One end of a magnet, north or south. Like poles repel and unlike poles attract.
+polypropylene	A plastic pipe for hydronic, chilled water and some potable water systems, joined by heat fusion.
+portable	A power tool carried to the work, such as a drill or grinder, rather than fixed in place.
+positive displacement	A compressor that traps a fixed volume of vapour and squeezes it into a smaller space, such as reciprocating, rotary, scroll and screw compressors.
+positive pressure respirator	A respirator that keeps the pressure inside the face piece higher than outside, so leaks blow out.
+press fit	A joint made by crimping a fitting with an O-ring onto the pipe with a press tool, with no flame. Refrigerant rated press fittings differ from water fittings.
+press tool	A powered tool that crimps press fittings onto pipe.
+pressure drop	The loss of pressure as a fluid flows through pipe, fittings and components.
+pressure reducing	A valve that lowers a higher inlet pressure to a set outlet pressure.
+pressure relief device	A valve, rupture disc or fusible plug that releases pressure before it can damage the system or hurt people.
+primary	The winding of a transformer that is connected to the supply.
+primer	A product that cleans and softens plastic pipe before solvent cement, or prepares surfaces for tape and coatings.
+puller	A tool that draws a wheel, pulley or gear off a shaft.
+purchase order	The document that authorizes a purchase.
+purging	Clearing gas or air out of a space or pipe by flowing air or an inert gas through it.
+push pull	A recovery method for large liquid charges: the recovery machine pulls vapour from the recovery cylinder and pushes it into the system, which forces liquid out into the cylinder.
+pyrometer	An instrument that measures high temperatures.
+range	The span of settings over which a control can be adjusted.
+rating plate	The nameplate on equipment that lists model and serial number, voltage, phase, currents, MCA, MOCP, refrigerant and design pressures.
+reamer	A tool that removes the burr from the inside of a cut pipe.
+reciprocating	A compressor that uses pistons in cylinders driven by a crankshaft, with suction and discharge valves in a valve plate.
+reclaiming	Reprocessing used refrigerant to new product specification at a reclaim facility.
+recovery	Removing refrigerant from a system into an approved cylinder without testing or processing it.
+recovery cylinder	A refillable cylinder, painted grey with a yellow top, approved for holding recovered refrigerant.
+recycling	Cleaning recovered refrigerant on site by separating oil and passing it through filter driers.
+refrigerant log	A record of refrigerant added to or recovered from each system.
+refrigerant velocity	The speed of refrigerant in a line, which must stay high enough to carry oil without causing too much pressure drop or noise.
+refrigeration	The process of removing heat from a space or substance and rejecting it somewhere else.
+refrigeration effect	The heat each kilogram of refrigerant absorbs in the evaporator, found as the enthalpy leaving minus the enthalpy entering.
+regulating	A valve used to throttle and control flow rather than just open or close.
+regulation	A rule made under an act that has the force of law, such as the OHS Regulation.
+regulator	A device that lowers cylinder pressure to a steady working pressure.
+relay	A switch operated by an electromagnetic coil, so a small current can control a larger one.
+repair order	The document that authorizes and records a repair.
+resistance	Opposition to the flow of current, measured in ohms.
+return to service	Restoring a system to normal operation after maintenance or repair and confirming it runs correctly.
+reverse cycle	Running a refrigeration system backward so it moves heat in the opposite direction, as a heat pump does to heat.
+reversing valve	A four way valve that changes the direction of refrigerant flow in a heat pump to switch between heating and cooling.
+rigging	The slings, shackles, hitches and hardware used to attach a load to a hoist.
+rigid conduit	Heavy walled metal conduit with threaded joints, giving the most mechanical protection to wiring.
+riser	A vertical section of pipe.
+riser clamp	A clamp that grips a vertical pipe and rests on the floor or a structural member to carry the riser's weight.
+risk	The chance that a hazard actually hurts someone, combined with how bad the injury would be.
+roll groover	A tool that forms a groove near the end of steel pipe for grooved mechanical couplings.
+rotary	A compressor that uses a rolling piston turning eccentrically inside a cylinder, with a vane that separates suction from discharge.
+rotor	The rotating part of a motor, usually a squirrel cage.
+run	The horizontal distance covered by a sloped pipe.
+run winding	The main winding of a single phase motor, made of heavy wire with low resistance, energized the whole time the motor runs.
+rung	One horizontal circuit line of a ladder diagram, with switches on the left and the load at the right end.
+safety control	A control that stops equipment when an unsafe condition occurs. It is wired in series with what it protects.
+safety footwear	Protective boots or shoes with toe caps and puncture resistant soles, marked with their protective rating.
+safety group	The CSA B52 and ASHRAE 34 classification of a refrigerant by toxicity (A lower, B higher) and flammability (1, 2L, 2, 3), such as A1 or B2L.
+saturation	The condition where liquid and vapour exist together at a fixed temperature for each pressure, so boiling and condensing happen at that temperature.
+scaffold	A temporary elevated work platform built from frames or tubes, planks, braces and guardrails.
+scale	The ratio between a drawing and the real object, such as 1:50 or 1/4 in = 1 ft.
+schedule	The number that gives the wall thickness of steel pipe, such as Schedule 40 or Schedule 80.
+schematic	A diagram that shows how a circuit works using symbols, without showing where parts sit in the unit.
+scissor lift	An aerial work platform that rises straight up on folding crossed supports.
+screw	A compressor that uses two meshing helical rotors, or one rotor with gate rotors, to trap and compress vapour along their length.
+scroll	A compressor with two interleaved spirals, one fixed and one orbiting, that squeeze pockets of vapour toward the centre.
+sealant	A material that fills gaps and seals joints against air, water, gas or fire, such as silicone, spray foam or thread sealant.
+seat	The surface in a valve that the disc, ball or plug closes against.
+secondary	The winding of a transformer that supplies the load.
+section	A drawing that shows an object as if cut through, to reveal inside details.
+semi-hermetic	A compressor with the motor and compressor in one bolted housing that can be opened for service.
+sensible heat	Heat that changes the temperature of a substance without changing its state.
+sequence of operation	The order in which a system's controls and components operate, followed step by step when troubleshooting.
+serial port	A D shaped 9 pin (DB9) or 25 pin (DB25) connector used for RS-232 service connections on older controllers.
+series	Components connected end to end in one path, so the same current flows through each. Current is measured in series.
+service report	The record of a service call: the problem, readings, work done, parts used and recommendations.
+setpoint	The value a control is set to hold.
+shackle	A U shaped metal link closed by a pin, used to connect slings and rigging to a load or hook.
+shaded pole	A low torque single phase motor that starts using a copper shading ring on part of each pole, used for small fans.
+shielded cable	Cable with a foil or braid shield around the conductors that blocks electrical noise.
+short	A short circuit: an unintended low resistance path that lets very high current flow.
+silver brazing alloy	A brazing alloy with a high silver content that needs flux, used for joining dissimilar metals such as copper to steel or brass.
+simple saturated cycle	The idealized refrigeration cycle with saturated vapour leaving the evaporator and saturated liquid leaving the condenser, used as the starting point for analysis.
+single phase	AC power supplied by one alternating voltage, such as 120/240 V for homes.
+sleeve	A short length of pipe set through a wall or floor so a pipe can pass through it and be sealed.
+sling angle	The angle between a sling leg and the horizontal. The smaller the angle, the higher the tension in the sling.
+slip	The difference between an induction motor's synchronous speed and its actual speed.
+snatch block	A pulley whose side plate opens so a rope can be inserted anywhere along its length.
+softener	A pad that protects a sling from sharp edges and protects the load from damage.
+soldering	Joining metals with a filler alloy that melts below 450°C (842°F).
+solenoid	A valve opened or closed by an electromagnetic coil.
+solid	A conductor made of a single wire.
+spade	A solid plate inserted between flanges to block a line for isolation.
+specific gravity	The density of a material compared with the density of water.
+specific heat	The heat needed to raise one unit of mass by one degree. Water's specific heat is 4.19 kJ/(kg·°C) or 1.0 Btu/(lb·°F).
+specification	The written document that describes the materials, equipment and workmanship required for a job.
+spectacle blind	A figure eight plate with one solid end and one open end, rotated between flanges to show at a glance whether a line is open or blocked.
+spill kit	A kit of absorbents and protective equipment for cleaning up a chemical or oil spill.
+splicing tape	Electrical tape used to insulate and build up wire splices.
+split ring	A hinged ring hanger that closes around the pipe, common on smaller pipe.
+spreader bar	A bar that holds sling legs apart above a load so the slings pull straight down and do not crush the equipment.
+spring isolator	A spring mount or hanger that keeps equipment vibration from passing into the structure.
+square	A tool for laying out and checking 90° angles.
+squirrel cage	The usual induction motor rotor: aluminum or copper bars joined by end rings, like a cage.
+standard	A published document that sets out requirements or methods, such as a CSA standard. It becomes law when a code or regulation adopts it.
+standing pressure test	Holding a new system at test pressure with dry nitrogen for a set time and watching for any pressure drop that shows a leak.
+start winding	The auxiliary winding of a single phase motor, made of finer wire, that is placed in the circuit only to start the motor turning.
+starter	A contactor with overload protection used to start and stop a motor.
+statement of completion	The document that reports completed regulated work to the authority having jurisdiction.
+stationary	A power tool fixed in one place, such as a band saw or drill press.
+stator	The stationary part of a motor, which holds the windings that create the magnetic field.
+stepladder	A self supporting folding ladder.
+stored energy	Energy that remains after a machine is shut off, such as pressure, charged capacitors, springs or raised parts.
+stranded	A conductor made of many fine wires twisted together.
+strut	Slotted steel channel used to build racks and trapezes that carry several pipes and conduits.
+subcooling	The temperature of a liquid below its saturation temperature.
+submittal	Manufacturer data sent for approval before equipment is bought, showing capacity, dimensions, weight and electrical data.
+superheat	The temperature of a vapour above its saturation temperature.
+supplementary heat	Electric strips or a furnace that add heat when a heat pump alone cannot meet the load below the balance point.
+swage	To expand the end of a copper tube so another tube of the same size slides into it.
+synchronous motor	A motor that runs exactly at synchronous speed, using a magnetized rotor.
+synchronous speed	The speed of the rotating magnetic field of a motor's stator, set by the supply frequency and the number of poles.
+tachometer	An instrument that measures rotational speed in revolutions per minute (rpm).
+tag line	A rope tied to a load and held by a worker to control swing and rotation.
+tag-out	Attaching a tag to a lock-out that names the worker, the date and the reason the equipment is locked out.
+tap	A tool that cuts internal threads in a drilled hole.
+technical bulletin	A notice from a manufacturer or regulator that updates procedures, warns of a problem or corrects published information.
+terminal strip	A row of screw or clamp terminals on a control panel where conductors connect.
+thermistor	A resistor whose resistance changes with temperature. Most HVAC/R sensors are NTC thermistors, whose resistance falls as temperature rises.
+thermocouple	Two dissimilar metals joined at one end that produce a small voltage that changes with temperature.
+thread sealant	PTFE tape or pipe thread paste used to seal tapered pipe threads.
+threaded rod	Steel rod threaded its whole length, used to hang supports from the structure above.
+three phase	AC power from three voltages, 120° apart, used for larger motors and commercial equipment.
+throw	A position that each pole of a switch can close.
+title block	The box on a drawing that gives the title, drawing number, scale, date, revisions and who drew and approved it.
+toe board	A board along the edge of a platform that stops tools and material from being kicked off.
+toolbox meeting	A short, regular crew meeting about the hazards of the day's work.
+torque	A turning force, measured in N·m or lb·ft.
+transformer	A device that raises or lowers AC voltage by magnetic induction between a primary and a secondary winding.
+transpose	To rearrange a formula so a different quantity stands alone on one side.
+travel	The length of the angled pipe in an offset, measured centre to centre. It is the hypotenuse of the offset triangle.
+triple evacuation	Evacuating a system three times, breaking each vacuum with dry nitrogen, to sweep out air and moisture.
+tube and coupler	A scaffold built from tubes joined with clamps.
+tube bender	A tool that bends tubing to a set radius without kinking it.
+tube cutter	A tool with a sharp wheel that is turned around a tube to cut it square without filings.
+turbulent	Mixed, swirling flow.
+undercut anchor	A concrete anchor that cuts a wider space at the bottom of the hole so it locks in mechanically.
+useful superheat	Superheat picked up inside the refrigerated space, which adds to the refrigeration effect.
+valence	The outer shell of an atom. Its electrons decide how a material behaves electrically.
+vapour compression	The refrigeration cycle that evaporates refrigerant at low pressure, compresses the vapour, condenses it at high pressure and meters it back to the evaporator.
+verbal	Communication in spoken or written words.
+verification	Testing that equipment is at zero energy, by trying the controls and testing with a meter, before work begins.
+vernier	A sliding scale that lets you read between the main scale divisions, commonly to 0.001 in or 0.02 mm.
+viscosity	A fluid's resistance to flow.
+voltage	Electrical pressure, the force that pushes current through a circuit, measured in volts.
+voltage drop	The loss of voltage across a conductor, connection or component as current flows through it.
+volumetric efficiency	The ratio of the vapour a compressor actually pumps to its theoretical displacement.
+warranty	The manufacturer's promise to repair or replace failed parts for a set time, usually conditional on proper installation and maintenance.
+waste disposal	Getting rid of job waste, including refrigerant, oil and hazardous materials, as regulations require.
+watt	The unit of power, equal to one joule per second.
+wedge anchor	A concrete anchor that expands a clip against the hole as the nut is tightened.
+weighed in charge	Charging a system by adding the exact mass of refrigerant on a scale, as given on the nameplate plus any line set allowance.
+wire nut	A twist on connector that joins conductors in a box.
+wiring diagram	A diagram that shows the actual connections and the routing of wires between components.
+working alone	Working where help is not readily available in an emergency. Employers must have a check in procedure.
+working load limit (WLL)	The maximum load that rigging or lifting equipment is rated to carry in service.
+wound rotor	A three phase motor whose rotor windings are brought out through slip rings to external resistors.
+wye	A three phase connection with one end of each winding joined at a common point, also called star. Common Canadian wye systems are 120/208 V and 347/600 V.
+zeotrope	A refrigerant blend whose parts boil at different temperatures, giving temperature glide. Zeotropes are numbered in the 400 series.
+zeotropic	Describes a blend with temperature glide, which must be charged as liquid so its composition stays correct.
+zero energy state	The condition of equipment when every energy source has been isolated, released or blocked.
+ΔT (temperature split)	The temperature difference of the air across a coil, between the air entering and leaving it.

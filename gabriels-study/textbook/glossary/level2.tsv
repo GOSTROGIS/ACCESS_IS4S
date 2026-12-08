@@ -1,0 +1,392 @@
+# Level 2 Tier 2 glossary: term<TAB>definition. Written for this book.
+air change load	Heat added by outside air entering through door openings and leaks.
+Class 2 circuit	A power-limited circuit, 100 VA or less, such as a 24 V thermostat circuit.
+Class T machinery room	In older CSA B52 editions, a machinery room with extra construction, ventilation, detection and emergency shutdown requirements. Newer editions call it a machinery room for flammable refrigerants.
+crankcase heater	A heater that keeps compressor oil warm so refrigerant does not migrate into it during the off cycle.
+current relay	A start relay with its coil in series with the run winding and normally open contacts that close on starting current.
+danger zone	The temperature range of 4 °C to 60 °C where bacteria grow quickly in food.
+defrost termination switch	A switch that ends defrost when the coil reaches a set temperature.
+dew point	The temperature at which moisture in the air starts to condense.
+fan delay switch	A switch on a freezer evaporator that keeps the fans off after defrost until the coil is cold.
+fan laws	cfm varies with speed, static pressure with speed squared and power with speed cubed.
+heat wheel	A rotating air-to-air heat exchanger. With a desiccant coating it moves both sensible and latent heat.
+humidity ratio	The weight of moisture per pound of dry air, often in grains. 7000 grains equal 1 lb.
+induced draft	A fan that pulls flue gas through an appliance.
+K-factor	A diffuser factor in ft² used with measured velocity to find airflow. cfm = K x fpm.
+material take-off	A list of all materials and quantities needed for a job, built from the drawings and specifications.
+MERV	Minimum efficiency reporting value: a filter rating scale where a higher number traps smaller particles.
+multi-temperature system	One condensing unit serving evaporators at different temperatures, using EPRs on the warmer coils.
+oil separator	A vessel in the discharge line that removes oil from hot gas and returns it to the compressor.
+pilot duty	A control rating for switching a coil of a contactor or relay rather than the load itself.
+potential relay	A start relay with its coil across the start winding and normally closed contacts that open on back EMF.
+product load	Heat removed from product. For freezing it has three parts: sensible above freezing, latent and sensible below freezing.
+psychrometric chart	A chart of the properties of moist air: dry bulb, wet bulb, dew point, RH, humidity ratio, enthalpy and specific volume.
+pump down	A control method where the thermostat closes the liquid solenoid and the low pressure control stops the compressor.
+quick freezing	Freezing fast to form small ice crystals that do less damage to food cells.
+run time	Hours per day the equipment is sized to run. Hourly load = 24-hour load / run time.
+Safety Standards Act	The BC act that covers regulated work such as gas, electrical and refrigeration, administered by Technical Safety BC.
+seismic restraint	Bracing that keeps equipment and pipes in place during an earthquake.
+sharp freezing	Slow freezing in a cold room with still air.
+stack effect	Warm air rising in a building, drawing air in low and pushing it out high.
+static regain	A duct design method where velocity drop after each branch regains static pressure.
+stoichiometric combustion	Combustion with exactly the air needed and no excess. About 10 to 1 for natural gas and 25 to 1 for propane in BC training.
+thermopile	Thermocouples in series that produce enough millivolts to power a millivolt gas valve.
+velocity pressure	The pressure from moving air. Velocity in fpm = 4005 x √VP for standard air.
+voltage imbalance	Largest deviation from average voltage divided by the average, times 100.
+ACR tube	Copper tube made for air conditioning and refrigeration, sized by actual outside diameter and supplied clean, dry and capped.
+ASME Boiler and Pressure Vessel Code	The ASME code that sets the rules for designing and building boilers, pressure vessels and their safety valves.
+CSA B51	The Boiler, Pressure Vessel and Pressure Piping Code, the Canadian code that adopts and adds to the ASME code.
+CSA B52	The CSA Mechanical Refrigeration Code, covering refrigeration safety, piping, pressure relief, machinery rooms and testing.
+Canadian Electrical Code (CEC)	CSA C22.1, the code that sets the rules for electrical installations in Canada, adopted in BC with provincial changes.
+ERV	Energy recovery ventilator: a ventilator that transfers both heat and moisture between the exhaust and incoming air streams.
+HEPA	High efficiency particulate air filter: a filter that captures at least 99.97% of particles of 0.3 µm.
+HRV	Heat recovery ventilator: a ventilator that transfers sensible heat from the exhaust air to the incoming fresh air.
+MBH	Thousands of Btu per hour, a unit of heating input or output. 400 MBH is 400 000 Btu/h.
+NEMA rating	The National Electrical Manufacturers Association rating of an enclosure, which tells where it may be used, for example indoors, outdoors or in wet locations.
+PTC starting device	A start device whose PTC thermistor passes current to the start winding when cold, then heats up and its resistance rises until it cuts the winding out.
+RLA	Rated load amps: the compressor current rating on the nameplate. It is a rating, not a target.
+UV-C	Ultraviolet C light, commonly about 254 nm, which damages the DNA of microorganisms. Never look at a lit UV-C lamp.
+WorkSafeBC	The provincial agency that sets and enforces the Occupational Health and Safety Regulation and runs workers' compensation in BC.
+absorption refrigerator	A refrigerator that uses heat, such as a gas flame, instead of a compressor to drive an ammonia, water and hydrogen cycle.
+accumulator	A tank in the suction line that traps liquid refrigerant and oil returning to the compressor and meters them back slowly.
+acid test	A test that shows whether compressor oil has turned acidic, a sign of moisture or a burnout.
+adjustment	Setting a component or control to its correct value, such as belt tension or a pressure control setting.
+air-cooled	A condensing unit or condenser that rejects heat to air moved by a fan.
+alignment	The line up of a motor shaft with the driven shaft or pulley. Poor alignment wears couplings, belts and bearings and causes vibration.
+alkylbenzene (AB)	A synthetic refrigeration oil used with HCFCs and some blends, with better low temperature miscibility than mineral oil.
+ammonia (R-717)	A natural refrigerant with excellent efficiency that is toxic and mildly flammable (B2L), used mainly in industrial refrigeration.
+amperage test	Measuring the current a motor or circuit draws and comparing it with the nameplate or expected value.
+anemometer	An instrument that measures air velocity.
+anti-ice control	A temperature control that stops the compressor or cycles it before an evaporator coil ices up.
+app	A software application on a phone or tablet used for calculations, pressure temperature charts or connected gauges.
+application	The use and operating conditions a piece of equipment is selected for.
+approval	Permission from the authority having jurisdiction to use an installation, such as a design registration or variance.
+approval agency	An organization such as CSA that tests and certifies gas appliances to a standard.
+assembly pre-check	Checking that all parts are on hand, correct and undamaged before assembling a control system.
+authority having jurisdiction (AHJ)	Whoever enforces the rule in that place, such as Technical Safety BC or a municipal inspector.
+azeotropic	Describes a blend that behaves like a single refrigerant, with no temperature glide.
+backdraft	Flow of flue gases back down a vent into the building instead of up and out.
+balance point	The suction temperature at which the evaporator, compressor and condenser capacities match, where the system actually runs.
+balometer (flow hood)	A hood placed over a grille that funnels the air past a sensor to read airflow directly in cfm or L/s.
+bleed resistor	A resistor across a start capacitor that discharges it after each start, protecting the relay contacts.
+blowdown	The pressure drop below the set pressure at which a safety relief valve closes again.
+boiler	An appliance that heats water or makes steam for heating or process use.
+bonding	Connecting metal parts together and to ground so they stay at the same potential and a fault trips the overcurrent device.
+box temperature	The temperature of the air in a refrigerated box, usually taken as the air entering the evaporator.
+box thermostat	The thermostat that controls a cooler or freezer, sensing the return air to the evaporator.
+bubble point	The temperature at which a zeotropic blend starts to boil at a given pressure, used for subcooling.
+building envelope	The walls, roof, floor, windows and doors that separate the inside of a building from the outside.
+bump test	A quick check that a gas detector responds and alarms when exposed to a known test gas.
+buoyancy	The upward force on hot flue gas because it is lighter than the cooler air around it, which drives natural draft.
+burnout	A compressor motor failure in which the winding insulation burns, leaving acid, carbon and sludge in the system.
+calibration	Checking an instrument against a known standard and adjusting it to read correctly.
+capacity	The amount a system can deliver. For gas piping, the volume of gas a pipe carries at an allowed pressure drop.
+capillary tube	A fixed metering device made of a long small bore tube, used on small systems with a fixed load.
+carbon monoxide	A poisonous, colourless and odourless gas produced by incomplete combustion.
+cause	The underlying reason a fault happened, as opposed to the fault itself.
+certification mark	A mark such as CSA that shows a gas appliance has been certified to a standard.
+check valve	A valve that lets flow go one way only.
+chilled water	Water, or water and glycol, cooled by a chiller and pumped to coils to absorb heat.
+chiller	A refrigeration system whose evaporator cools water or a water and glycol mix instead of air.
+chilling injury	Damage to some fresh produce when it is stored too cold, even above freezing.
+chimney effect	The natural upward flow of warm air or flue gas in a tall vertical space.
+clearance	The space required around equipment for service, airflow and safety.
+closed cell insulation	Flexible foam pipe insulation whose sealed cells resist moisture, used on suction lines to stop sweating and heat gain.
+coefficient of performance (COP)	The refrigeration effect divided by the heat of compression, or the heat moved divided by the energy used.
+colour coding	The CEC colours for conductors, such as white or grey for neutral and green or bare for bonding.
+comfort zone	The range of temperature and humidity on a psychrometric chart where most people feel comfortable.
+commissioning report	The record of start-up checks, settings and readings made when a system is put into service.
+common	The terminal shared by the run and start windings of a single phase compressor motor.
+complete combustion	Combustion in which all the fuel burns fully, producing carbon dioxide and water vapour.
+component balance	The operating point where the capacities of the evaporator, compressor and condenser match.
+compression ratio	Absolute discharge pressure divided by absolute suction pressure.
+compressor staging	Turning compressors or compressor stages on and off in steps to match the load.
+condenser split	The difference between the condensing temperature and the air or water entering the condenser.
+condensing	A high efficiency appliance that cools its flue gases below the dew point so the water vapour condenses and gives up its latent heat.
+condensing medium	The air or water that carries heat away from a condenser.
+condensing temperature	The saturation temperature that matches the discharge pressure.
+conduit	A tube that carries and protects electrical conductors.
+contact freezing	Freezing a product by pressing it between cold metal plates.
+continuity	An unbroken path for current. A continuity test checks that a conductor or contact is not open.
+contractor licence	The licence a contractor needs from Technical Safety BC to do regulated gas, electrical or refrigeration work.
+control	A measure that removes or reduces a hazard, such as guarding, a procedure or PPE.
+control take-off	A list of all the controls, wire and devices needed for a control system installation.
+control transformer	A transformer that steps line voltage down to 24 V for controls, sized by its VA rating.
+coordination	Planning work with other trades so tasks do not create hazards or conflicts for each other.
+copper tubing	For gas, copper tube joined with flare fittings or other approved methods where the supplier confirms the gas is suitable for copper.
+cut in	The value at which a control closes its contacts and starts the equipment.
+cut out	The value at which a control opens its contacts and stops the equipment.
+cycling	A system turning on and off. Short cycling is cycling too often.
+data sheet	A manufacturer's sheet giving a product's capacity, ratings, dimensions and electrical data.
+decay test	A standing vacuum test: the pump is isolated and the micron gauge is watched for a pressure rise from a leak or moisture.
+defrost	Removing frost from an evaporator coil, by off cycle, electric heat or hot gas.
+defrost initiation	Starting a defrost, by time clock, demand sensor or temperature.
+defrost termination	Ending a defrost, usually when a sensor at the last part of the coil to clear reaches a set temperature, with a fail-safe time limit.
+defrost timer	A control that starts defrost at set times and ends it on the termination signal or after a fail-safe time.
+dehydration	Loss of moisture from stored food, which shrinks it and lowers its quality. Correct humidity prevents it.
+design temperature	The outdoor or indoor temperature a heating or cooling system is designed to handle.
+diaphragm differential gauge	A gauge with a diaphragm that reads the difference between two low pressures, such as across a filter.
+differential	The difference between a control's cut in and cut out values.
+dimension	A measurement shown on a drawing.
+direct fired	An appliance whose flue products mix with the air being heated, such as a direct fired make-up air heater.
+direct vent	An appliance that takes all its combustion air from outdoors and sends all its products outdoors through sealed pipes.
+discharge pressure	The pressure on the high side of the system leaving the compressor.
+discharge temperature	The temperature of the hot gas leaving the compressor.
+discharge temperature control	A safety control that stops the compressor if the discharge temperature gets too high.
+draft	The pressure difference that moves flue gases up a vent.
+dry bulb	The air temperature read by an ordinary thermometer.
+electric defrost	Defrost by electric heaters in the coil and drain pan.
+electronic air cleaner	An air cleaner that charges particles and collects them on oppositely charged plates.
+electronic expansion valve (EEV)	A metering device driven by a stepper motor and electronic controller that reads sensors to hold superheat.
+emergency discharge	A system for releasing or diffusing an ammonia charge safely in an emergency, as B52 requires for ammonia machinery rooms.
+engineered specification	A specification prepared by an engineer for a particular project.
+enthalpy	For air, the total heat in kJ per kg of dry air (or Btu per lb), sensible plus latent.
+enzyme	A protein in food that speeds chemical changes, including spoilage. Cold slows enzyme activity.
+equal friction	A duct sizing method that keeps the same friction loss per unit length throughout.
+equipment lifecycle	The expected service life of equipment, which affects the choice between repair and replacement.
+equipment tag	The label on a drawing that links a piece of equipment to its schedule entry with model and capacity.
+equivalent length	The length of straight pipe that would cause the same pressure drop as a fitting.
+ethylene	A gas given off by some produce that speeds ripening in nearby produce.
+evacuation	Removing air and moisture from a system with a vacuum pump before charging.
+evaporating temperature	The saturation temperature that matches the suction pressure.
+evaporator TD	The difference between the air entering the evaporator and the evaporating temperature.
+evaporator pressure regulator (EPR)	A valve in the suction line that keeps evaporator pressure from falling below a set value.
+excess air	Air supplied to a burner beyond the amount needed for perfect combustion, to make sure all the fuel burns.
+fail safe time	The maximum defrost length set on a defrost timer, which ends the defrost even if the termination switch never closes.
+fan curve	A graph from the fan maker showing the airflow a fan delivers against the static pressure it works against.
+fan cycling control	A pressure control that cycles condenser fans to hold head pressure in cold weather.
+fan delay	A control that keeps the evaporator fans off after defrost until the coil is cold, so water is not blown off the coil and heat is not blown into the box.
+fault	What has gone wrong, the symptom, as opposed to the cause behind it.
+field assembly	Joining refrigerant piping and components on site, which B52 requires to be pressure tested before use.
+field level risk assessment (FLRA)	A short, written review of the hazards of a specific task, done by the workers at the work location just before they start.
+field wiring	The wiring the installer adds between factory wired components.
+filter drier	A liquid line component that traps moisture, acid and dirt.
+flame speed	The speed at which a flame travels through a gas and air mixture. Natural gas and propane burn at roughly 0.4 m/s in still air at the best mixture.
+flame temperature	The temperature a flame reaches, close to 2000°C for natural gas at the best mixture with no excess air.
+flare fittings	Fittings that seal against a cone shaped flare formed on the end of soft copper tube.
+forced draft	A burner arrangement in which a fan pushes combustion air into the burner.
+four-way reversing valve	The heat pump valve that swaps the job of the indoor and outdoor coils by changing the direction of refrigerant flow.
+freezing point	The temperature at which a food freezes, just below 0°C for most fresh food because of dissolved sugars and salts.
+fusible plug	A pressure relief plug filled with a metal that melts at a set temperature, releasing pressure in a fire.
+glide	The temperature change of a zeotropic blend as it boils or condenses at one pressure.
+hand-off-auto switch	A selector switch that runs equipment by hand, stops it, or hands control to the automatic controls.
+hard start kit	A start capacitor and relay added to a compressor to give more starting torque.
+hardware configuration	Setting the switches, jumpers and addresses on control hardware so it works in the system.
+hazard	Anything that can cause injury, illness or damage.
+head pressure control	Holding condensing pressure high enough in cold weather for the metering device to feed properly.
+heat anticipator	A small resistance heater inside a mechanical heating thermostat, in series with the heating circuit, set to the current drawn by the gas valve or heating relay.
+heat gain	The heat that enters a space, which the cooling system must remove.
+heat loss	The heat that leaves a space, which the heating system must replace.
+heat of compression	The work the compressor adds to the refrigerant, h2 minus h1 on the P-h chart.
+heat pipe	A sealed tube containing a refrigerant that moves heat from a warm end to a cold end without a pump, used in air to air heat exchangers.
+heat trace	Electric heating cable that keeps a line, such as a freezer drain, from freezing.
+heating value	The heat released by burning a unit volume of fuel gas, about 1000 Btu/ft³ for natural gas and about 2500 Btu/ft³ for propane.
+high mass	A boiler with cast iron sections or a steel firetube that holds a lot of water and metal.
+high pressure control	A safety control that stops the compressor when discharge pressure rises too high.
+hot gas defrost	Defrost by sending hot discharge gas through the evaporator coil.
+hot gas solenoid	A solenoid valve that opens to send hot gas to the evaporator during defrost.
+hydrocarbon	A compound of hydrogen and carbon, such as methane or propane.
+hygroscopic	Readily absorbs moisture from the air, as POE and PVE oils do.
+ignition temperature	The lowest temperature at which a gas and air mixture lights and keeps burning.
+immersion freezing	Freezing a product by dipping it in, or spraying it with, a very cold liquid.
+inches of water column (in. w.c.)	A unit of low pressure equal to the pressure of a column of water one inch high, used for gas and air pressures.
+incomplete combustion	Combustion in which some fuel does not burn fully, producing carbon monoxide and soot.
+indirect fired	An appliance whose flue products stay separate from the air being heated, passing through a heat exchanger.
+input schedule	The printout from a load program that lists everything entered, used to check the data against the drawings.
+installation manual	The manufacturer's directions for installing a unit, including minimum clearances.
+insulated floor	The floor of a walk-in freezer, made of insulated panels or an insulated slab, which stops heat gain and frost heave.
+internal (inherent) protector	An overload protector built into a motor or compressor that opens on high temperature or current.
+isolate	To find the faulty component by testing, or to shut off a component from the rest of the system.
+isometric	A pictorial drawing that shows the pipe in three directions at once, with risers, drops and traps clearly visible.
+jurisdiction	The area or authority whose regulations apply to the work.
+ladder logic	The programming method for PLCs that looks like a relay ladder diagram, with inputs on the left and outputs on the right of each rung.
+laminar flow	Smooth flow in layers.
+latching circuit	A circuit that keeps itself energized through its own contact after the starting signal is removed.
+latent heat	Heat held in the water vapour in air, which does not show on a thermometer.
+legend	The table on a drawing that defines the symbols used.
+levelling	Setting equipment level with shims, pads or adjustable rails.
+liability	Legal responsibility for the safety and quality of work, shared by the contractor, the individual fitter and the owner.
+line duty	A control whose contacts are rated to carry the full load current directly.
+line sizing	Choosing pipe sizes that balance low pressure drop against enough velocity to return oil.
+liquid charging	Adding refrigerant as liquid, required for zeotropic blends so the composition stays correct.
+liquid line solenoid	A solenoid valve in the liquid line that the box thermostat opens and closes.
+load calculation	A calculation of the heat a system must remove or supply to hold design conditions.
+load factor	A factor applied to a load to allow for run time, safety margin or operating conditions.
+load requirement	The voltage and current a control or component needs.
+lock-out relay	A relay that stops a compressor after a safety control opens and keeps it off until someone resets it.
+locked rotor amps (LRA)	The current a motor draws at the instant of starting, before the rotor turns, several times its running current.
+lockout and tagout	Isolating energy sources with personal locks and tags before working on equipment.
+longest length method	A gas pipe sizing method that sizes every section from the length of pipe to the farthest appliance.
+loose connection	A connection that is not tight, which causes resistance, heat, voltage drop and eventually failure.
+loss of charge switch	A low pressure switch that stops the compressor when the charge is lost.
+low ambient control	A control that keeps a system running safely in cold outdoor temperatures, by fan cycling, fan speed control or flooding the condenser.
+low mass	A boiler with a copper finned tube, stainless or aluminum heat exchanger that holds little water.
+low pressure control	A pressure control that stops the compressor on low suction pressure. In a pump down system it is the control that starts and stops the compressor.
+low temperature	A refrigeration application holding frozen products, typically below -18°C.
+lower and upper limits of flammability	The leanest and richest gas and air mixtures that can burn. Outside these limits the mixture will not ignite.
+lower explosive limit (LEL)	The leanest gas and air mixture that can burn.
+lubrication	Supplying oil or grease to moving parts to reduce friction and wear.
+machinery room	A room that houses refrigeration machinery and meets the B52 requirements for construction, ventilation and detection.
+magnetic overload	A motor protector that trips on the magnetic pull of high current.
+maintenance manual	The manufacturer's instructions for maintaining equipment.
+maintenance report	The record of maintenance done, including readings, settings and any faults found.
+make-up air	Outdoor air brought into a building to replace air removed by exhaust equipment.
+make-up air heater	A heater that warms the outdoor air brought in to replace exhausted air.
+malleable iron fittings	Threaded fittings made of malleable iron, used with black steel gas pipe.
+manometer	An instrument that measures pressure difference, reading how much higher the pressure is on one side than the other.
+manual check	Checking a software result by working it out by hand.
+mass flow	The mass of refrigerant circulating per unit of time, in kg/s.
+maximum allowable working pressure (MAWP)	The highest pressure a vessel is designed to work at. A relief valve must be set no higher than it.
+mechanical draft	Draft created by a fan, either forced or induced.
+mercaptan	A strong-smelling sulphur compound added to natural gas as an odourant so leaks can be smelled.
+metal fatigue	Cracking of metal after repeated bending or vibration.
+methane	CH₄, the main component of natural gas.
+micron	A unit of absolute pressure equal to one thousandth of a millimetre of mercury, used to measure deep vacuum.
+microorganism	A living organism too small to see, such as bacteria, yeast or mould, that can spoil food.
+millivolt	One thousandth of a volt. Millivolt circuits are powered by a thermocouple or thermopile.
+mineral oil (MO)	A refrigeration oil refined from petroleum, used with CFCs and HCFCs.
+miscellaneous load	Heat from lights, people, motors and other sources in a refrigerated space.
+miscibility	How well an oil mixes with a refrigerant.
+model number	The number that identifies a product and its options, used to find its documents and parts.
+modulating	A valve or control that varies its position gradually to match the load, instead of just opening or closing.
+mounting	Fixing equipment or controls in place.
+nameplate voltage	The rated voltage on a motor nameplate. Most motors run within ±10% of it.
+natural draft	Draft created by the buoyancy of hot flue gas.
+negative pressure	Pressure lower than outdoors or a nearby space, which pulls air in.
+normally closed (NC)	A valve that is closed until its coil is energized.
+normally open (NO)	A valve that is open until its coil is energized.
+odourant	A strong-smelling chemical added to natural gas and propane so leaks can be smelled.
+off-cycle defrost	Defrost by stopping the compressor and letting the box air, which is above freezing, melt the frost.
+oil level regulator	A float valve on a compressor crankcase that feeds oil from a reservoir to hold the oil level.
+oil pressure safety switch	A switch that stops a compressor if oil pressure stays too low after start.
+oil safety switch	A safety control that stops a compressor with an oil pump if net oil pressure is too low.
+operating control	A control that runs the system in normal use.
+operating range	The range of values within which a control or system operates correctly.
+operation manual	The manufacturer's instructions for operating equipment.
+output schedule	The printout from a load program that lists the loads by room and in total and the airflow each room needs.
+oxidation	Chemical change caused by oxygen, which spoils fats and colours in food.
+part number	The number that identifies a replacement part.
+parts list	A manufacturer's list of parts, often with exploded views and part numbers.
+permit	Written authorization from the authority having jurisdiction to do regulated work.
+pilot operated valve	A valve that uses a small pilot valve to direct system pressure onto a piston or diaphragm, which moves the main valve.
+pipe identification	Labels and colour bands that show what a pipe carries and the direction of flow.
+piping installation drawing	A drawing that shows pipe sizes, components, supports, equipment locations and dimensions for an installation.
+pitot tube	A probe that senses total and static pressure in a duct so velocity pressure, and from it air velocity, can be read.
+placement	Where equipment is set, chosen for clearances, service access, airflow, structure and utilities.
+plan view	A drawing that looks down on the job and shows horizontal runs well.
+plot cycle	To draw a system's operating points on a pressure enthalpy chart to check its performance.
+polyalkylene glycol (PAG)	A synthetic oil used mainly in automotive air conditioning with R-134a and R-1234yf.
+polyethylene pipe	Plastic pipe approved for buried gas service lines, joined by heat fusion and laid with a tracer wire.
+polyolester (POE)	A synthetic ester oil used with HFC refrigerants. It is hygroscopic, so containers must be kept sealed.
+polyvinyl ether (PVE)	A synthetic oil used with HFCs in some systems, hygroscopic but less prone to breaking down with moisture than POE.
+pop safety valve (PSV)	A safety valve for steam, air or gas that pops fully open at its set pressure to release a large flow quickly.
+potentiometer	A variable resistor with three terminals, used as a voltage divider, for example in a setpoint knob or feedback signal.
+pressure drop	The loss of pressure as gas flows through pipe and fittings, which grows with flow rate, length and smaller pipe.
+pressure test	Pressurizing a system with dry nitrogen to prove it is tight before charging. Never use oxygen or a flammable gas.
+pressure transducer	A sensor that converts pressure into an electrical signal for an electronic control.
+products of combustion	What is left after fuel burns: carbon dioxide, water vapour, nitrogen and any excess air, plus carbon monoxide if combustion is incomplete.
+programmable logic controller (PLC)	A rugged industrial computer that reads inputs, runs a program and switches outputs.
+propane	C₃H₈, a fuel gas heavier than air (specific gravity about 1.5) with a heating value of about 2500 Btu/ft³.
+proportional control	Control that changes its output in proportion to how far the measured value is from the set point.
+raceway	An enclosed channel for conductors, such as conduit, tubing or wireway.
+radiant heater	A heater that warms people and objects directly by infrared radiation, rather than heating the air.
+rated load amps (RLA)	The compressor current rating on the nameplate, used to size wiring and protection. It is a rating, not a target.
+receiver	A tank after the condenser that stores liquid refrigerant.
+refrigerant detector	A sensor that detects refrigerant in a machinery room and starts ventilation and alarms.
+refrigerating effect	The heat each kilogram of refrigerant absorbs in the evaporator, h1 minus h4 on the P-h chart.
+relative humidity	The amount of water vapour in air compared with the most it could hold at that temperature, as a percentage.
+relieving capacity	The flow a relief valve can discharge at its rated pressure, which must be enough to protect the vessel.
+reported problem	The fault the customer or site staff describe, which the technician verifies before troubleshooting.
+resistance test	Measuring resistance with an ohmmeter, always with the power off, to check windings, heaters and circuits.
+resistor	A component that opposes current by a set amount, rated in ohms and watts.
+respiration	The living processes of fresh produce after harvest, which give off heat (the heat of respiration) and ripen it.
+restriction	A blockage or partial blockage, such as a plugged filter drier, that limits refrigerant flow.
+retrofit	Converting a system to a different refrigerant or oil.
+return to service	Restoring a system to normal operation after a repair and confirming it runs correctly in all modes.
+revised (as-built) drawing	A drawing updated to show the installation as it was actually built.
+revision	A change to a drawing, recorded in the revision block with a number and date.
+rheostat	A variable resistor with two terminals, used to vary current.
+riser	A vertical section of pipe. Suction risers must keep the gas moving fast enough to carry oil up.
+rooftop unit	A packaged heating and cooling unit mounted on a roof.
+routine maintenance	Regular scheduled maintenance tasks such as cleaning, filter changes, lubrication and checks.
+run capacitor	A capacitor connected in the run circuit of a motor the whole time it runs, improving running efficiency and torque.
+run winding	The motor winding of heavier wire with the lower resistance, measured between C and R on a compressor.
+rung	One horizontal line of a ladder diagram, with contacts on the left and the output on the right.
+safety control	A control that stops equipment on an unsafe condition. A bypassed or failed safety control is never left in service.
+safety relief valve (SRV)	A relief valve that can open gradually for liquids or pop fully open for gases, depending on the service.
+scale	The ratio between a drawing and the real object.
+schedule 40 steel pipe	Standard weight steel pipe, commonly used for gas piping.
+schematic (ladder) diagram	A diagram that shows how a circuit works using symbols arranged as rungs between two power rails.
+selection software	Manufacturer's software that picks equipment and gives its capacity at the conditions entered.
+sensible heat	Heat that shows on a thermometer, changing the temperature of air without changing its moisture.
+sensible heat ratio	The sensible part of a cooling load divided by the total load.
+sequence of operation	The order in which a system's controls and components operate.
+serial number	The unique number of an individual unit, used to find the correct parts for its production run.
+service report	The record of a service call, including the problem, readings, work done and recommendations.
+set point	The value a control is set to hold.
+set pressure	The pressure at which a relief or safety valve opens.
+short cycling	A system turning on and off too often, which wears contacts and compressors.
+sight glass	A window in the liquid line showing whether the liquid is full or has bubbles, often with a moisture indicator.
+simulator	Software that models a system so faults and controls can be practised.
+site conditions	The conditions at the job, such as ambient temperature, access and space, that affect readings and work.
+site orientation	The briefing a new worker gets on a site's hazards, rules, emergency procedures and facilities.
+slope	The pitch of a pipe, set so oil and liquid drain in the right direction.
+solenoid valve	A valve opened or closed by an electromagnetic coil.
+specific gravity	The density of a gas compared with air. Natural gas is about 0.6 and propane about 1.5.
+specific volume	The volume of one kilogram of dry air, which gets larger as air gets warmer or more humid.
+spillage	Flue gas escaping into the room from a natural draft appliance's draft hood instead of going up the vent.
+spoilage	Deterioration of food by microorganisms, enzymes, oxidation and dehydration.
+stack draft	The draft created by a column of hot gas in a vent or chimney.
+standing pressure test	Holding a system at test pressure with dry nitrogen for a set time and watching for any drop.
+start capacitor	A capacitor in the start circuit that gives extra starting torque and is cut out once the motor starts.
+start winding	The motor winding of finer wire with higher resistance, measured between C and S on a compressor.
+statement of completion	The form filed with Technical Safety BC to declare that permitted work is complete.
+static pressure	The pressure in a duct pushing outward on its walls, measured compared with the room.
+stop valve	A valve that shuts off flow, used for isolation.
+storage life	How long a food can be stored at given conditions before its quality falls below an acceptable level.
+storage water heater	A water heater with a tank that keeps a volume of hot water ready.
+strain relief	A connector feature that grips a cable so pulling on it does not strain the terminations.
+subcooling	The saturated condensing temperature minus the actual liquid line temperature.
+submittal	A data sheet submitted to an engineer for approval before equipment is ordered.
+suction pressure	The pressure on the low side, read at the compressor suction service valve.
+superheat	The actual suction line temperature minus the saturated evaporating temperature.
+symbol	A standard graphic that stands for a component on a drawing.
+system cleanliness	Keeping a system free of dirt, moisture, acid and non-condensables.
+system curve	A graph of the pressure a duct system needs at each airflow, a parabola because resistance rises with the square of airflow.
+tachometer	An instrument that measures the speed of a shaft or pulley in rpm.
+tankless water heater	A water heater with no storage tank that heats water as it flows through.
+temperature and pressure (T&P) relief valve	A relief valve on a water heater that opens on either high temperature or high pressure.
+temperature difference (TD)	The difference between the air entering an evaporator and the evaporating temperature, at which its capacity is rated.
+termination	The end of a defrost, or the point where a wire is connected.
+test cord	A cord with a switch and start capacitor connection used to start a compressor directly when testing it.
+thermal overload	A motor protector that trips when heaters matched to the motor's current warm a bimetal or melting alloy.
+thermocouple	Two wires of different metals joined at one end that produce a small voltage when heated, as in a standing pilot.
+thermostatic expansion valve (TXV)	A metering device that uses a sensing bulb on the suction line to hold a steady superheat.
+three-way valve	A valve with three ports that mixes two flows or diverts one flow to either of two outlets.
+throttling range	The change in the measured value that moves a proportional control from fully closed to fully open.
+throw	How far air travels from an outlet before it slows to a set velocity.
+time clock	A timer that starts defrosts or other events at set times of day.
+title block	The box on a drawing giving its title, number, scale, date and revisions.
+total pressure	Static pressure plus velocity pressure.
+transmission load	Heat that leaks through the walls, ceiling and floor of a refrigerated space.
+trap	A low point in a suction line that collects oil so the gas flow can carry it up the riser.
+traverse	A series of velocity readings across a duct that are averaged to find the true average velocity.
+triple evacuation	Evacuating three times, breaking each vacuum with dry nitrogen, to remove air and moisture from wet or contaminated systems.
+turbulent flow	Mixed, swirling flow.
+two-position	A valve or control that is either fully open or fully closed.
+two-way and three-way valve	Control valves for water systems. A two-way valve throttles flow, while a three-way valve mixes or diverts flow.
+unit cooler	A packaged evaporator with a coil and fans for a walk-in cooler or freezer.
+unit heater	A suspended heater with a fan that blows heated air into a large space.
+vacuum relief valve	A valve that lets air into a vessel to stop a vacuum from collapsing it.
+velocity	The speed of a fluid in a pipe or duct. In refrigerant lines, minimum velocity is set by oil return.
+velometer	An instrument that reads air velocity directly.
+vibration isolator	A spring or rubber mount that keeps equipment vibration from passing into the structure.
+volt-ampere (VA)	Volts times amps, the rating used to size a control transformer.
+voltage test	Measuring voltage with a meter to confirm supply or find an open circuit.
+water-cooled	A condenser that rejects heat to water.
+wear	The gradual loss of material from moving parts.
+wet bulb	The temperature read by a thermometer with a wet wick in moving air, which shows the moisture in the air.
+wire labelling	Marking both ends of every control wire with its terminal or wire number from the diagram.
+wiring (connection) diagram	A diagram that shows where the wires go.
+zeotropic	Describes a blend with temperature glide, which must be charged as liquid.
+thermistor (NTC, PTC)	A resistor whose resistance changes with temperature. NTC resistance falls as temperature rises and PTC resistance rises.

@@ -118,7 +118,10 @@ def check(level):
         cache = key_cache(allseq)
         for n, bl in blocks.items():
             errs += key_errors(n, bl, cache)
-    print(f'{len(files)} files, {n_words} words, {n_figs} figure references, {len(ids)} ids, {len(allseq)} key blocks')
+    gerrs, missing = glossary_problems(level)
+    errs += gerrs
+    print(f'{len(files)} files, {n_words} words, {n_figs} figure references, {len(ids)} ids, {len(allseq)} key blocks, '
+          f'{len(glossary_entries(level))} glossary entries, {len(missing)} key terms still without a definition')
     for e in errs:
         print('ERROR', e)
     return not errs
@@ -236,6 +239,136 @@ def prep(level, files):
     return paths
 
 
+# ---------------------------------------------------------------- glossary and formulas
+# Tier 1 is SkilledTradesBC's own glossary: the level's exam-reference acronym list (glossary/tier1-l<N>.tsv) and the
+# program outline's Appendix B (glossary/tier1-outline.tsv), printed exactly as published. Tier 2 is every other key term
+# in the book: glossary/level<N>.tsv holds   term <TAB> definition, written for this book. glossary/formulas-l<N>.md is
+# the formula sheet. The build adds all three as the last chapter. --check reports Tier 2 terms with no definition yet.
+TIER1 = {'outline': 'SkilledTradesBC Program Outline, Appendix B Acronyms (pp. 247 to 248)'}
+
+
+def tsv(name):
+    f = HERE / 'glossary' / name
+    rows = []
+    if f.exists():
+        for i, ln in enumerate(f.read_text(encoding='utf-8').splitlines(), 1):
+            if ln.strip() and not ln.startswith('#'):
+                term, _, d = ln.partition('\t')
+                rows.append((term.strip(), d.strip(), i))
+    return rows
+
+
+def tier1(level):
+    """[(heading, rows)] for the SkilledTradesBC lists that apply to this level."""
+    out = []
+    lv = tsv(f'tier1-l{level}.tsv')
+    if lv:
+        out.append((f'SkilledTradesBC Level {level} exam reference acronyms (January 1, 2023)', lv))
+    out.append((TIER1['outline'], tsv('tier1-outline.tsv')))
+    return out
+
+
+def tier1_keys(level):
+    keys = set()
+    for _, rows in tier1(level):
+        for t, d, _ in rows:
+            keys.add(t.lower())
+            keys.add(d.lower())
+    return keys
+
+
+def key_terms(level):
+    out = {}
+    for f in sorted((HERE / f'level{level}' / 'src').glob('*.md')):
+        sec = None
+        for ln in f.read_text(encoding='utf-8').splitlines():
+            m = re.match(r'^#{1,3} .*\{#([\w-]+)\}', ln)
+            if m:
+                sec = m.group(1)
+            m = re.match(r'\*\*Key terms:\*\*\s*(.+)', ln)
+            if m:
+                for t in re.split(r',(?![^()]*\))', m.group(1)):
+                    t = t.strip().rstrip('.')
+                    if t and t.lower() not in out:
+                        out[t.lower()] = (t, sec)
+    return out
+
+
+def glossary_entries(level):
+    return {t.lower(): (t, d, i) for t, d, i in tsv(f'level{level}.tsv')}
+
+
+def tier2_terms(level):
+    """Key terms that Tier 1 does not already cover, by the term or its spelled-out meaning."""
+    t1 = tier1_keys(level)
+    return {k: v for k, v in key_terms(level).items() if k not in t1}
+
+
+def glossary_problems(level):
+    keys, rows = tier2_terms(level), glossary_entries(level)
+    errs = [f'glossary/level{level}.tsv:{i}: semicolon or dash character' for t, d, i in rows.values() if BANNED.search(t + d)]
+    errs += [f'glossary/level{level}.tsv:{i}: empty definition for {t}' for t, d, i in rows.values() if not d]
+    missing = sorted(v[0] for k, v in keys.items() if k not in rows)
+    return errs, missing
+
+
+def glossary_md(level, sec_page):
+    """The glossary chapter. sec_page(sec) gives the link target for a section id."""
+    keys = key_terms(level)
+    rows = {k: v for k, v in glossary_entries(level).items() if k not in tier1_keys(level)}
+    out = ['# Glossary and formulas {#glossary}', '',
+           'Tier 1 is the SkilledTradesBC glossary for this level, printed exactly as SkilledTradesBC publishes it. '
+           'Tier 2 is every other key term in this book, with a short definition and a link to the section that teaches it. '
+           'The formula sheet comes last.', '',
+           '## Tier 1: SkilledTradesBC glossary {#glossary-tier1}', '',
+           'These are the acronyms and abbreviations SkilledTradesBC uses on its exam reference materials and in the program outline. '
+           'They are reproduced as published, so a spelling here can differ from the wording used in the chapters.', '']
+    for n, (heading, t1rows) in enumerate(tier1(level), 1):
+        out += [f'### {heading} {{#glossary-tier1-{n}}}', '', '::: {.gl-table}', '', '| Term | Meaning |', '|---|---|']
+        out += [f'| {t} | {d} |' for t, d, _ in sorted(t1rows, key=lambda r: r[0].lower())]
+        out += ['', ':::', '']
+    out += ['## Tier 2: Textbook terms {#glossary-terms}', '']
+    letter = None
+    for k in sorted(rows, key=lambda k: re.sub(r'[^a-z0-9]', '', k) or k):
+        term, d, _ = rows[k]
+        first = (re.sub(r'[^A-Za-z0-9]', '', term)[:1] or '#').upper()
+        if first.isdigit():
+            first = '0 to 9'
+        if first != letter:
+            letter = first
+            out += [f'### {letter} {{#glossary-{re.sub(r"[^a-z0-9]", "", letter.lower())}}}', '']
+        sec = keys.get(k, (None, None))[1]
+        link = f' ([{sec.upper()}]({sec_page(sec)}))' if sec else ''
+        out += [f'**{term}**', f':   {d}{link}', '']
+    out += ['## Formula sheet {#glossary-formulas}', '',
+            'Every formula in this book, in the order the chapters teach it, with a link to the section that explains and works it.', '']
+    for sec, title, maths in formulas(level):
+        out += ['::: {.gl-form}', f'**{title}** ([{sec.split("-")[0].upper()}]({sec_page(sec)}))', '']
+        for m in maths:
+            out += ['$$' + m + '$$', '']
+        out += [':::', '']
+    return '\n'.join(out)
+
+
+def formulas(level):
+    """[(section id, heading text, [display formulas])] in book order."""
+    out = []
+    for f in sorted((HERE / f'level{level}' / 'src').glob('*.md')):
+        text = f.read_text(encoding='utf-8')
+        sec, title = None, None
+        for block in re.split(r'(^#{1,6} .*$)', text, flags=re.M):
+            m = re.match(r'^#{1,6} (.*?)\s*\{#([\w-]+)', block)
+            if m:
+                title, sec = m.group(1).strip(), m.group(2)
+                continue
+            found = [x.strip() for x in re.findall(r'\$\$(.+?)\$\$', block, flags=re.S)]
+            if found and sec:
+                if out and out[-1][0] == sec and out[-1][1] == title:
+                    out[-1][2].extend(found)
+                else:
+                    out.append((sec, title, found))
+    return out
+
 def chapters(level):
     root = HERE / f'level{level}'
     out, cur = [], None
@@ -308,20 +441,31 @@ def page(level, title, body, toc_html, prev_next, rel='../../..'):
 
 
 def render_scenes(level, force=False):
-    """Render each 3D scene a page uses to level<N>/figs3d/<scene>.png for print, Word and the poster."""
+    """Render each 3D scene a page uses at twice screen resolution (3200 x 2000) to .render/level<N>/<scene>.png,
+    then save it as a quality 90 progressive JPEG in level<N>/figs3d/ for the web poster, print and Word."""
+    from PIL import Image
     root = HERE / f'level{level}'
     out = root / 'figs3d'
     out.mkdir(exist_ok=True)
-    engine = max((HERE / '3d' / f).stat().st_mtime for f in ('tb3d.js', 'parts.js', 'eparts.js'))
-    jobs = []
+    master = HERE / '.render' / f'level{level}'
+    master.mkdir(parents=True, exist_ok=True)
+    engine = max((HERE / '3d' / f).stat().st_mtime for f in ('tb3d.js', 'parts.js', 'eparts.js', 'shot.cjs'))
+    jobs, names = [], []
     for f in sorted((root / 'src').glob('*.md')):
         for scene, mode in re.findall(r'scene=([\w-]+)(?:\s+mode=([\w-]+))?', f.read_text(encoding='utf-8')):
             js = HERE / '3d' / 'scenes' / f'{scene}.js'
-            png = out / f'{scene}{"-" + mode if mode else ""}.png'
-            if force or not png.exists() or png.stat().st_mtime < max(js.stat().st_mtime, engine):
+            name = f'{scene}{"-" + mode if mode else ""}'
+            png, jpg = master / f'{name}.png', out / f'{name}.jpg'
+            names.append(name)
+            if force or not jpg.exists() or jpg.stat().st_mtime < max(js.stat().st_mtime, engine):
                 jobs.append(f'{scene}={png}' + (f'@{mode}' if mode else ''))
-    if jobs:
-        subprocess.run(['node', str(HERE / '3d' / 'shot.cjs'), '--batch', *sorted(set(jobs))], check=True, cwd=HERE)
+    jobs = sorted(set(jobs))
+    for i in range(0, len(jobs), 12):
+        subprocess.run(['node', str(HERE / '3d' / 'shot.cjs'), '--batch', *jobs[i:i + 12]], check=True, cwd=HERE)
+    for name in sorted(set(names)):
+        png, jpg = master / f'{name}.png', out / f'{name}.jpg'
+        if png.exists() and (not jpg.exists() or jpg.stat().st_mtime < png.stat().st_mtime):
+            Image.open(png).convert('RGB').save(jpg, quality=90, optimize=True, progressive=True)
 
 
 def build(level):
@@ -331,6 +475,16 @@ def build(level):
     # chapter pages
     for ch in chs:
         ch['files'] = prep(level, ch['files'])
+    sec_chapter = {}
+    for ch in chs:
+        for f in ch['files']:
+            for m in re.finditer(r'\{#([\w-]+)\}', f.read_text(encoding='utf-8')):
+                sec_chapter.setdefault(m.group(1), ch['id'])
+    gpage = HERE / f'level{level}' / '.prep' / 'zz-glossary.md'
+    gpage.write_text(glossary_md(level, lambda sec: f'{sec_chapter.get(sec, "index")}.html#{sec}'), encoding='utf-8')
+    gprint = HERE / f'level{level}' / '.prep' / 'zz-glossary-print.md'
+    gprint.write_text(glossary_md(level, lambda sec: f'#{sec}'), encoding='utf-8')
+    chs.append({'id': 'glossary', 'title': 'Glossary and formulas', 'files': [gpage], 'print': [gprint]})
     for i, ch in enumerate(chs):
         frag = to_html(ch['files'])
         frag = re.sub(r'<h1 id="[^"]+">.*?</h1>', '', frag, count=1, flags=re.S)
@@ -355,7 +509,7 @@ def build(level):
     (root / 'index.html').write_text(page(level, f'{lv} textbook', body, '<p class="tb-toc-h">Chapters</p><ol>' + ''.join(
         f'<li><a href="{c["id"]}.html">{html.escape(c["title"])}</a></li>' for c in chs) + '</ol>', ''), encoding='utf-8')
     # print book and PDF
-    allfiles = [f for ch in chs for f in ch['files']]
+    allfiles = [f for ch in chs for f in ch.get('print', ch['files'])]
     frag = to_html(allfiles, ['--toc', '--toc-depth=2', '--standalone', '--template', str(HERE / 'print-template.html'),
                               '-M', f'title=Refrigeration and Air Conditioning Mechanic: {lv}'])
     frag = frag.replace('<details class="box answers"><summary>Show answers</summary>', '<div class="box answers">').replace('</details>', '</div>')
@@ -370,7 +524,7 @@ def build_docx(level, files, out, lv):
     tmp = Path(tempfile.mkdtemp())
     (tmp / 'figs').mkdir()
     for s in (HERE / f'level{level}' / 'figs').glob('*.svg'):
-        subprocess.run(['rsvg-convert', '-w', '1600', '-b', 'white', str(s), '-o', str(tmp / 'figs' / (s.stem + '.png'))], check=True)
+        subprocess.run(['rsvg-convert', '-w', '2400', '-b', 'white', str(s), '-o', str(tmp / 'figs' / (s.stem + '.png'))], check=True)
     shutil.copytree(HERE / f'level{level}' / 'figs3d', tmp / 'figs3d')
     (tmp / 'src').mkdir()
     for f in files:

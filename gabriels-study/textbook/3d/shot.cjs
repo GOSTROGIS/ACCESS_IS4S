@@ -16,7 +16,7 @@ const types = { '.js': 'text/javascript', '.html': 'text/html', '.css': 'text/cs
   const port = srv.address().port;
   const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   for (const { scene, out, w, h, mode } of jobs) {
-    const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
+    const p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: +(process.env.TB_SCALE || 2) });
     p.on('console', m => { if (m.type() === 'error' && !/404/.test(m.text())) console.error(scene, 'console:', m.text()); });
     p.on('pageerror', e => console.error(scene, 'pageerror:', e.message));
     await p.goto(`http://localhost:${port}/gabriels-study/textbook/3d/render.html?render=1&scene=${scene}${mode ? '&mode=' + mode : ''}`);
