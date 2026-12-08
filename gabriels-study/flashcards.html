@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../brand/site.css">
 <link rel="stylesheet" href="../brand/access-project.css">
 <link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "./textbook/vendor/three/three.module.min.js", "three/addons/": "./textbook/vendor/three/addons/" } }</script>
 </head>
 <body>
 <header class="site-head">
@@ -62,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function next() {
     const d = due();
     const card = document.getElementById('f-card'), act = document.getElementById('f-actions');
+    if (window.Study3D) window.Study3D.clear(card);
     card.textContent = ''; act.textContent = ''; shown = false;
     if (!d.length) {
       card.append(el('p', { class: 'prompt', text: 'All cards for this session are done.' }));
@@ -77,6 +80,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function show() {
     if (shown) return; shown = true;
     document.getElementById('f-card').append(el('p', { text: current.def }));
+    const sc = window.Study3D && window.Study3D.forTerm(current);
+    if (sc) window.Study3D.button(document.getElementById('f-card'), sc);
     const act = document.getElementById('f-actions'); act.textContent = '';
     const knew = el('button', { class: 'btn', type: 'button', text: 'I knew it' });
     const miss = el('button', { class: 'btn', type: 'button', text: 'I missed it' });
@@ -108,5 +113,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </footer>
 <script src="levels.js" data-needs="terms"></script>
 <script src="study.js"></script>
+<script src="scene-map.js"></script>
 </body>
 </html>

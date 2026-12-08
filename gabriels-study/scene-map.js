@@ -21,7 +21,7 @@
     B7: [['b7-sling-angle', ['sling', 'rigging', 'lift', 'angle', 'hoist']]],
     B8: [['b8-bas-network', ['bas', 'building automation', 'network', 'controller', 'sensor']]],
     C1: [['c1-heating-curve', ['latent', 'sensible', 'boil', 'melt', 'saturat', 'superheat', 'subcool', 'state']], ['c1-heat-transfer', ['conduction', 'convection', 'radiation', 'heat transfer']],
-      ['c1-pressure-scales', ['psig', 'psia', 'kpa', 'absolute', 'atmospher', 'vacuum', 'pressure']], ['c1-offsets', ['offset', 'travel']], ['c1-pipe-measurements', ['pipe size', 'outside diameter', 'nominal', 'od']]],
+      ['c1-pressure-scales', ['psig', 'psia', 'kpa', 'absolute', 'atmospher', 'vacuum', 'pressure']], ['c1-offsets', ['offset', 'travel']], ['c1-pipe-measurements', ['pipe size', 'outside diameter', 'nominal']]],
     C2: [['c2-ortho-to-iso', ['isometric', 'orthographic', 'view', 'projection']], ['c2-line-types', ['line', 'dashed', 'hidden', 'centre line', 'center line']]],
     C3: [['c3-safety-groups', ['safety group', 'a1', 'a2l', 'a3', 'b1', 'b2', 'toxic', 'flammab']], ['c3-refrigerant-numbering', ['number', 'blend', 'zeotrop', 'azeotrop', 'series', 'glide']]],
     C7: [['c7-thread-tape', ['thread', 'tape', 'sealant', 'npt', 'clockwise']]],
@@ -34,7 +34,7 @@
       ['e1-single-phase-3wire', ['240', '120', 'neutral', 'single-phase', 'single phase']], ['e1-wye-delta', ['wye', 'delta', 'three-phase', '3-phase', 'three phase']],
       ['e1-control-transformer', ['transformer', '24 v', '24v', 'primary', 'secondary']], ['e1-relay-wiring', ['relay', 'contactor', 'coil', 'contacts']]],
     E2: [['e2-ladder-cooling', ['ladder', 'diagram', 'schematic', 'rung']], ['e2-voltage-test', ['test', 'tester', 'meter', 'live', 'dead']]],
-    E3: [['e3-single-phase-motors', ['psc', 'capacitor', 'split', 'shaded', 'motor']], ['e3-potential-relay', ['potential relay', 'start relay', 'start capacitor']],
+    E3: [['e3-single-phase-motors', ['psc', 'capacitor', 'split', 'shaded', 'motor']], ['e3-potential-relay', ['potential relay', 'potential', 'start relay', 'start capacitor']],
       ['e3-winding-resistance', ['winding', 'common', 'start winding', 'run winding', 'ohm']], ['e3-start-stop', ['start-stop', 'start/stop', 'stop button', 'holding', 'seal-in', 'three-wire']]],
     E4: [['e4-thermostat-wiring', ['thermostat', 'terminal', 'r ', 'y ', 'g ', 'w ', 'c wire', '24']], ['e4-pressure-differential', ['differential', 'cut-in', 'cut-out', 'pressure control', 'pressure switch', 'oil']]],
     F1: [['f1-heat-pump', ['heat pump', 'reversing', 'defrost', 'heating mode']]],
@@ -83,8 +83,24 @@
       try { const mod = await load(); live = await mod.mount(host, scene, {}); }
       catch (err) { console.error(err); host.hidden = true; b.textContent = 'See it in 3D'; b.disabled = true; }
     });
+    b._destroy = () => { if (live) { live.destroy(); live = null; } };
     card.append(b, host);
     return b;
   }
-  window.Study3D = { pick, button, map: M, topic: t => TOPIC[t] || null };
+  // a flashcard term has only its line, so it gets a scene only when its words point to one of that line's scenes
+  function forTerm(t) {
+    if (window.RACLEVEL && window.RACLEVEL !== 1) return null;
+    const text = (' ' + t.term + ' ' + t.def + ' ').toLowerCase();
+    let best = null, score = 0;
+    for (const c of Object.keys(M)) if (c[0] === t.line) for (const sc of M[c]) {
+      const name = ' ' + t.term.toLowerCase() + ' ';
+      const has = (str, w) => new RegExp('(^|[^a-z0-9])' + w.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(str);
+      const n = sc[1].reduce((a, w) => w.trim().length < 3 ? a : a + (has(text, w) ? 1 : 0) + (has(name, w) ? 2 : 0), 0);
+      if (n > score) { best = sc[0]; score = n; }
+    }
+    return score >= 2 ? best : null;
+  }
+  // give back the WebGL contexts of any open models before a page clears a box
+  const clear = root => root.querySelectorAll('.study-3d-btn').forEach(x => x._destroy && x._destroy());
+  window.Study3D = { pick, button, clear, map: M, topic: t => TOPIC[t] || null, forTerm };
 })();

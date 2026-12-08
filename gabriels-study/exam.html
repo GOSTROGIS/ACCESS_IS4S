@@ -91,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const score = Math.round(100 * right / paper.length);
     state.exams.push({ at: Date.now(), score, secs, byLine });
     save();
-    const out = document.getElementById('x-result'); out.textContent = '';
+    const out = document.getElementById('x-result'); if (window.Study3D) window.Study3D.clear(out); out.textContent = '';
     out.append(el('p', { class: 'verdict ' + (score >= 70 ? 'ok' : 'no'), text: score + '% · ' + (score >= 70 ? 'Pass' : 'Not yet: 70% needed') }),
                el('p', { text: right + ' right of ' + paper.length + ' in ' + fmt(secs) + '.' }));
     const tb = el('tbody');

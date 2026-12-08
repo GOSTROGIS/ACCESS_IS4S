@@ -55,6 +55,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pool = ALL.filter(inScope);
     document.getElementById('pool').textContent = pool.length + ' questions in this set.';
     const quiz = document.getElementById('quiz');
+    if (window.Study3D) window.Study3D.clear(quiz);
     quiz.textContent = '';
     for (const q of shuffle(pool).slice(0, 10)) {
       const card = el('div', { class: 'drill' }, [el('p', { class: 'section-note', text: q.c }), el('p', { class: 'prompt', text: q.q })]);
