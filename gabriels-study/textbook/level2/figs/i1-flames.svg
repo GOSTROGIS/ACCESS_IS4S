@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Complete and incomplete combustion and what the flame shows</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Reading the flame</text>
+<rect x="30" y="50" width="330" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="195" y="78" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#16338C">Complete combustion</text>
+<rect x="145" y="220" width="100" height="16" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<path d="M 165 220 Q 175 150 195 120 Q 215 150 225 220 Z" stroke="#4D7BD6" stroke-width="2" fill="#DDE8FF"/>
+<path d="M 181 220 Q 189 180 195 165 Q 201 180 209 220 Z" stroke="#16338C" stroke-width="1" fill="#4D7BD6"/>
+<text x="50" y="270" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Enough air, well mixed.</text>
+<text x="50" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Sharp blue inner cone,</text>
+<text x="50" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">quiet and stable.</text>
+<text x="50" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Products: CO2, water vapour,</text>
+<text x="50" y="342" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">nitrogen, excess oxygen.</text>
+<rect x="375" y="50" width="330" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="540" y="78" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Incomplete combustion</text>
+<rect x="490" y="220" width="100" height="16" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<path d="M 500 220 Q 490 140 530 96 Q 580 130 580 220 Z" stroke="#E8A020" stroke-width="2" fill="#FFEBB2"/>
+<circle cx="520" cy="118" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="1"/>
+<circle cx="534" cy="113" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="1"/>
+<circle cx="548" cy="108" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="1"/>
+<circle cx="562" cy="103" r="4" fill="#1A1512" stroke="#1A1512" stroke-width="1"/>
+<text x="395" y="270" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Too little air, poor mixing,</text>
+<text x="395" y="288" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">a cold surface, or flue</text>
+<text x="395" y="306" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">gases drawn back in.</text>
+<text x="395" y="324" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Lazy yellow flame, soot,</text>
+<text x="395" y="342" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">carbon monoxide (CO).</text>
+</svg>

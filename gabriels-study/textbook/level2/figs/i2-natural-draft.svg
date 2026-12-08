@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Natural draft: a column of hot flue gas is lighter than the same column of outdoor air</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Natural draft and stack effect</text>
+<rect x="300" y="60" width="60" height="290" rx="6" fill="#FAE8E9" stroke="#1A1512" stroke-width="3"/>
+<line x1="330" y1="320" x2="330" y2="294" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="330" y1="280" x2="330" y2="254" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="330" y1="240" x2="330" y2="214" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="330" y1="200" x2="330" y2="174" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="330" y1="160" x2="330" y2="134" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="330" y1="120" x2="330" y2="94" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<text x="330" y="52" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">hot, light flue gas rises</text>
+<rect x="240" y="350" width="180" height="60" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="330" y="384" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">appliance</text>
+<line x1="120" y1="400" x2="236" y2="390" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="120" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#16338C">combustion air</text>
+<rect x="85" y="60" width="90" height="290" rx="6" fill="#DDE8FF" stroke="#625D58" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="130" y="210" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">same height</text>
+<text x="130" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">of cold</text>
+<text x="130" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">outdoor air</text>
+<line x1="380" y1="60" x2="380" y2="350" stroke="#1A1512" stroke-width="1" marker-end="url(#arr1A1512)"/>
+<line x1="380" y1="350" x2="380" y2="60" stroke="#1A1512" stroke-width="1" marker-end="url(#arr1A1512)"/>
+<text x="388" y="210" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">h</text>
+<rect x="440" y="80" width="250" height="270" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="456" y="108" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Draft = h x g x</text>
+<text x="456" y="126" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">(outdoor density - flue density)</text>
+<text x="456" y="144" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512"></text>
+<text x="456" y="162" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Taller chimney: more draft</text>
+<text x="456" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Hotter flue gas: more draft</text>
+<text x="456" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Colder outdoors: more draft</text>
+<text x="456" y="216" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512"></text>
+<text x="456" y="234" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Mechanical draft uses a fan</text>
+<text x="456" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">when natural draft is not</text>
+<text x="456" y="270" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">enough or not wanted.</text>
+</svg>

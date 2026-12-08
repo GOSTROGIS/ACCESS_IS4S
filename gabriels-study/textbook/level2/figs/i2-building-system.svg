@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Exhaust equipment in a tight house can pull air down a chimney and spill flue gas</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The building as a system: negative pressure</text>
+<path d="M 60 140 L 360 50 L 660 140 L 660 380 L 60 380 Z" stroke="#1A1512" stroke-width="4" fill="#FFFFFF"/>
+<rect x="150" y="270" width="80" height="110" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="190" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">furnace</text>
+<rect x="176" y="60" width="28" height="210" rx="6" fill="#FAE8E9" stroke="#1A1512" stroke-width="2"/>
+<line x1="190" y1="90" x2="190" y2="120" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="190" y1="140" x2="190" y2="170" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="190" y1="190" x2="190" y2="220" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<text x="214" y="120" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">flue gas</text>
+<text x="214" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">pulled down</text>
+<line x1="190" y1="270" x2="260" y2="270" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<text x="270" y="262" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">spillage: CO</text>
+<rect x="366" y="200" width="68" height="40" rx="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="400" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">range hood</text>
+<line x1="400" y1="196" x2="400" y2="150" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<rect x="466" y="200" width="68" height="40" rx="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="500" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">clothes dryer</text>
+<line x1="500" y1="196" x2="500" y2="150" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<rect x="566" y="200" width="68" height="40" rx="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="600" y="224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">bath fan</text>
+<line x1="600" y1="196" x2="600" y2="150" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="500" y="140" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">air pushed out</text>
+<text x="470" y="320" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#D2181F">house goes negative</text>
+<text x="470" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">if no make-up air enters</text>
+<rect x="60" y="392" width="600" height="30" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="360" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Supply make-up and combustion air, and test for spillage with all exhaust equipment running.</text>
+</svg>

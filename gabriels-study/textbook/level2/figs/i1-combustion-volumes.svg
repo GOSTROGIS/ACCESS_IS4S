@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>One volume of natural gas needs about ten volumes of air and makes carbon dioxide, water vapour and nitrogen</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Burning 1 m³ of natural gas (methane)</text>
+<rect x="40" y="308" width="40" height="20" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<text x="60.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">1 CH4</text>
+<text x="110" y="260" font-family="Arial, Helvetica, sans-serif" font-size="28" text-anchor="middle" font-weight="bold" fill="#1A1512">+</text>
+<rect x="140" y="308" width="40" height="20" rx="2" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<rect x="140" y="286" width="40" height="20" rx="2" fill="#DDE8FF" stroke="#1A1512" stroke-width="1"/>
+<text x="160.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">2 O2</text>
+<rect x="190" y="308" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="286" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="264" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="242" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="220" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="198" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="176" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="190" y="154" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<text x="210.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">7.5 N2</text>
+<text x="165" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">about 9.5 volumes of air</text>
+<line x1="270" y1="260" x2="350" y2="260" stroke="#D2181F" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="310" y="248" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#D2181F">flame</text>
+<rect x="380" y="308" width="40" height="20" rx="2" fill="#B5B5B5" stroke="#1A1512" stroke-width="1"/>
+<text x="400.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">1 CO2</text>
+<rect x="440" y="308" width="40" height="20" rx="2" fill="#9FD0F0" stroke="#1A1512" stroke-width="1"/>
+<rect x="440" y="286" width="40" height="20" rx="2" fill="#9FD0F0" stroke="#1A1512" stroke-width="1"/>
+<text x="460.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">2 H2O</text>
+<rect x="500" y="308" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="286" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="264" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="242" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="220" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="198" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="176" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<rect x="500" y="154" width="40" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="1"/>
+<text x="520.0" y="348" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">7.5 N2</text>
+<text x="560" y="320" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#D2181F">+ heat</text>
+<rect x="30" y="374" width="660" height="36" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="360" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">CH4 + 2 O2  gives  CO2 + 2 H2O + heat.  Air is about 21% oxygen, so 2 / 0.21 = 9.5 volumes of air.</text>
+</svg>
