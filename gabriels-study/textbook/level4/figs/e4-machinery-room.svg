@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Refrigerant detection and ventilation in a machinery room</title><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Machinery room refrigerant detection (CSA B52)</text>
+<rect x="60" y="60" width="470" height="310" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="120" y="250" width="160" height="100" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="200.0" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">chiller</text>
+<text x="200.0" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">refrigerant system</text>
+<rect x="330" y="330" width="60" height="30" rx="3" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="322" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">detector, low</text>
+<text x="360" y="380" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">where a heavier-than-air leak collects</text>
+<circle cx="470" cy="100" r="26" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="470" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">fan</text>
+<text x="470" y="140" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">exhaust to outdoors</text>
+<circle cx="110" cy="100" r="12" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="130" y="104" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#D2181F">alarm inside</text>
+<rect x="530" y="230" width="12" height="100" rx="1" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="560" y="245" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">door</text>
+<circle cx="570" cy="280" r="12" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="590" y="284" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#D2181F">alarm at entrance</text>
+<rect x="560" y="300" width="30" height="24" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="598" y="317" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">fan switch: start only</text>
+<rect x="500" y="200" width="22" height="20" rx="2" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="492" y="196" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">inside switch</text>
+<line x1="360" y1="330" x2="470" y2="126" stroke="#FFBC00" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="360" y1="330" x2="122" y2="112" stroke="#FFBC00" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="570" y="70" width="130" height="60" rx="4" fill="#F0F4FF" stroke="#16338C" stroke-width="2"/>
+<text x="635" y="96" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#16338C">BAS</text>
+<text x="635" y="114" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">status and alarm</text>
+<line x1="390" y1="345" x2="640" y2="130" stroke="#16338C" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="360" y="404" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Actuates at not more than the OEL: sounds the alarm and starts the ventilation.</text>
+<text x="360" y="422" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">A2L and B2L: above 25% of LFL de-energizes the equipment in the room.</text>
+</svg>

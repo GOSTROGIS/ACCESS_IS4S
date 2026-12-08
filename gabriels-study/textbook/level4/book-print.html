@@ -30,6 +30,15 @@ techniques</a>
 <li><a href="#d1" id="toc-d1">D1 · Use communication techniques</a></li>
 <li><a href="#d2" id="toc-d2">D2 · Use mentoring techniques</a></li>
 </ul></li>
+<li><a href="#line-e" id="toc-line-e">Line E · Apply electrical
+concepts</a>
+<ul>
+<li><a href="#e2" id="toc-e2">E2 · Use electrical wiring diagrams and
+schematics</a></li>
+<li><a href="#e3" id="toc-e3">E3 · Apply motor and motor control
+theory</a></li>
+<li><a href="#e4" id="toc-e4">E4 · Select control systems</a></li>
+</ul></li>
 <li><a href="#glossary" id="toc-glossary">Glossary and formulas</a>
 <ul>
 <li><a href="#glossary-tier1" id="toc-glossary-tier1">Tier 1:
@@ -793,6 +802,791 @@ independence.</p>
 </section>
 </section>
 </section>
+<section id="line-e" class="level1">
+<h1>Line E · Apply electrical concepts</h1>
+<p>Line E brings the electrical work of Levels 1 to 3 together on bigger
+equipment. E2 is troubleshooting circuits that are built from several
+simpler ones: duct heaters, condensing units, fan coils and damper
+controls. E3 covers the three phase starters that limit starting current
+on large motors, ECM testing, and imbalance testing. E4 covers the
+monitoring devices that protect people: refrigerant detectors,
+combustible gas and CO₂ detection, and the instruments and interfaces
+that feed a control system.</p>
+<p>Every procedure here is done with the power locked out unless a live
+measurement is required, and live measurements are made with the right
+PPE and a meter rated for the circuit, as in Level 1 Line A.</p>
+<section id="e2" class="level2">
+<h2>E2 · Use electrical wiring diagrams and schematics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>break a complex schematic into its power circuits, control circuits
+and building blocks</li>
+<li>describe the components and circuits of electric duct heaters,
+condensing units and indoor fan coil units</li>
+<li>describe damper motor controls, including balancing circuits and
+sensing devices</li>
+<li>apply a systematic procedure to troubleshoot a complex circuit</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> building block, power circuit, control
+circuit, duct heater, sequencer, airflow switch, automatic reset limit,
+manual reset limit, fan coil unit, damper actuator, floating control,
+balancing circuit, half-split method</p>
+</div>
+<section id="e2-blocks" class="level3">
+<h3>Reading a complex schematic</h3>
+<p>A complex schematic is a set of simple circuits that depend on each
+other. Read it in this order:</p>
+<ol type="1">
+<li><strong>Find the power circuits.</strong> The line voltage that
+feeds the loads: heater elements, compressor, fan motors. Note the
+disconnect, the fuses or breakers, and the contacts that switch each
+load.</li>
+<li><strong>Find the control circuits.</strong> Usually the 24 V
+transformer secondary, or a line voltage control circuit. Each rung is a
+building block: a set of switches in series ending in a coil, a heater
+or a control input.</li>
+<li><strong>Find the relationships.</strong> Which coil closes which
+contact, and where those contacts are. A relay coil in one rung often
+enables a load in another. Interlocks, such as a fan proving switch, tie
+one block to the next.</li>
+<li><strong>Write the sequence of operation.</strong> On a call for heat
+or cooling, what happens first, second and third. If you can write the
+sequence, you can troubleshoot it.</li>
+</ol>
+</section>
+<section id="e2-duct" class="level3">
+<h3>Electric duct heaters</h3>
+<p>An electric duct heater puts resistance elements in the air
+stream.</p>
+<ul>
+<li><strong>Components</strong>: heating elements in stages, contactors
+or sequencers that switch them, an airflow switch that proves air is
+moving, an automatic reset limit that opens on high temperature and
+resets when it cools, and a manual reset limit (or fusible link) as the
+backup that must be reset or replaced by hand.</li>
+<li><strong>Power circuit</strong>: line voltage through the heater’s
+fusing to each stage, through the contactor or sequencer contacts,
+through the limits, to the element.</li>
+<li><strong>Control circuit</strong>: the call for heat passes through
+the airflow switch before it can energize the stage contactors, so the
+heater cannot run without air.</li>
+</ul>
+<p>A tripped manual reset limit is a symptom, not the fault. Find why
+the element overheated (low airflow, a failed fan, a blocked filter, or
+a stuck contactor) before resetting it.</p>
+</section>
+<section id="e2-units" class="level3">
+<h3>Condensing units and fan coils</h3>
+<ul>
+<li><strong>Condensing unit</strong>: the power circuit feeds the
+compressor and condenser fan through the contactor. The control circuit
+runs the contactor coil through the safeties (high and low pressure
+controls, and any anti-short-cycle timer or board), with the crankcase
+heater on its own circuit.</li>
+<li><strong>Indoor fan coil unit</strong>: the power circuit feeds the
+blower motor (often an ECM) and any electric heat. The control circuit
+is the 24 V thermostat wiring through the control board, which sequences
+the blower, the cooling call to the condensing unit, and the heat.</li>
+</ul>
+<p>The two units are linked by the thermostat’s Y circuit and C, so a
+fault in one can look like a fault in the other. Measure at the unit
+that is not doing its job, then work back.</p>
+</section>
+<section id="e2-dampers" class="level3">
+<h3>Damper motor controls</h3>
+<p>Damper actuators position dampers for outdoor air, mixing and
+zoning.</p>
+<ul>
+<li><strong>Components</strong>: the actuator (two position, floating or
+proportional), its linkage or direct coupling, end switches, and the
+controller.</li>
+<li><strong>Balancing circuits</strong>: in older proportional controls
+a bridge (balancing) circuit compares the controller’s signal with a
+feedback potentiometer on the motor, and the motor turns until the two
+balance. Modern actuators do the same thing electronically, comparing a
+0 to 10 V or 4 to 20 mA input with their own position.</li>
+<li><strong>Sensing devices</strong>: thermostats and temperature
+sensors, mixed air sensors, CO₂ sensors for demand control ventilation,
+and pressure sensors.</li>
+</ul>
+</section>
+<section id="e2-procedure" class="level3">
+<h3>A systematic procedure</h3>
+<ol type="1">
+<li><strong>Get the complaint</strong> from the customer and verify it
+yourself.</li>
+<li><strong>Read the schematic and the sequence of operation</strong>
+for the unit in front of you.</li>
+<li><strong>Check the supply</strong>: line voltage at the unit and
+control voltage at the transformer.</li>
+<li><strong>Find where the sequence stops.</strong> Which load should be
+on and is not?</li>
+<li><strong>Split the circuit.</strong> Measure voltage at the middle of
+the rung that should be energized. Voltage present means the fault is
+past that point. No voltage means it is before. Keep halving until you
+find the open or failed part (the half-split method).</li>
+<li><strong>Find the cause</strong> of the failure, not just the failed
+part.</li>
+<li><strong>Repair, then test the whole sequence</strong>, and record
+what you found.</li>
+</ol>
+<figure id="fig:e2-blocks">
+<img src="figs/e2-blocks.svg" style="width:95.0%"
+alt="A complex schematic broken into building blocks: the power circuit, the 24 V control circuit, and the interlocks that link them, with the half-split method marked on the heat rung." />
+<figcaption aria-hidden="true">A complex schematic broken into building
+blocks: the power circuit, the 24 V control circuit, and the interlocks
+that link them, with the half-split method marked on the heat
+rung.</figcaption>
+</figure>
+<figure id="fig:e2-blocks-3d">
+<img src="figs3d/l4e-duct-heat.jpg" style="width:100.0%"
+data-scene="l4e-duct" data-mode="heat"
+alt="An electric duct heater in 3D. Switch between normal heating and a low-airflow fault and watch the airflow switch, the limits and the stages." />
+<figcaption aria-hidden="true">An electric duct heater in 3D. Switch
+between normal heating and a low-airflow fault and watch the airflow
+switch, the limits and the stages.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>In what order do you read a complex schematic?</li>
+<li>What does an airflow switch prevent on a duct heater?</li>
+<li>A duct heater’s manual reset limit has tripped. What do you do
+before resetting it?</li>
+<li>What does a balancing circuit compare?</li>
+<li>Describe the half-split method.</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. Power circuits, control circuits, the
+relationships between them, then write the sequence of operation. 2. The
+heater running without air moving. 3. Find why the element overheated:
+low airflow, a failed fan, a blocked filter or a stuck contactor. 4. The
+controller’s signal with the motor’s position feedback. 5. Measure in
+the middle of the rung that should be energized, then halve the section
+that has the fault until the failed part is found.</p>
+</div>
+</section>
+</section>
+<section id="e3" class="level2">
+<h2>E3 · Apply motor and motor control theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe part winding, autotransformer, primary resistor and wye
+delta starters</li>
+<li>calculate the starting current with a reduced voltage or part
+winding starter</li>
+<li>describe interlocked circuits for multiple motors</li>
+<li>test an ECM: power, communication and windings</li>
+<li>calculate voltage and current imbalance</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> reduced voltage starting, part winding
+starter, autotransformer starter, primary resistor starter, wye delta
+starter, open transition, closed transition, locked rotor current,
+interlock, ECM, motor control module, motor module, communication
+signal, phase to phase test, voltage imbalance, current imbalance</p>
+</div>
+<section id="e3-why" class="level3">
+<h3>Why limit starting current</h3>
+<p>An induction motor started across the line draws its locked rotor
+current, typically several times its full load current, until it comes
+up to speed. On a large compressor or fan that dip in voltage disturbs
+other equipment, and the supply utility may limit it. A <strong>reduced
+voltage</strong> or <strong>part winding</strong> starter starts the
+motor in steps. The cost is less starting torque, so the method has to
+suit the load.</p>
+</section>
+<section id="e3-pw" class="level3">
+<h3>Part winding starters</h3>
+<ul>
+<li><strong>Purpose and operation.</strong> The motor has two identical
+windings (or windings split in a set ratio). The first contactor
+connects one winding to the line. After a short time delay, about one
+second in the manufacturers’ literature, the second contactor connects
+the other winding in parallel. It is <strong>closed transition</strong>:
+the motor is never disconnected from the line during the change.</li>
+<li><strong>Starting values.</strong> With a half winding, typical
+starting current is about 60 to 65% of the full winding locked rotor
+current, and starting torque about 50%, per Toshiba’s application guide
+and Copeland’s guide to starting semi-hermetic compressors. Copeland’s
+2/3 and 1/3 split winding draws about 75%.</li>
+<li><strong>Motor requirements.</strong> The motor must have the split
+winding. Many dual voltage 230/460 V motors can be part wound only at
+the lower voltage. Toshiba notes standard motors allow only one to two
+seconds on half the winding.</li>
+<li><strong>Motor protection.</strong> In running, each contactor
+carries about half the motor full load current (Holland Industrial’s
+starter guide), so set the overloads from the starter manufacturer’s
+instructions for part winding. If the second contactor fails to close,
+the first winding carries the starting current until the overload trips,
+which can damage the motor.</li>
+</ul>
+</section>
+<section id="e3-rv" class="level3">
+<h3>Reduced voltage starters</h3>
+<ul>
+<li><strong>Autotransformer.</strong> An autotransformer with taps
+(commonly 50, 65 and 80%) supplies reduced voltage to the motor during
+starting, then the motor is switched to full voltage. Because the
+transformer also steps the current down on the line side, line current
+and starting torque both fall with the square of the tap. A 65% tap
+gives about 42% of the full voltage values. Schneider Electric’s starter
+data shows this pattern: 150, 250 and 380% of full load current on the
+50, 65 and 80% taps, against 600% for full voltage starting.</li>
+<li><strong>Primary resistor.</strong> Resistors in series with each
+line drop part of the voltage during starting, then are shorted out. The
+motor current falls in proportion to the voltage, and the torque with
+its square.</li>
+</ul>
+</section>
+<section id="e3-wd" class="level3">
+<h3>Wye delta starters</h3>
+<ul>
+<li><strong>Purpose and operation.</strong> A motor wound to run in
+delta is started in wye. Each winding then sees the line voltage divided
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>3</mn></msqrt><annotation encoding="application/x-tex">\sqrt{3}</annotation></semantics></math>,
+which is 58%. Starting current and torque drop to one third of the delta
+values, as Copeland and Schneider Electric describe. After a time delay
+the windings are reconnected in delta.</li>
+<li><strong>Motor requirements.</strong> The motor must be wound for
+delta running with all winding ends brought out (6 or 12 leads).
+Copeland marks suitable compressor motors on the nameplate.</li>
+<li><strong>Transition.</strong> The basic wye delta starter is open
+transition: the motor is briefly disconnected during the change. A
+closed transition starter adds a contactor and resistors to keep the
+windings energized.</li>
+</ul>
+</section>
+<section id="e3-interlocks" class="level3">
+<h3>Interlocked circuits</h3>
+<p>Where several motors work together, interlocks control their order
+and stop conflicts:</p>
+<ul>
+<li><strong>Sequence interlocks</strong>: a condenser fan, pump or tower
+must prove running before the compressor can start. An auxiliary contact
+on the first starter, or a flow or pressure switch, is wired in series
+with the next starter’s coil.</li>
+<li><strong>Mechanical and electrical interlocks</strong>: on a
+reversing starter, or the wye and delta contactors, the two contactors
+must never close together. A mechanical interlock between them and
+normally closed auxiliary contacts in each other’s coil circuits both
+prevent it.</li>
+<li><strong>Types of control</strong>: interlocks can be hard wired,
+through relays and timers, or in a PLC or building automation
+program.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1: starting current with each
+starter.</strong> A 460 V three phase motor draws 600 A locked rotor
+current when started across the line. Estimate the starting line current
+with a wye delta starter, an autotransformer on its 65% tap, and a part
+winding starter at a typical 65%. Find the voltage across each winding
+during the wye start. (Example values.)</p>
+<p>Step 1. Wye delta:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>600</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">600 \div 3 = 200</annotation></semantics></math>
+A, winding voltage
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>460</mn><mo>÷</mo><mn>1.732</mn><mo>=</mo><mn>265.6</mn></mrow><annotation encoding="application/x-tex">460 \div 1.732 = 265.6</annotation></semantics></math>
+V<br />
+Step 2. Autotransformer 65%:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.65</mn><mn>2</mn></msup><mo>×</mo><mn>600</mn><mo>=</mo><mn>253.5</mn></mrow><annotation encoding="application/x-tex">0.65^2 \times 600 = 253.5</annotation></semantics></math>
+A<br />
+Step 3. Part winding:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.65</mn><mo>×</mo><mn>600</mn><mo>=</mo><mn>390</mn></mrow><annotation encoding="application/x-tex">0.65 \times 600 = 390</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq=".65 x² × 600 ="
+data-label="autotransformer, A">
+<p><strong>On the calculator: autotransformer, A</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.65</span> <span
+class="k">x²</span> <span class="k">×</span> <span class="k">600</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">253.5</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.65</span> <span
+class="k">x²</span> <span class="k">×</span> <span class="k">600</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">253.5</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="460 ÷ 1.732 ="
+data-label="wye winding voltage, V">
+<p><strong>On the calculator: wye winding voltage, V</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">460</span> <span
+class="k">÷</span> <span class="k">1.732</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">265.5889145</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">460</span> <span
+class="k">÷</span> <span class="k">1.732</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">265.5889145</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 200 A, 254 A and 390 A. Starting
+torque drops too, to about one third, 42% and 50%. Check the load can
+still accelerate.</p>
+</div>
+</section>
+<section id="e3-ecm" class="level3">
+<h3>ECM motor testing</h3>
+<p>An ECM (electronically commutated motor) has two parts: the
+<strong>motor control module</strong>, which turns line voltage into the
+drive to the windings and reads the communication signal, and the
+<strong>motor module</strong> with its windings and rotor. Genteq’s
+procedure, in its ECM service guide and its diagnostics article, works
+in three steps.</p>
+<ul>
+<li><strong>Safety.</strong> Disconnect power before unplugging the
+connectors. Before opening the motor (removing the control from the
+motor module), wait at least five minutes for the internal capacitors to
+discharge. Do not run the motor without its blower wheel.</li>
+<li><strong>Line voltage.</strong> With the 5-pin plug off and the power
+restored, measure line voltage at the plug. It is present whenever the
+unit has power, without a thermostat call. Most ECMs accept ±10% of
+nominal. On dual voltage motors a jumper in the plug sets 120 V
+operation. Supplying the wrong voltage for the jumper can damage the
+control.</li>
+<li><strong>Communication verification.</strong> The 16-pin (or 4-pin)
+connector carries the signal from the system board, as 24 V thermostat
+taps, PWM or serial communication. Check that the programmed tap
+receives voltage on a call. Or connect a tester such as Genteq’s TECMate
+or TECINspect in place of the system harness, powered from 24 V AC. If
+the motor runs on the tester but not on the system, the fault is in the
+system, not the motor.</li>
+<li><strong>Windings.</strong> With the control separated, test the
+3-pin plug of the motor module. <strong>Phase to phase</strong>, pins
+1-2, 1-3 and 2-3, the readings must be under 20 Ω and within ±10% of
+each other. An open or a zero reading is a failed winding. <strong>To
+ground</strong>, each pin to the motor frame must read above 100 kΩ,
+normally open. Turn the shaft by hand: slight cogging is normal, binding
+is not.</li>
+<li><strong>OEM specifications.</strong> If the motor module passes,
+replace only the control module. If it fails, replace both. Use the
+replacement the equipment manufacturer specifies, because the module
+carries the system’s airflow program.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2: ECM winding check.</strong> The phase to
+phase readings on an ECM motor module are 6.1, 6.3 and 6.0 Ω, and all
+three pins read OL to the frame. Does the motor module pass? (Example
+readings.)</p>
+<p>Step 1. All under 20 Ω.<br />
+Step 2. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>6.1</mn><mo>+</mo><mn>6.3</mn><mo>+</mo><mn>6.0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>6.13</mn></mrow><annotation encoding="application/x-tex">(6.1 + 6.3 + 6.0) \div 3 = 6.13</annotation></semantics></math>
+Ω. Largest difference from the average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.3</mn><mo>−</mo><mn>6.13</mn><mo>=</mo><mn>0.17</mn></mrow><annotation encoding="application/x-tex">6.3 - 6.13 = 0.17</annotation></semantics></math>
+Ω, which is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.17</mn><mo>÷</mo><mn>6.13</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.7</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.17 \div 6.13 \times 100 = 2.7\%</annotation></semantics></math>,
+inside ±10%.<br />
+Step 3. OL to ground is above 100 kΩ.</p>
+<div class="keys" data-seq="( 6.3 × 3 ÷ ( 6.1 + 6.3 + 6 ) − 1 ) × 100 ="
+data-label="spread, %">
+<p><strong>On the calculator: spread, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">6.3</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">6.1</span> <span class="k">+</span> <span class="k">6.3</span>
+<span class="k">+</span> <span class="k">6</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.717391304</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">6.3</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">6.1</span> <span class="k">+</span> <span class="k">6.3</span>
+<span class="k">+</span> <span class="k">6</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.717391304</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the motor module passes. If the motor still
+does not run with good power and communication, replace the control
+module only.</p>
+</div>
+</section>
+<section id="e3-imbalance" class="level3">
+<h3>Voltage and current imbalance</h3>
+<p>The method is the one from Level 1: the maximum deviation from the
+average, divided by the average, times 100. At Level 4 it is used to
+decide where a problem is, and on larger motors with tighter limits.
+Always check the equipment manufacturer’s limits. Safety for the
+measurement is the same as any live three phase reading: rated meter and
+leads, PPE for the arc flash hazard, and measurements at the motor
+terminals or the starter load side.</p>
+<div class="example box">
+<p><strong>Worked example 3: imbalance on a 460 V motor.</strong> Line
+voltages read 462, 455 and 449 V. Line currents read 24.0, 22.5 and 23.1
+A. Find both imbalances. (Example readings.)</p>
+<p>Step 1. Voltage average 455.3 V. Maximum deviation 6.7 V (the 462 V
+leg). Imbalance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6.7</mn><mo>÷</mo><mn>455.3</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>1.46</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6.7 \div 455.3 \times 100 = 1.46\%</annotation></semantics></math><br />
+Step 2. Current average 23.2 A. Maximum deviation 0.8 A (the 24.0 A
+leg). Imbalance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>÷</mo><mn>23.2</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>3.45</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">0.8 \div 23.2 \times 100 = 3.45\%</annotation></semantics></math></p>
+<div class="keys"
+data-seq="( 462 × 3 ÷ ( 462 + 455 + 449 ) − 1 ) × 100 ="
+data-label="voltage imbalance, %">
+<p><strong>On the calculator: voltage imbalance, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">462</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">462</span> <span class="k">+</span> <span class="k">455</span>
+<span class="k">+</span> <span class="k">449</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.464128843</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">462</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">462</span> <span class="k">+</span> <span class="k">455</span>
+<span class="k">+</span> <span class="k">449</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.464128843</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys"
+data-seq="( 24 × 3 ÷ ( 24 + 22.5 + 23.1 ) − 1 ) × 100 ="
+data-label="current imbalance, %">
+<p><strong>On the calculator: current imbalance, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">24</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">24</span> <span class="k">+</span> <span class="k">22.5</span>
+<span class="k">+</span> <span class="k">23.1</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.448275862</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">24</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">24</span> <span class="k">+</span> <span class="k">22.5</span>
+<span class="k">+</span> <span class="k">23.1</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.448275862</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 1.46% voltage and 3.45% current. The current
+imbalance is more than twice the voltage imbalance, as expected. Roll
+the three leads one position at the motor: if the high current moves
+with the supply line, the supply is the problem, and if it stays with
+the motor lead, the motor is.</p>
+</div>
+<figure id="fig:e3-starters">
+<img src="figs/e3-starters.svg" style="width:95.0%"
+alt="Three phase starting methods compared: across the line, part winding, autotransformer and wye delta, with the starting current and torque from worked example 1." />
+<figcaption aria-hidden="true">Three phase starting methods compared:
+across the line, part winding, autotransformer and wye delta, with the
+starting current and torque from worked example 1.</figcaption>
+</figure>
+<figure id="fig:e3-starters-3d">
+<img src="figs3d/l4e-starter-wye.jpg" style="width:100.0%"
+data-scene="l4e-starter" data-mode="wye"
+alt="A wye delta and part winding starter in 3D. Switch between the wye start, the delta run and a part winding start and watch which contactors close." />
+<figcaption aria-hidden="true">A wye delta and part winding starter in
+3D. Switch between the wye start, the delta run and a part winding start
+and watch which contactors close.</figcaption>
+</figure>
+<figure id="fig:e3-ecm">
+<img src="figs/e3-ecm.svg" style="width:95.0%"
+alt="ECM testing in three steps: line voltage at the 5-pin plug, the communication signal on the 16-pin plug, and the winding tests on the motor module’s 3-pin plug. Worked example 2 values." />
+<figcaption aria-hidden="true">ECM testing in three steps: line voltage
+at the 5-pin plug, the communication signal on the 16-pin plug, and the
+winding tests on the motor module’s 3-pin plug. Worked example 2
+values.</figcaption>
+</figure>
+<figure id="fig:e3-ecm-3d">
+<img src="figs3d/l4e-ecm-power.jpg" style="width:100.0%"
+data-scene="l4e-ecm" data-mode="power"
+alt="An ECM blower motor in 3D. Switch between the line voltage check, the tester on the communication plug, and the winding test with the control module separated." />
+<figcaption aria-hidden="true">An ECM blower motor in 3D. Switch between
+the line voltage check, the tester on the communication plug, and the
+winding test with the control module separated.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why use a reduced voltage or part winding starter?</li>
+<li>What happens to current and torque in a wye start?</li>
+<li>Why is a part winding starter closed transition?</li>
+<li>How does line current change with an autotransformer tap?</li>
+<li>Why must the wye and delta contactors be interlocked?</li>
+<li>How long do you wait before opening an ECM, and why?</li>
+<li>What phase to phase readings pass an ECM motor module?</li>
+<li>A motor’s high current stays with the same motor lead when you roll
+the leads. Where is the problem?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. To limit the starting current and the
+voltage dip on the supply. 2. Both drop to one third of the delta
+values. 3. The first winding stays connected while the second is added,
+so the motor is never off the line. 4. It falls with the square of the
+tap. 5. Closing both together would short the supply. 6. At least five
+minutes, to let the internal capacitors discharge. 7. All under 20 Ω and
+within ±10% of each other. 8. In the motor.</p>
+</div>
+</section>
+</section>
+<section id="e4" class="level2">
+<h2>E4 · Select control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe electronic refrigerant monitoring: types, applications,
+operation and code requirements</li>
+<li>describe combustible gas and CO₂ detection</li>
+<li>select control point instrumentation, including flow meters and
+communication interface devices</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> refrigerant detector, occupational
+exposure limit (OEL), machinery room, lower flammability limit (LFL),
+combustible gas detector, CO₂ sensor, flow meter, communication
+interface device, gateway, BACnet</p>
+</div>
+<section id="e4-refrigerant" class="level3">
+<h3>Electronic refrigerant monitoring</h3>
+<p>A refrigerant monitor samples the air continuously and acts when the
+refrigerant concentration reaches a set point.</p>
+<ul>
+<li><strong>Types.</strong> Fixed monitors with one or more sensing
+points, or aspirating monitors that draw air from several points through
+tubing to one sensor. Sensor technologies differ in what gases they
+respond to, so the sensor must be chosen for the refrigerant in the
+room.</li>
+<li><strong>Applications.</strong> The monitor drives an
+<strong>alarm</strong>, <strong>interlocks</strong> with equipment
+(starting the ventilation, and for flammable refrigerants shutting
+equipment down), <strong>communicates</strong> its status to the
+building automation system, and is <strong>located</strong> where
+leaking refrigerant will collect: low for refrigerants heavier than
+air.</li>
+<li><strong>Code and regulations.</strong> CSA B52, the Mechanical
+Refrigeration Code, as summarized in ABSA’s guide to its 2023 edition,
+requires a refrigerant vapour detector in a machinery room for
+refrigerants other than ammonia. It is located where refrigerant from a
+leak is most likely to concentrate, actuates at a value not greater than
+the refrigerant’s occupational exposure limit (OEL) or a consistent
+toxicity measure, and sounds an audible alarm and starts mechanical
+ventilation. For A2L and B2L refrigerants, detection above 25% of the
+lower flammability limit (LFL), or the detector’s upper limit if lower,
+must automatically de-energize the equipment in the machinery room. Fan
+switches are installed inside and outside the machinery room, and the
+outside switch can start but not stop the ventilation.</li>
+<li><strong>Manufacturer’s specifications.</strong> Install, calibrate
+and bump test as the monitor’s manufacturer requires, and set the alarm
+levels the code and the design require for the refrigerant in use. A
+detector that has not been tested is not protection.</li>
+</ul>
+</section>
+<section id="e4-other" class="level3">
+<h3>Other safety monitoring devices</h3>
+<ul>
+<li><strong>Combustible gas detection.</strong> Detectors for natural
+gas, propane and flammable refrigerants alarm at a percentage of the
+lower flammability limit, well below the point where the mixture could
+ignite. They are placed high for natural gas, which is lighter than air,
+and low for propane, which is heavier.</li>
+<li><strong>CO₂.</strong> Carbon dioxide displaces oxygen and is toxic
+at high concentration. CO₂ detection is used in rooms with CO₂ (R-744)
+refrigeration systems, and CO₂ sensors are also used at lower ranges to
+control ventilation by occupancy.</li>
+</ul>
+</section>
+<section id="e4-instruments" class="level3">
+<h3>Control point instrumentation</h3>
+<p>Each point a control system reads or drives needs an instrument
+chosen for what is measured, its range and accuracy, and the signal the
+controller accepts.</p>
+<ul>
+<li><strong>Flow meters.</strong> Common types include differential
+pressure (orifice plate or venturi, with the flow following the square
+root of the pressure drop), magnetic (for conductive liquids such as
+water and glycol, no moving parts), ultrasonic (clamp-on or inline), and
+turbine or paddle meters. Each has a required straight run of pipe
+before and after it, from its manufacturer.</li>
+<li><strong>Communication interface devices.</strong> Gateways and
+interface modules connect equipment controllers to the building
+automation system: translating an equipment protocol to BACnet or
+Modbus, for example, so a chiller, a VFD or a refrigerant monitor can be
+read and alarmed centrally.</li>
+<li><strong>Applications and operation.</strong> Match the signal (0 to
+10 V, 4 to 20 mA, resistance, pulse or a network protocol) to the
+controller input, and confirm the point reads correctly when
+commissioned.</li>
+</ul>
+<figure id="fig:e4-machinery-room">
+<img src="figs/e4-machinery-room.svg" style="width:95.0%"
+alt="A refrigeration machinery room with its refrigerant detector placed low, alarms inside and at the entrance, ventilation fans, the switches inside and outside, and the link to the building automation system." />
+<figcaption aria-hidden="true">A refrigeration machinery room with its
+refrigerant detector placed low, alarms inside and at the entrance,
+ventilation fans, the switches inside and outside, and the link to the
+building automation system.</figcaption>
+</figure>
+<figure id="fig:e4-machinery-room-3d">
+<img src="figs3d/l4e-machroom-normal.jpg" style="width:100.0%"
+data-scene="l4e-machroom" data-mode="normal"
+alt="The machinery room in 3D. Switch between normal operation and a leak, and watch the detector start the fans and the alarms." />
+<figcaption aria-hidden="true">The machinery room in 3D. Switch between
+normal operation and a leak, and watch the detector start the fans and
+the alarms.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Where is a refrigerant detector placed for a refrigerant heavier
+than air?</li>
+<li>At what level must a machinery room refrigerant detector actuate
+under CSA B52?</li>
+<li>What must the detector do when it actuates?</li>
+<li>What must happen when an A2L refrigerant exceeds 25% of the LFL in
+the machinery room?</li>
+<li>What can the fan switch outside the machinery room do?</li>
+<li>Name three types of flow meter.</li>
+<li>What does a gateway do?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. Low, where refrigerant from a leak will
+concentrate. 2. At a value not greater than the refrigerant’s OEL or a
+consistent toxicity measure. 3. Sound an audible alarm and start the
+mechanical ventilation. 4. The equipment in the machinery room must be
+automatically de-energized. 5. Start, but not stop, the ventilation. 6.
+Any three of: differential pressure, magnetic, ultrasonic, turbine or
+paddle. 7. Translates an equipment’s protocol so the building automation
+system can read and alarm it.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know how to break a complex schematic
+into blocks and troubleshoot with the half-split method, duct heater
+limits and airflow switches, part winding, autotransformer and wye delta
+starting with their current and torque, interlocks, the ECM test
+sequence with the 20 Ω, ±10% and 100 kΩ criteria, voltage and current
+imbalance, CSA B52 refrigerant detector requirements, combustible gas
+and CO₂ detection, and the main types of flow meter.</p>
+</div>
+</section>
+</section>
+</section>
 <section id="glossary" class="level1">
 <h1>Glossary and formulas</h1>
 <p>Tier 1 is the SkilledTradesBC glossary for this level, printed
@@ -1072,6 +1866,11 @@ chapters.</p>
 Giving the speaker full attention, letting them finish, and repeating
 back what you understood. (<a href="#d1">D1</a>)
 </dd>
+<dt><strong>airflow switch</strong></dt>
+<dd>
+A switch that proves air is moving across a duct heater or coil before
+the heat can be energized. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>annex</strong></dt>
 <dd>
 Material at the back of a standard, such as the vent sizing tables in
@@ -1089,21 +1888,51 @@ href="#c3">C3</a>)
 Drawings marked up to show what was actually installed, including
 changes made on site. (<a href="#c5">C5</a>)
 </dd>
+<dt><strong>automatic reset limit</strong></dt>
+<dd>
+A high temperature limit that opens on overheating and closes again when
+it cools. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>autotransformer starter</strong></dt>
+<dd>
+A reduced voltage starter that starts a motor on an autotransformer tap,
+then switches it to full voltage. (<a href="#e3">E3</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-b" class="level3">
 <h3>B</h3>
 <dl>
+<dt><strong>BACnet</strong></dt>
+<dd>
+A standard communication protocol for building automation and control
+networks. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>balancing circuit</strong></dt>
+<dd>
+A circuit that compares a controller’s signal with a motor’s position
+feedback and drives the motor until they balance. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>branch circuit</strong></dt>
 <dd>
 The part of a wiring system between the final overcurrent device and the
 load, such as a motor. (<a href="#c3">C3</a>)
+</dd>
+<dt><strong>building block</strong></dt>
+<dd>
+One simple circuit, such as a rung ending in a coil, that a complex
+schematic is made from. (<a href="#e2">E2</a>)
 </dd>
 </dl>
 </section>
 <section id="glossary-c" class="level3">
 <h3>C</h3>
 <dl>
+<dt><strong>closed transition</strong></dt>
+<dd>
+A starter change-over in which the motor is never disconnected from the
+line. (<a href="#e3">E3</a>)
+</dd>
 <dt><strong>coaching</strong></dt>
 <dd>
 Helping a learner improve a skill on the job through practice, feedback
@@ -1115,10 +1944,25 @@ How a code is organized: scope, definitions, numbered sections and
 rules, tables, appendices or annexes, and an index. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>combustible gas detector</strong></dt>
+<dd>
+A detector that alarms at a percentage of a gas’s lower flammability
+limit. (<a href="#e4">E4</a>)
+</dd>
 <dt><strong>commissioning report</strong></dt>
 <dd>
 The record of a system’s checks, readings, settings and safety tests at
 start-up, used as a baseline for later service. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>communication interface device</strong></dt>
+<dd>
+A device that connects equipment controllers to a building automation
+system, often translating protocols. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>communication signal</strong></dt>
+<dd>
+The low voltage input that tells an ECM how to run: thermostat taps, PWM
+or serial communication. (<a href="#e3">E3</a>)
 </dd>
 <dt><strong>constructive feedback</strong></dt>
 <dd>
@@ -1130,10 +1974,25 @@ href="#d2">D2</a>)
 Motor service in which the motor can run continuously under load. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>control circuit</strong></dt>
+<dd>
+The part of a circuit, often 24 V, that operates coils and controls
+rather than the loads. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>coordination</strong></dt>
 <dd>
 Agreeing with the other trades on who does what, where and when, so the
 work does not conflict. (<a href="#d1">D1</a>)
+</dd>
+<dt><strong>CO₂ sensor</strong></dt>
+<dd>
+A sensor that measures carbon dioxide, for safety detection or to
+control ventilation by occupancy. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>current imbalance</strong></dt>
+<dd>
+The maximum deviation of the three line currents from their average, as
+a percentage of the average. (<a href="#e3">E3</a>)
 </dd>
 <dt><strong>customer relations</strong></dt>
 <dd>
@@ -1146,6 +2005,11 @@ href="#d1">D1</a>)
 <section id="glossary-d" class="level3">
 <h3>D</h3>
 <dl>
+<dt><strong>damper actuator</strong></dt>
+<dd>
+A motor that positions a damper: two position, floating or proportional.
+(<a href="#e2">E2</a>)
+</dd>
 <dt><strong>definitions</strong></dt>
 <dd>
 The section of a code that gives words their meaning within that code.
@@ -1157,15 +2021,35 @@ Showing a skill: understanding who, what, where, when, why and how, then
 explaining, showing, encouraging and following up. (<a
 href="#d2">D2</a>)
 </dd>
+<dt><strong>duct heater</strong></dt>
+<dd>
+Electric resistance heating elements mounted in a duct, with limits and
+an airflow switch. (<a href="#e2">E2</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-f" class="level3">
 <h3>F</h3>
 <dl>
+<dt><strong>fan coil unit</strong></dt>
+<dd>
+An indoor unit with a blower and a coil, and often electric heat, run by
+a 24 V control board. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>feedback</strong></dt>
 <dd>
 Information about how work was done and what should change, given or
 received. (<a href="#d1">D1</a>)
+</dd>
+<dt><strong>floating control</strong></dt>
+<dd>
+Control that drives an actuator open or closed in small steps and stops
+it anywhere in between. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>flow meter</strong></dt>
+<dd>
+An instrument that measures the flow of a fluid, such as differential
+pressure, magnetic, ultrasonic or turbine types. (<a href="#e4">E4</a>)
 </dd>
 <dt><strong>full independence</strong></dt>
 <dd>
@@ -1182,6 +2066,11 @@ Table 44 or 45. (<a href="#c3">C3</a>)
 <section id="glossary-g" class="level3">
 <h3>G</h3>
 <dl>
+<dt><strong>gateway</strong></dt>
+<dd>
+A device that translates between communication protocols so equipment
+can be read by a building automation system. (<a href="#e4">E4</a>)
+</dd>
 <dt><strong>guided practice</strong></dt>
 <dd>
 The practice condition in which the apprentice performs the skill with
@@ -1192,6 +2081,11 @@ the mentor beside them. (<a href="#d2">D2</a>)
 <section id="glossary-h" class="level3">
 <h3>H</h3>
 <dl>
+<dt><strong>half-split method</strong></dt>
+<dd>
+Troubleshooting by measuring in the middle of a faulty circuit and
+halving the faulty section each time. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>handover</strong></dt>
 <dd>
 Turning a finished system over to the owner with its documents and
@@ -1207,6 +2101,16 @@ href="#d1">D1</a>)
 <dd>
 A refrigerant motor-compressor with the compressor and motor sealed in
 the same housing. (<a href="#c3">C3</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-i" class="level3">
+<h3>I</h3>
+<dl>
+<dt><strong>interlock</strong></dt>
+<dd>
+A connection that makes one device depend on another, such as a pump
+proving flow before a compressor starts. (<a href="#e3">E3</a>)
 </dd>
 </dl>
 </section>
@@ -1233,32 +2137,73 @@ matters. (<a href="#d2">D2</a>)
 The practice condition in which the apprentice performs the skill with
 the mentor nearby to help. (<a href="#d2">D2</a>)
 </dd>
+<dt><strong>locked rotor current</strong></dt>
+<dd>
+The current a motor draws when started across the line or stalled. (<a
+href="#e3">E3</a>)
+</dd>
 <dt><strong>locked rotor current rating</strong></dt>
 <dd>
 The current marked for a stalled motor or, where none is marked, six
 times its full load current rating under CEC Section 28. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>lower flammability limit (LFL)</strong></dt>
+<dd>
+The lowest concentration of a gas in air that can burn. (<a
+href="#e4">E4</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-m" class="level3">
 <h3>M</h3>
 <dl>
+<dt><strong>machinery room</strong></dt>
+<dd>
+A room that houses refrigeration machinery and meets the code
+requirements for ventilation, detection and construction. (<a
+href="#e4">E4</a>)
+</dd>
 <dt><strong>maintenance schedule</strong></dt>
 <dd>
 The list of maintenance tasks for a system with their intervals, and a
 log to record the work. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>manual reset limit</strong></dt>
+<dd>
+A backup high temperature limit that stays open until it is reset by
+hand. (<a href="#e2">E2</a>)
 </dd>
 <dt><strong>mentoring</strong></dt>
 <dd>
 Passing on the skills, knowledge and habits of the trade to an
 apprentice. (<a href="#d2">D2</a>)
 </dd>
+<dt><strong>motor control module</strong></dt>
+<dd>
+The electronic part of an ECM that turns line voltage into the drive for
+the windings and reads the communication signal. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>motor module</strong></dt>
+<dd>
+The part of an ECM with the windings and the rotor. (<a
+href="#e3">E3</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-o" class="level3">
 <h3>O</h3>
 <dl>
+<dt><strong>occupational exposure limit (OEL)</strong></dt>
+<dd>
+The concentration of a substance a worker can be exposed to over a
+working day without adverse effects. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>open transition</strong></dt>
+<dd>
+A starter change-over in which the motor is briefly disconnected from
+the line. (<a href="#e3">E3</a>)
+</dd>
 <dt><strong>operator manual</strong></dt>
 <dd>
 The manufacturer’s instructions for operating and maintaining a piece of
@@ -1280,10 +2225,30 @@ a percentage of the motor current. (<a href="#c3">C3</a>)
 <section id="glossary-p" class="level3">
 <h3>P</h3>
 <dl>
+<dt><strong>part winding starter</strong></dt>
+<dd>
+A starter that connects one part of a split motor winding, then the rest
+after a short time delay. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>phase to phase test</strong></dt>
+<dd>
+An ohmmeter test between each pair of motor winding leads, which should
+read nearly equal. (<a href="#e3">E3</a>)
+</dd>
 <dt><strong>positive reinforcement</strong></dt>
 <dd>
 Naming what was done well, so the learner keeps the habit. (<a
 href="#d2">D2</a>)
+</dd>
+<dt><strong>power circuit</strong></dt>
+<dd>
+The part of a circuit that carries current to the loads, such as heaters
+and motors. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>primary resistor starter</strong></dt>
+<dd>
+A reduced voltage starter with resistors in series with the motor lines
+during starting. (<a href="#e3">E3</a>)
 </dd>
 <dt><strong>proactive check-in</strong></dt>
 <dd>
@@ -1315,6 +2280,16 @@ facts. (<a href="#d1">D1</a>)
 The current marked on a refrigerant motor-compressor, used to size its
 wiring, protection and control. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>reduced voltage starting</strong></dt>
+<dd>
+Starting a motor at less than full voltage to limit the starting
+current. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>refrigerant detector</strong></dt>
+<dd>
+A device that senses refrigerant in the air and actuates alarms and
+ventilation at a set point. (<a href="#e4">E4</a>)
+</dd>
 <dt><strong>refrigerant motor-compressor</strong></dt>
 <dd>
 A refrigerant compressing section and motor as one appliance, covered by
@@ -1345,6 +2320,11 @@ apply to. (<a href="#c3">C3</a>)
 A refrigerant motor-compressor with the compressor and motor in separate
 housings joined together. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>sequencer</strong></dt>
+<dd>
+A time delay switch that brings electric heat stages on one after
+another. (<a href="#e2">E2</a>)
+</dd>
 <dt><strong>service factor</strong></dt>
 <dd>
 A multiplier on a motor’s rated horsepower giving the load it can carry
@@ -1362,6 +2342,16 @@ href="#c3">C3</a>)
 </dd>
 </dl>
 </section>
+<section id="glossary-v" class="level3">
+<h3>V</h3>
+<dl>
+<dt><strong>voltage imbalance</strong></dt>
+<dd>
+The maximum deviation of the three line voltages from their average, as
+a percentage of the average. (<a href="#e3">E3</a>)
+</dd>
+</dl>
+</section>
 <section id="glossary-w" class="level3">
 <h3>W</h3>
 <dl>
@@ -1369,6 +2359,11 @@ href="#c3">C3</a>)
 <dd>
 Registering equipment with its manufacturer so the warranty applies. (<a
 href="#c5">C5</a>)
+</dd>
+<dt><strong>wye delta starter</strong></dt>
+<dd>
+A starter that starts a delta-wound motor in wye, then reconnects it in
+delta. (<a href="#e3">E3</a>)
 </dd>
 </dl>
 </section>

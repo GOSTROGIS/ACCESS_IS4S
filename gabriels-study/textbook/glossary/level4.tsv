@@ -42,3 +42,42 @@ proactive check-in	Asking a learner how it is going before a problem comes up.
 project handover	The final communication on a job: the documents and the instruction session that turn the system over to the owner.
 questioning	Using open questions to get the story and closed questions to pin down facts.
 respectful workplace	A workplace free of harassment and discrimination, where people communicate with respect.
+airflow switch	A switch that proves air is moving across a duct heater or coil before the heat can be energized.
+automatic reset limit	A high temperature limit that opens on overheating and closes again when it cools.
+autotransformer starter	A reduced voltage starter that starts a motor on an autotransformer tap, then switches it to full voltage.
+BACnet	A standard communication protocol for building automation and control networks.
+balancing circuit	A circuit that compares a controller's signal with a motor's position feedback and drives the motor until they balance.
+building block	One simple circuit, such as a rung ending in a coil, that a complex schematic is made from.
+closed transition	A starter change-over in which the motor is never disconnected from the line.
+CO₂ sensor	A sensor that measures carbon dioxide, for safety detection or to control ventilation by occupancy.
+combustible gas detector	A detector that alarms at a percentage of a gas's lower flammability limit.
+communication interface device	A device that connects equipment controllers to a building automation system, often translating protocols.
+communication signal	The low voltage input that tells an ECM how to run: thermostat taps, PWM or serial communication.
+control circuit	The part of a circuit, often 24 V, that operates coils and controls rather than the loads.
+current imbalance	The maximum deviation of the three line currents from their average, as a percentage of the average.
+damper actuator	A motor that positions a damper: two position, floating or proportional.
+duct heater	Electric resistance heating elements mounted in a duct, with limits and an airflow switch.
+ECM	An electronically commutated motor: a motor control module that drives a permanent magnet motor module.
+fan coil unit	An indoor unit with a blower and a coil, and often electric heat, run by a 24 V control board.
+floating control	Control that drives an actuator open or closed in small steps and stops it anywhere in between.
+flow meter	An instrument that measures the flow of a fluid, such as differential pressure, magnetic, ultrasonic or turbine types.
+gateway	A device that translates between communication protocols so equipment can be read by a building automation system.
+half-split method	Troubleshooting by measuring in the middle of a faulty circuit and halving the faulty section each time.
+interlock	A connection that makes one device depend on another, such as a pump proving flow before a compressor starts.
+locked rotor current	The current a motor draws when started across the line or stalled.
+lower flammability limit (LFL)	The lowest concentration of a gas in air that can burn.
+machinery room	A room that houses refrigeration machinery and meets the code requirements for ventilation, detection and construction.
+manual reset limit	A backup high temperature limit that stays open until it is reset by hand.
+motor control module	The electronic part of an ECM that turns line voltage into the drive for the windings and reads the communication signal.
+motor module	The part of an ECM with the windings and the rotor.
+occupational exposure limit (OEL)	The concentration of a substance a worker can be exposed to over a working day without adverse effects.
+open transition	A starter change-over in which the motor is briefly disconnected from the line.
+part winding starter	A starter that connects one part of a split motor winding, then the rest after a short time delay.
+phase to phase test	An ohmmeter test between each pair of motor winding leads, which should read nearly equal.
+power circuit	The part of a circuit that carries current to the loads, such as heaters and motors.
+primary resistor starter	A reduced voltage starter with resistors in series with the motor lines during starting.
+reduced voltage starting	Starting a motor at less than full voltage to limit the starting current.
+refrigerant detector	A device that senses refrigerant in the air and actuates alarms and ventilation at a set point.
+sequencer	A time delay switch that brings electric heat stages on one after another.
+voltage imbalance	The maximum deviation of the three line voltages from their average, as a percentage of the average.
+wye delta starter	A starter that starts a delta-wound motor in wye, then reconnects it in delta.
