@@ -19,6 +19,7 @@ BOX_LABEL = {'safety': 'Safety', 'tip': 'Field tip', 'exam': 'Exam focus', 'exam
              'check': 'Check your understanding', 'answers': 'Answers', 'objectives': 'Objectives', 'keyterms': 'Key terms'}
 BANNED = re.compile('[;–—]')
 TITLES = {1: 'Level 1', 2: 'Level 2', 3: 'Level 3', 4: 'Level 4'}
+WEB_ONLY = False
 
 
 def pandoc_json(path):
@@ -395,7 +396,37 @@ def to_html(files, extra=()):
 
 
 def sub_toc(frag):
-    return re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', frag)
+    """The competency sections of a chapter: pandoc puts the id on the section that wraps each h2."""
+    return re.findall(r'<section id="([^"]+)" class="level2[^"]*">\s*<h2>(.*?)</h2>', frag)
+
+
+def sub_toc3(frag, sec):
+    """The topics inside one competency section, from the level3 sections that follow its h2."""
+    m = re.search(r'<section id="' + re.escape(sec) + r'" class="level2[^"]*">(.*?)(?=<section id="[^"]+" class="level2|\Z)', frag, re.S)
+    return re.findall(r'<section id="([^"]+)" class="level3[^"]*">\s*<h3>(.*?)</h3>', m.group(1)) if m else []
+
+
+def wrap_tables(frag):
+    """Put each content table in a scroll box so wide tables scroll on a phone instead of widening the page.
+    Calculator key tables are left alone: they have their own small-screen layout."""
+    out, pos = [], 0
+    for m in re.finditer(r'<table\b.*?</table>', frag, re.S):
+        out.append(frag[pos:m.start()])
+        before = frag[max(0, m.start() - 400):m.start()]
+        inside_keys = before.rfind('class="keys') > before.rfind('</div>')
+        out.append(m.group(0) if inside_keys else f'<div class="tb-scroll">{m.group(0)}</div>')
+        pos = m.end()
+    out.append(frag[pos:])
+    return ''.join(out)
+
+
+def toc_list(frag, href=''):
+    """A nested list: each competency, with its topics under it."""
+    out = []
+    for a, t in sub_toc(frag):
+        kids = ''.join(f'<li><a href="{href}#{b}">{u}</a></li>' for b, u in sub_toc3(frag, a))
+        out.append(f'<li><a href="{href}#{a}">{t}</a>' + (f'<ol>{kids}</ol>' if kids else '') + '</li>')
+    return ''.join(out)
 
 
 def page(level, title, body, toc_html, prev_next, rel='../../..'):
@@ -428,7 +459,8 @@ def page(level, title, body, toc_html, prev_next, rel='../../..'):
   </div>
 </header>
 <div class="wrap tb-layout">
-<nav class="tb-toc" aria-label="In this chapter">{toc_html}</nav>
+<nav class="tb-toc" aria-label="In this chapter"><details class="tb-toc-d" open><summary>Contents</summary>{toc_html}</details></nav>
+<script>(function(){{var d=document.querySelector('.tb-toc-d');if(d&&window.matchMedia('(max-width:768px)').matches)d.removeAttribute('open');}})();</script>
 <main class="tb-main">
 {body}
 {prev_next}
@@ -487,9 +519,9 @@ def build(level):
     chs.append({'id': 'glossary', 'title': 'Glossary and formulas', 'files': [gpage], 'print': [gprint]})
     for i, ch in enumerate(chs):
         frag = to_html(ch['files'])
-        frag = re.sub(r'<h1 id="[^"]+">.*?</h1>', '', frag, count=1, flags=re.S)
-        toc = '<p class="tb-toc-h">' + html.escape(ch['title']) + '</p><ol>' + ''.join(
-            f'<li><a href="#{a}">{t}</a></li>' for a, t in sub_toc(frag)) + '</ol><p><a href="index.html">All chapters</a></p>'
+        frag = re.sub(r'<h1[^>]*>.*?</h1>', '', frag, count=1, flags=re.S)
+        frag = wrap_tables(frag)
+        toc = '<p class="tb-toc-h">' + html.escape(ch['title']) + '</p><ol>' + toc_list(frag) + '</ol><p><a href="index.html">All chapters</a> · <a href="../index.html">All levels</a></p>'
         prv = f'<a class="btn" href="{chs[i-1]["id"]}.html">← {html.escape(chs[i-1]["title"])}</a>' if i else ''
         nxt = f'<a class="btn" href="{chs[i+1]["id"]}.html">{html.escape(chs[i+1]["title"])} →</a>' if i + 1 < len(chs) else ''
         pn = f'<nav class="tb-pn">{prv}<span></span>{nxt}</nav>'
@@ -499,6 +531,7 @@ def build(level):
     for ch in chs:
         frag = to_html(ch['files'])
         items = ''.join(f'<li><a href="{ch["id"]}.html#{a}">{t}</a></li>' for a, t in sub_toc(frag))
+        ch['sections'] = sub_toc(frag)
         cards.append(f'<article class="card gold"><h3><a href="{ch["id"]}.html">{html.escape(ch["title"])}</a></h3><ul class="tb-list">{items}</ul></article>')
     pdf = f'RAC-Mechanic-{lv.replace(" ", "-")}-Textbook.pdf'
     docx = f'RAC-Mechanic-{lv.replace(" ", "-")}-Textbook.docx'
@@ -507,7 +540,14 @@ def build(level):
             f'<p class="tb-dl"><a class="btn" href="{pdf}">Download PDF</a> <a class="btn" href="{docx}">Download Word (.docx)</a></p></section>'
             f'<section><h2>Chapters</h2><div class="grid">{"".join(cards)}</div></section>')
     (root / 'index.html').write_text(page(level, f'{lv} textbook', body, '<p class="tb-toc-h">Chapters</p><ol>' + ''.join(
-        f'<li><a href="{c["id"]}.html">{html.escape(c["title"])}</a></li>' for c in chs) + '</ol>', ''), encoding='utf-8')
+        f'<li><a href="{c["id"]}.html">{html.escape(c["title"])}</a></li>' for c in chs) + '</ol><p><a href="../index.html">All levels</a></p>', ''), encoding='utf-8')
+    (root / 'contents.json').write_text(json.dumps({'level': level, 'title': lv, 'pdf': pdf, 'docx': docx,
+        'chapters': [{'id': c['id'], 'title': c['title'], 'sections': [[a, re.sub('<[^>]+>', '', t)] for a, t in c.get('sections', [])]} for c in chs]},
+        ensure_ascii=False, indent=1), encoding='utf-8')
+    build_hub()
+    if WEB_ONLY:
+        print('built', len(chs), 'chapters (web only)')
+        return
     # print book and PDF
     allfiles = [f for ch in chs for f in ch.get('print', ch['files'])]
     frag = to_html(allfiles, ['--toc', '--toc-depth=2', '--standalone', '--template', str(HERE / 'print-template.html'),
@@ -518,6 +558,38 @@ def build(level):
     # DOCX
     build_docx(level, allfiles, root / docx, lv)
     print('built', len(chs), 'chapters')
+
+
+def build_hub():
+    """textbook/index.html: one card per level, each with its chapters and competencies, built from the levels' contents.json."""
+    levels = []
+    for n in sorted(TITLES):
+        f = HERE / f'level{n}' / 'contents.json'
+        if f.exists():
+            levels.append(json.loads(f.read_text(encoding='utf-8')))
+    secs = []
+    for L in levels:
+        n = L['level']
+        chs = ''.join(
+            f'<li><a href="level{n}/{c["id"]}.html">{html.escape(c["title"])}</a>'
+            + (f'<ol>' + ''.join(f'<li><a href="level{n}/{c["id"]}.html#{a}">{html.escape(t)}</a></li>' for a, t in c['sections']) + '</ol>' if c['sections'] and c['id'] != 'glossary' else '')
+            + '</li>' for c in L['chapters'])
+        L['chapters'] = [c for c in L['chapters'] if c['id'] != 'glossary'] + [c for c in L['chapters'] if c['id'] == 'glossary']
+        ncomp = sum(len(c['sections']) for c in L['chapters'] if c['id'] != 'glossary')
+        secs.append(f'<section class="tb-level" id="level{n}"><details class="tb-level-d"><summary><span class="tb-level-n">{n}</span>'
+                    f'<span class="tb-level-t"><strong>{html.escape(L["title"])} textbook</strong><span>{len(L["chapters"]) - 1} chapters · {ncomp} competencies</span></span></summary>'
+                    f'<p class="tb-dl"><a class="btn" href="level{n}/index.html">Read online</a> <a class="btn" href="level{n}/{L["pdf"]}">PDF</a> <a class="btn" href="level{n}/{L["docx"]}">Word</a></p>'
+                    f'<ol class="tb-hub-list">{chs}</ol></details></section>')
+    body = ('<section><p class="lede">One book for each level of the Refrigeration and Air Conditioning Mechanic program. Open a level to see its chapters '
+            'and every competency, then go straight to the one you want to review.</p></section>' + ''.join(secs))
+    nav = '<p class="tb-toc-h">Levels</p><ol>' + ''.join(f'<li><a href="#level{L["level"]}">{html.escape(L["title"])}</a></li>' for L in levels) + '</ol><p><a href="../index.html">Gabriel’s Study</a></p>'
+    t = page(1, 'Textbooks by level', body, nav, '', rel='../..')
+    t = t.replace('href="../textbook.css"', 'href="textbook.css"').replace('href="../3d/tb3d.css"', 'href="3d/tb3d.css"')
+    t = re.sub(r'<script type="importmap">.*?</script>\n<script type="module">.*?</script>\n<script src="../vendor/calc-kit.js" defer></script>\n<script src="../calc/live.js" defer></script>\n', '', t, flags=re.S)
+    t = t.replace('<a href="../../index.html?lv=1">← Gabriel’s Study, Level 1</a> · <a href="index.html">Textbook contents</a>', '<a href="../index.html">← Gabriel’s Study</a>')
+    t = t.replace('Refrigeration and Air Conditioning Mechanic · Level 1 textbook', 'Refrigeration and Air Conditioning Mechanic · Textbooks')
+    t = t.replace(' · RAC Mechanic Level 1 textbook', ' · RAC Mechanic')
+    (HERE / 'index.html').write_text(t, encoding='utf-8')
 
 
 def build_docx(level, files, out, lv):
@@ -544,7 +616,9 @@ if __name__ == '__main__':
     ap.add_argument('--level', type=int, default=1)
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--render', action='store_true', help='render 3D scenes for print before checking')
+    ap.add_argument('--web', action='store_true', help='build the web pages only, not the PDF and Word book')
     a = ap.parse_args()
+    WEB_ONLY = a.web
     if not a.check or a.render:
         render_scenes(a.level)
     ok = check(a.level)

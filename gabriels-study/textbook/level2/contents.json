@@ -1,0 +1,200 @@
+{
+ "level": 2,
+ "title": "Level 2",
+ "pdf": "RAC-Mechanic-Level-2-Textbook.pdf",
+ "docx": "RAC-Mechanic-Level-2-Textbook.docx",
+ "chapters": [
+  {
+   "id": "line-b",
+   "title": "Line B · Use tools and equipment",
+   "sections": [
+    [
+     "b5",
+     "B5 · Use diagnostic and measuring tools and equipment"
+    ],
+    [
+     "b8",
+     "B8 · Use digital technology"
+    ]
+   ]
+  },
+  {
+   "id": "line-c",
+   "title": "Line C · Perform routine trade activities",
+   "sections": [
+    [
+     "c2",
+     "C2 · Interpret drawings and specifications"
+    ],
+    [
+     "c3",
+     "C3 · Use codes, regulations and standards"
+    ],
+    [
+     "c4",
+     "C4 · Use manufacturer and supplier documentation"
+    ],
+    [
+     "c5",
+     "C5 · Organize work and maintain records"
+    ],
+    [
+     "c6",
+     "C6 · Select refrigerants, compressed gases and oils"
+    ],
+    [
+     "c8",
+     "C8 · Select HVAC/R components and accessories"
+    ],
+    [
+     "c10",
+     "C10 · Install valves"
+    ]
+   ]
+  },
+  {
+   "id": "line-e",
+   "title": "Line E · Apply electrical concepts",
+   "sections": [
+    [
+     "e1",
+     "E1 · Use the principles of electricity and electronics"
+    ],
+    [
+     "e2",
+     "E2 · Use electrical wiring diagrams and schematics"
+    ],
+    [
+     "e3",
+     "E3 · Apply motor and motor control theory"
+    ],
+    [
+     "e4",
+     "E4 · Select control systems"
+    ],
+    [
+     "e5",
+     "E5 · Apply wiring practices"
+    ]
+   ]
+  },
+  {
+   "id": "line-f",
+   "title": "Line F · Apply refrigeration and air conditioning theory",
+   "sections": [
+    [
+     "f1",
+     "F1 · Analyze heat pumps and air conditioning systems"
+    ],
+    [
+     "f2",
+     "F2 · Analyze refrigeration systems"
+    ],
+    [
+     "f3",
+     "F3 · Apply food storage theory"
+    ]
+   ]
+  },
+  {
+   "id": "line-g",
+   "title": "Line G · Plan refrigeration and air conditioning installations",
+   "sections": [
+    [
+     "g1",
+     "G1 · Perform work site preparation"
+    ],
+    [
+     "g2",
+     "G2 · Plan HVAC/R system installation"
+    ]
+   ]
+  },
+  {
+   "id": "line-h",
+   "title": "Line H · Install refrigeration and air conditioning systems",
+   "sections": [
+    [
+     "h2",
+     "H2 · Install HVAC/R systems"
+    ],
+    [
+     "h3",
+     "H3 · Install control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-i",
+   "title": "Line I · Apply gas utilization theory",
+   "sections": [
+    [
+     "i1",
+     "I1 · Apply combustion theory"
+    ],
+    [
+     "i2",
+     "I2 · Apply draft theory"
+    ],
+    [
+     "i4",
+     "I4 · Apply knowledge of mechanical safety devices"
+    ]
+   ]
+  },
+  {
+   "id": "line-j",
+   "title": "Line J · Install gas-fired systems",
+   "sections": [
+    [
+     "j3",
+     "J3 · Install gas piping and tubing systems"
+    ],
+    [
+     "j9",
+     "J9 · Install gas-fired appliances and ancillary equipment"
+    ]
+   ]
+  },
+  {
+   "id": "line-l",
+   "title": "Line L · Service refrigeration and air conditioning systems",
+   "sections": [
+    [
+     "l1",
+     "L1 · Maintain HVAC/R systems"
+    ],
+    [
+     "l2",
+     "L2 · Service HVAC/R systems"
+    ],
+    [
+     "l3",
+     "L3 · Maintain control systems"
+    ],
+    [
+     "l4",
+     "L4 · Service control systems"
+    ]
+   ]
+  },
+  {
+   "id": "glossary",
+   "title": "Glossary and formulas",
+   "sections": [
+    [
+     "glossary-tier1",
+     "Tier 1: SkilledTradesBC glossary"
+    ],
+    [
+     "glossary-terms",
+     "Tier 2: Textbook terms"
+    ],
+    [
+     "glossary-formulas",
+     "Formula sheet"
+    ]
+   ]
+  }
+ ]
+}

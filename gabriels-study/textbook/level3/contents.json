@@ -1,0 +1,208 @@
+{
+ "level": 3,
+ "title": "Level 3",
+ "pdf": "RAC-Mechanic-Level-3-Textbook.pdf",
+ "docx": "RAC-Mechanic-Level-3-Textbook.docx",
+ "chapters": [
+  {
+   "id": "line-b",
+   "title": "Line B · Use tools and equipment",
+   "sections": [
+    [
+     "b8",
+     "B8 · Use digital technology"
+    ]
+   ]
+  },
+  {
+   "id": "line-c",
+   "title": "Line C · Perform routine trade activities",
+   "sections": [
+    [
+     "c3",
+     "C3 · Use codes, regulations and standards"
+    ],
+    [
+     "c5",
+     "C5 · Organize work and maintain records"
+    ],
+    [
+     "c8",
+     "C8 · Select HVAC/R components and accessories"
+    ]
+   ]
+  },
+  {
+   "id": "line-e",
+   "title": "Line E · Apply electrical concepts",
+   "sections": [
+    [
+     "e1",
+     "E1 · Use the principles of electricity and electronics"
+    ],
+    [
+     "e2",
+     "E2 · Use electrical wiring diagrams and schematics"
+    ],
+    [
+     "e3",
+     "E3 · Apply motor and motor control theory"
+    ],
+    [
+     "e4",
+     "E4 · Select control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-f",
+   "title": "Line F · Apply refrigeration and air conditioning theory",
+   "sections": [
+    [
+     "f1",
+     "F1 · Analyze heat pumps and air conditioning systems"
+    ],
+    [
+     "f2",
+     "F2 · Analyze refrigeration systems"
+    ],
+    [
+     "f4",
+     "F4 · Analyze hydronic systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-g",
+   "title": "Line G · Plan refrigeration and air conditioning installations",
+   "sections": [
+    [
+     "g2",
+     "G2 · Plan HVAC/R system installation"
+    ]
+   ]
+  },
+  {
+   "id": "line-h",
+   "title": "Line H · Install refrigeration and air conditioning systems",
+   "sections": [
+    [
+     "h2",
+     "H2 · Install HVAC/R systems"
+    ],
+    [
+     "h3",
+     "H3 · Install control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-i",
+   "title": "Line I · Apply gas utilization theory",
+   "sections": [
+    [
+     "i3",
+     "I3 · Apply alternate fuel theory"
+    ]
+   ]
+  },
+  {
+   "id": "line-j",
+   "title": "Line J · Install gas-fired systems",
+   "sections": [
+    [
+     "j1",
+     "J1 · Identify burners"
+    ],
+    [
+     "j2",
+     "J2 · Identify flame safeguards"
+    ],
+    [
+     "j4",
+     "J4 · Install regulators, valves and valve train components"
+    ],
+    [
+     "j5",
+     "J5 · Install gas controls"
+    ],
+    [
+     "j7",
+     "J7 · Install gas venting systems"
+    ],
+    [
+     "j9",
+     "J9 · Install gas-fired appliances and ancillary equipment"
+    ]
+   ]
+  },
+  {
+   "id": "line-k",
+   "title": "Line K · Commission systems",
+   "sections": [
+    [
+     "k1",
+     "K1 · Commission HVAC/R systems"
+    ],
+    [
+     "k2",
+     "K2 · Commission control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-l",
+   "title": "Line L · Service refrigeration and air conditioning systems",
+   "sections": [
+    [
+     "l2",
+     "L2 · Service HVAC/R systems"
+    ],
+    [
+     "l3",
+     "L3 · Maintain control systems"
+    ],
+    [
+     "l4",
+     "L4 · Service control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-m",
+   "title": "Line M · Service gas-fired appliances and equipment",
+   "sections": [
+    [
+     "m1",
+     "M1 · Service gas distribution systems"
+    ],
+    [
+     "m2",
+     "M2 · Service gas burners and ancillary equipment"
+    ],
+    [
+     "m5",
+     "M5 · Service and repair gas control systems"
+    ]
+   ]
+  },
+  {
+   "id": "glossary",
+   "title": "Glossary and formulas",
+   "sections": [
+    [
+     "glossary-tier1",
+     "Tier 1: SkilledTradesBC glossary"
+    ],
+    [
+     "glossary-terms",
+     "Tier 2: Textbook terms"
+    ],
+    [
+     "glossary-formulas",
+     "Formula sheet"
+    ]
+   ]
+  }
+ ]
+}

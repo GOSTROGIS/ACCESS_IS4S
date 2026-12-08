@@ -88,3 +88,11 @@
 
 .drill .study-3d-btn{display:block;margin:10px 0 0;background:var(--slate,#4A4E54)}
 .drill .study-3d{margin-top:10px}
+
+/* textbooks by level */
+.tb-grid .tb-lv.is-current{outline:2px solid var(--gold, #FFBC00);outline-offset:2px}
+.tb-lv details{margin:.4rem 0}
+.tb-lv summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tb-ch{padding-left:1.2rem;margin:.2rem 0 .6rem;font-size:.92rem}
+.tb-ch li{margin:.3rem 0}
+@media (max-width:640px){.tb-ch a{display:inline-block;padding:.2rem 0}}

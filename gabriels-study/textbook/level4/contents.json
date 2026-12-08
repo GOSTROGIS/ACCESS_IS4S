@@ -1,0 +1,160 @@
+{
+ "level": 4,
+ "title": "Level 4",
+ "pdf": "RAC-Mechanic-Level-4-Textbook.pdf",
+ "docx": "RAC-Mechanic-Level-4-Textbook.docx",
+ "chapters": [
+  {
+   "id": "line-c",
+   "title": "Line C · Perform routine trade activities",
+   "sections": [
+    [
+     "c3",
+     "C3 · Use codes, regulations and standards"
+    ],
+    [
+     "c5",
+     "C5 · Organize work and maintain records"
+    ]
+   ]
+  },
+  {
+   "id": "line-d",
+   "title": "Line D · Use communication techniques",
+   "sections": [
+    [
+     "d1",
+     "D1 · Use communication techniques"
+    ],
+    [
+     "d2",
+     "D2 · Use mentoring techniques"
+    ]
+   ]
+  },
+  {
+   "id": "line-e",
+   "title": "Line E · Apply electrical concepts",
+   "sections": [
+    [
+     "e2",
+     "E2 · Use electrical wiring diagrams and schematics"
+    ],
+    [
+     "e3",
+     "E3 · Apply motor and motor control theory"
+    ],
+    [
+     "e4",
+     "E4 · Select control systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-f",
+   "title": "Line F · Apply refrigeration and air conditioning theory",
+   "sections": [
+    [
+     "f2",
+     "F2 · Analyze refrigeration systems"
+    ]
+   ]
+  },
+  {
+   "id": "line-j",
+   "title": "Line J · Install gas-fired systems",
+   "sections": [
+    [
+     "j3",
+     "J3 · Install gas piping and tubing systems"
+    ],
+    [
+     "j4",
+     "J4 · Install regulators, valves and valve train components"
+    ],
+    [
+     "j5",
+     "J5 · Install gas controls"
+    ],
+    [
+     "j6",
+     "J6 · Install air supply systems"
+    ],
+    [
+     "j7",
+     "J7 · Install gas venting systems"
+    ],
+    [
+     "j8",
+     "J8 · Install draft control systems"
+    ],
+    [
+     "j10",
+     "J10 · Install LPG, LNG, CNG, vaporizing and mixing systems"
+    ],
+    [
+     "j11",
+     "J11 · Plan gas-fired appliance system installations"
+    ]
+   ]
+  },
+  {
+   "id": "line-k",
+   "title": "Line K · Commission systems",
+   "sections": [
+    [
+     "k3",
+     "K3 · Commission fuel/air delivery systems"
+    ],
+    [
+     "k4",
+     "K4 · Commission gas-fired appliances and ancillary equipment"
+    ],
+    [
+     "k5",
+     "K5 · Perform combustion analysis"
+    ],
+    [
+     "k6",
+     "K6 · Commission draft control systems"
+    ],
+    [
+     "k7",
+     "K7 · Training and handover of gas-fired equipment"
+    ],
+    [
+     "k8",
+     "K8 · Decommission and disconnect appliances and equipment"
+    ]
+   ]
+  },
+  {
+   "id": "line-l",
+   "title": "Line L · Service refrigeration and air conditioning systems",
+   "sections": [
+    [
+     "l2",
+     "L2 · Service HVAC/R systems"
+    ]
+   ]
+  },
+  {
+   "id": "glossary",
+   "title": "Glossary and formulas",
+   "sections": [
+    [
+     "glossary-tier1",
+     "Tier 1: SkilledTradesBC glossary"
+    ],
+    [
+     "glossary-terms",
+     "Tier 2: Textbook terms"
+    ],
+    [
+     "glossary-formulas",
+     "Formula sheet"
+    ]
+   ]
+  }
+ ]
+}

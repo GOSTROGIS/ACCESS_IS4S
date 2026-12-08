@@ -60,7 +60,7 @@
     const nodes = [];
     while (walk.nextNode()) nodes.push(walk.currentNode);
     for (const n of nodes) {
-      if (n.parentElement && n.parentElement.closest('script,style,#lv-switch')) continue;
+      if (n.parentElement && n.parentElement.closest('script,style,#lv-switch,#textbooks')) continue;
       const t = n.nodeValue.replace(/Level 1/g, title()).replace(/\b100([ -])question/g, q + '$1question').replace(/of 100 answered/g, 'of ' + q + ' answered');
       if (t !== n.nodeValue) n.nodeValue = t;
     }
