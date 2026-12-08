@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Boiler with ancillary equipment and furnace with supply and return static readings</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Installing boilers and furnaces</text>
+<rect x="50" y="110" width="90" height="140" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="95" y="175" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">boiler</text>
+<text x="95" y="195" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#D2181F">23.2 kW input</text>
+<text x="95" y="212" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">22 kW at 95%</text>
+<line x1="140" y1="130" x2="330" y2="130" stroke="#D2181F" stroke-width="4"/>
+<line x1="140" y1="230" x2="330" y2="230" stroke="#16338C" stroke-width="4"/>
+<rect x="166" y="120" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="180" y="108" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">isolation</text>
+<rect x="216" y="120" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="230" y="108" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">circulator</text>
+<rect x="266" y="120" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="280" y="108" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">zone valve</text>
+<rect x="166" y="220" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="180" y="256" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">expansion tank</text>
+<rect x="226" y="220" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="240" y="270" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">feed and backflow</text>
+<rect x="286" y="220" width="28" height="20" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="300" y="256" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">air separator</text>
+<circle cx="95" cy="262" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="95" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">dead boiler drain</text>
+<text x="50" y="310" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">plus: mixing and diverting valves, balancing, vacuum relief,</text>
+<text x="50" y="324" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">water treatment, condensate neutralizer</text>
+<rect x="450" y="150" width="110" height="160" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="505" y="235" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">furnace</text>
+<rect x="450" y="80" width="110" height="70" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="505" y="120" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">supply plenum</text>
+<rect x="570" y="230" width="100" height="80" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="275" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">return</text>
+<circle cx="545" cy="100" r="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="580" y="72" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">+0.30 in. w.c.</text>
+<circle cx="590" cy="245" r="6" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="640" y="222" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">-0.20 in. w.c.</text>
+<rect x="400" y="340" width="290" height="70" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="412" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">External static = 0.30 - (-0.20) = 0.50 in. w.c.</text>
+<text x="412" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">= 125 Pa, at the rated maximum</text>
+<text x="412" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">Example values from worked example 8.</text>
+</svg>

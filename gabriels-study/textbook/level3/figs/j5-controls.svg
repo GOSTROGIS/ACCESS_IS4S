@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Outdoor reset and multi-boiler control with thermistor curve and signals</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Boiler controls: sensors and signals</text>
+<rect x="260" y="70" width="200" height="100" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">multi-purpose control</text>
+<text x="360" y="120" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">reset, sequencing, DHW priority</text>
+<circle cx="130" cy="80" r="10" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="115" y="84" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#1A1512">outdoor sensor</text>
+<line x1="140" y1="80" x2="260" y2="120" stroke="#625D58" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="130" cy="120" r="10" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="115" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#1A1512">supply sensor</text>
+<line x1="140" y1="120" x2="260" y2="120" stroke="#625D58" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="130" cy="160" r="10" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="115" y="164" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="bold" fill="#1A1512">return sensor</text>
+<line x1="140" y1="160" x2="260" y2="120" stroke="#625D58" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="518" y="60" width="44" height="70" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="540" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">B1</text>
+<line x1="460" y1="120" x2="540" y2="130" stroke="#FFBC00" stroke-width="2"/>
+<rect x="578" y="60" width="44" height="70" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="600" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">B2</text>
+<line x1="460" y1="120" x2="600" y2="130" stroke="#FFBC00" stroke-width="2"/>
+<rect x="638" y="60" width="44" height="70" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="660" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">B3</text>
+<line x1="460" y1="120" x2="660" y2="130" stroke="#FFBC00" stroke-width="2"/>
+<text x="600" y="150" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#FFBC00">0-10 VDC or 4-20 mA</text>
+<text x="600" y="166" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#D2181F">12 mA = 50% firing</text>
+<line x1="90" y1="400" x2="400" y2="400" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="400" x2="90" y2="210" stroke="#1A1512" stroke-width="2"/>
+<text x="90.0" y="416" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">-20°C</text>
+<text x="178.57142857142856" y="416" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">0°C</text>
+<text x="289.28571428571433" y="416" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">25°C</text>
+<text x="400.0" y="416" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">50°C</text>
+<text x="84" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#1A1512">0k</text>
+<text x="84" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#1A1512">50k</text>
+<text x="84" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#1A1512">100k</text>
+<path d="M 125.4 275.9 L 129.9 282.8 L 134.3 289.3 L 138.7 295.4 L 143.1 301.2 L 147.6 306.6 L 152.0 311.6 L 156.4 316.4 L 160.9 320.8 L 165.3 325.0 L 169.7 328.9 L 174.1 332.6 L 178.6 336.1 L 183.0 339.4 L 187.4 342.5 L 191.9 345.4 L 196.3 348.2 L 200.7 350.7 L 205.1 353.2 L 209.6 355.5 L 214.0 357.7 L 218.4 359.7 L 222.9 361.7 L 227.3 363.5 L 231.7 365.2 L 236.1 366.9 L 240.6 368.4 L 245.0 369.9 L 249.4 371.3 L 253.9 372.6 L 258.3 373.9 L 262.7 375.1 L 267.1 376.2 L 271.6 377.2 L 276.0 378.3 L 280.4 379.2 L 284.9 380.1 L 289.3 381.0 L 293.7 381.8 L 298.1 382.6 L 302.6 383.3 L 307.0 384.1 L 311.4 384.7 L 315.9 385.4 L 320.3 386.0 L 324.7 386.6 L 329.1 387.1 L 333.6 387.6 L 338.0 388.1 L 342.4 388.6 L 346.9 389.1 L 351.3 389.5 L 355.7 389.9 L 360.1 390.3 L 364.6 390.7 L 369.0 391.1 L 373.4 391.4 L 377.9 391.7 L 382.3 392.1 L 386.7 392.4 L 391.1 392.6 L 395.6 392.9 L 400.0 393.2" stroke="#16338C" stroke-width="3" fill="none"/>
+<circle cx="178.57142857142856" cy="336.1208529292721" r="5" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="186.57142857142856" y="330.1208529292721" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">33.6 kΩ</text>
+<circle cx="289.28571428571433" cy="381.0" r="5" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="297.28571428571433" y="375.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">10.0 kΩ</text>
+<circle cx="355.7142857142857" cy="389.92721296712165" r="5" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="363.7142857142857" y="383.92721296712165" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">5.3 kΩ</text>
+<text x="240" y="204" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">10 kΩ NTC, B 3950 (example)</text>
+<rect x="440" y="230" width="240" height="150" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="452" y="254" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">lead-lag: lead rotates</text>
+<text x="452" y="276" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">modulating boilers share load</text>
+<text x="452" y="298" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">shield grounded at one end</text>
+<text x="452" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">sensor cable away from</text>
+<text x="452" y="342" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">line voltage</text>
+</svg>

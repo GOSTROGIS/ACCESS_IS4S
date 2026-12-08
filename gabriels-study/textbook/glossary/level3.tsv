@@ -317,3 +317,123 @@ landfill gas	Biogas that forms naturally in a landfill.
 manufactured gas	Fuel gas made from coal, oil or other feedstocks, the town gas used before natural gas pipelines.
 oil burner nozzle	The nozzle that sprays oil into fine droplets, rated in US gallons per hour at 100 psi with a spray angle and pattern.
 propane-air mix	Propane vapour mixed with air in a set ratio so it burns like natural gas in a natural gas appliance.
+0-10 VDC signal	An analog control signal that varies from 0 to 10 volts DC across its range.
+4-20 mA signal	An analog control signal that varies from 4 to 20 milliamps, with 4 mA as zero so a broken wire can be detected.
+A-cock	The manual shutoff valve upstream of an appliance valve train.
+AFUE	Annual fuel utilization efficiency, a seasonal efficiency rating that includes cycling losses.
+B-cock	The manual test firing valve downstream of the automatic valves in a valve train.
+Bunsen flame	An aerated flame with a blue inner cone surrounded by an outer mantle.
+Category I appliance	An appliance with a non-positive vent pressure and a flue loss of 17% or more, so it does not condense in the vent.
+Category II appliance	An appliance with a non-positive vent pressure and a flue loss under 17%, so it may condense in the vent.
+Category III appliance	An appliance with a positive vent pressure and a flue loss of 17% or more. Its vent must be gastight.
+Category IV appliance	An appliance with a positive vent pressure and a flue loss under 17%, condensing in a gastight vent.
+Class I venting	ULC S636 venting for flue gas over 135°C up to 245°C.
+Class II venting	ULC S636 venting for flue gas of 135°C or less, rated A to D by temperature.
+IR scanner	A flame detector that senses the infrared radiation of a flame.
+NTC thermistor	A thermistor whose resistance falls as its temperature rises.
+Type B vent	Double wall gas vent for Category I appliances, for flue gas up to 245°C at negative pressure.
+Type BH vent	Canadian special gas venting for Category II, III and IV appliances, certified to ULC S636.
+Type BW vent	Gas vent for recessed wall furnaces.
+Type L vent	Low temperature venting for combination gas-oil appliances listed for it.
+ULC S636	The Canadian standard for Type BH gas venting systems, including plastic vent pipe.
+UV scanner	A flame detector that senses the ultraviolet radiation of a flame.
+aerated flame	A flame with primary air mixed with the gas before it burns.
+altitude rating	The altitude an appliance's input rating applies to, beyond which it must be derated or reset.
+appliance input	The rate of fuel energy an appliance burns.
+appliance output	The rate of heat an appliance delivers.
+aspirating burner	A burner in which an air stream draws in the gas.
+atmospheric burner	A burner that takes its combustion air from the room at atmospheric pressure, with no fan.
+ball valve	A quarter-turn valve with a bored ball.
+beta value	The constant in a thermistor's equation that describes how its resistance changes with temperature.
+blowdown	Draining water from a steam boiler to remove sediment and dissolved solids.
+burner modulating control	A control that varies the firing rate of one or more burners to follow the load.
+burner orifice	The calibrated opening that meters gas into a burner.
+butterfly valve	A valve that turns a disc in the flow.
+carbonizing flame	A flame with too little air: long, lazy, yellow-tipped, making soot and carbon monoxide.
+clearance to combustibles	The minimum distance an appliance or vent must keep from combustible material.
+combination gas valve	A gas valve combining a manual shutoff, pilot safety or redundant valves, a regulator and the main operator.
+condensate trap	A water seal in a condensate drain that keeps flue gas from escaping while letting condensate drain.
+dead boiler drain	A drain valve at the lowest point of a boiler so it can be drained completely.
+diaphragm valve	A gas valve opened by gas pressure on a diaphragm, controlled by a small bleed port.
+direct operated regulator	A regulator whose diaphragm moves the valve directly.
+direct spark ignition (DSI)	Ignition in which a spark lights the main burner directly, with no pilot.
+drill index	The set of numbered small drills, from #80 to #1, used to size orifices.
+droop	The fall of a regulator's outlet pressure below the set point as flow increases.
+electronic air cleaner	An air filter that charges particles and collects them on plates.
+fan-assisted burner	A burner on an appliance with a fan that moves the products through the heat exchanger.
+fire stopping	Material that seals a vent or pipe penetration through a fire separation.
+first stage regulator	The propane regulator at the tank that reduces tank pressure to an intermediate pressure.
+flame impingement	A flame touching a cooler surface, which chills it and makes carbon monoxide and soot.
+flame rectification	Proving a flame by the small DC current a flame conducts between a flame rod and ground.
+flame retention	A burner's ability to hold its flame at the ports without lifting off.
+flame rod	The electrode in the flame used for flame rectification.
+flame safeguard	A control that runs the burner sequence and opens the gas only while a flame is proven.
+flue loss	The heat carried out of an appliance by its flue gas, as a percentage of input.
+forced draft	A mechanical draft from a fan upstream of the combustion zone.
+forced draft burner	A burner whose fan pushes all the combustion air into it.
+heating curve	The line relating supply water temperature to outdoor temperature in an outdoor reset control.
+high fire	A burner's maximum firing rate.
+hot surface ignition (HSI)	Ignition by an element heated until it glows, which lights the gas.
+humidifier	A device that adds moisture to the supply air.
+inches of water column	A unit of low gas pressure: the height of water the pressure supports, about 249.1 Pa per inch.
+induced draft	A mechanical draft from a fan downstream of the combustion zone.
+inspirating burner	A burner in which the gas jet draws in the primary air.
+installer's responsibility	The installer's duty to install, test and start an appliance to the code and the instructions, and instruct the owner.
+internal relief	A relief valve inside a regulator that vents gas if the outlet pressure rises too high.
+lead-lag	Sequencing in which one boiler leads and others follow as the load grows, with the lead rotated.
+lever operated regulator	A regulator with a lever between the diaphragm and the valve to multiply the force.
+loading element	The spring or weight in a regulator that sets the outlet pressure.
+lock-up	The outlet pressure at which a regulator shuts tight with no flow.
+lockout	A flame safeguard state that stops the burner after a failure until it is reset.
+low fire	A burner's minimum firing rate.
+luminous flame	A yellow flame made bright by glowing carbon particles.
+measuring element	The diaphragm in a regulator that senses the outlet pressure.
+modulating valve	A gas valve that varies the flow with a control signal.
+modulation	A firing rate that varies smoothly between low and high fire with the load.
+multi-purpose control	A control that combines outdoor reset, sequencing, hot water priority and pump and valve control.
+natural draft	Draft produced only by hot flue gas rising in the vent.
+needle valve	A valve with a tapered needle for fine flow adjustment.
+neutral flame	A flame with the right amount of air for complete combustion.
+neutralizer	A device that raises the pH of acidic condensate before it goes to the drain.
+non-aerated flame	A flame with no primary air, burning only with secondary air.
+nozzle-mix burner	A burner in which gas and air meet at the nozzle in the burner head.
+orifice coefficient	The ratio of the actual flow through an orifice to the ideal flow.
+oxidizing flame	A flame with more air than needed: short, sharp and noisy.
+pilot safety valve	A valve that shuts off the gas when the pilot flame is not proven.
+plug valve	A quarter-turn valve with a tapered or cylindrical plug.
+port loading	The input per unit of burner port area.
+postpurge	Fan operation after the burner stops to clear the combustion chamber.
+premix burner	A burner in which gas and air are fully mixed before the burner head.
+prepurge	Fan operation before ignition to clear any gas from the combustion chamber.
+primary air	Air mixed with the gas before the flame.
+proportional mixer	A mixer that keeps the fuel-air ratio constant as the firing rate changes.
+rating plate	The appliance label giving its gas type, input, pressures, electrical data, clearances and certification.
+refractory	Heat-resistant lining of a combustion chamber.
+restricting element	The valve disc and seat in a regulator that throttle the flow.
+rod and tube valve	A non-electric valve opened by the different expansion of a rod and a tube.
+safety shutoff valve	An automatic valve that closes on a safety signal and is proven to close.
+second stage regulator	The propane regulator that reduces intermediate pressure to appliance supply pressure.
+secondary air	Air that reaches the flame from around it after ignition.
+sequencing control	A control that brings boilers or stages on and off as the load changes.
+set point	The value a control or regulator is set to hold.
+shielded cable	Cable with a conductive shield around its conductors to block electrical noise.
+single wall vent	A single wall metal vent pipe, used only where the code permits.
+solenoid valve	A valve opened when its coil pulls up a plunger.
+spud	The fitting that holds a burner orifice.
+test firing valve	A manual valve downstream of the automatic valves used to test their tightness.
+thermal efficiency	Output divided by input at steady operation.
+thermistor	A resistor whose resistance changes with temperature, used as a temperature sensor.
+thermocouple	Two dissimilar metals joined at a hot junction, making millivolts when heated.
+thermopile	Many thermocouples in series, making enough voltage to run a millivolt gas valve.
+trial for ignition	The fixed time the igniter and gas valve are energized for the flame to be proven.
+turndown	The ratio of a burner's high fire to its low fire.
+two-stage valve	A gas valve with a low fire and a high fire manifold pressure.
+vacuum relief	A valve that admits air to stop a system from being pulled into a vacuum.
+valve train	The line of valves, regulator and controls between the gas supply and the burner.
+vent connector	The pipe connecting an appliance's flue outlet to the vent or chimney.
+vent static pressure	The pressure in a vent relative to the atmosphere, non-positive or positive.
+vent termination	The end of a vent outdoors, located at the clearances the code and maker give.
+vibration isolation	Fabric connectors or mounts that stop equipment vibration reaching the ducts or structure.
+water treatment	Chemical or filter treatment of system water to control corrosion, scale and oxygen.
+zero governor	A regulator that holds its outlet at atmospheric pressure.
+zoning	Dividing a heating or cooling system into areas each with its own control.
