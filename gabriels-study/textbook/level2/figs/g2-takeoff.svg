@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>A material take-off sheet for the refrigerant piping of one walk-in</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Material take-off: piping for one walk-in</text>
+<rect x="30" y="46" width="250" height="30" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="38" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">Item</text>
+<rect x="280" y="46" width="90" height="30" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="288" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">Size</text>
+<rect x="370" y="46" width="80" height="30" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="378" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">Qty</text>
+<rect x="450" y="46" width="80" height="30" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="458" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">Unit</text>
+<rect x="530" y="46" width="160" height="30" rx="0" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="538" y="66" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#FFFFFF">Note</text>
+<rect x="30" y="76" width="250" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">ACR copper, hard, suction</text>
+<rect x="280" y="76" width="90" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">7/8 in</text>
+<rect x="370" y="76" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">3</text>
+<rect x="450" y="76" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">length</text>
+<rect x="530" y="76" width="160" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="99" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">6.1 m lengths</text>
+<rect x="30" y="112" width="250" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">ACR copper, hard, liquid</text>
+<rect x="280" y="112" width="90" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">3/8 in</text>
+<rect x="370" y="112" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">3</text>
+<rect x="450" y="112" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">length</text>
+<rect x="530" y="112" width="160" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="135" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">6.1 m lengths</text>
+<rect x="30" y="148" width="250" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Long radius elbows 90</text>
+<rect x="280" y="148" width="90" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">7/8 in</text>
+<rect x="370" y="148" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">6</text>
+<rect x="450" y="148" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">each</text>
+<rect x="530" y="148" width="160" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="171" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">from drawing</text>
+<rect x="30" y="184" width="250" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Pipe insulation, closed cell</text>
+<rect x="280" y="184" width="90" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">7/8 in</text>
+<rect x="370" y="184" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">10</text>
+<rect x="450" y="184" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">piece</text>
+<rect x="530" y="184" width="160" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="207" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1.83 m pieces</text>
+<rect x="30" y="220" width="250" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Pipe supports and clamps</text>
+<rect x="280" y="220" width="90" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">7/8 in</text>
+<rect x="370" y="220" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">10</text>
+<rect x="450" y="220" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">each</text>
+<rect x="530" y="220" width="160" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="243" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">spacing per spec</text>
+<rect x="30" y="256" width="250" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Filter drier, sight glass, LLSV</text>
+<rect x="280" y="256" width="90" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">3/8 in</text>
+<rect x="370" y="256" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1 each</text>
+<rect x="450" y="256" width="80" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">each</text>
+<rect x="530" y="256" width="160" height="36" rx="0" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">match unit</text>
+<rect x="30" y="292" width="250" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="38" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Brazing alloy, nitrogen</text>
+<rect x="280" y="292" width="90" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="288" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">-</text>
+<rect x="370" y="292" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="378" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">1</text>
+<rect x="450" y="292" width="80" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="458" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">lot</text>
+<rect x="530" y="292" width="160" height="36" rx="0" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="538" y="315" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">consumables</text>
+<rect x="30" y="340" width="660" height="48" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="44" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Example quantities for a 15 m run plus 10% allowance. Count from the drawing, add a stated</text>
+<text x="44" y="377" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">allowance for waste, and round up to the units the supplier sells.</text>
+</svg>
