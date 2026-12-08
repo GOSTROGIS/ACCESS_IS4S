@@ -82,7 +82,7 @@ export function worker(P, opts = {}) {
     if (harness.userData.straps) { harness.userData.straps.forEach(([m, a, b]) => { const d = b.clone().sub(a); m.position.copy(a).add(b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(V(0, 1, 0), d.clone().normalize()); m.scale.set(0.016, d.length(), 0.008); }); harness.userData.dring.position.set(0, 0.22, -0.1); }
     for (const s of ['L', 'R']) {
       const sx = s === 'L' ? -1 : 1;
-      const sh = body(V(sx * 0.2, 0.47, 0)), hp = body(V(sx * 0.1, -0.02, 0));
+      const sh = body(V(sx * 0.175, 0.47, 0)), hp = body(V(sx * 0.1, -0.02, 0));
       const a = ik(sh, state.hands[s], 0.3, 0.28, V(sx * 0.4, -1, -0.6).applyQuaternion(q));
       place(limbs['upArm' + s], sh, a.mid); place(limbs['loArm' + s], a.mid, a.end);
       limbs['sh' + s].position.copy(sh); limbs['el' + s].position.copy(a.mid);
