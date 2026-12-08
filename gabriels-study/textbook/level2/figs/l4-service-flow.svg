@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520"><title>The steps of a control service call from verifying the problem to the service report</title><defs><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker></defs><rect width="720" height="520" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">A control service call, start to finish</text>
+<rect x="40" y="60" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="56" y="90" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">1 Verify the complaint</text>
+<text x="56" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">talk to site staff, look before touching</text>
+<line x1="190" y1="136" x2="190" y2="166" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="40" y="168" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="56" y="198" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">2 Test the sequence</text>
+<text x="56" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">normal, clock, defrost, pump down, safeties</text>
+<line x1="190" y1="244" x2="190" y2="274" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="40" y="276" width="300" height="76" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="306" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">3 Lock out, tag out</text>
+<text x="56" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">before opening panels or isolating parts</text>
+<line x1="190" y1="352" x2="190" y2="382" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="40" y="384" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="56" y="414" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">4 Isolate the fault</text>
+<text x="56" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">readings, data, mechanical, electrical</text>
+<rect x="380" y="60" width="300" height="76" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="396" y="90" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">5 Get approval</text>
+<text x="396" y="114" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">repair or replace: customer agrees first</text>
+<line x1="530" y1="136" x2="530" y2="166" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="380" y="168" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="396" y="198" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">6 Repair or replace</text>
+<text x="396" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">manufacturer specs, codes, correct part</text>
+<line x1="530" y1="244" x2="530" y2="274" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="380" y="276" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="396" y="306" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">7 Return to service</text>
+<text x="396" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">remove locks, cycle every mode, recheck</text>
+<line x1="530" y1="352" x2="530" y2="382" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="380" y="384" width="300" height="76" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="396" y="414" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">8 Close out</text>
+<text x="396" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">check back with customer, service report</text>
+<path d="M 340 422 C 360 422 360 98 378 98" stroke="#1A1512" stroke-width="2" fill="none" marker-end="url(#arr1A1512)"/>
+<text x="360" y="506" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">If the fault comes back after return to service, go back to step 2.</text>
+</svg>

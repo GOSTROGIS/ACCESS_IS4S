@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Conditions that call for more than routine maintenance</title><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Beyond routine maintenance: what to look for</text>
+<rect x="30" y="52" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="30" y="52" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="50" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Metal fatigue, wear</text>
+<text x="50" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">cracked brackets, rubbed tubing,</text>
+<text x="50" y="109" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">worn belts, bearings, sheaves</text>
+<rect x="370" y="52" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="370" y="52" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="390" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Vibration</text>
+<text x="390" y="92" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">loose mounts, unbalanced fan,</text>
+<text x="390" y="109" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">failed isolators, tubing rub</text>
+<rect x="30" y="132" width="320" height="68" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="30" y="132" width="8" height="68" rx="2" fill="#D2181F" stroke="none" stroke-width="2"/>
+<text x="50" y="154" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Improper lubrication</text>
+<text x="50" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">dry or noisy bearings, wrong oil,</text>
+<text x="50" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">low oil level in sight glass</text>
+<rect x="370" y="132" width="320" height="68" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="370" y="132" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="390" y="154" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Misalignment</text>
+<text x="390" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">belt and pulley out of line,</text>
+<text x="390" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">coupling wear, motor shifted</text>
+<rect x="30" y="212" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="30" y="212" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="50" y="234" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Incorrect adjustments</text>
+<text x="50" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">set points, differentials, SH,</text>
+<text x="50" y="269" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">belt tension, damper position</text>
+<rect x="370" y="212" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="370" y="212" width="8" height="68" rx="2" fill="#D2181F" stroke="none" stroke-width="2"/>
+<text x="390" y="234" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Loose connections</text>
+<text x="390" y="252" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">heat marks on lugs, pitted</text>
+<text x="390" y="269" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">contacts, voltage drop at load</text>
+<rect x="30" y="292" width="320" height="68" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="30" y="292" width="8" height="68" rx="2" fill="#D2181F" stroke="none" stroke-width="2"/>
+<text x="50" y="314" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Failed controls</text>
+<text x="50" y="332" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">safety or operating control</text>
+<text x="50" y="349" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">stuck, bypassed or out of calibration</text>
+<rect x="370" y="292" width="320" height="68" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="370" y="292" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="390" y="314" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Incorrect operation</text>
+<text x="390" y="332" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">short cycling, long run times,</text>
+<text x="390" y="349" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">iced coil, wrong sequence</text>
+<rect x="30" y="372" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="30" y="372" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="50" y="394" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">System cleanliness</text>
+<text x="50" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">dirty coils and filters, blocked</text>
+<text x="50" y="429" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">drains, acid or sludge in oil</text>
+<rect x="370" y="372" width="320" height="68" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="370" y="372" width="8" height="68" rx="2" fill="#FFBC00" stroke="none" stroke-width="2"/>
+<text x="390" y="394" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">Equipment lifecycle</text>
+<text x="390" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">age, repair history and parts</text>
+<text x="390" y="429" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">availability: repair or replace</text>
+<text x="360" y="462" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Red bar: conditions that can quickly lead to a failure or a hazard. Report them, do not just note them.</text>
+</svg>
