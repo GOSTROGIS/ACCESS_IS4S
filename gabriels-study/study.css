@@ -85,3 +85,6 @@
 .practical{border-left:4px solid var(--gold, #FFBC00);padding:.4rem .8rem;background:var(--gold-tint, #FFF8E6)}
 .chatter{max-width:900px}
 .chatter li{margin:.45rem 0}
+
+.drill .study-3d-btn{display:block;margin:10px 0 0;background:var(--slate,#4A4E54)}
+.drill .study-3d{margin-top:10px}
