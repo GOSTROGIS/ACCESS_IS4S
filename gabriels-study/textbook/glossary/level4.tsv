@@ -1,0 +1,26 @@
+annex	Material at the back of a standard, such as the vent sizing tables in B149.1 Annex C. Check whether an annex is normative or informative.
+appendix	Explanatory notes at the back of a code. CEC Appendix B notes explain the intent of a rule, but the rule is what must be met.
+as-built drawings	Drawings marked up to show what was actually installed, including changes made on site.
+branch circuit	The part of a wiring system between the final overcurrent device and the load, such as a motor.
+code layout	How a code is organized: scope, definitions, numbered sections and rules, tables, appendices or annexes, and an index.
+commissioning report	The record of a system's checks, readings, settings and safety tests at start-up, used as a baseline for later service.
+continuous duty	Motor service in which the motor can run continuously under load.
+definitions	The section of a code that gives words their meaning within that code.
+full load current (FLC)	The current a motor draws at rated load, from its nameplate or from CEC Table 44 or 45.
+handover	Turning a finished system over to the owner with its documents and instruction.
+hermetic	A refrigerant motor-compressor with the compressor and motor sealed in the same housing.
+job completion	Closing a job: commissioning report signed, deficiencies listed, permits closed.
+locked rotor current rating	The current marked for a stalled motor or, where none is marked, six times its full load current rating under CEC Section 28.
+maintenance schedule	The list of maintenance tasks for a system with their intervals, and a log to record the work.
+operator manual	The manufacturer's instructions for operating and maintaining a piece of equipment.
+overcurrent protection	Fuses or a breaker that protect a circuit from short circuits and ground faults. On a motor circuit it is sized so the motor can start.
+overload protection	A device that protects a motor from running overloaded, rated or set as a percentage of the motor current.
+rated load current (RLA)	The current marked on a refrigerant motor-compressor, used to size its wiring, protection and control.
+refrigerant motor-compressor	A refrigerant compressing section and motor as one appliance, covered by CEC Rules 28-700 to 28-714.
+rule	A numbered requirement in the CEC, such as Rule 28-106.
+scope	The opening part of a code or section that says what its requirements apply to.
+semi-hermetic	A refrigerant motor-compressor with the compressor and motor in separate housings joined together.
+service factor	A multiplier on a motor's rated horsepower giving the load it can carry continuously at rated voltage and frequency.
+start-up record	The readings and settings taken when a system is first started.
+subrule	A numbered part of a CEC rule, such as subrule 1) of Rule 28-306.
+warranty registration	Registering equipment with its manufacturer so the warranty applies.

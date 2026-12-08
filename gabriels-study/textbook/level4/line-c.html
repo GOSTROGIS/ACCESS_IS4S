@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line C · Perform routine trade activities · RAC Mechanic Level 4 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=4">← Gabriel’s Study, Level 4</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 4 textbook</p>
+      <h1>Line C · Perform routine trade activities</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line C · Perform routine trade activities</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-c" class="level1">
+<h1>Line C · Perform routine trade activities</h1>
+<p>Level 4 is the last level of technical training and the step before
+the Red Seal interprovincial exam: 125 multiple-choice questions, no
+code book, and a pass mark of 70%. Level 4 also prepares you for the
+Technical Safety BC Gasfitter Class B exam. Line C has two competencies.
+C3 puts the two codes you use most to work: the gas code CSA B149.1 and
+the Canadian Electrical Code (CEC). C5 covers the paperwork that closes
+a job: the commissioning documentation and the handover to the
+owner.</p>
+<p>The code rules quoted in this chapter are from the 2024 edition of
+the CEC, CSA C22.1:24. BC adopts each edition with its own variations
+and dates, so check the edition in force before you rely on a rule. The
+worked examples use example values. A real job uses the nameplates and
+the tables in the adopted code.</p>
+<section id="c3" class="level2">
+<h2>C3 · Use codes, regulations and standards</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe how the B149.1 gas code and the CEC are laid out, and find
+a requirement in them</li>
+<li>name the parts of B149.1 that apply to gas appliance installation
+and venting</li>
+<li>size the branch circuit conductors for a motor from its full load
+current</li>
+<li>select the overload protection for a motor and for a refrigerant
+motor-compressor</li>
+<li>find the full load current of a single-phase motor from the CEC
+table and its locked rotor current rating</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> code layout, scope, definitions, annex,
+appendix, rule, subrule, full load current (FLC), rated load current
+(RLA), locked rotor current rating, service factor, continuous duty,
+branch circuit, overload protection, overcurrent protection, refrigerant
+motor-compressor, hermetic, semi-hermetic</p>
+</div>
+<section id="c3-layout" class="level3">
+<h3>How a code is laid out</h3>
+<p>Codes are written to be searched, not read cover to cover. Both
+B149.1 and the CEC follow the same pattern, and knowing it is most of
+the skill of finding a requirement fast.</p>
+<ul>
+<li><strong>Scope.</strong> Each code, and each section, starts by
+saying what it applies to. Read the scope first: a rule only applies
+inside its scope.</li>
+<li><strong>Definitions.</strong> Words in a code have the meaning in
+its definitions section, not their everyday meaning. In the CEC, Section
+28 adds its own special terminology for motors.</li>
+<li><strong>Sections.</strong> The body is split into numbered sections
+by subject. In the CEC, Section 28 is motors and generators.</li>
+<li><strong>Rules and subrules.</strong> Requirements are numbered
+rules, and a rule can have numbered subrules and lettered items. A CEC
+reference such as Rule 28-306 1) a) reads section 28, rule 306, subrule
+1), item a).</li>
+<li><strong>Tables.</strong> Many rules send you to a table for the
+number. The CEC full load current tables are Table 44 for three-phase
+motors and Table 45 for single-phase AC motors.</li>
+<li><strong>Annexes and appendices.</strong> Explanatory notes and extra
+material sit at the back. In the CEC, Appendix B notes explain the
+intent of a rule. Notes explain, but the rule is what must be met.</li>
+<li><strong>Index and revisions.</strong> Use the index when you do not
+know the section. Each new edition marks what changed.</li>
+</ul>
+<p><strong>B149.1, the Natural Gas and Propane Installation
+Code.</strong> The Level 4 outline names the parts you are expected to
+work with:</p>
+<ul>
+<li><strong>General</strong> (Section 4) and <strong>Pressure
+controls</strong> (Section 5).</li>
+<li><strong>Piping and tubing systems, hose, and fittings</strong>
+(Section 6).</li>
+<li><strong>Installation of specific types of appliances</strong>
+(Section 7). At Level 4 you apply this section to appliance installation
+and commissioning.</li>
+<li><strong>Venting systems and air supply for appliances</strong>
+(Section 8).</li>
+<li><strong>Vent sizing tables for Category I appliances</strong> (Annex
+C).</li>
+</ul>
+<p>B149.2, the Propane Storage and Handling Code, covers propane
+storage. In BC both codes apply as adopted under the Gas Safety
+Regulation with the BC variations, as described in Level 3.</p>
+</section>
+<section id="c3-motors" class="level3">
+<h3>Motor circuits in the CEC</h3>
+<p>Section 28 of the CEC covers the installation, wiring, protection and
+control of motors. A motor branch circuit has three kinds of protection
+sized by three different rules, and mixing them up is the most common
+mistake.</p>
+<ul>
+<li><strong>Conductors.</strong> The branch circuit conductors for a
+motor on continuous duty must have an ampacity of at least 125% of the
+motor’s full load current rating (Rule 28-106 1)). A motor on
+short-time, intermittent, periodic or varying duty uses the percentages
+in Table 27 instead.</li>
+<li><strong>Overload protection</strong> protects the motor from running
+overloaded. A fixed overload device must be rated, and an adjustable one
+set, to trip at not more than 125% of the full load current for a motor
+with a marked service factor of 1.15 or more, or 115% for a motor with
+no marked service factor or one below 1.15 (Rule 28-306 1)).</li>
+<li><strong>Overcurrent protection</strong> (the fuses or breaker)
+protects the circuit from short circuits and ground faults. It is sized
+larger than the motor current so the motor can start, from the
+percentages in Table 29.</li>
+</ul>
+<p><strong>Locked rotor current rating.</strong> Section 28 defines it
+as the rating marked on the equipment or, where none is marked, six
+times the full load current rating from the nameplate or from Table 44
+or 45 (Rule 28-010).</p>
+<p><strong>Refrigerant motor-compressors.</strong> Rules 28-700 to
+28-714 apply to hermetic and semi-hermetic motor-compressors, and
+supplement the general rules. A motor-compressor is marked with its
+<strong>rated load current</strong> and its locked rotor current rating
+(Rule 28-702). Its overload protection is limited differently (Rule
+28-710):</p>
+<ul>
+<li>overload relays are rated or set at not more than
+<strong>140%</strong> of the marked rated load current</li>
+<li>other overload devices, such as fuses, at not more than
+<strong>125%</strong> of the marked rated load current</li>
+<li>an assembly of motor-compressors, with or without other loads, may
+include the overload protection as part of the assembly</li>
+</ul>
+<p><strong>Full load current from Table 45.</strong> When the nameplate
+is not available, the CEC tables give the full load current. Some values
+from Table 45 for single-phase AC motors (CEC 2024):</p>
+<table>
+<thead>
+<tr class="header">
+<th>hp</th>
+<th>115 V</th>
+<th>208 V</th>
+<th>230 V</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1/2</td>
+<td>9.8 A</td>
+<td>5.4 A</td>
+<td>4.9 A</td>
+</tr>
+<tr class="even">
+<td>1</td>
+<td>16 A</td>
+<td>8.8 A</td>
+<td>8 A</td>
+</tr>
+<tr class="odd">
+<td>2</td>
+<td>24 A</td>
+<td>13.2 A</td>
+<td>12 A</td>
+</tr>
+<tr class="even">
+<td>3</td>
+<td>34 A</td>
+<td>18.7 A</td>
+<td>17 A</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>56 A</td>
+<td>30.8 A</td>
+<td>28 A</td>
+</tr>
+</tbody>
+</table>
+<div class="example box">
+<p><strong>Worked example 1: motor branch circuit conductors and
+overloads.</strong> A 5 hp, 230 V single-phase motor drives a pump on
+continuous duty. Its nameplate full load current is 26 A and its service
+factor is 1.15. Find the minimum conductor ampacity using the Table 45
+current, and the maximum overload trip using the nameplate current.
+(Example nameplate values.)</p>
+<p>Step 1. Table 45, 5 hp at 230 V: 28 A<br />
+Step 2. Conductors:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>×</mo><mn>28</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">1.25 \times 28 = 35</annotation></semantics></math>
+A minimum ampacity<br />
+Step 3. Overload (service factor 1.15):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>×</mo><mn>26</mn><mo>=</mo><mn>32.5</mn></mrow><annotation encoding="application/x-tex">1.25 \times 26 = 32.5</annotation></semantics></math>
+A maximum</p>
+<div class="keys" data-seq="1.25 × 28 ="
+data-label="conductor ampacity, A">
+<p><strong>On the calculator: conductor ampacity, A</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.25</span> <span
+class="k">×</span> <span class="k">28</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.25</span> <span
+class="k">×</span> <span class="k">28</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> conductors of at least 35 A ampacity, and
+overloads set to trip at not more than 32.5 A. Choose the conductor size
+from the ampacity tables using the temperature column the rules
+require.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 2: overload protection for a
+motor-compressor.</strong> A hermetic compressor is marked with a rated
+load current of 18.6 A. What is the most an overload relay can be rated
+or set at, and the most a fuse used as the overload device can be rated
+at? (Example rating.)</p>
+<p>Step 1. Overload relay:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.40</mn><mo>×</mo><mn>18.6</mn><mo>=</mo><mn>26.04</mn></mrow><annotation encoding="application/x-tex">1.40 \times 18.6 = 26.04</annotation></semantics></math>
+A maximum<br />
+Step 2. Fuse as the overload device:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.25</mn><mo>×</mo><mn>18.6</mn><mo>=</mo><mn>23.25</mn></mrow><annotation encoding="application/x-tex">1.25 \times 18.6 = 23.25</annotation></semantics></math>
+A maximum</p>
+<div class="keys" data-seq="1.4 × 18.6 ="
+data-label="overload relay, A">
+<p><strong>On the calculator: overload relay, A</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.4</span> <span
+class="k">×</span> <span class="k">18.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">26.04</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.4</span> <span
+class="k">×</span> <span class="k">18.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">26.04</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> not more than 26.0 A for an overload relay
+and 23.25 A for a fuse. The lower 125% limit for fuses is why a fuse
+sized only as overcurrent protection is not automatically overload
+protection.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 3: locked rotor current rating.</strong> A 2
+hp, 230 V single-phase motor has no locked rotor current marked. What
+locked rotor current rating does Section 28 give it?</p>
+<p>Step 1. Table 45, 2 hp at 230 V: 12 A<br />
+Step 2. Locked rotor current rating:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><mn>12</mn><mo>=</mo><mn>72</mn></mrow><annotation encoding="application/x-tex">6 \times 12 = 72</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="6 × 12 =" data-label="locked rotor, A">
+<p><strong>On the calculator: locked rotor, A</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">6</span> <span
+class="k">×</span> <span class="k">12</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">72.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">6</span> <span
+class="k">×</span> <span class="k">12</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">72.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 72 A. Controllers and disconnects for the
+motor must be able to make and break this current.</p>
+</div>
+<figure id="fig:c3-motor-circuit">
+<img src="figs/c3-motor-circuit.svg" style="width:95.0%"
+alt="A motor branch circuit and its three kinds of protection: the overcurrent device for short circuits, conductors sized at 125% of full load current, and the overload relay in the starter. Worked examples 1 and 2 values." />
+<figcaption aria-hidden="true">A motor branch circuit and its three
+kinds of protection: the overcurrent device for short circuits,
+conductors sized at 125% of full load current, and the overload relay in
+the starter. Worked examples 1 and 2 values.</figcaption>
+</figure>
+<figure id="fig:c3-motor-circuit-3d">
+<img src="figs3d/l4c-branch-motor.jpg" style="width:100.0%"
+data-scene="l4c-branch" data-mode="motor"
+alt="The motor branch circuit in 3D. Switch between a pump motor and a hermetic compressor and compare how the overloads are sized." />
+<figcaption aria-hidden="true">The motor branch circuit in 3D. Switch
+between a pump motor and a hermetic compressor and compare how the
+overloads are sized.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What does the scope of a code section tell you?</li>
+<li>How do you read the reference Rule 28-306 1) a)?</li>
+<li>What are the three kinds of protection on a motor branch circuit,
+and what does each protect?</li>
+<li>What is the minimum conductor ampacity for a motor on continuous
+duty?</li>
+<li>A motor has no marked service factor. What is the most its overload
+can be set at?</li>
+<li>What is the overload limit for an overload relay on a hermetic
+compressor?</li>
+<li>Which B149.1 section covers venting systems and air supply?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. What the rules in it apply to. 2.
+Section 28, rule 306, subrule 1), item a). 3. Overcurrent devices
+protect the circuit from short circuits and ground faults, the
+conductors must carry the motor current, and the overload protects the
+motor from running overloaded. 4. 125% of its full load current rating.
+5. 115% of its full load current rating. 6. Not more than 140% of the
+marked rated load current. 7. Section 8.</p>
+</details>
+</section>
+</section>
+<section id="c5" class="level2">
+<h2>C5 · Organize work and maintain records</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the commissioning documentation for a new or retrofitted
+system</li>
+<li>describe the regulatory responsibilities that go with
+commissioning</li>
+<li>describe what is handed over to the owner when a job is
+finished</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> commissioning report, start-up record,
+as-built drawings, operator manual, warranty registration, maintenance
+schedule, handover, job completion</p>
+</div>
+<section id="c5-docs" class="level3">
+<h3>Commissioning documentation</h3>
+<p>Commissioning proves the system works as designed, and the
+documentation proves the commissioning was done. The
+<strong>commissioning report</strong> records what was checked and what
+was measured, so the next technician has a baseline to compare
+against.</p>
+<ul>
+<li><strong>Equipment data</strong>: make, model and serial numbers,
+refrigerant type and charge, and nameplate electrical data.</li>
+<li><strong>Pre-start checks</strong>: tightness and pressure tests,
+evacuation, electrical checks, as in Level 3 Line K.</li>
+<li><strong>Start-up readings</strong>: voltages and currents,
+pressures, superheat and subcooling, air or water temperatures and
+flows, and for gas appliances the manifold pressure, input and
+combustion readings.</li>
+<li><strong>Control settings</strong>: setpoints, safety control
+settings and the results of testing each safety.</li>
+<li><strong>Deficiencies</strong>: anything not complete or not right,
+and who is responsible for fixing it.</li>
+</ul>
+<p><strong>Regulatory responsibilities.</strong> Some records are
+required by regulation, not just by good practice. In BC, gas and
+refrigeration work falls under the Safety Standards Act and its
+regulations, administered by Technical Safety BC, and the permit for the
+work must be closed out. Refrigerant added or recovered must be recorded
+as the environmental regulations require. Follow the requirements in
+force for the work you are doing.</p>
+</section>
+<section id="c5-handover" class="level3">
+<h3>Equipment handover</h3>
+<p>A job is finished when the owner can run and look after the system.
+The handover package usually includes:</p>
+<ul>
+<li><strong>As-built drawings</strong>: the drawings marked up to show
+what was actually installed, including changes made on site.</li>
+<li><strong>Operator manuals</strong> and manufacturer’s installation
+and service literature for each piece of equipment.</li>
+<li><strong>Instructions to the customer</strong>: how to operate the
+system, what the controls do, what to do in an alarm, and who to call.
+Walk through it with them at the equipment.</li>
+<li><strong>Warranty information</strong>: registration completed, and
+the terms and dates explained.</li>
+<li><strong>Job completion</strong>: the commissioning report signed
+off, deficiencies listed, permits closed.</li>
+<li><strong>Maintenance schedule log</strong>: the maintenance tasks and
+their intervals, with a log for recording the work.</li>
+</ul>
+<figure id="fig:c5-handover">
+<img src="figs/c5-handover.svg" style="width:95.0%"
+alt="The handover package that closes a job: commissioning report, as-built drawings, operator manuals, warranty, maintenance log and customer instruction." />
+<figcaption aria-hidden="true">The handover package that closes a job:
+commissioning report, as-built drawings, operator manuals, warranty,
+maintenance log and customer instruction.</figcaption>
+</figure>
+<figure id="fig:c5-handover-3d">
+<img src="figs3d/l4c-handover-docs.jpg" style="width:100.0%"
+data-scene="l4c-handover" data-mode="docs"
+alt="The handover in 3D: the commissioned unit with its tag and logbook, and the package laid out for the owner. Switch between the documents and the walk-through." />
+<figcaption aria-hidden="true">The handover in 3D: the commissioned unit
+with its tag and logbook, and the package laid out for the owner. Switch
+between the documents and the walk-through.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why does a commissioning report record measured values and not just
+“OK”?</li>
+<li>Name four items in a handover package.</li>
+<li>What are as-built drawings?</li>
+<li>Why is the customer instruction done at the equipment?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. So the next technician has a baseline to
+compare against. 2. Any four of: as-built drawings, operator manuals,
+customer instructions, warranty information, the signed commissioning
+report and job completion, the maintenance schedule log. 3. Drawings
+marked up to show what was actually installed, including site changes.
+4. So the owner sees the actual controls, disconnects and alarms they
+will use.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know how codes are laid out (scope,
+definitions, sections, rules, tables, appendices), the B149.1 sections
+for appliances and venting, the three kinds of motor circuit protection,
+125% conductors, the 125% and 115% overload limits by service factor,
+the 140% and 125% motor-compressor overload limits, the six-times locked
+rotor current rating, and the contents of the commissioning report and
+the handover package.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
