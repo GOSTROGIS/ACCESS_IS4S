@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Pneumatic control air station from compressor to actuator</title><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Control air station and maintenance points</text>
+<rect x="30" y="90" width="110" height="70" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="85.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">compressor</text>
+<text x="85.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">filter, oil, belts</text>
+<rect x="30" y="190" width="160" height="80" rx="36" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="110" y="228" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">receiver 300 L</text>
+<text x="110" y="245" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">CRN, MAWP</text>
+<line x1="85" y1="160" x2="85" y2="190" stroke="#1A1512" stroke-width="4"/>
+<line x1="110" y1="270" x2="110" y2="300" stroke="#16338C" stroke-width="3"/>
+<rect x="95" y="300" width="30" height="20" rx="2" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="110" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#16338C">auto blow down</text>
+<line x1="160" y1="195" x2="175" y2="170" stroke="#D2181F" stroke-width="3"/>
+<circle cx="178" cy="165" r="8" fill="#D2181F" stroke="#D2181F" stroke-width="2"/>
+<text x="190" y="150" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#D2181F">relief valve, lift-test yearly</text>
+<text x="150" y="110" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">pressure switch</text>
+<text x="150" y="124" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">690 kPa(g) in receiver</text>
+<line x1="190" y1="230" x2="250" y2="230" stroke="#1A1512" stroke-width="4"/>
+<rect x="250" y="200" width="100" height="60" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="300.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">dryer</text>
+<text x="300.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">dew point, drain</text>
+<line x1="350" y1="230" x2="380" y2="230" stroke="#1A1512" stroke-width="4"/>
+<rect x="380" y="205" width="60" height="50" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="410.0" y="235.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">filter</text>
+<line x1="440" y1="230" x2="470" y2="230" stroke="#1A1512" stroke-width="4"/>
+<rect x="470" y="200" width="90" height="60" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="515.0" y="230.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">PRV</text>
+<text x="515.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">line pressure</text>
+<line x1="560" y1="230" x2="680" y2="230" stroke="#16338C" stroke-width="4"/>
+<text x="620" y="220" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#16338C">main air</text>
+<line x1="640" y1="230" x2="640" y2="300" stroke="#16338C" stroke-width="2"/>
+<rect x="600" y="300" width="80" height="40" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="640.0" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">controller</text>
+<line x1="640" y1="340" x2="640" y2="370" stroke="#FFBC00" stroke-width="2"/>
+<text x="650" y="360" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#FFBC00">branch</text>
+<rect x="600" y="370" width="80" height="30" rx="12" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="640" y="390" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">actuator</text>
+<text x="440" y="300" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">Leak test (example 5)</text>
+<text x="440" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">690 to 620 kPa(g) in 10 min</text>
+<text x="440" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">0.3 x 70 / 101.3 = 0.207 m3</text>
+<text x="440" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">= 0.35 L/s free air</text>
+<text x="440" y="376" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">duty cycle 9 of 30 min = 30 %</text>
+<text x="30" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Keep the air clean, dry and oil-free, and the system tight. Example values.</text>
+</svg>

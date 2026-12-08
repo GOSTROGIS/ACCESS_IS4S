@@ -499,3 +499,83 @@ two-point calibration	Calibrating an instrument at the low and high ends of its 
 utilization voltage	The voltage at the terminals of the equipment using it.
 volt-ampere	The unit of apparent power, used to rate transformers.
 voltage imbalance	The largest deviation of the three line voltages from their average, as a percentage of the average.
+CRN	Canadian Registration Number: the number that registers a boiler, pressure vessel or fitting design for use in a province.
+Pacific Time (PCT)	BC's year-round time zone since March 2026, at UTC−7, with no clock changes.
+acid test	A test of compressor oil or refrigerant for acid, used after a burnout or suspected contamination.
+actuator	A device that moves a damper or valve in response to a control signal.
+air compressor	The machine that supplies compressed air to a pneumatic control system.
+air dryer	A device that removes water vapour from compressed air.
+air leak	Compressed air escaping from fittings, tubing or devices in a pneumatic system.
+air receiver	A pressure vessel that stores compressed air.
+auto blow down	An automatic drain that discharges condensate from an air receiver.
+automatic drain	A drain valve that discharges condensate without an operator, on a timer or a float.
+auxiliary heat	Supplementary heat, usually electric, that runs with a heat pump in cold weather and during defrost.
+back-up heat	Heat from electric elements or a furnace that supplements or replaces a heat pump.
+burnout	Failure of a hermetic compressor motor by overheating, which contaminates the system with acid and carbon.
+capacitive reactance	The opposition of a capacitor to alternating current.
+common terminal	The compressor terminal shared by the run and start windings.
+contributing cause	A condition that helped a failure happen, such as poor airflow or low voltage.
+control air	Clean, dry compressed air supplied to pneumatic controls.
+cost estimate	A calculation of parts, labour and other costs for a repair or replacement.
+daylight saving time	Setting clocks ahead one hour for part of the year. BC no longer changes clocks.
+defrost initiation	The start of a defrost cycle.
+defrost interval	The accumulated compressor run time a time-temperature defrost board waits before checking for defrost.
+defrost termination temperature	The coil temperature at which a defrost cycle ends.
+demand defrost	Defrost started only when the difference between outdoor air and coil temperature shows frost.
+diagnostic test	A measured test used to find a fault.
+duty cycle	The fraction of time a machine runs, as a percentage.
+electrical test	A measurement of voltage, current, resistance or insulation used in troubleshooting.
+emergency heat	A heat pump setting that runs the back-up heat alone, without the compressor.
+error code	A code stored or shown by an electronic control to identify a fault it detected.
+fault	The component or condition that has failed.
+fault code	An error code.
+grounded winding	A motor winding with a low-resistance path to the frame or shell.
+half-split method	Troubleshooting by testing the middle of a circuit, then the middle of the faulty half, and so on.
+holiday schedule	A control schedule that holds a building in unoccupied mode on holidays.
+installer program	The installer settings in a control: equipment type, stages, fuel, fan and lockouts.
+insulation resistance	The resistance between a winding or conductor and ground, measured with a megohmmeter.
+isolate	To narrow a fault to one component, or to shut off a section of a system for service.
+jumper test	Briefly bridging a switch with a jumper to see whether the load operates.
+line pressure	The main air pressure supplied to pneumatic controllers.
+linkage	The rods and connectors between an actuator and a damper or valve.
+lock-out/tag-out	Isolating equipment from its energy sources and applying personal locks and tags so it cannot start.
+maintenance	Work done to keep equipment operating as designed.
+manufacturer's data report	A manufacturer's certificate that a pressure vessel was built to the code.
+maximum defrost time	The time limit that ends a defrost cycle if the coil does not reach the termination temperature.
+megohmmeter	An instrument that measures high insulation resistance at a test voltage.
+microfarad	One millionth of a farad, the unit used for capacitors in HVAC.
+mode cycle	Running equipment through each of its operating modes to confirm they work.
+non-condensables	Gases such as air or nitrogen in a refrigeration system that do not condense.
+open winding	A motor winding with a break, which reads infinite resistance.
+operating permit	A permit required to operate regulated equipment such as a pressure vessel in BC.
+overcharge	Too much refrigerant in a system.
+pressure drop test	A standing pressure test that finds leaks by watching for a fall in pressure.
+pressure reducing valve	A valve that reduces a higher supply pressure to a steady lower outlet pressure.
+pressure relief device	A valve or disc that opens to protect equipment from over-pressure.
+pressure switch	A switch that opens or closes at set pressures, such as one that starts and stops a compressor.
+preventive maintenance	Scheduled maintenance to prevent failures.
+pump down	Storing the refrigerant in the condenser or receiver by closing the liquid line and running the compressor until the low pressure control stops it.
+pump down solenoid	The liquid line solenoid valve that closes to start a pump down.
+refrigerated air dryer	A dryer that cools compressed air to condense and drain its water vapour.
+restriction	A partial blockage in the refrigerant circuit.
+return to service	Restoring equipment to normal operation and confirming it works after service.
+root cause	The underlying reason a failure happened.
+run winding	The low-resistance main winding of a single-phase motor.
+sensory inspection	Inspection by sight, sound, smell and touch.
+sequence of operation test	Running equipment through each step of its sequence to confirm it operates correctly.
+service call	A visit to find and repair a problem with equipment.
+service history	The record of past service on a piece of equipment.
+service report	The written record of a service call.
+setback	A lower heating or higher cooling set point used when a building is unoccupied.
+shorted winding	A motor winding with lower resistance than normal because turns are shorted together.
+start winding	The higher-resistance auxiliary winding of a single-phase motor used for starting.
+suction line filter drier	A filter drier in the suction line, used after a burnout to remove acid and contaminants.
+time zone	A region that keeps the same standard time.
+time-temperature defrost	Defrost started after a set run time when the outdoor coil is cold.
+trend data	Values recorded over time by a control system.
+troubleshooting	Systematically finding the fault and cause of a problem.
+undercharge	Too little refrigerant in a system.
+user program	The occupant's settings in a control: set points, schedules and modes.
+verify the problem	Confirming what is wrong before starting repairs.
+winding resistance	The resistance of a motor winding, measured with the power off.
+zero energy state	The condition of equipment with all energy sources isolated and stored energy released.

@@ -85,6 +85,13 @@ ancillary equipment</a></li>
 <li><a href="#k1" id="toc-k1">K1 · Commission HVAC/R systems</a></li>
 <li><a href="#k2" id="toc-k2">K2 · Commission control systems</a></li>
 </ul></li>
+<li><a href="#line-l" id="toc-line-l">Line L · Service refrigeration and
+air conditioning systems</a>
+<ul>
+<li><a href="#l2" id="toc-l2">L2 · Service HVAC/R systems</a></li>
+<li><a href="#l3" id="toc-l3">L3 · Maintain control systems</a></li>
+<li><a href="#l4" id="toc-l4">L4 · Service control systems</a></li>
+</ul></li>
 <li><a href="#glossary" id="toc-glossary">Glossary and formulas</a>
 <ul>
 <li><a href="#glossary-tier1" id="toc-glossary-tier1">Tier 1:
@@ -10058,6 +10065,1187 @@ them, and commissioning documentation.</p>
 </section>
 </section>
 </section>
+<section id="line-l" class="level1">
+<h1>Line L · Service refrigeration and air conditioning systems</h1>
+<p>Line K started systems up. Line L keeps them running. It covers
+servicing HVAC/R systems when they fail (L2), maintaining their control
+systems, both electronic and pneumatic (L3), and troubleshooting and
+repairing those controls when they fail (L4). Line L is weighted 80%
+theory and 20% practical at Level 3, and carries 10 questions on the
+exam (3 for L2, 3 for L3 and 4 for L4).</p>
+<p>Every service call follows the same logic, whatever the
+equipment:</p>
+<ol type="1">
+<li><strong>Work safely.</strong> Lock out and tag out before you put
+your hands in the equipment, and treat every circuit as live until you
+have tested it.</li>
+<li><strong>Verify the problem.</strong> Find out what the customer saw,
+then see it for yourself before you change anything.</li>
+<li><strong>Test, do not guess.</strong> Use your senses, then your
+instruments. Take a full set of readings and compare them with what the
+system should be doing.</li>
+<li><strong>Isolate the fault and find the cause.</strong> A failed part
+is a fault. What made it fail is the cause. Replacing the part without
+fixing the cause brings you back.</li>
+<li><strong>Repair, return to service, and confirm.</strong> Check that
+the system works in every mode, and check back with the customer.</li>
+<li><strong>Document.</strong> Record what you found, what you did and
+what the readings were afterwards.</li>
+</ol>
+<p>The manufacturer’s service literature is the controlling document for
+each piece of equipment. Where this chapter gives a value, it is either
+verified and cited or labelled as an example.</p>
+<section id="l2" class="level2">
+<h2>L2 · Service HVAC/R systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe safe work practices and lock-out/tag-out for service
+work</li>
+<li>describe how to verify a reported problem</li>
+<li>describe sensory and diagnostic inspection, including the acid test,
+pressure drop test and electrical tests</li>
+<li>diagnose system faults from pressures, superheat and subcooling</li>
+<li>test compressor windings and capacitors</li>
+<li>describe the conditions for repair or replacement, including cost
+estimating</li>
+<li>describe how to return a system to service and document the
+work</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> service call, lock-out/tag-out, zero
+energy state, verify the problem, service history, sensory inspection,
+diagnostic test, acid test, burnout, suction line filter drier, pressure
+drop test, standing pressure test, electrical test, insulation
+resistance, megohmmeter, winding resistance, common terminal, run
+winding, start winding, open winding, shorted winding, grounded winding,
+capacitive reactance, microfarad, isolate, fault, root cause,
+contributing cause, undercharge, overcharge, restriction,
+non-condensables, cost estimate, return to service, service report</p>
+</div>
+<section id="l2-safety" class="level3">
+<h3>Safe work practices and lock-out/tag-out</h3>
+<p><strong>Safe work practices.</strong> Service work combines most of
+the hazards of the trade in one place: electricity, refrigerant under
+pressure, hot and cold surfaces, rotating fans and belts, roofs and
+ladders, confined spaces and chemicals. Wear the personal protective
+equipment the task calls for: safety glasses at all times, gloves rated
+for refrigerant when connecting hoses, and arc-rated clothing and face
+protection when working on energized electrical equipment at the levels
+your employer’s electrical safety program requires.</p>
+<p><strong>Lock-out/tag-out.</strong> Before you put any part of your
+body where moving parts or live conductors could injure you, the
+equipment must be in a <strong>zero energy state</strong>:</p>
+<ol type="1">
+<li>Tell the people affected that you are shutting the equipment
+down.</li>
+<li>Shut it down with its normal controls.</li>
+<li>Open the disconnect that isolates it. A thermostat or a control
+switch is not an isolating device.</li>
+<li>Apply your personal lock and tag to the disconnect. Each worker
+applies their own lock.</li>
+<li>Release or block stored energy: discharge capacitors, block fans and
+belts that could windmill, and isolate refrigerant, water and
+steam.</li>
+<li><strong>Test.</strong> Try to start the equipment, then test for
+voltage at the point of work with a meter you have just checked on a
+known live source.</li>
+</ol>
+<p>WorkSafeBC’s Occupational Health and Safety Regulation sets out the
+lockout requirements in BC. Follow your employer’s written lockout
+procedure.</p>
+<p><strong>Capacitors.</strong> A run or start capacitor can hold a
+charge after the power is off. Discharge it through a resistor (for
+example a bleed resistor or a discharge tool) before handling it, never
+with a screwdriver across the terminals.</p>
+</section>
+<section id="l2-verify" class="level3">
+<h3>Verify the reported problem</h3>
+<p>Do not start by fixing. Start by finding out what is actually
+wrong.</p>
+<ul>
+<li><strong>Insufficient heat or inadequate cooling.</strong> These are
+the two complaints behind most calls. Find out how the customer knows:
+the space is warm or cold, the system runs all the time, the air feels
+warm, or the unit is making noise or leaking.</li>
+<li><strong>Consult onsite personnel.</strong> The people who live or
+work with the system know when it started, whether it is all the time or
+only at certain times, and what has changed (a renovation, a new tenant,
+a power failure, a previous repair).</li>
+<li><strong>Observe conditions before servicing.</strong> Look before
+you touch. Is the unit running? Is the thermostat calling? Is there ice
+on the coil or oil on the floor? Are the breakers tripped? Once you
+start opening panels and connecting gauges, the evidence changes.</li>
+<li><strong>Service history.</strong> Check the service records. A
+repeat failure points to a cause that was missed. A system that has been
+topped up with refrigerant twice in a year has a leak.</li>
+</ul>
+</section>
+<section id="l2-inspection" class="level3">
+<h3>Inspection and testing</h3>
+<p><strong>Sensory inspection.</strong> Your senses come first. Look for
+oil stains (a refrigerant leak carries oil with it), ice, corrosion,
+burnt insulation, loose panels. Listen for knocking, rattling, hissing,
+short cycling. Smell for burnt insulation (a sharp, acrid smell often
+means an electrical failure or a compressor burnout). Feel line
+temperatures carefully, with the power off where there is any risk.</p>
+<p><strong>Diagnostic tests.</strong> Then measure.</p>
+<ul>
+<li><strong>Acid test.</strong> When a hermetic compressor’s motor burns
+out, the heat breaks down the oil and refrigerant and forms acids. An
+acid test kit tests a sample of compressor oil (some kits test the
+refrigerant) for acid. If acid is present, the system needs cleaning up
+after the repair: new filter driers (including a suction line filter
+drier made for acid removal), and further oil tests until the acid is
+gone, as the compressor and drier manufacturers instruct. Putting a new
+compressor into an acid-contaminated system without a clean-up will
+destroy it too.</li>
+<li><strong>Pressure drop test.</strong> A <strong>standing pressure
+test</strong> finds leaks. The system (or the isolated section) is
+pressurized with dry nitrogen to a test pressure no higher than the
+system’s design pressure and the test pressure the code and manufacturer
+allow, then left isolated. A falling pressure, corrected for any change
+in temperature, means a leak. Line H2 shows the temperature correction.
+Leaks are then found with bubble solution, an electronic detector, or
+ultrasonic detection.</li>
+<li><strong>Electrical tests.</strong> Voltage at the unit under load,
+current in each leg, winding resistance, insulation resistance to ground
+with a megohmmeter, and capacitor testing (see below).</li>
+</ul>
+<p><strong>Monitoring.</strong> Some faults only appear under certain
+conditions. A data logger on temperatures, pressures or currents over a
+day or a week shows short cycling, intermittent trips and slow drifts
+that a single visit cannot.</p>
+<p><strong>Tools and equipment.</strong> A digital multimeter with a
+clamp-on ammeter and capacitance range, a megohmmeter, refrigerant
+gauges or a digital analyzer with temperature probes, a vacuum pump and
+micron gauge, a recovery machine and cylinder, nitrogen with a
+regulator, a leak detector, an acid test kit, a psychrometer, and the
+manufacturer’s service literature.</p>
+</section>
+<section id="l2-diagnose" class="level3">
+<h3>Diagnosing the refrigeration system</h3>
+<p>Pressures alone say little. Pressures converted to saturation
+temperatures, with superheat and subcooling, say a great deal. The
+patterns below hold for most air conditioning and refrigeration systems,
+but each fault needs confirming with further tests.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Fault</th>
+<th>Suction pressure</th>
+<th>Superheat</th>
+<th>Head pressure</th>
+<th>Subcooling</th>
+<th>Compressor current</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Undercharge (leak)</td>
+<td>low</td>
+<td>high</td>
+<td>low</td>
+<td>low</td>
+<td>low</td>
+</tr>
+<tr class="even">
+<td>Overcharge</td>
+<td>high</td>
+<td>low (fixed orifice)</td>
+<td>high</td>
+<td>high</td>
+<td>high</td>
+</tr>
+<tr class="odd">
+<td>Liquid line restriction (drier, metering device)</td>
+<td>low</td>
+<td>high</td>
+<td>normal or low</td>
+<td>high</td>
+<td>low</td>
+</tr>
+<tr class="even">
+<td>Low indoor airflow (dirty filter, slow blower)</td>
+<td>low</td>
+<td>low (fixed orifice)</td>
+<td>low</td>
+<td>normal</td>
+<td>low</td>
+</tr>
+<tr class="odd">
+<td>Dirty condenser or low condenser airflow</td>
+<td>high</td>
+<td>normal</td>
+<td>high</td>
+<td>normal</td>
+<td>high</td>
+</tr>
+<tr class="even">
+<td>Non-condensables in the system</td>
+<td>high</td>
+<td>normal</td>
+<td>high</td>
+<td>normal</td>
+<td>high</td>
+</tr>
+</tbody>
+</table>
+<p>The key comparisons are:</p>
+<ul>
+<li><strong>Undercharge against restriction.</strong> Both give low
+suction and high superheat. An undercharge gives low subcooling, because
+there is not enough liquid to back up in the condenser. A restriction
+gives high subcooling, because the liquid backs up behind it. A
+restriction in a filter drier also shows a temperature drop across the
+drier.</li>
+<li><strong>Overcharge against non-condensables.</strong> Both give high
+head pressure. An overcharge gives high subcooling. Non-condensables
+(air or nitrogen) raise the head pressure without adding liquid, so the
+subcooling does not rise with it.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 1: diagnosing from superheat and
+subcooling.</strong> An R-410A split system has a complaint of poor
+cooling. Readings: suction 650 kPa(g), suction line at the outdoor unit
+18°C, liquid 2450 kPa(g), liquid line 40.9°C. The indoor airflow and the
+condenser have been checked and are clean and normal. Find the superheat
+and subcooling, and the likely fault. (Example values. Saturation
+temperatures from CoolProp, atmospheric pressure 101.3 kPa.)</p>
+<p>Step 1. Suction saturation (dew) at 751.3 kPa: −1.9°C. Superheat:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>1.9</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>19.9</mn></mrow><annotation encoding="application/x-tex">18 - (-1.9) = 19.9</annotation></semantics></math>
+K<br />
+Step 2. Liquid saturation (bubble) at 2551.3 kPa: 42.1°C. Subcooling:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>42.1</mn><mo>−</mo><mn>40.9</mn><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">42.1 - 40.9 = 1.2</annotation></semantics></math>
+K</p>
+<div class="keys" data-seq="18 + 1.9 =" data-label="superheat, K">
+<p><strong>On the calculator: superheat, K</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">18</span> <span
+class="k">+</span> <span class="k">1.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">19.9</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">18</span> <span
+class="k">+</span> <span class="k">1.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">19.9</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> high superheat (19.9 K) with very low
+subcooling (1.2 K) and low pressures. With good airflow on both coils,
+this is an undercharge, which means a leak. Find and repair the leak
+before adding refrigerant. Topping up a leaking system is not a
+repair.</p>
+</div>
+<figure id="fig:l2-diagnose">
+<img src="figs/l2-diagnose.svg" style="width:95.0%"
+alt="A diagnosis chart: suction and head pressure, superheat and subcooling for undercharge, overcharge, restriction, low airflow, dirty condenser and non-condensables, with worked example 1 plotted." />
+<figcaption aria-hidden="true">A diagnosis chart: suction and head
+pressure, superheat and subcooling for undercharge, overcharge,
+restriction, low airflow, dirty condenser and non-condensables, with
+worked example 1 plotted.</figcaption>
+</figure>
+</section>
+<section id="l2-electrical" class="level3">
+<h3>Electrical tests on compressors and capacitors</h3>
+<p><strong>Winding resistance.</strong> With the power locked out and
+the leads removed from the compressor terminals, measure the resistance
+between each pair of terminals.</p>
+<ul>
+<li><strong>Single-phase compressor.</strong> The three terminals are
+common (C), run (R) and start (S). The run winding has the lowest
+resistance and the start winding a higher one. The resistance R to S is
+the sum of the other two:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mrow><mi>R</mi><mi>S</mi></mrow></msub><mo>=</mo><msub><mi>R</mi><mrow><mi>C</mi><mi>R</mi></mrow></msub><mo>+</mo><msub><mi>R</mi><mrow><mi>C</mi><mi>S</mi></mrow></msub></mrow><annotation encoding="application/x-tex">R_{RS} = R_{CR} + R_{CS}</annotation></semantics></math>.
+To identify unmarked terminals, find the pair with the highest reading.
+That pair is R and S, and the third terminal is C. The lowest reading is
+C to R.</li>
+<li><strong>Three-phase compressor.</strong> All three pairs should read
+the same, within the manufacturer’s tolerance. Copeland notes that some
+three-phase motors use a modified connection and will not have equal
+resistances, so compare with the published values for the model.</li>
+<li><strong>Open winding.</strong> An infinite reading on a pair means
+an open winding, or an open internal overload. An internal overload that
+has opened because the compressor is hot can take a long time to reset
+as the motor cools. Let it cool before condemning the compressor.</li>
+<li><strong>Shorted winding.</strong> A reading much lower than
+published.</li>
+<li><strong>Grounded winding.</strong> Test from each terminal to a
+clean spot on the compressor shell with a megohmmeter. Any low reading
+to ground is a fault. Follow the compressor manufacturer’s procedure and
+acceptance value, because refrigerant and oil in the shell affect the
+reading.</li>
+</ul>
+<p><strong>Capacitors.</strong> A run or start capacitor is checked with
+the capacitance range of a meter, with the capacitor discharged and
+disconnected. The reading must be within the tolerance printed on the
+capacitor. A capacitor can also be checked while running, from the
+current through it and the voltage across it, because the current
+through a capacitor depends on its capacitive reactance:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mspace width="0.222em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mtext mathvariant="normal">F</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>I</mi><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><mrow><mn>2</mn><mi>π</mi><mi>f</mi><mi>V</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2653</mn><mo>×</mo><mi>I</mi></mrow><mi>V</mi></mfrac><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> at 60 Hz</mtext></mrow></mrow><annotation encoding="application/x-tex">C\ (\mu\text{F}) = \frac{I \times 10^6}{2\pi f V} = \frac{2653 \times I}{V} \text{ at 60 Hz}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+is the current through the capacitor in amps and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math>
+is the voltage across it.</p>
+<div class="example box">
+<p><strong>Worked example 2: compressor windings and run
+capacitor.</strong> A single-phase compressor’s terminals are unmarked.
+The readings are 0.9 Ω, 2.6 Ω and 3.5 Ω between the three pairs. Its 30
+µF run capacitor, marked ±6%, carries 4.0 A with 380 V across it while
+running. Identify the terminals and check the capacitor. (Example
+values.)</p>
+<p>Step 1. Highest reading, 3.5 Ω, is R to S. The other terminal is
+C.<br />
+Step 2. Check:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.9</mn><mo>+</mo><mn>2.6</mn><mo>=</mo><mn>3.5</mn></mrow><annotation encoding="application/x-tex">0.9 + 2.6 = 3.5</annotation></semantics></math>
+Ω, which matches R to S. The 0.9 Ω pair is C to R, and the 2.6 Ω pair is
+C to S.<br />
+Step 3. Capacitance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.0</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mo>×</mo><mn>60</mn><mo>×</mo><mn>380</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>27.9</mn></mrow><annotation encoding="application/x-tex">4.0 \times 10^6 \div (2\pi \times 60 \times 380) = 27.9</annotation></semantics></math>
+µF<br />
+Step 4. Tolerance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>±</mo><mn>6</mn><mi>%</mi><mo>=</mo><mn>28.2</mn></mrow><annotation encoding="application/x-tex">30 \pm 6\% = 28.2</annotation></semantics></math>
+to 31.8 µF</p>
+<div class="keys" data-seq="4 × 1000000 ÷ 2 ÷ 3.1415927 ÷ 60 ÷ 380 ="
+data-label="capacitance, µF">
+<p><strong>On the calculator: capacitance, µF</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">1000000</span> <span
+class="k">÷</span> <span class="k">2</span> <span class="k">÷</span>
+<span class="k">3.1415927</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">÷</span> <span class="k">380</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">27.92191943</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">1000000</span> <span
+class="k">÷</span> <span class="k">2</span> <span class="k">÷</span>
+<span class="k">3.1415927</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">÷</span> <span class="k">380</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">27.92191943</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the windings are good, and the terminals are
+identified. The capacitor reads 27.9 µF, below its 28.2 µF lower limit,
+so replace it with one of the same capacitance and a voltage rating at
+least as high.</p>
+</div>
+<figure id="fig:l2-electrical">
+<img src="figs/l2-electrical.svg" style="width:95.0%"
+alt="Testing a single-phase compressor: winding resistances between C, R and S, the sum check, an insulation test to the shell, and a run capacitor checked by its current and voltage. Worked example 2 values." />
+<figcaption aria-hidden="true">Testing a single-phase compressor:
+winding resistances between C, R and S, the sum check, an insulation
+test to the shell, and a run capacitor checked by its current and
+voltage. Worked example 2 values.</figcaption>
+</figure>
+</section>
+<section id="l2-repair" class="level3">
+<h3>Isolate, repair or replace</h3>
+<p><strong>Isolate components.</strong> Narrow the fault down to one
+component. Electrically, follow the circuit from the supply through each
+switch and load, measuring voltage at each point. On the refrigerant
+side, isolate sections with service valves so a repair does not need the
+whole charge recovered.</p>
+<p><strong>Conditions for repair or replacement.</strong></p>
+<ul>
+<li><strong>Obtain approval.</strong> Explain what you found and what it
+will cost before you start a repair the customer has not approved.</li>
+<li><strong>Cost estimating.</strong> Estimate parts, labour,
+refrigerant, travel and disposal, and compare repair with replacement
+when the equipment is old or the repair is large (worked example
+3).</li>
+<li><strong>Temperature.</strong> Components running outside their
+temperature limits (a compressor with a high discharge temperature, a
+motor running hot) will fail.</li>
+<li><strong>Leaks.</strong> A leak must be found and repaired, not
+topped up.</li>
+<li><strong>Corrosion.</strong> Corroded coils, cabinets and connections
+lead to leaks and failures.</li>
+<li><strong>Malfunction, vibration and irregular movement.</strong>
+Bearings, belts, mounts and fan blades show their condition by noise,
+vibration and wobble before they fail.</li>
+</ul>
+<p><strong>Procedures.</strong></p>
+<ul>
+<li><strong>Cleaning.</strong> Coils, drains, filters and fan wheels.
+Use cleaners the coil manufacturer approves, and protect electrical
+parts.</li>
+<li><strong>Purging.</strong> Sweep a system or a pipe section with dry
+nitrogen before brazing (to keep oxides from forming inside the pipe)
+and to push out contaminants. Refrigerant is never purged to the
+atmosphere. It is recovered.</li>
+<li><strong>Isolating.</strong> Close service valves to isolate the
+section being worked on. Pump down to the receiver or condenser where
+the system is designed for it.</li>
+</ul>
+<p><strong>Faults and causes.</strong> A failed component is the fault.
+The cause is why it failed. A burnt contactor may be the fault, but the
+cause may be low voltage that made it chatter. A failed compressor may
+be caused by a liquid floodback, an acid system, a lost charge or a
+failed fan.</p>
+<p><strong>Repair or replace components.</strong></p>
+<ul>
+<li><strong>Electrically failed.</strong> Motors, capacitors,
+contactors, relays, boards and wiring. Replace with an equivalent part,
+same voltage, rating and function.</li>
+<li><strong>Mechanically failed.</strong> Bearings, valves, compressors,
+fan blades, belts.</li>
+<li><strong>Operator error.</strong> Some calls are not failures: a
+thermostat set wrong, a closed damper, a blocked return. Explain to the
+customer what happened, so the call does not repeat.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 3: cost estimate.</strong> A repair needs 3.5
+hours of labour at $120 an hour and $640 in parts and refrigerant. What
+is the estimate before tax? (Example values. Use your employer’s rates
+and parts prices.)</p>
+<p>Step 1. Labour:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.5</mn><mo>×</mo><mn>120</mn><mo>=</mo><mn>420</mn></mrow><annotation encoding="application/x-tex">3.5 \times 120 = 420</annotation></semantics></math><br />
+Step 2. Total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>420</mn><mo>+</mo><mn>640</mn><mo>=</mo><mn>1060</mn></mrow><annotation encoding="application/x-tex">420 + 640 = 1060</annotation></semantics></math></p>
+<div class="keys" data-seq="3.5 × 120 + 640 =" data-label="estimate, $">
+<p><strong>On the calculator: estimate, $</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">3.5</span> <span
+class="k">×</span> <span class="k">120</span> <span class="k">+</span>
+<span class="k">640</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1060.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">3.5</span> <span
+class="k">×</span> <span class="k">120</span> <span class="k">+</span>
+<span class="k">640</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1’060.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> $1060 before tax. Give the customer the
+estimate and get approval before starting. Where the system is old and
+the repair is large, give them the cost of replacement to compare.</p>
+</div>
+</section>
+<section id="l2-return" class="level3">
+<h3>Return to service and documentation</h3>
+<p><strong>Return to service.</strong></p>
+<ul>
+<li><strong>Confirm correct operation.</strong> Run the system through
+its modes and take a full set of readings: voltages, currents,
+pressures, superheat, subcooling and temperature differences. Compare
+them with the manufacturer’s data.</li>
+<li><strong>Contributing causes of failure.</strong> Before you leave,
+check for what else contributed: dirty filters, poor airflow, low
+voltage, a wrong control setting. Fix them or report them.</li>
+</ul>
+<p><strong>Documentation.</strong> Record the work on paper or
+electronically, as your employer requires. A <strong>service
+report</strong> records the complaint, what you found (with readings),
+the fault and its cause, the parts used, refrigerant recovered and
+added, what was done, the readings after the repair, and any
+recommendations. Refrigerant added or recovered must be recorded as the
+regulations require.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What is a zero energy state?</li>
+<li>Why should you observe conditions before servicing?</li>
+<li>When is an acid test needed?</li>
+<li>How do an undercharge and a liquid line restriction differ on the
+gauges?</li>
+<li>On a single-phase compressor, which pair of terminals reads the
+highest resistance?</li>
+<li>A compressor reads infinite resistance on every pair and its shell
+is too hot to touch. What should you do before condemning it?</li>
+<li>What is the difference between a fault and a cause?</li>
+<li>What goes into a service report?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. Equipment isolated, locked out and with
+stored energy released, so it cannot start or shock. 2. Opening panels
+and connecting gauges changes the evidence. 3. After a compressor
+burnout, or whenever contamination is suspected. 4. Both have low
+suction and high superheat. An undercharge has low subcooling, a
+restriction has high subcooling. 5. R to S. 6. Let it cool, because the
+internal overload may be open, then retest. 7. The fault is what failed,
+the cause is why it failed. 8. Complaint, findings with readings, fault
+and cause, parts, refrigerant recovered and added, work done, readings
+after repair, recommendations.</p>
+</div>
+</section>
+</section>
+<section id="l3" class="level2">
+<h2>L3 · Maintain control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the maintenance of HVAC control systems, including
+schedules, inspection, verification and error codes</li>
+<li>describe the effect of BC’s change to permanent Pacific Time on
+control schedules</li>
+<li>describe the maintenance of pneumatic control systems, including the
+air compressor, dryer, pressure reducing valve and actuators</li>
+<li>describe the regulatory requirements for air receivers in BC</li>
+<li>estimate the leakage of a pneumatic control air system</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> maintenance, preventive maintenance,
+setback, holiday schedule, defrost cycle, daylight saving time, Pacific
+Time (PCT), time zone, mode cycle, back-up heat, installer program,
+error code, control air, air compressor, auto blow down, automatic
+drain, pressure switch, air receiver, air dryer, refrigerated air dryer,
+dew point, pressure reducing valve, line pressure, actuator, linkage,
+air leak, duty cycle, pressure relief device, CRN, operating permit,
+MAWP, manufacturer’s data report</p>
+</div>
+<section id="l3-hvac" class="level3">
+<h3>Maintain HVAC control systems</h3>
+<p><strong>Safety requirements.</strong> Control work is still
+electrical work. Lock out before working on line voltage parts, and
+remember that a controller may start equipment remotely at any time, so
+lock out the equipment you are working near, not just the
+controller.</p>
+<p><strong>Schedules.</strong> Schedules decide when equipment runs, and
+wrong schedules waste energy or leave people uncomfortable.</p>
+<ul>
+<li><strong>Setbacks.</strong> Unoccupied set points, lower for heating
+and higher for cooling, save energy when the building is empty. Check
+that the setback times match the building’s actual use.</li>
+<li><strong>Holiday.</strong> Holiday schedules hold the building in
+unoccupied mode on statutory holidays. They must be updated each year,
+because the dates of many holidays change.</li>
+<li><strong>Cycle defrost.</strong> Refrigeration systems may defrost on
+a timed schedule. Check that the defrost times, durations and
+termination settings match the manufacturer’s recommendations and the
+store’s operation.</li>
+<li><strong>Daylight saving time and time zones.</strong> BC adopted
+permanent year-round time, called Pacific Time (PCT), at UTC−7. The last
+clock change was the spring change on March 8, 2026, and clocks did not
+go back on November 1, 2026. A controller, thermostat or time clock set
+to “Pacific time with automatic daylight saving” still follows the old
+rule and fell back an hour on November 1, 2026, so its schedules now run
+an hour off. Set these devices to a fixed UTC−7 offset (or a time zone
+such as Arizona that does not change, if that is the only fixed UTC−7
+setting the device offers), or update their firmware, as the
+manufacturer recommends. Parts of northeastern and southeastern BC keep
+their own Mountain time arrangements. Check where the building is.</li>
+</ul>
+<p><strong>Inspection.</strong></p>
+<ul>
+<li><strong>Mode cycle.</strong> Run the equipment through each mode it
+has (heat, cool, fan, auxiliary heat, defrost, economizer, dehumidify)
+and confirm that each works.</li>
+<li><strong>Contacts.</strong> Inspect relay and contactor contacts for
+pitting and burning. Pitted contactor contacts drop voltage and
+overheat.</li>
+<li><strong>Electrical connections.</strong> Tighten, and look for
+discolouration that shows overheating.</li>
+<li><strong>Sensors.</strong> Check that sensors are clean, mounted
+where they should be (out of the sun, away from heat sources and
+drafts), and reading correctly.</li>
+<li><strong>Calibration.</strong> Check sensors against a reference, as
+in Line K2.</li>
+<li><strong>Cycle back-up heat.</strong> On heat pumps, make sure the
+auxiliary and emergency heat works, because it is often only needed on
+the coldest days and failures go unnoticed until then.</li>
+<li><strong>Installer program.</strong> Check the installer settings:
+equipment type, number of stages, fuel, fan control, balance points and
+lockouts. A replaced thermostat or a reset board often comes back with
+factory defaults.</li>
+<li><strong>Sequence of operation.</strong> Confirm the equipment
+follows the sequence of operation.</li>
+</ul>
+<p><strong>Tools and equipment.</strong> Multimeter, a reference
+thermometer and hygrometer, a manometer, a laptop or service tool with
+the controller software, and the manufacturer’s literature.</p>
+<p><strong>Manufacturer’s specifications, codes and
+regulations.</strong> Maintain controls to the manufacturer’s
+specifications. Replacement parts and wiring must meet the electrical
+code.</p>
+<p><strong>Verification.</strong></p>
+<ul>
+<li><strong>Operating and safety controls.</strong> Test them as in Line
+K2, by making them operate.</li>
+<li><strong>Communication.</strong> On networked systems, check that
+every controller is online, that its time is right, and that alarms and
+trends reach the operator workstation.</li>
+</ul>
+<p><strong>Diagnostic tests and error codes.</strong> Most electronic
+controls store fault codes and run self-tests. Read the stored codes
+before clearing them, because they record what happened when you were
+not there. Look up each code in the manufacturer’s literature.</p>
+<p><strong>Adjustments, repair or replacement, return to service,
+documentation.</strong> Make adjustments to the design values. Replace
+parts that are failing. Return the system to service by cycling all
+modes, and record the work in a maintenance report, electronic or
+paper.</p>
+<div class="example box">
+<p><strong>Worked example 4: checking an outdoor thermistor.</strong> A
+heat pump’s outdoor air sensor is a 10 kΩ NTC thermistor (10 kΩ at
+25°C). The outdoor temperature is 5°C by a reference thermometer. Using
+a beta value of 3950 K, what should it read? It reads 18.7 kΩ. Is it
+right? (Example values. Use the manufacturer’s resistance table for the
+actual sensor.)</p>
+<p>Step 1. Absolute temperatures:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>278.15</mn></mrow><annotation encoding="application/x-tex">5 + 273.15 = 278.15</annotation></semantics></math>
+K and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>298.15</mn></mrow><annotation encoding="application/x-tex">25 + 273.15 = 298.15</annotation></semantics></math>
+K<br />
+Step 2. Resistance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><msup><mi>e</mi><mrow><mn>3950</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>278.15</mn><mo>−</mo><mn>1</mn><mi>/</mi><mn>298.15</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup><mo>=</mo><mn>25</mn><mspace width="0.167em"></mspace><mn>925</mn></mrow><annotation encoding="application/x-tex">10\,000 \times e^{3950 \times (1/278.15 - 1/298.15)} = 25\,925</annotation></semantics></math>
+Ω</p>
+<div class="keys"
+data-seq="3950 × ( 278.15 1/x − 298.15 1/x ) = eˣ × 10000 ="
+data-label="resistance, Ω">
+<p><strong>On the calculator: resistance, Ω</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">3950</span> <span
+class="k">×</span> <span class="k">(</span> <span
+class="k">278.15</span> <span class="k">1/x</span> <span
+class="k">−</span> <span class="k">298.15</span> <span
+class="k">1/x</span> <span class="k">)</span> <span class="k">=</span>
+<span class="k">2nd</span> <span class="k">eˣ</span> <span
+class="k">×</span> <span class="k">10000</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">25924.56242</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2ndF</span> <span
+class="k">eˣ</span> <span class="k">(</span> <span class="k">3950</span>
+<span class="k">×</span> <span class="k">(</span> <span
+class="k">278.15</span> <span class="k">2ndF</span> <span
+class="k">x⁻¹</span> <span class="k">−</span> <span
+class="k">298.15</span> <span class="k">2ndF</span> <span
+class="k">x⁻¹</span> <span class="k">)</span> <span class="k">)</span>
+<span class="k">×</span> <span class="k">10000</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span
+class="lcd">25’924.56242</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> it should read about 25.9 kΩ. A reading of
+18.7 kΩ is too low. A lower resistance on an NTC thermistor means a
+higher temperature, so the control thinks it is warmer outside than it
+is, which delays defrost and auxiliary heat. Check the sensor’s mounting
+(in the sun, on a warm surface) before replacing it.</p>
+</div>
+</section>
+<section id="l3-pneumatic" class="level3">
+<h3>Maintain pneumatic control systems</h3>
+<p>A pneumatic control system runs on clean, dry, oil-free compressed
+air. Moisture and oil are its enemies. They clog the small orifices in
+controllers, swell diaphragms and corrode actuators. Most pneumatic
+maintenance is about keeping the air clean and the system tight.</p>
+<p><strong>Safety requirements.</strong> Compressed air stores energy.
+Depressurize before opening any part of the system. Lock out the
+compressor before working on it, and remember that a pressure switch may
+start it at any time.</p>
+<p><strong>Inspection: the compressor.</strong></p>
+<ul>
+<li><strong>Auto blow down.</strong> Condensate collects in the
+receiver. An automatic drain (auto blow down) discharges it on a timer
+or a float. Check that it works by watching it cycle. A failed drain
+lets the receiver fill with water, which then carries into the
+system.</li>
+<li><strong>Pressure setting.</strong> The compressor’s pressure switch
+starts and stops it. Check the cut-in and cut-out pressures against the
+design.</li>
+<li><strong>Belts.</strong> Check the tension and alignment as in Line
+K1.</li>
+<li><strong>Oil.</strong> On lubricated compressors, check the oil level
+and condition and change it on schedule with the oil the manufacturer
+specifies. Control air systems often use oil-free compressors or oil
+removal filters to keep oil out of the controls.</li>
+<li><strong>Air filter.</strong> Clean or replace the compressor intake
+filter. A blocked intake makes the compressor run longer.</li>
+<li><strong>Duty cycle.</strong> Record how long the compressor runs. A
+compressor that runs much longer than it used to points to leaks in the
+system (worked example 5).</li>
+</ul>
+<p><strong>Inspection: the air treatment.</strong></p>
+<ul>
+<li><strong>Air dryer.</strong> A refrigerated air dryer cools the air
+to condense out water and then drains it. Check its dew point indicator
+or temperature, that it is draining, and that its condenser is clean.
+Desiccant dryers need their desiccant checked or regenerated as the
+manufacturer specifies.</li>
+<li><strong>Pressure reducing valve.</strong> The PRV (pressure reducing
+station) drops the receiver pressure to the control system’s
+<strong>line pressure</strong> (main air). Check the line pressure on
+its gauge and adjust it to the design. Check the <strong>branch
+pressures</strong> from controllers to their devices against what the
+controller should be calling for.</li>
+<li><strong>Condensate drain.</strong> Check drains at filters, the
+dryer and low points in the main air piping.</li>
+</ul>
+<p><strong>Inspection: the field devices.</strong></p>
+<ul>
+<li><strong>Actuator and linkage.</strong> Watch the actuator stroke as
+the branch pressure changes. Check that the linkage is tight, that the
+damper or valve moves through its full travel, and that the actuator’s
+spring range is right for the controller’s output.</li>
+<li><strong>Pneumatic air leaks.</strong> Listen for leaks. Check
+fittings, tubing and diaphragms with bubble solution. Leaks waste
+energy, make the compressor run longer, and make controllers drift.</li>
+</ul>
+<p><strong>Codes and regulations: tank certification.</strong> An air
+receiver is a pressure vessel. In BC, pressure vessels are regulated by
+Technical Safety BC under the Safety Standards Act and the Power
+Engineers, Boiler, Pressure Vessel and Refrigeration Safety Regulation.
+Technical Safety BC’s information bulletin IB-BP 2026-01 on air
+receivers says that owners must:</p>
+<ul>
+<li>confirm that the vessel’s design is registered for use in BC, with a
+Canadian Registration Number (CRN) stamped on the nameplate that has the
+digit 1 to the right of the decimal point, and keep the manufacturer’s
+data report (MDR)</li>
+<li>have it installed by a contractor with the right class of licence,
+notify the installation, and obtain an operating permit before placing
+it in operation</li>
+<li>have it inspected as the manufacturer and the applicable codes (such
+as CSA B51) require</li>
+<li>remove condensate regularly</li>
+<li>make sure the pressure relief device is set at or below the maximum
+allowable working pressure (MAWP) on the nameplate, has enough relieving
+capacity, and is lift-tested annually or as the manufacturer recommends,
+whichever is more stringent</li>
+<li>replace a pressure relief device immediately if it malfunctions or
+is obstructed</li>
+</ul>
+<p>Check the current requirements with Technical Safety BC.</p>
+<p><strong>Verification, diagnostics, adjustments.</strong> Verify the
+sequence of operation and the operating and safety controls (the
+compressor’s high pressure cut-out and relief valve, and the low air
+pressure alarm if there is one). Diagnose controllers by measuring their
+branch output as the input changes. Adjust set points, throttling ranges
+and spring ranges to the design.</p>
+<p><strong>Return to service and documentation.</strong> Return the
+system to service, check that line pressure is stable and the compressor
+cycles normally, and record the work in a maintenance report.</p>
+<div class="example box">
+<p><strong>Worked example 5: leakage from a receiver pressure
+drop.</strong> A control air compressor has a 300 L receiver. With the
+compressor locked off at night, when no controllers are moving, the
+receiver pressure falls from 690 kPa(g) to 620 kPa(g) in 10 minutes.
+Estimate the leakage as free air at atmospheric pressure. The compressor
+runs 9 minutes in every 30 during the day. What is its duty cycle?
+(Example values. Some bleed-type controllers use air all the time, so
+not all of the drop may be leakage.)</p>
+<p>Step 1. Free air lost:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.3</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>690</mn><mo>−</mo><mn>620</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>101.3</mn><mo>=</mo><mn>0.207</mn></mrow><annotation encoding="application/x-tex">0.3 \times (690 - 620) \div 101.3 = 0.207</annotation></semantics></math>
+m³ in 10 minutes<br />
+Step 2. Leakage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>207</mn><mo>÷</mo><mn>600</mn><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">207 \div 600 = 0.35</annotation></semantics></math>
+L/s of free air<br />
+Step 3. Duty cycle:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9</mn><mo>÷</mo><mn>30</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">9 \div 30 \times 100 = 30\%</annotation></semantics></math></p>
+<div class="keys" data-seq=".3 × ( 690 − 620 ) ÷ 101.3 ="
+data-label="free air, m³">
+<p><strong>On the calculator: free air, m³</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.3</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">690</span>
+<span class="k">−</span> <span class="k">620</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">101.3</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.207305035</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.3</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">690</span>
+<span class="k">−</span> <span class="k">620</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">101.3</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.207305034</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 0.21 m³ of free air in 10 minutes,
+about 0.35 L/s. Compare it with what the bleed-type devices in the
+system are rated to use. A leak rate well above that means leaks to
+find. The 30% duty cycle is a baseline. Compare it with the
+manufacturer’s rated duty cycle and with past readings.</p>
+</div>
+<figure id="fig:l3-pneumatic">
+<img src="figs/l3-pneumatic.svg" style="width:95.0%"
+alt="A pneumatic control air station: compressor with intake filter, pressure switch and auto drain, receiver with CRN and relief valve, refrigerated dryer, filter, pressure reducing valve, main air and a branch line to an actuator. Worked example 5 values." />
+<figcaption aria-hidden="true">A pneumatic control air station:
+compressor with intake filter, pressure switch and auto drain, receiver
+with CRN and relief valve, refrigerated dryer, filter, pressure reducing
+valve, main air and a branch line to an actuator. Worked example 5
+values.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why must holiday schedules be updated each year?</li>
+<li>A BC building’s controller is set to Pacific time with automatic
+daylight saving. What happened to its schedules on November 1,
+2026?</li>
+<li>What does an installer program set?</li>
+<li>Why read stored error codes before clearing them?</li>
+<li>What does an auto blow down do?</li>
+<li>What does the pressure reducing valve in a pneumatic system do?</li>
+<li>What must be stamped on an air receiver’s nameplate for it to be
+used in BC?</li>
+<li>How often must an air receiver’s relief device be lift-tested under
+the Technical Safety BC bulletin?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. The dates of many holidays change from
+year to year. 2. It fell back an hour, although BC no longer changes
+clocks, so its schedules now run an hour off. 3. Equipment type, stages,
+fuel, fan control, balance points and lockouts. 4. They record what
+happened when you were not there. 5. Drains condensate from the receiver
+automatically. 6. Drops the receiver pressure to the control line
+pressure. 7. A CRN registered for BC, with the digit 1 to the right of
+the decimal point. 8. Annually, or as the manufacturer recommends if
+that is more stringent.</p>
+</div>
+</section>
+</section>
+<section id="l4" class="level2">
+<h2>L4 · Service control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe how to troubleshoot and repair HVAC control systems</li>
+<li>test the sequence of operation, including defrost initiation and
+termination, auxiliary heat and pump down</li>
+<li>describe the use of error codes, system readings and data in finding
+the cause of a fault</li>
+<li>calculate the output of electric back-up heat at a supply voltage
+below its rating</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> troubleshooting, sequence of operation
+test, defrost initiation, defrost termination, time-temperature defrost,
+demand defrost, defrost interval, defrost termination temperature,
+maximum defrost time, auxiliary heat, emergency heat, balance point,
+pump down, pump down solenoid, user program, half-split method, jumper
+test, fault code, trend data</p>
+</div>
+<section id="l4-troubleshoot" class="level3">
+<h3>Troubleshoot and repair HVAC control systems</h3>
+<p><strong>Safety requirements: lock-out/tag-out.</strong> As in L2.
+Many control tests are done with power on, so plan which tests need
+power and which need the equipment locked out, and take the live
+readings with the right meter and PPE.</p>
+<p><strong>Verify the reported problem.</strong> Consult onsite
+personnel and observe conditions before servicing, as in L2. For a
+control problem, ask when it happens: at a certain time of day, in one
+mode only, after a power failure.</p>
+<p><strong>Test the sequence of operation.</strong> Make the equipment
+go through each part of its sequence, and watch what happens.</p>
+<ul>
+<li><strong>Normal operation.</strong> Call for heat, cooling and fan,
+and confirm the right outputs energize in the right order with the right
+delays.</li>
+<li><strong>Defrost initiation and termination.</strong> On a heat pump
+in heating, frost builds on the outdoor coil. The defrost control
+reverses the system to cooling to melt it. Time-temperature defrost
+boards accumulate compressor run time at a selectable interval. Several
+manufacturers’ boards offer 30, 60 and 90 minutes (some add 120). At the
+end of the interval, if a coil sensor shows the coil is cold, defrost
+begins. Defrost ends when the coil warms to the termination temperature
+or a maximum time passes. As examples from manufacturers’ literature:
+<ul>
+<li>A Daikin packaged heat pump’s control starts timing when its sensor
+closes at about −1°C (30 ± 5°F) and ends defrost when it opens at about
+16°C (60 ± 5°F), with a 12-minute override.</li>
+<li>An ACiQ split system service manual describes a board that starts
+defrost when the coil is at or below 0°C (32°F) for 4 minutes in the
+interval, and ends it at 18.3°C (65°F) or after 10 minutes.
+<strong>Demand defrost</strong> controls compare the outdoor air and
+coil temperatures and start defrost when the difference shows frost, so
+they defrost only when needed. During defrost the outdoor fan stops and
+the auxiliary heat is normally energized so the indoor air does not blow
+cold. Many boards have a test mode or a forced defrost to run a defrost
+on demand. Use the manufacturer’s procedure.</li>
+</ul></li>
+<li><strong>Auxiliary heat.</strong> Confirm that the electric back-up
+heat (or the furnace on a dual-fuel system) comes on when the thermostat
+calls for second-stage heat and during defrost, and that emergency heat
+runs it without the compressor. Check the current on each heater element
+(worked example 6).</li>
+<li><strong>Pump down.</strong> On a pump down system, the thermostat
+closes a liquid line solenoid valve, and the compressor runs until the
+low pressure control stops it with the refrigerant stored in the
+condenser or receiver. Confirm that the solenoid closes tight (the
+suction pressure must not creep back up and restart the compressor too
+soon), and that the low pressure control stops the compressor at its
+setting.</li>
+<li><strong>Temperature control.</strong> Confirm that the space or
+process temperature is held at the set point within the expected
+differential.</li>
+<li><strong>Safety settings.</strong> Test the safety controls by making
+them trip, as in Line K2.</li>
+</ul>
+<p><strong>Inspection.</strong> Mode cycle, contacts, electrical
+connections, sensors, calibration, back-up heat and the installer
+program, as in L3. Also check the <strong>user program</strong>: the
+occupant’s set points, schedules and modes. Many control complaints are
+a user program problem, not a fault.</p>
+<p><strong>Tools and equipment.</strong> A multimeter, clamp-on ammeter,
+reference thermometer, jumper leads with clips (for controlled tests
+only), the controller software or service tool, and the wiring
+diagram.</p>
+<p><strong>Isolate components.</strong> Use the wiring diagram and work
+through the circuit. The <strong>half-split method</strong> measures in
+the middle of a circuit, then in the middle of the half that is faulty,
+and so on, which finds the fault quickly. A <strong>jumper
+test</strong>, bridging a switch briefly with a jumper to see whether
+the load operates, can prove a control is open, but never jumper a
+safety control to keep equipment running, and remove every jumper before
+you leave.</p>
+<p><strong>Conditions for repair or replacement, and
+procedures.</strong> As in L2: get approval, estimate the cost, follow
+the manufacturer’s replacement procedure, and set up the new part
+(dipswitches, installer program, sensor type) to match the old one and
+the equipment.</p>
+<p><strong>Faults: error codes.</strong> Read the stored codes and their
+history. A code tells you what the control saw, not always what failed.
+A “low pressure lockout” code might be a failed pressure switch, a loss
+of charge, a frozen coil or a failed indoor blower.</p>
+<p><strong>Causes: system readings and data.</strong> Use readings and
+data to find the cause behind the code. Trend logs from a building
+automation system show what the sensors and outputs were doing before
+the failure, which often shows the cause directly.</p>
+<p><strong>Codes and regulations, manufacturer’s
+specifications.</strong> Replacement controls must suit the equipment
+and meet the electrical code, and safety controls must be replaced with
+ones of the same type and rating.</p>
+<p><strong>Repair or replace components.</strong> Replace the failed
+component and correct the cause.</p>
+<p><strong>Return to service.</strong></p>
+<ul>
+<li><strong>Verify correct operation: cycle all modes.</strong> Run
+every mode the equipment has, including defrost and auxiliary heat,
+before you leave.</li>
+<li><strong>Check back with the customer.</strong> Explain what you
+found and fixed, confirm the complaint is resolved, and show them
+anything they need to do differently.</li>
+</ul>
+<p><strong>Documentation.</strong> Record the complaint, the codes,
+readings, cause, repair and the results of the mode cycle in a service
+report, electronic or paper.</p>
+<div class="example box">
+<p><strong>Worked example 6: back-up heat at low voltage.</strong> A
+heat pump air handler has a 10 kW electric heater rated at 240 V. The
+supply is 208 V. Find the rated current, and the output and current at
+208 V. A resistance heater’s output varies with the square of the
+voltage. (Example values.)</p>
+<p>Step 1. Rated current:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>240</mn><mo>=</mo><mn>41.7</mn></mrow><annotation encoding="application/x-tex">10\,000 \div 240 = 41.7</annotation></semantics></math>
+A<br />
+Step 2. Output at 208 V:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>208</mn><mo>÷</mo><mn>240</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mn>7.51</mn></mrow><annotation encoding="application/x-tex">10 \times (208 \div 240)^2 = 7.51</annotation></semantics></math>
+kW<br />
+Step 3. Current at 208 V:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7511</mn><mo>÷</mo><mn>208</mn><mo>=</mo><mn>36.1</mn></mrow><annotation encoding="application/x-tex">7511 \div 208 = 36.1</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="10 × ( 208 ÷ 240 ) x² ="
+data-label="output, kW">
+<p><strong>On the calculator: output, kW</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">208</span>
+<span class="k">÷</span> <span class="k">240</span> <span
+class="k">)</span> <span class="k">x²</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">7.511111111</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">208</span>
+<span class="k">÷</span> <span class="k">240</span> <span
+class="k">)</span> <span class="k">x²</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">7.511111111</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 41.7 A at 240 V, but only about 7.5 kW and
+36.1 A at 208 V, about 25% less heat. When you measure the heater
+current, compare it with the value at the actual voltage, not the 240 V
+rating. The heat lost matters when sizing back-up heat for a heat
+pump.</p>
+</div>
+<figure id="fig:l4-defrost">
+<img src="figs/l4-defrost.svg" style="width:95.0%"
+alt="Testing a heat pump sequence: heating, defrost initiation on run time and coil temperature, defrost with the reversing valve shifted, outdoor fan off and auxiliary heat on, and termination on coil temperature or maximum time. Example settings from manufacturers’ literature." />
+<figcaption aria-hidden="true">Testing a heat pump sequence: heating,
+defrost initiation on run time and coil temperature, defrost with the
+reversing valve shifted, outdoor fan off and auxiliary heat on, and
+termination on coil temperature or maximum time. Example settings from
+manufacturers’ literature.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What starts a time-temperature defrost?</li>
+<li>What two things end a defrost cycle?</li>
+<li>What happens to the outdoor fan and the auxiliary heat during
+defrost?</li>
+<li>How does a demand defrost control decide to defrost?</li>
+<li>What is the half-split method?</li>
+<li>Why should you never jumper a safety control to keep equipment
+running?</li>
+<li>A pump down system restarts every few minutes with no call for
+cooling. What is a likely cause?</li>
+<li>What does “cycle all modes” mean when returning a system to
+service?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. Accumulated compressor run time reaching
+the selected interval while the coil sensor shows the coil is cold. 2.
+The coil reaching the termination temperature, or the maximum defrost
+time. 3. The outdoor fan stops and the auxiliary heat is normally
+energized. 4. It compares the outdoor air and coil temperatures and
+defrosts when the difference shows frost. 5. Measuring in the middle of
+a circuit, then in the middle of the faulty half, and so on. 6. The
+safety control exists to stop an unsafe condition, and bypassing it can
+damage equipment or injure people. 7. A leaking liquid line solenoid
+valve letting the suction pressure rise. 8. Running every mode the
+equipment has, including defrost and auxiliary heat, and confirming each
+works.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know lock-out/tag-out, verifying the
+problem, sensory and diagnostic inspection including the acid test,
+pressure drop test and electrical tests, the diagnosis patterns for
+undercharge, overcharge, restriction, low airflow, dirty condenser and
+non-condensables, compressor winding and capacitor tests, fault against
+cause, repair against replacement with cost estimating, return to
+service and service reports, control maintenance (schedules, setbacks,
+holidays, defrost, BC’s permanent Pacific Time, mode cycle, installer
+program, error codes), pneumatic maintenance (compressor, auto drain,
+dryer, PRV, branch and line pressure, actuators, leaks) and air receiver
+requirements, and control troubleshooting (sequence of operation,
+defrost initiation and termination, auxiliary heat, pump down, user
+program, half-split, trend data).</p>
+</div>
+</section>
+</section>
+</section>
 <section id="glossary" class="level1">
 <h1>Glossary and formulas</h1>
 <p>Tier 1 is the SkilledTradesBC glossary for this level, printed
@@ -10382,6 +11570,11 @@ acknowledge or change a monitored system. (<a href="#b8">B8</a>)
 The authority a BAS user has, from view only to administrator. (<a
 href="#e4">E4</a>)
 </dd>
+<dt><strong>acid test</strong></dt>
+<dd>
+A test of compressor oil or refrigerant for acid, used after a burnout
+or suspected contamination. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>A-cock</strong></dt>
 <dd>
 The manual shutoff valve upstream of an appliance valve train. (<a
@@ -10392,6 +11585,11 @@ href="#j4">J4</a>)
 Copper tubing for air conditioning and refrigeration, cleaned, dried and
 capped at the factory and sized by outside diameter. (<a
 href="#h2">H2</a>)
+</dd>
+<dt><strong>actuator</strong></dt>
+<dd>
+A device that moves a damper or valve in response to a control signal.
+(<a href="#l3">L3</a>)
 </dd>
 <dt><strong>aerated flame</strong></dt>
 <dd>
@@ -10407,6 +11605,25 @@ includes cycling losses. (<a href="#j9">J9</a>)
 <dd>
 The signed contract that names the parties, the work, the price, the
 time and the contract documents. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>air compressor</strong></dt>
+<dd>
+The machine that supplies compressed air to a pneumatic control system.
+(<a href="#l3">L3</a>)
+</dd>
+<dt><strong>air dryer</strong></dt>
+<dd>
+A device that removes water vapour from compressed air. (<a
+href="#l3">L3</a>)
+</dd>
+<dt><strong>air leak</strong></dt>
+<dd>
+Compressed air escaping from fittings, tubing or devices in a pneumatic
+system. (<a href="#l3">L3</a>)
+</dd>
+<dt><strong>air receiver</strong></dt>
+<dd>
+A pressure vessel that stores compressed air. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>air separator</strong></dt>
 <dd>
@@ -10485,6 +11702,21 @@ any switches or jumpers, before mounting them. (<a href="#h3">H3</a>)
 A burner that takes its combustion air from the room at atmospheric
 pressure, with no fan. (<a href="#j1">J1</a>)
 </dd>
+<dt><strong>auto blow down</strong></dt>
+<dd>
+An automatic drain that discharges condensate from an air receiver. (<a
+href="#l3">L3</a>)
+</dd>
+<dt><strong>automatic drain</strong></dt>
+<dd>
+A drain valve that discharges condensate without an operator, on a timer
+or a float. (<a href="#l3">L3</a>)
+</dd>
+<dt><strong>auxiliary heat</strong></dt>
+<dd>
+Supplementary heat, usually electric, that runs with a heat pump in cold
+weather and during defrost. (<a href="#l4">L4</a>)
+</dd>
 <dt><strong>average load</strong></dt>
 <dd>
 The load averaged over a day or a season. It decides energy use and part
@@ -10500,6 +11732,11 @@ composition as a vapour. (<a href="#h2">H2</a>)
 <section id="glossary-b" class="level3">
 <h3>B</h3>
 <dl>
+<dt><strong>back-up heat</strong></dt>
+<dd>
+Heat from electric elements or a furnace that supplements or replaces a
+heat pump. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>BACnet</strong></dt>
 <dd>
 The building automation data protocol published as ANSI/ASHRAE Standard
@@ -10624,6 +11861,11 @@ the load. (<a href="#j5">J5</a>)
 The calibrated opening that meters gas into a burner. (<a
 href="#j1">J1</a>)
 </dd>
+<dt><strong>burnout</strong></dt>
+<dd>
+Failure of a hermetic compressor motor by overheating, which
+contaminates the system with acid and carbon. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>burst protection</strong></dt>
 <dd>
 A glycol concentration that lets the fluid turn to slush without
@@ -10652,6 +11894,11 @@ touching it. (<a href="#f1">F1</a>)
 <dd>
 Comparing an instrument with a reference and adjusting it so its reading
 is correct. (<a href="#k2">K2</a>)
+</dd>
+<dt><strong>capacitive reactance</strong></dt>
+<dd>
+The opposition of a capacitor to alternating current. (<a
+href="#l2">L2</a>)
 </dd>
 <dt><strong>capacity control</strong></dt>
 <dd>
@@ -10778,6 +12025,11 @@ valves, a regulator and the main operator. (<a href="#j4">J4</a>)
 The process of checking, starting, adjusting and documenting a system so
 it works as designed. (<a href="#k1">K1</a>)
 </dd>
+<dt><strong>common terminal</strong></dt>
+<dd>
+The compressor terminal shared by the run and start windings. (<a
+href="#l2">L2</a>)
+</dd>
 <dt><strong>communicating motor</strong></dt>
 <dd>
 An ECM that receives its settings and calls over a data bus and reports
@@ -10829,6 +12081,16 @@ static pressure rises. (<a href="#e3">E3</a>)
 The documents that together define the work, the price and the terms of
 a contract. (<a href="#c5">C5</a>)
 </dd>
+<dt><strong>contributing cause</strong></dt>
+<dd>
+A condition that helped a failure happen, such as poor airflow or low
+voltage. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>control air</strong></dt>
+<dd>
+Clean, dry compressed air supplied to pneumatic controls. (<a
+href="#l3">L3</a>)
+</dd>
 <dt><strong>controller</strong></dt>
 <dd>
 An electronic device that reads inputs, runs a program and drives
@@ -10859,10 +12121,21 @@ href="#e3">E3</a>)
 The rate at which heat must be removed from a space to hold it at the
 indoor design condition. (<a href="#b8">B8</a>)
 </dd>
+<dt><strong>cost estimate</strong></dt>
+<dd>
+A calculation of parts, labour and other costs for a repair or
+replacement. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>CPU</strong></dt>
 <dd>
 The processor of a PLC or controller. It holds and runs the program. (<a
 href="#e4">E4</a>)
+</dd>
+<dt><strong>CRN</strong></dt>
+<dd>
+Canadian Registration Number: the number that registers a boiler,
+pressure vessel or fitting design for use in a province. (<a
+href="#l3">L3</a>)
 </dd>
 <dt><strong>CSA B149.1</strong></dt>
 <dd>
@@ -10895,6 +12168,11 @@ they pump nothing. (<a href="#c8">C8</a>)
 Checking that dampers move freely and are in the right position before
 the fans start. (<a href="#k1">K1</a>)
 </dd>
+<dt><strong>daylight saving time</strong></dt>
+<dd>
+Setting clocks ahead one hour for part of the year. BC no longer changes
+clocks. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>DC bus</strong></dt>
 <dd>
 The filtered DC stage inside a VFD between the converter and the
@@ -10920,10 +12198,29 @@ href="#f2">F2</a>)
 How often a heat pump control checks for or starts a defrost. (<a
 href="#h3">H3</a>)
 </dd>
+<dt><strong>defrost initiation</strong></dt>
+<dd>
+The start of a defrost cycle. (<a href="#l4">L4</a>)
+</dd>
+<dt><strong>defrost interval</strong></dt>
+<dd>
+The accumulated compressor run time a time-temperature defrost board
+waits before checking for defrost. (<a href="#l4">L4</a>)
+</dd>
 <dt><strong>defrost termination</strong></dt>
 <dd>
 The control that ends defrost when the coil is clear. (<a
 href="#f2">F2</a>)
+</dd>
+<dt><strong>defrost termination temperature</strong></dt>
+<dd>
+The coil temperature at which a defrost cycle ends. (<a
+href="#l4">L4</a>)
+</dd>
+<dt><strong>demand defrost</strong></dt>
+<dd>
+Defrost started only when the difference between outdoor air and coil
+temperature shows frost. (<a href="#l4">L4</a>)
 </dd>
 <dt><strong>depletion region</strong></dt>
 <dd>
@@ -10949,6 +12246,10 @@ condenser, often to heat water. (<a href="#c8">C8</a>)
 <dd>
 The temperature at which moisture in the air starts to condense. (<a
 href="#b8">B8</a>)
+</dd>
+<dt><strong>diagnostic test</strong></dt>
+<dd>
+A measured test used to find a fault. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>diaphragm valve</strong></dt>
 <dd>
@@ -11079,6 +12380,11 @@ href="#f1">F1</a>)
 An appliance certified to burn either of two fuels, one at a time. (<a
 href="#i3">I3</a>)
 </dd>
+<dt><strong>duty cycle</strong></dt>
+<dd>
+The fraction of time a machine runs, as a percentage. (<a
+href="#l3">L3</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-e" class="level3">
@@ -11088,6 +12394,11 @@ href="#i3">I3</a>)
 <dd>
 Dampers and controls that use cool outdoor air for free cooling. (<a
 href="#f1">F1</a>)
+</dd>
+<dt><strong>electrical test</strong></dt>
+<dd>
+A measurement of voltage, current, resistance or insulation used in
+troubleshooting. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>electric defrost</strong></dt>
 <dd>
@@ -11104,6 +12415,11 @@ href="#j9">J9</a>)
 A brushless DC motor with a permanent magnet rotor whose built-in
 electronics switch the stator windings in sequence. (<a
 href="#e3">E3</a>)
+</dd>
+<dt><strong>emergency heat</strong></dt>
+<dd>
+A heat pump setting that runs the back-up heat alone, without the
+compressor. (<a href="#l4">L4</a>)
 </dd>
 <dt><strong>end switch</strong></dt>
 <dd>
@@ -11140,6 +12456,11 @@ href="#g2">G2</a>)
 <dd>
 Adding stages of heating or cooling in order as the load grows, with
 time delays between them. (<a href="#h3">H3</a>)
+</dd>
+<dt><strong>error code</strong></dt>
+<dd>
+A code stored or shown by an electronic control to identify a fault it
+detected. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>eutectic plate</strong></dt>
 <dd>
@@ -11190,6 +12511,14 @@ href="#k1">K1</a>)
 <dd>
 Rules for one fan in one system: airflow with speed, pressure with speed
 squared, power with speed cubed. (<a href="#f1">F1</a>)
+</dd>
+<dt><strong>fault</strong></dt>
+<dd>
+The component or condition that has failed. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>fault code</strong></dt>
+<dd>
+An error code. (<a href="#l4">L4</a>)
 </dd>
 <dt><strong>feed water</strong></dt>
 <dd>
@@ -11362,11 +12691,21 @@ submittals and closeout. (<a href="#c5">C5</a>)
 An antifreeze added to water loops that could freeze. (<a
 href="#f4">F4</a>)
 </dd>
+<dt><strong>grounded winding</strong></dt>
+<dd>
+A motor winding with a low-resistance path to the frame or shell. (<a
+href="#l2">L2</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-h" class="level3">
 <h3>H</h3>
 <dl>
+<dt><strong>half-split method</strong></dt>
+<dd>
+Troubleshooting by testing the middle of a circuit, then the middle of
+the faulty half, and so on. (<a href="#l4">L4</a>)
+</dd>
 <dt><strong>half-wave</strong></dt>
 <dd>
 A rectifier with one diode that passes only one half of each AC cycle.
@@ -11451,6 +12790,11 @@ moisture out in shipping. (<a href="#k1">K1</a>)
 A gap where a bond is missing an electron. It moves like a positive
 carrier.
 </dd>
+<dt><strong>holiday schedule</strong></dt>
+<dd>
+A control schedule that holds a building in unoccupied mode on holidays.
+(<a href="#l3">L3</a>)
+</dd>
 <dt><strong>hot gas bypass</strong></dt>
 <dd>
 Discharge gas let into the low side to add a false load and hold suction
@@ -11534,10 +12878,20 @@ href="#j1">J1</a>)
 The permission a licensed contractor takes out before regulated gas work
 starts. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>installer program</strong></dt>
+<dd>
+The installer settings in a control: equipment type, stages, fuel, fan
+and lockouts. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>installer’s responsibility</strong></dt>
 <dd>
 The installer’s duty to install, test and start an appliance to the code
 and the instructions, and instruct the owner. (<a href="#j9">J9</a>)
+</dd>
+<dt><strong>insulation resistance</strong></dt>
+<dd>
+The resistance between a winding or conductor and ground, measured with
+a megohmmeter. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>interchangeability</strong></dt>
 <dd>
@@ -11583,6 +12937,21 @@ pressure signal. (<a href="#k2">K2</a>)
 <dd>
 A flame detector that senses the infrared radiation of a flame. (<a
 href="#j2">J2</a>)
+</dd>
+<dt><strong>isolate</strong></dt>
+<dd>
+To narrow a fault to one component, or to shut off a section of a system
+for service. (<a href="#l2">L2</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-j" class="level3">
+<h3>J</h3>
+<dl>
+<dt><strong>jumper test</strong></dt>
+<dd>
+Briefly bridging a switch with a jumper to see whether the load
+operates. (<a href="#l4">L4</a>)
 </dd>
 </dl>
 </section>
@@ -11633,6 +13002,11 @@ href="#c5">C5</a>)
 A device that opens on an unsafe condition and closes again when it
 clears. (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>line pressure</strong></dt>
+<dd>
+The main air pressure supplied to pneumatic controllers. (<a
+href="#l3">L3</a>)
+</dd>
 <dt><strong>line reactor</strong></dt>
 <dd>
 An inductor on a VFD’s input that limits current pulses and harmonics
@@ -11642,6 +13016,11 @@ and protects the drive from spikes. (<a href="#e3">E3</a>)
 <dd>
 A pre-insulated pair of refrigerant lines sold in set lengths for split
 systems. (<a href="#g2">G2</a>)
+</dd>
+<dt><strong>linkage</strong></dt>
+<dd>
+The rods and connectors between an actuator and a damper or valve. (<a
+href="#l3">L3</a>)
 </dd>
 <dt><strong>liquid charging</strong></dt>
 <dd>
@@ -11687,6 +13066,11 @@ of evaporators running. (<a href="#c8">C8</a>)
 <dd>
 A flame safeguard state that stops the burner after a failure until it
 is reset. (<a href="#j2">J2</a>)
+</dd>
+<dt><strong>lock-out/tag-out</strong></dt>
+<dd>
+Isolating equipment from its energy sources and applying personal locks
+and tags so it cannot start. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>lock-up</strong></dt>
 <dd>
@@ -11747,6 +13131,11 @@ href="#j1">J1</a>)
 The compressed air supply to pneumatic controllers. (<a
 href="#k2">K2</a>)
 </dd>
+<dt><strong>maintenance</strong></dt>
+<dd>
+Work done to keep equipment operating as designed. (<a
+href="#l3">L3</a>)
+</dd>
 <dt><strong>manual reset</strong></dt>
 <dd>
 A safety that stays open after it trips until someone resets it by hand.
@@ -11756,6 +13145,11 @@ A safety that stays open after it trips until someone resets it by hand.
 <dd>
 Fuel gas made from coal, oil or other feedstocks, the town gas used
 before natural gas pipelines. (<a href="#i3">I3</a>)
+</dd>
+<dt><strong>manufacturer’s data report</strong></dt>
+<dd>
+A manufacturer’s certificate that a pressure vessel was built to the
+code. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>margin</strong></dt>
 <dd>
@@ -11777,6 +13171,11 @@ href="#c5">C5</a>)
 A list of every item needed to install a system, counted from the
 drawings and specifications. (<a href="#g2">G2</a>)
 </dd>
+<dt><strong>maximum defrost time</strong></dt>
+<dd>
+The time limit that ends a defrost cycle if the coil does not reach the
+termination temperature. (<a href="#l4">L4</a>)
+</dd>
 <dt><strong>maximum overcurrent protection (MOP)</strong></dt>
 <dd>
 The largest breaker or fuse allowed for a unit, from its nameplate. (<a
@@ -11791,6 +13190,16 @@ occurs. (<a href="#b8">B8</a>)
 <dd>
 The diaphragm in a regulator that senses the outlet pressure. (<a
 href="#j4">J4</a>)
+</dd>
+<dt><strong>megohmmeter</strong></dt>
+<dd>
+An instrument that measures high insulation resistance at a test
+voltage. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>microfarad</strong></dt>
+<dd>
+One millionth of a farad, the unit used for capacitors in HVAC. (<a
+href="#l2">L2</a>)
 </dd>
 <dt><strong>micron</strong></dt>
 <dd>
@@ -11821,6 +13230,11 @@ temperature. (<a href="#f4">F4</a>)
 <dd>
 A simple serial and network protocol common on drives, meters and
 equipment controllers. (<a href="#e4">E4</a>)
+</dd>
+<dt><strong>mode cycle</strong></dt>
+<dd>
+Running equipment through each of its operating modes to confirm they
+work. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>modulating valve</strong></dt>
 <dd>
@@ -11906,6 +13320,11 @@ capacity depends on the operating conditions. (<a href="#g2">G2</a>)
 A flame with no primary air, burning only with secondary air. (<a
 href="#j1">J1</a>)
 </dd>
+<dt><strong>non-condensables</strong></dt>
+<dd>
+Gases such as air or nitrogen in a refrigeration system that do not
+condense. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>notification of completion</strong></dt>
 <dd>
 The form a permit holder submits when regulated gas work is finished,
@@ -11956,10 +13375,20 @@ hour at 100 psi with a spray angle and pattern. (<a href="#i3">I3</a>)
 The carrying of compressor oil back to the compressor by the refrigerant
 flow. (<a href="#h2">H2</a>)
 </dd>
+<dt><strong>open winding</strong></dt>
+<dd>
+A motor winding with a break, which reads infinite resistance. (<a
+href="#l2">L2</a>)
+</dd>
 <dt><strong>operating control</strong></dt>
 <dd>
 A control that cycles equipment in normal running, such as a thermostat.
 (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>operating permit</strong></dt>
+<dd>
+A permit required to operate regulated equipment such as a pressure
+vessel in BC. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>operating point</strong></dt>
 <dd>
@@ -11985,6 +13414,10 @@ of the sun. (<a href="#h3">H3</a>)
 A control that lowers the hydronic supply temperature as the outdoor
 temperature rises, along a set line. (<a href="#h3">H3</a>)
 </dd>
+<dt><strong>overcharge</strong></dt>
+<dd>
+Too much refrigerant in a system. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>oversizing</strong></dt>
 <dd>
 Choosing equipment much bigger than the load. In cooling it causes short
@@ -12000,6 +13433,11 @@ href="#j1">J1</a>)
 <section id="glossary-p" class="level3">
 <h3>P</h3>
 <dl>
+<dt><strong>Pacific Time (PCT)</strong></dt>
+<dd>
+BC’s year-round time zone since March 2026, at UTC−7, with no clock
+changes. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>peak inverse voltage</strong></dt>
 <dd>
 The highest reverse voltage a diode can block before it breaks down.
@@ -12097,10 +13535,34 @@ A burner in which gas and air are fully mixed before the burner head.
 Fan operation before ignition to clear any gas from the combustion
 chamber. (<a href="#j2">J2</a>)
 </dd>
+<dt><strong>pressure drop test</strong></dt>
+<dd>
+A standing pressure test that finds leaks by watching for a fall in
+pressure. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>pressure reducing valve</strong></dt>
+<dd>
+A valve that reduces a higher supply pressure to a steady lower outlet
+pressure. (<a href="#l3">L3</a>)
+</dd>
+<dt><strong>pressure relief device</strong></dt>
+<dd>
+A valve or disc that opens to protect equipment from over-pressure. (<a
+href="#l3">L3</a>)
+</dd>
+<dt><strong>pressure switch</strong></dt>
+<dd>
+A switch that opens or closes at set pressures, such as one that starts
+and stops a compressor. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>pre-start-up checklist</strong></dt>
 <dd>
 The list of checks made before a system is energized for the first time.
 (<a href="#k1">K1</a>)
+</dd>
+<dt><strong>preventive maintenance</strong></dt>
+<dd>
+Scheduled maintenance to prevent failures. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>primary air</strong></dt>
 <dd>
@@ -12171,6 +13633,17 @@ average follows a sine wave. (<a href="#e3">E3</a>)
 A graph of the head a pump makes against its flow. (<a
 href="#f4">F4</a>)
 </dd>
+<dt><strong>pump down</strong></dt>
+<dd>
+Storing the refrigerant in the condenser or receiver by closing the
+liquid line and running the compressor until the low pressure control
+stops it. (<a href="#l4">L4</a>)
+</dd>
+<dt><strong>pump down solenoid</strong></dt>
+<dd>
+The liquid line solenoid valve that closes to start a pump down. (<a
+href="#l4">L4</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-q" class="level3">
@@ -12231,6 +13704,11 @@ Heat-resistant lining of a combustion chamber. (<a href="#j1">J1</a>)
 The speed of refrigerant in a line, which sets oil return, noise and
 pressure drop. (<a href="#h2">H2</a>)
 </dd>
+<dt><strong>refrigerated air dryer</strong></dt>
+<dd>
+A dryer that cools compressed air to condense and drain its water
+vapour. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>regenerative heat exchanger</strong></dt>
 <dd>
 An exchanger that recovers heat from a stream and returns it to the same
@@ -12256,10 +13734,19 @@ conflict. (<a href="#c5">C5</a>)
 The valve disc and seat in a regulator that throttle the flow. (<a
 href="#j4">J4</a>)
 </dd>
+<dt><strong>restriction</strong></dt>
+<dd>
+A partial blockage in the refrigerant circuit. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>return fan</strong></dt>
 <dd>
 A fan that draws air back from the spaces to the air handler or relief.
 (<a href="#f1">F1</a>)
+</dd>
+<dt><strong>return to service</strong></dt>
+<dd>
+Restoring equipment to normal operation and confirming it works after
+service. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>reverse acting</strong></dt>
 <dd>
@@ -12306,10 +13793,19 @@ href="#f1">F1</a>)
 A sensor that reads the space temperature for a controller. (<a
 href="#h3">H3</a>)
 </dd>
+<dt><strong>root cause</strong></dt>
+<dd>
+The underlying reason a failure happened. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>RSI</strong></dt>
 <dd>
 The metric thermal resistance of an assembly, in square metres kelvin
 per watt. (<a href="#f1">F1</a>)
+</dd>
+<dt><strong>run winding</strong></dt>
+<dd>
+The low-resistance main winding of a single-phase motor. (<a
+href="#l2">L2</a>)
 </dd>
 </dl>
 </section>
@@ -12396,20 +13892,48 @@ The sensible load divided by the total load. (<a href="#f1">F1</a>)
 The sensible load divided by the total load on a coil or space. (<a
 href="#b8">B8</a>)
 </dd>
+<dt><strong>sensory inspection</strong></dt>
+<dd>
+Inspection by sight, sound, smell and touch. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>sequence of operation</strong></dt>
 <dd>
 The order of events in a piece of equipment from a call to its end. (<a
 href="#e2">E2</a>)
+</dd>
+<dt><strong>sequence of operation test</strong></dt>
+<dd>
+Running equipment through each step of its sequence to confirm it
+operates correctly. (<a href="#l4">L4</a>)
 </dd>
 <dt><strong>sequencing control</strong></dt>
 <dd>
 A control that brings boilers or stages on and off as the load changes.
 (<a href="#j5">J5</a>)
 </dd>
+<dt><strong>service call</strong></dt>
+<dd>
+A visit to find and repair a problem with equipment. (<a
+href="#l2">L2</a>)
+</dd>
 <dt><strong>service clearance</strong></dt>
 <dd>
 The space the manufacturer and codes require around equipment for
 maintenance and repair. (<a href="#g2">G2</a>)
+</dd>
+<dt><strong>service history</strong></dt>
+<dd>
+The record of past service on a piece of equipment. (<a
+href="#l2">L2</a>)
+</dd>
+<dt><strong>service report</strong></dt>
+<dd>
+The written record of a service call. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>setback</strong></dt>
+<dd>
+A lower heating or higher cooling set point used when a building is
+unoccupied. (<a href="#l3">L3</a>)
 </dd>
 <dt><strong>set point</strong></dt>
 <dd>
@@ -12438,6 +13962,11 @@ noise. (<a href="#j5">J5</a>)
 <dd>
 Bolts or brackets that hold a compressor or fan rigid for shipping and
 are loosened or removed at start-up. (<a href="#k1">K1</a>)
+</dd>
+<dt><strong>shorted winding</strong></dt>
+<dd>
+A motor winding with lower resistance than normal because turns are
+shorted together. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>silicon controlled rectifier</strong></dt>
 <dd>
@@ -12501,6 +14030,11 @@ adjustments. (<a href="#k1">K1</a>)
 A record of the readings and settings taken when equipment is
 commissioned. (<a href="#h3">H3</a>)
 </dd>
+<dt><strong>start winding</strong></dt>
+<dd>
+The higher-resistance auxiliary winding of a single-phase motor used for
+starting. (<a href="#l2">L2</a>)
+</dd>
 <dt><strong>starving</strong></dt>
 <dd>
 A metering device feeding too little refrigerant, giving high superheat
@@ -12540,6 +14074,11 @@ capacity, dimensions, weight and electrical data. (<a href="#g2">G2</a>)
 <dd>
 The line returning vapour and oil from the evaporator to the compressor.
 (<a href="#h2">H2</a>)
+</dd>
+<dt><strong>suction line filter drier</strong></dt>
+<dd>
+A filter drier in the suction line, used after a burnout to remove acid
+and contaminants. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>suction riser</strong></dt>
 <dd>
@@ -12625,6 +14164,15 @@ such as 18/8. (<a href="#h3">H3</a>)
 Hot gas defrost on a multi-evaporator system with a separate hot gas
 line to each evaporator. (<a href="#f2">F2</a>)
 </dd>
+<dt><strong>time-temperature defrost</strong></dt>
+<dd>
+Defrost started after a set run time when the outdoor coil is cold. (<a
+href="#l4">L4</a>)
+</dd>
+<dt><strong>time zone</strong></dt>
+<dd>
+A region that keeps the same standard time. (<a href="#l3">L3</a>)
+</dd>
 <dt><strong>ton of refrigeration</strong></dt>
 <dd>
 A unit of cooling capacity equal to 12 000 Btu/h, about 3.517 kW. (<a
@@ -12655,6 +14203,10 @@ supply voltage. (<a href="#k1">K1</a>)
 <dd>
 The output winding of a transformer. (<a href="#k2">K2</a>)
 </dd>
+<dt><strong>trend data</strong></dt>
+<dd>
+Values recorded over time by a control system. (<a href="#l4">L4</a>)
+</dd>
 <dt><strong>trend log</strong></dt>
 <dd>
 A record of a point’s value taken at a set interval or on a change of
@@ -12674,6 +14226,11 @@ be proven. (<a href="#j2">J2</a>)
 <dd>
 Evacuating, breaking the vacuum with dry nitrogen, and evacuating again
 to sweep out moisture. (<a href="#h2">H2</a>)
+</dd>
+<dt><strong>troubleshooting</strong></dt>
+<dd>
+Systematically finding the fault and cause of a problem. (<a
+href="#l4">L4</a>)
 </dd>
 <dt><strong>turndown</strong></dt>
 <dd>
@@ -12718,6 +14275,15 @@ it. (<a href="#j7">J7</a>)
 <dd>
 The Canadian standard for Type BH gas venting systems, including plastic
 vent pipe. (<a href="#j7">J7</a>)
+</dd>
+<dt><strong>undercharge</strong></dt>
+<dd>
+Too little refrigerant in a system. (<a href="#l2">L2</a>)
+</dd>
+<dt><strong>user program</strong></dt>
+<dd>
+The occupant’s settings in a control: set points, schedules and modes.
+(<a href="#l4">L4</a>)
 </dd>
 <dt><strong>utilization voltage</strong></dt>
 <dd>
@@ -12794,6 +14360,10 @@ positive. (<a href="#j7">J7</a>)
 <dd>
 The end of a vent outdoors, located at the clearances the code and maker
 give. (<a href="#j7">J7</a>)
+</dd>
+<dt><strong>verify the problem</strong></dt>
+<dd>
+Confirming what is wrong before starting repairs. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>vibration isolation</strong></dt>
 <dd>
@@ -12872,6 +14442,11 @@ The temperature read by a thermometer with a wet wick in moving air. It
 is lower than dry bulb unless the air is saturated. (<a
 href="#b8">B8</a>)
 </dd>
+<dt><strong>winding resistance</strong></dt>
+<dd>
+The resistance of a motor winding, measured with the power off. (<a
+href="#l2">L2</a>)
+</dd>
 <dt><strong>wireless access point</strong></dt>
 <dd>
 The network device a communicating thermostat or sensor connects to. (<a
@@ -12907,6 +14482,11 @@ glide. (<a href="#h2">H2</a>)
 <dd>
 Turning a load on only as the AC wave passes through zero, to cut
 electrical noise. (<a href="#e1">E1</a>)
+</dd>
+<dt><strong>zero energy state</strong></dt>
+<dd>
+The condition of equipment with all energy sources isolated and stored
+energy released. (<a href="#l2">L2</a>)
 </dd>
 <dt><strong>zero governor</strong></dt>
 <dd>
@@ -12971,6 +14551,11 @@ href="#k1-secondary">K1</a>)</p>
 <p><strong>Verify operating parameters</strong> (<a
 href="#k2-verify">K2</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">value</mtext><mo>=</mo><mtext mathvariant="normal">range low</mtext><mo>+</mo><mfrac><mrow><mtext mathvariant="normal">signal</mtext><mo>−</mo><mtext mathvariant="normal">signal low</mtext></mrow><mtext mathvariant="normal">signal span</mtext></mfrac><mo>×</mo><mtext mathvariant="normal">range span</mtext></mrow><annotation encoding="application/x-tex">\text{value} = \text{range low} + \frac{\text{signal} - \text{signal low}}{\text{signal span}} \times \text{range span}</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Electrical tests on compressors and capacitors</strong> (<a
+href="#l2-electrical">L2</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mspace width="0.222em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mtext mathvariant="normal">F</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>I</mi><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup></mrow><mrow><mn>2</mn><mi>π</mi><mi>f</mi><mi>V</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>2653</mn><mo>×</mo><mi>I</mi></mrow><mi>V</mi></mfrac><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> at 60 Hz</mtext></mrow></mrow><annotation encoding="application/x-tex">C\ (\mu\text{F}) = \frac{I \times 10^6}{2\pi f V} = \frac{2653 \times I}{V} \text{ at 60 Hz}</annotation></semantics></math></p>
 </div>
 </section>
 </section>

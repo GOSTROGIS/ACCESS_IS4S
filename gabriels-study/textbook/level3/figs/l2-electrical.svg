@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Single-phase compressor winding test and run capacitor check</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Compressor windings and run capacitor (example 2)</text>
+<circle cx="190" cy="200" r="120" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<circle cx="190" cy="120" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="190" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<circle cx="120" cy="250" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="120" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
+<circle cx="260" cy="250" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="260" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">S</text>
+<line x1="178" y1="134" x2="128" y2="234" stroke="#16338C" stroke-width="3"/>
+<text x="132" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#16338C">0.9 Ω</text>
+<text x="132" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" font-weight="normal" fill="#16338C">run</text>
+<line x1="202" y1="134" x2="252" y2="234" stroke="#D2181F" stroke-width="3"/>
+<text x="250" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#D2181F">2.6 Ω</text>
+<text x="250" y="196" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#D2181F">start</text>
+<line x1="138" y1="255" x2="242" y2="255" stroke="#FFBC00" stroke-width="3"/>
+<text x="190" y="280" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#FFBC00">3.5 Ω = 0.9 + 2.6</text>
+<text x="190" y="345" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Highest pair = R to S, the other terminal is C.</text>
+<text x="190" y="363" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Infinite on a pair: open winding or hot internal overload.</text>
+<text x="190" y="381" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Megohmmeter each terminal to the shell for ground faults.</text>
+<rect x="400" y="70" width="290" height="300" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="545" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Run capacitor under load</text>
+<rect x="500" y="110" width="90" height="110" rx="10" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="545" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">30 µF</text>
+<text x="545" y="180" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">±6 %</text>
+<text x="545" y="245" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">I = 4.0 A through it</text>
+<text x="545" y="263" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">V = 380 V across it</text>
+<text x="545" y="290" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">C = 2653 x I / V</text>
+<text x="545" y="312" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">= 27.9 µF</text>
+<text x="545" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">limits 28.2 to 31.8 µF</text>
+<text x="545" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">below range: replace</text>
+<text x="40" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">Lock out and discharge capacitors through a resistor before disconnecting. Example values.</text>
+</svg>
