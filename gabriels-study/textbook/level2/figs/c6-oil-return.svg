@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>How oil gets back to the compressor: separator, sloped lines, riser traps</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker><marker id="arrFFBC00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#FFBC00"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Getting the oil back</text>
+<rect x="40" y="300" width="120" height="100" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="340" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">compressor</text>
+<rect x="50" y="370" width="100" height="22" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="386" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">oil sump</text>
+<rect x="200" y="200" width="60" height="120" rx="14" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="230" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">oil separator</text>
+<path d="M 160 320 L 180 320 L 180 230 L 200 230" stroke="#D2181F" stroke-width="4" fill="none" marker-end="url(#arrD2181F)"/>
+<path d="M 260 230 L 330 230" stroke="#D2181F" stroke-width="4" fill="none" marker-end="url(#arrD2181F)"/>
+<text x="300" y="220" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">to condenser</text>
+<path d="M 230 320 L 230 410 L 130 410 L 130 392" stroke="#FFBC00" stroke-width="3" fill="none" marker-end="url(#arrFFBC00)"/>
+<text x="180" y="428" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">oil return line</text>
+<path d="M 690 70 L 600 70 L 600 300 Q 600 330 580 330 Q 560 330 560 310" stroke="#16338C" stroke-width="4" fill="none"/>
+<path d="M 560 312 L 160 352" stroke="#16338C" stroke-width="4" fill="none" marker-end="url(#arr16338C)"/>
+<text x="612" y="120" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">riser</text>
+<text x="610" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">P-trap at the foot</text>
+<text x="640" y="62" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">from evaporator above</text>
+<text x="420" y="280" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">horizontal suction slopes down</text>
+<text x="420" y="294" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">toward the compressor</text>
+<rect x="360" y="374" width="340" height="86" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="372" y="396" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Oil travels with refrigerant. Gas velocity must be</text>
+<text x="372" y="413" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">high enough in risers to lift oil, and low enough</text>
+<text x="372" y="430" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">elsewhere to limit pressure drop. Size from the</text>
+<text x="372" y="447" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">manufacturer tables, not by guess.</text>
+</svg>

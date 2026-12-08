@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Normally closed and normally open solenoids, a check valve and a four-way reversing valve</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Valves you will install</text>
+<rect x="24" y="56" width="162" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="105" y="82" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Solenoid</text>
+<text x="105" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#D2181F">normally closed</text>
+<rect x="55" y="200" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="83" y="140" width="44" height="54" rx="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="105" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">coil</text>
+<line x1="35" y1="220" x2="55" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="155" y1="220" x2="175" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="75" y1="258" x2="135" y2="258" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="105" y="276" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">flow arrow</text>
+<text x="36" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil OFF: closed</text>
+<text x="36" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil ON: opens</text>
+<text x="36" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Liquid line pump down</text>
+<rect x="196" y="56" width="162" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="277" y="82" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Solenoid</text>
+<text x="277" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#D2181F">normally open</text>
+<rect x="227" y="200" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="255" y="140" width="44" height="54" rx="6" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="277" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">coil</text>
+<line x1="207" y1="220" x2="227" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="327" y1="220" x2="347" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="247" y1="258" x2="307" y2="258" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="277" y="276" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">flow arrow</text>
+<text x="208" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil OFF: open</text>
+<text x="208" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Coil ON: closes</text>
+<text x="208" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Used where failure</text>
+<text x="208" y="369" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">must leave flow open</text>
+<rect x="368" y="56" width="162" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="449" y="82" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Check valve</text>
+<rect x="399" y="200" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<circle cx="449" cy="220" r="12" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<line x1="379" y1="220" x2="399" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="499" y1="220" x2="519" y2="220" stroke="#B5651D" stroke-width="6"/>
+<line x1="419" y1="258" x2="479" y2="258" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="449" y="276" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">flow arrow</text>
+<text x="380" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Flow one way only</text>
+<text x="380" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Arrow with the flow</text>
+<text x="380" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Ball, piston or swing</text>
+<rect x="540" y="56" width="162" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="621" y="82" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Four-way valve</text>
+<text x="621" y="100" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#D2181F">reversing</text>
+<rect x="566" y="196" width="110" height="44" rx="20" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="621" y1="196" x2="621" y2="160" stroke="#B5651D" stroke-width="6"/>
+<text x="621" y="152" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">D (from comp.)</text>
+<line x1="585" y1="240" x2="585" y2="270" stroke="#B5651D" stroke-width="6"/>
+<text x="585" y="286" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">E</text>
+<line x1="621" y1="240" x2="621" y2="270" stroke="#B5651D" stroke-width="6"/>
+<text x="621" y="286" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">S</text>
+<line x1="657" y1="240" x2="657" y2="270" stroke="#B5651D" stroke-width="6"/>
+<text x="657" y="286" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<text x="552" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Pilot shifts a slide</text>
+<text x="552" y="335" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Swaps the roles of</text>
+<text x="552" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">indoor and outdoor coils</text>
+</svg>

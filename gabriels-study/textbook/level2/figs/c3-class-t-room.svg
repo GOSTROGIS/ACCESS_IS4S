@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460"><title>Main features of a machinery room for flammable refrigerants such as ammonia, formerly called a Class T machinery room</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker></defs><rect width="720" height="460" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Machinery room for ammonia (formerly Class T)</text>
+<rect x="60" y="60" width="420" height="320" rx="0" fill="#FFFFFF" stroke="#1A1512" stroke-width="8"/>
+<text x="270" y="92" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#625D58">tight, fire-resistive envelope</text>
+<rect x="120" y="230" width="140" height="90" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="190" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">compressors and</text>
+<text x="190" y="286" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">vessels</text>
+<circle cx="400" cy="110" r="22" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="400" y="115" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">FAN</text>
+<line x1="422" y1="110" x2="520" y2="110" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="530" y="106" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">exhaust to</text>
+<text x="530" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">outdoors</text>
+<rect x="330" y="160" width="34" height="26" rx="3" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="347" y="204" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">detector</text>
+<text x="347" y="218" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">starts fan,</text>
+<text x="347" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">alarms</text>
+<rect x="470" y="300" width="20" height="70" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="456" y="298" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">door to</text>
+<text x="456" y="312" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1A1512">outside</text>
+<rect x="520" y="300" width="26" height="34" rx="3" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="560" y="312" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">emergency</text>
+<text x="560" y="326" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">stop switch</text>
+<rect x="520" y="344" width="26" height="30" rx="3" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="560" y="356" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">fan switch on</text>
+<text x="560" y="370" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">its own circuit</text>
+<text x="190" y="350" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">no open flame or hot surface</text>
+<rect x="60" y="396" width="640" height="54" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="74" y="418" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Switches sit immediately outside the room. Ducts have no openings inside the room, and pipe holes are sealed.</text>
+<text x="74" y="435" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">The 2023 edition of CSA B52 renames this room type. Check the edition in force for exact limits.</text>
+</svg>
