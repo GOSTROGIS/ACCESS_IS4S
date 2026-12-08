@@ -28,6 +28,6 @@
 <circle cx="300" cy="340" r="5" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
 <text x="300" y="364" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">4 liquid line temp</text>
 <rect x="30" y="392" width="660" height="66" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
-<text x="44" y="414" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Example, R-404A: suction 385 kPa(g) = -7°C sat, line -1°C, superheat 6 K. Evaporator TD 9 K.</text>
+<text x="44" y="414" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Example, R-404A: suction 376 kPa(g) = -7°C sat, line -1°C, superheat 6 K. Evaporator TD 9 K.</text>
 <text x="44" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Discharge 1958 kPa(g) = 45°C sat, liquid 39°C, subcooling 6 K. Condenser split 15 K.</text>
 </svg>

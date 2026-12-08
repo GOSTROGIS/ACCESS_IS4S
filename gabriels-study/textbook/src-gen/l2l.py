@@ -10,8 +10,9 @@ fig.FIGS = Path('/home/claude/access_is4s/gabriels-study/textbook/level2/figs')
 STEEL = '#4A4E54'
 
 
-def kpag(tc, fl='R404A'):
-    return PropsSI('P', 'T', tc + 273.15, 'Q', 0, fl) / 1000 - 101.325
+def kpag(tc, fl='R404A', q=0):
+    # q=1 is the dew point (suction side), q=0 the bubble point (liquid side)
+    return PropsSI('P', 'T', tc + 273.15, 'Q', q, fl) / 1000 - 101.325
 
 
 # L1 conditions that need more than routine maintenance
@@ -41,7 +42,7 @@ f.save()
 
 # L2 measurement points and the example calculation
 evap, cond, amb, box = -7.0, 45.0, 30.0, 2.0
-ps, pd = kpag(evap), kpag(cond)
+ps, pd = kpag(evap, q=1), kpag(cond)
 f = Fig('l2-readings', 'Where to measure on a walk-in cooler and how the readings turn into superheat, subcooling and splits', 470)
 f.text(360, 28, 'Six readings tell the story', 20, 'middle', 'bold')
 # loop
