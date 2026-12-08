@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>A chilled water system: chiller, pump, coils and control valves</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Chilled water system</text>
+<rect x="40" y="150" width="160" height="120" rx="6" fill="#DDE8FF" stroke="#16338C" stroke-width="2"/>
+<text x="120" y="200" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">CHILLER</text>
+<text x="120" y="222" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">evaporator cools water</text>
+<circle cx="270" cy="120" r="22" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="270" y="125" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">P</text>
+<path d="M 200 170 L 248 120" stroke="#16338C" stroke-width="4" fill="none"/>
+<path d="M 292 120 L 640 120" stroke="#16338C" stroke-width="4" fill="none" marker-end="url(#arr16338C)"/>
+<text x="470" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">supply, for example 7 °C</text>
+<rect x="360" y="170" width="110" height="80" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="415" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">AHU 1</text>
+<text x="415" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">coil</text>
+<line x1="390" y1="120" x2="390" y2="170" stroke="#16338C" stroke-width="3"/>
+<rect x="380" y="136" width="20" height="18" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="406" y="150" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">valve</text>
+<line x1="440" y1="250" x2="440" y2="300" stroke="#D2181F" stroke-width="3"/>
+<rect x="520" y="170" width="110" height="80" rx="6" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="575" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">AHU 2</text>
+<text x="575" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">coil</text>
+<line x1="550" y1="120" x2="550" y2="170" stroke="#16338C" stroke-width="3"/>
+<rect x="540" y="136" width="20" height="18" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="566" y="150" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">valve</text>
+<line x1="600" y1="250" x2="600" y2="300" stroke="#D2181F" stroke-width="3"/>
+<path d="M 640 300 L 200 300 L 200 250" stroke="#D2181F" stroke-width="4" fill="none" marker-end="url(#arrD2181F)"/>
+<text x="420" y="320" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">return, for example 12 °C</text>
+<rect x="40" y="340" width="640" height="48" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Heat carried by water: kW = 4.19 x L/s x temperature difference (K).</text>
+<text x="54" y="377" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Imperial: Btu/h = 500 x US gpm x temperature difference (°F).</text>
+</svg>

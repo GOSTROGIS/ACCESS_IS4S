@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Fixed plate, heat wheel and heat pipe air-to-air heat exchangers</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Air-to-air heat exchangers</text>
+<rect x="24" y="50" width="216" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="132" y="76" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Fixed plate</text>
+<line x1="82" y1="100" x2="82" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="102" y1="100" x2="102" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="122" y1="100" x2="122" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="142" y1="100" x2="142" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="162" y1="100" x2="162" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="182" y1="100" x2="182" y2="200" stroke="#625D58" stroke-width="3"/>
+<line x1="52" y1="130" x2="212" y2="130" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="212" y1="175" x2="52" y2="175" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="38" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Thin plates keep the two</text>
+<text x="38" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">air streams apart. Heat</text>
+<text x="38" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">passes through the plates.</text>
+<text x="38" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">No moving parts. Used in</text>
+<text x="38" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">HRVs. Some cores also</text>
+<text x="38" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">pass moisture (ERV).</text>
+<rect x="252" y="50" width="216" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="76" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Heat wheel</text>
+<circle cx="360" cy="150" r="52" fill="#F7F4F1" stroke="#1A1512" stroke-width="3"/>
+<line x1="308" y1="150" x2="412" y2="150" stroke="#1A1512" stroke-width="2"/>
+<line x1="270" y1="122" x2="450" y2="122" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="450" y1="178" x2="270" y2="178" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<path d="M 400 100 A 64 64 0 0 1 422 140" stroke="#1A1512" stroke-width="2" fill="none" marker-end="url(#arr1A1512)"/>
+<text x="266" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">A slowly turning wheel</text>
+<text x="266" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">picks up heat (and with a</text>
+<text x="266" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">desiccant coating, moisture)</text>
+<text x="266" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">from one stream and</text>
+<text x="266" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">releases it in the other.</text>
+<text x="266" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">High effectiveness.</text>
+<rect x="480" y="50" width="216" height="330" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="588" y="76" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Heat pipe</text>
+<line x1="538" y1="100" x2="538" y2="205" stroke="#B5651D" stroke-width="6"/>
+<line x1="563" y1="100" x2="563" y2="205" stroke="#B5651D" stroke-width="6"/>
+<line x1="588" y1="100" x2="588" y2="205" stroke="#B5651D" stroke-width="6"/>
+<line x1="613" y1="100" x2="613" y2="205" stroke="#B5651D" stroke-width="6"/>
+<line x1="638" y1="100" x2="638" y2="205" stroke="#B5651D" stroke-width="6"/>
+<line x1="508" y1="125" x2="668" y2="125" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="668" y1="180" x2="508" y2="180" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<line x1="500" y1="152" x2="676" y2="152" stroke="#1A1512" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="494" y="236" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Sealed tubes with a</text>
+<text x="494" y="256" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">refrigerant inside. It boils</text>
+<text x="494" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">at the warm end and</text>
+<text x="494" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">condenses at the cold end.</text>
+<text x="494" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">No pump, no moving parts.</text>
+<text x="494" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Streams fully separate.</text>
+</svg>

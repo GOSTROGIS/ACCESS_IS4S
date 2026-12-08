@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480"><title>R-404A low temperature cycle on a pressure enthalpy chart, computed</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker></defs><rect width="720" height="480" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">R-404A freezer cycle: -30 °C evaporating, 40 °C condensing</text>
+<line x1="90" y1="420" x2="680" y2="420" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="420" x2="90" y2="60" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="397.83550721119775" x2="680" y2="397.83550721119775" stroke="#EFEAE4" stroke-width="1"/>
+<text x="84" y="401.83550721119775" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">100</text>
+<line x1="90" y1="328.98630411024664" x2="680" y2="328.98630411024664" stroke="#EFEAE4" stroke-width="1"/>
+<text x="84" y="332.98630411024664" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">200</text>
+<line x1="90" y1="237.97260822049333" x2="680" y2="237.97260822049333" stroke="#EFEAE4" stroke-width="1"/>
+<text x="84" y="241.97260822049333" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">500</text>
+<line x1="90" y1="169.12340511954224" x2="680" y2="169.12340511954224" stroke="#EFEAE4" stroke-width="1"/>
+<text x="84" y="173.12340511954224" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">1000</text>
+<line x1="90" y1="100.27420201859115" x2="680" y2="100.27420201859115" stroke="#EFEAE4" stroke-width="1"/>
+<text x="84" y="104.27420201859115" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">2000</text>
+<text x="174.28571428571428" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">200</text>
+<text x="279.64285714285717" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">250</text>
+<text x="385.0" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">300</text>
+<text x="490.3571428571429" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">350</text>
+<text x="595.7142857142857" y="436" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">400</text>
+<text x="385.0" y="458" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">enthalpy, kJ/kg</text>
+<text x="40" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">kPa abs</text>
+<path d="M 36.4 414.9 L 41.7 405.1 L 46.9 395.5 L 52.2 386.1 L 57.6 376.8 L 62.9 367.8 L 68.2 359.0 L 73.6 350.3 L 79.0 341.8 L 84.4 333.4 L 89.8 325.2 L 95.3 317.1 L 100.7 309.2 L 106.2 301.5 L 111.8 293.9 L 117.3 286.4 L 122.9 279.0 L 128.5 271.8 L 134.1 264.7 L 139.7 257.7 L 145.4 250.9 L 151.1 244.1 L 156.9 237.5 L 162.6 230.9 L 168.4 224.5 L 174.3 218.2 L 180.2 212.0 L 186.1 205.8 L 192.0 199.8 L 198.0 193.8 L 204.0 188.0 L 210.1 182.2 L 216.2 176.5 L 222.4 170.9 L 228.6 165.4 L 234.9 159.9 L 241.2 154.5 L 247.5 149.2 L 254.0 144.0 L 260.5 138.8 L 267.0 133.7 L 273.7 128.7 L 280.4 123.7 L 287.2 118.8 L 294.1 113.9 L 301.0 109.1 L 308.1 104.4 L 315.3 99.7 L 322.6 95.1 L 330.1 90.5 L 337.7 85.9 L 345.5 81.4 L 353.5 77.0 L 361.7 72.6 L 370.1 68.2 L 379.0 63.9" stroke="#1A1512" stroke-width="2.5" fill="none"/>
+<path d="M 463.9 414.9 L 466.5 405.1 L 469.0 395.5 L 471.6 386.1 L 474.1 376.8 L 476.6 367.8 L 479.1 359.0 L 481.6 350.3 L 484.1 341.8 L 486.6 333.4 L 489.1 325.2 L 491.5 317.1 L 494.0 309.2 L 496.4 301.5 L 498.8 293.9 L 501.2 286.4 L 503.6 279.0 L 505.9 271.8 L 508.2 264.7 L 510.5 257.7 L 512.8 250.9 L 515.0 244.1 L 517.2 237.5 L 519.4 230.9 L 521.6 224.5 L 523.7 218.2 L 525.8 212.0 L 527.8 205.8 L 529.8 199.8 L 531.8 193.8 L 533.7 188.0 L 535.6 182.2 L 537.4 176.5 L 539.1 170.9 L 540.9 165.4 L 542.5 159.9 L 544.1 154.5 L 545.6 149.2 L 547.0 144.0 L 548.4 138.8 L 549.7 133.7 L 550.9 128.7 L 552.0 123.7 L 552.9 118.8 L 553.8 113.9 L 554.5 109.1 L 555.1 104.4 L 555.6 99.7 L 555.8 95.1 L 555.9 90.5 L 555.7 85.9 L 555.3 81.4 L 554.6 77.0 L 553.6 72.6 L 552.2 68.2 L 550.2 63.9" stroke="#1A1512" stroke-width="2.5" fill="none"/>
+<path d="M 283.4 109.1 L 283.4 327.9 L 498.0 327.9 L 594.1 109.1 L 283.4 109.1" stroke="#D2181F" stroke-width="3" fill="none"/>
+<circle cx="283.3815097089313" cy="109.12248517648248" r="5" fill="#D2181F" stroke="#1A1512" stroke-width="1"/>
+<text x="269.3815097089313" y="101.12248517648248" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">3</text>
+<circle cx="283.3815097089313" cy="327.8830840112864" r="5" fill="#D2181F" stroke="#1A1512" stroke-width="1"/>
+<text x="269.3815097089313" y="345.8830840112864" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">4</text>
+<circle cx="498.00019627249384" cy="327.8830840112864" r="5" fill="#D2181F" stroke="#1A1512" stroke-width="1"/>
+<text x="504.00019627249384" y="345.8830840112864" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">1</text>
+<circle cx="594.0989430020477" cy="109.12248517648248" r="5" fill="#D2181F" stroke="#1A1512" stroke-width="1"/>
+<text x="602.0989430020477" y="101.12248517648248" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">2</text>
+<line x1="283.3815097089313" y1="400" x2="498.00019627249384" y2="400" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<text x="390.69085299071253" y="392" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">refrigerating effect 102 kJ/kg</text>
+<text x="584.0989430020477" y="143.12248517648248" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#D2181F">compression 46 kJ/kg</text>
+<text x="100" y="78" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">5 K superheat, 5 K subcooling, ideal compression. Values from CoolProp.</text>
+</svg>
