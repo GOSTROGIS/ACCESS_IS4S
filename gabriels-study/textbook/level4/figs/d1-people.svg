@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>The people a mechanic communicates with and what each needs</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Who you communicate with on a job</text>
+<circle cx="360" cy="220" r="62" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="215" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">you</text>
+<text x="360" y="235" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">the mechanic</text>
+<line x1="284.1" y1="177.1" x2="187.5" y2="122.5" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="45" y="60" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="130" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Client</text>
+<text x="130" y="104" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">what is wrong, cost, when</text>
+<line x1="435.9" y1="177.1" x2="532.5" y2="122.5" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="505" y="60" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="590" y="84" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Other trades</text>
+<text x="590" y="104" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">who does what, where, when</text>
+<line x1="270.9" y1="223.3" x2="157.5" y2="227.5" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="5" y="200" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="90" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Supplier</text>
+<text x="90" y="244" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">exact part and model</text>
+<line x1="449.1" y1="223.3" x2="562.5" y2="227.5" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="545" y="200" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="630" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Manufacturer rep</text>
+<text x="630" y="244" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">readings and conditions</text>
+<line x1="290.7" y1="266.2" x2="202.5" y2="325.0" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="65" y="330" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="150" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Engineer</text>
+<text x="150" y="374" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">design specifications</text>
+<line x1="429.3" y1="266.2" x2="517.5" y2="325.0" stroke="#CFC8C1" stroke-width="3"/>
+<rect x="485" y="330" width="170" height="60" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="570" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Inspector (AHJ)</text>
+<text x="570" y="374" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">code and permit compliance</text>
+<text x="360" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Listen actively, ask open then closed questions, and give feedback that is specific.</text>
+</svg>
