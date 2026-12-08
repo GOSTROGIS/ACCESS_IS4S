@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Burner orifice sizing worked example</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Orifice sizing (worked example 1)</text>
+<circle cx="200" cy="115" r="43.0" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="280" y="120" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">#44  0.0860 in</text>
+<circle cx="200" cy="210" r="42.0" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="280" y="215" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">required 0.0840 in</text>
+<circle cx="200" cy="305" r="41.0" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="280" y="310" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">#45  0.0820 in</text>
+<text x="200" y="370" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">drawn greatly enlarged, same scale</text>
+<rect x="400" y="80" width="300" height="260" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="415" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">80 000 Btu/h, 4 burners, NG</text>
+<text x="415" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">Q = 20 ft³/h per orifice</text>
+<text x="415" y="164" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">K = 0.9, ΔP = 3.5 in. w.c., Sg 0.6</text>
+<text x="415" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">A = Q ÷ (1658.5 K) × √(Sg ÷ ΔP)</text>
+<text x="415" y="220" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">A = 0.005548 in²</text>
+<text x="415" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">D = √(A ÷ 0.7854) = 0.0840 in</text>
+<text x="415" y="276" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">between #45 and #44: use the</text>
+<text x="415" y="304" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="None" fill="#1A1512">manufacturer table, then clock</text>
+<text x="360" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">Orifice flow formula from the SkilledTradesBC gas text. Example values.</text>
+</svg>

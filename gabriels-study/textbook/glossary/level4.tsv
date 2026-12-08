@@ -186,3 +186,45 @@ vent limiter	A certified device in a regulator vent that limits gas escape if th
 ventilation air	Air supplied to keep an appliance room from overheating.
 wetted surface	The part of a propane container's wall in contact with liquid.
 zero governor	A regulator that holds its outlet at atmospheric pressure, used on premix burners.
+CO	Carbon monoxide, a toxic product of incomplete combustion measured in parts per million.
+CO air free	The measured CO corrected to zero excess air, CO times 20.9 divided by 20.9 minus the O₂ reading.
+CO₂	Carbon dioxide, a product of complete combustion whose percentage in flue gas indicates the excess air.
+K factor	The orifice coefficient of flow, about 0.9 for domestic burner orifices, set by the orifice shape and angle of approach.
+NOx	Nitric oxide and nitrogen dioxide, formed when nitrogen and oxygen combine at high flame temperatures.
+O₂	Oxygen. In flue gas, the percentage left over shows how much excess air the burner has.
+analyzer calibration	Checking and adjusting a combustion analyzer against reference gases, usually yearly by an authorized service.
+barometric draft regulator	Another name for a barometric damper, a weighted gate that admits room air to hold a steady draft.
+cap	A certified fitting that closes off a gas outlet when an appliance is removed.
+combustible gas indicator	An instrument that detects and measures fuel gas in air, used to confirm a purge is complete.
+combustion analysis	Measuring the flue gas of a burner to check and adjust how well it is burning.
+condensate neutralizer	A container of neutralizing media that raises the pH of acidic condensate before it goes to drain.
+decommission	To take an appliance or system out of service safely and permanently.
+derating	Reducing an appliance's input, such as for operation at high altitude.
+draft measurement	Reading the draft with a gauge at the appliance outlet, in inches of water column.
+drill index	A chart or set of drills listing number and letter drill sizes with their diameters.
+drop-out	The test that the pilot safety shuts off the gas within the required time when the pilot is put out.
+flame failure response time	The time a flame safeguard takes to shut the gas valve after it loses the flame signal.
+inert gas	A gas that does not burn or support combustion, such as nitrogen, used for testing and purging.
+inferential meter	A gas meter that infers the volume from the gas velocity, such as a turbine or ultrasonic meter.
+leak test	Checking joints for leaks with a non-corrosive bubble solution at operating pressure.
+light-up instructions	The appliance's instructions for lighting and shutting it down, posted on the appliance.
+lockout	Locking an isolating device in the off position so equipment cannot be started or supplied.
+maintenance instructions	The manufacturer's instructions for the routine care an appliance needs.
+manifold pressure	The gas pressure in the burner manifold, set to the value on the rating plate.
+orifice flow formula	Q equals 1658.5 times K times the area times the square root of the pressure drop over the specific gravity.
+positive displacement meter	A gas meter that traps and counts fixed volumes of gas, such as a bellows or rotary meter.
+pressure correction factor	The factor that corrects metered gas volume at elevated pressure to base pressure.
+pressure factor	Inlet gauge pressure plus atmospheric pressure, divided by the base pressure.
+pressure test	Pressurizing piping with air or inert gas and holding it for a set time to prove it tight.
+purge burner	A supervised burner, usually outdoors, where gas is burned off as a line is purged.
+purging	Replacing the air in gas piping with gas, or the gas with air, without forming a mixture where it could ignite.
+stack temperature	The flue gas temperature measured by the analyzer, usually shown net of the ambient temperature.
+stage 1 test	The pressure test of gas piping before any appliances are connected.
+stage 2 test	The pressure test of gas piping with appliances connected, using the gas supply held at the meter.
+start-up checklist	The manufacturer's list of checks and readings to complete when starting an appliance.
+temperature correction factor	The factor that corrects metered gas volume to the base temperature, base absolute temperature over flowing absolute temperature.
+temperature rise	The difference between the supply and return air temperatures across a furnace heat exchanger.
+termination	Closing off a gas outlet with a cap or plug when an appliance is disconnected.
+test gauge	A gauge used for pressure testing, with a range and increments that suit the test pressure.
+tightness of closure	Proof that a closed gas valve does not pass gas.
+turn-down	Reducing the gas to a pilot to prove it stays lit and holds the pilot safety at low flow.

@@ -62,6 +62,20 @@ and mixing systems</a></li>
 <li><a href="#j11" id="toc-j11">J11 · Plan gas-fired appliance system
 installations</a></li>
 </ul></li>
+<li><a href="#line-k" id="toc-line-k">Line K · Commission systems</a>
+<ul>
+<li><a href="#k3" id="toc-k3">K3 · Commission fuel/air delivery
+systems</a></li>
+<li><a href="#k4" id="toc-k4">K4 · Commission gas-fired appliances and
+ancillary equipment</a></li>
+<li><a href="#k5" id="toc-k5">K5 · Perform combustion analysis</a></li>
+<li><a href="#k6" id="toc-k6">K6 · Commission draft control
+systems</a></li>
+<li><a href="#k7" id="toc-k7">K7 · Training and handover of gas-fired
+equipment</a></li>
+<li><a href="#k8" id="toc-k8">K8 · Decommission and disconnect
+appliances and equipment</a></li>
+</ul></li>
 <li><a href="#glossary" id="toc-glossary">Glossary and formulas</a>
 <ul>
 <li><a href="#glossary-tier1" id="toc-glossary-tier1">Tier 1:
@@ -3158,6 +3172,805 @@ commissioning documents for an installation.</p>
 </section>
 </section>
 </section>
+<section id="line-k" class="level1">
+<h1>Line K · Commission systems</h1>
+<p>Commissioning proves that an installation is tight, safe and set up
+as its manufacturer intended, and records the proof. Line K covers
+testing and purging gas piping, commissioning regulators, sizing
+orifices and checking input, starting up appliances, combustion
+analysis, draft control, handing over to the owner, and taking
+appliances out of service.</p>
+<p>In British Columbia these procedures follow CSA B149.1 as adopted,
+the authority’s requirements and the manufacturer’s instructions. The
+SkilledTradesBC open textbooks for the plumbing and gas trades
+(opentextbc.ca) describe the B149.1 procedures in detail and are cited
+below where used.</p>
+<section id="k3" class="level2">
+<h2>K3 · Commission fuel/air delivery systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the pressure testing of gas piping before and after
+appliances are connected</li>
+<li>describe purging, including when an inert gas is required for larger
+pipe</li>
+<li>commission a regulator by checking lockup and set point</li>
+<li>size a burner orifice with the orifice flow formula</li>
+<li>clock a meter at low and elevated pressure, and derate for
+altitude</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> pressure test, test gauge, stage 1 test,
+stage 2 test, leak test, tightness of closure, purging, inert gas, purge
+burner, combustible gas indicator, orifice flow formula, K factor, drill
+index, pressure factor, derating</p>
+</div>
+<section id="k3-testing" class="level3">
+<h3>Pressure testing</h3>
+<p>B149.1 sets the test pressure and duration in a table, based on the
+system’s working pressure, size and length. As an example from the
+SkilledTradesBC text, a 2 psi system 50 m long needs a 15 psi test for
+at least 15 minutes, and a 2 psi system 70 m long needs a 15 psi test
+for at least 60 minutes. Use the table in the edition in force.</p>
+<p><strong>Equipment.</strong> Air from a hand pump or compressor, or an
+inert gas (nitrogen or carbon dioxide) through a pressure regulator.
+Never use oxygen, which can ignite oils in the piping. The test gauge
+must be at least 3 in (75 mm) in diameter, with a maximum range more
+than 115% and not more than 300% of the test pressure, and increments no
+larger than 2 psig or 2% of full scale, whichever is less. A test
+pressure in the middle third of the gauge is the rule of thumb
+(SkilledTradesBC).</p>
+<p><strong>Stage 1, before appliances are connected.</strong> Isolate or
+remove parts rated below the test pressure, such as line pressure
+regulators. Cap all open ends, install the gauge with its own shut-off,
+pressurize and hold for the required time, allowing for temperature
+changes. Find any leak with a soap solution.</p>
+<p><strong>Stage 2, after appliances are connected.</strong> With a
+gauge or manometer at the meter outlet (and at line regulators to check
+set point and lockup), open the meter valve slowly and watch the test
+dial: a moving dial means an open end or a large leak. Close the meter
+valve to trap gas and hold the pressure for at least 10 minutes, then
+leak test all untested valves and appliance piping with a non-corrosive
+bubble solution. Finally check for meter valve seepage by bleeding a
+little pressure: if it creeps back up, the valve is passing gas and must
+be serviced (SkilledTradesBC).</p>
+<p><strong>Valve tightness of closure</strong> testing proves that a
+closed safety shut-off valve does not pass gas, using the valve or
+appliance manufacturer’s procedure.</p>
+</section>
+<section id="k3-purging" class="level3">
+<h3>Purging</h3>
+<p>After testing, the air in the piping is replaced with gas without
+forming a flammable mixture where it could ignite.</p>
+<ul>
+<li><strong>Small, low volume systems</strong> may be purged indoors
+where the code allows: to an open burner such as a range while holding a
+flame at the ports, or through a purging hose assembly with an automatic
+shut-off release valve that must be held open by hand. SkilledTradesBC
+lists the conditions for the hose method: a well ventilated area, all
+ignition sources removed or shut off, pipe no larger than NPS 1 (tubing
+NTS 3/4), the longest run no more than 100 ft (30 m), system pressure no
+more than 2 psig, purge point pressure no more than 11 in. w.c., and a
+purge time not over 100 seconds. Otherwise purge to the outdoors.</li>
+<li><strong>Larger systems</strong> must first be purged with an
+<strong>inert gas</strong> to separate the air from the incoming fuel
+gas. B149.1-20 Table 6.4 (as reproduced by Enbridge Gas) requires inert
+gas purging where piping exceeds these lengths: 2-1/2 in up to 3 in,
+over 50 ft (15.2 m), 3 in up to 4 in, over 30 ft (9 m), 4 in up to 6 in,
+over 15 ft (5 m), 6 in up to 8 in, over 10 ft (3 m), and over 8 in, any
+length. On large systems the gas is then brought in and its flow
+controlled at a supervised <strong>purge burner</strong> located
+outdoors, with gauges, a regulator and a <strong>combustible gas
+indicator</strong> to confirm when the purge is complete
+(SkilledTradesBC).</li>
+</ul>
+</section>
+<section id="k3-regulators" class="level3">
+<h3>Commissioning regulators</h3>
+<p>With the gauges installed upstream and downstream (at the test ports
+the manufacturer provides):</p>
+<ol type="1">
+<li>Check the <strong>inlet pressure</strong> is within the regulator’s
+rating.</li>
+<li>With no flow, read the <strong>lockup</strong> pressure. It must
+stay below the maximum the downstream equipment allows.</li>
+<li>With the appliances firing, set the <strong>downstream set
+point</strong> and watch the <strong>droop</strong> as the load rises to
+full.</li>
+<li>Record the readings in the commissioning report.</li>
+</ol>
+</section>
+<section id="k3-orifice" class="level3">
+<h3>Sizing burner orifices</h3>
+<p>The orifice flow formula relates the flow through an orifice to its
+area, the pressure drop across it and the gas’s specific gravity
+(SkilledTradesBC):</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>1658.5</mn><mo>×</mo><mi>K</mi><mo>×</mo><mi>A</mi><mo>×</mo><msqrt><mfrac><mrow><mi>Δ</mi><mi>P</mi></mrow><msub><mi>S</mi><mi>g</mi></msub></mfrac></msqrt></mrow><annotation encoding="application/x-tex">Q = 1658.5 \times K \times A \times \sqrt{\frac{\Delta P}{S_g}}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+is in ft³/h,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+in in²,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">\Delta P</annotation></semantics></math>
+in in. w.c. and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+is the orifice coefficient, about 0.9 for domestic burners. Rearranged
+for area,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mi>Q</mi><mrow><mn>1658.5</mn><mi>K</mi></mrow></mfrac><msqrt><mfrac><msub><mi>S</mi><mi>g</mi></msub><mrow><mi>Δ</mi><mi>P</mi></mrow></mfrac></msqrt></mrow><annotation encoding="application/x-tex">A = \frac{Q}{1658.5 K}\sqrt{\frac{S_g}{\Delta P}}</annotation></semantics></math>,
+and the diameter is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><msqrt><mrow><mi>A</mi><mo>÷</mo><mn>0.7854</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">D = \sqrt{A \div 0.7854}</annotation></semantics></math>.
+The diameter is then matched to a drill size on a <strong>drill
+index</strong>. Drilling changes the orifice’s angle of approach and so
+its K factor, which is why some manufacturers forbid drilling orifices
+for conversions. Use the manufacturer’s orifices and tables wherever
+they exist.</p>
+<div class="example box">
+<p><strong>Worked example 1: orifice size.</strong> An 80 000 Btu/h
+appliance has four burners on natural gas (1000 Btu/ft³, specific
+gravity 0.6) at 3.5 in. w.c. manifold pressure, with K = 0.9. What
+orifice diameter is needed? (Example values.)</p>
+<p>Step 1. Flow per orifice:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>4</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">80\,000 \div 4 \div 1000 = 20</annotation></semantics></math>
+ft³/h<br />
+Step 2. Area:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mfrac><mn>20</mn><mrow><mn>1658.5</mn><mo>×</mo><mn>0.9</mn></mrow></mfrac><mo>×</mo><msqrt><mfrac><mn>0.6</mn><mn>3.5</mn></mfrac></msqrt><mo>=</mo><mn>0.005548</mn></mrow><annotation encoding="application/x-tex">A = \frac{20}{1658.5 \times 0.9} \times \sqrt{\frac{0.6}{3.5}} = 0.005548</annotation></semantics></math>
+in²</p>
+<div class="keys" data-seq="20 ÷ 1658.5 ÷ .9 × ( .6 ÷ 3.5 ) √x ="
+data-label="orifice area, in²">
+<p><strong>On the calculator: orifice area, in²</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">20</span> <span
+class="k">÷</span> <span class="k">1658.5</span> <span
+class="k">÷</span> <span class="k">.9</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">.6</span> <span
+class="k">÷</span> <span class="k">3.5</span> <span class="k">)</span>
+<span class="k">√x</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.005547708</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">20</span> <span
+class="k">÷</span> <span class="k">1658.5</span> <span
+class="k">÷</span> <span class="k">0.9</span> <span class="k">×</span>
+<span class="k">√</span> <span class="k">(</span> <span
+class="k">0.6</span> <span class="k">÷</span> <span class="k">3.5</span>
+<span class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.005547708</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Diameter:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><msqrt><mrow><mn>0.005548</mn><mo>÷</mo><mn>0.7854</mn></mrow></msqrt><mo>=</mo><mn>0.0840</mn></mrow><annotation encoding="application/x-tex">D = \sqrt{0.005548 \div 0.7854} = 0.0840</annotation></semantics></math>
+in</p>
+<div class="keys" data-seq=".005548 ÷ .7854 = √x"
+data-label="orifice diameter, in">
+<p><strong>On the calculator: orifice diameter, in</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.005548</span> <span
+class="k">÷</span> <span class="k">.7854</span> <span class="k">=</span>
+<span class="k">√x</span></td>
+<td style="text-align: right;"><span class="lcd">0.084047109</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">√</span> <span
+class="k">(</span> <span class="k">0.005548</span> <span
+class="k">÷</span> <span class="k">0.7854</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.084047108</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 0.084 in. On a number drill chart this
+falls between a #45 (0.0820 in) and a #44 (0.0860 in). Choose from the
+manufacturer’s table, then confirm the input by clocking.</p>
+</div>
+</section>
+<section id="k3-clocking" class="level3">
+<h3>Clocking and altitude</h3>
+<p><strong>Low pressure clocking</strong> is the method from Line J:
+input equals the heating value times 3600, divided by the seconds per
+cubic foot.</p>
+<p><strong>High pressure clocking.</strong> A meter on an elevated
+pressure supply measures gas at that pressure, so the clocked volume
+must be corrected to base conditions. Honeywell gives the pressure
+factor as the inlet gauge pressure plus the atmospheric pressure,
+divided by the base pressure, all in psi. The <strong>temperature
+factor</strong> corrects for gas temperature: base absolute temperature
+divided by flowing absolute temperature, with 60 °F the usual base.</p>
+<div class="example box">
+<p><strong>Worked example 2: clocking at 2 psig.</strong> A meter on a 2
+psig supply takes 40 s for one revolution of its 1 ft³ test dial.
+Atmospheric pressure is 14.7 psia and the base pressure 14.73 psia. The
+gas is 1000 Btu/ft³ at base conditions. What is the input? (Example
+values, temperature correction ignored.)</p>
+<p>Step 1. Metered flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3600</mn><mo>÷</mo><mn>40</mn><mo>=</mo><mn>90</mn></mrow><annotation encoding="application/x-tex">3600 \div 40 = 90</annotation></semantics></math>
+ft³/h<br />
+Step 2. Pressure factor:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>+</mo><mn>14.7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>14.73</mn><mo>=</mo><mn>1.134</mn></mrow><annotation encoding="application/x-tex">(2 + 14.7) \div 14.73 = 1.134</annotation></semantics></math><br />
+Step 3. Corrected flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>90</mn><mo>×</mo><mn>1.134</mn><mo>=</mo><mn>102.0</mn></mrow><annotation encoding="application/x-tex">90 \times 1.134 = 102.0</annotation></semantics></math>
+ft³/h, so the input is about 102 000 Btu/h.</p>
+<div class="keys" data-seq="3600 ÷ 40 × 16.7 ÷ 14.73 ="
+data-label="corrected flow, ft³/h">
+<p><strong>On the calculator: corrected flow, ft³/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">3600</span> <span
+class="k">÷</span> <span class="k">40</span> <span class="k">×</span>
+<span class="k">16.7</span> <span class="k">÷</span> <span
+class="k">14.73</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">102.0366599</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">3600</span> <span
+class="k">÷</span> <span class="k">40</span> <span class="k">×</span>
+<span class="k">16.7</span> <span class="k">÷</span> <span
+class="k">14.73</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">102.0366599</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 102 000 Btu/h. Without the correction
+it would read 90 000, about 12% low.</p>
+</div>
+<p><strong>High altitude derating.</strong> Above 2000 ft, the thinner
+air carries less oxygen, so the input is reduced. Manufacturers’
+instructions for Canada state a 10% derate from 2000 to 4500 ft, done by
+changing the burner orifices (Carrier, Bosch, Johnson Controls). In the
+US, the common rule is 4% per 1000 ft. Johnson Controls warns that
+lowering the manifold pressure is not a proper derate, because the
+orifice then draws too little primary air.</p>
+<div class="example box">
+<p><strong>Worked example 3: derate in Canada.</strong> An 88 000 Btu/h
+furnace is installed at 4300 ft in Canada. What is the derated input?
+(Carrier’s example.)</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>×</mo><mn>0.90</mn><mo>=</mo><mn>79</mn><mspace width="0.167em"></mspace><mn>200</mn></mrow><annotation encoding="application/x-tex">88\,000 \times 0.90 = 79\,200</annotation></semantics></math>
+Btu/h</p>
+<div class="keys" data-seq="88000 × .9 ="
+data-label="derated input, Btu/h">
+<p><strong>On the calculator: derated input, Btu/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">88000</span> <span
+class="k">×</span> <span class="k">.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">79200.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">88000</span> <span
+class="k">×</span> <span class="k">0.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">79’200.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 79 200 Btu/h, set with the manufacturer’s
+high altitude orifices and confirmed by clocking.</p>
+</div>
+</section>
+</section>
+<section id="k4" class="level2">
+<h2>K4 · Commission gas-fired appliances and ancillary equipment</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe start-up checklists and the factors to check before
+start-up</li>
+<li>verify electrical operating parameters and adjust burners</li>
+<li>commission boilers, water heaters and a high efficiency furnace</li>
+<li>verify safety devices, limits and operating controls</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> start-up checklist, manifold pressure,
+turn-down, drop-out, flame failure response time, temperature rise,
+external static pressure, condensate neutralizer, combustion
+analysis</p>
+</div>
+<section id="k4-before" class="level3">
+<h3>Before start-up</h3>
+<p>A start-up checklist, usually the manufacturer’s, covers:</p>
+<ul>
+<li><strong>permits</strong> and the authority’s requirements</li>
+<li>the <strong>appliance type</strong> and its approval label</li>
+<li><strong>electrical supply</strong>: correct voltage, polarity,
+grounding and tight connections, wired to the diagram and C22.1</li>
+<li><strong>water supply</strong>, fill, pressure and purging of air for
+boilers and water heaters, and a <strong>hydrostatic</strong> test where
+required</li>
+<li><strong>gas supply</strong>: piping tested and purged, inlet
+pressure correct, valve tightness and leak tests done</li>
+<li><strong>combustion air and venting</strong> complete and
+correct</li>
+<li><strong>load</strong>: the heating load or the domestic hot water
+demand matches the appliance</li>
+<li>shipping materials removed, belts and pulleys aligned on belt-drive
+equipment</li>
+<li>the manufacturer’s documentation on hand</li>
+</ul>
+</section>
+<section id="k4-burners" class="level3">
+<h3>Adjusting burners</h3>
+<p>Burners are <strong>atmospheric</strong>, <strong>fan
+assisted</strong> (an inducer draws products through) or <strong>forced
+draft</strong> (a fan pushes air into a sealed combustion chamber).
+Start-up follows the manufacturer’s procedure:</p>
+<ul>
+<li>Measure and set the <strong>manifold pressure</strong> to the rating
+plate value with a manometer on the outlet tap.</li>
+<li>Check the input by <strong>clocking</strong> (or by the
+manufacturer’s method on modulating appliances) and derate for altitude
+where required.</li>
+<li>Observe the <strong>flame characteristics</strong>: stable, blue,
+without lifting, floating or yellow tips, and carrying over between
+burners.</li>
+<li>Adjust <strong>air</strong> with the air shutter, air damper or fan
+speed as the burner type allows.</li>
+<li>On standing pilot appliances, check the <strong>pilot
+turn-down</strong> (the pilot stays lit and proves at reduced gas) and
+the <strong>drop-out</strong> (the thermocouple or pilot safety shuts
+the gas off within the manufacturer’s time when the pilot is put
+out).</li>
+<li>Check the <strong>flame failure response time</strong> of the flame
+safeguard against the manufacturer’s specification.</li>
+</ul>
+</section>
+<section id="k4-boilers" class="level3">
+<h3>Boilers and water heaters</h3>
+<p>Verify the component specifications against the design: appliance
+rating, relief valves, safety limits, vacuum relief valve on water
+heaters where required, expansion device and flame safeguard. Then:</p>
+<ul>
+<li>set the <strong>operating set point</strong> and check return and
+feed water temperatures and the pressure set point</li>
+<li><strong>purge and flush</strong> the system and apply the
+<strong>water treatment</strong> the manufacturer specifies</li>
+<li>confirm <strong>relief piping</strong> runs to a safe discharge</li>
+<li>check <strong>draft</strong> and <strong>spillage</strong> on
+atmospheric appliances, and the <strong>air inlet</strong> openings</li>
+<li>set <strong>water flow</strong>: circulator speed and balancing
+valves</li>
+<li>install <strong>condensate neutralization</strong> and disposal on
+condensing appliances</li>
+<li>complete the <strong>combustion analysis</strong></li>
+</ul>
+</section>
+<section id="k4-safety" class="level3">
+<h3>Safety devices</h3>
+<p>Prove each interlock, limit and operating control actually works: the
+high limit, thermostat, flame rollout switch, air pressure switch, end
+switches and spill switch, as described in Line J. Where the
+manufacturer gives a test method (such as blocking the vent to test a
+spill switch), follow it exactly.</p>
+</section>
+<section id="k4-furnace" class="level3">
+<h3>High efficiency furnace</h3>
+<p>For a condensing furnace, the manufacturer’s commissioning checks
+include:</p>
+<ul>
+<li><strong>temperature rise</strong> across the heat exchanger, within
+the range on the rating plate</li>
+<li><strong>external static pressure</strong> (ESP) of the duct system,
+within the manufacturer’s limit</li>
+<li><strong>condensate trap</strong> primed, with the <strong>condensate
+pump</strong> and <strong>neutralizing tank</strong> where used</li>
+<li><strong>air cleaners</strong> installed and the <strong>blower
+speeds</strong> set for heating and cooling</li>
+<li><strong>flame safeguard</strong>: sequence timing, hot surface
+igniter current, flame rod current and flame failure response, each
+against the manufacturer’s values</li>
+<li><strong>heat exchanger</strong> condition, and the
+<strong>combustion analysis</strong></li>
+</ul>
+</section>
+</section>
+<section id="k5" class="level2">
+<h2>K5 · Perform combustion analysis</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe gas meters and how input is determined</li>
+<li>perform and interpret a flue gas analysis</li>
+<li>describe NOx</li>
+<li>maintain a combustion analyzer</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> positive displacement meter, inferential
+meter, pressure correction factor, temperature correction factor, O₂,
+CO₂, CO, CO air free, excess air, stack temperature, NOx, analyzer
+calibration</p>
+</div>
+<section id="k5-meters" class="level3">
+<h3>Gas meters</h3>
+<ul>
+<li><strong>Positive displacement</strong> meters (bellows or diaphragm
+meters on houses, rotary meters on larger loads) trap and count fixed
+volumes of gas.</li>
+<li><strong>Inferential</strong> meters (turbine and ultrasonic) infer
+the volume from the gas velocity.</li>
+</ul>
+<p>Meters are protected from mechanical damage (bollards where vehicles
+can reach them) and from snow and ice. A meter’s test dial is read in
+imperial or metric units, and its <strong>capacity</strong> must suit
+the load. Where the meter runs at elevated pressure, the pressure factor
+in K3 applies, and the temperature factor corrects for gas temperature.
+The appliance input is the clocked flow, corrected, times the
+<strong>calorific value</strong> of the gas from the supplier.</p>
+</section>
+<section id="k5-analysis" class="level3">
+<h3>Flue gas analysis</h3>
+<p><strong>Calibration and set-up.</strong> Start the analyzer in clean
+air, outside the testing area, because the sensors zero to the air at
+start-up. Select the <strong>fuel</strong> so the analyzer calculates
+correctly.</p>
+<p><strong>Sampling location.</strong> Sample after the heat exchanger
+and before any dilution air enters (before the draft hood or barometric
+damper), at the test port the manufacturer specifies (TruTech
+Tools).</p>
+<p><strong>Readings.</strong> Most analyzers measure O₂, CO and
+temperature, and calculate CO₂, excess air, efficiency and <strong>CO
+air free</strong> (TruTech Tools). O₂ and CO₂ indicate the excess air.
+CO air free corrects the measured CO to zero excess air so appliances
+with different excess air can be compared:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">CO</mtext><mrow><mi>a</mi><mi>f</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">CO</mtext><mo>×</mo><mfrac><mn>20.9</mn><mrow><mn>20.9</mn><mo>−</mo><msub><mtext mathvariant="normal">O</mtext><mn>2</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{CO}_{af} = \text{CO} \times \frac{20.9}{20.9 - \text{O}_2}</annotation></semantics></math></p>
+<p>Some analyzers also read stack draft.</p>
+<p><strong>Acceptable range and adjustment.</strong> Compare the
+readings with the manufacturer’s values. As an example of what a
+manufacturer specifies, Bosch gives Greenstar boiler targets on natural
+gas of 9.4% CO₂ and 4.0% O₂ at maximum output and 8.6% CO₂ and 5.5% O₂
+at minimum, with CO under 200 ppm, set first at high fire then at low
+fire. Weil-McLain’s ECO Tec manual specifies its own CO₂ ranges and CO
+limits for each model. Adjust only as the manufacturer directs.</p>
+<p><strong>Data storage.</strong> Keep printed results or an electronic
+record with the commissioning report.</p>
+<div class="example box">
+<p><strong>Worked example 4: CO air free.</strong> An analyzer reads 40
+ppm CO and 6.0% O₂. What is the CO air free? (Example values.)</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>×</mo><mn>20.9</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>20.9</mn><mo>−</mo><mn>6.0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>40</mn><mo>×</mo><mn>20.9</mn><mo>÷</mo><mn>14.9</mn><mo>=</mo><mn>56.1</mn></mrow><annotation encoding="application/x-tex">40 \times 20.9 \div (20.9 - 6.0) = 40 \times 20.9 \div 14.9 = 56.1</annotation></semantics></math>
+ppm</p>
+<div class="keys" data-seq="40 × 20.9 ÷ ( 20.9 − 6 ) ="
+data-label="CO air free, ppm">
+<p><strong>On the calculator: CO air free, ppm</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">×</span> <span class="k">20.9</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">20.9</span> <span
+class="k">−</span> <span class="k">6</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">56.10738255</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">×</span> <span class="k">20.9</span> <span class="k">÷</span>
+<span class="k">(</span> <span class="k">20.9</span> <span
+class="k">−</span> <span class="k">6</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">56.10738255</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 56 ppm air free. Compare it with the
+limit the manufacturer gives, and note whether the manufacturer’s limit
+is stated as measured or air free.</p>
+</div>
+</section>
+<section id="k5-nox" class="level3">
+<h3>NOx</h3>
+<p>At high flame temperatures, some of the nitrogen in the combustion
+air combines with oxygen to form nitric oxide and nitrogen dioxide,
+together called NOx (SkilledTradesBC). Burner design affects how much
+forms. Low NOx burners and premix burners lower the peak flame
+temperature, and some jurisdictions limit NOx from new appliances. NOx
+is measured only with an analyzer fitted with a NOx sensor.</p>
+</section>
+<section id="k5-maintain" class="level3">
+<h3>Maintaining the analyzer</h3>
+<p>TruTech Tools’ general recommendations, to be applied with the
+analyzer manufacturer’s manual:</p>
+<ul>
+<li>empty the <strong>water trap</strong> and replace filters regularly,
+and protect the analyzer from freezing</li>
+<li>after a test, run the pump in clean air until CO reads near
+zero</li>
+<li>send the analyzer for <strong>annual calibration</strong> and
+performance checks</li>
+<li>replace the electrochemical <strong>sensors</strong> at the
+manufacturer’s intervals, because they wear out</li>
+</ul>
+<figure id="fig:k5-analyzer">
+<img src="figs/k5-analyzer.svg" style="width:95.0%"
+alt="A furnace with the analyzer probe in the flue before any dilution air, and the readings from worked example 4." />
+<figcaption aria-hidden="true">A furnace with the analyzer probe in the
+flue before any dilution air, and the readings from worked example
+4.</figcaption>
+</figure>
+<figure id="fig:k5-analyzer-3d">
+<img src="figs3d/l4k-analyzer-good.jpg" style="width:100.0%"
+data-scene="l4k-analyzer" data-mode="good"
+alt="Combustion analysis in 3D. Switch between a clean burn and a burner that is short of air, and watch the O₂, CO and CO air free change." />
+<figcaption aria-hidden="true">Combustion analysis in 3D. Switch between
+a clean burn and a burner that is short of air, and watch the O₂, CO and
+CO air free change.</figcaption>
+</figure>
+</section>
+</section>
+<section id="k6" class="level2">
+<h2>K6 · Commission draft control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the purpose and operation of a barometric draft
+regulator</li>
+<li>adjust a barometric draft regulator</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> barometric draft regulator, draft
+measurement, dilution air</p>
+</div>
+<p>A barometric draft regulator holds the draft over the burner steady
+as chimney draft changes with temperature and wind. Its gate opens as
+the draft rises, admitting <strong>dilution air</strong> from the room
+to the vent, and closes as the draft falls. The double acting type also
+swings outward to relieve positive pressure (Line J).</p>
+<p>To adjust it, find the <strong>burner’s draft requirement</strong> in
+the appliance instructions. Run the burner at least 10 minutes,
+<strong>measure the draft</strong> with a gauge at the appliance outlet,
+analyze the flue gas, and set the draft with the chain weights. Field
+Controls gives 0.01 to 0.03 in. w.c. at the appliance outlet as a rule
+of thumb, subject to the equipment’s requirement. Too much dilution air
+wastes heat up the vent, too little lets the draft over the fire
+swing.</p>
+</section>
+<section id="k7" class="level2">
+<h2>K7 · Training and handover of gas-fired equipment</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>transfer documentation to the owner</li>
+<li>describe appliance end user training</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> handover, light-up instructions,
+maintenance instructions</p>
+</div>
+<p><strong>Documentation.</strong> The installer meets the
+<strong>regulatory responsibilities</strong> for the installation
+(permits, declarations and the authority’s inspection), and hands over
+the <strong>operator manuals</strong>, the commissioning report and the
+warranty registration.</p>
+<p><strong>Training.</strong> Show the owner:</p>
+<ul>
+<li>the <strong>light-up instructions</strong> on the appliance, and how
+to shut it down</li>
+<li>the location of the manual shut-off valves and the meter valve</li>
+<li>the thermostat or controls, and what the normal operation looks and
+sounds like</li>
+<li>the <strong>maintenance</strong> the manufacturer requires (filters,
+condensate trap, annual service) and who to call</li>
+<li>what to do if they smell gas or a carbon monoxide alarm sounds</li>
+</ul>
+<p>Leave the owner with the instructions in writing.</p>
+</section>
+<section id="k8" class="level2">
+<h2>K8 · Decommission and disconnect appliances and equipment</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the disconnection of appliances and accessories</li>
+<li>describe the removal and disposal of gas-fired appliances</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> decommission, lockout, termination,
+cap</p>
+</div>
+<p><strong>Disconnecting.</strong></p>
+<ol type="1">
+<li>Shut off and <strong>lock out</strong> the gas at the appliance
+shut-off valve (or the meter where the system is being removed), and
+isolate and lock out the electrical supply.</li>
+<li>Disconnect the appliance with the right tools, and
+<strong>terminate</strong> the gas outlet with a certified cap or plug.
+An open gas outlet must never be left.</li>
+<li><strong>Purge</strong> any piping being removed or abandoned as the
+code requires. The same purging rules apply to taking gas out of a
+pipeline as to putting it in (SkilledTradesBC).</li>
+<li><strong>Check for leaks</strong> at the cap with a bubble solution
+under pressure.</li>
+<li>Seal or remove the vent and any combustion air openings that are no
+longer needed, so they cannot draw in or spill products of combustion
+from other appliances.</li>
+</ol>
+<p><strong>Removal and disposal.</strong> Follow the regulations for
+disposal. Drain water from boilers and water heaters, recover any
+refrigerant from combination equipment before it is dismantled (as in
+Line B), and send metals, electronics and other components to recycling
+where available.</p>
+<figure id="fig:k3-test">
+<img src="figs/k3-test.svg" style="width:95.0%"
+alt="A stage 1 pressure test assembly: capped ends, the test gauge with its own shut-off, and the pressure source, with the gauge range rule." />
+<figcaption aria-hidden="true">A stage 1 pressure test assembly: capped
+ends, the test gauge with its own shut-off, and the pressure source,
+with the gauge range rule.</figcaption>
+</figure>
+<figure id="fig:k3-test-3d">
+<img src="figs3d/l4k-test-stage1.jpg" style="width:100.0%"
+data-scene="l4k-test" data-mode="stage1"
+alt="The pressure test in 3D. Switch between the stage 1 test on bare piping and the stage 2 test with the appliances connected and gas held at the meter." />
+<figcaption aria-hidden="true">The pressure test in 3D. Switch between
+the stage 1 test on bare piping and the stage 2 test with the appliances
+connected and gas held at the meter.</figcaption>
+</figure>
+<figure id="fig:k3-orifice">
+<img src="figs/k3-orifice.svg" style="width:95.0%"
+alt="Worked example 1: a burner orifice drawn to scale, the 0.084 in diameter between a #45 and a #44 drill, and the formula." />
+<figcaption aria-hidden="true">Worked example 1: a burner orifice drawn
+to scale, the 0.084 in diameter between a #45 and a #44 drill, and the
+formula.</figcaption>
+</figure>
+<figure id="fig:k3-orifice-3d">
+<img src="figs3d/l4k-orifice-correct.jpg" style="width:100.0%"
+data-scene="l4k-orifice" data-mode="correct"
+alt="The burner manifold in 3D. Switch between the correct orifices and an overfired burner, with the meter test dial clocking each." />
+<figcaption aria-hidden="true">The burner manifold in 3D. Switch between
+the correct orifices and an overfired burner, with the meter test dial
+clocking each.</figcaption>
+</figure>
+<figure id="fig:k3-purge">
+<img src="figs/k3-purge.svg" style="width:95.0%"
+alt="Inert gas purging thresholds from B149.1-20 Table 6.4 as reproduced by Enbridge Gas: the length of each pipe size above which an inert gas purge is required." />
+<figcaption aria-hidden="true">Inert gas purging thresholds from
+B149.1-20 Table 6.4 as reproduced by Enbridge Gas: the length of each
+pipe size above which an inert gas purge is required.</figcaption>
+</figure>
+<figure id="fig:k3-purge-3d">
+<img src="figs3d/l4k-purge-inert.jpg" style="width:100.0%"
+data-scene="l4k-purge" data-mode="inert"
+alt="Purging a large line in 3D. Switch between the inert gas purge and bringing in the fuel gas to the supervised purge burner outdoors, with the combustible gas indicator." />
+<figcaption aria-hidden="true">Purging a large line in 3D. Switch
+between the inert gas purge and bringing in the fuel gas to the
+supervised purge burner outdoors, with the combustible gas
+indicator.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why is oxygen never used for a pressure test?</li>
+<li>What range must a test gauge have for a 15 psi test?</li>
+<li>What does a moving test dial at the start of a stage 2 test
+show?</li>
+<li>What are the conditions for purging with a hose assembly
+indoors?</li>
+<li>Above what length must a 4 in line be purged with inert gas under
+B149.1-20 Table 6.4?</li>
+<li>What is lockup?</li>
+<li>Why do some manufacturers forbid drilling orifices?</li>
+<li>A 2 psig meter clocks 60 ft³/h. With atmosphere 14.7 psia and base
+14.73 psia, what is the corrected flow?</li>
+<li>How is an appliance derated for altitude in Canada between 2000 and
+4500 ft?</li>
+<li>Where is a flue gas sample taken?</li>
+<li>Why is CO air free used?</li>
+<li>What must be done to a gas outlet when an appliance is removed?</li>
+</ol>
+</div>
+<div class="box answers">
+<p><strong>Answers:</strong> 1. It can combine with oils in the piping
+and ignite. 2. A maximum over 17.25 psi and not over 45 psi, with
+increments no larger than 2% of full scale. 3. An open end or a large
+leak. 4. Well ventilated, ignition sources off, pipe no larger than NPS
+1 (tubing NTS 3/4), run no longer than 100 ft, system no more than 2
+psig, purge point no more than 11 in. w.c., an automatic shut-off
+release valve, and no more than 100 seconds. 5. Over 15 ft (5 m). 6. The
+pressure a regulator closes off at when the flow stops. 7. Drilling
+changes the orifice’s approach and its K factor, so the flow is not what
+the size suggests. 8.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mo>×</mo><mn>16.7</mn><mo>÷</mo><mn>14.73</mn><mo>=</mo><mn>68.0</mn></mrow><annotation encoding="application/x-tex">60 \times 16.7 \div 14.73 = 68.0</annotation></semantics></math>
+ft³/h. 9. By 10%, with the manufacturer’s high altitude orifices, not by
+lowering manifold pressure. 10. After the heat exchanger and before any
+dilution air. 11. It corrects CO to zero excess air so readings can be
+compared. 12. Terminate it with a certified cap or plug and leak test
+it.</p>
+</div>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the pressure test stages and gauge
+rules, indoor and inert gas purging, regulator commissioning, the
+orifice flow formula, low and elevated pressure clocking with the
+pressure factor, altitude derating, start-up checklists, burner and
+safety checks, condensing furnace and boiler commissioning items,
+combustion analysis readings and CO air free, NOx, analyzer maintenance,
+barometric adjustment, handover, and decommissioning.</p>
+</div>
+</section>
+</section>
 <section id="glossary" class="level1">
 <h1>Glossary and formulas</h1>
 <p>Tier 1 is the SkilledTradesBC glossary for this level, printed
@@ -3475,6 +4288,11 @@ The pressure loss a piping system may have between the supply and the
 farthest appliance, set by the sizing table or method. (<a
 href="#j3">J3</a>)
 </dd>
+<dt><strong>analyzer calibration</strong></dt>
+<dd>
+Checking and adjusting a combustion analyzer against reference gases,
+usually yearly by an authorized service. (<a href="#k5">K5</a>)
+</dd>
 <dt><strong>annex</strong></dt>
 <dd>
 Material at the back of a standard, such as the vent sizing tables in
@@ -3543,6 +4361,11 @@ feedback and drives the motor until they balance. (<a href="#e2">E2</a>)
 A weighted gate in the vent connector that admits room air to hold a
 steady draft. (<a href="#j8">J8</a>)
 </dd>
+<dt><strong>barometric draft regulator</strong></dt>
+<dd>
+Another name for a barometric damper, a weighted gate that admits room
+air to hold a steady draft. (<a href="#k6">K6</a>)
+</dd>
 <dt><strong>branch circuit</strong></dt>
 <dd>
 The part of a wiring system between the final overcurrent device and the
@@ -3569,6 +4392,11 @@ href="#j8">J8</a>)
 <section id="glossary-c" class="level3">
 <h3>C</h3>
 <dl>
+<dt><strong>cap</strong></dt>
+<dd>
+A certified fitting that closes off a gas outlet when an appliance is
+removed. (<a href="#k8">K8</a>)
+</dd>
 <dt><strong>cascade heat exchanger</strong></dt>
 <dd>
 The heat exchanger in a cascade system that is the condenser of the low
@@ -3613,10 +4441,25 @@ Timing the gas meter test dial to measure an appliance’s actual input.
 A starter change-over in which the motor is never disconnected from the
 line. (<a href="#e3">E3</a>)
 </dd>
+<dt><strong>CO</strong></dt>
+<dd>
+Carbon monoxide, a toxic product of incomplete combustion measured in
+parts per million. (<a href="#k5">K5</a>)
+</dd>
+<dt><strong>CO₂</strong></dt>
+<dd>
+Carbon dioxide, a product of complete combustion whose percentage in
+flue gas indicates the excess air. (<a href="#k5">K5</a>)
+</dd>
 <dt><strong>coaching</strong></dt>
 <dd>
 Helping a learner improve a skill on the job through practice, feedback
 and encouragement. (<a href="#d2">D2</a>)
+</dd>
+<dt><strong>CO air free</strong></dt>
+<dd>
+The measured CO corrected to zero excess air, CO times 20.9 divided by
+20.9 minus the O₂ reading. (<a href="#k5">K5</a>)
 </dd>
 <dt><strong>code layout</strong></dt>
 <dd>
@@ -3634,10 +4477,20 @@ valves in one body. (<a href="#j4">J4</a>)
 A detector that alarms at a percentage of a gas’s lower flammability
 limit. (<a href="#e4">E4</a>)
 </dd>
+<dt><strong>combustible gas indicator</strong></dt>
+<dd>
+An instrument that detects and measures fuel gas in air, used to confirm
+a purge is complete. (<a href="#k3">K3</a>)
+</dd>
 <dt><strong>combustion air</strong></dt>
 <dd>
 The total air a burner needs to burn its fuel, made up of primary,
 secondary and excess air. (<a href="#j6">J6</a>)
+</dd>
+<dt><strong>combustion analysis</strong></dt>
+<dd>
+Measuring the flue gas of a burner to check and adjust how well it is
+burning. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>commissioning report</strong></dt>
 <dd>
@@ -3667,6 +4520,11 @@ intercooler between them. (<a href="#f2">F2</a>)
 <dd>
 Absolute discharge pressure divided by absolute suction pressure. (<a
 href="#f2">F2</a>)
+</dd>
+<dt><strong>condensate neutralizer</strong></dt>
+<dd>
+A container of neutralizing media that raises the pH of acidic
+condensate before it goes to drain. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>connected load</strong></dt>
 <dd>
@@ -3740,6 +4598,11 @@ specifications and filled by weight. (<a href="#j10">J10</a>)
 A motor that positions a damper: two position, floating or proportional.
 (<a href="#e2">E2</a>)
 </dd>
+<dt><strong>decommission</strong></dt>
+<dd>
+To take an appliance or system out of service safely and permanently.
+(<a href="#k8">K8</a>)
+</dd>
 <dt><strong>definitions</strong></dt>
 <dd>
 The section of a code that gives words their meaning within that code.
@@ -3750,6 +4613,11 @@ The section of a code that gives words their meaning within that code.
 Showing a skill: understanding who, what, where, when, why and how, then
 explaining, showing, encouraging and following up. (<a
 href="#d2">D2</a>)
+</dd>
+<dt><strong>derating</strong></dt>
+<dd>
+Reducing an appliance’s input, such as for operation at high altitude.
+(<a href="#k3">K3</a>)
 </dd>
 <dt><strong>dilution air</strong></dt>
 <dd>
@@ -3791,6 +4659,16 @@ href="#j8">J8</a>)
 A fan on an appliance that pulls flue gas through the heat exchanger to
 create draft. (<a href="#j8">J8</a>)
 </dd>
+<dt><strong>draft measurement</strong></dt>
+<dd>
+Reading the draft with a gauge at the appliance outlet, in inches of
+water column. (<a href="#k6">K6</a>)
+</dd>
+<dt><strong>drill index</strong></dt>
+<dd>
+A chart or set of drills listing number and letter drill sizes with
+their diameters. (<a href="#k3">K3</a>)
+</dd>
 <dt><strong>drip leg</strong></dt>
 <dd>
 A short capped pipe at a low point or ahead of an appliance where
@@ -3800,6 +4678,11 @@ condensate and debris collect. (<a href="#j3">J3</a>)
 <dd>
 The fall in a regulator’s outlet pressure as the flow rises toward its
 capacity. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>drop-out</strong></dt>
+<dd>
+The test that the pilot safety shuts off the gas within the required
+time when the pilot is put out. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>duct heater</strong></dt>
 <dd>
@@ -3860,6 +4743,11 @@ duct passes through. (<a href="#j3">J3</a>)
 <dd>
 A small bleeder valve with a tube set to the maximum liquid level, used
 to stop filling at that level. (<a href="#j10">J10</a>)
+</dd>
+<dt><strong>flame failure response time</strong></dt>
+<dd>
+The time a flame safeguard takes to shut the gas valve after it loses
+the flame signal. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>flame rollout switch</strong></dt>
 <dd>
@@ -3977,6 +4865,16 @@ overheats. (<a href="#j5">J5</a>)
 A system in which the refrigerant cools a secondary fluid that is pumped
 to the load. (<a href="#f2">F2</a>)
 </dd>
+<dt><strong>inert gas</strong></dt>
+<dd>
+A gas that does not burn or support combustion, such as nitrogen, used
+for testing and purging. (<a href="#k3">K3</a>)
+</dd>
+<dt><strong>inferential meter</strong></dt>
+<dd>
+A gas meter that infers the volume from the gas velocity, such as a
+turbine or ultrasonic meter. (<a href="#k5">K5</a>)
+</dd>
 <dt><strong>inhibitor</strong></dt>
 <dd>
 A chemical added to a secondary fluid to slow corrosion. (<a
@@ -4009,9 +4907,24 @@ closed. (<a href="#c5">C5</a>)
 </dd>
 </dl>
 </section>
+<section id="glossary-k" class="level3">
+<h3>K</h3>
+<dl>
+<dt><strong>K factor</strong></dt>
+<dd>
+The orifice coefficient of flow, about 0.9 for domestic burner orifices,
+set by the orifice shape and angle of approach. (<a href="#k3">K3</a>)
+</dd>
+</dl>
+</section>
 <section id="glossary-l" class="level3">
 <h3>L</h3>
 <dl>
+<dt><strong>leak test</strong></dt>
+<dd>
+Checking joints for leaks with a non-corrosive bubble solution at
+operating pressure. (<a href="#k3">K3</a>)
+</dd>
 <dt><strong>learning objective</strong></dt>
 <dd>
 What the learner will be able to do at the end of a lesson, and why it
@@ -4021,6 +4934,11 @@ matters. (<a href="#d2">D2</a>)
 <dd>
 A regulator in which a lever multiplies the diaphragm force on the valve
 for tighter control and lockup. (<a href="#j4">J4</a>)
+</dd>
+<dt><strong>light-up instructions</strong></dt>
+<dd>
+The appliance’s instructions for lighting and shutting it down, posted
+on the appliance. (<a href="#k7">K7</a>)
 </dd>
 <dt><strong>limit</strong></dt>
 <dd>
@@ -4064,6 +4982,11 @@ The current marked for a stalled motor or, where none is marked, six
 times its full load current rating under CEC Section 28. (<a
 href="#c3">C3</a>)
 </dd>
+<dt><strong>lockout</strong></dt>
+<dd>
+Locking an isolating device in the off position so equipment cannot be
+started or supplied. (<a href="#k8">K8</a>)
+</dd>
 <dt><strong>lockup</strong></dt>
 <dd>
 The outlet pressure at which a regulator closes off completely when the
@@ -4095,10 +5018,20 @@ A room that houses refrigeration machinery and meets the code
 requirements for ventilation, detection and construction. (<a
 href="#e4">E4</a>)
 </dd>
+<dt><strong>maintenance instructions</strong></dt>
+<dd>
+The manufacturer’s instructions for the routine care an appliance needs.
+(<a href="#k7">K7</a>)
+</dd>
 <dt><strong>maintenance schedule</strong></dt>
 <dd>
 The list of maintenance tasks for a system with their intervals, and a
 log to record the work. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>manifold pressure</strong></dt>
+<dd>
+The gas pressure in the burner manifold, set to the value on the rating
+plate. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>manual reset limit</strong></dt>
 <dd>
@@ -4145,11 +5078,21 @@ href="#e3">E3</a>)
 Air or other gas in a system that will not condense and raises the
 condensing pressure. (<a href="#f2">F2</a>)
 </dd>
+<dt><strong>NOx</strong></dt>
+<dd>
+Nitric oxide and nitrogen dioxide, formed when nitrogen and oxygen
+combine at high flame temperatures. (<a href="#k5">K5</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-o" class="level3">
 <h3>O</h3>
 <dl>
+<dt><strong>O₂</strong></dt>
+<dd>
+Oxygen. In flue gas, the percentage left over shows how much excess air
+the burner has. (<a href="#k5">K5</a>)
+</dd>
 <dt><strong>occupational exposure limit (OEL)</strong></dt>
 <dd>
 The concentration of a substance a worker can be exposed to over a
@@ -4169,6 +5112,11 @@ the line. (<a href="#e3">E3</a>)
 <dd>
 The manufacturer’s instructions for operating and maintaining a piece of
 equipment. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>orifice flow formula</strong></dt>
+<dd>
+Q equals 1658.5 times K times the area times the square root of the
+pressure drop over the specific gravity. (<a href="#k3">K3</a>)
 </dd>
 <dt><strong>overcurrent protection</strong></dt>
 <dd>
@@ -4211,6 +5159,11 @@ aquastat. (<a href="#j5">J5</a>)
 An ohmmeter test between each pair of motor winding leads, which should
 read nearly equal. (<a href="#e3">E3</a>)
 </dd>
+<dt><strong>positive displacement meter</strong></dt>
+<dd>
+A gas meter that traps and counts fixed volumes of gas, such as a
+bellows or rotary meter. (<a href="#k5">K5</a>)
+</dd>
 <dt><strong>positive reinforcement</strong></dt>
 <dd>
 Naming what was done well, so the learner keeps the habit. (<a
@@ -4225,6 +5178,21 @@ and motors. (<a href="#e2">E2</a>)
 <dd>
 A fan at or near the vent outlet that creates the draft for an
 appliance. (<a href="#j8">J8</a>)
+</dd>
+<dt><strong>pressure correction factor</strong></dt>
+<dd>
+The factor that corrects metered gas volume at elevated pressure to base
+pressure. (<a href="#k5">K5</a>)
+</dd>
+<dt><strong>pressure factor</strong></dt>
+<dd>
+Inlet gauge pressure plus atmospheric pressure, divided by the base
+pressure. (<a href="#k3">K3</a>)
+</dd>
+<dt><strong>pressure test</strong></dt>
+<dd>
+Pressurizing piping with air or inert gas and holding it for a set time
+to prove it tight. (<a href="#k3">K3</a>)
 </dd>
 <dt><strong>primary air</strong></dt>
 <dd>
@@ -4261,6 +5229,16 @@ href="#f2">F2</a>)
 <dd>
 Removing non-condensable gases from a refrigeration or absorption
 system. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>purge burner</strong></dt>
+<dd>
+A supervised burner, usually outdoors, where gas is burned off as a line
+is purged. (<a href="#k3">K3</a>)
+</dd>
+<dt><strong>purging</strong></dt>
+<dd>
+Replacing the air in gas piping with gas, or the gas with air, without
+forming a mixture where it could ignite. (<a href="#k3">K3</a>)
 </dd>
 </dl>
 </section>
@@ -4371,10 +5349,30 @@ href="#j7">J7</a>)
 A temperature switch at a draft hood or barometric damper that shuts the
 burner off if flue gas spills. (<a href="#j5">J5</a>)
 </dd>
+<dt><strong>stack temperature</strong></dt>
+<dd>
+The flue gas temperature measured by the analyzer, usually shown net of
+the ambient temperature. (<a href="#k5">K5</a>)
+</dd>
+<dt><strong>stage 1 test</strong></dt>
+<dd>
+The pressure test of gas piping before any appliances are connected. (<a
+href="#k3">K3</a>)
+</dd>
+<dt><strong>stage 2 test</strong></dt>
+<dd>
+The pressure test of gas piping with appliances connected, using the gas
+supply held at the meter. (<a href="#k3">K3</a>)
+</dd>
 <dt><strong>standstill pressure</strong></dt>
 <dd>
 The pressure a system reaches when it is off and warms to room
 temperature. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>start-up checklist</strong></dt>
+<dd>
+The manufacturer’s list of checks and readings to complete when starting
+an appliance. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>start-up record</strong></dt>
 <dd>
@@ -4411,6 +5409,31 @@ reaches the compressor. (<a href="#f2">F2</a>)
 A larger propane container built to the ASME code and filled at the
 site. (<a href="#j10">J10</a>)
 </dd>
+<dt><strong>temperature correction factor</strong></dt>
+<dd>
+The factor that corrects metered gas volume to the base temperature,
+base absolute temperature over flowing absolute temperature. (<a
+href="#k5">K5</a>)
+</dd>
+<dt><strong>temperature rise</strong></dt>
+<dd>
+The difference between the supply and return air temperatures across a
+furnace heat exchanger. (<a href="#k4">K4</a>)
+</dd>
+<dt><strong>termination</strong></dt>
+<dd>
+Closing off a gas outlet with a cap or plug when an appliance is
+disconnected. (<a href="#k8">K8</a>)
+</dd>
+<dt><strong>test gauge</strong></dt>
+<dd>
+A gauge used for pressure testing, with a range and increments that suit
+the test pressure. (<a href="#k3">K3</a>)
+</dd>
+<dt><strong>tightness of closure</strong></dt>
+<dd>
+Proof that a closed gas valve does not pass gas. (<a href="#k3">K3</a>)
+</dd>
 <dt><strong>transcritical</strong></dt>
 <dd>
 Operating with heat rejection above the critical point and evaporation
@@ -4420,6 +5443,11 @@ below it. (<a href="#f2">F2</a>)
 <dd>
 The pressure and temperature at which solid, liquid and vapour coexist.
 For CO₂, about 518 kPa absolute and −56.6 °C. (<a href="#f2">F2</a>)
+</dd>
+<dt><strong>turn-down</strong></dt>
+<dd>
+Reducing the gas to a pilot to prove it stays lit and holds the pilot
+safety at low flow. (<a href="#k4">K4</a>)
 </dd>
 <dt><strong>Type B vent</strong></dt>
 <dd>
@@ -4503,6 +5531,16 @@ premix burners. (<a href="#j4">J4</a>)
 <h2>Formula sheet</h2>
 <p>Every formula in this book, in the order the chapters teach it, with
 a link to the section that explains and works it.</p>
+<div class="gl-form">
+<p><strong>Sizing burner orifices</strong> (<a
+href="#k3-orifice">K3</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>1658.5</mn><mo>×</mo><mi>K</mi><mo>×</mo><mi>A</mi><mo>×</mo><msqrt><mfrac><mrow><mi>Δ</mi><mi>P</mi></mrow><msub><mi>S</mi><mi>g</mi></msub></mfrac></msqrt></mrow><annotation encoding="application/x-tex">Q = 1658.5 \times K \times A \times \sqrt{\frac{\Delta P}{S_g}}</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Flue gas analysis</strong> (<a
+href="#k5-analysis">K5</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mtext mathvariant="normal">CO</mtext><mrow><mi>a</mi><mi>f</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">CO</mtext><mo>×</mo><mfrac><mn>20.9</mn><mrow><mn>20.9</mn><mo>−</mo><msub><mtext mathvariant="normal">O</mtext><mn>2</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{CO}_{af} = \text{CO} \times \frac{20.9}{20.9 - \text{O}_2}</annotation></semantics></math></p>
+</div>
 </section>
 </section>
 </body>
