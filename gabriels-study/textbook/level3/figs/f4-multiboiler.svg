@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>Primary, primary/secondary and low loss header multi-boiler piping</title><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Multi-boiler piping</text>
+<rect x="20" y="50" width="220" height="270" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="130" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Primary</text>
+<line x1="50" y1="110" x2="210" y2="110" stroke="#D2181F" stroke-width="3"/>
+<line x1="50" y1="280" x2="210" y2="280" stroke="#16338C" stroke-width="3"/>
+<rect x="58" y="170" width="44" height="60" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<line x1="80" y1="170" x2="80" y2="110" stroke="#D2181F" stroke-width="2"/>
+<line x1="80" y1="230" x2="80" y2="280" stroke="#16338C" stroke-width="2"/>
+<rect x="138" y="170" width="44" height="60" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<line x1="160" y1="170" x2="160" y2="110" stroke="#D2181F" stroke-width="2"/>
+<line x1="160" y1="230" x2="160" y2="280" stroke="#16338C" stroke-width="2"/>
+<text x="130" y="305" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">system pump through all</text>
+<rect x="255" y="50" width="220" height="270" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="365" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Primary/secondary</text>
+<rect x="285" y="100" width="160" height="30" rx="12" fill="none" stroke="#1A1512" stroke-width="3"/>
+<line x1="319" y1="130" x2="319" y2="180" stroke="#D2181F" stroke-width="2"/>
+<line x1="331" y1="130" x2="331" y2="180" stroke="#16338C" stroke-width="2"/>
+<rect x="303" y="180" width="44" height="60" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<circle cx="319" cy="130" r="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<circle cx="331" cy="130" r="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<line x1="399" y1="130" x2="399" y2="180" stroke="#D2181F" stroke-width="2"/>
+<line x1="411" y1="130" x2="411" y2="180" stroke="#16338C" stroke-width="2"/>
+<rect x="383" y="180" width="44" height="60" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<circle cx="399" cy="130" r="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<circle cx="411" cy="130" r="4" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="365" y="270" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">closely spaced tees (gold)</text>
+<text x="365" y="288" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">each loop has its own pump</text>
+<rect x="490" y="50" width="220" height="270" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="600" y="76" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Low loss header</text>
+<rect x="585" y="100" width="30" height="170" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="510" y="130" width="44" height="44" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<line x1="554" y1="140" x2="585" y2="140" stroke="#D2181F" stroke-width="2"/>
+<line x1="554" y1="164" x2="585" y2="164" stroke="#16338C" stroke-width="2"/>
+<rect x="510" y="210" width="44" height="44" rx="6" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<line x1="554" y1="220" x2="585" y2="220" stroke="#D2181F" stroke-width="2"/>
+<line x1="554" y1="244" x2="585" y2="244" stroke="#16338C" stroke-width="2"/>
+<line x1="615" y1="120" x2="690" y2="120" stroke="#D2181F" stroke-width="3"/>
+<line x1="615" y1="250" x2="690" y2="250" stroke="#16338C" stroke-width="3"/>
+<text x="655" y="112" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">to system</text>
+<text x="600" y="300" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">boiler side │ system side</text>
+</svg>

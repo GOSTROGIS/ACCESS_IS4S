@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Defrost methods and where their heat comes from, worked example 5</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Defrost methods</text>
+<rect x="20" y="60" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#625D58" stroke-width="2.5"/>
+<text x="127" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Off-cycle</text>
+<text x="127" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">box air above 0°C</text>
+<rect x="250" y="60" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#16338C" stroke-width="2.5"/>
+<text x="357" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Water</text>
+<text x="357" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">water sprayed on coil</text>
+<rect x="480" y="60" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#16338C" stroke-width="2.5"/>
+<text x="587" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Brine spray</text>
+<text x="587" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">brine absorbs frost</text>
+<rect x="20" y="180" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#FFBC00" stroke-width="2.5"/>
+<text x="127" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Electric</text>
+<text x="127" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">heaters in coil and pan</text>
+<rect x="250" y="180" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#D2181F" stroke-width="2.5"/>
+<text x="357" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Reverse-cycle</text>
+<text x="357" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">coil becomes condenser</text>
+<rect x="480" y="180" width="215" height="100" rx="6" fill="#F7F4F1" stroke="#D2181F" stroke-width="2.5"/>
+<text x="587" y="216" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Three pipe</text>
+<text x="587" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">hot gas from the rack</text>
+<rect x="40" y="310" width="640" height="72" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="60" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Worked example 5: 3 kW heaters, 4 defrosts of 20 min a day</text>
+<text x="60" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">3 × 20 ÷ 60 = 1 kWh (3600 kJ) per defrost, 4 kWh a day. Early termination saves energy twice.</text>
+</svg>

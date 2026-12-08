@@ -1,0 +1,1537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line F · Apply refrigeration and air conditioning theory · RAC Mechanic Level 3 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=3">← Gabriel’s Study, Level 3</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 3 textbook</p>
+      <h1>Line F · Apply refrigeration and air conditioning theory</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line F · Apply refrigeration and air conditioning theory</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-f" class="level1">
+<h1>Line F · Apply refrigeration and air conditioning theory</h1>
+<p>Level 2 built the refrigeration theory: the pressure-enthalpy chart,
+component balancing, multi-temperature systems, chilled water and food
+storage loads. Level 3 turns that theory on the building and its water
+systems. F1 is air conditioning and heat pumps: the psychrometric chart
+used for real processes, fan systems, heat gain and heat loss, heat pump
+types, system configurations, rooftop units and variable refrigerant
+flow. F2 is defrost systems. F4 is hydronics: pumps, residential and
+multi-boiler heating systems, thermal expansion and expansion tanks, low
+pressure steam, and the installation of a propane refrigerator.</p>
+<p>These are mechanical systems that store a lot of energy, in
+pressurized water, in steam and in fuel gas. Every section assumes the
+lockout, isolation and pressure-relief practice from Levels 1 and 2.
+Never open a hydronic or steam system until it is isolated, cooled and
+drained or depressurized to atmosphere, and never work on a gas
+appliance without the gas certificate that covers it.</p>
+<section id="f1" class="level2">
+<h2>F1 · Analyze heat pumps and air conditioning systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>read the psychrometric chart, find a state point and plot heating,
+cooling, humidifying and dehumidifying processes</li>
+<li>calculate an air mixture of outside and return air, and the coil
+load from the chart</li>
+<li>describe central fan systems, their components, controls and
+pressures, and apply the fan laws</li>
+<li>calculate sensible and latent heat gains and heat losses</li>
+<li>describe air-to-air, air-to-water, water-to-water and geothermal
+heat pumps</li>
+<li>describe system configurations, system functions and rooftop
+units</li>
+<li>describe two pipe and three pipe variable refrigerant flow systems,
+branch boxes and Y-pipes</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> psychrometric chart, dry bulb, wet bulb,
+dew point, relative humidity, humidity ratio, enthalpy, specific volume,
+state point, sensible heat ratio, coil process line, apparatus dew
+point, bypass factor, mixed air, outdoor air fraction, central fan
+system, supply fan, return fan, economizer, static pressure, fan laws,
+heat gain, heat loss, U-value, RSI, infiltration, ventilation load,
+internal gain, coefficient of performance, balance point, dual fuel,
+rooftop unit, variable refrigerant flow (VRF), heat recovery, branch
+box, Y-pipe, refnet joint</p>
+</div>
+<section id="f1-chart" class="level3">
+<h3>The psychrometric chart</h3>
+<p>At Level 2 you learned to read values from the psychrometric chart.
+Level 3 uses the chart to follow air through a system and to size
+equipment.</p>
+<p><strong>Lines and scales.</strong> On the common chart:</p>
+<ul>
+<li><strong>Dry bulb temperature</strong> runs along the bottom. Its
+lines are nearly vertical.</li>
+<li><strong>Humidity ratio</strong> (moisture content, in grams of water
+per kilogram of dry air) runs up the right side. Its lines are
+horizontal.</li>
+<li>The curved left edge is the <strong>saturation line</strong> (100%
+RH). Its temperature scale gives the <strong>dew point</strong> and the
+<strong>wet bulb</strong> at saturation.</li>
+<li><strong>Relative humidity</strong> lines curve up to the right,
+below the saturation line.</li>
+<li><strong>Wet bulb</strong> lines slope down to the right, close to
+lines of constant <strong>enthalpy</strong>, which is read on a diagonal
+scale beyond the saturation line.</li>
+<li><strong>Specific volume</strong> lines are steep diagonals, in cubic
+metres per kilogram of dry air.</li>
+</ul>
+<p><strong>Finding a state point.</strong> Any two independent
+properties fix the state of the air. Dry bulb and RH, or dry bulb and
+wet bulb, are the usual pair from the job: a sling psychrometer or a
+digital probe gives them. Where the two lines cross is the <strong>state
+point</strong>, and every other property can be read from it.</p>
+<p><strong>Plotting system parameters.</strong> Mark the state of the
+air at each point in the system: return air, outside air, mixed air,
+leaving the coil and in the space. Join them with lines. The lines are
+the <strong>processes</strong>, and their lengths and directions show
+what the equipment is doing.</p>
+</section>
+<section id="f1-air-water" class="level3">
+<h3>Air and water</h3>
+<p>Air always holds some water vapour. Whenever air and water touch,
+heat and moisture move between them:</p>
+<ul>
+<li><strong>Heat exchange.</strong> If the water is colder than the
+air’s dry bulb, the air gives up sensible heat. If the water is warmer,
+the air gains it.</li>
+<li><strong>Moisture exchange.</strong> If the water surface is colder
+than the air’s dew point, vapour condenses out of the air: the air is
+dehumidified. If the water surface is warmer than the dew point, water
+evaporates into the air: the air is humidified. Evaporation takes its
+latent heat from the air or the water.</li>
+</ul>
+<p>A cooling coil with a surface below the air’s dew point both cools
+and dehumidifies. An evaporative cooler or a spray washer brings air
+toward the water’s temperature along a line of nearly constant wet bulb:
+the dry bulb falls and the moisture rises. A steam humidifier adds
+moisture with almost no change in dry bulb.</p>
+</section>
+<section id="f1-processes" class="level3">
+<h3>Air conditioning processes</h3>
+<p>Four processes cover most equipment. On the chart:</p>
+<ul>
+<li><strong>Heating</strong> (sensible only): a horizontal line to the
+right. Dry bulb rises, moisture stays the same, RH falls. A furnace, a
+heat pump in heating or a hot water coil.</li>
+<li><strong>Cooling</strong> (sensible only): a horizontal line to the
+left, as long as the coil surface stays above the dew point.</li>
+<li><strong>Heating and humidifying:</strong> up and to the right. A
+furnace with a humidifier in winter.</li>
+<li><strong>Cooling and dehumidifying:</strong> down and to the left.
+The air leaves a wet coil cooler and drier. The slope depends on the
+sensible heat ratio of the load.</li>
+</ul>
+<p>The <strong>sensible heat ratio</strong> (SHR) is the sensible load
+divided by the total load. A space with many people or much outside air
+has more latent load and a lower SHR. The coil must then leave the air
+with a lower dew point.</p>
+<p>On a wet coil, the line from the entering state points toward the
+<strong>apparatus dew point</strong> (ADP), the effective surface
+temperature of the coil on the saturation line. The air never quite
+reaches it, because some of the air passes through without touching a
+fin. The fraction that acts as if it bypassed is the <strong>bypass
+factor</strong>. More rows and closer fins give a lower bypass
+factor.</p>
+</section>
+<section id="f1-mixtures" class="level3">
+<h3>Air mixtures</h3>
+<p>Most systems mix <strong>outdoor air</strong> for ventilation with
+<strong>return air</strong> from the space before the coil. The mixed
+air lies on the straight line between the two state points, at a
+distance set by the <strong>percentage of mixture</strong>: with 25%
+outdoor air, the mixed point is 25% of the way from the return state to
+the outdoor state. Strictly the mixing is by mass, so use the humidity
+ratios and enthalpies for an exact answer. Mixing by dry bulb is close
+enough for a check.</p>
+<p><strong>Bypass air</strong> is mixed the same way. In a face and
+bypass arrangement, some air goes round the coil. The leaving air is a
+mix of coil-leaving air and bypassed air, on the line between them.</p>
+</section>
+<section id="f1-capacity" class="level3">
+<h3>Calculating unit capacities from the chart</h3>
+<p>The chart gives the load directly:</p>
+<ul>
+<li><strong>Total load</strong> comes from the enthalpy change:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mn>1.2</mn><mo>×</mo><mtext mathvariant="normal">L/s</mtext><mo>×</mo><mi>Δ</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">q_{total} = 1.2 \times \text{L/s} \times \Delta h</annotation></semantics></math>,
+in watts, with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>h</mi></mrow><annotation encoding="application/x-tex">\Delta h</annotation></semantics></math>
+in kJ/kg. The 1.2 is the density of standard air in kg/m³.</li>
+<li><strong>Sensible load</strong> comes from the dry bulb change:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>s</mi><mi>e</mi><mi>n</mi><mi>s</mi><mi>i</mi><mi>b</mi><mi>l</mi><mi>e</mi></mrow></msub><mo>=</mo><mn>1.21</mn><mo>×</mo><mtext mathvariant="normal">L/s</mtext><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q_{sensible} = 1.21 \times \text{L/s} \times \Delta T</annotation></semantics></math>.</li>
+<li><strong>Latent load</strong> is the difference: total minus
+sensible.</li>
+<li><strong>Condensate</strong> is the moisture removed: mass flow of
+air times the change in humidity ratio.</li>
+</ul>
+<p>For <strong>coil selection</strong>, the coil must meet both the
+total and the sensible load at the entering conditions and the airflow,
+with an air pressure drop the fan can handle. For <strong>condensing
+unit selection</strong>, the condensing unit must give at least the
+coil’s total capacity at the design suction temperature and the outdoor
+design temperature, matched in the manufacturer’s combination tables
+(Level 2 component balancing).</p>
+<figure id="fig:f1-psychro-process">
+<img src="figs/f1-psychro-process.svg" style="width:95.0%"
+alt="Worked example 1 on the psychrometric chart: return air and outdoor air mix at 25% outdoor air, then the coil cools and dehumidifies the mixed air to 13°C at 95% RH. Values computed with CoolProp." />
+<figcaption aria-hidden="true">Worked example 1 on the psychrometric
+chart: return air and outdoor air mix at 25% outdoor air, then the coil
+cools and dehumidifies the mixed air to 13°C at 95% RH. Values computed
+with CoolProp.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: mixing and coil load.</strong> An air
+handler moves 1000 L/s. Return air is 24°C and 50% RH. Outdoor air is
+32°C and 40% RH, and the outdoor air damper gives 25% outdoor air. The
+coil leaves the air at 13°C and 95% RH. Find the mixed air state, the
+total, sensible and latent coil loads, the SHR and the condensate.
+(Example values. Properties at 101.325 kPa from CoolProp.)</p>
+<p>Step 1. From the chart: return air
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>9.34</mn></mrow><annotation encoding="application/x-tex">W = 9.34</annotation></semantics></math>
+g/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>47.9</mn></mrow><annotation encoding="application/x-tex">h = 47.9</annotation></semantics></math>
+kJ/kg. Outdoor air
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>11.96</mn></mrow><annotation encoding="application/x-tex">W = 11.96</annotation></semantics></math>
+g/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>62.8</mn></mrow><annotation encoding="application/x-tex">h = 62.8</annotation></semantics></math>
+kJ/kg<br />
+Step 2. Mixed air by mass:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>0.75</mn><mo>×</mo><mn>9.34</mn><mo>+</mo><mn>0.25</mn><mo>×</mo><mn>11.96</mn><mo>=</mo><mn>10.0</mn></mrow><annotation encoding="application/x-tex">W = 0.75 \times 9.34 + 0.25 \times 11.96 = 10.0</annotation></semantics></math>
+g/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>0.75</mn><mo>×</mo><mn>47.9</mn><mo>+</mo><mn>0.25</mn><mo>×</mo><mn>62.8</mn><mo>=</mo><mn>51.6</mn></mrow><annotation encoding="application/x-tex">h = 0.75 \times 47.9 + 0.25 \times 62.8 = 51.6</annotation></semantics></math>
+kJ/kg, which is 26.0°C and 47% RH<br />
+Step 3. Leaving the coil:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>8.90</mn></mrow><annotation encoding="application/x-tex">W = 8.90</annotation></semantics></math>
+g/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>35.5</mn></mrow><annotation encoding="application/x-tex">h = 35.5</annotation></semantics></math>
+kJ/kg<br />
+Step 4. Total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>51.6</mn><mo>−</mo><mn>35.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>19</mn><mspace width="0.167em"></mspace><mn>320</mn></mrow><annotation encoding="application/x-tex">1.2 \times 1000 \times (51.6 - 35.5) = 19\,320</annotation></semantics></math>
+W, about 19.3 kW<br />
+Step 5. Sensible:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.21</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>26.0</mn><mo>−</mo><mn>13</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15</mn><mspace width="0.167em"></mspace><mn>730</mn></mrow><annotation encoding="application/x-tex">1.21 \times 1000 \times (26.0 - 13) = 15\,730</annotation></semantics></math>
+W, about 15.7 kW. Latent:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.3</mn><mo>−</mo><mn>15.7</mn><mo>=</mo><mn>3.6</mn></mrow><annotation encoding="application/x-tex">19.3 - 15.7 = 3.6</annotation></semantics></math>
+kW. SHR
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>15.7</mn><mo>÷</mo><mn>19.3</mn><mo>=</mo><mn>0.81</mn></mrow><annotation encoding="application/x-tex">= 15.7 \div 19.3 = 0.81</annotation></semantics></math><br />
+Step 6. Condensate:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>10.0</mn><mo>−</mo><mn>8.90</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.32</mn></mrow><annotation encoding="application/x-tex">1.2 \times (10.0 - 8.90) = 1.32</annotation></semantics></math>
+g/s, which is 4.7 kg/h</p>
+<div class="keys" data-seq="1.2 × 1000 × ( 51.6 − 35.5 ) ="
+data-label="total load, W">
+<p><strong>On the calculator: total load, W</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.2</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">51.6</span> <span
+class="k">−</span> <span class="k">35.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">19320.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.2</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">51.6</span> <span
+class="k">−</span> <span class="k">35.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">19’320.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> mixed air 26.0°C and 47% RH, a total coil
+load of about 19.3 kW (15.7 kW sensible and 3.6 kW latent, SHR 0.81),
+and about 4.7 kg of condensate an hour, which is about 4.7 L. The
+condensate drain and trap must handle it.</p>
+</div>
+</section>
+<section id="f1-fans" class="level3">
+<h3>Fan systems</h3>
+<p><strong>Central fan systems.</strong> A central air handling unit
+serves many spaces through ducts. The <strong>basic layout</strong>, in
+the direction of air flow: outdoor air and return air dampers into a
+mixing box, filters, a preheat coil where winters are cold, the cooling
+coil with its drain pan, a heating coil, a humidifier where needed, the
+<strong>supply fan</strong>, and the supply ducts to the terminal units
+and diffusers. Return air comes back through grilles and ducts, often
+with a <strong>return fan</strong>, and a relief or exhaust damper lets
+out the air that the outdoor air replaces.</p>
+<p><strong>Variations.</strong> A <strong>constant volume</strong>
+system moves the same air all the time and varies the supply
+temperature. A <strong>variable air volume</strong> (VAV) system holds
+the supply temperature and varies the airflow to each zone with VAV
+boxes, while a VFD slows the supply fan to hold a duct static pressure
+set point. Dual duct and multizone systems mix hot and cold decks.
+Systems with an <strong>economizer</strong> use cool outside air for
+free cooling.</p>
+<p><strong>Component operation and control.</strong> The mixed air
+dampers hold a minimum outdoor air position for ventilation and open
+further on economizer. The cooling valve or compressor stages hold the
+supply air temperature. The heating coil valve is reverse acting on
+supply or space temperature. A freeze stat protects a water coil. Smoke
+detectors and fire alarm signals shut the fans down. A <strong>static
+pressure</strong> sensor in the supply duct, about two thirds of the way
+down the longest run, controls the supply fan speed on a VAV system. A
+building static pressure sensor controls the return or relief fan so the
+building stays slightly positive.</p>
+<p><strong>Pressures.</strong> The fan makes a total pressure that is
+used up by the system: filters, coils, dampers, ducts, fittings and
+diffusers. <strong>Static pressure</strong> pushes outward on the duct
+walls. <strong>Velocity pressure</strong> is the pressure of the moving
+air. Total pressure is the sum. Pressure falls along the flow, from
+highest at the fan outlet to the room. On the inlet side it is below
+atmosphere. A rise in static pressure across a filter or coil means it
+is loading up.</p>
+<p><strong>The fan laws.</strong> For the same fan in the same system:
+airflow changes with speed, pressure changes with the speed squared, and
+power changes with the speed cubed. A small increase in airflow costs a
+large increase in power.</p>
+<div class="example box">
+<p><strong>Worked example 2: the fan laws.</strong> A supply fan moves
+1000 L/s against 250 Pa. To fix a hot zone, the airflow is raised to
+1150 L/s by speeding up the fan. What happens to the pressure and the
+power? (Example values.)</p>
+<p>Step 1. Speed ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1150</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>1.15</mn></mrow><annotation encoding="application/x-tex">= 1150 \div 1000 = 1.15</annotation></semantics></math><br />
+Step 2. Pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>250</mn><mo>×</mo><msup><mn>1.15</mn><mn>2</mn></msup><mo>=</mo><mn>330.6</mn></mrow><annotation encoding="application/x-tex">250 \times 1.15^2 = 330.6</annotation></semantics></math>
+Pa<br />
+Step 3. Power ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.15</mn><mn>3</mn></msup><mo>=</mo><mn>1.52</mn></mrow><annotation encoding="application/x-tex">1.15^3 = 1.52</annotation></semantics></math>,
+so 52% more power</p>
+<div class="keys" data-seq="1.15 yˣ 3 =" data-label="power ratio">
+<p><strong>On the calculator: power ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.15</span> <span
+class="k">yˣ</span> <span class="k">3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.520875</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.15</span> <span
+class="k">yˣ</span> <span class="k">3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.520875</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 15% more air needs about 331 Pa and 52% more
+fan power. Check that the motor, the drive and the ducts can take it
+before you speed a fan up.</p>
+</div>
+<figure id="fig:f1-fan-system">
+<img src="figs/f1-fan-system.svg" style="width:95.0%"
+alt="A central fan system with an economizer: dampers, filter, coils, supply fan, VAV boxes, return fan and relief, with the static pressure falling along the duct. Worked example 2 values." />
+<figcaption aria-hidden="true">A central fan system with an economizer:
+dampers, filter, coils, supply fan, VAV boxes, return fan and relief,
+with the static pressure falling along the duct. Worked example 2
+values.</figcaption>
+</figure>
+</section>
+<section id="f1-loads" class="level3">
+<h3>Heat gain and heat loss</h3>
+<p><strong>Conditions.</strong> A load calculation is made against
+design conditions: the indoor <strong>comfort</strong> condition (for
+example 21°C in winter, 24°C and 50% RH in summer), the outdoor
+<strong>environmental</strong> design condition for the location (the 1%
+and 99% values you met in B8), <strong>standard</strong> air properties,
+and the way air is <strong>distributed</strong>, which decides where
+loads end up.</p>
+<p><strong>Types of load.</strong> A <strong>sensible</strong> load
+changes the air’s temperature. A <strong>latent</strong> load changes
+its moisture content.</p>
+<p><strong>Sources.</strong> <strong>External</strong> loads come
+through the building shell: conduction through walls, roofs and glass,
+solar gain through glass, and infiltration and ventilation air.
+<strong>Internal</strong> loads come from inside: people, lights,
+appliances, motors and processes.</p>
+<p><strong>Factors:</strong></p>
+<ul>
+<li><strong>Conductivity and wall gain.</strong> Heat conducts through
+each assembly at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>A</mi><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q = U \times A \times \Delta T</annotation></semantics></math>.
+The <strong>U-value</strong> (W/m²·K) is the inverse of the total
+thermal resistance, the <strong>RSI</strong> (m²·K/W):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>1</mn><mo>÷</mo><mi>R</mi><mi>S</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">U = 1 \div RSI</annotation></semantics></math>.
+In cooling, sun on a wall or roof raises its effective temperature
+difference, which tables give.</li>
+<li><strong>Body heat.</strong> People give off both sensible and latent
+heat, more as activity rises. Tables give the values per person for each
+activity.</li>
+<li><strong>Ducting gains and losses.</strong> Ducts in an unconditioned
+attic or crawl space gain or lose heat and can leak. Insulate and seal
+them, or count the loss.</li>
+<li><strong>Ventilation and infiltration.</strong> Outside air brought
+in by the system (ventilation) or leaking in (infiltration) has to be
+heated or cooled: sensible
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.21</mn><mo>×</mo><mtext mathvariant="normal">L/s</mtext><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">1.21 \times \text{L/s} \times \Delta T</annotation></semantics></math>,
+and latent in summer.</li>
+<li><strong>Lights and appliances.</strong> Nearly all the electrical
+power used in the space ends up as heat in it. Cooking and some
+appliances add latent heat too.</li>
+</ul>
+<p>The heating load is usually figured with no credit for sun, people or
+lights, because the design night may have none. The cooling load adds
+them all.</p>
+<div class="example box">
+<p><strong>Worked example 3: heat loss from one room.</strong> A room
+has 30 m² of net wall with an RSI of 3.5, 4 m² of window with a U-value
+of 1.6 W/m²·K, and 20 L/s of infiltration. Indoor design is 21°C and
+outdoor design is −7°C. Find the heat loss. In summer the same room has
+four people and 300 W of lights. What internal gains do they add?
+(Example values. People taken at 75 W sensible and 55 W latent each, a
+typical table value for seated office work.)</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>T</mi><mo>=</mo><mn>21</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>28</mn></mrow><annotation encoding="application/x-tex">\Delta T = 21 - (-7) = 28</annotation></semantics></math>
+K. Wall
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>=</mo><mn>1</mn><mo>÷</mo><mn>3.5</mn><mo>=</mo><mn>0.286</mn></mrow><annotation encoding="application/x-tex">U = 1 \div 3.5 = 0.286</annotation></semantics></math>
+W/m²·K<br />
+Step 2. Wall:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.286</mn><mo>×</mo><mn>30</mn><mo>×</mo><mn>28</mn><mo>=</mo><mn>240</mn></mrow><annotation encoding="application/x-tex">0.286 \times 30 \times 28 = 240</annotation></semantics></math>
+W. Window:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.6</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>28</mn><mo>=</mo><mn>179</mn></mrow><annotation encoding="application/x-tex">1.6 \times 4 \times 28 = 179</annotation></semantics></math>
+W<br />
+Step 3. Infiltration:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.21</mn><mo>×</mo><mn>20</mn><mo>×</mo><mn>28</mn><mo>=</mo><mn>678</mn></mrow><annotation encoding="application/x-tex">1.21 \times 20 \times 28 = 678</annotation></semantics></math>
+W<br />
+Step 4. Total heat loss:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>240</mn><mo>+</mo><mn>179</mn><mo>+</mo><mn>678</mn><mo>=</mo><mn>1097</mn></mrow><annotation encoding="application/x-tex">240 + 179 + 678 = 1097</annotation></semantics></math>
+W<br />
+Step 5. Internal gains: people
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>75</mn><mo>=</mo><mn>300</mn></mrow><annotation encoding="application/x-tex">4 \times 75 = 300</annotation></semantics></math>
+W sensible and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>55</mn><mo>=</mo><mn>220</mn></mrow><annotation encoding="application/x-tex">4 \times 55 = 220</annotation></semantics></math>
+W latent, plus 300 W of lights</p>
+<div class="keys"
+data-seq="30 ÷ 3.5 × 28 + 1.6 × 4 × 28 + 1.21 × 20 × 28 ="
+data-label="heat loss, W">
+<p><strong>On the calculator: heat loss, W</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">3.5</span> <span class="k">×</span>
+<span class="k">28</span> <span class="k">+</span> <span
+class="k">1.6</span> <span class="k">×</span> <span class="k">4</span>
+<span class="k">×</span> <span class="k">28</span> <span
+class="k">+</span> <span class="k">1.21</span> <span class="k">×</span>
+<span class="k">20</span> <span class="k">×</span> <span
+class="k">28</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1096.8</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">3.5</span> <span class="k">×</span>
+<span class="k">28</span> <span class="k">+</span> <span
+class="k">1.6</span> <span class="k">×</span> <span class="k">4</span>
+<span class="k">×</span> <span class="k">28</span> <span
+class="k">+</span> <span class="k">1.21</span> <span class="k">×</span>
+<span class="k">20</span> <span class="k">×</span> <span
+class="k">28</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1’096.8</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1.1 kW of heat loss, and in this room
+infiltration is more than the wall and window together. In summer the
+people and lights add 600 W sensible and 220 W latent.</p>
+</div>
+<figure id="fig:f1-loads">
+<img src="figs/f1-loads.svg" style="width:95.0%"
+alt="Where a room’s load comes from: conduction through the shell, glass, infiltration and ventilation, people, lights and appliances, and ducts. Worked example 3 values." />
+<figcaption aria-hidden="true">Where a room’s load comes from:
+conduction through the shell, glass, infiltration and ventilation,
+people, lights and appliances, and ducts. Worked example 3
+values.</figcaption>
+</figure>
+</section>
+<section id="f1-heatpumps" class="level3">
+<h3>Heat pumps</h3>
+<p>A heat pump is a refrigeration system that is used to deliver its
+heat of rejection as useful heat. Most can reverse to cool as well
+(Level 2 covered the reversing valve).</p>
+<p><strong>Types,</strong> named for the source and the sink:</p>
+<ul>
+<li><strong>Air-to-air:</strong> takes heat from outdoor air and
+delivers it to indoor air through a duct system or ductless heads. The
+most common type.</li>
+<li><strong>Air-to-water:</strong> takes heat from outdoor air and heats
+water for radiant floors, fan coils or domestic hot water.</li>
+<li><strong>Water-to-water:</strong> takes heat from a water loop (a
+boiler-tower loop, a well or a ground loop) and heats another water
+loop.</li>
+<li><strong>Geothermal</strong> (ground source): uses the ground as the
+source and sink, through closed loops of pipe buried horizontally or in
+vertical bores, or an open loop from a well. The ground stays at a
+nearly steady temperature all year, so the heat pump works at better
+conditions than an air source unit on a cold day.</li>
+</ul>
+<p><strong>Characteristics.</strong> The <strong>coefficient of
+performance</strong> (COP) is heat delivered divided by energy input: a
+COP of 3 delivers three units of heat for each unit of electricity. An
+air source heat pump’s capacity and COP fall as the outdoor temperature
+falls, while the building’s heat loss rises. Where the two lines cross
+is the <strong>balance point</strong>. Below it, supplementary heat
+(electric strips, or a furnace in a <strong>dual fuel</strong> system)
+makes up the difference. Defrost (F2) costs capacity in cold, damp
+weather. Cold climate units with variable speed compressors and vapour
+injection hold capacity much lower than older single speed units.</p>
+<div class="example box">
+<p><strong>Worked example 4: COP.</strong> A heat pump delivers 10 kW of
+heat while drawing 3.2 kW. What is its COP? (Example values.)</p>
+<p>Step 1. COP
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>10</mn><mo>÷</mo><mn>3.2</mn><mo>=</mo><mn>3.1</mn></mrow><annotation encoding="application/x-tex">= 10 \div 3.2 = 3.1</annotation></semantics></math></p>
+<div class="keys" data-seq="10 ÷ 3.2 =" data-label="COP">
+<p><strong>On the calculator: COP</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">÷</span> <span class="k">3.2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.125</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">÷</span> <span class="k">3.2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.125</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> a COP of about 3.1. Electric resistance heat
+has a COP of 1, so the heat pump gives about three times the heat for
+the same electricity at this condition.</p>
+</div>
+</section>
+<section id="f1-configurations" class="level3">
+<h3>System configurations</h3>
+<p><strong>Classifications:</strong></p>
+<ul>
+<li><strong>Floor mounted</strong> (upflow, downflow and horizontal
+furnaces and air handlers, and console units)</li>
+<li><strong>Rooftop</strong> (packaged units on the roof)</li>
+<li><strong>Split systems</strong> (an outdoor condensing unit or heat
+pump with an indoor coil and air handler, joined by refrigerant
+lines)</li>
+<li><strong>Window units</strong> (small self-contained units)</li>
+<li><strong>Conventional</strong> systems (a furnace with an add-on
+cooling coil)</li>
+<li><strong>Dual fuel</strong> (a heat pump with a gas furnace as the
+second stage of heat)</li>
+</ul>
+<p><strong>System functions:</strong></p>
+<ul>
+<li><strong>Single-stage cooling:</strong> one compressor, one speed, on
+or off.</li>
+<li><strong>Multi-stage cooling:</strong> two compressors, a two-stage
+compressor, or unloading, giving low and high capacity on Y1 and
+Y2.</li>
+<li><strong>Single and multi-stage heat:</strong> one or two gas valve
+stages, or staged electric heat, on W1 and W2.</li>
+<li><strong>Inverter drive:</strong> a variable speed compressor that
+matches capacity to the load continuously (E3 VFD principles).</li>
+<li><strong>Low ambient:</strong> head pressure control (C8) so cooling
+can run in cold weather, for example on a server room.</li>
+<li><strong>Features:</strong> economizers, demand control ventilation,
+dehumidification modes and hot gas reheat, communicating controls.</li>
+<li><strong>Heat sources:</strong> gas, electric, heat pump, hot water
+coil.</li>
+<li><strong>Humidification:</strong> bypass, fan powered and steam
+humidifiers.</li>
+</ul>
+<p><strong>Rooftop units.</strong></p>
+<ul>
+<li><strong>Ratings:</strong> cooling capacity in kW or tons, heating
+input and output, airflow, and efficiency ratings. Check the rating
+conditions on the data plate and in the catalogue.</li>
+<li><strong>Application:</strong> commercial buildings, single storey
+retail and schools, and buildings with no room for indoor
+equipment.</li>
+<li><strong>Components:</strong> the condensing section, evaporator
+coil, supply fan (often with a VFD or ECM), gas heat exchanger or
+electric heat, filters, economizer, roof curb, and the controller.
+Service means working at height on a roof: fall protection and the crane
+or hoist plan come first.</li>
+</ul>
+<figure id="fig:f1-configurations">
+<img src="figs/f1-configurations.svg" style="width:95.0%"
+alt="System configurations: split, packaged rooftop, dual fuel and ductless, with their outdoor and indoor sections." />
+<figcaption aria-hidden="true">System configurations: split, packaged
+rooftop, dual fuel and ductless, with their outdoor and indoor
+sections.</figcaption>
+</figure>
+</section>
+<section id="f1-vrf" class="level3">
+<h3>Variable refrigerant flow</h3>
+<p>A <strong>variable refrigerant flow</strong> (VRF) system connects
+one outdoor unit, with one or more inverter compressors, to many indoor
+units through a single refrigerant piping network. Each indoor unit has
+its own electronic expansion valve, so each zone gets the refrigerant it
+needs.</p>
+<ul>
+<li><strong>Two pipe system.</strong> A liquid line and a gas line run
+to all the indoor units. In a <strong>heat pump</strong> system, every
+unit is cooling or every unit is heating at one time. Some
+manufacturers’ two pipe <strong>heat recovery</strong> systems use a
+special branch controller that lets units cool and heat at once over two
+pipes.</li>
+<li><strong>Three pipe system.</strong> A liquid line, a suction gas
+line and a discharge (hot) gas line run to <strong>branch boxes</strong>
+(also called branch controllers or mode change units). Each indoor unit
+can cool or heat on its own. Heat taken out of cooling zones is moved to
+heating zones: that is <strong>heat recovery</strong>, and it saves
+energy in buildings that need both at once, such as a core and a
+perimeter in spring and fall.</li>
+<li><strong>Branch boxes.</strong> They contain the valves that connect
+each indoor unit to the right gas line for its mode.</li>
+<li><strong>Y-pipes</strong> (refnet joints or branch joints).
+Manufactured fittings that split the refrigerant lines into branches.
+They must be the manufacturer’s part for the size of the branch, and
+installed in the orientation the manual shows, usually horizontal or
+vertical within a set angle, so that oil and liquid split evenly.
+Field-made tees are not allowed.</li>
+<li><strong>Proprietary training.</strong> Every manufacturer’s VRF has
+its own piping limits (total length, height differences, first-branch
+distance), charge calculation, wiring and addressing, commissioning
+software and fault codes. Most require factory training before you
+install, commission or warranty their system. The installation manual
+governs.</li>
+</ul>
+<p>VRF systems can hold a large refrigerant charge in pipes that run
+through occupied rooms. CSA B52 limits how much refrigerant may be in a
+system serving a given room volume, and newer A2L refrigerants bring
+their own requirements. The system design must be checked against the
+code before it is installed.</p>
+<figure id="fig:f1-vrf">
+<img src="figs/f1-vrf.svg" style="width:95.0%"
+alt="Two pipe and three pipe VRF systems: one outdoor unit, Y-pipes, branch boxes and indoor units cooling and heating at the same time with heat recovery." />
+<figcaption aria-hidden="true">Two pipe and three pipe VRF systems: one
+outdoor unit, Y-pipes, branch boxes and indoor units cooling and heating
+at the same time with heat recovery.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Which two properties do you usually measure to fix a state point on
+the job?</li>
+<li>Which way does the process line go for cooling and dehumidifying,
+and for heating and humidifying?</li>
+<li>With 25% outdoor air, where does the mixed air point lie?</li>
+<li>A coil cools 800 L/s from an enthalpy of 52 kJ/kg to 36 kJ/kg. What
+is its total load?</li>
+<li>A fan is slowed from 1000 to 900 L/s. About what fraction of its
+power does it now use?</li>
+<li>A wall has an RSI of 4.0. What is its U-value?</li>
+<li>What is the balance point of an air source heat pump?</li>
+<li>What does a three pipe VRF system do that a two pipe heat pump
+system cannot?</li>
+<li>Why must Y-pipes be the manufacturer’s part and installed in the
+right orientation?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Dry bulb and relative humidity, or dry
+bulb and wet bulb. 2. Cooling and dehumidifying: down and to the left.
+Heating and humidifying: up and to the right. 3. On the straight line
+from the return state to the outdoor state, 25% of the way toward the
+outdoor state. 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>800</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>52</mn><mo>−</mo><mn>36</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15</mn><mspace width="0.167em"></mspace><mn>360</mn></mrow><annotation encoding="application/x-tex">1.2 \times 800 \times (52 - 36) = 15\,360</annotation></semantics></math>
+W, about 15.4 kW. 5.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.9</mn><mn>3</mn></msup><mo>=</mo><mn>0.73</mn></mrow><annotation encoding="application/x-tex">0.9^3 = 0.73</annotation></semantics></math>,
+about 73%. 6.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>÷</mo><mn>4.0</mn><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">1 \div 4.0 = 0.25</annotation></semantics></math>
+W/m²·K. 7. The outdoor temperature at which the heat pump’s capacity
+equals the building’s heat loss. Below it, supplementary heat is needed.
+8. Cool some zones and heat others at the same time, moving heat between
+them (heat recovery). 9. So the refrigerant and oil split evenly between
+the branches, within the manufacturer’s piping design.</p>
+</details>
+</section>
+</section>
+<section id="f2" class="level2">
+<h2>F2 · Analyze refrigeration systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>explain why evaporators need defrost and how frost affects them</li>
+<li>describe supplementary heat defrost: water defrost, brine spray,
+electric defrost and gas defrost</li>
+<li>describe reverse-cycle defrost and the three pipe hot gas defrost
+system</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> frost, defrost cycle, off-cycle defrost,
+supplementary heat defrost, water defrost, brine spray, electric
+defrost, hot gas defrost, reverse-cycle defrost, three pipe defrost,
+defrost termination, fan delay, drain line heater</p>
+</div>
+<section id="f2-why" class="level3">
+<h3>Why defrost</h3>
+<p>Any coil that runs below 0°C with a surface below the air’s dew point
+collects <strong>frost</strong>. Frost insulates the fins and blocks the
+air passages, so the coil’s capacity falls, the suction pressure falls,
+and the box temperature rises. Frost must be removed regularly, and the
+water drained away before it refreezes.</p>
+<p>A coil in a box above about 2°C can defrost with <strong>off-cycle
+defrost</strong>: the compressor stops (or the liquid line solenoid
+closes) and the box air, still above freezing, melts the frost while the
+fans keep running. A freezer or a low temperature cooler needs
+<strong>supplementary heat</strong>: heat added from somewhere else to
+melt the frost in a reasonable time.</p>
+<p>At Level 2 you wired the timer, termination and fan delay of an
+electric defrost walk-in freezer. Level 3 compares the defrost
+methods.</p>
+</section>
+<section id="f2-methods" class="level3">
+<h3>Supplementary heat defrost</h3>
+<p><strong>Water defrost.</strong> Water is sprayed or flooded over the
+coil from a distributor above it, with the refrigeration and fans off.
+The water melts the frost fast and drains away with it. It suits large
+coils in cold rooms and blast freezers. The water must drain completely
+before refrigeration restarts, or it freezes in the pan and drain. Drain
+lines in the cold room are heated and pitched.</p>
+<p><strong>Brine spray systems.</strong> A brine (for example a glycol
+or salt solution) is sprayed continuously over the coil while it runs,
+so frost never builds up: the moisture is absorbed into the brine. The
+brine gets weaker as it takes up water and is reconcentrated by boiling
+off the water elsewhere. Used in some process and storage applications.
+The brine is corrosive and must be maintained.</p>
+<p><strong>Electric defrost.</strong> Electric heaters in the coil, the
+drain pan and the drain line melt the frost. A timer or demand control
+starts defrost, shuts off the compressor or liquid line solenoid and the
+fans, and energizes the heaters. A <strong>termination</strong>
+thermostat ends defrost when the coil is clear, and a <strong>fan
+delay</strong> keeps the fans off until the coil is cold again so they
+do not blow water and warm air into the box. Simple and common, but the
+heat comes from purchased electricity and some of it heats the box.</p>
+<p><strong>Gas defrost</strong> (hot gas defrost) uses the refrigeration
+system’s own hot discharge gas to heat the coil from the inside. It is
+faster and uses heat the system already has. Two common
+arrangements:</p>
+<ul>
+<li><strong>Reverse-cycle defrost.</strong> A reversing valve swaps the
+condenser and evaporator, exactly as a heat pump does when it defrosts
+its outdoor coil. The evaporator becomes the condenser for a short time
+and the frost melts. The indoor fans stay off. Used on heat pumps and on
+some refrigeration units.</li>
+<li><strong>Three pipe system.</strong> On a multi-evaporator system,
+such as a supermarket rack, each evaporator has three lines: liquid,
+suction and a <strong>hot gas</strong> line. To defrost one evaporator,
+its suction solenoid closes and its hot gas solenoid opens. Hot gas
+flows into the coil, condenses as it melts the frost, and the liquid it
+makes returns to the liquid line through a check valve or a pressure
+regulating valve, where it is used by the evaporators still
+refrigerating. The rest of the system keeps running and supplies the
+defrost heat.</li>
+</ul>
+<p>Whatever the method, the drain pan and drain line must be warm enough
+to carry the water out, and the termination must end defrost as soon as
+the coil is clear. Too little defrost leaves ice. Too much wastes energy
+and warms the product.</p>
+<figure id="fig:f2-defrost">
+<img src="figs/f2-defrost.svg" style="width:95.0%"
+alt="Defrost methods compared: off-cycle, water, brine spray, electric, reverse-cycle and three pipe hot gas, with where the defrost heat comes from. Worked example 5 values." />
+<figcaption aria-hidden="true">Defrost methods compared: off-cycle,
+water, brine spray, electric, reverse-cycle and three pipe hot gas, with
+where the defrost heat comes from. Worked example 5 values.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 5: electric defrost energy.</strong> A freezer
+coil has 3 kW of defrost heaters. It defrosts four times a day for 20
+minutes each time, with the heaters on for the whole period. How much
+energy do the heaters use in a day, and how much heat is that per
+defrost? (Example values. Termination usually ends defrost sooner.)</p>
+<p>Step 1. Per defrost:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>20</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">3 \times 20 \div 60 = 1</annotation></semantics></math>
+kWh, which is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>20</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>3600</mn></mrow><annotation encoding="application/x-tex">3 \times 20 \times 60 = 3600</annotation></semantics></math>
+kJ<br />
+Step 2. Per day:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4 \times 1 = 4</annotation></semantics></math>
+kWh</p>
+<div class="keys" data-seq="4 × 3 × 20 ÷ 60 ="
+data-label="energy per day, kWh">
+<p><strong>On the calculator: energy per day, kWh</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">3</span> <span class="k">×</span>
+<span class="k">20</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">3</span> <span class="k">×</span>
+<span class="k">20</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 4 kWh a day, 3600 kJ per defrost. Part of
+that heat ends up in the box and must be removed again by the
+refrigeration system, so a termination that ends defrost early saves
+energy twice.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why does frost reduce an evaporator’s capacity?</li>
+<li>When can off-cycle defrost be used, and when is supplementary heat
+needed?</li>
+<li>Why are the fans kept off after an electric defrost until the coil
+is cold?</li>
+<li>How does a three pipe system get the heat for defrost?</li>
+<li>Where does the condensed liquid from a hot gas defrost go in a three
+pipe system?</li>
+<li>What must happen to the water in a water defrost before
+refrigeration restarts?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. It insulates the fins and blocks the air
+passages, so less heat transfers and less air flows. 2. Off-cycle when
+the box air is above freezing (about 2°C or warmer). Supplementary heat
+in freezers and low temperature boxes. 3. So they do not blow water
+droplets and warm air into the box. 4. From hot discharge gas from the
+compressors serving the other evaporators. 5. Into the liquid line,
+through a check valve or regulating valve, to feed the evaporators still
+refrigerating. 6. It must drain completely, or it freezes in the pan and
+drain.</p>
+</details>
+</section>
+</section>
+<section id="f4" class="level2">
+<h2>F4 · Analyze hydronic systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the purpose, principles and components of a residential
+hydronic heating system</li>
+<li>explain centrifugal pumps, hydrostatic pressure and the properties
+of water and brine</li>
+<li>select a pump from design parameters and a pump curve</li>
+<li>describe primary, primary/secondary and low loss header piping for
+multi-boiler systems</li>
+<li>calculate volumetric thermal expansion and size a diaphragm
+expansion tank</li>
+<li>describe low pressure steam systems and their components</li>
+<li>describe the installation of a propane refrigerator</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> hydronic, centrifugal pump, impeller,
+volute, head, pump curve, system curve, operating point, net positive
+suction head, hydrostatic pressure, specific gravity, specific heat,
+glycol, expansion tank, fill pressure, air separator, air vent, mixing
+valve, zone header, reverse return, primary loop, secondary loop,
+closely spaced tees, low loss header, high mass boiler, low mass boiler,
+fire tube, water tube, coefficient of expansion, low pressure steam,
+steam trap, condensate return, feed water, absorption refrigerator</p>
+</div>
+<section id="f4-purpose" class="level3">
+<h3>The hydronic system and its purpose</h3>
+<p>A <strong>hydronic</strong> system carries heat (or cooling) in water
+or a water and glycol solution through pipes, from a heat source to
+<strong>heat transfer units</strong> in the spaces: baseboard,
+radiators, fan coils, unit heaters and radiant floors. Water holds far
+more heat per unit of volume than air, so small pipes do the work of
+large ducts. Water systems are quiet, zone easily, and suit boilers,
+heat pumps and solar panels alike. Level 3 E2 drew the wiring of a
+four-zone system. F4 is its mechanical side.</p>
+</section>
+<section id="f4-pumps" class="level3">
+<h3>Centrifugal pumps</h3>
+<p><strong>Centrifugal force.</strong> A centrifugal pump spins an
+<strong>impeller</strong> with curved vanes inside a
+<strong>volute</strong> (casing). Water enters at the centre (the eye),
+is flung outward by the vanes, and leaves at the rim with more velocity.
+The volute widens toward the outlet and turns that velocity into
+pressure. The pump adds energy to the water as a rise in pressure,
+called <strong>head</strong> (pressure expressed as a height of the
+liquid, in metres, or as kPa).</p>
+<p>In a closed hydronic loop the pump does not lift water to the top of
+the building: the water going up is balanced by the water coming down.
+The pump only overcomes the <strong>friction</strong> of the pipes,
+fittings, valves, coils and boiler. That friction is the system’s
+<strong>head loss</strong>.</p>
+<p><strong>Applications:</strong> circulators for heating and cooling
+loops (small wet rotor pumps with the motor sealed in the water, often
+ECM driven), in-line and base mounted pumps on larger systems,
+condensate and feed pumps on steam systems, and boiler and heat pump
+loop pumps.</p>
+</section>
+<section id="f4-water" class="level3">
+<h3>Hydrostatics and the properties of water</h3>
+<p><strong>Pressure and height.</strong> Water exerts pressure in
+proportion to its depth: about 9.8 kPa for each metre of water. A
+building 10 m tall has about 98 kPa more pressure at the bottom of its
+system than at the top. The <strong>fill pressure</strong> must be high
+enough to keep the top of the system above atmospheric pressure, so air
+is not drawn in, plus a margin.</p>
+<p><strong>Pressure and heat.</strong> The boiling point of water rises
+with pressure. A system under pressure can run water above 100°C without
+it flashing to steam. A drop in pressure in hot water can let it flash,
+which is a danger at relief valves and a cause of pump cavitation.</p>
+<p><strong>Transmission of fluid pressure.</strong> Pressure applied to
+a liquid in a closed vessel is transmitted equally in all directions
+(Pascal’s principle). A change in fill pressure, or the pressure of
+expanding water, is felt everywhere in the system, including at the
+relief valve.</p>
+<p><strong>Fluid flow in pipes and pipe sizing.</strong> Friction rises
+steeply with velocity, roughly with its square. Pipes are sized to keep
+velocity in a range that limits noise and erosion while keeping the pump
+head and pipe cost reasonable. The flow each pipe must carry comes from
+the heat it must carry:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mover><mi>m</mi><mo accent="true">̇</mo></mover><mo>×</mo><mi>c</mi><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q = \dot m \times c \times \Delta T</annotation></semantics></math>.
+A larger temperature drop means less flow and smaller pipes.</p>
+<p><strong>Specific heat and specific gravity.</strong> Water’s specific
+heat is about 4.19 kJ/kg·K and its specific gravity is 1.0 at room
+temperature, a little less when hot. A <strong>glycol</strong> solution,
+used where the loop can freeze, has a lower specific heat and higher
+specific gravity and viscosity than water. A glycol loop needs more flow
+for the same heat and more pump head, so a system designed for water
+must be checked when glycol is added.</p>
+</section>
+<section id="f4-components" class="level3">
+<h3>Components</h3>
+<ul>
+<li><strong>Expansion tank:</strong> gives the water room to expand as
+it heats (below). Most are diaphragm or bladder tanks with an air
+charge.</li>
+<li><strong>Mixing valves:</strong> a three-way or four-way valve that
+mixes hot supply with cooler return to give a lower supply temperature,
+for radiant floors or to protect a boiler from cold return.</li>
+<li><strong>Air separator:</strong> slows the water in a chamber so
+dissolved and entrained air comes out and is vented. Installed at the
+point of lowest solubility, usually on the hot supply after the
+boiler.</li>
+<li><strong>Air vents:</strong> automatic float vents at the separator
+and at high points, and manual vents on terminal units.</li>
+<li><strong>Zone headers and zone valves:</strong> distribute water to
+zones, each opened by its zone valve or a zone pump.</li>
+<li><strong>Pumps:</strong> classified as wet rotor circulators,
+in-line, end suction and base mounted. Components: impeller, volute,
+shaft, seal (on dry rotor pumps), motor and coupling.
+<strong>Performance characteristics</strong> come from the pump curve
+(below).</li>
+<li><strong>Temperature indicators:</strong> thermometers and sensors on
+supply and return, to read the temperature drop.</li>
+<li><strong>Feed water:</strong> the make-up water connection through a
+pressure reducing (fill) valve and a backflow preventer, so the system
+cannot contaminate the potable water.</li>
+<li><strong>Water treatment:</strong> chemical treatment and filtration
+to control corrosion, scale and biological growth, tested at
+intervals.</li>
+<li><strong>Strainer:</strong> catches debris before pumps and control
+valves.</li>
+</ul>
+<p>Every boiler also has its <strong>safety</strong> devices: a pressure
+relief valve sized for the boiler output and piped to a safe point near
+the floor, a high limit, a low water cut-off where required, and the gas
+or burner safeguards.</p>
+</section>
+<section id="f4-piping" class="level3">
+<h3>Piping configurations</h3>
+<ul>
+<li><strong>Zoning:</strong> dividing the system into areas with their
+own thermostats, using zone valves or zone pumps.</li>
+<li><strong>Supply and return water:</strong> the supply carries heated
+water out and the return brings it back. The design temperature drop
+sets the flow.</li>
+<li><strong>Balancing:</strong> adjusting balancing valves so each
+circuit gets its design flow. Without balancing, the shortest circuits
+take too much water and the far ones starve.</li>
+<li><strong>High-temperature</strong> systems (baseboard, radiators, fan
+coils) run supply water hot. <strong>Low-temperature</strong> systems
+(radiant floors, heat pump systems) run supply water much cooler, which
+suits condensing boilers and heat pumps.</li>
+<li><strong>Mixing and diverting:</strong> a mixing valve blends two
+inlets to one outlet. A diverting valve sends one inlet to one of two
+outlets.</li>
+<li><strong>Reverse-return:</strong> the first circuit supplied is the
+last one returned, so every circuit has about the same pipe length and
+the system nearly balances itself. In a <strong>direct return</strong>
+the first circuit supplied is the first returned, and needs balancing
+valves.</li>
+</ul>
+</section>
+<section id="f4-equipment" class="level3">
+<h3>Heating and cooling generating equipment</h3>
+<ul>
+<li><strong>Boilers.</strong> A <strong>high mass</strong> boiler (cast
+iron sections or a large water content) heats up slowly and holds a lot
+of heat, so it short-cycles less but needs return water warm enough to
+stop flue gas condensing in it. A <strong>low mass</strong> boiler
+(copper fin tube or stainless steel, small water content) heats up fast
+and often modulates and condenses, but needs a minimum flow through it.
+A <strong>fire tube</strong> boiler has hot flue gas in tubes surrounded
+by water. A <strong>water tube</strong> boiler has water in tubes
+surrounded by the fire. Boilers in BC are designed, registered and
+installed under the Power Engineers, Boiler, Pressure Vessel and
+Refrigeration Safety Regulation, which adopts CSA B51:24.</li>
+<li><strong>Heat pumps:</strong> air-to-water and water-to-water heat
+pumps (F1) supply low-temperature systems and chilled water.</li>
+<li><strong>Heat exchangers:</strong> a <strong>plate</strong> heat
+exchanger (stamped plates, compact, high efficiency) or a <strong>tube
+and shell</strong> exchanger separates two loops, for example a glycol
+snow-melt loop from the boiler loop.</li>
+<li><strong>Solar panels:</strong> solar thermal collectors heat a
+glycol loop that gives its heat to a storage tank through a heat
+exchanger.</li>
+</ul>
+<p><strong>Process flow diagrams</strong> (E2) show all of these, with
+their valves, sensors and controls, and are the starting point for
+understanding any hydronic plant. <strong>Controls</strong> set the
+supply temperature (often reset by outdoor temperature, so the colder
+the day the hotter the water), stage or modulate the boilers, run the
+pumps, and protect the equipment.</p>
+<figure id="fig:f4-hydronic-pfd">
+<img src="figs/f4-hydronic-pfd.svg" style="width:95.0%"
+alt="A residential hydronic system process flow diagram: boiler, air separator, expansion tank, fill valve and backflow preventer, circulator, zone valves, mixing valve to a radiant floor, and baseboard zones." />
+<figcaption aria-hidden="true">A residential hydronic system process
+flow diagram: boiler, air separator, expansion tank, fill valve and
+backflow preventer, circulator, zone valves, mixing valve to a radiant
+floor, and baseboard zones.</figcaption>
+</figure>
+</section>
+<section id="f4-select" class="level3">
+<h3>Selecting a pump</h3>
+<p><strong>Design parameters.</strong> Two numbers define the job: the
+<strong>flow</strong> the system needs and the <strong>head</strong> the
+pump must overcome at that flow.</p>
+<ul>
+<li><strong>Flow</strong> from the load and the temperature drop:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">L/s</mtext><mo>=</mo><mi>q</mi><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>×</mo><mi>Δ</mi><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\text{L/s} = q \div (c \times \Delta T)</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+in kW,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>4.19</mn></mrow><annotation encoding="application/x-tex">c = 4.19</annotation></semantics></math>
+kJ/kg·K for water, and taking 1 kg per litre.</li>
+<li><strong>Head</strong> from the friction of the longest circuit (the
+index circuit) at that flow: pipe, fittings, boiler, valves and terminal
+units, from friction charts and manufacturers’ data.</li>
+</ul>
+<p><strong>System configuration.</strong> The pump’s place in the system
+matters: pumping away from the expansion tank’s connection point keeps
+the system pressure rising across the pump and protects against
+cavitation and air problems.</p>
+<p><strong>Pump curve tables.</strong> A <strong>pump curve</strong>
+plots the head a pump makes against its flow, for each speed or impeller
+size, with efficiency and power. The <strong>system curve</strong> plots
+the head the system needs against flow, rising with about the square of
+the flow. Where the two cross is the <strong>operating point</strong>.
+Choose a pump whose curve crosses the system curve at or just above the
+design point, near its best efficiency. Check its <strong>net positive
+suction head</strong> requirement against what the system provides to
+avoid cavitation. Variable speed (ECM or VFD) circulators can follow the
+load and hold a constant or proportional pressure.</p>
+<p><strong>Sizing.</strong> An oversized pump moves too much water,
+wastes power, makes noise and erodes pipes. Size for the calculated
+duty, then verify the flow after start-up by the temperature drop or
+with a balancing valve’s flow reading.</p>
+<div class="example box">
+<p><strong>Worked example 6: pump duty.</strong> A heating system must
+deliver 30 kW with an 11 K temperature drop. The index circuit has a
+head loss of 30 kPa at the design flow. What flow and head does the pump
+need? What is the hydraulic power, and the shaft power if the pump is
+35% efficient? (Example values. Water taken as 1 kg/L and 4.19
+kJ/kg·K.)</p>
+<p>Step 1. Flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4.19</mn><mo>×</mo><mn>11</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.651</mn></mrow><annotation encoding="application/x-tex">30 \div (4.19 \times 11) = 0.651</annotation></semantics></math>
+L/s<br />
+Step 2. Head: 30 kPa at 0.65 L/s, the design point to plot on the pump
+curves<br />
+Step 3. Hydraulic power:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.000651</mn><mo>×</mo><mn>30</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>19.5</mn></mrow><annotation encoding="application/x-tex">0.000651 \times 30\,000 = 19.5</annotation></semantics></math>
+W<br />
+Step 4. Shaft power:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>19.5</mn><mo>÷</mo><mn>0.35</mn><mo>=</mo><mn>55.8</mn></mrow><annotation encoding="application/x-tex">19.5 \div 0.35 = 55.8</annotation></semantics></math>
+W</p>
+<div class="keys" data-seq="30 ÷ ( 4.19 × 11 ) ="
+data-label="flow, L/s">
+<p><strong>On the calculator: flow, L/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4.19</span>
+<span class="k">×</span> <span class="k">11</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.650900412</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4.19</span>
+<span class="k">×</span> <span class="k">11</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.650900412</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 0.65 L/s at 30 kPa, needing about 20 W
+of hydraulic power and 56 W at the shaft. A wet rotor circulator with
+its curve passing through that point is the choice.</p>
+</div>
+<figure id="fig:f4-pump-curve">
+<img src="figs/f4-pump-curve.svg" style="width:95.0%"
+alt="Pump selection: the pump curve and the system curve cross at the operating point, worked example 6." />
+<figcaption aria-hidden="true">Pump selection: the pump curve and the
+system curve cross at the operating point, worked example
+6.</figcaption>
+</figure>
+</section>
+<section id="f4-multiboiler" class="level3">
+<h3>Multi-boiler systems</h3>
+<p>Large buildings use several boilers rather than one: staging them
+matches part loads efficiently and keeps heat available if one fails.
+The <strong>piping configuration</strong> decides how the boilers share
+the flow:</p>
+<ul>
+<li><strong>Primary</strong> (parallel or series) piping: the boilers
+are piped directly into the system loop and the system pump pushes water
+through them. Simple, but each boiler’s flow depends on the system and
+on which boilers are on. Isolation valves or motorized valves close off
+boilers that are off.</li>
+<li><strong>Primary/secondary</strong> piping: a <strong>primary
+loop</strong> circulates past each boiler, and each boiler (and each
+heating zone) is a <strong>secondary loop</strong> connected to the
+primary through two <strong>closely spaced tees</strong>. Because the
+tees are close together, there is almost no pressure difference between
+them, so each loop’s pump moves only its own loop’s water. Boilers and
+zones can run independently, and a low mass boiler always gets its own
+minimum flow.</li>
+<li><strong>Low loss header</strong> (hydraulic separator): a vertical
+chamber that does the job of the closely spaced tees for the whole
+plant. The boiler pumps push water through one side and the system pumps
+draw from the other side, and the header’s low velocity also separates
+air and dirt. It is the usual arrangement with modern condensing
+boilers.</li>
+</ul>
+<p>In every case the boilers are staged or modulated by a sequencing
+control, and the lead boiler is rotated to share run hours.</p>
+<figure id="fig:f4-multiboiler">
+<img src="figs/f4-multiboiler.svg" style="width:95.0%"
+alt="Multi-boiler piping: primary, primary/secondary with closely spaced tees, and a low loss header." />
+<figcaption aria-hidden="true">Multi-boiler piping: primary,
+primary/secondary with closely spaced tees, and a low loss
+header.</figcaption>
+</figure>
+</section>
+<section id="f4-expansion" class="level3">
+<h3>Volumetric thermal expansion</h3>
+<p>Water expands as it is heated, and it is almost incompressible. In a
+closed system the expanded volume has to go somewhere, or the pressure
+rises until the relief valve opens. That is the job of the
+<strong>expansion tank</strong>.</p>
+<p><strong>Expansion coefficients.</strong> The <strong>coefficient of
+volumetric expansion</strong> gives the fraction a liquid’s volume grows
+per degree. For water it is not constant: it is small near 4°C and grows
+as the water gets hotter. So for water it is more accurate to use the
+densities at the two temperatures:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>V</mi><mo>=</mo><mi>V</mi><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ρ</mi><mrow><mi>c</mi><mi>o</mi><mi>l</mi><mi>d</mi></mrow></msub><mo>÷</mo><msub><mi>ρ</mi><mrow><mi>h</mi><mi>o</mi><mi>t</mi></mrow></msub><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta V = V \times (\rho_{cold} \div \rho_{hot} - 1)</annotation></semantics></math>.
+Glycol solutions expand more than water, so they need larger tanks.</p>
+<p><strong>Temperature difference and volume.</strong> The expansion is
+set by the <strong>system volume</strong> (boiler, pipes, terminal
+units) and the <strong>temperature rise</strong> from fill temperature
+to maximum operating temperature.</p>
+<p><strong>Operating pressure.</strong> A diaphragm tank’s air side is
+precharged to the system’s <strong>fill pressure</strong> at the tank.
+As the water expands into the tank it compresses the air, and the
+pressure rises. The tank must be big enough that the pressure at its
+maximum water content stays below the relief valve setting. With
+absolute pressures, the tank volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>t</mi></msub><mo>=</mo><mi>Δ</mi><mi>V</mi><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msub><mi>P</mi><mn>1</mn></msub><mo>÷</mo><msub><mi>P</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V_t = \Delta V \div (1 - P_1 \div P_2)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mn>1</mn></msub><annotation encoding="application/x-tex">P_1</annotation></semantics></math>
+is the fill (precharge) pressure and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>P</mi><mn>2</mn></msub><annotation encoding="application/x-tex">P_2</annotation></semantics></math>
+is the maximum allowed operating pressure at the tank.</p>
+<p><strong>Codes.</strong> The expansion tank and the relief valve are
+part of the boiler system that CSA B51 and the regulation govern, and
+the tank must carry a registration number (CRN) where the code requires
+one. Size and install them to the boiler manufacturer’s instructions and
+the engineer’s design.</p>
+<div class="example box">
+<p><strong>Worked example 7: expansion and tank size.</strong> A
+residential system holds 200 L of water, filled at 10°C and heated to
+82°C. How much does the water expand? The tank is precharged and the
+system filled to 82.7 kPa(g) (12 psi), and the pressure at the tank must
+stay at or below 186 kPa(g), safely under the 30 psi (207 kPa) relief
+valve. What tank volume is needed? (Example values. Water densities from
+CoolProp: 999.7 kg/m³ at 10°C and 970.6 kg/m³ at 82°C. Atmospheric
+pressure taken as 101.3 kPa.)</p>
+<p>Step 1. Expansion:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>999.7</mn><mo>÷</mo><mn>970.6</mn><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6.0</mn></mrow><annotation encoding="application/x-tex">200 \times (999.7 \div 970.6 - 1) = 6.0</annotation></semantics></math>
+L, about 3.0%<br />
+Step 2. Absolute pressures:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mo>=</mo><mn>82.7</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>184.0</mn></mrow><annotation encoding="application/x-tex">P_1 = 82.7 + 101.3 = 184.0</annotation></semantics></math>
+kPa,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><mn>186</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>287.3</mn></mrow><annotation encoding="application/x-tex">P_2 = 186 + 101.3 = 287.3</annotation></semantics></math>
+kPa<br />
+Step 3. Tank:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>t</mi></msub><mo>=</mo><mn>6.0</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mn>184.0</mn><mo>÷</mo><mn>287.3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>16.7</mn></mrow><annotation encoding="application/x-tex">V_t = 6.0 \div (1 - 184.0 \div 287.3) = 16.7</annotation></semantics></math>
+L</p>
+<div class="keys" data-seq="200 × ( 999.7 ÷ 970.6 − 1 ) ="
+data-label="expansion, L">
+<p><strong>On the calculator: expansion, L</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">200</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">999.7</span>
+<span class="k">÷</span> <span class="k">970.6</span> <span
+class="k">−</span> <span class="k">1</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.996290954</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">200</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">999.7</span>
+<span class="k">÷</span> <span class="k">970.6</span> <span
+class="k">−</span> <span class="k">1</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5.996290954</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the water grows by about 6 L, and the tank
+must have a total volume of at least 16.7 L. Choose the next larger tank
+in the manufacturer’s range. Set the tank’s precharge to the fill
+pressure, with the tank isolated and empty of water, before filling the
+system.</p>
+</div>
+<figure id="fig:f4-expansion">
+<img src="figs/f4-expansion.svg" style="width:95.0%"
+alt="Thermal expansion: 200 L of water at 10°C grows by 6 L at 82°C, and the diaphragm tank takes it as its air charge compresses. Worked example 7 values." />
+<figcaption aria-hidden="true">Thermal expansion: 200 L of water at 10°C
+grows by 6 L at 82°C, and the diaphragm tank takes it as its air charge
+compresses. Worked example 7 values.</figcaption>
+</figure>
+</section>
+<section id="f4-steam" class="level3">
+<h3>Low pressure steam</h3>
+<p>A <strong>low pressure steam</strong> heating system boils water in a
+boiler and sends the steam through pipes to radiators, convectors, unit
+heaters and heat exchangers. The steam gives up its latent heat as it
+condenses, and the condensate returns to the boiler. ASME Section IV,
+which CSA B51:24 calls up in BC, covers heating boilers that make steam
+at pressures up to 103 kPa (15 psi). Low pressure heating systems
+usually run at only a few kPa.</p>
+<p>Steam carries a great deal of heat per kilogram because of its latent
+heat. At 13.8 kPa(g) (2 psi) water boils at about 103.6°C and its latent
+heat is about 2247 kJ/kg.</p>
+<p>Components:</p>
+<ul>
+<li><strong>Boiler:</strong> a steam boiler with a water level in it, a
+gauge glass, a pressure gauge, a pressure control (pressuretrol) that
+cycles the burner, a manual-reset high pressure limit, and a safety
+valve.</li>
+<li><strong>Low water cutoff:</strong> stops the burner if the water
+level falls, the most important safety on a steam boiler. Many are float
+or probe type and must be blown down and tested as the manufacturer and
+the code require.</li>
+<li><strong>Supply and steam header:</strong> the boiler outlet piping
+where steam collects and is sent to the mains, piped to drop out any
+water carried over.</li>
+<li><strong>Steam traps:</strong> let condensate and air out of a
+radiator or coil while holding the steam in. Types include thermostatic
+(radiator traps), float and thermostatic, inverted bucket and
+thermodynamic traps. A failed open trap passes steam into the return,
+wasting energy. A failed closed trap floods the unit.</li>
+<li><strong>Condensate return:</strong> returns the condensate by
+gravity, or by a condensate pump where the return is below the boiler
+water line.</li>
+<li><strong>Feed tank and pump:</strong> larger systems collect
+condensate in a feed tank (receiver) and a boiler feed pump returns it
+to the boiler on a call from the level control. Make-up water replaces
+losses.</li>
+<li><strong>Ancillary equipment:</strong> vacuum breakers, main and
+radiator air vents, Hartford loop or a check valve to protect the boiler
+from losing its water to the return, and blowdown valves.</li>
+<li><strong>Water treatment:</strong> steam boilers concentrate
+dissolved solids as they boil, so they need treatment, regular blowdown
+and testing.</li>
+</ul>
+<p><strong>Codes.</strong> Steam boilers are regulated under the same BC
+regulation and CSA B51. Depending on its size and type, a boiler plant
+may need registered design, inspection, and operation by certified
+people. Check the regulation and Technical Safety BC’s requirements for
+the specific plant.</p>
+<p><strong>Process flow diagrams</strong> for a steam plant show the
+boiler, header, mains, traps, return, feed tank and pump, and the
+make-up and treatment connections. Reading one is the first step in
+troubleshooting.</p>
+<div class="example box">
+<p><strong>Worked example 8: steam for a load.</strong> A unit heater
+needs 30 kW from steam at 13.8 kPa(g). How much steam does it condense
+per hour? (Example values. Latent heat 2247 kJ/kg from CoolProp.)</p>
+<p>Step 1. Steam flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>÷</mo><mn>2247</mn><mo>=</mo><mn>0.01335</mn></mrow><annotation encoding="application/x-tex">30 \div 2247 = 0.01335</annotation></semantics></math>
+kg/s<br />
+Step 2. Per hour:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.01335</mn><mo>×</mo><mn>3600</mn><mo>=</mo><mn>48</mn></mrow><annotation encoding="application/x-tex">0.01335 \times 3600 = 48</annotation></semantics></math>
+kg/h</p>
+<div class="keys" data-seq="30 ÷ 2247 × 3600 ="
+data-label="steam, kg/h">
+<p><strong>On the calculator: steam, kg/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">2247</span> <span class="k">×</span>
+<span class="k">3600</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">48.06408545</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">÷</span> <span class="k">2247</span> <span class="k">×</span>
+<span class="k">3600</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">48.06408545</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 48 kg of steam an hour, which returns
+as about 48 L of condensate an hour. The trap on that heater must be
+sized to pass it.</p>
+</div>
+<figure id="fig:f4-steam">
+<img src="figs/f4-steam.svg" style="width:95.0%"
+alt="A low pressure steam system: boiler with low water cutoff, steam header and main, a radiator and unit heater with traps, gravity and pumped condensate return, and the feed tank. Worked example 8 values." />
+<figcaption aria-hidden="true">A low pressure steam system: boiler with
+low water cutoff, steam header and main, a radiator and unit heater with
+traps, gravity and pumped condensate return, and the feed tank. Worked
+example 8 values.</figcaption>
+</figure>
+</section>
+<section id="f4-propane" class="level3">
+<h3>Installing a propane refrigerator</h3>
+<p>A <strong>propane refrigerator</strong> (absorption refrigerator),
+used in remote cabins, camps and recreational vehicles, has no
+compressor. A small propane flame (or an electric element) heats a
+generator containing ammonia and water. Ammonia vapour boils off,
+condenses in a finned condenser at the back, and evaporates in the
+evaporator inside the cabinet with the help of hydrogen gas, which
+lowers the ammonia’s partial pressure. The ammonia vapour is then
+absorbed back into water and returns to the generator. The circulation
+is driven by heat and gravity alone.</p>
+<p>That way of working sets the installation requirements:</p>
+<ul>
+<li><strong>Manufacturer’s documentation.</strong> The installation
+manual gives the clearances, the ventilation openings, the flue
+arrangement, the gas connection and the levelling tolerance. Follow it
+exactly. Many models are certified for a specific type of installation
+(residential or recreational vehicle) only.</li>
+<li><strong>Level.</strong> The refrigerant flows by gravity, so the
+unit must be level within the manufacturer’s limit or it stops cooling
+and can be damaged.</li>
+<li><strong>Ventilation and flue.</strong> The burner needs combustion
+air and the condenser needs a flow of air behind the unit to reject
+heat. The flue gases must be vented as the manufacturer requires. Never
+block the openings.</li>
+<li><strong>Gas connection.</strong> The appliance must be certified,
+and its connection, regulator, piping and leak test must meet CSA
+B149.1, with propane storage and cylinders under CSA B149.2, done by a
+gas fitter whose certificate covers the work. In BC that is regulated
+gas work under the Gas Safety Regulation (C3).</li>
+<li><strong>Commissioning.</strong> Light the burner as the manual
+shows, check the flame and the flue, test every joint for leaks, and
+confirm that a carbon monoxide alarm is installed where the code or the
+manual requires it.</li>
+</ul>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>How does a centrifugal pump add energy to water?</li>
+<li>Why does a closed loop pump not need to lift the water to the top of
+the building?</li>
+<li>Why does adding glycol to a loop change the pump selection?</li>
+<li>Where is the operating point of a pump?</li>
+<li>What do closely spaced tees do in primary/secondary piping?</li>
+<li>A 150 L system is heated from 10°C to 82°C. About how much does the
+water expand?</li>
+<li>What does a steam trap do, and what happens if it fails open?</li>
+<li>Why must a propane refrigerator be level?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The impeller throws water outward,
+raising its velocity, and the volute turns the velocity into pressure
+(head). 2. The water going up is balanced by the water coming down. The
+pump only overcomes friction. 3. Glycol has a lower specific heat and a
+higher viscosity, so it needs more flow and more head for the same heat.
+4. Where the pump curve crosses the system curve. 5. They hydraulically
+separate the loops, so each pump moves only its own loop’s water. 6.
+About 3%:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mo>×</mo><mn>0.03</mn><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">150 \times 0.03 = 4.5</annotation></semantics></math>
+L. 7. It lets condensate and air out and holds steam in. Failed open, it
+passes live steam into the return. 8. Its refrigerant circulates by
+gravity, so it stops cooling if it is not level.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> For F1, know the psychrometric chart
+scales and processes, mixing outside and return air, coil load from
+enthalpy, SHR, the fan laws, U = 1/RSI and conduction loss, infiltration
+loss, internal gains, heat pump types and COP, the balance point, system
+configurations and two and three pipe VRF. For F2, know why and how each
+defrost method works, especially electric and three pipe hot gas
+defrost. For F4, know centrifugal pumps, pump and system curves, flow
+from load and ΔT, primary/secondary and low loss headers, thermal
+expansion and tank sizing, low pressure steam components and traps, and
+the propane refrigerator’s installation needs.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-e.html">← Line E · Apply electrical concepts</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

@@ -165,3 +165,81 @@ safety device	A device that must be proven before equipment may run and stops it
 schematic diagram	A wiring diagram showing components where they sit and the wires between their terminals.
 spare capacity	Extra I/O or space left in a controller for changes and future points.
 zone valve	A motorized valve that opens to send heating water to one zone.
+psychrometric chart	A chart of the properties of moist air at one pressure, used to find a state point and plot processes.
+dry bulb	Air temperature read by an ordinary thermometer.
+wet bulb	The temperature read by a thermometer with a wet wick in moving air. It is lower than dry bulb unless the air is saturated.
+specific volume	The volume of air per kilogram of dry air, in cubic metres per kilogram.
+state point	The point on the psychrometric chart fixed by two properties of the air. Every other property can be read from it.
+sensible heat ratio	The sensible load divided by the total load.
+coil process line	The line on the psychrometric chart from the air entering a coil to the air leaving it.
+apparatus dew point	The effective surface temperature of a wet cooling coil, on the saturation line.
+bypass factor	The fraction of air that acts as if it passed through a coil without touching it.
+outdoor air fraction	The share of outdoor air in the mixed air entering a coil.
+central fan system	An air handling unit that serves many spaces through ducts.
+supply fan	The fan that pushes conditioned air into the supply ducts.
+return fan	A fan that draws air back from the spaces to the air handler or relief.
+economizer	Dampers and controls that use cool outdoor air for free cooling.
+static pressure	The pressure air exerts outward on the duct walls, apart from its motion.
+fan laws	Rules for one fan in one system: airflow with speed, pressure with speed squared, power with speed cubed.
+heat gain	Heat entering a space that must be removed to hold it cool.
+heat loss	Heat leaving a space that must be replaced to hold it warm.
+U-value	The rate of heat flow through an assembly per square metre per kelvin. It is 1 divided by the RSI.
+RSI	The metric thermal resistance of an assembly, in square metres kelvin per watt.
+infiltration	Outdoor air leaking into a building through cracks and openings.
+ventilation load	The heating or cooling needed to bring outdoor ventilation air to indoor conditions.
+internal gain	Heat given off inside a space by people, lights, appliances and processes.
+coefficient of performance	Heat or cooling delivered divided by the energy input.
+balance point	The outdoor temperature at which a heat pump's capacity equals the building's heat loss.
+dual fuel	A heat pump with a gas furnace as the second stage of heat.
+rooftop unit	A packaged heating and cooling unit installed on a roof curb.
+variable refrigerant flow (VRF)	A system with one outdoor unit serving many indoor units, each with its own electronic expansion valve, on one refrigerant network.
+branch box	A VRF valve box that connects each indoor unit to the right gas line for cooling or heating.
+Y-pipe	A manufactured fitting that splits VRF refrigerant lines into branches.
+refnet joint	Another name for a VRF branch fitting or Y-pipe.
+frost	Ice that forms on a coil surface below 0 degrees and below the air's dew point.
+defrost cycle	The period during which frost is removed from an evaporator.
+off-cycle defrost	Defrost by stopping refrigeration and letting box air above freezing melt the frost.
+supplementary heat defrost	Defrost that adds heat from water, brine, electric heaters or hot gas.
+water defrost	Defrost by spraying or flooding water over a stopped coil.
+brine spray	A brine sprayed over a running coil that absorbs moisture so frost does not form.
+electric defrost	Defrost by electric heaters in the coil, pan and drain.
+hot gas defrost	Defrost by passing hot discharge gas through the evaporator.
+reverse-cycle defrost	Hot gas defrost made by reversing the cycle so the evaporator acts as the condenser.
+three pipe defrost	Hot gas defrost on a multi-evaporator system with a separate hot gas line to each evaporator.
+defrost termination	The control that ends defrost when the coil is clear.
+fan delay	A control that keeps evaporator fans off after defrost until the coil is cold again.
+drain line heater	A heater on a condensate drain in a cold space so the water does not freeze.
+hydronic	Heating or cooling by water or a water solution circulated in pipes.
+centrifugal pump	A pump that spins an impeller to throw liquid outward and turn the velocity into pressure.
+impeller	The rotating vaned wheel of a centrifugal pump.
+volute	The spiral casing of a centrifugal pump that turns velocity into pressure.
+head	Pressure expressed as a height of liquid, or the pressure a pump adds.
+pump curve	A graph of the head a pump makes against its flow.
+system curve	A graph of the head a system needs against its flow.
+operating point	Where the pump curve crosses the system curve.
+net positive suction head	The pressure margin above boiling at a pump inlet needed to avoid cavitation.
+hydrostatic pressure	The pressure from the weight of a liquid, about 9.8 kPa per metre of water.
+specific gravity	The density of a liquid compared with water.
+specific heat	The heat needed to raise one kilogram of a substance by one kelvin.
+glycol	An antifreeze added to water loops that could freeze.
+expansion tank	A tank that takes up the expansion of water as it heats in a closed system.
+fill pressure	The pressure a hydronic system is filled to cold, set to keep the top of the system above atmospheric pressure.
+air separator	A chamber that slows water so air comes out of it and can be vented.
+air vent	A valve that lets air out of a high point or a separator.
+mixing valve	A valve that blends hot supply and cooler return to a lower supply temperature.
+zone header	A manifold that distributes water to several zones.
+reverse return	Piping in which the first circuit supplied is the last returned, so circuit lengths are about equal.
+primary loop	The main circulating loop in primary and secondary piping.
+secondary loop	A loop with its own pump connected to the primary through closely spaced tees.
+closely spaced tees	Two tees close together on a primary loop so a secondary loop is hydraulically separate.
+low loss header	A vertical chamber that hydraulically separates boiler pumps from system pumps.
+high mass boiler	A boiler with a large water content and heavy construction that heats up slowly.
+low mass boiler	A boiler with a small water content that heats up fast and needs a minimum flow.
+fire tube	A boiler with hot flue gas in tubes surrounded by water.
+water tube	A boiler with water in tubes surrounded by the fire.
+coefficient of expansion	The fraction a material's length or volume grows per degree of temperature rise.
+low pressure steam	Steam heating at pressures up to 103 kPa, or 15 psi.
+steam trap	A device that lets condensate and air out while holding steam in.
+condensate return	The piping that returns condensed steam to the boiler.
+feed water	Water fed into a boiler to replace what has left it.
+absorption refrigerator	A refrigerator driven by heat that circulates ammonia, water and hydrogen with no compressor.

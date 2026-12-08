@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>Room heat loss and internal gains, worked example 3</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Where the load comes from (worked example 3)</text>
+<text x="200" y="102" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1A1512">Wall 30 m², RSI 3.5</text>
+<rect x="210" y="80" width="150.85714285714286" height="34" rx="3" fill="#1A1512" stroke="#1A1512" stroke-width="1"/>
+<text x="370.8571428571429" y="103" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">240 W</text>
+<text x="200" y="158" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1A1512">Window 4 m², U 1.6</text>
+<rect x="210" y="136" width="112.64" height="34" rx="3" fill="#16338C" stroke="#1A1512" stroke-width="1"/>
+<text x="332.64" y="159" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">179 W</text>
+<text x="200" y="214" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1A1512">Infiltration 20 L/s</text>
+<rect x="210" y="192" width="425.92" height="34" rx="3" fill="#D2181F" stroke="#1A1512" stroke-width="1"/>
+<text x="645.9200000000001" y="215" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">678 W</text>
+<text x="210" y="262" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Heat loss at ΔT 28 K: 1097 W</text>
+<rect x="40" y="290" width="640" height="70" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="60" y="318" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Summer internal gains:</text>
+<text x="60" y="342" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">4 people × 75 W sensible = 300 W, × 55 W latent = 220 W, lights 300 W (example table values)</text>
+</svg>
