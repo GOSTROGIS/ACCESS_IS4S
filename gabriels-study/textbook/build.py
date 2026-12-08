@@ -9,6 +9,7 @@ heading starts a chapter (one line of the program outline). Figures: level<N>/fi
 Outputs in level<N>/: index.html, line-<x>.html, book-print.html, the PDF and the DOCX.
 """
 import argparse, glob, html, json, re, subprocess, sys, shutil, tempfile
+from decimal import Decimal, ROUND_HALF_UP
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -196,7 +197,8 @@ def key_errors(name, blocks, cache):
             except ValueError:
                 errs.append(f'{name}: {mname} display "{r["main"]}" for "{seq}" is not a number')
                 continue
-            if abs(round(v, dp) - float(a)) > 10 ** -dp / 2 + 1e-12:
+            q = Decimal(repr(v)).quantize(Decimal(1).scaleb(-dp), rounding=ROUND_HALF_UP)
+            if q != Decimal(a).quantize(Decimal(1).scaleb(-dp)):
                 errs.append(f'{name}: "{seq}" gives {r["main"]} on the {mname}, the text says {ans}')
     return errs
 
