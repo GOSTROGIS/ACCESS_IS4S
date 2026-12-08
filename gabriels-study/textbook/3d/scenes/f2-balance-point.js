@@ -58,7 +58,7 @@ export default function (ctx) {
     g.textAlign = 'center'; g.fillText('suction (evaporating) temperature, C', (L + R) / 2, B + H * 0.11);
     g.save(); g.translate(W * 0.035, (T + B) / 2); g.rotate(-Math.PI / 2); g.fillText('capacity, kW (example)', 0, 0); g.restore();
     g.font = 'bold ' + Math.round(H * 0.05) + 'px Arial'; g.textAlign = 'left'; g.fillText('Where compressor meets evaporator', L, H * 0.08);
-    const line = (f, col, lw, dash) => { g.strokeStyle = col; g.lineWidth = lw; g.setLineDash(dash || []); g.beginPath(); g.moveTo(xx(TMIN), yy(f(TMIN))); g.lineTo(xx(TMAX), yy(f(TMAX))); g.stroke(); g.setLineDash([]); };
+    const line = (f, col, lw, dash) => { g.save(); g.beginPath(); g.rect(L, T, R - L, B - T); g.clip(); g.strokeStyle = col; g.lineWidth = lw; g.setLineDash(dash || []); g.beginPath(); g.moveTo(xx(TMIN), yy(f(TMIN))); g.lineTo(xx(TMAX), yy(f(TMAX))); g.stroke(); g.setLineDash([]); g.restore(); };
     line(Qc, hx(0xd2181f), 5);
     if (Math.abs(ua - 0.6) > 0.01) line(te => Qe(0.6, te), hx(0x625d58), 2.5, [12, 8]);
     line(te => Qe(ua, te), hx(0x16338c), 5);
@@ -67,7 +67,7 @@ export default function (ctx) {
     g.fillStyle = hx(0xffbc00); g.beginPath(); g.arc(xx(b.te), yy(b.q), H * 0.022, 0, Math.PI * 2); g.fill(); g.strokeStyle = hx(0x1a1a1a); g.lineWidth = 3; g.stroke();
     g.font = Math.round(H * 0.042) + 'px Arial';
     g.fillStyle = hx(0xd2181f); g.textAlign = 'left'; g.fillText('compressor', xx(-19.5), yy(Qc(-19.5)) + H * 0.06);
-    g.fillStyle = hx(0x16338c); g.fillText(Math.abs(ua - 0.6) > 0.01 ? 'evaporator (this size)' : 'evaporator', xx(-19.5), yy(Qe(ua, -19.5)) + (ua < 0.45 ? H * 0.06 : -H * 0.03));
+    g.fillStyle = hx(0x16338c); const ex = ua > 0.45 ? -10 : -19.5; g.fillText(Math.abs(ua - 0.6) > 0.01 ? 'evaporator (this size)' : 'evaporator', xx(ex) + W * 0.015, yy(Qe(ua, ex)) - H * 0.005);
     if (Math.abs(ua - 0.6) > 0.01) { g.fillStyle = hx(0x625d58); g.textAlign = 'left'; g.fillText('matched evaporator', xx(-3) + W * 0.015, yy(Qe(0.6, -3)) + H * 0.01); }
     g.fillStyle = hx(0x1a1a1a); g.textAlign = 'left'; g.fillText('balance point', xx(b.te) + W * 0.02, yy(b.q) - H * 0.03);
     chart.material.map.needsUpdate = true;
