@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>A thermocouple holds a pilot valve open and a thermopile powers a millivolt gas valve</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Millivolt power from flame heat</text>
+<rect x="30" y="54" width="330" height="350" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="195" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">Thermocouple</text>
+<path d="M 110 210 Q 90 170 110 130 Q 120 160 130 140 Q 140 180 120 210 Z" stroke="#D2181F" stroke-width="2" fill="#FFEBB2"/>
+<line x1="130" y1="150" x2="230" y2="150" stroke="#D2181F" stroke-width="3"/>
+<line x1="130" y1="156" x2="230" y2="156" stroke="#16338C" stroke-width="3"/>
+<circle cx="130" cy="153" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="180" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">hot junction in the flame</text>
+<rect x="240" y="140" width="90" height="70" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="285" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">pilot magnet</text>
+<text x="285" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">(safety)</text>
+<text x="48" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Two different metals joined.</text>
+<text x="48" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Heat at the hot junction makes</text>
+<text x="48" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">a small voltage, tens of mV.</text>
+<text x="48" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Holds the pilot safety magnet</text>
+<text x="48" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">open while the pilot burns.</text>
+<text x="48" y="370" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">Test with a millivolt meter</text>
+<text x="48" y="388" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">open circuit and under load.</text>
+<rect x="375" y="54" width="330" height="350" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="540" y="82" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#1A1512">Thermopile</text>
+<path d="M 455 210 Q 435 170 455 130 Q 465 160 475 140 Q 485 180 465 210 Z" stroke="#D2181F" stroke-width="2" fill="#FFEBB2"/>
+<line x1="475" y1="150" x2="575" y2="150" stroke="#D2181F" stroke-width="3"/>
+<line x1="475" y1="156" x2="575" y2="156" stroke="#16338C" stroke-width="3"/>
+<line x1="475" y1="164" x2="575" y2="164" stroke="#D2181F" stroke-width="3"/>
+<line x1="475" y1="170" x2="575" y2="170" stroke="#16338C" stroke-width="3"/>
+<line x1="475" y1="178" x2="575" y2="178" stroke="#D2181F" stroke-width="3"/>
+<line x1="475" y1="184" x2="575" y2="184" stroke="#16338C" stroke-width="3"/>
+<line x1="475" y1="192" x2="575" y2="192" stroke="#D2181F" stroke-width="3"/>
+<line x1="475" y1="198" x2="575" y2="198" stroke="#16338C" stroke-width="3"/>
+<circle cx="475" cy="153" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="525" y="128" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">hot junction in the flame</text>
+<rect x="585" y="140" width="90" height="70" rx="6" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="630" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">mV gas valve</text>
+<text x="630" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">+ thermostat</text>
+<text x="393" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Many thermocouples in series.</text>
+<text x="393" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Hundreds of mV, enough to</text>
+<text x="393" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">operate a millivolt gas valve</text>
+<text x="393" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">through a millivolt thermostat.</text>
+<text x="393" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">No outside power needed.</text>
+<text x="393" y="370" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">Test with a millivolt meter</text>
+<text x="393" y="388" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">open circuit and under load.</text>
+</svg>

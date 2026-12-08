@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>Resistance against temperature for an NTC thermistor, a PTC thermistor and a platinum RTD</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Temperature sensors: how resistance changes</text>
+<line x1="90" y1="340" x2="650" y2="340" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="340" x2="90" y2="70" stroke="#1A1512" stroke-width="2"/>
+<text x="370.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">temperature (rises to the right)</text>
+<text x="40" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">resistance</text>
+<path d="M 90.0 83.5 L 108.7 114.2 L 127.3 141.0 L 146.0 164.4 L 164.7 184.9 L 183.3 202.8 L 202.0 218.4 L 220.7 232.1 L 239.3 244.0 L 258.0 254.4 L 276.7 263.5 L 295.3 271.5 L 314.0 278.4 L 332.7 284.5 L 351.3 289.8 L 370.0 294.4 L 388.7 298.5 L 407.3 302.0 L 426.0 305.1 L 444.7 307.8 L 463.3 310.2 L 482.0 312.2 L 500.7 314.0 L 519.3 315.6 L 538.0 317.0 L 556.7 318.2 L 575.3 319.2 L 594.0 320.2 L 612.7 321.0 L 631.3 321.7 L 650.0 322.3" stroke="#16338C" stroke-width="4" fill="none"/>
+<text x="141.11111111111111" y="91.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">NTC: resistance falls as it warms</text>
+<path d="M 90.0 318.4 L 338.9 313.0 L 432.2 304.9 L 475.8 232.0 L 500.7 110.5 L 525.6 83.5" stroke="#D2181F" stroke-width="4" fill="none"/>
+<text x="533.5555555555555" y="87.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#D2181F">PTC: jumps</text>
+<text x="533.5555555555555" y="103.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#D2181F">when warm</text>
+<path d="M 90.0 245.5 L 650.0 191.5" stroke="#FFBC00" stroke-width="4" fill="none"/>
+<text x="646.0" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#8A6400">RTD (Pt100): steady, nearly straight rise</text>
+<text x="360" y="404" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Shapes only, not to scale. Use the manufacturer table for the actual sensor.</text>
+</svg>

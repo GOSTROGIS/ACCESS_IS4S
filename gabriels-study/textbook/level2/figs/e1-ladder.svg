@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>A three rung ladder diagram for a freezer condensing unit</title><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Ladder logic: each rung is one condition and one output</text>
+<line x1="60" y1="60" x2="60" y2="380" stroke="#1A1512" stroke-width="4"/>
+<line x1="660" y1="60" x2="660" y2="380" stroke="#1A1512" stroke-width="4"/>
+<text x="60" y="54" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">L1</text>
+<text x="660" y="54" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">L2</text>
+<line x1="60" y1="110" x2="120" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="120" y1="96" x2="120" y2="124" stroke="#1A1512" stroke-width="2"/>
+<line x1="138" y1="96" x2="138" y2="124" stroke="#1A1512" stroke-width="2"/>
+<text x="129" y="88" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">TSTAT</text>
+<line x1="138" y1="110" x2="198" y2="110" stroke="#1A1512" stroke-width="2"/>
+<line x1="198" y1="96" x2="198" y2="124" stroke="#1A1512" stroke-width="2"/>
+<line x1="216" y1="96" x2="216" y2="124" stroke="#1A1512" stroke-width="2"/>
+<line x1="194" y1="124" x2="220" y2="96" stroke="#1A1512" stroke-width="2"/>
+<text x="207" y="88" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">DEFROST</text>
+<line x1="216" y1="110" x2="560" y2="110" stroke="#1A1512" stroke-width="2"/>
+<circle cx="576" cy="110" r="16" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="576" y="86" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">LLS</text>
+<line x1="592" y1="110" x2="660" y2="110" stroke="#1A1512" stroke-width="2"/>
+<text x="80" y="146" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Box thermostat calls and no defrost: liquid solenoid opens</text>
+<line x1="60" y1="220" x2="120" y2="220" stroke="#1A1512" stroke-width="2"/>
+<line x1="120" y1="206" x2="120" y2="234" stroke="#1A1512" stroke-width="2"/>
+<line x1="138" y1="206" x2="138" y2="234" stroke="#1A1512" stroke-width="2"/>
+<text x="129" y="198" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">LP</text>
+<line x1="138" y1="220" x2="198" y2="220" stroke="#1A1512" stroke-width="2"/>
+<line x1="198" y1="206" x2="198" y2="234" stroke="#1A1512" stroke-width="2"/>
+<line x1="216" y1="206" x2="216" y2="234" stroke="#1A1512" stroke-width="2"/>
+<text x="207" y="198" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">HP</text>
+<line x1="216" y1="220" x2="276" y2="220" stroke="#1A1512" stroke-width="2"/>
+<line x1="276" y1="206" x2="276" y2="234" stroke="#1A1512" stroke-width="2"/>
+<line x1="294" y1="206" x2="294" y2="234" stroke="#1A1512" stroke-width="2"/>
+<text x="285" y="198" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">OIL</text>
+<line x1="294" y1="220" x2="560" y2="220" stroke="#1A1512" stroke-width="2"/>
+<circle cx="576" cy="220" r="16" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="576" y="196" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">C</text>
+<line x1="592" y1="220" x2="660" y2="220" stroke="#1A1512" stroke-width="2"/>
+<text x="80" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Low pressure closed, high pressure and oil safety OK: compressor</text>
+<line x1="60" y1="330" x2="120" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="120" y1="316" x2="120" y2="344" stroke="#1A1512" stroke-width="2"/>
+<line x1="138" y1="316" x2="138" y2="344" stroke="#1A1512" stroke-width="2"/>
+<text x="129" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">DEFROST</text>
+<line x1="138" y1="330" x2="198" y2="330" stroke="#1A1512" stroke-width="2"/>
+<line x1="198" y1="316" x2="198" y2="344" stroke="#1A1512" stroke-width="2"/>
+<line x1="216" y1="316" x2="216" y2="344" stroke="#1A1512" stroke-width="2"/>
+<line x1="194" y1="344" x2="220" y2="316" stroke="#1A1512" stroke-width="2"/>
+<text x="207" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">DTFD</text>
+<line x1="216" y1="330" x2="560" y2="330" stroke="#1A1512" stroke-width="2"/>
+<circle cx="576" cy="330" r="16" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="576" y="306" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">HTR</text>
+<line x1="592" y1="330" x2="660" y2="330" stroke="#1A1512" stroke-width="2"/>
+<text x="80" y="366" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Timer in defrost and termination not reached: heaters on</text>
+<text x="360" y="404" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Open contact symbol = normally open. Slashed contact = normally closed. Circle = output (coil).</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Sizing a control transformer by adding the VA of every load on the secondary</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Sizing a 24 V control transformer</text>
+<rect x="40" y="80" width="200" height="200" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<path d="M 100 110 a 11 11 0 0 1 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 180 110 a 11 11 0 0 0 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 100 132 a 11 11 0 0 1 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 180 132 a 11 11 0 0 0 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 100 154 a 11 11 0 0 1 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 180 154 a 11 11 0 0 0 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 100 176 a 11 11 0 0 1 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<path d="M 180 176 a 11 11 0 0 0 0 22" stroke="#1A1512" stroke-width="2" fill="none"/>
+<line x1="136" y1="104" x2="136" y2="204" stroke="#1A1512" stroke-width="2"/>
+<line x1="144" y1="104" x2="144" y2="204" stroke="#1A1512" stroke-width="2"/>
+<text x="80" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1A1512">120 V</text>
+<text x="200" y="98" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">24 V</text>
+<text x="140" y="240" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#D2181F">nameplate 40 VA</text>
+<text x="140" y="260" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Class 2</text>
+<rect x="270" y="70" width="420" height="220" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="290" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Load on the 24 V secondary</text>
+<text x="290" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Contactor coil (hold)</text>
+<text x="660" y="128" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#1A1512">8 VA</text>
+<text x="290" y="158" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Liquid line solenoid</text>
+<text x="660" y="158" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#1A1512">10 VA</text>
+<text x="290" y="188" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Fan relay</text>
+<text x="660" y="188" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#1A1512">5 VA</text>
+<text x="290" y="218" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Thermostat</text>
+<text x="660" y="218" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#1A1512">3 VA</text>
+<line x1="290" y1="244" x2="670" y2="244" stroke="#1A1512" stroke-width="1"/>
+<text x="290" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">Total</text>
+<text x="660" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="end" font-weight="bold" fill="#1A1512">26 VA</text>
+<rect x="40" y="310" width="650" height="76" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="54" y="334" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Choose the next standard size above the total, with margin for inrush: here 40 VA.</text>
+<text x="54" y="352" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Secondary current = VA / V = 40 / 24 = 1.67 A.  Primary current = 40 / 120 = 0.33 A.</text>
+<text x="54" y="370" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Example coil values. Read the real VA from each coil or data sheet.</text>
+</svg>
