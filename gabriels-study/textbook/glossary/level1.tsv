@@ -478,3 +478,5 @@ low-voltage protection	Protection that stops a motor from restarting by itself a
 manual starter	A hand-operated motor switch with horsepower-rated contacts and a thermal overload, such as a toggle or push-button starter.
 melting alloy relay	A thermal overload relay, also called a solder pot relay, in which the heater melts solder and frees a ratchet wheel to trip the normally closed contact open.
 overload relay	The part of a motor starter that senses too much motor current for too long and opens a normally closed contact in the control circuit.
+two-wattmeter method	Measuring three phase power with two wattmeters, current coils in two lines and potential coils to the third line. Total power is the sum of the two readings.
+wattmeter	An instrument that measures true power, with a current coil in series with the load and a potential coil across the voltage.
