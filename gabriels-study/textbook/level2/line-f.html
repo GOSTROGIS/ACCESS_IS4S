@@ -183,29 +183,236 @@ straight line joining them, closer to the stream with more air.</li>
 enters a coil at 26°C and 50% RH (point A) and leaves at 13°C and 90% RH
 (point B). Find the total, sensible and latent cooling and the water
 removed.</p>
-<p>Step 1. From the chart: at A,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>53.0</mn></mrow><annotation encoding="application/x-tex">h = 53.0</annotation></semantics></math>
+<p>Step 1. From the chart (CoolProp values): at A,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>53.02</mn></mrow><annotation encoding="application/x-tex">h = 53.02</annotation></semantics></math>
 kJ/kg,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>10.54</mn></mrow><annotation encoding="application/x-tex">W = 10.54</annotation></semantics></math>
 g/kg,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0.862</mn></mrow><annotation encoding="application/x-tex">v = 0.862</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0.8615</mn></mrow><annotation encoding="application/x-tex">v = 0.8615</annotation></semantics></math>
 m³/kg. At B,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>34.3</mn></mrow><annotation encoding="application/x-tex">h = 34.3</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>34.33</mn></mrow><annotation encoding="application/x-tex">h = 34.33</annotation></semantics></math>
 kJ/kg,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>8.42</mn></mrow><annotation encoding="application/x-tex">W = 8.42</annotation></semantics></math>
 g/kg.<br />
 Step 2. Mass of dry air:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m</mtext><mn>3</mn></msup><mi>/</mi><mtext mathvariant="normal">s</mtext><mo>÷</mo><mn>0.862</mn><mo>=</mo><mn>1.16</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">1.0\ \text{m}^3/\text{s} \div 0.862 = 1.16\ \text{kg/s}</annotation></semantics></math><br />
-Step 3. Total:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.0</mn><mo>−</mo><mn>34.3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>21.7</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (53.0 - 34.3) = 21.7\ \text{kW}</annotation></semantics></math><br />
-Step 4. Sensible part (cooling to 13°C at A’s moisture content,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>39.7</mn></mrow><annotation encoding="application/x-tex">h = 39.7</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m</mtext><mn>3</mn></msup><mi>/</mi><mtext mathvariant="normal">s</mtext><mo>÷</mo><mn>0.8615</mn><mo>=</mo><mn>1.1608</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">1.0\ \text{m}^3/\text{s} \div 0.8615 = 1.1608\ \text{kg/s}</annotation></semantics></math></p>
+<div class="keys" data-seq="1 ÷ .8615 =" data-label="mass of dry air">
+<p><strong>On the calculator: mass of dry air</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1</span> <span
+class="k">÷</span> <span class="k">.8615</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.160766106</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1</span> <span
+class="k">÷</span> <span class="k">0.8615</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.160766106</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1608</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.02</mn><mo>−</mo><mn>34.33</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>21.7</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.1608 \times (53.02 - 34.33) = 21.7\ \text{kW}</annotation></semantics></math></p>
+<div class="keys" data-seq="1.1608 × ( 53.02 − 34.33 ) ="
+data-label="total cooling">
+<p><strong>On the calculator: total cooling</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">53.02</span>
+<span class="k">−</span> <span class="k">34.33</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21.695352</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">53.02</span>
+<span class="k">−</span> <span class="k">34.33</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21.695352</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 4. Sensible part (cooling to 13°C at A’s moisture content,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>39.68</mn></mrow><annotation encoding="application/x-tex">h = 39.68</annotation></semantics></math>
 kJ/kg):
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.0</mn><mo>−</mo><mn>39.7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15.5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (53.0 - 39.7) = 15.5\ \text{kW}</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1608</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.02</mn><mo>−</mo><mn>39.68</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15.5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.1608 \times (53.02 - 39.68) = 15.5\ \text{kW}</annotation></semantics></math>.
 Latent part:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>21.7</mn><mo>−</mo><mn>15.5</mn><mo>=</mo><mn>6.2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">21.7 - 15.5 = 6.2\ \text{kW}</annotation></semantics></math><br />
-Step 5. Water removed:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>10.54</mn><mo>−</mo><mn>8.42</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>1000</mn><mo>×</mo><mn>3600</mn><mo>=</mo><mn>8.9</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/h</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (10.54 - 8.42) \div 1000 \times 3600 = 8.9\ \text{kg/h}</annotation></semantics></math></p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>21.7</mn><mo>−</mo><mn>15.5</mn><mo>=</mo><mn>6.2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">21.7 - 15.5 = 6.2\ \text{kW}</annotation></semantics></math></p>
+<div class="keys" data-seq="1.1608 × ( 53.02 − 39.68 ) ="
+data-label="sensible cooling">
+<p><strong>On the calculator: sensible cooling</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">53.02</span>
+<span class="k">−</span> <span class="k">39.68</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15.485072</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">53.02</span>
+<span class="k">−</span> <span class="k">39.68</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15.485072</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="21.7 − 15.5 =" data-label="latent cooling">
+<p><strong>On the calculator: latent cooling</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">21.7</span> <span
+class="k">−</span> <span class="k">15.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.2</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">21.7</span> <span
+class="k">−</span> <span class="k">15.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.2</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 5. Water removed:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.1608</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>10.54</mn><mo>−</mo><mn>8.42</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>1000</mn><mo>×</mo><mn>3600</mn><mo>=</mo><mn>8.9</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/h</mtext></mrow><annotation encoding="application/x-tex">1.1608 \times (10.54 - 8.42) \div 1000 \times 3600 = 8.9\ \text{kg/h}</annotation></semantics></math></p>
+<div class="keys" data-seq="1.1608 × ( 10.54 − 8.42 ) ÷ 1000 × 3600 ="
+data-label="water removed in kg/h">
+<p><strong>On the calculator: water removed in kg/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">10.54</span>
+<span class="k">−</span> <span class="k">8.42</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">1000</span>
+<span class="k">×</span> <span class="k">3600</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.8592256</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.1608</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">10.54</span>
+<span class="k">−</span> <span class="k">8.42</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">1000</span>
+<span class="k">×</span> <span class="k">3600</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.8592256</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="15.5 ÷ 21.7 ="
+data-label="sensible heat ratio">
+<p><strong>On the calculator: sensible heat ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">15.5</span> <span
+class="k">÷</span> <span class="k">21.7</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.714285714</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">15.5</span> <span
+class="k">÷</span> <span class="k">21.7</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.714285714</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> about 21.7 kW total, 15.5 kW sensible, 6.2
 kW latent, and about 8.9 L of condensate per hour. The <strong>sensible
 heat ratio</strong> is
@@ -260,6 +467,134 @@ in. w.c.<br />
 Power:
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.75</mn><mo>×</mo><msup><mn>1.25</mn><mn>3</mn></msup><mo>=</mo><mn>1.46</mn></mrow><annotation encoding="application/x-tex">0.75 \times 1.25^3 = 1.46</annotation></semantics></math>
 hp</p>
+<div class="keys" data-seq="1000 ÷ 800 =" data-label="speed ratio">
+<p><strong>On the calculator: speed ratio</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">÷</span> <span class="k">800</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.25</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">÷</span> <span class="k">800</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.25</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="2000 × 1.25 =" data-label="new airflow">
+<p><strong>On the calculator: new airflow</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2000</span> <span
+class="k">×</span> <span class="k">1.25</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2500.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2000</span> <span
+class="k">×</span> <span class="k">1.25</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2’500.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq=".5 × 1.25 x² =" data-label="new pressure">
+<p><strong>On the calculator: new pressure</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.5</span> <span
+class="k">×</span> <span class="k">1.25</span> <span class="k">x²</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.78125</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.5</span> <span
+class="k">×</span> <span class="k">1.25</span> <span class="k">x²</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.78125</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq=".75 × 1.25 x³ =" data-label="new power">
+<p><strong>On the calculator: new power</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.75</span> <span
+class="k">×</span> <span class="k">1.25</span> <span
+class="k">2nd</span> <span class="k">x³</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.46484375</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.75</span> <span
+class="k">×</span> <span class="k">1.25</span> <span class="k">x³</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.46484375</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> 2500 cfm, 0.78 in. w.c. and 1.46 hp. A 25%
 speed increase nearly doubles the power, so check the motor before you
 change a pulley.</p>
@@ -349,6 +684,34 @@ K-factor of 0.8 ft². The average velocity measured as the manufacturer
 specifies is 450 fpm. What is the airflow?</p>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>450</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">Q = 0.8 \times 450 = 360</annotation></semantics></math>
 cfm</p>
+<div class="keys" data-seq=".8 × 450 =" data-label="airflow">
+<p><strong>On the calculator: airflow</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.8</span> <span
+class="k">×</span> <span class="k">450</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">360.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.8</span> <span
+class="k">×</span> <span class="k">450</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">360.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> 360 cfm.</p>
 </div>
 </section>
@@ -447,6 +810,44 @@ and sometimes moisture, around on its surface.</figcaption>
 air is −10°C and room exhaust is 21°C. The HRV has a sensible
 effectiveness of 70%. What temperature does the fresh air reach?</p>
 <p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>s</mi><mi>u</mi><mi>p</mi><mi>p</mi><mi>l</mi><mi>y</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>0.70</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>21</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>0.70</mn><mo>×</mo><mn>31</mn><mo>=</mo><mn>11.7</mn><mi>°</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">T_{supply} = -10 + 0.70 \times (21 - (-10)) = -10 + 0.70 \times 31 = 11.7°C</annotation></semantics></math></p>
+<div class="keys" data-seq="10 +⇄− + .7 × ( 21 + 10 ) ="
+data-label="supply temperature">
+<p><strong>On the calculator: supply temperature</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">+⇄−</span> <span class="k">+</span> <span class="k">.7</span>
+<span class="k">×</span> <span class="k">(</span> <span
+class="k">21</span> <span class="k">+</span> <span class="k">10</span>
+<span class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">11.7</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">+/−</span> <span
+class="k">10</span> <span class="k">+</span> <span class="k">0.7</span>
+<span class="k">×</span> <span class="k">(</span> <span
+class="k">21</span> <span class="k">+</span> <span class="k">10</span>
+<span class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">11.7</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> about 11.7°C. The heating system only has to
 warm the fresh air the rest of the way.</p>
 </div>
@@ -608,12 +1009,182 @@ Heat of compression:
 COP:
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.8</mn><mo>÷</mo><mn>45.6</mn><mo>=</mo><mn>2.23</mn></mrow><annotation encoding="application/x-tex">101.8 \div 45.6 = 2.23</annotation></semantics></math><br />
 Mass flow:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>÷</mo><mn>101.8</mn><mo>=</mo><mn>0.049</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">5 \div 101.8 = 0.049\ \text{kg/s}</annotation></semantics></math><br />
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>÷</mo><mn>101.8</mn><mo>=</mo><mn>0.0491</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">5 \div 101.8 = 0.0491\ \text{kg/s}</annotation></semantics></math><br />
 Condenser load:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.049</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>101.8</mn><mo>+</mo><mn>45.6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.049</mn><mo>×</mo><mn>147.4</mn><mo>=</mo><mn>7.24</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">0.049 \times (101.8 + 45.6) = 0.049 \times 147.4 = 7.24\ \text{kW}</annotation></semantics></math></p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0491</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>101.8</mn><mo>+</mo><mn>45.6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0491</mn><mo>×</mo><mn>147.4</mn><mo>=</mo><mn>7.24</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">0.0491 \times (101.8 + 45.6) = 0.0491 \times 147.4 = 7.24\ \text{kW}</annotation></semantics></math></p>
+<div class="keys" data-seq="353.6 − 251.8 ="
+data-label="refrigerating effect">
+<p><strong>On the calculator: refrigerating effect</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">353.6</span> <span
+class="k">−</span> <span class="k">251.8</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">101.8</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">353.6</span> <span
+class="k">−</span> <span class="k">251.8</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">101.8</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="399.2 − 353.6 ="
+data-label="heat of compression">
+<p><strong>On the calculator: heat of compression</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">399.2</span> <span
+class="k">−</span> <span class="k">353.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">45.6</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">399.2</span> <span
+class="k">−</span> <span class="k">353.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">45.6</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="101.8 ÷ 45.6 =" data-label="COP">
+<p><strong>On the calculator: COP</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">101.8</span> <span
+class="k">÷</span> <span class="k">45.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.23245614</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">101.8</span> <span
+class="k">÷</span> <span class="k">45.6</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.23245614</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="5 ÷ 101.8 =" data-label="mass flow">
+<p><strong>On the calculator: mass flow</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">÷</span> <span class="k">101.8</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.049115914</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">÷</span> <span class="k">101.8</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.049115913</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq=".0491 × ( 101.8 + 45.6 ) ="
+data-label="condenser load">
+<p><strong>On the calculator: condenser load</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.0491</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">101.8</span>
+<span class="k">+</span> <span class="k">45.6</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">7.23734</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.0491</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">101.8</span>
+<span class="k">+</span> <span class="k">45.6</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">7.23734</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> refrigerating effect about 102 kJ/kg,
-compression about 46 kJ/kg, COP about 2.2, mass flow 0.049 kg/s, and the
-condenser must reject about 7.2 kW to provide 5 kW of cooling.</p>
+compression about 46 kJ/kg, COP about 2.2, mass flow 0.0491 kg/s, and
+the condenser must reject about 7.2 kW to provide 5 kW of cooling.</p>
 </div>
 </section>
 <section id="f2-multi" class="level3">
@@ -700,6 +1271,75 @@ Imperial:
 which is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>12</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>41.7</mn></mrow><annotation encoding="application/x-tex">500\,000 \div 12\,000 = 41.7</annotation></semantics></math>
 tons</p>
+<div class="keys" data-seq="4.19 × 10 × 5 =" data-label="metric, kW">
+<p><strong>On the calculator: metric, kW</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">4.19</span> <span
+class="k">×</span> <span class="k">10</span> <span class="k">×</span>
+<span class="k">5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">209.5</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">4.19</span> <span
+class="k">×</span> <span class="k">10</span> <span class="k">×</span>
+<span class="k">5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">209.5</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="500 × 100 × 10 ÷ 12000 ="
+data-label="imperial, tons">
+<p><strong>On the calculator: imperial, tons</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">500</span> <span
+class="k">×</span> <span class="k">100</span> <span class="k">×</span>
+<span class="k">10</span> <span class="k">÷</span> <span
+class="k">12000</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">41.66666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">500</span> <span
+class="k">×</span> <span class="k">100</span> <span class="k">×</span>
+<span class="k">10</span> <span class="k">÷</span> <span
+class="k">12000</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">41.66666667</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> about 210 kW, and 500 000 Btu/h (41.7
 tons).</p>
 </div>
@@ -931,6 +1571,224 @@ Step 6. Total 24-hour load:
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>278</mn><mspace width="0.167em"></mspace><mn>900</mn><mo>+</mo><mn>51</mn><mspace width="0.167em"></mspace><mn>840</mn><mo>+</mo><mn>40</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>+</mo><mn>30</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>400</mn><mspace width="0.167em"></mspace><mn>740</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">278\,900 + 51\,840 + 40\,000 + 30\,000 = 400\,740\ \text{kJ}</annotation></semantics></math><br />
 Step 7. Capacity:
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mspace width="0.167em"></mspace><mn>740</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>18</mn><mo>×</mo><mn>3600</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6.18</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">400\,740 \div (18 \times 3600) = 6.18\ \text{kW}</annotation></semantics></math></p>
+<div class="keys" data-seq="1000 × 3.1 × ( 5 + 2 ) ="
+data-label="cool to freezing">
+<p><strong>On the calculator: cool to freezing</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">3.1</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">5</span> <span
+class="k">+</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21700.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">3.1</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">5</span> <span
+class="k">+</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">21’700.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="1000 × 1.7 × ( 18 − 2 ) ="
+data-label="cool below freezing">
+<p><strong>On the calculator: cool below freezing</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">1.7</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">18</span> <span
+class="k">−</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">27200.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1000</span> <span
+class="k">×</span> <span class="k">1.7</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">18</span> <span
+class="k">−</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">27’200.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="21700 + 230000 + 27200 ="
+data-label="product total">
+<p><strong>On the calculator: product total</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">21700</span> <span
+class="k">+</span> <span class="k">230000</span> <span
+class="k">+</span> <span class="k">27200</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">278900.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">21700</span> <span
+class="k">+</span> <span class="k">230000</span> <span
+class="k">+</span> <span class="k">27200</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">278’900.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq=".6 × 86400 ="
+data-label="transmission in kJ">
+<p><strong>On the calculator: transmission in kJ</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.6</span> <span
+class="k">×</span> <span class="k">86400</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">51840.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.6</span> <span
+class="k">×</span> <span class="k">86400</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">51’840.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="278900 + 51840 + 40000 + 30000 ="
+data-label="24 hour load">
+<p><strong>On the calculator: 24 hour load</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">278900</span> <span
+class="k">+</span> <span class="k">51840</span> <span class="k">+</span>
+<span class="k">40000</span> <span class="k">+</span> <span
+class="k">30000</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">400740.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">278900</span> <span
+class="k">+</span> <span class="k">51840</span> <span class="k">+</span>
+<span class="k">40000</span> <span class="k">+</span> <span
+class="k">30000</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">400’740.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="400740 ÷ ( 18 × 3600 ) ="
+data-label="capacity in kW">
+<p><strong>On the calculator: capacity in kW</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">400740</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">18</span>
+<span class="k">×</span> <span class="k">3600</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.184259259</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">400740</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">18</span>
+<span class="k">×</span> <span class="k">3600</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">6.184259259</span></td>
+</tr>
+</tbody>
+</table>
+</div>
 <p><strong>Answer:</strong> about 6.2 kW of refrigeration capacity at
 the freezer’s design conditions. Note that the latent heat of freezing
 is by far the largest part of the product load.</p>
