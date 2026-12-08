@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Reverse acting proportional control, set point 20 degrees, 4 K band, 4 to 20 mA output</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Electronic proportional control (reverse acting)</text>
+<rect x="235.0" y="80" width="250.0" height="250" rx="0" fill="#FFF8E6" stroke="none" stroke-width="2"/>
+<text x="360.0" y="98" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFBC00">proportional band 4 K</text>
+<line x1="110.0" y1="330" x2="110.0" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="110.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">16</text>
+<line x1="172.5" y1="330" x2="172.5" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="172.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">17</text>
+<line x1="235.0" y1="330" x2="235.0" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="235.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">18</text>
+<line x1="297.5" y1="330" x2="297.5" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="297.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">19</text>
+<line x1="360.0" y1="330" x2="360.0" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="360.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">20</text>
+<line x1="422.5" y1="330" x2="422.5" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="422.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">21</text>
+<line x1="485.0" y1="330" x2="485.0" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="485.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">22</text>
+<line x1="547.5" y1="330" x2="547.5" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="547.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">23</text>
+<line x1="610.0" y1="330" x2="610.0" y2="336" stroke="#1A1512" stroke-width="2"/>
+<text x="610.0" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">24</text>
+<line x1="104" y1="330.0" x2="110" y2="330.0" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">0%</text>
+<line x1="610" y1="330.0" x2="616" y2="330.0" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">4 mA</text>
+<line x1="104" y1="267.5" x2="110" y2="267.5" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="271.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">25%</text>
+<line x1="610" y1="267.5" x2="616" y2="267.5" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="271.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">8 mA</text>
+<line x1="104" y1="205.0" x2="110" y2="205.0" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="209.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">50%</text>
+<line x1="610" y1="205.0" x2="616" y2="205.0" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="209.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">12 mA</text>
+<line x1="104" y1="142.5" x2="110" y2="142.5" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="146.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">75%</text>
+<line x1="610" y1="142.5" x2="616" y2="142.5" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="146.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">16 mA</text>
+<line x1="104" y1="80.0" x2="110" y2="80.0" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">100%</text>
+<line x1="610" y1="80.0" x2="616" y2="80.0" stroke="#1A1512" stroke-width="2"/>
+<text x="620" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">20 mA</text>
+<line x1="110" y1="330" x2="610" y2="330" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="110" y1="330" x2="110" y2="80" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="610" y1="330" x2="610" y2="80" stroke="#1A1512" stroke-width="1.5"/>
+<path d="M 110.0 80.0 L 235.0 80.0 L 485.0 330.0 L 610.0 330.0" stroke="#D2181F" stroke-width="4" fill="none"/>
+<line x1="360.0" y1="330" x2="360.0" y2="106" stroke="#1A1512" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="366.0" y="120" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">set point 20°C</text>
+<circle cx="297.5" cy="142.5" r="7" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="287.5" y="168.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#1A1512">19°C: 75%, 16 mA</text>
+<text x="360" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Room temperature, °C</text>
+<text x="28" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Output</text>
+<text x="690" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Signal</text>
+</svg>

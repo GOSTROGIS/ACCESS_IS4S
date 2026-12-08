@@ -90,6 +90,26 @@ alt="Conditions that call for more than routine maintenance. The ones marked in 
 routine maintenance. The ones marked in red can lead quickly to a
 failure or a hazard.</figcaption>
 </figure>
+<figure id="fig:l1-conditions-3d">
+<img src="figs3d/l1-conditions.jpg" style="width:100.0%"
+data-scene="l1-conditions"
+alt="3D: a belt drive condensing unit with the ten conditions built in, each with a marker. Red for the three that can quickly lead to a failure or a hazard: low oil in the compressor sight glass, a heat-marked lug on the contactor and a jumper bypassing the high pressure control. Gold for the rest: a cracked bracket and rubbed tubing, a failed isolator, pulleys out of line, belt tension and set points, short cycling, a dirty condenser coil and the unit’s age and repair history." />
+<figcaption aria-hidden="true">3D: a belt drive condensing unit with the
+ten conditions built in, each with a marker. Red for the three that can
+quickly lead to a failure or a hazard: low oil in the compressor sight
+glass, a heat-marked lug on the contactor and a jumper bypassing the
+high pressure control. Gold for the rest: a cracked bracket and rubbed
+tubing, a failed isolator, pulleys out of line, belt tension and set
+points, short cycling, a dirty condenser coil and the unit’s age and
+repair history.</figcaption>
+</figure>
+<figure id="fig:l1-conditions-elec-3d">
+<img src="figs3d/l1-conditions-elec.jpg" style="width:100.0%"
+data-scene="l1-conditions" data-mode="elec"
+alt="The electrical side of the same unit: the burnt lug and the jumpered high pressure control." />
+<figcaption aria-hidden="true">The electrical side of the same unit: the
+burnt lug and the jumpered high pressure control.</figcaption>
+</figure>
 </section>
 <section id="l1-mechanical" class="level3">
 <h3>Mechanical conditions</h3>
@@ -246,6 +266,28 @@ alt="The six readings on a walk-in cooler, and how they become superheat, subcoo
 how they become superheat, subcooling, evaporator TD and condenser
 split. Example values computed for R-404A with CoolProp.</figcaption>
 </figure>
+<figure id="fig:l2-readings-3d">
+<img src="figs3d/l2-readings.jpg" style="width:100.0%"
+data-scene="l2-readings"
+alt="3D: the six readings from Example 1 on one temperature ladder, 1 K to 3.5 cm. The rings mark evaporating at −7°C (376 kPa(g)), the suction line at −1°C, the box at 2°C, condenser air at 30°C, the liquid line at 39°C and condensing at 45°C (1958 kPa(g)). The bars beside the column span superheat 6 K, evaporator TD 9 K, subcooling 6 K and condenser split 15 K. Example values for R-404A." />
+<figcaption aria-hidden="true">3D: the six readings from Example 1 on
+one temperature ladder, 1 K to 3.5 cm. The rings mark evaporating at
+−7°C (376 kPa(g)), the suction line at −1°C, the box at 2°C, condenser
+air at 30°C, the liquid line at 39°C and condensing at 45°C (1958
+kPa(g)). The bars beside the column span superheat 6 K, evaporator TD 9
+K, subcooling 6 K and condenser split 15 K. Example values for
+R-404A.</figcaption>
+</figure>
+<figure id="fig:l2-readings-dirty-3d">
+<img src="figs3d/l2-readings-dirty.jpg" style="width:100.0%"
+data-scene="l2-readings" data-mode="dirty"
+alt="The same ladder for Example 2, the dirty condenser: condensing climbs to 55°C (2484 kPa(g)), the condenser split stretches to 25 K and the compression ratio rises to 5.4. The liquid line at 49°C is an example value that keeps the 6 K subcooling of this pattern." />
+<figcaption aria-hidden="true">The same ladder for Example 2, the dirty
+condenser: condensing climbs to 55°C (2484 kPa(g)), the condenser split
+stretches to 25 K and the compression ratio rises to 5.4. The liquid
+line at 49°C is an example value that keeps the 6 K subcooling of this
+pattern.</figcaption>
+</figure>
 <p><strong>Relationships of pressure.</strong> The suction and discharge
 pressures are not independent. The evaporating temperature follows the
 load on the evaporator and the airflow over it. The condensing
@@ -262,18 +304,18 @@ stress on the oil and valves.</p>
 R-404A walk-in cooler holds the box at 2°C with 30°C air entering the
 condenser. The readings are:</p>
 <ul>
-<li>suction 385 kPa(g), suction line at the evaporator outlet −1°C</li>
+<li>suction 376 kPa(g), suction line at the evaporator outlet −1°C</li>
 <li>discharge 1958 kPa(g), liquid line at the condenser outlet 39°C</li>
 </ul>
-<p>From the R-404A table: 385 kPa(g) is −7°C saturated and 1958 kPa(g)
-is 45°C saturated.</p>
+<p>From the R-404A table: 376 kPa(g) is −7°C saturated vapour (dew
+point) and 1958 kPa(g) is 45°C saturated liquid (bubble point).</p>
 <ul>
 <li>Superheat = −1 − (−7) = <strong>6 K</strong></li>
 <li>Subcooling = 45 − 39 = <strong>6 K</strong></li>
 <li>Evaporator TD = 2 − (−7) = <strong>9 K</strong></li>
 <li>Condenser split = 45 − 30 = <strong>15 K</strong></li>
-<li>Compression ratio = (1958 + 101) ÷ (385 + 101) =
-<strong>4.2</strong></li>
+<li>Compression ratio = (1958 + 101) ÷ (376 + 101) =
+<strong>4.3</strong></li>
 </ul>
 <div class="keys" data-seq="1 +⇄− − 7 +⇄− ="
 data-label="superheat, −1 − (−7)">
@@ -309,7 +351,7 @@ class="k">1</span> <span class="k">−</span> <span class="k">+/−</span>
 </tbody>
 </table>
 </div>
-<div class="keys" data-seq="( 1958 + 101 ) ÷ ( 385 + 101 ) ="
+<div class="keys" data-seq="( 1958 + 101 ) ÷ ( 376 + 101 ) ="
 data-label="compression ratio">
 <p><strong>On the calculator: compression ratio</strong></p>
 <table>
@@ -331,20 +373,20 @@ data-label="compression ratio">
 <td style="text-align: left;"><span class="k">(</span> <span
 class="k">1958</span> <span class="k">+</span> <span
 class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
-<span class="k">(</span> <span class="k">385</span> <span
+<span class="k">(</span> <span class="k">376</span> <span
 class="k">+</span> <span class="k">101</span> <span class="k">)</span>
 <span class="k">=</span></td>
-<td style="text-align: right;"><span class="lcd">4.236625514</span></td>
+<td style="text-align: right;"><span class="lcd">4.316561845</span></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sharp EL-531XT</td>
 <td style="text-align: left;"><span class="k">(</span> <span
 class="k">1958</span> <span class="k">+</span> <span
 class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
-<span class="k">(</span> <span class="k">385</span> <span
+<span class="k">(</span> <span class="k">376</span> <span
 class="k">+</span> <span class="k">101</span> <span class="k">)</span>
 <span class="k">=</span></td>
-<td style="text-align: right;"><span class="lcd">4.236625514</span></td>
+<td style="text-align: right;"><span class="lcd">4.316561845</span></td>
 </tr>
 </tbody>
 </table>
@@ -373,14 +415,14 @@ heat to reject: look for a starved evaporator or a weak compressor.</p>
 <div class="example box">
 <p><strong>Example 2. A dirty condenser.</strong> On the same cooler on
 a 30°C day, the discharge reads 2484 kPa(g), which is 55°C saturated for
-R-404A. Suction is unchanged at 385 kPa(g).</p>
+R-404A. Suction is unchanged at 376 kPa(g).</p>
 <ul>
 <li>Condenser split = 55 − 30 = <strong>25 K</strong>, against the 15 K
 design split in Example 1.</li>
-<li>Compression ratio = (2484 + 101) ÷ (385 + 101) =
-<strong>5.3</strong>, up from 4.2.</li>
+<li>Compression ratio = (2484 + 101) ÷ (376 + 101) =
+<strong>5.4</strong>, up from 4.3.</li>
 </ul>
-<div class="keys" data-seq="( 2484 + 101 ) ÷ ( 385 + 101 ) ="
+<div class="keys" data-seq="( 2484 + 101 ) ÷ ( 376 + 101 ) ="
 data-label="compression ratio, dirty condenser">
 <p><strong>On the calculator: compression ratio, dirty
 condenser</strong></p>
@@ -403,20 +445,20 @@ condenser</strong></p>
 <td style="text-align: left;"><span class="k">(</span> <span
 class="k">2484</span> <span class="k">+</span> <span
 class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
-<span class="k">(</span> <span class="k">385</span> <span
+<span class="k">(</span> <span class="k">376</span> <span
 class="k">+</span> <span class="k">101</span> <span class="k">)</span>
 <span class="k">=</span></td>
-<td style="text-align: right;"><span class="lcd">5.318930041</span></td>
+<td style="text-align: right;"><span class="lcd">5.419287212</span></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sharp EL-531XT</td>
 <td style="text-align: left;"><span class="k">(</span> <span
 class="k">2484</span> <span class="k">+</span> <span
 class="k">101</span> <span class="k">)</span> <span class="k">÷</span>
-<span class="k">(</span> <span class="k">385</span> <span
+<span class="k">(</span> <span class="k">376</span> <span
 class="k">+</span> <span class="k">101</span> <span class="k">)</span>
 <span class="k">=</span></td>
-<td style="text-align: right;"><span class="lcd">5.318930041</span></td>
+<td style="text-align: right;"><span class="lcd">5.419287212</span></td>
 </tr>
 </tbody>
 </table>
@@ -481,14 +523,14 @@ next, then confirm it.</figcaption>
 <figure id="fig:l2-walkin-3d">
 <img src="figs3d/l2-walkin-diagnosis.jpg" style="width:100.0%"
 data-scene="l2-walkin-diagnosis"
-alt="The walk-in cooler from G2 set up for a service call. Gauges sit on the suction and discharge service valves, and probes read the suction line at the TXV bulb, the liquid line at the receiver outlet, the drier outlet, the air entering the condenser and the box air. The readings panel works out superheat, subcooling, evaporator TD and condenser split. These are example readings for an R-404A system running normally: 385 kPa(g) suction and 1958 kPa(g) discharge, which saturate at about -7°C and 45°C, with 6 K superheat, 6 K subcooling and a 2°C box. In the web version, the buttons switch between the four patterns." />
+alt="The walk-in cooler from G2 set up for a service call. Gauges sit on the suction and discharge service valves, and probes read the suction line at the TXV bulb, the liquid line at the receiver outlet, the drier outlet, the air entering the condenser and the box air. The readings panel works out superheat, subcooling, evaporator TD and condenser split. These are example readings for an R-404A system running normally: 376 kPa(g) suction and 1958 kPa(g) discharge, which saturate at about -7°C and 45°C, with 6 K superheat, 6 K subcooling and a 2°C box. In the web version, the buttons switch between the four patterns." />
 <figcaption aria-hidden="true">The walk-in cooler from G2 set up for a
 service call. Gauges sit on the suction and discharge service valves,
 and probes read the suction line at the TXV bulb, the liquid line at the
 receiver outlet, the drier outlet, the air entering the condenser and
 the box air. The readings panel works out superheat, subcooling,
 evaporator TD and condenser split. These are example readings for an
-R-404A system running normally: 385 kPa(g) suction and 1958 kPa(g)
+R-404A system running normally: 376 kPa(g) suction and 1958 kPa(g)
 discharge, which saturate at about -7°C and 45°C, with 6 K superheat, 6
 K subcooling and a 2°C box. In the web version, the buttons switch
 between the four patterns.</figcaption>
@@ -496,9 +538,9 @@ between the four patterns.</figcaption>
 <figure id="fig:l2-walkin-under-3d">
 <img src="figs3d/l2-walkin-diagnosis-under.jpg" style="width:100.0%"
 data-scene="l2-walkin-diagnosis" data-mode="under"
-alt="Example undercharge pattern: both pressures low (267 and 1642 kPa(g), about -15°C and 38°C saturated), superheat high at 18 K, subcooling almost gone at 1 K, bubbles in the sight glass and frost only near the TXV." />
+alt="Example undercharge pattern: both pressures low (260 and 1642 kPa(g), about -15°C and 38°C saturated), superheat high at 18 K, subcooling almost gone at 1 K, bubbles in the sight glass and frost only near the TXV." />
 <figcaption aria-hidden="true">Example undercharge pattern: both
-pressures low (267 and 1642 kPa(g), about -15°C and 38°C saturated),
+pressures low (260 and 1642 kPa(g), about -15°C and 38°C saturated),
 superheat high at 18 K, subcooling almost gone at 1 K, bubbles in the
 sight glass and frost only near the TXV.</figcaption>
 </figure>
@@ -506,18 +548,18 @@ sight glass and frost only near the TXV.</figcaption>
 <img src="figs3d/l2-walkin-diagnosis-restrict.jpg"
 style="width:100.0%" data-scene="l2-walkin-diagnosis"
 data-mode="restrict"
-alt="Example restricted drier pattern: both pressures low (308 and 1728 kPa(g), about -12°C and 40°C saturated) and superheat high at 16 K, but subcooling holds at 7 K. The liquid line drops 5 K across the drier and sweats at its outlet." />
+alt="Example restricted drier pattern: both pressures low (300 and 1728 kPa(g), about -12°C and 40°C saturated) and superheat high at 16 K, but subcooling holds at 7 K. The liquid line drops 5 K across the drier and sweats at its outlet." />
 <figcaption aria-hidden="true">Example restricted drier pattern: both
-pressures low (308 and 1728 kPa(g), about -12°C and 40°C saturated) and
+pressures low (300 and 1728 kPa(g), about -12°C and 40°C saturated) and
 superheat high at 16 K, but subcooling holds at 7 K. The liquid line
 drops 5 K across the drier and sweats at its outlet.</figcaption>
 </figure>
 <figure id="fig:l2-walkin-dirty-3d">
 <img src="figs3d/l2-walkin-diagnosis-dirty.jpg" style="width:100.0%"
 data-scene="l2-walkin-diagnosis" data-mode="dirty"
-alt="Example dirty condenser pattern: both pressures high (418 and 2484 kPa(g), about -5°C and 55°C saturated), superheat and subcooling near normal at 6 K, a condenser split of 25 K and high compressor amps." />
+alt="Example dirty condenser pattern: both pressures high (409 and 2484 kPa(g), about -5°C and 55°C saturated), superheat and subcooling near normal at 6 K, a condenser split of 25 K and high compressor amps." />
 <figcaption aria-hidden="true">Example dirty condenser pattern: both
-pressures high (418 and 2484 kPa(g), about -5°C and 55°C saturated),
+pressures high (409 and 2484 kPa(g), about -5°C and 55°C saturated),
 superheat and subcooling near normal at 6 K, a condenser split of 25 K
 and high compressor amps.</figcaption>
 </figure>
@@ -536,7 +578,7 @@ cooler at 6°C. You measure on the R-404A system with 30°C ambient:</p>
 <tbody>
 <tr class="odd">
 <td>Suction</td>
-<td>267 kPa(g)</td>
+<td>260 kPa(g)</td>
 <td>−15°C</td>
 <td>low</td>
 </tr>
@@ -743,6 +785,26 @@ alt="A time clock with four defrosts a day. Temperature termination ends each de
 <figcaption aria-hidden="true">A time clock with four defrosts a day.
 Temperature termination ends each defrost early. The fail safe time ends
 it if termination fails.</figcaption>
+</figure>
+<figure id="fig:l3-defrost-schedule-3d">
+<img src="figs3d/l3-defrost-schedule.jpg" style="width:100.0%"
+data-scene="l3-defrost-schedule"
+alt="3D: a 24 hour defrost time clock with trippers at 02:00, 08:00, 14:00 and 20:00 and a 40 minute fail safe. The dial ring shows refrigeration in gold and defrost in red. Each solid red arc is a defrost the termination sensor on the coil ended, about 22 minutes in this example, inside the dashed 40 minute fail safe." />
+<figcaption aria-hidden="true">3D: a 24 hour defrost time clock with
+trippers at 02:00, 08:00, 14:00 and 20:00 and a 40 minute fail safe. The
+dial ring shows refrigeration in gold and defrost in red. Each solid red
+arc is a defrost the termination sensor on the coil ended, about 22
+minutes in this example, inside the dashed 40 minute fail
+safe.</figcaption>
+</figure>
+<figure id="fig:l3-defrost-schedule-fail-3d">
+<img src="figs3d/l3-defrost-schedule-fail.jpg" style="width:100.0%"
+data-scene="l3-defrost-schedule" data-mode="fail"
+alt="The worst case from Example 4: termination has failed, so every defrost runs to the 40 minute fail safe. That is 4 × 40 = 160 minutes off, leaving 21.3 hours a day to refrigerate." />
+<figcaption aria-hidden="true">The worst case from Example 4:
+termination has failed, so every defrost runs to the 40 minute fail
+safe. That is 4 × 40 = 160 minutes off, leaving 21.3 hours a day to
+refrigerate.</figcaption>
 </figure>
 <div class="example box">
 <p><strong>Example 4. Time available to refrigerate.</strong> A freezer
@@ -965,6 +1027,38 @@ alt="The steps of a control service call. Lock out before you work inside, and g
 <figcaption aria-hidden="true">The steps of a control service call. Lock
 out before you work inside, and get approval before you repair or
 replace.</figcaption>
+</figure>
+<figure id="fig:l4-service-flow-3d">
+<img src="figs3d/l4-service-flow.jpg" style="width:100.0%"
+data-scene="l4-service-flow"
+alt="3D: the eight steps laid out as floor tiles round a condensing unit and its control panel, with lock out and tag out (3) and approval (5) in gold. The service tech starts on step 1, verifying the complaint with the site contact before touching anything." />
+<figcaption aria-hidden="true">3D: the eight steps laid out as floor
+tiles round a condensing unit and its control panel, with lock out and
+tag out (3) and approval (5) in gold. The service tech starts on step 1,
+verifying the complaint with the site contact before touching
+anything.</figcaption>
+</figure>
+<figure id="fig:l4-service-flow-loto-3d">
+<img src="figs3d/l4-service-flow-loto.jpg" style="width:100.0%"
+data-scene="l4-service-flow" data-mode="loto"
+alt="Step 3: the tech locks and tags the disconnect before opening the panel." />
+<figcaption aria-hidden="true">Step 3: the tech locks and tags the
+disconnect before opening the panel.</figcaption>
+</figure>
+<figure id="fig:l4-service-flow-approve-3d">
+<img src="figs3d/l4-service-flow-approve.jpg" style="width:100.0%"
+data-scene="l4-service-flow" data-mode="approve"
+alt="Step 5: the customer approves the repair or replacement before any work starts." />
+<figcaption aria-hidden="true">Step 5: the customer approves the repair
+or replacement before any work starts.</figcaption>
+</figure>
+<figure id="fig:l4-service-flow-ret-3d">
+<img src="figs3d/l4-service-flow-ret.jpg" style="width:100.0%"
+data-scene="l4-service-flow" data-mode="ret"
+alt="Step 7: the lock comes off, then every mode is cycled and the readings rechecked before the system goes back into service." />
+<figcaption aria-hidden="true">Step 7: the lock comes off, then every
+mode is cycled and the readings rechecked before the system goes back
+into service.</figcaption>
 </figure>
 <p><strong>1. Verify the reported problem.</strong> Talk to the people
 on site. When did it start, what changed, has it happened before, has

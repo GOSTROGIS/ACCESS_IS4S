@@ -144,6 +144,29 @@ alt="A psychrometric chart computed for sea level. A cooling coil takes air from
 level. A cooling coil takes air from A to B: the temperature falls and
 the humidity ratio falls, because the coil condenses water.</figcaption>
 </figure>
+<figure id="fig:f1-psych-chart-3d">
+<img src="figs3d/f1-psych-chart.jpg" style="width:100.0%"
+data-scene="f1-psych-chart"
+alt="The chart beside a working cooling coil, with the lines computed for sea level. A tracked parcel of air enters the coil at A, 26°C and 50% RH. The panel reads its state: humidity ratio 10.54 g/kg, dew point 14.8°C and enthalpy 53.0 kJ/kg. The blue line runs left from the point to the saturation curve, where the dew point is read. In the web version, the slider moves the parcel through the coil." />
+<figcaption aria-hidden="true">The chart beside a working cooling coil,
+with the lines computed for sea level. A tracked parcel of air enters
+the coil at A, 26°C and 50% RH. The panel reads its state: humidity
+ratio 10.54 g/kg, dew point 14.8°C and enthalpy 53.0 kJ/kg. The blue
+line runs left from the point to the saturation curve, where the dew
+point is read. In the web version, the slider moves the parcel through
+the coil.</figcaption>
+</figure>
+<figure id="fig:f1-psych-chart-leave-3d">
+<img src="figs3d/f1-psych-chart-leave.jpg" style="width:100.0%"
+data-scene="f1-psych-chart" data-mode="leave"
+alt="The same parcel leaving the coil at B, 13°C and 90% RH: humidity ratio 8.42 g/kg, dew point 11.4°C and enthalpy 34.3 kJ/kg. The coil is colder than the air’s dew point, so it condenses water, which drips into the drain pan. That is why both the temperature and the humidity ratio fall. The points between A and B follow the straight line of the 2D figure as an illustration." />
+<figcaption aria-hidden="true">The same parcel leaving the coil at B,
+13°C and 90% RH: humidity ratio 8.42 g/kg, dew point 11.4°C and enthalpy
+34.3 kJ/kg. The coil is colder than the air’s dew point, so it condenses
+water, which drips into the drain pan. That is why both the temperature
+and the humidity ratio fall. The points between A and B follow the
+straight line of the 2D figure as an illustration.</figcaption>
+</figure>
 <p><strong>Reading values.</strong> Find the point where the two known
 properties cross, then read the others along their own lines.</p>
 <div class="example box">
@@ -615,6 +638,28 @@ alt="The fan settles where its curve crosses the system curve. Anything that add
 the system curve. Anything that adds resistance moves the operating
 point to lower airflow.</figcaption>
 </figure>
+<figure id="fig:f1-fan-system-curve-3d">
+<img src="figs3d/f1-fan-system-curve.jpg" style="width:100.0%"
+data-scene="f1-fan-system-curve"
+alt="A blower pushing air down a duct through a filter, beside a live chart. The fan curve and the system curve are drawn as shapes only, and the fan runs where they cross. In the web version, the slider loads the filter and the buttons change the fan speed." />
+<figcaption aria-hidden="true">A blower pushing air down a duct through
+a filter, beside a live chart. The fan curve and the system curve are
+drawn as shapes only, and the fan runs where they cross. In the web
+version, the slider loads the filter and the buttons change the fan
+speed.</figcaption>
+</figure>
+<figure id="fig:f1-fan-system-curve-dirty-3d">
+<img src="figs3d/f1-fan-system-curve-dirty.jpg" style="width:100.0%"
+data-scene="f1-fan-system-curve" data-mode="dirty"
+alt="The same duct with a loaded filter. The system curve gets steeper, and the operating point slides down the fan curve to less air, here about 80% of the clean-filter flow in this illustration. Speeding the fan up 25% on the clean system does the opposite: the operating point rises along the same system curve to 125% of the airflow at about 1.56 times the pressure, the fan laws of Worked example 3." />
+<figcaption aria-hidden="true">The same duct with a loaded filter. The
+system curve gets steeper, and the operating point slides down the fan
+curve to less air, here about 80% of the clean-filter flow in this
+illustration. Speeding the fan up 25% on the clean system does the
+opposite: the operating point rises along the same system curve to 125%
+of the airflow at about 1.56 times the pressure, the fan laws of Worked
+example 3.</figcaption>
+</figure>
 </section>
 <section id="f1-ducts" class="level3">
 <h3>Ducting</h3>
@@ -805,6 +850,37 @@ alt="Three ways to recover heat from exhaust air. Plates and heat pipes keep the
 air. Plates and heat pipes keep the streams apart. A wheel carries heat,
 and sometimes moisture, around on its surface.</figcaption>
 </figure>
+<figure id="fig:f1-air-to-air-3d">
+<img src="figs3d/f1-air-to-air.jpg" style="width:100.0%"
+data-scene="f1-air-to-air"
+alt="A fixed plate core in 3D. Fresh air and exhaust cross through alternate channels and never mix. The particles are coloured by temperature using the values of Worked example 5: outdoor air at −10°C is warmed to 11.7°C at 70% effectiveness, and the room exhaust at 21°C leaves at about −0.7°C (with equal flows). In the web version, the buttons switch between the three types and the slider sets the effectiveness." />
+<figcaption aria-hidden="true">A fixed plate core in 3D. Fresh air and
+exhaust cross through alternate channels and never mix. The particles
+are coloured by temperature using the values of Worked example 5:
+outdoor air at −10°C is warmed to 11.7°C at 70% effectiveness, and the
+room exhaust at 21°C leaves at about −0.7°C (with equal flows). In the
+web version, the buttons switch between the three types and the slider
+sets the effectiveness.</figcaption>
+</figure>
+<figure id="fig:f1-air-to-air-wheel-3d">
+<img src="figs3d/f1-air-to-air-wheel.jpg" style="width:100.0%"
+data-scene="f1-air-to-air" data-mode="wheel"
+alt="A heat wheel. The fresh air passes through the top half and the exhaust through the bottom half, and the slowly turning wheel carries heat, and with a desiccant coating moisture, from one stream to the other. The same 70% effectiveness is used for all three types only so they can be compared." />
+<figcaption aria-hidden="true">A heat wheel. The fresh air passes
+through the top half and the exhaust through the bottom half, and the
+slowly turning wheel carries heat, and with a desiccant coating
+moisture, from one stream to the other. The same 70% effectiveness is
+used for all three types only so they can be compared.</figcaption>
+</figure>
+<figure id="fig:f1-air-to-air-pipe-3d">
+<img src="figs3d/f1-air-to-air-pipe.jpg" style="width:100.0%"
+data-scene="f1-air-to-air" data-mode="pipe"
+alt="A heat pipe bank. Refrigerant boils in the warm exhaust below and the vapour rises to the cold fresh air above, where it condenses and runs back down. There is no pump, and the two streams stay fully separate." />
+<figcaption aria-hidden="true">A heat pipe bank. Refrigerant boils in
+the warm exhaust below and the vapour rises to the cold fresh air above,
+where it condenses and runs back down. There is no pump, and the two
+streams stay fully separate.</figcaption>
+</figure>
 <div class="example box">
 <p><strong>Worked example 5: HRV supply temperature.</strong> Outdoor
 air is −10°C and room exhaust is 21°C. The HRV has a sensible
@@ -946,6 +1022,28 @@ they are equal. If the evaporator is too small for the compressor, the
 balance point is at a low suction temperature, the box runs dry and the
 compressor runs inefficiently.</figcaption>
 </figure>
+<figure id="fig:f2-balance-point-3d">
+<img src="figs3d/f2-balance-point.jpg" style="width:100.0%"
+data-scene="f2-balance-point"
+alt="A cooler box and its condensing unit beside a live balance chart, using example values to show the shapes: a box at 2°C and a compressor and evaporator chosen as a matched set. The capacities meet at a suction temperature of about −5.7°C, a TD of about 7.7 K and about 4.6 kW. In the web version, the slider changes the evaporator size." />
+<figcaption aria-hidden="true">A cooler box and its condensing unit
+beside a live balance chart, using example values to show the shapes: a
+box at 2°C and a compressor and evaporator chosen as a matched set. The
+capacities meet at a suction temperature of about −5.7°C, a TD of about
+7.7 K and about 4.6 kW. In the web version, the slider changes the
+evaporator size.</figcaption>
+</figure>
+<figure id="fig:f2-balance-point-small-3d">
+<img src="figs3d/f2-balance-point-small.jpg" style="width:100.0%"
+data-scene="f2-balance-point" data-mode="small"
+alt="The same compressor with an evaporator half the size (same example values). The balance point drops to about −10.9°C suction, the TD grows to about 12.9 K and the capacity falls to about 3.9 kW. The coil runs colder and frosts up, it pulls more moisture out of the box so the product dries out, and the compressor works at a lower suction pressure, which is less efficient." />
+<figcaption aria-hidden="true">The same compressor with an evaporator
+half the size (same example values). The balance point drops to about
+−10.9°C suction, the TD grows to about 12.9 K and the capacity falls to
+about 3.9 kW. The coil runs colder and frosts up, it pulls more moisture
+out of the box so the product dries out, and the compressor works at a
+lower suction pressure, which is less efficient.</figcaption>
+</figure>
 <p>If the components are mismatched, the balance point lands in the
 wrong place. An undersized evaporator gives a low suction temperature, a
 large TD, a dry box and poor efficiency. An oversized compressor does
@@ -989,6 +1087,30 @@ alt="An R-404A freezer cycle plotted from calculated properties: −30°C evapor
 <figcaption aria-hidden="true">An R-404A freezer cycle plotted from
 calculated properties: −30°C evaporating, 40°C condensing, 5 K superheat
 and 5 K subcooling.</figcaption>
+</figure>
+<figure id="fig:f2-pe-r404a-3d">
+<img src="figs3d/f2-pe-r404a.jpg" style="width:100.0%"
+data-scene="f2-pe-r404a"
+alt="The same freezer cycle on a live R-404A chart drawn from CoolProp property data, at the conditions of Worked example 6: about 202 kPa abs evaporating and 1830 kPa abs condensing, a refrigerating effect of about 102 kJ/kg, a heat of compression of about 46 kJ/kg and a COP of about 2.2. For 5 kW of cooling the readout gives the mass flow and condenser load. The chart reads its points from property tables, so its last figures can differ slightly from the worked example. In the web version, move the sliders and the cycle redraws." />
+<figcaption aria-hidden="true">The same freezer cycle on a live R-404A
+chart drawn from CoolProp property data, at the conditions of Worked
+example 6: about 202 kPa abs evaporating and 1830 kPa abs condensing, a
+refrigerating effect of about 102 kJ/kg, a heat of compression of about
+46 kJ/kg and a COP of about 2.2. For 5 kW of cooling the readout gives
+the mass flow and condenser load. The chart reads its points from
+property tables, so its last figures can differ slightly from the worked
+example. In the web version, move the sliders and the cycle
+redraws.</figcaption>
+</figure>
+<figure id="fig:f2-pe-r404a-hot-3d">
+<img src="figs3d/f2-pe-r404a-hot.jpg" style="width:100.0%"
+data-scene="f2-pe-r404a" data-mode="hot"
+alt="The same freezer with the condensing temperature raised to 50°C, as with a dirty condenser or a hot day. The discharge pressure rises, the refrigerating effect falls and the heat of compression grows, so the COP drops and the condenser has more heat to reject for the same 5 kW." />
+<figcaption aria-hidden="true">The same freezer with the condensing
+temperature raised to 50°C, as with a dirty condenser or a hot day. The
+discharge pressure rises, the refrigerating effect falls and the heat of
+compression grows, so the COP drops and the condenser has more heat to
+reject for the same 5 kW.</figcaption>
 </figure>
 <div class="example box">
 <p><strong>Worked example 6: analyzing a freezer cycle.</strong> An
@@ -1219,6 +1341,36 @@ EPR keeps the cooler coil from getting as cold as the freezer coil, and
 the check valve keeps warm gas out of the idle freezer
 coil.</figcaption>
 </figure>
+<figure id="fig:f2-multitemp-epr-3d">
+<img src="figs3d/f2-multitemp-epr.jpg" style="width:100.0%"
+data-scene="f2-multitemp-epr"
+alt="A cooler at 2°C and a freezer at −20°C on one compressor, in 3D. The cooler’s suction line carries the EPR and the freezer’s carries the check valve, then they join the common suction. The coil temperatures are example values: the compressor runs at about −28°C for the freezer, and the EPR holds the cooler coil at about −6°C, a TD of 8 K. In the web version, the buttons remove the EPR or idle the freezer." />
+<figcaption aria-hidden="true">A cooler at 2°C and a freezer at −20°C on
+one compressor, in 3D. The cooler’s suction line carries the EPR and the
+freezer’s carries the check valve, then they join the common suction.
+The coil temperatures are example values: the compressor runs at about
+−28°C for the freezer, and the EPR holds the cooler coil at about −6°C,
+a TD of 8 K. In the web version, the buttons remove the EPR or idle the
+freezer.</figcaption>
+</figure>
+<figure id="fig:f2-multitemp-epr-noepr-3d">
+<img src="figs3d/f2-multitemp-epr-noepr.jpg" style="width:100.0%"
+data-scene="f2-multitemp-epr" data-mode="noepr"
+alt="The same system without the EPR. The cooler coil falls to the common suction temperature, about −28°C in this example, a TD of about 30 K. The coil frosts heavily and pulls moisture out of the product, which is exactly what the EPR prevents." />
+<figcaption aria-hidden="true">The same system without the EPR. The
+cooler coil falls to the common suction temperature, about −28°C in this
+example, a TD of about 30 K. The coil frosts heavily and pulls moisture
+out of the product, which is exactly what the EPR prevents.</figcaption>
+</figure>
+<figure id="fig:f2-multitemp-epr-idle-3d">
+<img src="figs3d/f2-multitemp-epr-idle.jpg" style="width:100.0%"
+data-scene="f2-multitemp-epr" data-mode="idle"
+alt="The freezer is satisfied and its liquid line solenoid is shut. The check valve disc drops closed, so the warmer, higher pressure gas from the cooler cannot flow back into the cold freezer coil." />
+<figcaption aria-hidden="true">The freezer is satisfied and its liquid
+line solenoid is shut. The check valve disc drops closed, so the warmer,
+higher pressure gas from the cooler cannot flow back into the cold
+freezer coil.</figcaption>
+</figure>
 <p><strong>System control.</strong> Each box has its own thermostat
 controlling its liquid line solenoid. The compressor (or rack) runs on
 suction pressure. Rack systems stage several compressors to match the
@@ -1259,6 +1411,35 @@ alt="A chilled water loop. The chiller cools the water, the pump moves it to coi
 <figcaption aria-hidden="true">A chilled water loop. The chiller cools
 the water, the pump moves it to coils in the building, and the control
 valves at each coil decide how much water each one gets.</figcaption>
+</figure>
+<figure id="fig:f2-chilled-water-3d">
+<img src="figs3d/f2-chilled-water.jpg" style="width:100.0%"
+data-scene="f2-chilled-water"
+alt="The chilled water loop in 3D. The chiller cools the water, the pump sends it along the supply main to two air handler coils, and it comes back warmer along the return main. The water dots are coloured by temperature, from about 7°C supply to about 12°C return (example values). The panel works Worked example 7: 4.19 × 10 L/s × 5 K = 209.5 kW. In the web version, the slider changes the loop flow and the buttons switch the control valve on coil 2." />
+<figcaption aria-hidden="true">The chilled water loop in 3D. The chiller
+cools the water, the pump sends it along the supply main to two air
+handler coils, and it comes back warmer along the return main. The water
+dots are coloured by temperature, from about 7°C supply to about 12°C
+return (example values). The panel works Worked example 7: 4.19 × 10 L/s
+× 5 K = 209.5 kW. In the web version, the slider changes the loop flow
+and the buttons switch the control valve on coil 2.</figcaption>
+</figure>
+<figure id="fig:f2-chilled-water-twoway-3d">
+<img src="figs3d/f2-chilled-water-twoway.jpg" style="width:100.0%"
+data-scene="f2-chilled-water" data-mode="twoway"
+alt="Coil 2 on a two-way valve, throttled to an illustrative 40% open. Less water goes through that coil, so the total flow in the loop falls, which is why two-way valves go with variable flow systems and variable speed pumps." />
+<figcaption aria-hidden="true">Coil 2 on a two-way valve, throttled to
+an illustrative 40% open. Less water goes through that coil, so the
+total flow in the loop falls, which is why two-way valves go with
+variable flow systems and variable speed pumps.</figcaption>
+</figure>
+<figure id="fig:f2-chilled-water-threeway-3d">
+<img src="figs3d/f2-chilled-water-threeway.jpg" style="width:100.0%"
+data-scene="f2-chilled-water" data-mode="threeway"
+alt="Coil 2 on a three-way valve. The water the coil does not need goes round it through the bypass, so the total flow in the loop stays the same." />
+<figcaption aria-hidden="true">Coil 2 on a three-way valve. The water
+the coil does not need goes round it through the bypass, so the total
+flow in the loop stays the same.</figcaption>
 </figure>
 <div class="example box">
 <p><strong>Worked example 7: chilled water capacity.</strong> A loop
@@ -1545,6 +1726,24 @@ forklifts.</li>
 alt="The four parts of a box load. Add them for 24 hours, then divide by the hours the system can run." />
 <figcaption aria-hidden="true">The four parts of a box load. Add them
 for 24 hours, then divide by the hours the system can run.</figcaption>
+</figure>
+<figure id="fig:f3-box-load-3d">
+<img src="figs3d/f3-box-load.jpg" style="width:100.0%"
+data-scene="f3-box-load"
+alt="3D: a cutaway walk-in freezer at −18°C. Coloured streams show heat moving in through the panels, at the open door, from the product and from people, lights, fans and defrost. The board adds the four parts from Worked example 8 (400 740 kJ for 24 hours) and divides by an 18-hour run time to give 6.18 kW." />
+<figcaption aria-hidden="true">3D: a cutaway walk-in freezer at −18°C.
+Coloured streams show heat moving in through the panels, at the open
+door, from the product and from people, lights, fans and defrost. The
+board adds the four parts from Worked example 8 (400 740 kJ for 24
+hours) and divides by an 18-hour run time to give 6.18 kW.</figcaption>
+</figure>
+<figure id="fig:f3-box-load-product-3d">
+<img src="figs3d/f3-box-load-product.jpg" style="width:100.0%"
+data-scene="f3-box-load" data-mode="product"
+alt="3D, product load: the three steps for freezing 1000 kg of beef. Freezing the water (230 000 kJ) is 82% of the product load. Example values." />
+<figcaption aria-hidden="true">3D, product load: the three steps for
+freezing 1000 kg of beef. Freezing the water (230 000 kJ) is 82% of the
+product load. Example values.</figcaption>
 </figure>
 <p>For a product being frozen, the product load has three steps:</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>a</mi><mi>b</mi><mi>o</mi><mi>v</mi><mi>e</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>h</mi><mrow><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow></msub><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>b</mi><mi>e</mi><mi>l</mi><mi>o</mi><mi>w</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q = m\,c_{above}\,(T_{in} - T_{freeze}) + m\,h_{latent} + m\,c_{below}\,(T_{freeze} - T_{final})</annotation></semantics></math></p>

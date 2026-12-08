@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370"><title>A P-N junction with no bias, forward bias and reverse bias</title><defs><marker id="arr1D5E2C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D5E2C"/></marker></defs><rect width="720" height="370" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The P-N junction</text>
+<text x="126" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">No bias</text>
+<rect x="16" y="80" width="220" height="120" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="18" y="82" width="95.0" height="116" rx="2" fill="#FAE8E9" stroke="none" stroke-width="2"/>
+<rect x="139.0" y="82" width="95.0" height="116" rx="2" fill="#E3E9F7" stroke="none" stroke-width="2"/>
+<rect x="113.0" y="82" width="26" height="116" rx="0" fill="#FFFFFF" stroke="#FFBC00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="32" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="32" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="220" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="220" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="58" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="58" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="194" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="194" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="84" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="84" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="168" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="168" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="32" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="32" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="220" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="220" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="58" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="58" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="194" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="194" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="84" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="84" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="168" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="168" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="32" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="32" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="220" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="220" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="58" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="58" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="194" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="194" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="84" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="84" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="168" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="168" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="32" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="32" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="220" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="220" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="58" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="58" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="194" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="194" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="84" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="84" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="168" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="168" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<text x="50" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">P anode</text>
+<text x="198" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">N cathode</text>
+<text x="126" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#FFBC00">depletion</text>
+<text x="126" y="318" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#625D58">barrier about 0.7 V</text>
+<text x="362" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Forward bias</text>
+<rect x="252" y="80" width="220" height="120" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="254" y="82" width="104.0" height="116" rx="2" fill="#FAE8E9" stroke="none" stroke-width="2"/>
+<rect x="366.0" y="82" width="104.0" height="116" rx="2" fill="#E3E9F7" stroke="none" stroke-width="2"/>
+<rect x="358.0" y="82" width="8" height="116" rx="0" fill="#FFFFFF" stroke="#FFBC00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="268" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="268" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="456" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="456" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="294" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="294" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="430" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="430" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="320" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="320" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="404" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="404" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="268" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="268" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="456" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="456" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="294" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="294" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="430" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="430" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="320" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="320" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="404" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="404" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="268" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="268" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="456" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="456" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="294" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="294" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="430" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="430" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="320" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="320" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="404" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="404" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="268" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="268" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="456" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="456" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="294" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="294" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="430" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="430" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="320" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="320" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="404" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="404" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<text x="286" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">P anode</text>
+<text x="434" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">N cathode</text>
+<text x="362" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#FFBC00">depletion</text>
+<line x1="262" y1="200" x2="262" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="462" y1="200" x2="462" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="262" y1="270" x2="348" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="376" y1="270" x2="462" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="356" y1="254" x2="356" y2="286" stroke="#1A1512" stroke-width="3"/>
+<line x1="368" y1="261" x2="368" y2="279" stroke="#1A1512" stroke-width="3"/>
+<text x="340" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">+</text>
+<text x="384" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">−</text>
+<line x1="292" y1="140" x2="432" y2="140" stroke="#1D5E2C" stroke-width="3" marker-end="url(#arr1D5E2C)"/>
+<text x="362" y="318" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1D5E2C">current flows</text>
+<text x="598" y="62" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Reverse bias</text>
+<rect x="488" y="80" width="220" height="120" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<rect x="490" y="82" width="76.0" height="116" rx="2" fill="#FAE8E9" stroke="none" stroke-width="2"/>
+<rect x="630.0" y="82" width="76.0" height="116" rx="2" fill="#E3E9F7" stroke="none" stroke-width="2"/>
+<rect x="566.0" y="82" width="64" height="116" rx="0" fill="#FFFFFF" stroke="#FFBC00" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="504" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="504" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="692" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="692" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="530" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="530" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="666" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="666" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="556" cy="100" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="556" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="640" cy="100" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="640" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="504" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="504" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="692" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="692" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="530" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="530" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="666" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="666" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="556" cy="126" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="556" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="640" cy="126" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="640" y="130" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="504" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="504" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="692" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="692" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="530" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="530" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="666" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="666" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="556" cy="152" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="556" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="640" cy="152" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="640" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="504" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="504" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="692" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="692" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="530" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="530" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="666" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="666" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<circle cx="556" cy="178" r="7" fill="#FFFFFF" stroke="#D2181F" stroke-width="1.5"/>
+<text x="556" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">+</text>
+<circle cx="640" cy="178" r="7" fill="#16338C" stroke="#16338C" stroke-width="1"/>
+<text x="640" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#FFFFFF">−</text>
+<text x="522" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">P anode</text>
+<text x="670" y="216" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">N cathode</text>
+<text x="598" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#FFBC00">depletion</text>
+<line x1="498" y1="200" x2="498" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="698" y1="200" x2="698" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="498" y1="270" x2="584" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="612" y1="270" x2="698" y2="270" stroke="#1A1512" stroke-width="2"/>
+<line x1="592" y1="254" x2="592" y2="286" stroke="#1A1512" stroke-width="3"/>
+<line x1="604" y1="261" x2="604" y2="279" stroke="#1A1512" stroke-width="3"/>
+<text x="576" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">−</text>
+<text x="620" y="258" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">+</text>
+<text x="598" y="318" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#D2181F">leakage only</text>
+<text x="360" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">Holes (+) in the P side, free electrons (−) in the N side. The gold band is the depletion region.</text>
+</svg>

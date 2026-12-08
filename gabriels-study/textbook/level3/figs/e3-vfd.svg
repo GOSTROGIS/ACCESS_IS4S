@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Inside a VFD: converter, DC bus and inverter, with PWM pulses making a sine wave</title><defs><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Inside a variable frequency drive</text>
+<rect x="20" y="60" width="130" height="100" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="85" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">AC in</text>
+<text x="85" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">480 V, 3 phase</text>
+<rect x="170" y="60" width="130" height="100" rx="6" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="235" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Converter</text>
+<text x="235" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">6 diodes</text>
+<rect x="330" y="60" width="130" height="100" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="395" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">DC bus</text>
+<text x="395" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">about 648 to 679 V</text>
+<rect x="490" y="60" width="130" height="100" rx="6" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="555" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Inverter</text>
+<text x="555" y="124" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">6 IGBTs, PWM</text>
+<line x1="150" y1="110" x2="168" y2="110" stroke="#1A1512" stroke-width="2.5" marker-end="url(#arr1A1512)"/>
+<line x1="300" y1="110" x2="318" y2="110" stroke="#1A1512" stroke-width="2.5" marker-end="url(#arr1A1512)"/>
+<line x1="460" y1="110" x2="478" y2="110" stroke="#1A1512" stroke-width="2.5" marker-end="url(#arr1A1512)"/>
+<line x1="620" y1="110" x2="638" y2="110" stroke="#1A1512" stroke-width="2.5" marker-end="url(#arr1A1512)"/>
+<circle cx="668" cy="110" r="30" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="668" y="116" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">M</text>
+<text x="668" y="160" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">345 V, 45 Hz</text>
+<line x1="380" y1="150" x2="380" y2="176" stroke="#1A1512" stroke-width="2"/>
+<line x1="366" y1="176" x2="394" y2="176" stroke="#1A1512" stroke-width="3"/>
+<line x1="366" y1="184" x2="394" y2="184" stroke="#1A1512" stroke-width="3"/>
+<line x1="380" y1="184" x2="380" y2="200" stroke="#1A1512" stroke-width="2"/>
+<text x="400" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">capacitors</text>
+<text x="185" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">line reactor before</text>
+<text x="500" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">load reactor after</text>
+<text x="20" y="228" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#1A1512">PWM: fixed-height pulses, varying width</text>
+<line x1="40" y1="340" x2="700" y2="340" stroke="#CFC8C1" stroke-width="1"/>
+<rect x="48.43165323616142" y="250" width="1.4700268610105012" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="65.3172927196354" y="250" width="4.365414560729183" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="82.2692526593201" y="250" width="7.128161348026463" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="99.32950538677284" y="250" width="9.674322559787642" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="116.53673281199345" y="250" width="11.926534376013102" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="133.9251510931628" y="250" width="13.816364480340994" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="151.52347099599092" y="250" width="15.286391341351495" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="169.35402553162885" y="250" width="16.291948936742283" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="187.43209137942625" y="250" width="16.802483907814107" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="205.7654247127596" y="250" width="16.802483907814107" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="224.35402553162885" y="250" width="16.291948936742283" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="243.19013766265758" y="250" width="15.286391341351498" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="262.2584844264961" y="250" width="13.816364480340997" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="281.53673281199343" y="250" width="11.926534376013102" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="300.99617205343947" y="250" width="9.674322559787642" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="320.6025859926534" y="250" width="7.128161348026464" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="340.3172927196354" y="250" width="4.365414560729188" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="360.09831990282805" y="250" width="1.4700268610105014" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="378.43165323616137" y="340" width="1.4700268610104972" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="395.3172927196354" y="340" width="4.365414560729176" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="412.2692526593201" y="340" width="7.128161348026461" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="429.3295053867728" y="340" width="9.67432255978764" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="446.53673281199343" y="340" width="11.926534376013102" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="463.9251510931628" y="340" width="13.816364480340992" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="481.52347099599086" y="340" width="15.286391341351498" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="499.3540255316288" y="340" width="16.291948936742283" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="517.4320913794262" y="340" width="16.802483907814107" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="535.7654247127596" y="340" width="16.802483907814107" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="554.3540255316288" y="340" width="16.291948936742287" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="573.1901376626575" y="340" width="15.286391341351502" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="592.2584844264961" y="340" width="13.816364480340994" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="611.5367328119935" y="340" width="11.926534376013104" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="630.9961720534394" y="340" width="9.674322559787651" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="650.6025859926534" y="340" width="7.1281613480264605" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="670.3172927196354" y="340" width="4.3654145607291825" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<rect x="690.098319902828" y="340" width="1.4700268610105036" height="90" rx="0" fill="#FFF8E6" stroke="#FFBC00" stroke-width="1"/>
+<path d="M 40.0 340.0 L 43.3 337.5 L 46.6 334.9 L 49.9 332.4 L 53.2 329.8 L 56.5 327.3 L 59.8 324.8 L 63.1 322.3 L 66.4 319.9 L 69.7 317.4 L 73.0 315.0 L 76.3 312.6 L 79.6 310.2 L 82.9 307.8 L 86.2 305.5 L 89.5 303.2 L 92.8 301.0 L 96.1 298.8 L 99.4 296.6 L 102.7 294.5 L 106.0 292.4 L 109.3 290.4 L 112.6 288.4 L 115.9 286.4 L 119.2 284.6 L 122.5 282.7 L 125.8 281.0 L 129.1 279.2 L 132.4 277.6 L 135.7 276.0 L 139.0 274.5 L 142.3 273.0 L 145.6 271.6 L 148.9 270.3 L 152.2 269.0 L 155.5 267.8 L 158.8 266.7 L 162.1 265.7 L 165.4 264.7 L 168.7 263.8 L 172.0 263.0 L 175.3 262.2 L 178.6 261.5 L 181.9 261.0 L 185.2 260.4 L 188.5 260.0 L 191.8 259.6 L 195.1 259.4 L 198.4 259.2 L 201.7 259.0 L 205.0 259.0 L 208.3 259.0 L 211.6 259.2 L 214.9 259.4 L 218.2 259.6 L 221.5 260.0 L 224.8 260.4 L 228.1 261.0 L 231.4 261.5 L 234.7 262.2 L 238.0 263.0 L 241.3 263.8 L 244.6 264.7 L 247.9 265.7 L 251.2 266.7 L 254.5 267.8 L 257.8 269.0 L 261.1 270.3 L 264.4 271.6 L 267.7 273.0 L 271.0 274.5 L 274.3 276.0 L 277.6 277.6 L 280.9 279.2 L 284.2 281.0 L 287.5 282.7 L 290.8 284.6 L 294.1 286.4 L 297.4 288.4 L 300.7 290.4 L 304.0 292.4 L 307.3 294.5 L 310.6 296.6 L 313.9 298.8 L 317.2 301.0 L 320.5 303.2 L 323.8 305.5 L 327.1 307.8 L 330.4 310.2 L 333.7 312.6 L 337.0 315.0 L 340.3 317.4 L 343.6 319.9 L 346.9 322.3 L 350.2 324.8 L 353.5 327.3 L 356.8 329.8 L 360.1 332.4 L 363.4 334.9 L 366.7 337.5 L 370.0 340.0 L 373.3 342.5 L 376.6 345.1 L 379.9 347.6 L 383.2 350.2 L 386.5 352.7 L 389.8 355.2 L 393.1 357.7 L 396.4 360.1 L 399.7 362.6 L 403.0 365.0 L 406.3 367.4 L 409.6 369.8 L 412.9 372.2 L 416.2 374.5 L 419.5 376.8 L 422.8 379.0 L 426.1 381.2 L 429.4 383.4 L 432.7 385.5 L 436.0 387.6 L 439.3 389.6 L 442.6 391.6 L 445.9 393.6 L 449.2 395.4 L 452.5 397.3 L 455.8 399.0 L 459.1 400.8 L 462.4 402.4 L 465.7 404.0 L 469.0 405.5 L 472.3 407.0 L 475.6 408.4 L 478.9 409.7 L 482.2 411.0 L 485.5 412.2 L 488.8 413.3 L 492.1 414.3 L 495.4 415.3 L 498.7 416.2 L 502.0 417.0 L 505.3 417.8 L 508.6 418.5 L 511.9 419.0 L 515.2 419.6 L 518.5 420.0 L 521.8 420.4 L 525.1 420.6 L 528.4 420.8 L 531.7 421.0 L 535.0 421.0 L 538.3 421.0 L 541.6 420.8 L 544.9 420.6 L 548.2 420.4 L 551.5 420.0 L 554.8 419.6 L 558.1 419.0 L 561.4 418.5 L 564.7 417.8 L 568.0 417.0 L 571.3 416.2 L 574.6 415.3 L 577.9 414.3 L 581.2 413.3 L 584.5 412.2 L 587.8 411.0 L 591.1 409.7 L 594.4 408.4 L 597.7 407.0 L 601.0 405.5 L 604.3 404.0 L 607.6 402.4 L 610.9 400.8 L 614.2 399.0 L 617.5 397.3 L 620.8 395.4 L 624.1 393.6 L 627.4 391.6 L 630.7 389.6 L 634.0 387.6 L 637.3 385.5 L 640.6 383.4 L 643.9 381.2 L 647.2 379.0 L 650.5 376.8 L 653.8 374.5 L 657.1 372.2 L 660.4 369.8 L 663.7 367.4 L 667.0 365.0 L 670.3 362.6 L 673.6 360.1 L 676.9 357.7 L 680.2 355.2 L 683.5 352.7 L 686.8 350.2 L 690.1 347.6 L 693.4 345.1 L 696.7 342.5 L 700.0 340.0" stroke="#D2181F" stroke-width="3.5" fill="none"/>
+<text x="700" y="244" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#D2181F">average follows a sine wave</text>
+<text x="360" y="456" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">V/Hz 7.67: 345 V at 45 Hz. DC bus 648 V average, 679 V peak. Example values, worked example 6.</text>
+</svg>

@@ -1,0 +1,1660 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line E · Apply electrical concepts · RAC Mechanic Level 3 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=3">← Gabriel’s Study, Level 3</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 3 textbook</p>
+      <h1>Line E · Apply electrical concepts</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line E · Apply electrical concepts</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-e" class="level1">
+<h1>Line E · Apply electrical concepts</h1>
+<p>Level 1 gave you the circuit, the motor and the relay. Level 2 gave
+you transformers, millivolt circuits, resistors, sensors, PLC ladder
+logic and the walk-in freezer diagram. Level 3 finishes the electrical
+line with the parts of a modern system that are built from
+semiconductors and software: the diodes and thyristors inside every
+control board, the DC power supplies that feed them, electronic
+proportional control, the wiring design of a hydronic heating system,
+the electronically commutated motor, the variable frequency drive, the
+programmable logic controller and the building automation system.</p>
+<p>There are four competencies. E1 is the electronics a mechanic needs
+to understand a control board. E2 is designing and reading a full
+appliance wiring diagram and writing the control narrative that goes
+with it. E3 is the two motor technologies that have taken over air
+handling and pumping: ECMs and VFDs. E4 is choosing a PLC and
+understanding the building automation system it may report to.</p>
+<p>This is electrical work. Everything in this line assumes the lockout
+and testing practice from Level 1: de-energize, lock out, tag, test your
+meter on a known source, test the circuit, test the meter again.
+Electronic equipment adds one more rule: <strong>capacitors hold a
+charge after the power is off.</strong> ECM modules, VFDs and many
+control boards store energy in their DC bus capacitors. Wait the time on
+the equipment label and measure the DC bus before you touch
+anything.</p>
+<section id="e1" class="level2">
+<h2>E1 · Use the principles of electricity and electronics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe how a P-N junction is made, and what forward and reverse
+bias do</li>
+<li>explain how heat and over-current damage semiconductors</li>
+<li>identify diodes, SCRs, triacs, solid state relays and transducers,
+and describe what each does in HVAC/R equipment</li>
+<li>describe half-wave and full-wave rectifiers, filters and regulators,
+and calculate their output</li>
+<li>describe electronic proportional control and calculate a
+proportional output signal</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> semiconductor, doping, N-type, P-type,
+P-N junction, depletion region, forward bias, reverse bias, barrier
+voltage, leakage current, diode, rectifier, bridge rectifier, SCR, gate,
+triac, solid state relay, zero-cross switching, transducer, half-wave,
+full-wave, ripple, filter capacitor, voltage regulator, proportional
+band, offset, direct acting, reverse acting</p>
+</div>
+<section id="e1-pn" class="level3">
+<h3>Semiconductors and the P-N junction</h3>
+<p>A conductor such as copper has many free electrons. An insulator has
+almost none. A <strong>semiconductor</strong> sits between them. Pure
+silicon, the material in almost every diode and transistor, has four
+electrons in its outer shell. In a silicon crystal each atom shares
+those four with its neighbours, so at room temperature very few
+electrons are free to carry current. Pure silicon is a poor
+conductor.</p>
+<p><strong>Impurities</strong> change that. Adding a tiny, controlled
+amount of another element to the crystal is called
+<strong>doping</strong>:</p>
+<ul>
+<li>Doping with an element that has <strong>five</strong> outer
+electrons, such as phosphorus, leaves one electron in each impurity atom
+with nothing to bond to. It is free to move. This is
+<strong>N-type</strong> material: the extra carriers are negative
+electrons.</li>
+<li>Doping with an element that has <strong>three</strong> outer
+electrons, such as boron, leaves a gap where a bond is missing an
+electron. That gap is called a <strong>hole</strong>. A neighbouring
+electron can jump into it, which moves the hole the other way, so holes
+behave like positive carriers. This is <strong>P-type</strong>
+material.</li>
+</ul>
+<p>Both types are still electrically neutral as a whole. The doping only
+decides what kind of carrier is free to move.</p>
+<p>A <strong>P-N junction</strong> is a single crystal doped P-type on
+one side and N-type on the other. At the boundary, free electrons from
+the N side drift across and fill holes on the P side. That leaves a thin
+zone with no free carriers at all, called the <strong>depletion
+region</strong>. The atoms left behind are charged: positive ions on the
+N side and negative ions on the P side. Their charge sets up a small
+voltage across the junction, the <strong>barrier voltage</strong>, which
+stops any more carriers crossing. For silicon it is about 0.6 to 0.7
+V.</p>
+<p><strong>Forward bias.</strong> Connect the positive of a source to
+the P side (the <strong>anode</strong>) and the negative to the N side
+(the <strong>cathode</strong>). The source pushes carriers toward the
+junction, the depletion region narrows, and once the source exceeds the
+barrier voltage, current flows. A conducting silicon diode drops about
+0.7 V whatever the current, within its rating.</p>
+<p><strong>Reverse bias.</strong> Reverse the source. Carriers are
+pulled away from the junction, the depletion region widens, and only a
+tiny <strong>leakage current</strong> flows. If the reverse voltage
+exceeds the diode’s <strong>peak inverse voltage</strong> (PIV) rating,
+the junction breaks down and conducts heavily. An ordinary diode is
+destroyed by that. A Zener diode is built to break down at a set
+voltage, and that is how simple regulators hold a voltage steady.</p>
+<figure id="fig:e1-pn-junction">
+<img src="figs/e1-pn-junction.svg" style="width:95.0%"
+alt="A P-N junction: with no voltage, the depletion region forms at the boundary. Forward bias narrows it and current flows. Reverse bias widens it and only leakage flows." />
+<figcaption aria-hidden="true">A P-N junction: with no voltage, the
+depletion region forms at the boundary. Forward bias narrows it and
+current flows. Reverse bias widens it and only leakage
+flows.</figcaption>
+</figure>
+</section>
+<section id="e1-heat" class="level3">
+<h3>Heat and over-current</h3>
+<p>Semiconductors fail in two common ways, and both come back to
+heat.</p>
+<p><strong>Heat.</strong> As a junction gets hotter, more electrons
+break free of their bonds on their own. Leakage current rises, the
+forward drop falls, and the device’s behaviour drifts. Every device has
+a maximum junction temperature on its data sheet. Power devices, such as
+the SCRs in an electric heat controller or the transistors in a VFD, are
+bolted to a <strong>heat sink</strong> with thermal compound so the heat
+can leave. A blocked fan, a dirty heat sink or a cabinet in the sun can
+push a device past its limit. Heat also feeds itself: a hotter junction
+leaks more, the extra current heats it more, and the device can run away
+to failure.</p>
+<p><strong>Over-current.</strong> A junction is very small, so it can
+only carry a limited current before it overheats. A short circuit
+downstream can destroy a diode or triac in a fraction of a second,
+faster than a breaker opens. That is why electronic controls use
+fast-acting fuses and why the output contacts of a control board are
+rated in amps or in VA. A failed semiconductor usually fails
+<strong>shorted</strong>, conducting in both directions, but it can also
+fail open.</p>
+<p>On the job: if a board’s triac output has failed shorted, the load
+runs with no call. Find out why it failed, for example a shorted coil or
+a load larger than the board’s rating, before you replace the board, or
+the new one will fail the same way.</p>
+</section>
+<section id="e1-devices" class="level3">
+<h3>Electronic devices</h3>
+<p><strong>Diode.</strong> A two-layer device (one P-N junction) that
+passes current in one direction only, anode to cathode. The symbol is an
+arrow pointing in the direction of conventional current, against a bar
+at the cathode. The cathode end of a real diode is marked with a band.
+Diodes rectify AC to DC, block back-feed, and clamp the voltage spike
+when a relay coil is switched off. A diode tests with a meter’s diode
+function: about 0.5 to 0.7 V forward on silicon, OL (open) in reverse. A
+reading near zero both ways means it is shorted. OL both ways means it
+is open.</p>
+<p><strong>Flame rectification</strong> in a gas furnace uses the same
+idea. The flame conducts better toward the large grounded burner than
+toward the small flame rod, so the AC signal the control applies comes
+back as a small DC current, measured in microamps. The control proves
+flame only if it sees that DC current. A dirty rod or a poor burner
+ground reduces it. The required current is on the manufacturer’s
+data.</p>
+<p><strong>Silicon controlled rectifier (SCR).</strong> A four-layer
+device (P-N-P-N) with three terminals: anode, cathode and
+<strong>gate</strong>. It blocks in both directions until a small
+current pulse into the gate turns it on. Then it conducts anode to
+cathode like a diode and stays on, even with the gate pulse removed,
+until the current through it falls to near zero. On AC that happens at
+the end of every half cycle. By choosing when in each half cycle to fire
+the gate, a controller sets how much of each half cycle reaches the
+load. That is <strong>phase angle control</strong>. SCRs control large
+electric heat loads, DC motor drives and battery chargers.</p>
+<p><strong>Triac.</strong> Two SCRs built back to back in one device,
+with one gate. It conducts in both directions, so it can switch AC
+loads. A triac is the switch behind many control board outputs, such as
+the 24 VAC outputs that drive a gas valve, a contactor coil or a zone
+valve, and the dimmer-style speed controls for small fan motors.</p>
+<p><strong>Solid state relay (SSR).</strong> A relay with no moving
+contacts. The control side lights an LED inside the relay. The light
+switches a photo-sensitive device that fires a triac or a pair of SCRs
+on the load side. The light path gives <strong>isolation</strong>: the
+low-voltage control circuit and the line-voltage load are not connected
+electrically. Many SSRs use <strong>zero-cross switching</strong>,
+turning on only when the AC wave passes through zero, which reduces
+electrical noise. An SSR has no contacts to burn, so it suits loads that
+cycle often, such as electric heat staged by a controller. It does have
+a small voltage drop and some leakage when off, it makes heat that must
+be sunk, and it can fail shorted.</p>
+<p><strong>Transducer.</strong> Any device that changes one form of
+energy or signal into another. In HVAC/R the word usually means a sensor
+that changes a physical quantity, such as pressure, temperature,
+humidity or flow, into an electrical signal a controller can read.
+Common outputs are <strong>4 to 20 mA</strong>, <strong>0 to 10
+VDC</strong>, <strong>2 to 10 VDC</strong>, and the <strong>0.5 to 4.5 V
+ratiometric</strong> output of many refrigerant pressure transducers,
+which is a fraction of a 5 V supply. A thermistor and an RTD (Level 2)
+are transducers too: they change temperature into resistance.</p>
+<p>A 4 to 20 mA signal starts at 4 mA, not zero. If the wire breaks, the
+signal drops to 0 mA, which the controller can tell apart from a real
+zero reading of 4 mA. That <strong>live zero</strong> is why 4 to 20 mA
+is the most common signal on long runs.</p>
+<figure id="fig:e1-devices">
+<img src="figs/e1-devices.svg" style="width:95.0%"
+alt="Five electronic devices and their symbols: the diode, the SCR, the triac, the solid state relay and a pressure transducer." />
+<figcaption aria-hidden="true">Five electronic devices and their
+symbols: the diode, the SCR, the triac, the solid state relay and a
+pressure transducer.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: reading a transducer.</strong> A
+refrigerant pressure transducer has a range of 0 to 3500 kPa(g) and a 4
+to 20 mA output. The controller reads 12.0 mA. What is the pressure? A
+second transducer with the same range has a 0.5 to 4.5 V ratiometric
+output on a 5 V supply. It reads 2.5 V. What is its pressure? (Example
+values. Use the range on the transducer’s label.)</p>
+<p>Step 1. The live span is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">20 - 4 = 16</annotation></semantics></math>
+mA. The signal above zero is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">12 - 4 = 8</annotation></semantics></math>
+mA<br />
+Step 2. Fraction of range:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>÷</mo><mn>16</mn><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">8 \div 16 = 0.5</annotation></semantics></math>,
+so pressure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.5</mn><mo>×</mo><mn>3500</mn><mo>=</mo><mn>1750</mn></mrow><annotation encoding="application/x-tex">= 0.5 \times 3500 = 1750</annotation></semantics></math>
+kPa(g)<br />
+Step 3. Ratiometric span is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>−</mo><mn>0.5</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">4.5 - 0.5 = 4</annotation></semantics></math>
+V.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2.5</mn><mo>−</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>4</mn><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">(2.5 - 0.5) \div 4 = 0.5</annotation></semantics></math>,
+so also 1750 kPa(g)</p>
+<div class="keys" data-seq="( 12 − 4 ) ÷ 16 × 3500 ="
+data-label="pressure, kPa(g)">
+<p><strong>On the calculator: pressure, kPa(g)</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">12</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">3500</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1750.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">12</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">3500</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1’750.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 1750 kPa(g) on both. The same rule works for
+any linear transducer: fraction = (reading minus zero) ÷ span.</p>
+</div>
+</section>
+<section id="e1-supplies" class="level3">
+<h3>DC power supplies</h3>
+<p>Control boards, ECM modules, PLCs and sensors run on DC, but the
+supply from the transformer is AC. A <strong>DC power supply</strong>
+turns one into the other in up to four stages: a transformer to get the
+voltage, a <strong>rectifier</strong> to make it flow one way, a
+<strong>filter</strong> to smooth it, and a <strong>regulator</strong>
+to hold it steady.</p>
+<p><strong>Half-wave rectifier.</strong> Components: a transformer
+secondary, one diode and the load. On the half cycle that makes the
+anode positive, the diode conducts and the load sees that half of the
+wave, less the 0.7 V diode drop. On the other half cycle the diode
+blocks and the load sees nothing. The output is a string of positive
+half waves with gaps between them. It is pulsating DC at 60 pulses per
+second on a 60 Hz supply. With no filter, the average DC voltage is the
+peak divided by π, about 32% of the peak. It is simple and cheap, but it
+wastes half of every cycle, and the transformer carries DC in one
+direction, which it does not like. It is used only for very light
+loads.</p>
+<p><strong>Full-wave rectifier.</strong> Components: either a
+centre-tapped secondary and two diodes, or an ordinary secondary and
+four diodes in a <strong>bridge</strong>. In a bridge, two diodes
+conduct on each half cycle and steer the current through the load in the
+same direction every time. Both halves of the wave reach the load, so
+the output is 120 pulses per second. With no filter, the average is
+twice the peak divided by π, about 64% of the peak. The bridge drops two
+diode voltages, about 1.4 V, because the current passes through two
+diodes in series. Full-wave bridges are used in nearly every control
+board supply, in ECM motor modules, and as the first stage of every VFD
+(on three-phase, with six diodes).</p>
+<p><strong>Filters.</strong> A <strong>filter capacitor</strong> across
+the rectifier output charges to the peak voltage on each pulse and feeds
+the load between pulses. The output becomes DC with a small sawtooth
+<strong>ripple</strong>. The ripple voltage, peak to peak, is about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>r</mi></msub><mo>=</mo><mi>I</mi><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo>×</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">V_r = I \div (f \times C)</annotation></semantics></math>,
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>I</mi><annotation encoding="application/x-tex">I</annotation></semantics></math>
+is the load current in amps,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is the pulse frequency (60 Hz half-wave, 120 Hz full-wave) and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+is the capacitance in farads. More capacitance, more pulses or less load
+means less ripple, which is the second reason full-wave is preferred.
+Inductors (chokes) are added in larger supplies, such as the DC bus of a
+VFD.</p>
+<p><strong>Regulators.</strong> A filtered supply still changes with the
+line voltage and the load. A <strong>regulator</strong> holds the output
+constant. A simple one is a Zener diode and resistor. Most boards use a
+three-terminal linear regulator IC, which drops the extra voltage across
+itself as heat:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>V</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi>o</mi><mi>u</mi><mi>t</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">P = (V_{in} - V_{out}) \times I</annotation></semantics></math>.
+Larger supplies use <strong>switching regulators</strong>, which switch
+the input on and off very fast and filter the result. They waste far
+less heat but make more electrical noise. A linear regulator needs its
+input to stay some volts above its output (its dropout voltage, on the
+data sheet), so a low line voltage can drop a board out of regulation
+and make it reset.</p>
+<figure id="fig:e1-rectifiers">
+<img src="figs/e1-rectifiers.svg" style="width:95.0%"
+alt="Rectifier outputs from the same 24 VAC secondary: the AC input, half-wave, full-wave, and full-wave with a filter capacitor. Worked example 2 values." />
+<figcaption aria-hidden="true">Rectifier outputs from the same 24 VAC
+secondary: the AC input, half-wave, full-wave, and full-wave with a
+filter capacitor. Worked example 2 values.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2: a 24 VAC bridge supply.</strong> A control
+board takes 24 VAC from its transformer into a full-wave bridge with a
+1000 µF filter capacitor, and the board draws 0.1 A. Find the peak AC
+voltage, the peak DC after the bridge, the ripple, and the ripple a
+half-wave rectifier would give on the same capacitor. The board then
+regulates down to 24 VDC for a 0.2 A load from a filtered input of about
+32.5 V. How much heat does the linear regulator make? (Example
+values.)</p>
+<p>Step 1. Peak AC:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>p</mi></msub><mo>=</mo><mn>24</mn><mo>×</mo><msqrt><mn>2</mn></msqrt><mo>=</mo><mn>33.9</mn></mrow><annotation encoding="application/x-tex">V_p = 24 \times \sqrt{2} = 33.9</annotation></semantics></math>
+V<br />
+Step 2. Peak DC after the bridge:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>33.9</mn><mo>−</mo><mn>1.4</mn><mo>=</mo><mn>32.5</mn></mrow><annotation encoding="application/x-tex">33.9 - 1.4 = 32.5</annotation></semantics></math>
+V<br />
+Step 3. Full-wave ripple:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>r</mi></msub><mo>=</mo><mn>0.1</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>120</mn><mo>×</mo><mn>0.001</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.83</mn></mrow><annotation encoding="application/x-tex">V_r = 0.1 \div (120 \times 0.001) = 0.83</annotation></semantics></math>
+V peak to peak<br />
+Step 4. Half-wave ripple:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>r</mi></msub><mo>=</mo><mn>0.1</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>60</mn><mo>×</mo><mn>0.001</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">V_r = 0.1 \div (60 \times 0.001) = 1.67</annotation></semantics></math>
+V, twice as much<br />
+Step 5. Regulator heat:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>32.5</mn><mo>−</mo><mn>24</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>0.2</mn><mo>=</mo><mn>1.7</mn></mrow><annotation encoding="application/x-tex">P = (32.5 - 24) \times 0.2 = 1.7</annotation></semantics></math>
+W</p>
+<div class="keys" data-seq="2 √ × 24 =" data-label="peak AC, V">
+<p><strong>On the calculator: peak AC, V</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">√x</span> <span class="k">×</span> <span class="k">24</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">33.9411255</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">√</span> <span
+class="k">2</span> <span class="k">×</span> <span class="k">24</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">33.9411255</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 33.9 V peak, 32.5 V DC, 0.83 V ripple
+full-wave against 1.67 V half-wave, and 1.7 W of heat in the regulator.
+The “24 V” on the transformer is an RMS value. The DC a rectifier and
+capacitor give is close to the peak, not the RMS.</p>
+</div>
+</section>
+<section id="e1-proportional" class="level3">
+<h3>Electronic proportional control</h3>
+<p>At Level 2 you met proportional control with pneumatic and electric
+(potentiometer) controls. Electronic proportional control does the same
+job with a sensor, an electronic controller and an analog output
+signal.</p>
+<p>The controller compares the measured value with the <strong>set
+point</strong>. The difference is the <strong>error</strong>. Over a
+range called the <strong>proportional band</strong> (PB), the output
+moves in proportion to the error, from 0% to 100%. Outside the band the
+output stays at 0% or 100%.</p>
+<ul>
+<li>A <strong>reverse acting</strong> controller raises its output as
+the measured value falls. A heating valve is reverse acting: colder
+room, more heat.</li>
+<li>A <strong>direct acting</strong> controller raises its output as the
+measured value rises. A cooling valve or an outside air damper for free
+cooling is direct acting.</li>
+</ul>
+<p>The output is an analog signal, usually 4 to 20 mA, 0 to 10 VDC or 2
+to 10 VDC, that drives a modulating valve actuator, a damper actuator,
+an ECM speed input or a VFD speed reference.</p>
+<p>Proportional-only control has one built-in weakness:
+<strong>offset</strong>, also called droop. To hold a heating valve 75%
+open, the room must be below set point, because the output is only 75%
+when there is an error. A narrow PB gives less offset but can make the
+loop hunt. A wide PB is stable but drifts further from set point. Adding
+<strong>integral</strong> action, which slowly adds output while any
+error remains, removes the offset. That is the I in the PID loop from
+Level 2.</p>
+<figure id="fig:e1-proportional">
+<img src="figs/e1-proportional.svg" style="width:95.0%"
+alt="Electronic proportional control, reverse acting, set point 20°C, proportional band 4 K, 4 to 20 mA output. Worked example 3 values." />
+<figcaption aria-hidden="true">Electronic proportional control, reverse
+acting, set point 20°C, proportional band 4 K, 4 to 20 mA output. Worked
+example 3 values.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 3: a proportional heating output.</strong> A
+reverse acting controller has a set point of 20°C and a proportional
+band of 4 K, centred on set point so that the output is 50% at 20°C. Its
+output is 4 to 20 mA to a hot water valve. What is the output at 19°C,
+and at 18°C? (Example values.)</p>
+<p>Step 1. Error at 19°C:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>−</mo><mn>19</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">20 - 19 = 1</annotation></semantics></math>
+K below set point<br />
+Step 2. Change in output:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>÷</mo><mn>4</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">1 \div 4 \times 100 = 25\%</annotation></semantics></math>,
+so output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>50</mn><mo>+</mo><mn>25</mn><mo>=</mo><mn>75</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">= 50 + 25 = 75\%</annotation></semantics></math><br />
+Step 3. Signal:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mn>0.75</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">4 + 0.75 \times 16 = 16</annotation></semantics></math>
+mA<br />
+Step 4. At 18°C the error is 2 K, which is half the band:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>100</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">50 + 50 = 100\%</annotation></semantics></math>,
+so 20 mA</p>
+<div class="keys" data-seq="4 + .75 × 16 =" data-label="output, mA">
+<p><strong>On the calculator: output, mA</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">+</span> <span class="k">.75</span> <span class="k">×</span>
+<span class="k">16</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">16.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">+</span> <span class="k">0.75</span> <span class="k">×</span>
+<span class="k">16</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">16.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 75% and 16 mA at 19°C. At 18°C the output
+reaches 100% and 20 mA, the edge of the band. At 22°C it is 0% and 4
+mA.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What makes N-type silicon different from P-type?</li>
+<li>What happens to the depletion region under forward bias and under
+reverse bias?</li>
+<li>A diode reads near zero on the diode test in both directions. What
+is wrong with it?</li>
+<li>How does an SCR turn off on an AC supply?</li>
+<li>Why does a 4 to 20 mA signal start at 4 mA?</li>
+<li>A 24 VAC supply is rectified by a bridge and filtered. About what DC
+voltage do you expect on a light load?</li>
+<li>What two changes reduce the ripple on a filtered supply?</li>
+<li>Why does a proportional-only controller leave an offset?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. N-type is doped with a five-electron
+element and has free electrons. P-type is doped with a three-electron
+element and has holes. 2. Forward bias narrows it and current flows
+above about 0.7 V. Reverse bias widens it and only leakage flows. 3. It
+is shorted. 4. The current falls to near zero at the end of each half
+cycle, and it stays off until the gate fires it again. 5. So that a
+broken wire (0 mA) can be told apart from a real zero reading (4 mA). 6.
+About 32.5 V: the peak of 33.9 V less 1.4 V for the bridge. 7. Any two
+of: more capacitance, full-wave instead of half-wave, less load current.
+8. The output only moves when there is an error, so holding any output
+other than the centre value needs the measured value to sit away from
+set point.</p>
+</details>
+</section>
+</section>
+<section id="e2" class="level2">
+<h2>E2 · Use electrical wiring diagrams and schematics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe transformer phasing, limits, safety devices, controls,
+permissives and interlocks in an appliance circuit</li>
+<li>describe the sequence of operation of a gas furnace and of a
+hydronic heating system</li>
+<li>read schematic, ladder and process flow diagrams</li>
+<li>design a wiring diagram for a four-zone high-temperature hydronic
+heating system</li>
+<li>write a control narrative from a wiring diagram</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> transformer phasing, limit, high limit,
+manual reset, safety device, operating control, permissive, interlock,
+proving switch, low water cut-off, end switch, zone valve, aquastat,
+sequence of operation, control narrative, schematic diagram, ladder
+diagram, process flow diagram</p>
+</div>
+<section id="e2-components" class="level3">
+<h3>Circuit components</h3>
+<p>Every appliance circuit is built from the same families of parts.
+Sort each part on a diagram into one of these families and the diagram
+reads itself.</p>
+<p><strong>Transformer and phasing.</strong> The control transformer
+supplies the 24 VAC control circuit (Level 2 covered sizing by VA). When
+two transformers must feed one control circuit, or two control circuits
+share a common, their secondaries must be <strong>in phase</strong>:
+both R terminals must swing positive at the same moment. Out of phase,
+the two 24 V secondaries add to 48 V across any part connected between
+them, and they fight each other through the common, which overheats
+both. To check phasing, connect the commons, energize both primaries and
+measure between the two R terminals. <strong>About 0 V means in phase.
+About 48 V means out of phase.</strong> Reverse the leads of one
+secondary and measure again. Never parallel transformers unless the
+equipment manufacturer allows it. Many systems use
+<strong>isolation</strong>, a separate transformer for each appliance
+with no shared common, or an isolating relay to pass a signal between
+them.</p>
+<p><strong>Limits.</strong> A <strong>limit</strong> opens on an unsafe
+condition and closes again when it clears. A furnace high limit opens on
+high air temperature in the heat exchanger. A boiler high limit aquastat
+opens on high water temperature. A limit is set above the normal
+operating range, so in normal running it never opens.</p>
+<p><strong>Safety devices.</strong> A <strong>safety device</strong>
+protects people and equipment and must be proven before the burner may
+fire. Many are <strong>manual reset</strong>: once they trip, someone
+has to find the cause and reset them by hand. Examples are a
+manual-reset high limit, a flame rollout switch, a <strong>low water
+cut-off</strong> (LWCO) on a boiler, and the flame safeguard that locks
+out after failed ignition trials.</p>
+<p><strong>Controls.</strong> An <strong>operating control</strong>
+cycles the equipment in normal running: the thermostat, a boiler’s
+operating aquastat, a zone thermostat, a pressure control. It opens and
+closes many times a day.</p>
+<p><strong>Permissives.</strong> A <strong>permissive</strong> is a
+condition that must be true before the next step is allowed. A furnace
+pressure switch proves the inducer is moving air before the control
+board will light the igniter. A flow switch proves the circulator is
+moving water before the burner fires. A permissive does not start
+anything by itself. It permits.</p>
+<p><strong>Interlocks.</strong> An <strong>interlock</strong> ties two
+parts of a system together so one cannot run without the other, or so
+two cannot run at once. A boiler burner interlocked with its circulator
+cannot fire without flow. A make-up air unit interlocked with a kitchen
+exhaust fan starts with it. Heating and cooling on one thermostat are
+interlocked so they cannot run together.</p>
+<p>In a ladder diagram, limits, safety devices and permissives are wired
+<strong>in series</strong> with the load they protect, usually on the
+line side. Any one of them opening stops the load.</p>
+</section>
+<section id="e2-furnace" class="level3">
+<h3>Sequence of operation: a gas furnace</h3>
+<p>A <strong>sequence of operation</strong> is the order of events from
+a call to its end. Here is the sequence of a typical induced draft
+furnace with hot surface ignition and a two-speed or ECM blower. Times
+vary by manufacturer and are set on the control board or in its memory.
+The ones in the figure are examples only.</p>
+<ol type="1">
+<li><strong>Call for heat.</strong> The thermostat closes R to W. The
+control board checks that the limit string (high limit, rollout
+switches) is closed and that the pressure switch is
+<strong>open</strong>. An already closed pressure switch means a stuck
+switch, so the board will not start.</li>
+<li><strong>Inducer.</strong> The board starts the draft inducer. When
+the flue passage is clear and the inducer is moving enough air, the
+pressure switch closes. This is the first permissive.</li>
+<li><strong>Prepurge.</strong> The inducer runs for a set time to clear
+the heat exchanger of any gas.</li>
+<li><strong>Ignition.</strong> The board powers the hot surface igniter
+and waits for it to reach temperature.</li>
+<li><strong>Trial for ignition.</strong> The board opens the gas valve.
+Gas reaches the hot igniter and lights. The board turns the igniter off
+and looks for flame rectification current at the flame sensor. If it
+sees no flame within the trial time, it closes the gas valve, purges,
+and tries again a set number of times before it <strong>locks
+out</strong>.</li>
+<li><strong>Blower on delay.</strong> After a set time, so the heat
+exchanger warms first, the board starts the blower at heating
+speed.</li>
+<li><strong>Steady heat.</strong> The board keeps watching flame, the
+pressure switch and the limits. If any opens, the gas valve closes at
+once.</li>
+<li><strong>End of call.</strong> The thermostat opens. The gas valve
+closes, the inducer runs a postpurge, and the blower runs on through its
+<strong>off delay</strong> to take the remaining heat out of the heat
+exchanger.</li>
+</ol>
+<figure id="fig:e2-furnace-sequence">
+<img src="figs/e2-furnace-sequence.svg" style="width:95.0%"
+alt="A gas furnace sequence of operation on a time line, from the call for heat to the blower off delay. Example times, set by the manufacturer." />
+<figcaption aria-hidden="true">A gas furnace sequence of operation on a
+time line, from the call for heat to the blower off delay. Example
+times, set by the manufacturer.</figcaption>
+</figure>
+</section>
+<section id="e2-hydronic" class="level3">
+<h3>Sequence of operation: a hydronic heating system</h3>
+<p>A <strong>high-temperature hydronic</strong> system heats water in a
+boiler, typically to the range used by baseboard and fan coil heating,
+and pumps it to the zones. In a zone valve system there is one
+circulator, one boiler and one motorized <strong>zone valve</strong> per
+zone. Each zone valve has an <strong>end switch</strong> that closes
+only when the valve is fully open.</p>
+<ol type="1">
+<li><strong>Call for heat.</strong> Zone 2 thermostat closes. It powers
+the zone 2 valve motor (24 VAC).</li>
+<li><strong>Valve opens.</strong> When the valve is fully open, its end
+switch closes. The end switches of all four zones are wired <strong>in
+parallel</strong>, so any one open valve makes the boiler call.</li>
+<li><strong>Boiler and circulator.</strong> The end switch closes the
+boiler’s TT (thermostat) terminals, or energizes a relay that does. The
+circulator starts.</li>
+<li><strong>Permissives.</strong> Before the burner can fire, the low
+water cut-off must prove water in the boiler, and on many systems a flow
+switch must prove the circulator is moving water.</li>
+<li><strong>Burner.</strong> The boiler’s operating aquastat allows the
+burner to fire if the water is below its set point. The burner runs its
+own ignition sequence through its flame safeguard.</li>
+<li><strong>Limits.</strong> The high limit aquastat (manual reset on
+many boilers) opens if the water overheats. The operating aquastat
+cycles the burner to hold the water temperature.</li>
+<li><strong>End of call.</strong> When the last thermostat opens, its
+valve closes, the last end switch opens, the boiler call ends, and the
+circulator stops (some systems run it on for a few minutes to take heat
+out of the boiler).</li>
+</ol>
+<p>Wiring the end switches in parallel is what makes the valve the
+<strong>permissive</strong> for the pump. The circulator never runs
+against four closed valves, and the burner never fires with no zone
+open.</p>
+</section>
+<section id="e2-diagrams" class="level3">
+<h3>Diagram types</h3>
+<p>Three diagram types describe the same system three ways:</p>
+<ul>
+<li>A <strong>schematic</strong> (wiring or connection diagram) shows
+the components where they physically sit and the wires between their
+terminals, with wire colours and terminal numbers. Use it to find a wire
+in the cabinet.</li>
+<li>A <strong>ladder diagram</strong> strips the layout away. The two
+power lines are the rails, each circuit path is a rung, and the
+components sit on the rungs in the order the current reaches them. Use
+it to understand what makes each load run and to trace a fault.</li>
+<li>A <strong>process flow diagram</strong> (PFD) shows the mechanical
+system: the boiler, pump, piping, valves and terminal units, and the
+sensors and controls placed on it, with no wiring at all. Use it to
+understand what the controls are controlling.</li>
+</ul>
+<p>A good set of drawings has all three. A control narrative ties them
+together.</p>
+</section>
+<section id="e2-design" class="level3">
+<h3>Designing the four-zone wiring diagram</h3>
+<p>The outline’s achievement criterion for this competency is to design
+a wiring diagram for a high-temperature four-zone hydronic heating
+system. Design it in this order:</p>
+<ol type="1">
+<li><strong>List the loads and the voltage of each.</strong> For
+example: four 24 VAC zone valve motors, one 24 VAC relay coil, one 120
+VAC circulator, and the boiler’s own burner circuit on its supplied 120
+VAC and its own control.</li>
+<li><strong>Size the transformer.</strong> Add the VA of every 24 VAC
+load that can be on at once and choose the next standard size up (Level
+2).</li>
+<li><strong>Draw the rails.</strong> Line voltage rails L1 and N at the
+top, the transformer, then the 24 VAC rails R and C.</li>
+<li><strong>Draw one rung per load,</strong> with its operating control:
+each thermostat in series with its zone valve motor.</li>
+<li><strong>Add the permissive logic:</strong> the four end switches in
+parallel, in series with the relay coil or the boiler TT terminals.</li>
+<li><strong>Add the line voltage rungs:</strong> the relay contact in
+series with the circulator, and the boiler’s limit string (LWCO,
+manual-reset high limit, operating aquastat) in series with its burner
+control.</li>
+<li><strong>Number the rungs and cross-reference the contacts,</strong>
+so each relay contact can be traced to its coil.</li>
+<li><strong>Write the control narrative</strong> next to the diagram,
+and check that every step in it can be pointed to on a rung.</li>
+</ol>
+<figure id="fig:e2-hydronic-ladder">
+<img src="figs/e2-hydronic-ladder.svg" style="width:95.0%"
+alt="A ladder diagram for a four-zone high-temperature hydronic heating system with zone valves, end switches, a circulator relay and the boiler limit string. Example design." />
+<figcaption aria-hidden="true">A ladder diagram for a four-zone
+high-temperature hydronic heating system with zone valves, end switches,
+a circulator relay and the boiler limit string. Example
+design.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 4: transformer for four zones.</strong> The
+four-zone design above uses four zone valves whose motors draw 0.3 A
+each at 24 VAC, and a circulator relay with a 5 VA coil. All four zones
+can call at once. What transformer do you choose? (Example values. Use
+the VA on the zone valve’s label, and the inrush if the manufacturer
+gives one.)</p>
+<p>Step 1. Each valve motor:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>×</mo><mn>0.3</mn><mo>=</mo><mn>7.2</mn></mrow><annotation encoding="application/x-tex">24 \times 0.3 = 7.2</annotation></semantics></math>
+VA<br />
+Step 2. Four valves:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>7.2</mn><mo>=</mo><mn>28.8</mn></mrow><annotation encoding="application/x-tex">4 \times 7.2 = 28.8</annotation></semantics></math>
+VA<br />
+Step 3. Add the relay coil:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>28.8</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>33.8</mn></mrow><annotation encoding="application/x-tex">28.8 + 5 = 33.8</annotation></semantics></math>
+VA<br />
+Step 4. Choose the next standard size above the load: 40 VA</p>
+<div class="keys" data-seq="4 × 7.2 + 5 =" data-label="total VA">
+<p><strong>On the calculator: total VA</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">7.2</span> <span class="k">+</span>
+<span class="k">5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">33.8</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">4</span> <span
+class="k">×</span> <span class="k">7.2</span> <span class="k">+</span>
+<span class="k">5</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">33.8</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 33.8 VA of load, so a 40 VA transformer.
+Many zone valve manufacturers say how many valves one transformer may
+supply. If the design adds zones later, size for them now or use a
+second, separate transformer.</p>
+</div>
+</section>
+<section id="e2-narrative" class="level3">
+<h3>Writing a control narrative</h3>
+<p>A <strong>control narrative</strong> is a plain-language description
+of how a system is controlled. It says what starts each piece of
+equipment, what must be proven first, what modulates, and what stops it.
+Engineers write one for every project specification, and commissioning
+tests the system against it. A mechanic needs to read one, and at Level
+3 to write one from a wiring diagram.</p>
+<p>Write it from the ladder, one rung at a time, in the order things
+happen:</p>
+<ul>
+<li>Start with <strong>what is always energized</strong> (the
+transformer, any standing pilot or controller).</li>
+<li>Then the <strong>call</strong>: which control closes, and what it
+powers.</li>
+<li>Then each <strong>permissive and interlock</strong>, in the order
+they must prove.</li>
+<li>Then the <strong>operating</strong> and <strong>limit</strong>
+controls and what they do in normal running.</li>
+<li>Then <strong>what ends the call</strong>, and any run-on or
+delay.</li>
+<li>Finish with <strong>safeties and failure modes</strong>: what locks
+out, and what needs a manual reset.</li>
+</ul>
+<p>Use present tense, short sentences, and the names and tags that are
+on the diagram. Here is the narrative for the four-zone diagram
+above:</p>
+<blockquote>
+<p>The 120/24 VAC transformer is energized whenever the boiler’s service
+switch is on. When any zone thermostat (T1 to T4) calls for heat, it
+energizes its zone valve motor (ZV1 to ZV4). When the valve is fully
+open, its end switch closes. The end switches are wired in parallel, so
+any open zone valve energizes relay R1. R1 contact R1-1 starts the
+circulator (P1) and R1 contact R1-2 closes the boiler’s TT terminals.
+The boiler fires only if the low water cut-off proves water and the
+manual-reset high limit is closed. The operating aquastat cycles the
+burner to hold the boiler water temperature at its set point. When the
+last zone is satisfied, its valve closes, its end switch opens, R1 drops
+out, and the circulator and the boiler call stop. A low water or high
+limit trip stops the burner, and the high limit must be reset by hand
+after the cause is found.</p>
+</blockquote>
+<p>Every sentence of that narrative points to a rung. That is the test
+of a good narrative.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>You measure 48 V between the R terminals of two transformers with
+their commons joined. What does it mean, and what do you do?</li>
+<li>What is the difference between a limit and an operating
+control?</li>
+<li>Give one permissive in a furnace and one in a hydronic system.</li>
+<li>Why must the pressure switch be open before a furnace starts its
+inducer?</li>
+<li>Why are zone valve end switches wired in parallel?</li>
+<li>Which diagram type would you use to find a wire in the cabinet, and
+which to trace why a load is not running?</li>
+<li>What goes last in a control narrative?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The secondaries are out of phase.
+Reverse the leads of one secondary and check for about 0 V, or isolate
+the two circuits. 2. A limit opens only on an unsafe condition and is
+set above the normal range. An operating control cycles the equipment in
+normal running. 3. Furnace: the pressure switch proving the inducer.
+Hydronic: the flow switch proving the circulator, or the end switch
+proving the zone valve open. 4. A switch that is closed before the
+inducer runs may be stuck, so it could not prove airflow. 5. So that any
+one open zone can make the boiler and circulator call. 6. A schematic
+(connection) diagram to find the wire. A ladder diagram to trace the
+fault. 7. The safeties and failure modes: what locks out and what needs
+a manual reset.</p>
+</details>
+</section>
+</section>
+<section id="e3" class="level2">
+<h2>E3 · Apply motor and motor control theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the safety, types, application, characteristics, operation
+and troubleshooting of electronically commutated motors</li>
+<li>explain constant torque and constant airflow ECMs, and how external
+static pressure affects each</li>
+<li>describe the parts of a variable frequency drive: conversion, DC
+bus, inversion and pulse width modulation</li>
+<li>describe VFD configuration, protection, limitations and accessories,
+including line and load reactors</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> electronically commutated motor (ECM),
+permanent magnet rotor, commutation, multi-tap, constant torque,
+constant airflow, communicating motor, DIP switch, external static
+pressure, variable frequency drive (VFD), converter, DC bus, inverter,
+IGBT, pulse width modulation (PWM), volts per hertz, carrier frequency,
+line reactor, load reactor, harmonics, bypass, inverter-duty motor</p>
+</div>
+<section id="e3-ecm" class="level3">
+<h3>What an ECM is</h3>
+<p>An <strong>electronically commutated motor</strong> is a brushless DC
+motor with its own electronic controller, called the module, built onto
+the motor or bolted to its end. The rotor carries <strong>permanent
+magnets</strong>. The stator carries the windings. The module rectifies
+the incoming AC to DC (a bridge and filter, exactly as in E1), then
+switches the DC into the stator windings in sequence with transistors,
+so that the magnetic field always leads the rotor round. Sensing where
+the rotor is, and switching the windings to match, is the
+<strong>commutation</strong> a DC motor’s brushes used to do
+mechanically. Here it is electronic.</p>
+<p>Because the rotor is a magnet, no current has to be induced in it.
+That removes the rotor losses of an induction motor, so an ECM is much
+more efficient, especially at reduced speed, and the module can run it
+at any speed in its range rather than at a fixed few.</p>
+<p><strong>Safety.</strong> The module holds a charged DC bus capacitor.
+Disconnect the power, wait the time the manufacturer gives, and verify
+before you unplug or open the module. Never unplug the power or signal
+connector with power on: it can damage the module. ECMs start
+themselves, sometimes after a delay, so a blower that is stopped is not
+necessarily off.</p>
+</section>
+<section id="e3-ecm-types" class="level3">
+<h3>ECM types</h3>
+<p><strong>Multi-tap (constant torque).</strong> The motor has line
+voltage (120 or 240 VAC) connected all the time and five or so speed
+taps. Putting 24 VAC (on most models) on one tap selects a programmed
+<strong>torque</strong>. It is the direct replacement for a PSC
+multi-speed motor, and the furnace or air handler board drives it the
+way it drove the PSC: one output for heat, one for cool, one for fan. A
+constant torque motor holds its torque, not its airflow. When external
+static pressure rises, its speed changes only a little and the airflow
+falls, as with a PSC but less steeply.</p>
+<p><strong>Wired (constant airflow, 16-pin type).</strong> Line power
+goes to a power plug, and a separate multi-pin signal plug carries 24
+VAC inputs from the equipment board (such as G, Y1, Y2, W1, W2, O) and
+sometimes a dehumidify input. The motor is programmed at the factory
+with the equipment’s airflow tables, and <strong>DIP switches</strong>
+or jumpers on the board select the airflow for each mode: heating
+airflow, cooling airflow per ton, a percent trim up or down, and delay
+profiles. The motor measures its own speed and torque and adjusts to
+hold the selected <strong>airflow</strong> as external static pressure
+changes.</p>
+<p><strong>Communicating.</strong> The equipment board and the motor
+talk over a data bus instead of 24 VAC wires. The airflow and the
+profiles are set from the thermostat or a service tool, and the motor
+can report back faults, speed and airflow. A communicating motor will
+usually only run with the matching control.</p>
+<p><strong>Application.</strong> Furnace and air handler blowers,
+condenser fans, fan coils, rooftop unit supply fans, small circulators
+and refrigerated case fans. Constant torque motors suit simple
+replacements and condenser fans. Constant airflow motors suit equipment
+that must hold a design airflow across a coil, such as variable capacity
+heat pumps. Communicating motors come with communicating systems.</p>
+</section>
+<section id="e3-ecm-esp" class="level3">
+<h3>ECM characteristics: airflow and static pressure</h3>
+<p><strong>External static pressure</strong> (ESP) is the resistance of
+everything outside the equipment cabinet: ducts, filter rack, coil if
+field installed, grilles. Measure it with a manometer: static pressure
+in the supply plenum (positive) and in the return plenum (negative). The
+<strong>total external static pressure</strong> is the sum of their
+sizes.</p>
+<p>As the filter loads or a damper closes, ESP rises. The two ECM types
+answer differently:</p>
+<ul>
+<li>A <strong>constant airflow</strong> ECM speeds up to push the same
+airflow through the higher resistance. Airflow holds, but the power
+drawn rises, and the motor runs near its maximum on a badly restricted
+system. A constant airflow motor running at full speed with high power
+is often a sign of a duct or filter problem, not a motor fault.</li>
+<li>A <strong>constant torque</strong> ECM holds its torque. Its airflow
+falls as ESP rises, much like a PSC, though its power stays about the
+same.</li>
+</ul>
+<p>The <strong>fan laws</strong> (affinity laws) from Level 2 still
+apply: airflow is in proportion to speed, pressure to the speed squared,
+and power to the speed cubed. That cube is the reason variable speed
+saves energy.</p>
+<figure id="fig:e3-ecm-types">
+<img src="figs/e3-ecm-types.svg" style="width:95.0%"
+alt="ECM types and how each answers rising external static pressure: constant airflow holds the airflow by raising speed and power, constant torque lets the airflow fall. Example curves." />
+<figcaption aria-hidden="true">ECM types and how each answers rising
+external static pressure: constant airflow holds the airflow by raising
+speed and power, constant torque lets the airflow fall. Example
+curves.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 5: static pressure and fan power.</strong> On
+a furnace with a constant airflow ECM you read +75 Pa in the supply
+plenum and −50 Pa in the return plenum. The manufacturer’s table allows
+125 Pa total external static pressure at this airflow. Is the system
+within it? In a later mode the motor runs at 80% of full speed. About
+what fraction of full speed power does it draw? (Example values.
+Readings in in. w.c. work the same way: +0.30 and −0.20 give 0.50 in.
+w.c.)</p>
+<p>Step 1. Total ESP:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75</mn><mo>+</mo><mn>50</mn><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">75 + 50 = 125</annotation></semantics></math>
+Pa (add the sizes, ignore the signs)<br />
+Step 2. The table allows 125 Pa, so the system is at its limit, not over
+it<br />
+Step 3. Power at 80% speed:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.8</mn><mn>3</mn></msup><mo>=</mo><mn>0.512</mn></mrow><annotation encoding="application/x-tex">0.8^3 = 0.512</annotation></semantics></math>,
+about 51% of full speed power</p>
+<div class="keys" data-seq=".8 yˣ 3 =" data-label="power fraction">
+<p><strong>On the calculator: power fraction</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.8</span> <span
+class="k">yˣ</span> <span class="k">3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.512</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.8</span> <span
+class="k">yˣ</span> <span class="k">3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.512</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 125 Pa, right at the limit, so check the
+filter and the duct before adding any restriction. At 80% speed the
+motor draws about half its full speed power.</p>
+</div>
+</section>
+<section id="e3-ecm-trouble" class="level3">
+<h3>ECM operation and troubleshooting</h3>
+<p><strong>Operation.</strong> Set the DIP switches or the control menu
+to the equipment’s airflow table for the installed capacity, the heating
+input and the duct system, then verify the airflow (by temperature rise
+in heating, by ESP against the fan table, or with a flow hood). Record
+the settings in the unit.</p>
+<p><strong>Troubleshooting</strong> splits into mechanical and
+electronic. Start by deciding which side the fault is on:</p>
+<ul>
+<li><strong>Mechanical:</strong> the motor will not turn freely by hand
+with the power off, the bearings are noisy or rough, the blower wheel is
+loose on the shaft, dirty or rubbing, or the motor mount is broken. A
+seized motor can make a good module look faulty.</li>
+<li><strong>Electronic:</strong> check line voltage at the power plug,
+with the plug in place. Then check the call. On a multi-tap motor, 24
+VAC on a tap. On a wired motor, 24 VAC on the right pins of the signal
+plug. On a communicating motor, the fault codes on the board. If the
+motor has power and a correct call but does not run, test it with the
+manufacturer’s test tool or procedure, which runs the motor directly and
+tells a bad module from a bad motor. On many ECMs the module can be
+replaced on its own.</li>
+<li><strong>Moisture</strong> is a common cause of module failure. Check
+that the wiring has a drip loop and the connectors point down, so
+condensate cannot run into the module.</li>
+</ul>
+</section>
+<section id="e3-vfd" class="level3">
+<h3>What a VFD is</h3>
+<p>A <strong>variable frequency drive</strong> runs a standard
+three-phase induction motor at variable speed by giving it variable
+frequency and voltage. An induction motor’s speed is set by the
+frequency: synchronous speed is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>×</mo><mi>f</mi><mo>÷</mo></mrow><annotation encoding="application/x-tex">120 \times f \div</annotation></semantics></math>
+poles (Level 1). Change the frequency and you change the speed.</p>
+<p><strong>Safety.</strong> A VFD is a line voltage device with a large
+DC bus that stays charged after the power is off. Lock out the drive’s
+supply, wait the time on the drive’s warning label, then measure the DC
+bus at its terminals with a meter rated for it before you touch
+anything. A VFD can start its motor on its own when a run signal or an
+automatic restart is set, so lock out the drive, not just stop it from
+the keypad. Only qualified people program and wire a drive.</p>
+<p><strong>Types.</strong> For HVAC/R the common type is the
+<strong>voltage source PWM drive</strong> for fans and pumps (variable
+torque loads) and compressors (constant torque loads). Drives are sold
+as HVAC drives with built-in fan and pump features, general purpose
+drives, and drives built into the equipment, such as on variable speed
+compressors and EC fan arrays.</p>
+<p><strong>Application.</strong> Supply and return fans, cooling tower
+fans, chilled and hot water pumps, condenser water pumps, compressors on
+variable capacity chillers and rooftop units, and condenser fans. The
+fan laws make the savings: a fan at 75% speed moves 75% of the air for
+about 42% of the power.</p>
+</section>
+<section id="e3-vfd-inside" class="level3">
+<h3>VFD characteristics: inside the drive</h3>
+<p>A VFD has three power stages.</p>
+<p><strong>AC conversion (the converter).</strong> A three-phase
+<strong>diode bridge</strong> of six diodes rectifies the incoming AC to
+DC. It is the three-phase version of the full-wave bridge in E1, and it
+gives six pulses per cycle. The DC that results is about 1.35 times the
+line-to-line voltage on average, and close to 1.41 times (the peak) with
+the bus capacitors charged on a light load.</p>
+<p><strong>DC bus filter.</strong> Large <strong>capacitors</strong>
+smooth the rectified DC into a steady bus voltage and store energy for
+the inverter. Many drives also have a <strong>DC choke</strong>
+(inductor) in the bus, which smooths the current the converter draws and
+cuts harmonics. The DC bus voltage is the first reading to take on a
+drive fault: too high and the drive trips on overvoltage, too low and it
+trips on undervoltage.</p>
+<p><strong>DC inversion (the inverter).</strong> Six fast transistors,
+usually <strong>IGBTs</strong> (insulated gate bipolar transistors),
+switch the DC bus onto the three motor leads. They switch thousands of
+times a second, at the <strong>carrier frequency</strong>.</p>
+<p><strong>PW modulation.</strong> The inverter cannot make a smooth
+sine wave. Instead it uses <strong>pulse width modulation</strong>: it
+makes a train of fixed-height DC pulses and varies their width. Wide
+pulses in the middle of each half cycle and narrow ones at the ends give
+an average that follows a sine wave. The motor’s inductance smooths the
+current into something close to a sine wave at the output frequency.
+Changing the pulse pattern changes both the frequency and the effective
+voltage.</p>
+<p>To keep the motor’s magnetic flux and torque right, a drive holds the
+<strong>volts per hertz</strong> ratio nearly constant: a 460 V, 60 Hz
+motor gets about 7.67 V per Hz, so about 230 V at 30 Hz. HVAC drives can
+use a variable torque curve, which lowers the voltage further at low
+speed on fans and pumps to save energy.</p>
+<p><strong>Line and load reactors.</strong> A <strong>line
+reactor</strong> is a three-phase inductor on the drive’s input. It
+limits the current pulses the converter draws, which reduces harmonics,
+and it protects the drive from voltage spikes and from a supply with low
+impedance. A <strong>load reactor</strong> (or a dV/dt filter) on the
+output slows the steep voltage edges of the PWM pulses. That protects
+the motor insulation from the reflected voltage spikes that build up on
+long motor leads, and reduces motor heating and noise. Reactors are
+rated by their percent impedance and the drive’s current. The drive’s
+manual gives when each is needed and the maximum lead length without
+one.</p>
+<figure id="fig:e3-vfd">
+<img src="figs/e3-vfd.svg" style="width:95.0%"
+alt="Inside a VFD: the six-diode converter, the DC bus with its capacitors, and the six-IGBT inverter making PWM pulses whose average is a sine wave. Worked example 6 values." />
+<figcaption aria-hidden="true">Inside a VFD: the six-diode converter,
+the DC bus with its capacitors, and the six-IGBT inverter making PWM
+pulses whose average is a sine wave. Worked example 6
+values.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 6: DC bus and volts per hertz.</strong> A VFD
+is fed at 480 V three-phase. About what DC bus voltage do you expect? It
+drives a 460 V, 60 Hz fan motor at 45 Hz. What is its volts per hertz,
+its output voltage on a straight V/Hz curve, its speed as a fraction of
+full speed, and its power as a fraction of full speed power? (Example
+values.)</p>
+<p>Step 1. DC bus (average):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.35</mn><mo>×</mo><mn>480</mn><mo>=</mo><mn>648</mn></mrow><annotation encoding="application/x-tex">1.35 \times 480 = 648</annotation></semantics></math>
+V. Near peak on a light load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt><mo>×</mo><mn>480</mn><mo>=</mo><mn>679</mn></mrow><annotation encoding="application/x-tex">\sqrt{2} \times 480 = 679</annotation></semantics></math>
+V<br />
+Step 2. Volts per hertz:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>460</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>7.67</mn></mrow><annotation encoding="application/x-tex">460 \div 60 = 7.67</annotation></semantics></math>
+V/Hz<br />
+Step 3. Output at 45 Hz:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>7.67</mn><mo>×</mo><mn>45</mn><mo>=</mo><mn>345</mn></mrow><annotation encoding="application/x-tex">7.67 \times 45 = 345</annotation></semantics></math>
+V<br />
+Step 4. Speed:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>45</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>0.75</mn></mrow><annotation encoding="application/x-tex">45 \div 60 = 0.75</annotation></semantics></math>.
+Power:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>0.75</mn><mn>3</mn></msup><mo>=</mo><mn>0.42</mn></mrow><annotation encoding="application/x-tex">0.75^3 = 0.42</annotation></semantics></math></p>
+<div class="keys" data-seq="460 ÷ 60 × 45 ="
+data-label="output voltage, V">
+<p><strong>On the calculator: output voltage, V</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">460</span> <span
+class="k">÷</span> <span class="k">60</span> <span class="k">×</span>
+<span class="k">45</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">345.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">460</span> <span
+class="k">÷</span> <span class="k">60</span> <span class="k">×</span>
+<span class="k">45</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">345.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> a DC bus of about 650 to 680 V, 7.67 V/Hz,
+345 V at 45 Hz, 75% speed and about 42% of full speed power. A bus
+reading far outside that range is the first clue on an overvoltage or
+undervoltage trip.</p>
+</div>
+</section>
+<section id="e3-vfd-setup" class="level3">
+<h3>VFD operation, configuration and protection</h3>
+<p><strong>Operation.</strong> The drive starts and stops on a run
+command, from its keypad (hand), from a hard-wired contact or the BAS
+(auto), or over a network. Its speed comes from a <strong>speed
+reference</strong>: an analog signal (4 to 20 mA or 0 to 10 V, as in
+E1), a network value, or its own built-in PID loop controlling to a
+sensor such as duct static pressure. It <strong>ramps</strong> the speed
+up and down at set rates (acceleration and deceleration times) so the
+motor does not draw a large inrush.</p>
+<p><strong>Configuration.</strong> Before the first run, program the
+motor nameplate data (voltage, full load amps, frequency, rpm, power),
+the minimum and maximum frequency, the ramp times, the speed reference
+source and scaling, the run and safety inputs, and the relay outputs
+(running, fault). Many drives have an <strong>auto-tune</strong> that
+measures the motor. Skip frequencies jump over a speed that makes the
+fan or the ductwork resonate.</p>
+<p><strong>Protection.</strong> The drive protects the motor and itself:
+motor overload (a thermal model of the motor, set from its full load
+amps), overcurrent, overvoltage and undervoltage on the DC bus, phase
+loss, ground fault on the output, heat sink over-temperature, and a
+fault log of what tripped and when. The drive’s overload protection
+depends on the full load amps being set correctly. The drive must still
+have the branch circuit protection the electrical code and the drive’s
+manual call for.</p>
+<p><strong>Limitations.</strong></p>
+<ul>
+<li><strong>Motor cooling.</strong> A shaft-mounted fan slows down with
+the motor. A standard motor at low speed on a constant torque load can
+overheat. Use an <strong>inverter-duty</strong> motor or a minimum
+speed.</li>
+<li><strong>Bearing currents.</strong> The PWM edges can drive current
+through the motor bearings to ground, pitting them. Shaft grounding
+rings or insulated bearings prevent it.</li>
+<li><strong>Harmonics.</strong> The converter draws current in pulses,
+which distorts the building’s supply. Reactors, DC chokes and filters
+reduce it.</li>
+<li><strong>Minimum speed.</strong> Compressors need a minimum speed for
+lubrication and oil return. Pumps and fans need enough speed to overcome
+the system’s static head or pressure.</li>
+<li><strong>Motor lead length and insulation,</strong> as above.</li>
+<li><strong>Electrical noise</strong> that can upset nearby controls, so
+follow the drive’s grounding and shielded cable instructions.</li>
+</ul>
+<p><strong>Accessories.</strong> Line and load reactors, dV/dt and sine
+wave filters, EMI/RFI filters, a <strong>bypass</strong> (contactors
+that run the motor across the line at full speed if the drive fails), a
+disconnect, a remote keypad, network cards for BACnet or Modbus, and
+shaft grounding kits.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What does the module of an ECM do that brushes do in a DC
+motor?</li>
+<li>How does a multi-tap ECM select its speed?</li>
+<li>Filter loading raises ESP. What happens to airflow and power on a
+constant airflow ECM, and on a constant torque ECM?</li>
+<li>You read +0.40 in. w.c. supply and −0.25 in. w.c. return. What is
+the total external static pressure?</li>
+<li>Name the three power stages of a VFD.</li>
+<li>Why does a VFD hold volts per hertz nearly constant?</li>
+<li>What does a load reactor protect?</li>
+<li>Why might a standard motor overheat on a VFD at low speed?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. It senses the rotor position and
+switches the stator windings in sequence, which is commutation. 2. 24
+VAC (on most models) is applied to one of its taps, and each tap is
+programmed for a torque. 3. Constant airflow: airflow holds, power
+rises. Constant torque: airflow falls, power stays about the same. 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.40</mn><mo>+</mo><mn>0.25</mn><mo>=</mo><mn>0.65</mn></mrow><annotation encoding="application/x-tex">0.40 + 0.25 = 0.65</annotation></semantics></math>
+in. w.c. 5. The converter (rectifier), the DC bus (filter), and the
+inverter. 6. To keep the motor’s magnetic flux and torque right as the
+speed changes. 7. The motor and its insulation, from the steep PWM
+voltage edges and reflected spikes on long leads. 8. Its shaft fan slows
+down with it, so it cools less while a constant torque load still needs
+full current.</p>
+</details>
+</section>
+</section>
+<section id="e4" class="level2">
+<h2>E4 · Select control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the components, function and applications of a programmable
+logic controller</li>
+<li>select a PLC from manufacturer’s and engineered specifications,
+allowing for integration, codes, limitations and location</li>
+<li>describe the purpose and systems of a building automation
+system</li>
+<li>describe BAS operation: industry standard signals, input and output
+devices, data and trend logging, hardware and software, and access
+levels</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> programmable logic controller (PLC), CPU,
+scan cycle, discrete input, discrete output, analog input, analog
+output, I/O module, rack, spare capacity, building automation system
+(BAS), direct digital control (DDC), controller, supervisory controller,
+front end, BACnet, Modbus, point, object, trend log, alarm, access
+level, load shedding, distributed control</p>
+</div>
+<section id="e4-plc" class="level3">
+<h3>The PLC</h3>
+<p>At Level 2 you learned PLC ladder logic. Level 3 is about
+<strong>choosing</strong> one.</p>
+<p><strong>Components.</strong> A PLC is built from:</p>
+<ul>
+<li>a <strong>power supply</strong>, usually 24 VDC, which itself is a
+DC power supply of the kind in E1</li>
+<li>a <strong>CPU</strong> (processor) with memory for the program and
+data</li>
+<li><strong>input modules</strong>: <strong>discrete</strong> (digital)
+inputs for on or off signals such as a flow switch, an end switch or a
+run status, and <strong>analog</strong> inputs for 4 to 20 mA, 0 to 10
+V, thermistor or RTD signals</li>
+<li><strong>output modules</strong>: <strong>discrete</strong> outputs
+(relay, triac or transistor) to start pumps, fans and valves, and
+<strong>analog</strong> outputs (4 to 20 mA, 0 to 10 V) to modulate
+valves, dampers and drives</li>
+<li><strong>communication</strong> ports and modules for a programming
+computer, an operator screen and networks</li>
+<li>a <strong>rack</strong> or DIN rail mount, and an operator interface
+where one is needed</li>
+</ul>
+<p><strong>Function.</strong> A PLC runs a repeating <strong>scan
+cycle</strong>: it reads every input into memory, runs the program from
+top to bottom using those values, writes the results to the outputs,
+does its housekeeping and communication, and starts again. A scan takes
+milliseconds. Because the inputs are read once per scan, a pulse shorter
+than a scan can be missed, which is why fast counting uses special
+high-speed inputs.</p>
+<p><strong>Applications.</strong> In HVAC/R, PLCs run industrial
+refrigeration plants, ammonia systems, chiller and boiler plant
+sequencing, process cooling, compressor racks in large stores and
+equipment with custom sequences. Building HVAC more often uses
+purpose-built DDC controllers, which are close relatives of the PLC with
+HVAC programs built in.</p>
+<figure id="fig:e4-plc">
+<img src="figs/e4-plc.svg" style="width:95.0%"
+alt="A PLC’s parts and its scan cycle: read inputs, run the program, write outputs, communicate, repeat." />
+<figcaption aria-hidden="true">A PLC’s parts and its scan cycle: read
+inputs, run the program, write outputs, communicate,
+repeat.</figcaption>
+</figure>
+</section>
+<section id="e4-select" class="level3">
+<h3>Selecting a PLC</h3>
+<p>Selecting a PLC means matching it to the job. Work through these
+points:</p>
+<ul>
+<li><strong>Engineered specifications.</strong> On a designed project,
+the specification (C5, MasterFormat Division 25 for integrated
+automation) sets the requirements: the controller type, the protocol,
+the spare capacity, the programming software and who owns it, and the
+documentation. Start there. Where the specification names a product or a
+performance, it rules.</li>
+<li><strong>Function and I/O count.</strong> List every input and output
+by type. Add spare capacity for changes and future points, commonly 10
+to 25% as the specification calls for. Choose modules that cover
+it.</li>
+<li><strong>Manufacturer’s specifications.</strong> Check the I/O types
+and ranges, the supply voltage, the scan time and memory, the operating
+temperature and humidity range, the approvals, and the programming
+software and its licence.</li>
+<li><strong>Integration.</strong> Decide how the PLC will talk to the
+rest of the building: BACnet to the BAS, Modbus to a drive or a meter,
+or a hard-wired contact. A PLC that cannot talk to the building’s BAS
+ends up as an island that no one can monitor.</li>
+<li><strong>Codes.</strong> Control panels must use approved components
+and be built and wired to the electrical code. In Canada that means
+certified equipment to CSA standards and the Canadian Electrical Code as
+adopted in the province, and in BC a permit for the electrical work
+where the regulation requires one. Panels for refrigeration safety
+functions, such as ammonia detection and ventilation, must also meet the
+refrigeration safety code, CSA B52, and the engineer’s design.</li>
+<li><strong>Limitations.</strong> Count the cost of the software and of
+the skills to program it. Decide what happens on power loss or a CPU
+fault: outputs should fail to a safe state, and <strong>safety
+functions</strong> such as high pressure cut-outs, gas detection
+shutdowns and fire alarm shutdowns should be hard-wired so they work
+even if the PLC does not.</li>
+<li><strong>Location.</strong> Choose an enclosure rated for where the
+panel goes (wet, dusty, washdown, cold room, outdoor), keep it within
+its temperature range, give it room for service and cooling, and keep it
+away from heat, vibration and VFD output cables.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 7: PLC I/O count.</strong> A small process
+cooling skid needs 12 discrete inputs, 8 discrete outputs, 6 analog
+inputs and 4 analog outputs. The specification calls for 20% spare on
+every I/O type, rounded up to whole points. How many of each must the
+PLC provide? (Example values.)</p>
+<p>Step 1. Discrete inputs:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>×</mo><mn>1.2</mn><mo>=</mo><mn>14.4</mn></mrow><annotation encoding="application/x-tex">12 \times 1.2 = 14.4</annotation></semantics></math>,
+so 15<br />
+Step 2. Discrete outputs:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>×</mo><mn>1.2</mn><mo>=</mo><mn>9.6</mn></mrow><annotation encoding="application/x-tex">8 \times 1.2 = 9.6</annotation></semantics></math>,
+so 10<br />
+Step 3. Analog inputs:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>×</mo><mn>1.2</mn><mo>=</mo><mn>7.2</mn></mrow><annotation encoding="application/x-tex">6 \times 1.2 = 7.2</annotation></semantics></math>,
+so 8<br />
+Step 4. Analog outputs:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>1.2</mn><mo>=</mo><mn>4.8</mn></mrow><annotation encoding="application/x-tex">4 \times 1.2 = 4.8</annotation></semantics></math>,
+so 5</p>
+<div class="keys" data-seq="12 × 1.2 ="
+data-label="discrete inputs before rounding">
+<p><strong>On the calculator: discrete inputs before
+rounding</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">12</span> <span
+class="k">×</span> <span class="k">1.2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">14.4</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">12</span> <span
+class="k">×</span> <span class="k">1.2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">14.4</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> at least 15 DI, 10 DO, 8 AI and 5 AO. I/O
+modules come in fixed sizes, such as 8 or 16 points, so the real panel
+will usually have more. Always round spare capacity up, never down.</p>
+</div>
+</section>
+<section id="e4-bas" class="level3">
+<h3>Building automation systems</h3>
+<p><strong>Purpose.</strong> A <strong>building automation
+system</strong> (BAS, also called a building management system or energy
+management system) monitors and controls a building’s systems from one
+place. It saves energy by running equipment only when and as much as
+needed, keeps people comfortable and safe, reports alarms, and keeps
+records.</p>
+<p><strong>Systems.</strong> A BAS can cover:</p>
+<ul>
+<li><strong>HVAC:</strong> air handlers, rooftop units, VAV boxes,
+chillers, boilers, pumps, cooling towers, heat pumps, refrigeration</li>
+<li><strong>Ventilation:</strong> outside air control, demand control
+ventilation on CO₂, exhaust and make-up air</li>
+<li><strong>Occupancy:</strong> occupancy sensors and schedules that
+switch spaces between occupied and unoccupied modes</li>
+<li><strong>Lighting:</strong> schedules, occupancy and daylight
+control</li>
+<li><strong>Window coverings:</strong> motorized blinds for glare and
+solar gain</li>
+<li><strong>Load shedding:</strong> turning off or limiting loads to
+stay under a peak electrical demand</li>
+<li><strong>Irrigation,</strong> <strong>sound</strong> and paging</li>
+<li><strong>Security</strong> and access control, and
+<strong>fire</strong> alarm monitoring</li>
+</ul>
+<p>Fire alarm and life safety systems are installed and certified under
+their own codes. A BAS may monitor them or receive a signal from them,
+for example to shut down air handlers on alarm, but it never replaces
+them.</p>
+<p>A <strong>distributed control system</strong> puts a controller at
+each piece of equipment, so each keeps running its own sequence if the
+network fails. <strong>Supervisory controllers</strong> link the
+equipment controllers, run building-wide programs such as schedules and
+load shedding, and pass data up to the <strong>front end</strong>: a
+server and a <strong>computer interface</strong> (a web page or
+workstation) where the operator sees graphics, alarms and trends.</p>
+</section>
+<section id="e4-bas-operation" class="level3">
+<h3>BAS operation</h3>
+<p><strong>Industry standard signals.</strong> Field devices connect to
+controllers with the same signals you met in E1: 4 to 20 mA, 0 to 10 VDC
+and 2 to 10 VDC analog signals, thermistors and RTDs, dry contacts for
+status, and 24 VAC for small actuators. Controllers talk to each other
+over standard <strong>protocols</strong>. The main one in HVAC is
+<strong>BACnet</strong>, published by ASHRAE as Standard 135 and
+internationally as ISO 16484-5. <strong>Modbus</strong> is common on
+drives, meters and equipment controllers. Some equipment uses LonWorks
+or a manufacturer’s own protocol, which needs a gateway to join a BACnet
+system.</p>
+<p><strong>Input and output devices.</strong> Inputs: temperature,
+humidity, pressure and CO₂ sensors, current switches proving a fan or
+pump is running, flow and level switches, meters, and occupancy sensors.
+Outputs: relays to start equipment, valve and damper actuators, ECM and
+VFD speed signals, and lighting relays. Each input or output is a
+<strong>point</strong>, and in BACnet each point is an
+<strong>object</strong> with properties such as its present value, units
+and alarm limits.</p>
+<p><strong>Data logging and trend logging.</strong> A <strong>trend
+log</strong> records a point’s value at a set interval or on a change of
+value. Trends show how a system behaved over hours, days or a season:
+whether a zone overheats every afternoon, whether a valve hunts, whether
+the night setback works. <strong>Data logging</strong> also keeps energy
+use, run hours and alarm histories. Every logged sample takes storage,
+so choose the interval for the job: fast for tuning a loop, slower for
+long-term records.</p>
+<p><strong>Hardware and software requirements.</strong> Controllers,
+supervisory controllers, a network (wired, and sometimes wireless), a
+server or cloud host for the front end, licensed programming and
+graphics software, and backups of every controller’s program. The BAS
+network should be separated from the building’s business network and
+kept secure.</p>
+<p><strong>Access levels of authority.</strong> Not everyone may change
+everything. A BAS gives each user an <strong>access level</strong>: view
+only, operator (change set points and schedules, acknowledge alarms),
+technician (override points, tune loops), and administrator or
+programmer (change programs and users). Every change is logged against
+the user who made it. Use your own login, never a shared one, and return
+any point you override to automatic when you finish.</p>
+<figure id="fig:e4-bas">
+<img src="figs/e4-bas.svg" style="width:95.0%"
+alt="A building automation system: field devices with standard signals, equipment controllers, a supervisory controller and the front end, with the access levels of its users. Worked example 8 values." />
+<figcaption aria-hidden="true">A building automation system: field
+devices with standard signals, equipment controllers, a supervisory
+controller and the front end, with the access levels of its users.
+Worked example 8 values.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 8: scaling BAS points and sizing a
+trend.</strong> A humidity sensor gives 4 to 20 mA for 0 to 100% RH. The
+BAS reads 13.6 mA. What is the humidity? A damper actuator takes 2 to 10
+VDC for 0 to 100% open. What signal holds it 50% open? A trend logs one
+point every 15 minutes for a year. How many samples is that? (Example
+values.)</p>
+<p>Step 1. Humidity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>13.6</mn><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>16</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>60</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(13.6 - 4) \div 16 \times 100 = 60\%</annotation></semantics></math>
+RH<br />
+Step 2. Damper:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><mn>0.5</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">2 + 0.5 \times 8 = 6</annotation></semantics></math>
+V<br />
+Step 3. Samples: 4 per hour, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>365</mn><mo>×</mo><mn>24</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>35</mn><mspace width="0.167em"></mspace><mn>040</mn></mrow><annotation encoding="application/x-tex">365 \times 24 \times 4 = 35\,040</annotation></semantics></math></p>
+<div class="keys" data-seq="( 13.6 − 4 ) ÷ 16 × 100 ="
+data-label="relative humidity, %">
+<p><strong>On the calculator: relative humidity, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">13.6</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">100</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">60.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">13.6</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">100</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">60.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 60% RH, 6 V for half open, and 35 040
+samples for one point for one year. Multiply by every trended point and
+you see why trend intervals are chosen with care.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Name the parts of a PLC.</li>
+<li>Describe a PLC scan cycle.</li>
+<li>Why is spare I/O capacity specified, and why is it rounded up?</li>
+<li>Why should a high pressure cut-out or gas detection shutdown be
+hard-wired rather than only in the PLC program?</li>
+<li>What is BACnet, and which standards define it?</li>
+<li>What is the difference between a distributed controller and a
+supervisory controller?</li>
+<li>A 4 to 20 mA pressure sensor ranged 0 to 500 Pa reads 8 mA. What is
+the pressure?</li>
+<li>Why should a technician use their own BAS login?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Power supply, CPU, input modules
+(discrete and analog), output modules (discrete and analog),
+communication, and the rack or mounting, plus an operator interface
+where needed. 2. Read all inputs, run the program top to bottom, write
+all outputs, communicate, repeat. 3. To allow changes and added points
+without new hardware. Rounding down would leave less than the specified
+spare. 4. So the safety still works if the PLC fails, loses power or has
+a program fault. 5. The standard data communication protocol for
+building automation, ANSI/ASHRAE Standard 135, published internationally
+as ISO 16484-5. 6. A distributed controller runs one piece of equipment
+on its own. A supervisory controller links them, runs building-wide
+programs and passes data to the front end. 7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>16</mn><mo>×</mo><mn>500</mn><mo>=</mo><mn>125</mn></mrow><annotation encoding="application/x-tex">(8 - 4) \div 16 \times 500 = 125</annotation></semantics></math>
+Pa. 8. So every change is logged against the person who made it, and
+their access level matches their authority.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> For E1, know the P-N junction, forward
+and reverse bias, the diode test, what SCRs, triacs and SSRs do,
+half-wave against full-wave rectifiers, the peak of a 24 VAC supply,
+filters and ripple, regulators, and proportional control with its
+offset. For E2, know transformer phasing, the families of circuit
+components (limits, safeties, controls, permissives, interlocks), the
+furnace and hydronic sequences, the three diagram types, and how to
+write a control narrative. For E3, know ECM types, constant airflow
+against constant torque on rising ESP, how to measure ESP, the VFD
+stages, PWM, V/Hz, reactors, and VFD safety. For E4, know PLC parts and
+the scan, the selection points, BAS systems, standard signals and
+protocols, trends and access levels.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-c.html">← Line C · Perform routine trade activities</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

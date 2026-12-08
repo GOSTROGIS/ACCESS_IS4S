@@ -323,15 +323,40 @@ The permission, granted by the owner, that sets who can view,
 acknowledge or change a monitored system. (<a
 href="line-b.html#b8">B8</a>)
 </dd>
+<dt><strong>access level</strong></dt>
+<dd>
+The authority a BAS user has, from view only to administrator. (<a
+href="line-e.html#e4">E4</a>)
+</dd>
 <dt><strong>agreement</strong></dt>
 <dd>
 The signed contract that names the parties, the work, the price, the
 time and the contract documents. (<a href="line-c.html#c5">C5</a>)
 </dd>
+<dt><strong>alarm</strong></dt>
+<dd>
+A BAS message that a point has gone outside its limits or a device has
+failed. (<a href="line-e.html#e4">E4</a>)
+</dd>
 <dt><strong>alarm delay</strong></dt>
 <dd>
 The time a point must stay outside its alarm set point before an alarm
 is sent. (<a href="line-b.html#b8">B8</a>)
+</dd>
+<dt><strong>analog input</strong></dt>
+<dd>
+A PLC or controller input that reads a range, such as 4 to 20 mA. (<a
+href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>analog output</strong></dt>
+<dd>
+A controller output that gives a range, such as 0 to 10 V, to modulate a
+valve, damper or drive. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>aquastat</strong></dt>
+<dd>
+A control that senses water temperature, used as an operating control or
+a high limit on a boiler. (<a href="line-e.html#e2">E2</a>)
 </dd>
 <dt><strong>average load</strong></dt>
 <dd>
@@ -343,15 +368,40 @@ load running. (<a href="line-b.html#b8">B8</a>)
 <section id="glossary-b" class="level3">
 <h3>B</h3>
 <dl>
+<dt><strong>BACnet</strong></dt>
+<dd>
+The building automation data protocol published as ANSI/ASHRAE Standard
+135 and ISO 16484-5. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>barrier voltage</strong></dt>
+<dd>
+The voltage across a depletion region that a forward bias must overcome.
+About 0.6 to 0.7 V for silicon. (<a href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>brazed plate heat exchanger</strong></dt>
 <dd>
 A compact exchanger of brazed corrugated plates with the fluids in
 alternate gaps. It cannot be opened. (<a href="line-c.html#c8">C8</a>)
 </dd>
+<dt><strong>bridge rectifier</strong></dt>
+<dd>
+Four diodes arranged so two conduct on each half cycle and the load
+current always flows the same way. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>building automation system (BAS)</strong></dt>
+<dd>
+A system that monitors and controls a building’s HVAC, lighting and
+other systems from one place. (<a href="line-e.html#e4">E4</a>)
+</dd>
 <dt><strong>bulletin</strong></dt>
 <dd>
 A notice from the regulator that informs or clarifies. (<a
 href="line-c.html#c3">C3</a>)
+</dd>
+<dt><strong>bypass</strong></dt>
+<dd>
+Contactors that run a motor across the line at full speed when its VFD
+is out of service. (<a href="line-e.html#e3">E3</a>)
 </dd>
 </dl>
 </section>
@@ -362,6 +412,11 @@ href="line-c.html#c3">C3</a>)
 <dd>
 Matching a system capacity to its load so it runs steadily. (<a
 href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>carrier frequency</strong></dt>
+<dd>
+The switching rate of a VFD’s inverter transistors. (<a
+href="line-e.html#e3">E3</a>)
 </dd>
 <dt><strong>certified appliance</strong></dt>
 <dd>
@@ -378,20 +433,60 @@ the price or the time. (<a href="line-c.html#c5">C5</a>)
 A tube inside a tube with the fluids in counterflow. Also called tube in
 tube or coax. (<a href="line-c.html#c8">C8</a>)
 </dd>
+<dt><strong>communicating motor</strong></dt>
+<dd>
+An ECM that receives its settings and calls over a data bus and reports
+faults back. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>commutation</strong></dt>
+<dd>
+Switching current to the windings of a motor in step with the rotor
+position. (<a href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>condenser splitting</strong></dt>
 <dd>
 Taking part of a condenser out of service in cold weather to reduce its
 surface. (<a href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>constant airflow</strong></dt>
+<dd>
+An ECM mode that changes speed to hold a set airflow as external static
+pressure changes. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>constant torque</strong></dt>
+<dd>
+An ECM mode that holds a set torque. Its airflow falls as external
+static pressure rises. (<a href="line-e.html#e3">E3</a>)
 </dd>
 <dt><strong>contract documents</strong></dt>
 <dd>
 The documents that together define the work, the price and the terms of
 a contract. (<a href="line-c.html#c5">C5</a>)
 </dd>
+<dt><strong>controller</strong></dt>
+<dd>
+An electronic device that reads inputs, runs a program and drives
+outputs. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>control narrative</strong></dt>
+<dd>
+A plain-language description of how a system is controlled, step by
+step, tied to the wiring diagram. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>converter</strong></dt>
+<dd>
+The rectifier stage of a VFD that turns the incoming AC to DC. (<a
+href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>cooling load</strong></dt>
 <dd>
 The rate at which heat must be removed from a space to hold it at the
 indoor design condition. (<a href="line-b.html#b8">B8</a>)
+</dd>
+<dt><strong>CPU</strong></dt>
+<dd>
+The processor of a PLC or controller. It holds and runs the program. (<a
+href="line-e.html#e4">E4</a>)
 </dd>
 <dt><strong>CSA B149.1</strong></dt>
 <dd>
@@ -409,6 +504,16 @@ they pump nothing. (<a href="line-c.html#c8">C8</a>)
 <section id="glossary-d" class="level3">
 <h3>D</h3>
 <dl>
+<dt><strong>DC bus</strong></dt>
+<dd>
+The filtered DC stage inside a VFD between the converter and the
+inverter. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>depletion region</strong></dt>
+<dd>
+The thin zone at a P-N junction with no free carriers. Forward bias
+narrows it and reverse bias widens it. (<a href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>design condition</strong></dt>
 <dd>
 The outdoor or indoor temperature and humidity a load calculation is
@@ -429,15 +534,56 @@ condenser, often to heat water. (<a href="line-c.html#c8">C8</a>)
 The temperature at which moisture in the air starts to condense. (<a
 href="line-b.html#b8">B8</a>)
 </dd>
+<dt><strong>diode</strong></dt>
+<dd>
+A semiconductor with one P-N junction that passes current in one
+direction only. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>DIP switch</strong></dt>
+<dd>
+A row of small switches on a board, used to set options such as ECM
+airflow. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>direct acting</strong></dt>
+<dd>
+A control whose output rises as the measured value rises, such as a
+cooling valve. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>direct digital control (DDC)</strong></dt>
+<dd>
+Control done by a digital controller running a program, with sensors and
+actuators as its inputs and outputs. (<a href="line-e.html#e4">E4</a>)
+</dd>
 <dt><strong>directive</strong></dt>
 <dd>
 An instruction from a provincial safety manager on how the rules are to
 be applied. It must be followed. (<a href="line-c.html#c3">C3</a>)
 </dd>
+<dt><strong>discrete input</strong></dt>
+<dd>
+A PLC or controller input that reads on or off, such as a switch. (<a
+href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>discrete output</strong></dt>
+<dd>
+A controller output that is on or off, such as a relay contact. (<a
+href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>distributed control</strong></dt>
+<dd>
+A control layout with a controller at each piece of equipment, so each
+keeps running if the network fails. (<a href="line-e.html#e4">E4</a>)
+</dd>
 <dt><strong>division</strong></dt>
 <dd>
 A numbered group of related work in MasterFormat. Division 23 is HVAC.
 (<a href="line-c.html#c5">C5</a>)
+</dd>
+<dt><strong>doping</strong></dt>
+<dd>
+Adding a tiny controlled amount of another element to a semiconductor
+crystal to give it free electrons or holes. (<a
+href="line-e.html#e1">E1</a>)
 </dd>
 <dt><strong>drawings</strong></dt>
 <dd>
@@ -454,6 +600,17 @@ href="line-b.html#b8">B8</a>)
 <section id="glossary-e" class="level3">
 <h3>E</h3>
 <dl>
+<dt><strong>electronically commutated motor (ECM)</strong></dt>
+<dd>
+A brushless DC motor with a permanent magnet rotor whose built-in
+electronics switch the stator windings in sequence. (<a
+href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>end switch</strong></dt>
+<dd>
+A switch in a zone valve that closes only when the valve is fully open.
+(<a href="line-e.html#e2">E2</a>)
+</dd>
 <dt><strong>enthalpy</strong></dt>
 <dd>
 The total heat content of air, sensible and latent, in kJ per kilogram
@@ -479,10 +636,31 @@ run too cold. (<a href="line-c.html#c8">C8</a>)
 Approval on site of equipment that is not certified or has been
 modified, under CSA B149.3. (<a href="line-c.html#c3">C3</a>)
 </dd>
+<dt><strong>filter capacitor</strong></dt>
+<dd>
+A capacitor across a rectifier output that charges to the peak and feeds
+the load between pulses. (<a href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>flooding</strong></dt>
 <dd>
 A metering device feeding too much refrigerant, giving low superheat and
 a risk of floodback. (<a href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>forward bias</strong></dt>
+<dd>
+Positive on the anode and negative on the cathode. The junction conducts
+above its barrier voltage. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>front end</strong></dt>
+<dd>
+The BAS server and computer interface where operators see graphics,
+alarms and trends. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>full-wave</strong></dt>
+<dd>
+A rectifier that passes both halves of each AC cycle in the same
+direction, with two diodes and a centre tap or a four-diode bridge. (<a
+href="line-e.html#e1">E1</a>)
 </dd>
 </dl>
 </section>
@@ -493,6 +671,11 @@ a risk of floodback. (<a href="line-c.html#c8">C8</a>)
 <dd>
 The BC regulation for gas work. It covers qualifications, permits,
 inspections and adopts the B149 codes. (<a href="line-c.html#c3">C3</a>)
+</dd>
+<dt><strong>gate</strong></dt>
+<dd>
+The control terminal of an SCR or triac. A small pulse into it turns the
+device on. (<a href="line-e.html#e1">E1</a>)
 </dd>
 <dt><strong>gateway</strong></dt>
 <dd>
@@ -514,6 +697,16 @@ submittals and closeout. (<a href="line-c.html#c5">C5</a>)
 <section id="glossary-h" class="level3">
 <h3>H</h3>
 <dl>
+<dt><strong>half-wave</strong></dt>
+<dd>
+A rectifier with one diode that passes only one half of each AC cycle.
+(<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>harmonics</strong></dt>
+<dd>
+Currents at multiples of the line frequency, drawn by rectifiers, that
+distort the supply. (<a href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>head pressure control</strong></dt>
 <dd>
 Controls that hold condensing pressure up when the outdoor temperature
@@ -523,6 +716,16 @@ is low. (<a href="line-c.html#c8">C8</a>)
 <dd>
 Using heat a system would otherwise reject, such as condenser heat for
 water or space heating. (<a href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>high limit</strong></dt>
+<dd>
+A limit set above the normal operating range that stops a heat source on
+high temperature. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>hole</strong></dt>
+<dd>
+A gap where a bond is missing an electron. It moves like a positive
+carrier.
 </dd>
 <dt><strong>hot gas bypass</strong></dt>
 <dd>
@@ -544,25 +747,87 @@ steady. (<a href="line-c.html#c8">C8</a>)
 <section id="glossary-i" class="level3">
 <h3>I</h3>
 <dl>
+<dt><strong>IGBT</strong></dt>
+<dd>
+Insulated gate bipolar transistor. The fast switch used in a VFD
+inverter. (<a href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>installation permit</strong></dt>
 <dd>
 The permission a licensed contractor takes out before regulated gas work
 starts. (<a href="line-c.html#c3">C3</a>)
+</dd>
+<dt><strong>interlock</strong></dt>
+<dd>
+A connection that makes one part of a system unable to run without
+another, or stops two running together. (<a
+href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>inverter</strong></dt>
+<dd>
+The VFD stage that switches the DC bus into variable frequency AC for
+the motor. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>inverter-duty motor</strong></dt>
+<dd>
+A motor built to run on a VFD, with better insulation and cooling at low
+speed. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>I/O module</strong></dt>
+<dd>
+A PLC module that connects field inputs or outputs to the controller.
+(<a href="line-e.html#e4">E4</a>)
 </dd>
 </dl>
 </section>
 <section id="glossary-l" class="level3">
 <h3>L</h3>
 <dl>
+<dt><strong>ladder diagram</strong></dt>
+<dd>
+A diagram with the power lines as rails and each circuit path as a rung,
+in the order current reaches each part. (<a
+href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>leakage current</strong></dt>
+<dd>
+The very small current that flows through a reverse biased junction or
+an off semiconductor switch. (<a href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>liability</strong></dt>
 <dd>
 Legal responsibility for damage or injury caused by the work. (<a
 href="line-c.html#c5">C5</a>)
 </dd>
+<dt><strong>limit</strong></dt>
+<dd>
+A device that opens on an unsafe condition and closes again when it
+clears. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>line reactor</strong></dt>
+<dd>
+An inductor on a VFD’s input that limits current pulses and harmonics
+and protects the drive from spikes. (<a href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>liquid suction heat exchanger</strong></dt>
 <dd>
 An exchanger in which warm liquid gives heat to cold suction gas. (<a
 href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>live zero</strong></dt>
+<dd>
+The 4 mA bottom of a 4 to 20 mA signal. A broken wire reads 0 mA and can
+be told apart from a real zero.
+</dd>
+<dt><strong>load reactor</strong></dt>
+<dd>
+An inductor on a VFD’s output that slows the PWM voltage edges to
+protect the motor and its leads. (<a href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>load shedding</strong></dt>
+<dd>
+Turning off or limiting loads to keep a building under a peak electrical
+demand. (<a href="line-e.html#e4">E4</a>)
 </dd>
 <dt><strong>load variation</strong></dt>
 <dd>
@@ -575,11 +840,21 @@ A load well below design, which lowers suction pressure and can cause
 icing, short cycling and poor oil return. (<a
 href="line-c.html#c8">C8</a>)
 </dd>
+<dt><strong>low water cut-off</strong></dt>
+<dd>
+A boiler safety that stops the burner if the water level falls too low.
+(<a href="line-e.html#e2">E2</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-m" class="level3">
 <h3>M</h3>
 <dl>
+<dt><strong>manual reset</strong></dt>
+<dd>
+A safety that stays open after it trips until someone resets it by hand.
+(<a href="line-e.html#e2">E2</a>)
+</dd>
 <dt><strong>margin</strong></dt>
 <dd>
 The share of the selling price left after costs, which covers overhead
@@ -605,6 +880,16 @@ occurs. (<a href="line-b.html#b8">B8</a>)
 The air that results when return air and outdoor air streams combine
 before the coil. (<a href="line-b.html#b8">B8</a>)
 </dd>
+<dt><strong>Modbus</strong></dt>
+<dd>
+A simple serial and network protocol common on drives, meters and
+equipment controllers. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>multi-tap</strong></dt>
+<dd>
+A constant torque ECM whose speed is chosen by putting a control voltage
+on one of its taps. (<a href="line-e.html#e3">E3</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-n" class="level3">
@@ -619,20 +904,99 @@ The title of CSA B149.1. (<a href="line-c.html#c3">C3</a>)
 The form a permit holder submits when regulated gas work is finished,
 before the system goes into service. (<a href="line-c.html#c3">C3</a>)
 </dd>
+<dt><strong>N-type</strong></dt>
+<dd>
+Silicon doped with a five-electron element. Its free carriers are
+electrons. (<a href="line-e.html#e1">E1</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-o" class="level3">
+<h3>O</h3>
+<dl>
+<dt><strong>object</strong></dt>
+<dd>
+The BACnet representation of a point, with properties such as present
+value and units. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>offset</strong></dt>
+<dd>
+The steady difference between set point and measured value left by
+proportional-only control. Also called droop. (<a
+href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>operating control</strong></dt>
+<dd>
+A control that cycles equipment in normal running, such as a thermostat.
+(<a href="line-e.html#e2">E2</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-p" class="level3">
 <h3>P</h3>
 <dl>
+<dt><strong>peak inverse voltage</strong></dt>
+<dd>
+The highest reverse voltage a diode can block before it breaks down.
+</dd>
 <dt><strong>peak load</strong></dt>
 <dd>
 The highest hourly load on the design day. Equipment is sized to meet
 it. (<a href="line-b.html#b8">B8</a>)
 </dd>
+<dt><strong>permanent magnet rotor</strong></dt>
+<dd>
+A rotor carrying magnets, so no current has to be induced in it. (<a
+href="line-e.html#e3">E3</a>)
+</dd>
+<dt><strong>permissive</strong></dt>
+<dd>
+A condition that must be proven before the next step is allowed, such as
+a pressure switch proving the inducer. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>P-N junction</strong></dt>
+<dd>
+The boundary between P-type and N-type material in one crystal. It
+passes current one way only. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>point</strong></dt>
+<dd>
+One input, output or value in a BAS. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>process flow diagram</strong></dt>
+<dd>
+A drawing of the mechanical system with its sensors and controls,
+without wiring. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>programmable logic controller (PLC)</strong></dt>
+<dd>
+An industrial computer that reads inputs, runs a stored program and
+drives outputs in a repeating scan. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>proportional band</strong></dt>
+<dd>
+The range of the measured value over which a proportional controller
+moves its output from 0 to 100%. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>proving switch</strong></dt>
+<dd>
+A switch that proves a fan, pump or flow is working before the next step
+is allowed. (<a href="line-e.html#e2">E2</a>)
+</dd>
 <dt><strong>psychrometrics</strong></dt>
 <dd>
 The study of the properties of moist air and the processes that change
 them. (<a href="line-b.html#b8">B8</a>)
+</dd>
+<dt><strong>P-type</strong></dt>
+<dd>
+Silicon doped with a three-electron element. Its free carriers are
+holes. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>pulse width modulation (PWM)</strong></dt>
+<dd>
+Making an AC output from fixed-height DC pulses of varying width whose
+average follows a sine wave. (<a href="line-e.html#e3">E3</a>)
 </dd>
 </dl>
 </section>
@@ -648,6 +1012,16 @@ A price offered for defined work. (<a href="line-c.html#c5">C5</a>)
 <section id="glossary-r" class="level3">
 <h3>R</h3>
 <dl>
+<dt><strong>rack</strong></dt>
+<dd>
+The frame or rail a PLC’s modules mount on. (<a
+href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>rectifier</strong></dt>
+<dd>
+A circuit of diodes that changes AC into DC. (<a
+href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>regenerative heat exchanger</strong></dt>
 <dd>
 An exchanger that recovers heat from a stream and returns it to the same
@@ -668,11 +1042,31 @@ and alarms over a network. (<a href="line-b.html#b8">B8</a>)
 A written question to the designer when the documents are unclear or
 conflict. (<a href="line-c.html#c5">C5</a>)
 </dd>
+<dt><strong>reverse acting</strong></dt>
+<dd>
+A control whose output rises as the measured value falls, such as a
+heating valve. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>reverse bias</strong></dt>
+<dd>
+Negative on the anode and positive on the cathode. Only a small leakage
+current flows. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>ripple</strong></dt>
+<dd>
+The small rise and fall left on a filtered DC output between rectifier
+pulses. (<a href="line-e.html#e1">E1</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-s" class="level3">
 <h3>S</h3>
 <dl>
+<dt><strong>safety device</strong></dt>
+<dd>
+A device that must be proven before equipment may run and stops it on an
+unsafe condition. (<a href="line-e.html#e2">E2</a>)
+</dd>
 <dt><strong>safety order</strong></dt>
 <dd>
 An order that requires specific action, such as correcting a hazard or
@@ -689,15 +1083,52 @@ The BC regulation with rules that apply across all regulated
 technologies, such as permits and fees. (<a
 href="line-c.html#c3">C3</a>)
 </dd>
+<dt><strong>scan cycle</strong></dt>
+<dd>
+The repeating PLC routine of reading inputs, running the program,
+writing outputs and communicating. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>schematic diagram</strong></dt>
+<dd>
+A wiring diagram showing components where they sit and the wires between
+their terminals. (<a href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>semiconductor</strong></dt>
+<dd>
+A material such as silicon that conducts better than an insulator and
+worse than a conductor. Doping sets how it conducts. (<a
+href="line-e.html#e1">E1</a>)
+</dd>
 <dt><strong>sensible heat ratio (SHR)</strong></dt>
 <dd>
 The sensible load divided by the total load on a coil or space. (<a
 href="line-b.html#b8">B8</a>)
 </dd>
+<dt><strong>sequence of operation</strong></dt>
+<dd>
+The order of events in a piece of equipment from a call to its end. (<a
+href="line-e.html#e2">E2</a>)
+</dd>
 <dt><strong>shell and tube heat exchanger</strong></dt>
 <dd>
 An exchanger with a tube bundle inside a shell, one fluid in the tubes
 and one around them. (<a href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>silicon controlled rectifier</strong></dt>
+<dd>
+A four-layer device that blocks until a gate pulse turns it on, then
+conducts one way until the current falls to near zero.
+</dd>
+<dt><strong>solid state relay</strong></dt>
+<dd>
+A relay with no moving contacts. An LED isolates the control side and
+switches a triac or SCRs on the load side. (<a
+href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>spare capacity</strong></dt>
+<dd>
+Extra I/O or space left in a controller for changes and future points.
+(<a href="line-e.html#e4">E4</a>)
 </dd>
 <dt><strong>specifications</strong></dt>
 <dd>
@@ -708,6 +1139,12 @@ and tests in words. (<a href="line-c.html#c5">C5</a>)
 <dd>
 A metering device feeding too little refrigerant, giving high superheat
 and low suction pressure. (<a href="line-c.html#c8">C8</a>)
+</dd>
+<dt><strong>supervisory controller</strong></dt>
+<dd>
+A BAS controller that links equipment controllers, runs building-wide
+programs and passes data to the front end. (<a
+href="line-e.html#e4">E4</a>)
 </dd>
 </dl>
 </section>
@@ -720,11 +1157,42 @@ The independent organization that administers the Safety Standards Act
 for gas and other regulated technologies in BC. (<a
 href="line-c.html#c3">C3</a>)
 </dd>
+<dt><strong>total external static pressure</strong></dt>
+<dd>
+The supply plenum static plus the return plenum static, added as sizes,
+across the equipment’s outside resistance.
+</dd>
+<dt><strong>transducer</strong></dt>
+<dd>
+A device that changes one form of signal into another, such as pressure
+into a 4 to 20 mA signal. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>transformer phasing</strong></dt>
+<dd>
+Matching two transformer secondaries so their R terminals swing positive
+together. Out of phase they add to double voltage. (<a
+href="line-e.html#e2">E2</a>)
+</dd>
+<dt><strong>trend log</strong></dt>
+<dd>
+A record of a point’s value taken at a set interval or on a change of
+value. (<a href="line-e.html#e4">E4</a>)
+</dd>
+<dt><strong>triac</strong></dt>
+<dd>
+A device that works like two SCRs back to back with one gate, so it can
+switch AC. (<a href="line-e.html#e1">E1</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-v" class="level3">
 <h3>V</h3>
 <dl>
+<dt><strong>variable frequency drive (VFD)</strong></dt>
+<dd>
+A device that runs an AC induction motor at variable speed by varying
+its supply frequency and voltage. (<a href="line-e.html#e3">E3</a>)
+</dd>
 <dt><strong>variable speed compressor</strong></dt>
 <dd>
 A compressor driven at varying speed by a drive so its capacity follows
@@ -734,6 +1202,16 @@ the load. (<a href="line-c.html#c8">C8</a>)
 <dd>
 A change BC makes to a clause of the national code when it adopts it,
 listed in the regulation schedule. (<a href="line-c.html#c3">C3</a>)
+</dd>
+<dt><strong>voltage regulator</strong></dt>
+<dd>
+A circuit that holds a DC output voltage steady as the input and load
+change. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>volts per hertz</strong></dt>
+<dd>
+The ratio of voltage to frequency a VFD holds to keep a motor’s flux and
+torque right. (<a href="line-e.html#e3">E3</a>)
 </dd>
 </dl>
 </section>
@@ -750,6 +1228,21 @@ period. (<a href="line-c.html#c5">C5</a>)
 The temperature read by a thermometer with a wet wick in moving air. It
 is lower than dry bulb unless the air is saturated. (<a
 href="line-b.html#b8">B8</a>)
+</dd>
+</dl>
+</section>
+<section id="glossary-z" class="level3">
+<h3>Z</h3>
+<dl>
+<dt><strong>zero-cross switching</strong></dt>
+<dd>
+Turning a load on only as the AC wave passes through zero, to cut
+electrical noise. (<a href="line-e.html#e1">E1</a>)
+</dd>
+<dt><strong>zone valve</strong></dt>
+<dd>
+A motorized valve that opens to send heating water to one zone. (<a
+href="line-e.html#e2">E2</a>)
 </dd>
 </dl>
 </section>
@@ -772,7 +1265,7 @@ href="line-c.html#c5-quote">C5</a>)</p>
 </section>
 </section>
 
-<nav class="tb-pn"><a class="btn" href="line-c.html">← Line C · Perform routine trade activities</a><span></span></nav>
+<nav class="tb-pn"><a class="btn" href="line-e.html">← Line E · Apply electrical concepts</a><span></span></nav>
 </main>
 </div>
 <footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>

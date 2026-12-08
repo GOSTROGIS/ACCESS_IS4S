@@ -70,3 +70,98 @@ heat recovery	Using heat a system would otherwise reject, such as condenser heat
 hunting	A metering device superheat swinging up and down instead of holding steady.
 flooding	A metering device feeding too much refrigerant, giving low superheat and a risk of floodback.
 starving	A metering device feeding too little refrigerant, giving high superheat and low suction pressure.
+semiconductor	A material such as silicon that conducts better than an insulator and worse than a conductor. Doping sets how it conducts.
+doping	Adding a tiny controlled amount of another element to a semiconductor crystal to give it free electrons or holes.
+N-type	Silicon doped with a five-electron element. Its free carriers are electrons.
+P-type	Silicon doped with a three-electron element. Its free carriers are holes.
+hole	A gap where a bond is missing an electron. It moves like a positive carrier.
+P-N junction	The boundary between P-type and N-type material in one crystal. It passes current one way only.
+depletion region	The thin zone at a P-N junction with no free carriers. Forward bias narrows it and reverse bias widens it.
+barrier voltage	The voltage across a depletion region that a forward bias must overcome. About 0.6 to 0.7 V for silicon.
+forward bias	Positive on the anode and negative on the cathode. The junction conducts above its barrier voltage.
+reverse bias	Negative on the anode and positive on the cathode. Only a small leakage current flows.
+peak inverse voltage	The highest reverse voltage a diode can block before it breaks down.
+silicon controlled rectifier	A four-layer device that blocks until a gate pulse turns it on, then conducts one way until the current falls to near zero.
+triac	A device that works like two SCRs back to back with one gate, so it can switch AC.
+solid state relay	A relay with no moving contacts. An LED isolates the control side and switches a triac or SCRs on the load side.
+zero-cross switching	Turning a load on only as the AC wave passes through zero, to cut electrical noise.
+transducer	A device that changes one form of signal into another, such as pressure into a 4 to 20 mA signal.
+live zero	The 4 mA bottom of a 4 to 20 mA signal. A broken wire reads 0 mA and can be told apart from a real zero.
+half-wave	A rectifier with one diode that passes only one half of each AC cycle.
+full-wave	A rectifier that passes both halves of each AC cycle in the same direction, with two diodes and a centre tap or a four-diode bridge.
+bridge rectifier	Four diodes arranged so two conduct on each half cycle and the load current always flows the same way.
+ripple	The small rise and fall left on a filtered DC output between rectifier pulses.
+filter capacitor	A capacitor across a rectifier output that charges to the peak and feeds the load between pulses.
+voltage regulator	A circuit that holds a DC output voltage steady as the input and load change.
+proportional band	The range of the measured value over which a proportional controller moves its output from 0 to 100%.
+offset	The steady difference between set point and measured value left by proportional-only control. Also called droop.
+reverse acting	A control whose output rises as the measured value falls, such as a heating valve.
+direct acting	A control whose output rises as the measured value rises, such as a cooling valve.
+transformer phasing	Matching two transformer secondaries so their R terminals swing positive together. Out of phase they add to double voltage.
+permissive	A condition that must be proven before the next step is allowed, such as a pressure switch proving the inducer.
+interlock	A connection that makes one part of a system unable to run without another, or stops two running together.
+low water cut-off	A boiler safety that stops the burner if the water level falls too low.
+end switch	A switch in a zone valve that closes only when the valve is fully open.
+sequence of operation	The order of events in a piece of equipment from a call to its end.
+control narrative	A plain-language description of how a system is controlled, step by step, tied to the wiring diagram.
+process flow diagram	A drawing of the mechanical system with its sensors and controls, without wiring.
+electronically commutated motor (ECM)	A brushless DC motor with a permanent magnet rotor whose built-in electronics switch the stator windings in sequence.
+multi-tap	A constant torque ECM whose speed is chosen by putting a control voltage on one of its taps.
+constant airflow	An ECM mode that changes speed to hold a set airflow as external static pressure changes.
+constant torque	An ECM mode that holds a set torque. Its airflow falls as external static pressure rises.
+total external static pressure	The supply plenum static plus the return plenum static, added as sizes, across the equipment's outside resistance.
+variable frequency drive (VFD)	A device that runs an AC induction motor at variable speed by varying its supply frequency and voltage.
+DC bus	The filtered DC stage inside a VFD between the converter and the inverter.
+IGBT	Insulated gate bipolar transistor. The fast switch used in a VFD inverter.
+pulse width modulation (PWM)	Making an AC output from fixed-height DC pulses of varying width whose average follows a sine wave.
+volts per hertz	The ratio of voltage to frequency a VFD holds to keep a motor's flux and torque right.
+carrier frequency	The switching rate of a VFD's inverter transistors.
+line reactor	An inductor on a VFD's input that limits current pulses and harmonics and protects the drive from spikes.
+load reactor	An inductor on a VFD's output that slows the PWM voltage edges to protect the motor and its leads.
+inverter-duty motor	A motor built to run on a VFD, with better insulation and cooling at low speed.
+scan cycle	The repeating PLC routine of reading inputs, running the program, writing outputs and communicating.
+discrete input	A PLC or controller input that reads on or off, such as a switch.
+analog input	A PLC or controller input that reads a range, such as 4 to 20 mA.
+building automation system (BAS)	A system that monitors and controls a building's HVAC, lighting and other systems from one place.
+supervisory controller	A BAS controller that links equipment controllers, runs building-wide programs and passes data to the front end.
+BACnet	The building automation data protocol published as ANSI/ASHRAE Standard 135 and ISO 16484-5.
+Modbus	A simple serial and network protocol common on drives, meters and equipment controllers.
+trend log	A record of a point's value taken at a set interval or on a change of value.
+access level	The authority a BAS user has, from view only to administrator.
+load shedding	Turning off or limiting loads to keep a building under a peak electrical demand.
+CPU	The processor of a PLC or controller. It holds and runs the program.
+DIP switch	A row of small switches on a board, used to set options such as ECM airflow.
+I/O module	A PLC module that connects field inputs or outputs to the controller.
+alarm	A BAS message that a point has gone outside its limits or a device has failed.
+analog output	A controller output that gives a range, such as 0 to 10 V, to modulate a valve, damper or drive.
+aquastat	A control that senses water temperature, used as an operating control or a high limit on a boiler.
+bypass	Contactors that run a motor across the line at full speed when its VFD is out of service.
+communicating motor	An ECM that receives its settings and calls over a data bus and reports faults back.
+commutation	Switching current to the windings of a motor in step with the rotor position.
+controller	An electronic device that reads inputs, runs a program and drives outputs.
+converter	The rectifier stage of a VFD that turns the incoming AC to DC.
+diode	A semiconductor with one P-N junction that passes current in one direction only.
+direct digital control (DDC)	Control done by a digital controller running a program, with sensors and actuators as its inputs and outputs.
+discrete output	A controller output that is on or off, such as a relay contact.
+distributed control	A control layout with a controller at each piece of equipment, so each keeps running if the network fails.
+front end	The BAS server and computer interface where operators see graphics, alarms and trends.
+gate	The control terminal of an SCR or triac. A small pulse into it turns the device on.
+harmonics	Currents at multiples of the line frequency, drawn by rectifiers, that distort the supply.
+high limit	A limit set above the normal operating range that stops a heat source on high temperature.
+inverter	The VFD stage that switches the DC bus into variable frequency AC for the motor.
+ladder diagram	A diagram with the power lines as rails and each circuit path as a rung, in the order current reaches each part.
+leakage current	The very small current that flows through a reverse biased junction or an off semiconductor switch.
+limit	A device that opens on an unsafe condition and closes again when it clears.
+manual reset	A safety that stays open after it trips until someone resets it by hand.
+operating control	A control that cycles equipment in normal running, such as a thermostat.
+permanent magnet rotor	A rotor carrying magnets, so no current has to be induced in it.
+point	One input, output or value in a BAS.
+object	The BACnet representation of a point, with properties such as present value and units.
+programmable logic controller (PLC)	An industrial computer that reads inputs, runs a stored program and drives outputs in a repeating scan.
+proving switch	A switch that proves a fan, pump or flow is working before the next step is allowed.
+rack	The frame or rail a PLC's modules mount on.
+rectifier	A circuit of diodes that changes AC into DC.
+safety device	A device that must be proven before equipment may run and stops it on an unsafe condition.
+schematic diagram	A wiring diagram showing components where they sit and the wires between their terminals.
+spare capacity	Extra I/O or space left in a controller for changes and future points.
+zone valve	A motorized valve that opens to send heating water to one zone.
