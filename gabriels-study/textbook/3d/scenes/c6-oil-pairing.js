@@ -27,7 +27,7 @@ export default function (ctx) {
   const label = o => P.decal(0.15, 0.13, (g, W, H) => {
     g.fillStyle = css(0xffffff); g.fillRect(0, 0, W, H);
     g.fillStyle = css(o.cap); g.fillRect(0, 0, W, H * 0.26);
-    g.fillStyle = 'tokens.surface'; g.font = `bold ${Math.round(H * 0.17)}px Arial`; g.textAlign = 'center'; g.fillText(o.k, W / 2, H * 0.2);
+    g.fillStyle = '#' + 'ffffff'; g.font = `bold ${Math.round(H * 0.17)}px Arial`; g.textAlign = 'center'; g.fillText(o.k, W / 2, H * 0.2);
     g.fillStyle = css(0x1a1a1a); g.font = `${Math.round(H * 0.085)}px Arial`;
     g.fillText(o.uses, W / 2, H * 0.48);
     g.fillStyle = css(o.hyg ? 0xb5141b : 0x4a4e54); g.font = `bold ${Math.round(H * 0.085)}px Arial`; g.fillText(o.note, W / 2, H * 0.72);
