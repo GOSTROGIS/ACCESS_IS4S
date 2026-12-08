@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300"><title>A load calculation program only checks what you type into it</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="300" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Software load calculation workflow</text>
+<rect x="20" y="70" width="122" height="150" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="81" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Gather data</text>
+<text x="81" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">plans, walls,</text>
+<text x="81" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">windows, design</text>
+<text x="81" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">temperatures</text>
+<line x1="144" y1="145" x2="158" y2="145" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<rect x="160" y="70" width="122" height="150" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="221" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Enter inputs</text>
+<text x="221" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">one room or</text>
+<text x="221" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">zone at a time,</text>
+<text x="221" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">units checked</text>
+<line x1="284" y1="145" x2="298" y2="145" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<rect x="300" y="70" width="122" height="150" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="361" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Run and read</text>
+<text x="361" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">heat loss and</text>
+<text x="361" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">gain by room</text>
+<text x="361" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">and in total</text>
+<line x1="424" y1="145" x2="438" y2="145" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<rect x="440" y="70" width="122" height="150" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="501" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Manual check</text>
+<text x="501" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">rough check by</text>
+<text x="501" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">hand: is the</text>
+<text x="501" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">answer sensible?</text>
+<line x1="564" y1="145" x2="578" y2="145" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<rect x="580" y="70" width="122" height="150" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="641" y="98" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Schedule out</text>
+<text x="641" y="130" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">equipment and</text>
+<text x="641" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">airflow schedule</text>
+<text x="641" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#1A1512">for the job file</text>
+<text x="360" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#D2181F">Wrong inputs give a confident wrong answer. Verify the data entry before you trust the output.</text>
+</svg>

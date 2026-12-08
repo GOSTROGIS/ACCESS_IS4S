@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Three ways to read a small air pressure: U-tube, inclined and diaphragm gauges</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Reading low air pressures</text>
+<rect x="24" y="54" width="220" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="134" y="80" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">U-tube manometer</text>
+<path d="M 104 112 L 104 300 Q 104 330 134 330 Q 164 330 164 300 L 164 112" stroke="#CFC8C1" stroke-width="10" fill="none"/>
+<path d="M 104 230 L 104 300 Q 104 330 134 330 Q 164 330 164 300 L 164 170" stroke="#16338C" stroke-width="6" fill="none"/>
+<line x1="70" y1="230" x2="104" y2="230" stroke="#625D58" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="164" y1="170" x2="200" y2="170" stroke="#625D58" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="196" y1="230" x2="196" y2="170" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<line x1="196" y1="170" x2="196" y2="230" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="204" y="205" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#D2181F">h</text>
+<text x="104" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">higher P</text>
+<text x="164" y="104" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">lower P</text>
+<text x="40" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Pressure difference = height</text>
+<text x="40" y="374" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">of the liquid column h.</text>
+<text x="40" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">1 in. w.c. = about 249 Pa</text>
+<rect x="250" y="54" width="220" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="80" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Inclined manometer</text>
+<path d="M 280 280 L 440 190" stroke="#CFC8C1" stroke-width="10" fill="none"/>
+<path d="M 280 280 L 380 224" stroke="#16338C" stroke-width="6" fill="none"/>
+<rect x="266" y="270" width="30" height="30" rx="3" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<line x1="300" y1="261" x2="306" y2="271" stroke="#1A1512" stroke-width="1"/>
+<line x1="325" y1="247" x2="331" y2="257" stroke="#1A1512" stroke-width="1"/>
+<line x1="350" y1="233" x2="356" y2="243" stroke="#1A1512" stroke-width="1"/>
+<line x1="375" y1="219" x2="381" y2="229" stroke="#1A1512" stroke-width="1"/>
+<line x1="400" y1="205" x2="406" y2="215" stroke="#1A1512" stroke-width="1"/>
+<line x1="425" y1="191" x2="431" y2="201" stroke="#1A1512" stroke-width="1"/>
+<text x="400" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">scale is</text>
+<text x="400" y="184" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">stretched out</text>
+<text x="266" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Same liquid column, laid</text>
+<text x="266" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">on a slope. A small rise</text>
+<text x="266" y="372" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">moves the meniscus a long</text>
+<text x="266" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">way, so low pressures read</text>
+<text x="266" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">more precisely.</text>
+<rect x="476" y="54" width="220" height="360" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="586" y="80" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">Diaphragm dial gauge</text>
+<circle cx="586" cy="200" r="76" fill="#FFFFFF" stroke="#1A1512" stroke-width="3"/>
+<line x1="540.7" y1="245.3" x2="535.1" y2="250.9" stroke="#1A1512" stroke-width="2"/>
+<line x1="525.1" y1="219.8" x2="517.5" y2="222.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="522.8" y1="190.0" x2="514.9" y2="188.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="534.2" y1="162.4" x2="527.8" y2="157.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="556.9" y1="143.0" x2="553.3" y2="135.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="586.0" y1="136.0" x2="586.0" y2="128.0" stroke="#1A1512" stroke-width="2"/>
+<line x1="615.1" y1="143.0" x2="618.7" y2="135.8" stroke="#1A1512" stroke-width="2"/>
+<line x1="637.8" y1="162.4" x2="644.2" y2="157.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="649.2" y1="190.0" x2="657.1" y2="188.7" stroke="#1A1512" stroke-width="2"/>
+<line x1="646.9" y1="219.8" x2="654.5" y2="222.2" stroke="#1A1512" stroke-width="2"/>
+<line x1="631.3" y1="245.3" x2="636.9" y2="250.9" stroke="#1A1512" stroke-width="2"/>
+<line x1="586" y1="200" x2="620" y2="160" stroke="#D2181F" stroke-width="3"/>
+<circle cx="586" cy="200" r="5" fill="#1A1512" stroke="#1A1512" stroke-width="2"/>
+<text x="586" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">in. w.c.</text>
+<text x="540" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">HIGH port</text>
+<text x="632" y="296" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">LOW port</text>
+<text x="492" y="336" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">A diaphragm moves a needle.</text>
+<text x="492" y="354" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">No liquid, so it mounts on</text>
+<text x="492" y="372" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">a wall, a filter rack or a</text>
+<text x="492" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">duct. Reads the difference</text>
+<text x="492" y="408" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">between its two ports.</text>
+</svg>

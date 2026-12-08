@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>A pitot tube reads total and static pressure, and the difference is velocity pressure</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Pitot tube in a duct</text>
+<rect x="40" y="90" width="640" height="150" rx="0" fill="#FFFFFF" stroke="#1A1512" stroke-width="3"/>
+<line x1="70" y1="120" x2="200" y2="120" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<line x1="70" y1="150" x2="200" y2="150" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<line x1="70" y1="180" x2="200" y2="180" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<line x1="70" y1="210" x2="200" y2="210" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<text x="70" y="112" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#16338C">airflow</text>
+<path d="M 330 165 L 450 165 L 450 60" stroke="#625D58" stroke-width="8" fill="none"/>
+<circle cx="330" cy="165" r="4" fill="#D2181F" stroke="#D2181F" stroke-width="2"/>
+<text x="318" y="190" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#1A1512">tip faces the air</text>
+<circle cx="390" cy="158" r="3" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<circle cx="410" cy="158" r="3" fill="#FFBC00" stroke="#1A1512" stroke-width="1"/>
+<text x="400" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">side holes</text>
+<rect x="500" y="270" width="180" height="120" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="512" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Total = static + velocity</text>
+<text x="512" y="314" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Velocity pressure (VP)</text>
+<text x="512" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">= total - static</text>
+<text x="512" y="350" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">V = 4005 x sqrt(VP)</text>
+<text x="512" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">fpm, VP in in. w.c.</text>
+<rect x="40" y="270" width="440" height="120" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="56" y="296" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Traverse: take readings at equal-area points</text>
+<text x="56" y="314" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">across the duct, then average the velocities</text>
+<text x="56" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">(not the pressures). Air moves slower near the</text>
+<text x="56" y="350" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">walls, so one centre reading reads high.</text>
+<text x="56" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Flow (cfm) = duct area (sq ft) x velocity (fpm)</text>
+</svg>

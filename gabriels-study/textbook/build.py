@@ -17,7 +17,7 @@ BOXES = {'objectives', 'keyterms', 'example', 'safety', 'tip', 'exam', 'check', 
 BOX_LABEL = {'safety': 'Safety', 'tip': 'Field tip', 'exam': 'Exam focus', 'example': 'Worked example',
              'check': 'Check your understanding', 'answers': 'Answers', 'objectives': 'Objectives', 'keyterms': 'Key terms'}
 BANNED = re.compile('[;–—]')
-TITLES = {1: 'Level 1'}
+TITLES = {1: 'Level 1', 2: 'Level 2', 3: 'Level 3', 4: 'Level 4'}
 
 
 def pandoc_json(path):

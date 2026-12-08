@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>The four air side calculations a mechanic makes from tool readings</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="32" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">From readings to answers</text>
+<rect x="24" y="56" width="330" height="146" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="40" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#D2181F">Velocity</text>
+<text x="40" y="114" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">From a pitot and manometer:</text>
+<text x="40" y="133" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">V (fpm) = 4005 x sqrt(VP in. w.c.)</text>
+<text x="40" y="152" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Metric, standard air:</text>
+<text x="40" y="171" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">v (m/s) = sqrt(2 x VP Pa / 1.2)</text>
+<rect x="372" y="56" width="330" height="146" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="388" y="86" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#D2181F">Volume</text>
+<text x="388" y="114" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Q = A x V</text>
+<text x="388" y="133" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">cfm = sq ft x fpm</text>
+<text x="388" y="152" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">m3/s = m2 x m/s</text>
+<text x="388" y="171" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">1 m3/s = 1000 L/s</text>
+<rect x="24" y="214" width="330" height="146" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="40" y="244" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#D2181F">Temperature rise</text>
+<text x="40" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Sensible heat, standard air:</text>
+<text x="40" y="291" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Btu/h = 1.08 x cfm x dT (F)</text>
+<text x="40" y="310" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">W = 1.21 x L/s x dT (C)</text>
+<text x="40" y="329" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">dT = supply - return</text>
+<rect x="372" y="214" width="330" height="146" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="388" y="244" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#D2181F">Fan speed (belt)</text>
+<text x="388" y="272" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Tachometer reads the shaft.</text>
+<text x="388" y="291" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">Fan rpm = motor rpm x</text>
+<text x="388" y="310" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">motor pulley dia /</text>
+<text x="388" y="329" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#1A1512">fan pulley dia</text>
+</svg>
