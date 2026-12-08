@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Temperature glide of a zeotropic blend compared with an azeotrope in the evaporator</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Zeotropic glide: why charge as liquid</text>
+<rect x="30" y="56" width="320" height="230" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="190" y="82" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Azeotrope (R-507A)</text>
+<line x1="60" y1="180" x2="320" y2="180" stroke="#16338C" stroke-width="5"/>
+<text x="190" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">boils at one temperature</text>
+<text x="190" y="210" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">about -21 °C at 300 kPa abs</text>
+<text x="190" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Behaves like a single refrigerant.</text>
+<rect x="370" y="56" width="320" height="230" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="530" y="82" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Zeotrope (R-448A)</text>
+<line x1="400" y1="220" x2="660" y2="165" stroke="#D2181F" stroke-width="5"/>
+<text x="400" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#16338C">bubble point</text>
+<text x="400" y="256" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">-31.1 °C</text>
+<text x="660" y="154" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#D2181F">dew point  -24.7 °C</text>
+<text x="530" y="112" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">at 200 kPa abs: glide about 6 K</text>
+<rect x="30" y="300" width="660" height="90" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="44" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Charge zeotropes as LIQUID from the cylinder, so the blend enters at its proper composition.</text>
+<text x="44" y="339" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Meter liquid slowly into the suction side through a restrictor, or into the liquid line.</text>
+<text x="44" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Superheat: use the DEW point.  Subcooling: use the BUBBLE point.</text>
+<text x="44" y="373" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Glide values calculated with CoolProp. Use the manufacturer PT chart on the job.</text>
+</svg>
