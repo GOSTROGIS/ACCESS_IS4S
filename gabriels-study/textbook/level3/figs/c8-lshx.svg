@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340"><title>Liquid suction heat exchanger in counterflow, R-134a, worked example 4</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="340" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Liquid suction heat exchanger (R-134a)</text>
+<rect x="210" y="110" width="300" height="110" rx="12" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<line x1="180" y1="140" x2="540" y2="140" stroke="#D2181F" stroke-width="8"/>
+<line x1="500" y1="140" x2="542" y2="140" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<line x1="540" y1="190" x2="180" y2="190" stroke="#16338C" stroke-width="8"/>
+<line x1="220" y1="190" x2="178" y2="190" stroke="#16338C" stroke-width="3" marker-end="url(#arr16338C)"/>
+<text x="170" y="145" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#D2181F">liquid in 40°C</text>
+<text x="550" y="145" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#D2181F">liquid out 35°C</text>
+<text x="550" y="195" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">suction in −5°C</text>
+<text x="170" y="195" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#16338C">suction out 3.7°C</text>
+<text x="360" y="170" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">7.4 kJ/kg passes from the liquid to the vapour</text>
+<rect x="40" y="248" width="640" height="76" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="54" y="272" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Condensing 40°C, evaporating −10°C. Refrigerating effect 140.5 to 147.9 kJ/kg, about 5% more.</text>
+<text x="54" y="294" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Vapour has a lower specific heat than liquid, so it warms 8.7 K while the liquid cools 5 K. Example values.</text>
+</svg>

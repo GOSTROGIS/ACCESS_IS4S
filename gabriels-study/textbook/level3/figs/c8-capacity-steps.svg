@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>Compressor capacity steps by unloading, staging and speed, worked example 3</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Three ways to step compressor capacity</text>
+<text x="120" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Unloaders (45 kW)</text>
+<rect x="30" y="90.0" width="50" height="200.0" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="55" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">45 kW</text>
+<text x="55" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">6 cyl</text>
+<rect x="94" y="156.66666666666669" width="50" height="133.33333333333331" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="119" y="150.66666666666669" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">30 kW</text>
+<text x="119" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">4 cyl</text>
+<rect x="158" y="223.33333333333334" width="50" height="66.66666666666666" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="183" y="217.33333333333334" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">15 kW</text>
+<text x="183" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">2 cyl</text>
+<text x="360" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">3 equal compressors</text>
+<rect x="270" y="90.0" width="50" height="200.0" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="295" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">45 kW</text>
+<text x="295" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">3 on</text>
+<rect x="334" y="156.66666666666669" width="50" height="133.33333333333331" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="359" y="150.66666666666669" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">30 kW</text>
+<text x="359" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">2 on</text>
+<rect x="398" y="223.33333333333334" width="50" height="66.66666666666666" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="423" y="217.33333333333334" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">15 kW</text>
+<text x="423" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">1 on</text>
+<text x="600" y="66" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Variable speed (30 kW)</text>
+<rect x="510" y="156.66666666666669" width="50" height="133.33333333333331" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="535" y="150.66666666666669" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">30 kW</text>
+<text x="535" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">60 Hz</text>
+<rect x="574" y="178.88888888888889" width="50" height="111.11111111111111" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="599" y="172.88888888888889" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">25 kW</text>
+<text x="599" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">50 Hz</text>
+<rect x="638" y="201.11111111111111" width="50" height="88.88888888888889" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="663" y="195.11111111111111" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">20 kW</text>
+<text x="663" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">40 Hz</text>
+<line x1="20" y1="290" x2="700" y2="290" stroke="#1A1512" stroke-width="1.5"/>
+<rect x="40" y="326" width="640" height="40" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="351" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">Capacity taken as in proportion to working cylinders, compressors or speed. Example values.</text>
+</svg>

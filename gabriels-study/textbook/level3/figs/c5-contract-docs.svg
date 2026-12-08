@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420"><title>The contract documents, the order a mechanic reads the specification, and how RFIs and change orders enter</title><defs><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker></defs><rect width="720" height="420" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">The contract documents</text>
+<rect x="20" y="60" width="160" height="80" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="100" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Agreement</text>
+<text x="100" y="116" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">parties, work, price, time</text>
+<rect x="192" y="60" width="160" height="80" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="272" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">General conditions</text>
+<text x="272" y="116" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">terms, changes, disputes</text>
+<rect x="364" y="60" width="160" height="80" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="444" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Drawings</text>
+<text x="444" y="116" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">where, how big, connections</text>
+<rect x="536" y="60" width="160" height="80" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="616" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Specifications</text>
+<text x="616" y="116" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">products, methods, tests</text>
+<text x="360" y="172" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Specifications by MasterFormat division: read in this order (example)</text>
+<rect x="30" y="186" width="124" height="56" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="92" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Division 23</text>
+<text x="92" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">HVAC</text>
+<rect x="164" y="186" width="124" height="56" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="226" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Division 01</text>
+<text x="226" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">General requirements</text>
+<rect x="298" y="186" width="124" height="56" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Division 25</text>
+<text x="360" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Integrated automation</text>
+<rect x="432" y="186" width="124" height="56" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="494" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Division 26</text>
+<text x="494" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Electrical</text>
+<rect x="566" y="186" width="124" height="56" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="628" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Division 22</text>
+<text x="628" y="230" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">Plumbing</text>
+<rect x="60" y="270" width="270" height="120" rx="6" fill="#FFFFFF" stroke="#16338C" stroke-width="2"/>
+<text x="195" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#16338C">RFI: asks</text>
+<text x="195" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">a written question to the designer</text>
+<text x="195" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">when documents are unclear or</text>
+<text x="195" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">conflict. Send it before you build.</text>
+<rect x="390" y="270" width="270" height="120" rx="6" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="525" y="296" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#D2181F">Change order: changes</text>
+<text x="525" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">a signed agreement that changes the</text>
+<text x="525" y="340" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">work, the price or the time. No extra</text>
+<text x="525" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">work on a verbal request.</text>
+<line x1="332" y1="330" x2="388" y2="330" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+</svg>

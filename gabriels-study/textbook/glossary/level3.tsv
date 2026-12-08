@@ -19,3 +19,54 @@ remote monitoring	A system that reads a site's sensors and controllers and sends
 gateway	The site device that collects monitoring data and connects it to the network or a cellular modem.
 alarm delay	The time a point must stay outside its alarm set point before an alarm is sent.
 access authority	The permission, granted by the owner, that sets who can view, acknowledge or change a monitored system.
+CSA B149.1	The CSA Group standard for installing natural gas and propane piping, appliances, venting and equipment. BC adopts it through the Gas Safety Regulation.
+Natural gas and propane installation code	The title of CSA B149.1.
+Technical Safety BC	The independent organization that administers the Safety Standards Act for gas and other regulated technologies in BC.
+Safety Standards Act	The BC law that sets up the safety system for regulated technologies, including gas.
+Safety Standards General Regulation	The BC regulation with rules that apply across all regulated technologies, such as permits and fees.
+Gas Safety Regulation	The BC regulation for gas work. It covers qualifications, permits, inspections and adopts the B149 codes.
+installation permit	The permission a licensed contractor takes out before regulated gas work starts.
+notification of completion	The form a permit holder submits when regulated gas work is finished, before the system goes into service.
+certified appliance	An appliance tested and listed by a recognized certification organization and marked to show it.
+field approval	Approval on site of equipment that is not certified or has been modified, under CSA B149.3.
+variation	A change BC makes to a clause of the national code when it adopts it, listed in the regulation schedule.
+bulletin	A notice from the regulator that informs or clarifies.
+directive	An instruction from a provincial safety manager on how the rules are to be applied. It must be followed.
+safety order	An order that requires specific action, such as correcting a hazard or stopping use of a product.
+authority having jurisdiction	The organization or person responsible for enforcing a code or regulation in a given place.
+contract documents	The documents that together define the work, the price and the terms of a contract.
+agreement	The signed contract that names the parties, the work, the price, the time and the contract documents.
+general conditions	The standard terms of a contract, such as payment, changes, insurance and disputes.
+drawings	The contract documents that show the work graphically.
+specifications	The contract documents that describe the products, methods, standards and tests in words.
+MasterFormat	The numbering system that organizes specifications into divisions.
+division	A numbered group of related work in MasterFormat. Division 23 is HVAC.
+general requirements	Division 01 requirements that apply to all trades, such as site access, submittals and closeout.
+warranty	A promise that work and materials will be free of defects for a stated period.
+liability	Legal responsibility for damage or injury caused by the work.
+change order	A signed agreement between owner and contractor that changes the work, the price or the time.
+request for information (RFI)	A written question to the designer when the documents are unclear or conflict.
+quote	A price offered for defined work.
+design criteria	The loads, temperatures and conditions a system is designed to meet.
+margin	The share of the selling price left after costs, which covers overhead and profit.
+markup	A percentage added to cost to get a selling price.
+capacity control	Matching a system capacity to its load so it runs steadily.
+load variation	A change in the load from weather, sun, occupancy, product or the number of evaporators running.
+low load	A load well below design, which lowers suction pressure and can cause icing, short cycling and poor oil return.
+head pressure control	Controls that hold condensing pressure up when the outdoor temperature is low.
+condenser splitting	Taking part of a condenser out of service in cold weather to reduce its surface.
+evaporator pressure regulator (EPR)	A valve that holds an evaporator pressure above a setting so it does not run too cold.
+hot gas bypass	Discharge gas let into the low side to add a false load and hold suction pressure up.
+cylinder unloader	A device that holds the suction valves of a bank of cylinders open so they pump nothing.
+variable speed compressor	A compressor driven at varying speed by a drive so its capacity follows the load.
+brazed plate heat exchanger	A compact exchanger of brazed corrugated plates with the fluids in alternate gaps. It cannot be opened.
+shell and tube heat exchanger	An exchanger with a tube bundle inside a shell, one fluid in the tubes and one around them.
+coaxial heat exchanger	A tube inside a tube with the fluids in counterflow. Also called tube in tube or coax.
+regenerative heat exchanger	An exchanger that recovers heat from a stream and returns it to the same process.
+enthalpy wheel	A rotating wheel that carries heat and moisture between exhaust and supply air streams.
+liquid suction heat exchanger	An exchanger in which warm liquid gives heat to cold suction gas.
+desuperheater	An exchanger that takes heat from hot discharge gas before the condenser, often to heat water.
+heat recovery	Using heat a system would otherwise reject, such as condenser heat for water or space heating.
+hunting	A metering device superheat swinging up and down instead of holding steady.
+flooding	A metering device feeding too much refrigerant, giving low superheat and a risk of floodback.
+starving	A metering device feeding too little refrigerant, giving high superheat and low suction pressure.
