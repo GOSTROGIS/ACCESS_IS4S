@@ -471,3 +471,10 @@ zeotrope	A refrigerant blend whose parts boil at different temperatures, giving 
 zeotropic	Describes a blend with temperature glide, which must be charged as liquid so its composition stays correct.
 zero energy state	The condition of equipment when every energy source has been isolated, released or blocked.
 ΔT (temperature split)	The temperature difference of the air across a coil, between the air entering and leaving it.
+bimetallic strip relay	A thermal overload relay in which the heater bends a strip of two different metals, and a linkage trips the normally closed contact open.
+drum switch	A rotary selector switch with horsepower-rated contacts, used to control motor speed and direction. It has no overload protection.
+horsepower rated	Contacts rated to safely make and break a motor's locked rotor current at a stated voltage.
+low-voltage protection	Protection that stops a motor from restarting by itself after a loss of voltage. Manual starters do not give it.
+manual starter	A hand-operated motor switch with horsepower-rated contacts and a thermal overload, such as a toggle or push-button starter.
+melting alloy relay	A thermal overload relay, also called a solder pot relay, in which the heater melts solder and frees a ratchet wheel to trip the normally closed contact open.
+overload relay	The part of a motor starter that senses too much motor current for too long and opens a normally closed contact in the control circuit.

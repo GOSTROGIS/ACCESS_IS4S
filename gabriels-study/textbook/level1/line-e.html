@@ -1703,11 +1703,13 @@ control</li>
 </ul>
 </div>
 <div class="keyterms box">
-<p><strong>Key terms:</strong> induction motor, stator, rotor, squirrel
-cage, synchronous speed, slip, start winding, run winding, centrifugal
-switch, PSC, shaded pole, current relay, potential relay, PTC, wound
-rotor, synchronous motor, voltage imbalance, inherent protector,
-overload, contactor, starter, holding contact, HOA</p>
+<p><strong>Key terms:</strong> overload relay, melting alloy relay,
+bimetallic strip relay, manual starter, horsepower rated, low-voltage
+protection, drum switch, induction motor, stator, rotor, squirrel cage,
+synchronous speed, slip, start winding, run winding, centrifugal switch,
+PSC, shaded pole, current relay, potential relay, PTC, wound rotor,
+synchronous motor, voltage imbalance, inherent protector, overload,
+contactor, starter, holding contact, HOA</p>
 </div>
 <section id="e3-theory" class="level3">
 <h3>AC motor theory</h3>
@@ -2160,6 +2162,72 @@ than the motor current so they do not trip on starting.</li>
 in a hot location trip sooner, and in a cold location trip later.
 Ambient compensated overloads correct for this.</li>
 </ul>
+</section>
+<section id="e3-overload-relays" class="level3">
+<h3>Overload relays and manual starters</h3>
+<p>A motor draws a large inrush current when it starts, then settles to
+its rated current. As the mechanical load rises, so does the current. A
+motor that carries too much load for too long overheats its windings and
+the insulation fails. An <strong>overload relay</strong> guards against
+this. Its heater carries the motor current, and its normally closed
+(n.c.) contact opens when the heat builds up for too long. The BC
+electrical apprenticeship module on motor control describes two thermal
+types.</p>
+<ul>
+<li><strong>Melting alloy (solder pot) relay.</strong> The heater
+surrounds a small pot of solder that holds a spring-loaded ratchet
+wheel. Too much current for too long melts the solder, the ratchet spins
+free, and the n.c. contact trips open. Once the relay cools, the solder
+sets again and the relay can be reset.</li>
+<li><strong>Bimetallic strip relay.</strong> A strip of two different
+metals sits next to the heater. Heat bends the strip, and a linkage
+trips the n.c. contact open. Many have a temperature compensation
+adjustment.</li>
+</ul>
+<p><strong>Manual starters</strong> are hand-operated switches with
+horsepower-rated contacts and a thermal overload. Horsepower-rated means
+the contacts can safely make and break the motor’s locked rotor current.
+The module lists these typical ratings. Check the nameplate of the
+starter in front of you.</p>
+<ul>
+<li><strong>Toggle switch starter</strong>: a snap-action switch, single
+or double pole, mostly rated up to 1 hp at 230 V. On an overload the
+handle moves to the centre position. Reset by moving it fully to
+OFF.</li>
+<li><strong>Push-button manual starter</strong>: START and STOP buttons
+on the front, typically up to 5 hp at 230 V for single-phase motors.
+Three-pole units also suit three-phase motors.</li>
+<li><strong>Drum switch</strong>: a rotary selector for speed and
+direction, typically up to 3 hp at 240 V or 1.5 hp at 120 V. It has
+horsepower-rated contacts but no overload protection.</li>
+</ul>
+<p>A horsepower rating always goes with a voltage. A starter rated 3 hp
+at 240 V is not good for 3 hp at 120 V. Manual starters also give
+<strong>no low-voltage protection</strong>: the contacts stay closed
+through a power failure, so the motor restarts when the power returns.
+That suits a fan or a pump, but not a saw or a lathe.</p>
+<p>The heater is chosen from the manufacturer’s table by the motor’s
+nameplate full load current. In the typical table in the module, a motor
+with a full load current of 4.2 A falls in the 4.00 to 4.39 A row, so it
+gets the heater listed on that row. Always use the table for the starter
+you are installing.</p>
+<figure id="fig:e3-overload-relays">
+<img src="figs/e3-overload-relays.svg" style="width:95.0%"
+alt="Two thermal overload relays. In the melting alloy relay, the heater melts the solder and frees the ratchet wheel. In the bimetallic relay, the heater bends the strip. Either way the n.c. contact in the control circuit opens." />
+<figcaption aria-hidden="true">Two thermal overload relays. In the
+melting alloy relay, the heater melts the solder and frees the ratchet
+wheel. In the bimetallic relay, the heater bends the strip. Either way
+the n.c. contact in the control circuit opens.</figcaption>
+</figure>
+<figure id="fig:e3-overload-relays-3d">
+<img src="figs3d/e3-overload-relays-run.jpg" style="width:100.0%"
+data-scene="e3-overload-relays" data-mode="run"
+alt="Both overload relays in 3D. Switch from normal running to an overload and watch the heaters glow, the solder release the ratchet, the bimetal strip bend and both n.c. contacts open." />
+<figcaption aria-hidden="true">Both overload relays in 3D. Switch from
+normal running to an overload and watch the heaters glow, the solder
+release the ratchet, the bimetal strip bend and both n.c. contacts
+open.</figcaption>
+</figure>
 </section>
 <section id="e3-contactors" class="level3">
 <h3>Magnetic contactors and starters</h3>
