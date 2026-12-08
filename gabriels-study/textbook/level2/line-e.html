@@ -1571,6 +1571,41 @@ after a safety trips, and a latching circuit holds a motor on after a
 momentary start. Both stop the equipment from restarting by
 itself.</figcaption>
 </figure>
+<figure id="fig:e4-lockout-latch-3d">
+<img src="figs3d/e4-lockout-latch.jpg" style="width:100.0%"
+data-scene="e4-lockout-latch"
+alt="Both circuits wired on one board, running. On the left is a 24 V compressor control with a lock-out relay. The closed high pressure control shorts out the high resistance LOR coil, so the current runs through the LOR contact and the safety to the contactor coil. On the right, a latching circuit holds a motor on: START has been released, and the contactor’s auxiliary contact around it keeps the coil sealed in. In the web version, the buttons step through a safety trip, its reset, a start, a stop and a power failure." />
+<figcaption aria-hidden="true">Both circuits wired on one board,
+running. On the left is a 24 V compressor control with a lock-out relay.
+The closed high pressure control shorts out the high resistance LOR
+coil, so the current runs through the LOR contact and the safety to the
+contactor coil. On the right, a latching circuit holds a motor on: START
+has been released, and the contactor’s auxiliary contact around it keeps
+the coil sealed in. In the web version, the buttons step through a
+safety trip, its reset, a start, a stop and a power
+failure.</figcaption>
+</figure>
+<figure id="fig:e4-lockout-trip-3d">
+<img src="figs3d/e4-lockout-latch-lo-trip.jpg" style="width:100.0%"
+data-scene="e4-lockout-latch" data-mode="lo-trip"
+alt="The high pressure control has opened. The LOR coil and the contactor coil are now in series, and the high resistance LOR coil takes nearly all of the 24 V. The contactor drops out and the LOR opens its own contact, so the compressor stays off even when the pressure falls and the safety closes again. Opening the thermostat or the power resets it." />
+<figcaption aria-hidden="true">The high pressure control has opened. The
+LOR coil and the contactor coil are now in series, and the high
+resistance LOR coil takes nearly all of the 24 V. The contactor drops
+out and the LOR opens its own contact, so the compressor stays off even
+when the pressure falls and the safety closes again. Opening the
+thermostat or the power resets it.</figcaption>
+</figure>
+<figure id="fig:e4-latch-start-3d">
+<img src="figs3d/e4-lockout-latch-la-start.jpg" style="width:100.0%"
+data-scene="e4-lockout-latch" data-mode="la-start"
+alt="START is pressed: the coil pulls in, the motor starts and the auxiliary contact closes around START. When START is released, the auxiliary contact carries the coil current. STOP or a power failure breaks this seal, so the motor does not restart on its own." />
+<figcaption aria-hidden="true">START is pressed: the coil pulls in, the
+motor starts and the auxiliary contact closes around START. When START
+is released, the auxiliary contact carries the coil current. STOP or a
+power failure breaks this seal, so the motor does not restart on its
+own.</figcaption>
+</figure>
 </section>
 <section id="e4-select" class="level3">
 <h3>Selecting refrigeration controls</h3>
