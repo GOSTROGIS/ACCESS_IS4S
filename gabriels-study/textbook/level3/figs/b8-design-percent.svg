@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360"><title>Annual cooling design percentages and the hours each is exceeded in a year</title><rect width="720" height="360" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Design conditions: severity against hours exceeded</text>
+<text x="136" y="96" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" font-weight="bold" fill="#1A1512">0.4%</text>
+<rect x="150" y="76" width="37.55707762557078" height="30" rx="3" fill="#D2181F" stroke="#1A1512" stroke-width="1.5"/>
+<text x="197.55707762557077" y="97" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">35 h of 8760</text>
+<text x="150" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">most severe: critical spaces</text>
+<text x="136" y="158" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" font-weight="bold" fill="#1A1512">1%</text>
+<rect x="150" y="138" width="94.42922374429223" height="30" rx="3" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="254.42922374429224" y="159" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">88 h of 8760</text>
+<text x="150" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">most comfort cooling</text>
+<text x="136" y="220" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" font-weight="bold" fill="#1A1512">2%</text>
+<rect x="150" y="200" width="187.78538812785388" height="30" rx="3" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="347.7853881278539" y="221" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">175 h of 8760</text>
+<text x="150" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">less severe</text>
+<text x="136" y="282" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="end" font-weight="bold" fill="#1A1512">5%</text>
+<rect x="150" y="262" width="470.0" height="30" rx="3" fill="#FFF8E6" stroke="#1A1512" stroke-width="1.5"/>
+<text x="630.0" y="283" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">438 h of 8760</text>
+<text x="150" y="310" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">ordinary hot weather, smaller equipment</text>
+<rect x="40" y="316" width="640" height="34" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="338" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">A lower percentage is exceeded for fewer hours, so it is a hotter design condition and a larger load.</text>
+</svg>

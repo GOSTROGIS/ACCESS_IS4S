@@ -1,0 +1,21 @@
+# Level 3 Tier 2 glossary: term<TAB>definition. Written for this book.
+cooling load	The rate at which heat must be removed from a space to hold it at the indoor design condition.
+peak load	The highest hourly load on the design day. Equipment is sized to meet it.
+average load	The load averaged over a day or a season. It decides energy use and part load running.
+design condition	The outdoor or indoor temperature and humidity a load calculation is designed against.
+1% design condition	A design value exceeded for about 1% of the hours in a year, about 88 hours on the annual basis.
+5% design condition	A design value exceeded for about 5% of the hours in a year, about 438 hours on the annual basis.
+mean coincident wet bulb	The average wet bulb temperature at the times a given design dry bulb occurs.
+psychrometrics	The study of the properties of moist air and the processes that change them.
+dry bulb temperature	Air temperature as read by an ordinary thermometer.
+wet bulb temperature	The temperature read by a thermometer with a wet wick in moving air. It is lower than dry bulb unless the air is saturated.
+dew point	The temperature at which moisture in the air starts to condense.
+humidity ratio	The mass of water vapour per kilogram of dry air, in g/kg or kg/kg.
+relative humidity	The moisture in the air compared with the most it could hold at that temperature, as a percentage.
+enthalpy	The total heat content of air, sensible and latent, in kJ per kilogram of dry air.
+mixed air	The air that results when return air and outdoor air streams combine before the coil.
+sensible heat ratio (SHR)	The sensible load divided by the total load on a coil or space.
+remote monitoring	A system that reads a site's sensors and controllers and sends the data and alarms over a network.
+gateway	The site device that collects monitoring data and connects it to the network or a cellular modem.
+alarm delay	The time a point must stay outside its alarm set point before an alarm is sent.
+access authority	The permission, granted by the owner, that sets who can view, acknowledge or change a monitored system.

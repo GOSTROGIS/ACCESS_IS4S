@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Mixing and cooling coil process on a simplified psychrometric chart, worked examples 2 and 3</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Mixing, then cooling and dehumidifying</text>
+<line x1="70.0" y1="410.0" x2="650.0" y2="410.0" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="650.0" y1="410.0" x2="650.0" y2="70.0" stroke="#1A1512" stroke-width="1.5"/>
+<line x1="70.0" y1="410.0" x2="70.0" y2="416.0" stroke="#625D58" stroke-width="1"/>
+<text x="70.0" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">10°C</text>
+<line x1="190.83333333333334" y1="410.0" x2="190.83333333333334" y2="416.0" stroke="#625D58" stroke-width="1"/>
+<text x="190.83333333333334" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">15°C</text>
+<line x1="311.6666666666667" y1="410.0" x2="311.6666666666667" y2="416.0" stroke="#625D58" stroke-width="1"/>
+<text x="311.6666666666667" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">20°C</text>
+<line x1="432.5" y1="410.0" x2="432.5" y2="416.0" stroke="#625D58" stroke-width="1"/>
+<text x="432.5" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">25°C</text>
+<line x1="553.3333333333334" y1="410.0" x2="553.3333333333334" y2="416.0" stroke="#625D58" stroke-width="1"/>
+<text x="553.3333333333334" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">30°C</text>
+<line x1="650.0" y1="410.0" x2="656.0" y2="410.0" stroke="#625D58" stroke-width="1"/>
+<text x="660.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">0</text>
+<line x1="650.0" y1="296.6666666666667" x2="656.0" y2="296.6666666666667" stroke="#625D58" stroke-width="1"/>
+<text x="660.0" y="300.6666666666667" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">5</text>
+<line x1="650.0" y1="183.33333333333334" x2="656.0" y2="183.33333333333334" stroke="#625D58" stroke-width="1"/>
+<text x="660.0" y="187.33333333333334" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">10</text>
+<line x1="650.0" y1="70.0" x2="656.0" y2="70.0" stroke="#625D58" stroke-width="1"/>
+<text x="660.0" y="74.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">15</text>
+<text x="660.0" y="58.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">g/kg</text>
+<text x="360" y="450" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">dry bulb temperature</text>
+<path d="M 70.0 236.3 L 82.1 230.3 L 94.2 224.2 L 106.2 217.8 L 118.3 211.3 L 130.4 204.5 L 142.5 197.6 L 154.6 190.4 L 166.7 183.0 L 178.8 175.4 L 190.8 167.6 L 202.9 159.5 L 215.0 151.3 L 227.1 142.7 L 239.2 133.9 L 251.2 124.9 L 263.3 115.5 L 275.4 105.9 L 287.5 96.1 L 299.6 85.9 L 311.7 75.4" stroke="#16338C" stroke-width="2" fill="none"/>
+<text x="303.6666666666667" y="79.42877409241282" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#16338C">saturation (100% RH)</text>
+<path d="M 70.0 323.7 L 82.1 320.7 L 94.2 317.7 L 106.2 314.6 L 118.3 311.3 L 130.4 308.0 L 142.5 304.6 L 154.6 301.1 L 166.7 297.4 L 178.8 293.7 L 190.8 289.8 L 202.9 285.9 L 215.0 281.8 L 227.1 277.6 L 239.2 273.3 L 251.2 268.9 L 263.3 264.3 L 275.4 259.6 L 287.5 254.8 L 299.6 249.8 L 311.7 244.7 L 323.8 239.4 L 335.8 234.0 L 347.9 228.5 L 360.0 222.8 L 372.1 216.9 L 384.2 210.9 L 396.2 204.7 L 408.3 198.3 L 420.4 191.7 L 432.5 185.0 L 444.6 178.1 L 456.7 171.0 L 468.8 163.7 L 480.8 156.2 L 492.9 148.5 L 505.0 140.6 L 517.1 132.5 L 529.2 124.2 L 541.2 115.7 L 553.3 106.9 L 565.4 97.9 L 577.5 88.6 L 589.6 79.1" stroke="#CFC8C1" stroke-width="1.5" fill="none"/>
+<text x="581.5833333333334" y="83.13820243179214" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#625D58">50% RH</text>
+<line x1="408.33333333333337" y1="199.2" x2="601.6666666666666" y2="138.0" stroke="#FFBC00" stroke-width="3"/>
+<line x1="447.0" y1="186.95999999999995" x2="142.5" y2="208.26666666666665" stroke="#D2181F" stroke-width="3" marker-end="url(#arrD2181F)"/>
+<circle cx="408.33333333333337" cy="199.2" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="408.33333333333337" y="227.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">return 24°C 50% RH, 9.3 g/kg</text>
+<circle cx="601.6666666666666" cy="138.0" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="601.6666666666666" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#1A1512">outdoor 32°C 40% RH, 12.0 g/kg</text>
+<circle cx="447.0" cy="186.95999999999995" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="447.0" y="170.95999999999995" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">mixed 25.6°C, 9.84 g/kg</text>
+<circle cx="142.5" cy="208.26666666666665" r="6" fill="#FFBC00" stroke="#1A1512" stroke-width="1.5"/>
+<text x="142.5" y="238.26666666666665" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1A1512">leaving coil 13°C 95% RH, 8.9 g/kg</text>
+<rect x="380" y="330" width="300" height="58" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="392" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Gold: mixing line, 800 L/s return + 200 L/s outdoor.</text>
+<text x="392" y="372" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Red: coil process. Example values.</text>
+</svg>

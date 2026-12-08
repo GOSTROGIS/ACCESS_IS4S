@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Remote monitoring: sensors and controllers, gateway, network, dashboard and access levels</title><defs><marker id="arr1A1512" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1A1512"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Remote monitoring: from the probe to the phone</text>
+<rect x="30" y="70" width="180" height="130" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="120" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">On site</text>
+<text x="120" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">box and product probes</text>
+<text x="120" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">pressures, superheat</text>
+<text x="120" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">door switches, run status</text>
+<text x="120" y="178" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">system controllers</text>
+<rect x="270" y="70" width="180" height="130" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Gateway</text>
+<text x="360" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">site controller</text>
+<text x="360" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">network or cellular</text>
+<text x="360" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">modem</text>
+<text x="360" y="178" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">stores data if offline</text>
+<rect x="510" y="70" width="180" height="130" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="600" y="98" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Server or cloud</text>
+<text x="600" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">history and trends</text>
+<text x="600" y="142" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">alarm set points</text>
+<text x="600" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">and delays</text>
+<text x="600" y="178" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">dashboard and app</text>
+<line x1="212" y1="135" x2="268" y2="135" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<line x1="452" y1="135" x2="508" y2="135" stroke="#1A1512" stroke-width="2" marker-end="url(#arr1A1512)"/>
+<rect x="60" y="240" width="190" height="70" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="155" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">View</text>
+<text x="155" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">read data and trends</text>
+<rect x="270" y="240" width="190" height="70" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="365" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Acknowledge</text>
+<text x="365" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">accept and clear alarms</text>
+<rect x="480" y="240" width="190" height="70" rx="6" fill="#FAE8E9" stroke="#D2181F" stroke-width="2"/>
+<text x="575" y="268" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#1A1512">Change</text>
+<text x="575" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">set points, defrosts, overrides</text>
+<text x="360" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Access levels, granted by the owner or their authorized representative</text>
+<rect x="40" y="330" width="640" height="82" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="54" y="354" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Alarm: a point outside its set point for longer than its delay sends a text, email or call.</text>
+<text x="54" y="374" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">The delay is longer than normal events such as a defrost or a door opened to load stock.</text>
+<text x="54" y="394" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Use your own login so every change is recorded against the person who made it.</text>
+</svg>

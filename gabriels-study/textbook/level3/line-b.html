@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line B · Use tools and equipment · RAC Mechanic Level 3 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=3">← Gabriel’s Study, Level 3</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 3 textbook</p>
+      <h1>Line B · Use tools and equipment</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line B · Use tools and equipment</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-b" class="level1">
+<h1>Line B · Use tools and equipment</h1>
+<p>Level 3 has one competency in this line, and it is about software
+again. At Level 2 you used load programs to size heating and cooling for
+a house and checked one wall by hand. Level 3 goes further into air
+conditioning: the cooling load and what makes it peak, the design
+weather the load is calculated against, the psychrometric calculations
+behind every coil selection, and the remote monitoring systems that now
+watch many of the systems you install.</p>
+<p>The thread from Level 2 still holds. A program gives you a number.
+Your job is to know where the number came from, whether it is
+believable, and what to do with it. The worked examples here use example
+values. A real job uses the design data, the drawings and the
+manufacturer’s data for that job.</p>
+<section id="b8" class="level2">
+<h2>B8 · Use digital technology</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the parts of an air conditioning load calculation and what
+makes the load peak</li>
+<li>explain what 1% and 5% design conditions mean and how the choice
+changes the load</li>
+<li>calculate the condition of mixed air and the load on a cooling coil
+from enthalpy</li>
+<li>separate a coil load into its sensible and latent parts and find the
+sensible heat ratio</li>
+<li>describe the purpose, data, hardware, software and access authority
+of a remote monitoring system</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> cooling load, peak load, average load,
+design condition, 1% design condition, 5% design condition, mean
+coincident wet bulb, psychrometrics, dry bulb temperature, wet bulb
+temperature, dew point, humidity ratio, relative humidity, enthalpy,
+mixed air, sensible heat ratio (SHR), remote monitoring, gateway, alarm
+delay, access authority</p>
+</div>
+<section id="b8-software" class="level3">
+<h3>Software in the trade at Level 3</h3>
+<p>The tools are the same families as at Level 2:
+<strong>simulators</strong> to practise diagnosis, <strong>apps</strong>
+for quick calculations and for logging wireless probes, and
+<strong>manufacturer’s software</strong> to select and set up equipment.
+What changes is what you use them for:</p>
+<ul>
+<li><strong>Load and duct programs</strong> now carry the cooling side
+as well as the heating side, room by room.</li>
+<li><strong>Psychrometric programs and apps</strong> plot air
+conditions, mix air streams and calculate coil loads. Many
+manufacturers’ selection programs have one built in, because a coil
+cannot be selected without the entering and leaving air conditions.</li>
+<li><strong>Remote monitoring</strong> platforms collect readings from
+systems in the field and send alarms. On many commercial refrigeration
+jobs the monitoring system is installed and commissioned along with the
+equipment.</li>
+</ul>
+</section>
+<section id="b8-load" class="level3">
+<h3>Air conditioning load calculations</h3>
+<p>A cooling load is the rate at which heat must be removed from a space
+to hold it at the indoor design condition. A load program builds it from
+the same parts every time:</p>
+<ul>
+<li><strong>Transmission</strong> through walls, roof, floors and glass,
+driven by the temperature difference.</li>
+<li><strong>Solar gain</strong> through glass, which depends on
+orientation, shading and the time of day.</li>
+<li><strong>Internal gains</strong> from people, lights and
+equipment.</li>
+<li><strong>Infiltration and ventilation</strong>: outdoor air that
+leaks in or is brought in on purpose. This brings in both heat and
+moisture.</li>
+</ul>
+<p>Every part except transmission depends on the hour. Sun moves round
+the building, people arrive and leave, and lights go on and off. So a
+cooling load has a shape through the day.</p>
+<p><strong>Peak load and average load.</strong> The <strong>peak
+load</strong> is the highest hourly load on the design day. Equipment is
+sized to meet it, because a unit that cannot meet the peak lets the
+space drift up during the hottest hours. The <strong>average
+load</strong> over the day or the season is much lower. It decides the
+energy used and how many hours the system runs at part load. An
+oversized unit meets the peak easily but short cycles the rest of the
+time, and a unit that short cycles removes little moisture, because the
+coil does not run long enough to reach its full dehumidifying capacity.
+That is why load programs report the peak and you size close to it
+rather than adding generous margins.</p>
+<p><strong>Peak for the building and peak for each room.</strong> Rooms
+peak at different hours. A west room peaks in the late afternoon and an
+east room in the morning. The building peak is the highest sum of all
+rooms in one hour, which is less than the sum of each room’s own peak.
+Size the central equipment to the building peak and size each room’s
+airflow to that room’s own peak.</p>
+</section>
+<section id="b8-design" class="level3">
+<h3>Design conditions: 1% and 5%</h3>
+<p>A load calculation needs an outdoor temperature to design against. It
+cannot be the hottest temperature ever recorded, because equipment that
+size would be oversized nearly all the time. Instead the design
+condition is a temperature that is exceeded for only a small, stated
+fraction of the hours in a year.</p>
+<p>The ASHRAE climatic design tables give annual cooling dry bulb
+temperatures at <strong>0.4%, 1%, 2% and 5%</strong>, each with a
+<strong>mean coincident wet bulb</strong> (the average wet bulb at the
+times that dry bulb occurs). On average the 0.4, 1, 2 and 5% values are
+exceeded for about 35, 88, 175 and 438 hours of the 8760 hours in a
+year.</p>
+<ul>
+<li>A <strong>1% design condition</strong> is exceeded for about 88
+hours a year. It suits most comfort cooling, where a few warm hours are
+acceptable.</li>
+<li>A <strong>5% design condition</strong> is exceeded for about 438
+hours a year. It gives smaller equipment and is used where a space can
+tolerate more warm hours, or to look at how a system runs in ordinary
+hot weather.</li>
+<li>Critical spaces, such as computer rooms or process cooling, are
+designed to a more severe value such as 0.4%.</li>
+</ul>
+<p>Older references and some older Canadian tables used seasonal
+percentages instead, counted only over the summer months, so a seasonal
+1% and an annual 1% are not the same temperature. Check which table and
+which percentage the job specification or the authority having
+jurisdiction requires, and enter the same one into the program.</p>
+<figure id="fig:b8-design-percent">
+<img src="figs/b8-design-percent.svg" style="width:95.0%"
+alt="Annual design percentages and the hours each is exceeded. The lower the percentage, the more severe the condition and the larger the equipment." />
+<figcaption aria-hidden="true">Annual design percentages and the hours
+each is exceeded. The lower the percentage, the more severe the
+condition and the larger the equipment.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: how the design condition changes a
+load.</strong> A room’s walls, roof and glass together have a UA of 150
+W/K, meaning 150 W of transmission gain for each kelvin of difference.
+Indoor design is 24°C. Compare the transmission gain at a 1% design of
+30°C and at a 5% design of 27°C. (Example values.)</p>
+<p>Step 1. At 1%:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>150</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>30</mn><mo>−</mo><mn>24</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>150</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>900</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">q = 150 \times (30 - 24) = 150 \times 6 = 900\ \text{W}</annotation></semantics></math><br />
+Step 2. At 5%:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>150</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>27</mn><mo>−</mo><mn>24</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>150</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>450</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">q = 150 \times (27 - 24) = 150 \times 3 = 450\ \text{W}</annotation></semantics></math></p>
+<div class="keys" data-seq="150 × ( 30 − 24 ) ="
+data-label="gain at 1%">
+<p><strong>On the calculator: gain at 1%</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">150</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">30</span>
+<span class="k">−</span> <span class="k">24</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">900.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">150</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">30</span>
+<span class="k">−</span> <span class="k">24</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">900.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 900 W at 1% and 450 W at 5%. The
+transmission part of the load halves, because the temperature difference
+halves. Solar and internal gains do not change with the outdoor
+temperature, so the total load changes by less than this. The choice of
+design percentage is a real decision, not a detail.</p>
+</div>
+</section>
+<section id="b8-psychro" class="level3">
+<h3>Psychrometric calculations</h3>
+<p><strong>Psychrometrics</strong> is the study of moist air. Air
+conditioning changes two things about air: its temperature and its
+moisture. Each condition of air is a point on the psychrometric chart,
+and each process (heating, cooling, mixing, humidifying, dehumidifying)
+is a line between two points. The properties you will use are:</p>
+<ul>
+<li><strong>Dry bulb temperature</strong>: what an ordinary thermometer
+reads.</li>
+<li><strong>Wet bulb temperature</strong>: what a thermometer with a wet
+wick reads in moving air. Evaporation cools the wick, so it reads lower
+unless the air is saturated.</li>
+<li><strong>Dew point</strong>: the temperature at which the air’s
+moisture starts to condense.</li>
+<li><strong>Humidity ratio</strong>: the mass of water vapour per
+kilogram of dry air, in g/kg or kg/kg.</li>
+<li><strong>Relative humidity</strong>: how much moisture the air holds
+compared with the most it could hold at that temperature.</li>
+<li><strong>Enthalpy</strong>: the total heat in the air, sensible and
+latent together, in kJ per kilogram of dry air.</li>
+</ul>
+<p>Software and apps calculate all of these from any two of them. You
+still need to know what the program is doing so you can check it.</p>
+<p><strong>Mixing.</strong> When return air and outdoor air mix in a
+ductwork mixing box, the mixed condition lies on a straight line between
+the two on the chart, closer to the larger stream. For a quick hand
+check, the mixed dry bulb and the mixed humidity ratio are the flow
+weighted averages of the two streams.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub><mo>=</mo><mfrac><mrow><msub><mi>Q</mi><mn>1</mn></msub><msub><mi>T</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub><msub><mi>T</mi><mn>2</mn></msub></mrow><mrow><msub><mi>Q</mi><mn>1</mn></msub><mo>+</mo><msub><mi>Q</mi><mn>2</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">T_{mix} = \frac{Q_1 T_1 + Q_2 T_2}{Q_1 + Q_2}</annotation></semantics></math></p>
+<div class="example box">
+<p><strong>Worked example 2: mixed air.</strong> An air handler moves
+1000 L/s: 800 L/s of return air at 24°C and 50% RH, and 200 L/s of
+outdoor air at 32°C and 40% RH. A psychrometric program gives humidity
+ratios of 9.3 g/kg for the return air and 12.0 g/kg for the outdoor air.
+Find the mixed air condition. (Example values. The properties were
+calculated with a psychrometric library at sea level pressure.)</p>
+<p>Step 1. Fraction of each stream:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>0.8</mn></mrow><annotation encoding="application/x-tex">800 \div 1000 = 0.8</annotation></semantics></math>
+return and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">200 \div 1000 = 0.2</annotation></semantics></math>
+outdoor.<br />
+Step 2. Mixed dry bulb:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>24</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>32</mn><mo>=</mo><mn>19.2</mn><mo>+</mo><mn>6.4</mn><mo>=</mo><msup><mn>25.6</mn><mo>∘</mo></msup><mtext mathvariant="normal">C</mtext></mrow><annotation encoding="application/x-tex">0.8 \times 24 + 0.2 \times 32 = 19.2 + 6.4 = 25.6^\circ\text{C}</annotation></semantics></math><br />
+Step 3. Mixed humidity ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.8</mn><mo>×</mo><mn>9.3</mn><mo>+</mo><mn>0.2</mn><mo>×</mo><mn>12.0</mn><mo>=</mo><mn>7.44</mn><mo>+</mo><mn>2.40</mn><mo>=</mo><mn>9.84</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">g/kg</mtext></mrow><annotation encoding="application/x-tex">0.8 \times 9.3 + 0.2 \times 12.0 = 7.44 + 2.40 = 9.84\ \text{g/kg}</annotation></semantics></math></p>
+<div class="keys" data-seq=".8 × 24 + .2 × 32 ="
+data-label="mixed dry bulb">
+<p><strong>On the calculator: mixed dry bulb</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.8</span> <span
+class="k">×</span> <span class="k">24</span> <span class="k">+</span>
+<span class="k">.2</span> <span class="k">×</span> <span
+class="k">32</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">25.6</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.8</span> <span
+class="k">×</span> <span class="k">24</span> <span class="k">+</span>
+<span class="k">0.2</span> <span class="k">×</span> <span
+class="k">32</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">25.6</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq=".8 × 9.3 + .2 × 12 ="
+data-label="mixed humidity ratio">
+<p><strong>On the calculator: mixed humidity ratio</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.8</span> <span
+class="k">×</span> <span class="k">9.3</span> <span class="k">+</span>
+<span class="k">.2</span> <span class="k">×</span> <span
+class="k">12</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.84</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.8</span> <span
+class="k">×</span> <span class="k">9.3</span> <span class="k">+</span>
+<span class="k">0.2</span> <span class="k">×</span> <span
+class="k">12</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.84</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 25.6°C and 9.8 g/kg, which the program
+shows as about 48% RH and an enthalpy of 50.8 kJ/kg. Strictly, the
+weighting is by mass of air, not volume. Outdoor air is warmer and a
+little lighter, so the exact answer is slightly lower. Here the
+program’s mass based result is 25.57°C, so the volume weighted hand
+check is close enough to confirm the program.</p>
+</div>
+<p><strong>Coil loads.</strong> A cooling coil takes the air from its
+entering condition to its leaving condition. The total heat removed
+comes from the drop in enthalpy. The sensible part comes from the drop
+in dry bulb. The difference between them is the <strong>latent</strong>
+part, the heat removed by condensing moisture. For standard air:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mn>1.2</mn><mo>×</mo><msub><mi>Q</mi><mrow><mi>L</mi><mi>/</mi><mi>s</mi></mrow></msub><mo>×</mo><mi>Δ</mi><msub><mi>h</mi><mrow><mi>k</mi><mi>J</mi><mi>/</mi><mi>k</mi><mi>g</mi></mrow></msub><mspace width="2.0em"></mspace><msub><mi>q</mi><mrow><mi>s</mi><mi>e</mi><mi>n</mi><mi>s</mi><mi>i</mi><mi>b</mi><mi>l</mi><mi>e</mi></mrow></msub><mo>=</mo><mn>1.21</mn><mo>×</mo><msub><mi>Q</mi><mrow><mi>L</mi><mi>/</mi><mi>s</mi></mrow></msub><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q_{total} = 1.2 \times Q_{L/s} \times \Delta h_{kJ/kg} \qquad q_{sensible} = 1.21 \times Q_{L/s} \times \Delta T</annotation></semantics></math></p>
+<p>The <strong>sensible heat ratio</strong> (SHR) is the sensible load
+divided by the total load. A coil with an SHR of 0.80 spends 80% of its
+capacity lowering temperature and 20% removing moisture.</p>
+<figure id="fig:b8-coil-process">
+<img src="figs/b8-coil-process.svg" style="width:95.0%"
+alt="A cooling coil process on the psychrometric chart: mixed air in, cooled and dehumidified air out. The drop in enthalpy is the total load and the drop in dry bulb is the sensible part." />
+<figcaption aria-hidden="true">A cooling coil process on the
+psychrometric chart: mixed air in, cooled and dehumidified air out. The
+drop in enthalpy is the total load and the drop in dry bulb is the
+sensible part.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 3: load on a cooling coil.</strong> The mixed
+air from worked example 2 (25.6°C, enthalpy 50.8 kJ/kg) passes through a
+cooling coil at 1000 L/s and leaves at 13°C and 95% RH, an enthalpy of
+35.5 kJ/kg. Find the total, sensible and latent loads and the SHR.
+(Example values.)</p>
+<p>Step 1. Total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>1.2</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>50.8</mn><mo>−</mo><mn>35.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.2</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mn>15.3</mn><mo>=</mo><mn>18</mn><mspace width="0.167em"></mspace><mn>360</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">q = 1.2 \times 1000 \times (50.8 - 35.5) = 1.2 \times 1000 \times 15.3 = 18\,360\ \text{W}</annotation></semantics></math><br />
+Step 2. Sensible:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mi>s</mi></msub><mo>=</mo><mn>1.21</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>25.6</mn><mo>−</mo><mn>13</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.21</mn><mo>×</mo><mn>1000</mn><mo>×</mo><mn>12.6</mn><mo>=</mo><mn>15</mn><mspace width="0.167em"></mspace><mn>246</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">q_s = 1.21 \times 1000 \times (25.6 - 13) = 1.21 \times 1000 \times 12.6 = 15\,246\ \text{W}</annotation></semantics></math><br />
+Step 3. Latent:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mspace width="0.167em"></mspace><mn>360</mn><mo>−</mo><mn>15</mn><mspace width="0.167em"></mspace><mn>246</mn><mo>=</mo><mn>3</mn><mspace width="0.167em"></mspace><mn>114</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext></mrow><annotation encoding="application/x-tex">18\,360 - 15\,246 = 3\,114\ \text{W}</annotation></semantics></math><br />
+Step 4. SHR:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mspace width="0.167em"></mspace><mn>246</mn><mo>÷</mo><mn>18</mn><mspace width="0.167em"></mspace><mn>360</mn><mo>=</mo><mn>0.83</mn></mrow><annotation encoding="application/x-tex">15\,246 \div 18\,360 = 0.83</annotation></semantics></math></p>
+<div class="keys" data-seq="1.2 × 1000 × ( 50.8 − 35.5 ) ="
+data-label="total coil load, W">
+<p><strong>On the calculator: total coil load, W</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.2</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">50.8</span> <span
+class="k">−</span> <span class="k">35.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18360.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.2</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">50.8</span> <span
+class="k">−</span> <span class="k">35.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">18’360.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="1.21 × 1000 × ( 25.6 − 13 ) ="
+data-label="sensible load, W">
+<p><strong>On the calculator: sensible load, W</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.21</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">25.6</span> <span
+class="k">−</span> <span class="k">13</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15246.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.21</span> <span
+class="k">×</span> <span class="k">1000</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">25.6</span> <span
+class="k">−</span> <span class="k">13</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15’246.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 18.4 kW total, 15.2 kW sensible and
+3.1 kW latent, an SHR of 0.83. The constants assume standard air. A
+program that uses the actual air density and the mass flow gives a total
+a few percent lower, about 17.8 kW here. Use the hand result as a check
+on the program, not as a replacement for it.</p>
+</div>
+<p>The imperial forms are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub><mo>=</mo><mn>4.5</mn><mo>×</mo><mi>c</mi><mi>f</mi><mi>m</mi><mo>×</mo><mi>Δ</mi><msub><mi>h</mi><mrow><mi>B</mi><mi>t</mi><mi>u</mi><mi>/</mi><mi>l</mi><mi>b</mi></mrow></msub></mrow><annotation encoding="application/x-tex">q_{total} = 4.5 \times cfm \times \Delta h_{Btu/lb}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>s</mi><mi>e</mi><mi>n</mi><mi>s</mi><mi>i</mi><mi>b</mi><mi>l</mi><mi>e</mi></mrow></msub><mo>=</mo><mn>1.08</mn><mo>×</mo><mi>c</mi><mi>f</mi><mi>m</mi><mo>×</mo><mi>Δ</mi><msub><mi>T</mi><mrow><mi>°</mi><mi>F</mi></mrow></msub></mrow><annotation encoding="application/x-tex">q_{sensible} = 1.08 \times cfm \times \Delta T_{°F}</annotation></semantics></math>,
+for standard air.</p>
+</section>
+<section id="b8-remote" class="level3">
+<h3>Remote monitoring</h3>
+<p>A <strong>remote monitoring</strong> system reads a system’s sensors
+and controllers and sends the readings over a network to people who are
+not on site. It is common on supermarket refrigeration, cold storage,
+server rooms and larger air conditioning systems, and it is becoming
+common on small commercial and residential equipment.</p>
+<p><strong>Purpose.</strong> Remote monitoring catches a problem before
+it becomes a loss: a box warming up, a compressor short cycling, a door
+left open, a leak showing as falling suction pressure. It also keeps
+records. Food safety programs often require temperature records, and
+monitoring logs them automatically. Trends over weeks show slow faults
+that a single service visit would miss, such as a condenser fouling or a
+charge slowly leaking.</p>
+<p><strong>Data.</strong> Typical points are box and product
+temperatures, suction and discharge pressures, superheat, compressor run
+status and run hours, defrost status, door switches, alarms, power and
+energy use. Each alarm has a set point and an <strong>alarm
+delay</strong>, so that a normal event (a defrost, a door opened to load
+stock) does not raise an alarm, while a real fault does.</p>
+<p><strong>Hardware and software.</strong> Sensors and the system’s own
+electronic controllers feed a <strong>gateway</strong> or site
+controller, which connects to the internet by the building network or a
+cellular modem. A server or cloud platform stores the data and shows it
+on a dashboard, a phone app or a web page, and sends alarms by text,
+email or phone call.</p>
+<p><strong>Access authority.</strong> A monitoring system that can
+change set points can do harm as well as good. Access is set up in
+levels: who can view data, who can acknowledge alarms, and who can
+change set points or start a defrost. Access is granted by the owner or
+their authorized representative, not by the mechanic alone. Use your own
+login, never a shared one, so that every change is recorded against the
+person who made it. Treat logins and network details as the customer’s
+confidential information.</p>
+<p><strong>Sample system.</strong> A walk-in cooler has a box
+temperature probe, a door switch and a controller that reports to a
+gateway. The high temperature alarm is set a few degrees above the box
+set point with a delay longer than a normal defrost. If the box stays
+above the alarm point past the delay, the on-call mechanic gets a text
+with the box temperature and the time it started rising. They log in,
+see that the door switch has shown the door open for 40 minutes, and
+call the store before driving out. (Example settings. Use the alarm
+points and delays the owner’s food safety program requires.)</p>
+<figure id="fig:b8-remote-monitoring">
+<img src="figs/b8-remote-monitoring.svg" style="width:95.0%"
+alt="A remote monitoring system: sensors and controllers on site, a gateway, the network, and the people who can view, acknowledge or change according to their access level." />
+<figcaption aria-hidden="true">A remote monitoring system: sensors and
+controllers on site, a gateway, the network, and the people who can
+view, acknowledge or change according to their access
+level.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why is equipment sized to the peak load and not the average
+load?</li>
+<li>Why is the building peak load less than the sum of the room peak
+loads?</li>
+<li>About how many hours a year is an annual 1% design dry bulb
+exceeded? A 5% one?</li>
+<li>A space has a transmission UA of 200 W/K and an indoor design of
+23°C. What is the transmission gain at an outdoor design of 31°C?</li>
+<li>600 L/s of return air at 24°C mixes with 400 L/s of outdoor air at
+30°C. What is the mixed dry bulb?</li>
+<li>A coil handles 500 L/s with an enthalpy drop of 20 kJ/kg and a dry
+bulb drop of 11 K. Find the total load, the sensible load and the
+SHR.</li>
+<li>What is an alarm delay for, and what sets its length?</li>
+<li>Who grants access to change set points on a monitoring system?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. A unit sized to the average cannot hold
+the space on the design day. The average load decides energy use and
+part load running. 2. Rooms peak at different hours, and the building
+peak is the highest sum in any one hour. 3. About 88 hours and about 438
+hours. 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>31</mn><mo>−</mo><mn>23</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1600</mn></mrow><annotation encoding="application/x-tex">200 \times (31 - 23) = 1600</annotation></semantics></math>
+W. 5.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mo>×</mo><mn>24</mn><mo>+</mo><mn>0.4</mn><mo>×</mo><mn>30</mn><mo>=</mo><mn>26.4</mn></mrow><annotation encoding="application/x-tex">0.6 \times 24 + 0.4 \times 30 = 26.4</annotation></semantics></math>°C.
+6. Total
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>500</mn><mo>×</mo><mn>20</mn><mo>=</mo><mn>12</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">1.2 \times 500 \times 20 = 12\,000</annotation></semantics></math>
+W. Sensible
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.21</mn><mo>×</mo><mn>500</mn><mo>×</mo><mn>11</mn><mo>=</mo><mn>6655</mn></mrow><annotation encoding="application/x-tex">1.21 \times 500 \times 11 = 6655</annotation></semantics></math>
+W. SHR
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6655</mn><mo>÷</mo><mn>12</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>0.55</mn></mrow><annotation encoding="application/x-tex">6655 \div 12\,000 = 0.55</annotation></semantics></math>.
+7. It stops normal events such as a defrost or a door opening from
+raising an alarm. It is set longer than those events, within what the
+owner’s food safety program allows. 8. The owner or their authorized
+representative.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know what peak and average load mean and
+why equipment is sized to the peak. Know that a lower design percentage
+is a more severe condition. Practise mixed air by weighted average,
+total load from enthalpy, sensible load from dry bulb, and SHR. Know the
+parts of a remote monitoring system and who controls access.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
