@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" width="720" height="450"><title>Gas meter set with cathodic protection and a leak test by clocking the meter</title><rect width="720" height="450" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Meter set, cathodic protection and clocking the meter</text>
+<rect x="20" y="300" width="330" height="130" rx="2" fill="#EADFCF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="30" y="320" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">soil</text>
+<line x1="20" y1="300" x2="350" y2="300" stroke="#1A1512" stroke-width="2"/>
+<line x1="40" y1="380" x2="160" y2="380" stroke="#FFBC00" stroke-width="8"/>
+<text x="40" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">coated steel service line</text>
+<line x1="160" y1="380" x2="160" y2="220" stroke="#FFBC00" stroke-width="8"/>
+<text x="172" y="270" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">riser</text>
+<rect x="250" y="380" width="70" height="30" rx="3" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<text x="285" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Mg anode</text>
+<path d="M250 395 C 210 395 200 370 160 370" stroke="#16338C" stroke-width="2" fill="none"/>
+<text x="205" y="360" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#16338C">anode wire</text>
+<rect x="150" y="200" width="20" height="20" rx="2" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="180" y="195" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#D2181F">insulating union</text>
+<line x1="160" y1="200" x2="160" y2="150" stroke="#625D58" stroke-width="8"/>
+<rect x="110" y="80" width="100" height="70" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="160" y="98" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">meter</text>
+<circle cx="160" cy="118" r="11" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="160" y1="118" x2="166" y2="110" stroke="#D2181F" stroke-width="2"/>
+<text x="160" y="143" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">test dial</text>
+<line x1="210" y1="110" x2="330" y2="110" stroke="#625D58" stroke-width="6"/>
+<text x="270" y="100" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">building piping</text>
+<rect x="10" y="80" width="90" height="70" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="55" y="100" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">regulator</text>
+<text x="55" y="116" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">vent clear</text>
+<rect x="60" y="250" width="80" height="40" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1D5E2C">−850 mV</text>
+<line x1="100" y1="290" x2="100" y2="300" stroke="#1A1512" stroke-width="2"/>
+<circle cx="100" cy="304" r="6" fill="#16338C" stroke="#1A1512" stroke-width="2"/>
+<text x="100" y="238" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">Cu/CuSO4 electrode</text>
+<line x1="140" y1="270" x2="156" y2="270" stroke="#1A1512" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="380" y="70" width="320" height="180" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="395" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Worked example 1: clocking the meter</text>
+<text x="395" y="118" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">every appliance and pilot OFF</text>
+<text x="395" y="140" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">test dial 0.02 m³ per revolution</text>
+<text x="395" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">one revolution in 12 min</text>
+<text x="395" y="188" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">0.02 x 60 / 12 = 0.1 m³/h</text>
+<text x="395" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#D2181F">0.1 x 37.5 = 3.75 MJ/h = 1.04 kW</text>
+<text x="395" y="236" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#D2181F">any movement = leak downstream of the meter</text>
+<rect x="380" y="270" width="320" height="150" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="395" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#1A1512">Cathodic protection check</text>
+<text x="395" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">high-impedance voltmeter, pipe to</text>
+<text x="395" y="336" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">copper-copper sulfate electrode on soil</text>
+<text x="395" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#1D5E2C">−850 mV or more negative: protected</text>
+<text x="395" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">less negative (e.g. −700 mV): not protected</text>
+<text x="395" y="406" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">criterion: NACE SP0169. Report to the utility.</text>
+</svg>

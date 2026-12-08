@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440"><title>Hot surface igniter, spark electrode and flame rod checks</title><rect width="720" height="440" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Burner ignition and flame sensing checks</text>
+<rect x="20" y="50" width="220" height="370" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="130" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Hot surface igniter</text>
+<rect x="255" y="50" width="220" height="370" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="365" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Spark electrode</text>
+<rect x="490" y="50" width="220" height="370" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="600" y="74" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">Flame rod</text>
+<rect x="110" y="100" width="40" height="20" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<path d="M115 100 L115 160 L125 160 L125 110 L135 110 L135 160 L145 160 L145 100" stroke="#FFBC00" stroke-width="5" fill="none"/>
+<text x="130" y="186" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">silicon nitride</text>
+<text x="40" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">Power off, unplugged:</text>
+<text x="40" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">cold ohms vs maker range</text>
+<text x="40" y="250" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">(e.g. 40 to 70 Ω, Carrier)</text>
+<text x="40" y="278" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">Energized (example 2):</text>
+<text x="40" y="296" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">2.9 A at 116 V</text>
+<text x="40" y="314" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">116 / 2.9 = 40 Ω hot</text>
+<text x="40" y="332" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">116 x 2.9 = 336 W</text>
+<text x="40" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">spec 3.3 to 3.7 A: LOW</text>
+<text x="40" y="384" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#D2181F">hot spot = crack forming</text>
+<text x="40" y="404" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">never touch the element</text>
+<rect x="320" y="100" width="60" height="18" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="350" y="113" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">ceramic</text>
+<line x1="380" y1="109" x2="410" y2="109" stroke="#1A1512" stroke-width="3"/>
+<line x1="410" y1="109" x2="410" y2="128" stroke="#1A1512" stroke-width="3"/>
+<line x1="395" y1="150" x2="425" y2="150" stroke="#625D58" stroke-width="6"/>
+<text x="445" y="154" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">ground</text>
+<path d="M410 128 L404 136 L414 140 L408 148" stroke="#16338C" stroke-width="2" fill="none"/>
+<text x="430" y="136" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#16338C">1/8 in</text>
+<text x="430" y="120" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">(3.2 mm)</text>
+<text x="275" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">Check:</text>
+<text x="275" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">gap to ground with a gauge</text>
+<text x="275" y="250" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">ceramic for cracks</text>
+<text x="275" y="268" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">carbon, rust, oxide</text>
+<text x="275" y="286" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">position in the gas stream</text>
+<text x="275" y="304" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">HV lead: cracks, burns</text>
+<text x="275" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">cracked ceramic: spark</text>
+<text x="275" y="354" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">tracks to ground</text>
+<text x="275" y="384" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">gap per maker. Do not bend unless</text>
+<text x="275" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">the maker allows adjustment.</text>
+<rect x="560" y="100" width="50" height="18" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<line x1="610" y1="109" x2="650" y2="109" stroke="#1A1512" stroke-width="3"/>
+<path d="M630 130 C 620 110 640 95 650 85 C 660 100 680 110 670 130 Z" stroke="#D2181F" stroke-width="1" fill="#F6B26B"/>
+<rect x="600" y="130" width="100" height="10" rx="2" fill="#625D58" stroke="#1A1512" stroke-width="2"/>
+<text x="650" y="156" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">burner = ground</text>
+<text x="510" y="186" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">AC in, DC µA back</text>
+<text x="510" y="214" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">µA meter in series</text>
+<text x="510" y="232" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#1A1512">with the flame rod lead</text>
+<text x="510" y="258" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#1A1512">minimums vary by control:</text>
+<text x="510" y="276" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">WR 50A50/51: 1.0 µA</text>
+<text x="510" y="292" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Resideo S87: 1.5 µA</text>
+<text x="510" y="308" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Resideo S89: 0.8 µA</text>
+<text x="510" y="324" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Carrier example: 0.5 µA</text>
+<text x="510" y="350" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">weak signal: clean rod,</text>
+<text x="510" y="368" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">check ground, ceramic,</text>
+<text x="510" y="386" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">position, polarity</text>
+<text x="510" y="404" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#625D58">about 25 mm of rod in flame</text>
+</svg>

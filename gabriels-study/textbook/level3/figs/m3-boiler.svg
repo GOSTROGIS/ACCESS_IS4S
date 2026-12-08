@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460"><title>Boiler with its ancillary equipment and the expansion tank precharge</title><rect width="720" height="460" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Boiler, ancillary equipment and worked examples 3 and 4</text>
+<rect x="40" y="160" width="120" height="160" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="100.0" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">boiler</text>
+<text x="100.0" y="256.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">30 kW input</text>
+<rect x="60" y="280" width="80" height="30" rx="3" fill="#F6B26B" stroke="#D2181F" stroke-width="2"/>
+<text x="100" y="300" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">burner</text>
+<line x1="100" y1="160" x2="100" y2="80" stroke="#625D58" stroke-width="10"/>
+<text x="115" y="90" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">vent</text>
+<line x1="160" y1="180" x2="520" y2="180" stroke="#D2181F" stroke-width="5"/>
+<text x="360" y="162" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">supply 71 °C</text>
+<line x1="520" y1="300" x2="160" y2="300" stroke="#16338C" stroke-width="5"/>
+<text x="340" y="320" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">return 60 °C</text>
+<rect x="520" y="160" width="60" height="160" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="550" y="245" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">load</text>
+<circle cx="220" cy="180" r="16" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="220" y="185" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">P</text>
+<text x="220" y="150" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">circulator 0.6 L/s</text>
+<rect x="290" y="170" width="24" height="20" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="302" y="210" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">zone valve</text>
+<rect x="400" y="170" width="24" height="20" rx="2" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="412" y="210" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">mixing valve</text>
+<line x1="140" y1="160" x2="140" y2="130" stroke="#1A1512" stroke-width="3"/>
+<circle cx="140" cy="124" r="8" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<text x="150" y="120" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#D2181F">relief valve</text>
+<line x1="240" y1="300" x2="240" y2="350" stroke="#1A1512" stroke-width="3"/>
+<rect x="215" y="350" width="50" height="80" rx="20" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<line x1="217" y1="388" x2="263" y2="388" stroke="#16338C" stroke-width="2"/>
+<text x="240" y="372" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">air</text>
+<text x="240" y="410" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#16338C">water</text>
+<text x="275" y="400" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="bold" fill="#1A1512">expansion tank</text>
+<line x1="330" y1="300" x2="330" y2="350" stroke="#1A1512" stroke-width="3"/>
+<rect x="300" y="350" width="80" height="40" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="340.0" y="370.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">fill valve</text>
+<text x="340.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">backflow prev.</text>
+<text x="275" y="416" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">top of system 8 m above it</text>
+<rect x="600" y="60" width="110" height="380" rx="4" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="655" y="82" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">Example 3</text>
+<text x="655" y="102" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">8 x 9.81</text>
+<text x="655" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">= 78.5 kPa</text>
+<text x="655" y="134" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">+ 28 kPa at top</text>
+<text x="655" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">106.5 kPa(g)</text>
+<text x="655" y="172" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">fill and precharge</text>
+<text x="655" y="186" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">(set tank drained)</text>
+<text x="655" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">Example 4</text>
+<text x="655" y="246" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">0.6 x 4.19 x 11</text>
+<text x="655" y="268" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">27.7 kW</text>
+<text x="655" y="284" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">92 % of 30 kW</text>
+<text x="655" y="324" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">Steam traps:</text>
+<text x="655" y="342" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">stuck open:</text>
+<text x="655" y="356" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#D2181F">steam to return</text>
+<text x="655" y="376" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">stuck closed:</text>
+<text x="655" y="390" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#D2181F">floods with</text>
+<text x="655" y="404" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#D2181F">condensate</text>
+</svg>

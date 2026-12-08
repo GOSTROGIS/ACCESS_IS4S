@@ -579,3 +579,72 @@ user program	The occupant's settings in a control: set points, schedules and mod
 verify the problem	Confirming what is wrong before starting repairs.
 winding resistance	The resistance of a motor winding, measured with the power off.
 zero energy state	The condition of equipment with all energy sources isolated and stored energy released.
+auxiliary fan	A fan that supports combustion or ventilation, such as a combustion air fan, that must run and prove airflow to the controls.
+backflow preventer	A device on the feed water supply that stops boiler water from flowing back into the potable water system.
+burner ground	The return path for the flame signal through the burner and the appliance ground. A poor ground gives a weak flame signal.
+cathodic protection	Protection of buried metal from corrosion by making it the cathode of a cell, using sacrificial anodes or impressed current.
+ceramic insulator	The ceramic part that holds a spark electrode or flame rod and insulates it from ground. A crack lets the spark or signal leak to ground.
+clocking the meter	Timing the meter's test dial with every appliance off to find whether gas is leaking downstream, and how fast.
+coating	The protective layer on buried pipe, the first defence against corrosion. Cathodic protection protects where it is damaged.
+cold fill pressure	The system pressure set by the fill valve with the system cold. The expansion tank precharge is set to match it.
+cold resistance	The resistance of a hot surface igniter measured with the power off at room temperature, compared with the manufacturer's range.
+combustible gas detector	An electronic instrument that samples air and shows the concentration of fuel gas, used to locate a leak.
+combustion air	The air an appliance needs to burn its fuel, supplied through openings or ducts the code and manufacturer require.
+combustion chamber	The space where the fuel burns in a boiler or furnace, often lined with refractory.
+copper-copper sulfate reference electrode	A reference electrode placed on the soil to measure the pipe-to-soil potential of buried piping.
+corrosion cell	A small electrochemical cell on a buried metal surface where current leaves the metal at anodic areas and carries metal away.
+dielectric fitting	A fitting that electrically isolates two sections of piping, such as the buried service from the building piping.
+exhaust fan	A fan that removes air from a space. In an appliance room it can starve appliances of combustion air or cause spillage.
+fire side	The side of a heat exchanger in contact with the flame and flue gases. Soot or scale there reduces heat transfer.
+flame current adapter	A test adapter or set of test pins a manufacturer provides for reading the flame signal, sometimes as DC volts per microamp.
+flame signal	The small DC current, in microamps, produced by flame rectification and read by the control to prove the flame.
+float and thermostatic trap	A steam trap that uses a float to drain condensate and a thermostatic element to vent air.
+flue gas exhaust system	The vent connectors, draft hoods, barometric dampers and power venters that carry flue gases out of the building.
+flue passages	The passages on the fire side of a heat exchanger that carry flue gas. They are cleaned of soot and scale during maintenance.
+galvanic anode	A sacrificial anode: a more active metal connected to a buried pipe so it corrodes instead of the pipe.
+gas distribution system	The piping, meter set, regulators and fittings that carry gas from the utility's service to the appliances.
+ground electrode	The grounded electrode a spark jumps to from the spark electrode, when the burner itself is not the ground.
+hot spot	A bright spot on a hot surface igniter during warm-up that shows a crack forming.
+hot surface igniter (HSI)	A ceramic resistance element, silicon carbide or silicon nitride, that heats above the ignition temperature of the gas.
+igniter current	The current a hot surface igniter draws while energized, compared with the manufacturer's range at the measured voltage.
+ignition control	The control that runs the burner start-up sequence: prove air, ignite, prove flame, and lock out on failure.
+impressed current	Cathodic protection in which a rectifier drives DC current from buried anodes onto the protected pipe.
+inlet pressure	The gas pressure at the inlet of a gas valve, measured at its inlet pressure tap.
+insulating union	A union at the meter set that electrically separates the protected buried piping from the building piping.
+inverted bucket trap	A steam trap that uses an inverted bucket to open on condensate and close on steam.
+leak detection	Finding gas leaks with a detector, leak detection solution and clocking the meter. Never with a flame.
+leak detection solution	A liquid made for gas leak testing, applied to joints so a leak shows as bubbles.
+leak-through	Gas passing a gas valve that should be closed. A valve that leaks through is replaced.
+magnesium anode	A sacrificial anode of magnesium, commonly used by gas utilities on buried steel service lines.
+main operator	The automatic valve in a combination gas valve that opens gas to the main burner.
+manifold pressure	The gas pressure at the burner manifold, at the gas valve outlet tap, set to the rating plate.
+manometer	An instrument for measuring gas pressure, read in inches of water column or kPa.
+meter set	The gas meter with its regulator, valves and piping at the building.
+microamp	One millionth of an ampere (µA), the unit of flame signal.
+pilot operator	The automatic valve in a combination gas valve that opens gas to the pilot.
+pipe-to-soil potential	The voltage between a buried pipe and a reference electrode on the soil, used to check cathodic protection.
+precharge	The air pressure in a diaphragm expansion tank with no water in it, set to match the cold fill pressure.
+pressure reducing valve (water)	The fill valve that holds a hydronic system at its fill pressure.
+pressure regulation	A gas valve's regulator holding a steady outlet pressure as the inlet pressure varies within its range.
+pressure tap	A small fitting on a gas valve or piping where a manometer is connected.
+pressure test	Holding piping at a test pressure with air or inert gas for a set time to prove it is tight before gas is admitted.
+pressure vessel integrity	The soundness of a boiler's pressure-containing parts, checked for leaks, corrosion, bulging and a correct relief valve.
+redundant valve	One of two automatic valves in series in a combination gas valve, so a single failure cannot leave gas flowing.
+retry	A further trial for ignition the control makes after a failed attempt, before it locks out.
+riser	The section of pipe that comes up out of the ground to the meter set.
+sacrificial anode	A more active metal connected to a buried pipe that corrodes in place of the pipe.
+scale	Mineral deposits on the water side of a heat exchanger that insulate it and cause overheating.
+service line	The buried pipe that carries gas from the utility's main to the meter.
+short to ground	An unwanted path from a flame rod or electrode to ground, checked with the power off and the lead disconnected.
+silicon carbide	The older hot surface igniter ceramic, fragile and sensitive to skin oils.
+silicon nitride	A denser, stronger hot surface igniter ceramic now preferred by most manufacturers.
+sooting	The build-up of soot on the fire side of a heat exchanger, usually from incomplete combustion.
+spark electrode	The electrode that carries high voltage to make the ignition spark across a gap to ground.
+spark gap	The gap the ignition spark jumps between the spark electrode and ground, set as the manufacturer specifies.
+steam control valve	A valve that modulates or opens and closes steam flow as the controls call.
+test dial	The smallest dial on a gas meter, used to clock the meter for leaks and for input.
+test gauge	A gauge with the range and resolution needed to show the pressure drop a pressure test is looking for.
+thermostatic trap	A steam trap with a thermostatic element that opens to cooler condensate and air and closes to steam.
+tightness of closure	The ability of a closed gas valve to stop all gas flow, checked with the burner off.
+venting system	The path that carries combustion products from the appliance to the outdoors.
+water side	The side of a heat exchanger in contact with the system water.
