@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400"><title>Finding common, start and run on a single-phase compressor by resistance</title><rect width="720" height="400" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Common, start and run by resistance</text>
+<circle cx="200" cy="200" r="110" fill="#F7F4F1" stroke="#1A1512" stroke-width="3"/>
+<circle cx="200" cy="120" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="200" y="126" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">C</text>
+<circle cx="150" cy="250" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="150" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">S</text>
+<circle cx="250" cy="250" r="18" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="250" y="256" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#1A1512">R</text>
+<line x1="162" y1="238" x2="192" y2="136" stroke="#D2181F" stroke-width="3"/>
+<line x1="238" y1="238" x2="208" y2="136" stroke="#16338C" stroke-width="3"/>
+<text x="150" y="186" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#D2181F">start</text>
+<text x="250" y="186" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#16338C">run</text>
+<text x="200" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">internal overload sits at C</text>
+<rect x="360" y="70" width="330" height="220" rx="6" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="380" y="108" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">C to R</text>
+<text x="470" y="108" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1A1512">1.5 ohm</text>
+<text x="380" y="128" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">lowest: run winding</text>
+<text x="380" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">C to S</text>
+<text x="470" y="158" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1A1512">3.5 ohm</text>
+<text x="380" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">middle: start winding</text>
+<text x="380" y="208" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#1A1512">R to S</text>
+<text x="470" y="208" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#1A1512">5.0 ohm</text>
+<text x="380" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#625D58">highest: both in series</text>
+<text x="380" y="270" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#D2181F">Check: 1.5 + 3.5 = 5.0</text>
+<rect x="30" y="340" width="660" height="50" rx="6" fill="#FFF8E6" stroke="#FFBC00" stroke-width="2"/>
+<text x="44" y="360" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">Example values. Power off and leads removed. An open reading (infinite) between two terminals on a hot</text>
+<text x="44" y="377" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#1A1512">compressor may be the internal overload open. Let it cool before you condemn the motor. Also test each pin to ground.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380"><title>A line duty control carries the motor current and a pilot duty control switches a coil</title><rect width="720" height="380" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Line duty and pilot duty</text>
+<rect x="24" y="56" width="330" height="310" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="189" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#D2181F">Line duty</text>
+<line x1="44" y1="140" x2="334" y2="140" stroke="#1A1512" stroke-width="4"/>
+<rect x="84" y="124" width="70" height="32" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="119" y="145" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">control</text>
+<circle cx="264" cy="140" r="24" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="264" y="145" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">MTR</text>
+<text x="189" y="196" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">thick line = full motor current</text>
+<text x="42" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">The control contacts carry the load</text>
+<text x="42" y="308" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">current directly. Rated in amps and</text>
+<text x="42" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">horsepower. Used on small motors,</text>
+<text x="42" y="344" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">such as a fractional horsepower fan.</text>
+<rect x="372" y="56" width="330" height="310" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="537" y="84" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#D2181F">Pilot duty</text>
+<line x1="392" y1="140" x2="682" y2="140" stroke="#1A1512" stroke-width="2"/>
+<rect x="432" y="124" width="70" height="32" rx="4" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="467" y="145" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">control</text>
+<circle cx="612" cy="140" r="16" fill="#FFFFFF" stroke="#D2181F" stroke-width="2"/>
+<text x="612" y="145" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">CC</text>
+<line x1="392" y1="210" x2="682" y2="210" stroke="#1A1512" stroke-width="4"/>
+<rect x="522" y="196" width="50" height="28" rx="3" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="547" y="215" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">CC</text>
+<circle cx="632" cy="210" r="24" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="632" y="215" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">COMP</text>
+<text x="537" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#625D58">contactor contacts carry the current</text>
+<text x="390" y="290" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">The control switches only a relay or</text>
+<text x="390" y="308" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">contactor coil. The contactor carries</text>
+<text x="390" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">the motor current. Rated in VA. Used</text>
+<text x="390" y="344" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">for compressors and larger motors.</text>
+</svg>

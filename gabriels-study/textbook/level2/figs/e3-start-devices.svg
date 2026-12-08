@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 370" width="720" height="370"><title>Potential relay, current relay and PTC starting device compared</title><rect width="720" height="370" fill="#FFFFFF"/>
+<text x="360" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#1A1512">Three ways to take the start winding out</text>
+<rect x="24" y="56" width="216" height="300" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="132" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Potential relay</text>
+<text x="132" y="104" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">coil across the start winding</text>
+<text x="38" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Contacts normally CLOSED.</text>
+<text x="38" y="162" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">As the motor speeds up the</text>
+<text x="38" y="184" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">start winding makes a higher</text>
+<text x="38" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">voltage (back EMF). The coil</text>
+<text x="38" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">pulls in and opens the start</text>
+<text x="38" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">capacitor circuit.</text>
+<text x="38" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Used with start capacitors</text>
+<text x="38" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">on larger single-phase</text>
+<text x="38" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">compressors.</text>
+<rect x="252" y="56" width="216" height="300" rx="6" fill="#FFF8E6" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">Current relay</text>
+<text x="360" y="104" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">coil in series with the run winding</text>
+<text x="266" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Contacts normally OPEN.</text>
+<text x="266" y="162" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">High starting current pulls</text>
+<text x="266" y="184" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">the contacts closed and</text>
+<text x="266" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">energizes the start winding.</text>
+<text x="266" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">As current falls the contacts</text>
+<text x="266" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">drop open.</text>
+<text x="266" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Used on small fractional</text>
+<text x="266" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">horsepower compressors.</text>
+<text x="266" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Mount it upright.</text>
+<rect x="480" y="56" width="216" height="300" rx="6" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="588" y="84" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#D2181F">PTC device</text>
+<text x="588" y="104" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">in series with the start winding</text>
+<text x="494" y="140" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Cold: low resistance, start</text>
+<text x="494" y="162" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">winding is energized.</text>
+<text x="494" y="184" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Current heats it and its</text>
+<text x="494" y="206" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">resistance rises sharply, so</text>
+<text x="494" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">the start winding is almost</text>
+<text x="494" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">switched off.</text>
+<text x="494" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Needs minutes to cool before</text>
+<text x="494" y="294" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">the next start. Often used</text>
+<text x="494" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">with a run capacitor.</text>
+</svg>
