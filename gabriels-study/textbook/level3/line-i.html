@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line I · Apply gas utilization theory · RAC Mechanic Level 3 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=3">← Gabriel’s Study, Level 3</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 3 textbook</p>
+      <h1>Line I · Apply gas utilization theory</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line I · Apply gas utilization theory</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-i" class="level1">
+<h1>Line I · Apply gas utilization theory</h1>
+<p>Most gas appliances in BC burn natural gas or propane. Some burn
+other fuels: furnace oil where there is no gas main, biogas from a farm
+or wastewater digester, landfill gas, a propane-air mix where a building
+or a community has no gas supply, and in older systems, manufactured
+gas. Some appliances burn two fuels. I3 covers what these fuels are, the
+appliances and equipment that use them, and how a dual-fuel appliance
+under 120 kW (400 MBH) is installed.</p>
+<p>Every fuel in this section is flammable, and some carry extra
+hazards: biogas contains hydrogen sulfide, which is toxic, and oil
+spills are an environmental hazard. Work on gas appliances requires the
+gas certificate that covers the appliance and the input. Oil-burning
+equipment is installed to CSA B139, and work on it may need its own
+certificate where you work.</p>
+<section id="i3" class="level2">
+<h2>I3 · Apply alternate fuel theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe types of alternate fuels for appliances under 400 MBH (120
+kW)</li>
+<li>describe the applications of alternate fuel appliances under 400 MBH
+(120 kW)</li>
+<li>describe the installation of dual-fuel appliances under 400 MBH (120
+kW)</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> alternate fuel, furnace oil, biogas,
+digester gas, landfill gas, biomethane, propane-air mix, manufactured
+gas, Wobbe index, specific gravity, higher heating value,
+interchangeability, oil burner nozzle, fuel conditioning, dual-fuel
+appliance, fuel changeover</p>
+</div>
+<section id="i3-types" class="level3">
+<h3>Types of alternate fuels</h3>
+<p>Natural Resources Canada gives these typical energy contents for
+comparing heating fuels: natural gas 37.5 MJ/m³, propane 25.3 MJ/L (as
+liquid), and oil 38.2 MJ/L. The fuel delivered on a given job can
+differ, so use the supplier’s figure for design.</p>
+<p><strong>Oil.</strong> Light fuel oil (furnace oil, No. 2) is a liquid
+distilled from crude oil. It is stored in a tank, filtered, and pumped
+to the burner at high pressure, where a nozzle breaks it into a fine
+spray that mixes with air from a blower. Oil does not burn as a liquid:
+only the vapour from the fine droplets burns. Oil installations are
+covered by CSA B139, the installation code for oil-burning equipment.
+The 2024 edition is the latest published. Check which edition your
+authority enforces.</p>
+<p><strong>Biogas.</strong> Biogas is made when bacteria break down
+organic matter without oxygen: manure, food waste, wastewater sludge.
+The International Energy Agency gives its methane content as typically
+45% to 75% by volume, with most of the rest carbon dioxide, and its
+lower heating value as 16 to 28 MJ/m³. It also carries water vapour and
+small amounts of hydrogen sulfide, which is toxic and corrodes
+equipment. Raw biogas must usually be treated before use. When it is
+cleaned up to nearly pure methane it is called
+<strong>biomethane</strong> or renewable natural gas, and it can go into
+the gas grid.</p>
+<p><strong>Methane (digester gas).</strong> Digester gas is biogas from
+an anaerobic digester, such as at a wastewater treatment plant.
+<strong>Landfill gas</strong> is the biogas that forms naturally in a
+landfill. CSA B149.6 is the code for digester gas, landfill gas and
+biogas generation and utilization.</p>
+<p><strong>Propane-air mixes.</strong> Propane vapour mixed with air in
+a set ratio can stand in for natural gas. The mix is made so that it
+burns the same way in a natural gas appliance. It is used where gas
+mains have not reached yet, as a backup when the gas supply is
+interrupted, and to meet peak demand. The mix is kept well above its
+upper flammable limit, so the propane-air mixture in the pipe cannot
+burn until it reaches the burner.</p>
+<p><strong>Manufactured gas.</strong> Manufactured gas is made from
+coal, oil or other feedstocks rather than taken from the ground. It was
+the main town gas before natural gas pipelines. It has a lower heating
+value than natural gas and often contains hydrogen and carbon monoxide,
+so an appliance must be built or converted for it.</p>
+<div class="example box">
+<p><strong>Worked example 1: comparing fuel use.</strong> An appliance
+has an input of 80 kW. How much natural gas, propane or oil does it burn
+in an hour at full input? Use the NRCan energy contents. (Example
+values. Use the supplier’s figures for design.)</p>
+<p>Step 1. Input in an hour:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>×</mo><mn>3.6</mn><mo>=</mo><mn>288</mn></mrow><annotation encoding="application/x-tex">80 \times 3.6 = 288</annotation></semantics></math>
+MJ<br />
+Step 2. Natural gas:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>288</mn><mo>÷</mo><mn>37.5</mn><mo>=</mo><mn>7.68</mn></mrow><annotation encoding="application/x-tex">288 \div 37.5 = 7.68</annotation></semantics></math>
+m³/h<br />
+Step 3. Propane:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>288</mn><mo>÷</mo><mn>25.3</mn><mo>=</mo><mn>11.38</mn></mrow><annotation encoding="application/x-tex">288 \div 25.3 = 11.38</annotation></semantics></math>
+L/h of liquid<br />
+Step 4. Oil:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>288</mn><mo>÷</mo><mn>38.2</mn><mo>=</mo><mn>7.54</mn></mrow><annotation encoding="application/x-tex">288 \div 38.2 = 7.54</annotation></semantics></math>
+L/h</p>
+<div class="keys" data-seq="80 × 3.6 ÷ 25.3 ="
+data-label="propane, L/h">
+<p><strong>On the calculator: propane, L/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">80</span> <span
+class="k">×</span> <span class="k">3.6</span> <span class="k">÷</span>
+<span class="k">25.3</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">11.38339921</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">80</span> <span
+class="k">×</span> <span class="k">3.6</span> <span class="k">÷</span>
+<span class="k">25.3</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">11.38339921</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 7.7 m³ of natural gas, 11.4 L of
+liquid propane or 7.5 L of oil each hour at full input.</p>
+</div>
+<figure id="fig:i3-fuels">
+<img src="figs/i3-fuels.svg" style="width:95.0%"
+alt="Energy content of the alternate fuels from NRCan, and the hourly fuel use of an 80 kW appliance on each. Worked example 1 values." />
+<figcaption aria-hidden="true">Energy content of the alternate fuels
+from NRCan, and the hourly fuel use of an 80 kW appliance on each.
+Worked example 1 values.</figcaption>
+</figure>
+</section>
+<section id="i3-wobbe" class="level3">
+<h3>Interchangeability and the Wobbe index</h3>
+<p>A burner orifice passes gas according to its pressure and its
+density. A heavier gas flows less volume through the same orifice. The
+<strong>Wobbe index</strong> combines the heating value with the
+density, and two gases with the same Wobbe index give about the same
+heat input through the same orifice at the same pressure:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mfrac><mtext mathvariant="normal">higher heating value</mtext><msqrt><mtext mathvariant="normal">specific gravity</mtext></msqrt></mfrac></mrow><annotation encoding="application/x-tex">W = \frac{\text{higher heating value}}{\sqrt{\text{specific gravity}}}</annotation></semantics></math></p>
+<p>This is why a propane-air mix can replace natural gas: diluting
+propane with air lowers its heating value, but also its specific
+gravity, until the Wobbe index matches. It is also why raw biogas cannot
+be burned in a natural gas appliance without changes: its carbon dioxide
+lowers the heating value a lot and raises the specific gravity, so its
+Wobbe index is far lower, and the orifices and controls must be built
+for it.</p>
+<div class="example box">
+<p><strong>Worked example 2: a propane-air mix to match
+methane.</strong> Treat natural gas as pure methane. Using the standard
+heats of combustion (methane 890.6 kJ/mol, propane 2219.2 kJ/mol) and
+ideal gas at 15°C and 101.325 kPa (42.29 mol/m³), find the Wobbe index
+of methane, and of propane-air mixes. What fraction of propane matches
+methane? (Computed with Python. Real mixes are set to match the actual
+gas they replace.)</p>
+<p>Step 1. Methane: HHV
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>890.6</mn><mo>×</mo><mn>42.29</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>37.67</mn></mrow><annotation encoding="application/x-tex">= 890.6 \times 42.29 \div 1000 = 37.67</annotation></semantics></math>
+MJ/m³, specific gravity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>16.04</mn><mo>÷</mo><mn>28.97</mn><mo>=</mo><mn>0.554</mn></mrow><annotation encoding="application/x-tex">= 16.04 \div 28.97 = 0.554</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>37.67</mn><mo>÷</mo><msqrt><mn>0.554</mn></msqrt><mo>=</mo><mn>50.6</mn></mrow><annotation encoding="application/x-tex">W = 37.67 \div \sqrt{0.554} = 50.6</annotation></semantics></math>
+MJ/m³<br />
+Step 2. Propane: HHV
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>2219.2</mn><mo>×</mo><mn>42.29</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>93.86</mn></mrow><annotation encoding="application/x-tex">= 2219.2 \times 42.29 \div 1000 = 93.86</annotation></semantics></math>
+MJ/m³<br />
+Step 3. A mix with fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+of propane has HHV
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>93.86</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">= 93.86x</annotation></semantics></math>
+and specific gravity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>44.10</mn><mi>x</mi><mo>+</mo><mn>28.97</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>28.97</mn></mrow><annotation encoding="application/x-tex">= (44.10x + 28.97(1 - x)) \div 28.97</annotation></semantics></math><br />
+Step 4. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.60</mn></mrow><annotation encoding="application/x-tex">x = 0.60</annotation></semantics></math>:
+HHV
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>56.3</mn></mrow><annotation encoding="application/x-tex">= 56.3</annotation></semantics></math>,
+specific gravity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1.313</mn></mrow><annotation encoding="application/x-tex">= 1.313</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>49.1</mn></mrow><annotation encoding="application/x-tex">W = 49.1</annotation></semantics></math>.
+At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>=</mo><mn>0.62</mn></mrow><annotation encoding="application/x-tex">x = 0.62</annotation></semantics></math>:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>50.6</mn></mrow><annotation encoding="application/x-tex">W = 50.6</annotation></semantics></math></p>
+<div class="keys" data-seq="37.67 ÷ .554 √x ="
+data-label="Wobbe, MJ/m³">
+<p><strong>On the calculator: Wobbe, MJ/m³</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">37.67</span> <span
+class="k">÷</span> <span class="k">.554</span> <span class="k">√x</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">50.61051281</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">37.67</span> <span
+class="k">÷</span> <span class="k">√</span> <span class="k">0.554</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">50.61051281</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> methane’s Wobbe index is about 50.6 MJ/m³,
+and a mix of about 62% propane and 38% air matches it, even though its
+heating value (58 MJ/m³) is far higher than methane’s. The mix burns in
+a natural gas appliance at about the same input.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 3: biogas flow.</strong> A boiler needs 30 kW
+of input. Biogas at 60% methane and 40% carbon dioxide has a higher
+heating value of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.60</mn><mo>×</mo><mn>37.67</mn><mo>=</mo><mn>22.6</mn></mrow><annotation encoding="application/x-tex">0.60 \times 37.67 = 22.6</annotation></semantics></math>
+MJ/m³. How much biogas does it burn in an hour, compared with natural
+gas at 37.5 MJ/m³? (Example values.)</p>
+<p>Step 1. Input in an hour:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>×</mo><mn>3.6</mn><mo>=</mo><mn>108</mn></mrow><annotation encoding="application/x-tex">30 \times 3.6 = 108</annotation></semantics></math>
+MJ<br />
+Step 2. Biogas:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>108</mn><mo>÷</mo><mn>22.6</mn><mo>=</mo><mn>4.78</mn></mrow><annotation encoding="application/x-tex">108 \div 22.6 = 4.78</annotation></semantics></math>
+m³/h<br />
+Step 3. Natural gas:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>108</mn><mo>÷</mo><mn>37.5</mn><mo>=</mo><mn>2.88</mn></mrow><annotation encoding="application/x-tex">108 \div 37.5 = 2.88</annotation></semantics></math>
+m³/h</p>
+<div class="keys" data-seq="30 × 3.6 ÷ 22.6 ="
+data-label="biogas, m³/h">
+<p><strong>On the calculator: biogas, m³/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">×</span> <span class="k">3.6</span> <span class="k">÷</span>
+<span class="k">22.6</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.778761062</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">30</span> <span
+class="k">×</span> <span class="k">3.6</span> <span class="k">÷</span>
+<span class="k">22.6</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.778761062</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 4.8 m³/h of biogas, two thirds more
+volume than natural gas. Its specific gravity is about 0.94, so its
+Wobbe index is only about 23 MJ/m³. Piping, regulators, orifices and
+burners must be sized and built for biogas.</p>
+</div>
+<figure id="fig:i3-wobbe">
+<img src="figs/i3-wobbe.svg" style="width:95.0%"
+alt="Wobbe index of methane, propane-air mixes and biogas. A mix of about 62% propane in air matches methane. Computed values from worked examples 2 and 3." />
+<figcaption aria-hidden="true">Wobbe index of methane, propane-air mixes
+and biogas. A mix of about 62% propane in air matches methane. Computed
+values from worked examples 2 and 3.</figcaption>
+</figure>
+</section>
+<section id="i3-applications" class="level3">
+<h3>Applications of alternate fuel appliances</h3>
+<p><strong>Appliances.</strong></p>
+<ul>
+<li><strong>Boilers</strong> and <strong>furnaces</strong> for oil use a
+pressure-atomizing (gun type) burner: a blower, a fuel pump driven by
+the same motor, a nozzle, an ignition transformer and electrodes, and a
+flame sensor such as a cad cell. Biogas and propane-air boilers use gas
+burners built or converted for that gas.</li>
+<li><strong>Burners.</strong> A power burner with a blower can be set up
+for gas, oil or both. A dual-fuel burner has both a gas train and an oil
+system on one burner.</li>
+</ul>
+<p><strong>Facilities and applications.</strong> Oil heats homes and
+buildings with no gas main, and serves as the standby fuel for buildings
+that must not lose heat. Biogas is used where it is made: farms,
+wastewater plants, landfills, food processors, often in boilers that
+heat the digester itself or in engines that make power. Propane-air
+serves communities and plants waiting for a gas main, or backs up an
+interruptible gas supply.</p>
+<p><strong>Filters.</strong> Oil passes through a tank-side filter and
+the pump strainer. Water and sludge collect at the bottom of the tank
+and must not reach the nozzle. Biogas is filtered for particles and
+condensed water, and has its hydrogen sulfide removed.</p>
+<p><strong>Fuel conditioning.</strong> Fuel conditioning makes the fuel
+fit to burn:</p>
+<ul>
+<li>For oil: filtering, removing water, and, in cold weather, keeping
+the oil warm enough to flow. Outdoor tanks and lines may need a lower
+cloud point oil or heated lines.</li>
+<li>For biogas: drying to remove water, removing hydrogen sulfide,
+removing siloxanes, and boosting or regulating the pressure.</li>
+<li>For propane-air: vaporizing the liquid propane, mixing it with air
+at a fixed ratio, and controlling the mix pressure.</li>
+</ul>
+<p><strong>Pumps.</strong> The oil burner’s gear pump lifts oil from the
+tank and raises it to the pressure the nozzle needs, set by the pump’s
+pressure regulating valve. A one-pipe system has one line from the tank.
+A two-pipe system returns the extra oil to the tank and is used where
+the tank is below the burner.</p>
+<p><strong>Blowers.</strong> Mechanical burners use a blower to supply
+combustion air at a controlled rate. Biogas systems may use a blower or
+booster to raise the gas pressure to what the burner needs.</p>
+<p><strong>Oil nozzles.</strong> An oil burner nozzle is rated in US
+gallons per hour (USgph) at 100 psi, with a spray angle and pattern. Its
+flow rises with the square root of the pressure, so raising the pump
+pressure raises the firing rate. Set the nozzle and pressure the
+appliance manufacturer specifies.</p>
+<div class="example box">
+<p><strong>Worked example 4: nozzle flow at a higher pump
+pressure.</strong> A 0.75 USgph nozzle (rated at 100 psi) runs at 140
+psi pump pressure. What is its flow and its input? One US gallon is
+3.785 L, and oil is 38.2 MJ/L. (Example values. Fire at the
+manufacturer’s nozzle and pressure.)</p>
+<p>Step 1. Flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.75</mn><mo>×</mo><msqrt><mrow><mn>140</mn><mo>÷</mo><mn>100</mn></mrow></msqrt><mo>=</mo><mn>0.887</mn></mrow><annotation encoding="application/x-tex">0.75 \times \sqrt{140 \div 100} = 0.887</annotation></semantics></math>
+USgph<br />
+Step 2. In litres:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.887</mn><mo>×</mo><mn>3.785</mn><mo>=</mo><mn>3.36</mn></mrow><annotation encoding="application/x-tex">0.887 \times 3.785 = 3.36</annotation></semantics></math>
+L/h<br />
+Step 3. Input:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.36</mn><mo>×</mo><mn>38.2</mn><mo>=</mo><mn>128.3</mn></mrow><annotation encoding="application/x-tex">3.36 \times 38.2 = 128.3</annotation></semantics></math>
+MJ/h, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>128.3</mn><mo>÷</mo><mn>3.6</mn><mo>=</mo><mn>35.6</mn></mrow><annotation encoding="application/x-tex">128.3 \div 3.6 = 35.6</annotation></semantics></math>
+kW</p>
+<div class="keys" data-seq=".75 × 1.4 √x × 3.785 × 38.2 ÷ 3.6 ="
+data-label="input, kW">
+<p><strong>On the calculator: input, kW</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.75</span> <span
+class="k">×</span> <span class="k">1.4</span> <span class="k">√x</span>
+<span class="k">×</span> <span class="k">3.785</span> <span
+class="k">×</span> <span class="k">38.2</span> <span class="k">÷</span>
+<span class="k">3.6</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.64117615</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.75</span> <span
+class="k">×</span> <span class="k">√</span> <span class="k">1.4</span>
+<span class="k">×</span> <span class="k">3.785</span> <span
+class="k">×</span> <span class="k">38.2</span> <span class="k">÷</span>
+<span class="k">3.6</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.64117615</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 0.89 USgph, or 35.6 kW input. The same
+nozzle at 100 psi would fire 0.75 USgph (30.1 kW).</p>
+</div>
+<figure id="fig:i3-oil">
+<img src="figs/i3-oil.svg" style="width:95.0%"
+alt="An oil burner system: tank, filter, one-pipe and two-pipe lines, the burner’s pump and blower, the nozzle and electrodes, and the nozzle flow rising with pressure. Worked example 4 values." />
+<figcaption aria-hidden="true">An oil burner system: tank, filter,
+one-pipe and two-pipe lines, the burner’s pump and blower, the nozzle
+and electrodes, and the nozzle flow rising with pressure. Worked example
+4 values.</figcaption>
+</figure>
+</section>
+<section id="i3-dualfuel" class="level3">
+<h3>Installing dual-fuel appliances</h3>
+<p>A <strong>dual-fuel appliance</strong> can burn either of two fuels,
+most often natural gas with oil (or propane) as the standby. It is
+installed to:</p>
+<p><strong>Code requirements.</strong> The gas side is installed to CSA
+B149.1 as adopted in BC (the 2020 edition, with the BC variations in the
+Gas Safety Regulation, at the time of writing). Technical Safety BC
+consulted on adopting the 2025 editions in 2026. Check the current
+adoption before you work. The oil side is installed to CSA B139. Biogas
+systems follow CSA B149.6. An appliance that is not certified for the
+fuel or combination may need field approval under CSA B149.3.</p>
+<p><strong>Manufacturer’s specifications.</strong> The appliance or
+burner must be certified for both fuels. The manufacturer gives the
+input for each fuel, the gas train and oil components, the changeover
+sequence, the purge, and the settings.</p>
+<p><strong>Job specifications.</strong></p>
+<ul>
+<li><strong>Piping materials.</strong> Gas piping and oil piping each
+follow their own code: steel or approved tubing for gas, copper or steel
+oil lines protected from damage. The two are separate systems, labelled
+for their fuel.</li>
+<li><strong>Valves.</strong> Each fuel has its own manual shutoff valve
+at the appliance and its own safety shutoff valves controlled by the
+flame safeguard. An oil line from a tank has a shutoff at the tank and
+protection against siphoning where the tank is above the burner.</li>
+<li><strong>Controls.</strong> The flame safeguard must supervise
+whichever fuel is firing. The changeover is interlocked so only one fuel
+can be fired at a time, the combustion chamber is purged before the
+other fuel lights, and the air settings change with the fuel, since each
+fuel needs its own amount of air.</li>
+</ul>
+<p><strong>Fuel changeover.</strong> Changeover may be manual (a
+selector switch) or automatic (on a signal from the gas utility for an
+interruptible supply, or on low gas pressure). After every changeover,
+the burner must prove the flame on the new fuel, and the combustion must
+be checked on each fuel at commissioning with a combustion analyzer.</p>
+<figure id="fig:i3-dualfuel">
+<img src="figs/i3-dualfuel.svg" style="width:95.0%"
+alt="A dual-fuel burner: separate gas train and oil system, each with its own manual and safety shutoff valves, a changeover selector, the interlock that allows only one fuel at a time, and the flame safeguard supervising the flame." />
+<figcaption aria-hidden="true">A dual-fuel burner: separate gas train
+and oil system, each with its own manual and safety shutoff valves, a
+changeover selector, the interlock that allows only one fuel at a time,
+and the flame safeguard supervising the flame.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What are the NRCan energy contents for natural gas, propane and
+oil?</li>
+<li>What two gases make up most of biogas?</li>
+<li>Which CSA code covers digester gas, landfill gas and biogas?</li>
+<li>What does the Wobbe index measure, and how is it calculated?</li>
+<li>Why can a propane-air mix burn in a natural gas appliance?</li>
+<li>Why does raw biogas need different orifices from natural gas?</li>
+<li>A 1.00 USgph nozzle runs at 100 psi. About how much does it pass at
+125 psi?</li>
+<li>Why is a dual-fuel appliance interlocked?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. 37.5 MJ/m³, 25.3 MJ/L and 38.2 MJ/L. 2.
+Methane and carbon dioxide. 3. CSA B149.6. 4. How a gas will burn
+through a given orifice at a given pressure: the higher heating value
+divided by the square root of the specific gravity. 5. The air lowers
+both its heating value and its specific gravity until its Wobbe index
+matches natural gas. 6. Its carbon dioxide lowers its heating value and
+raises its specific gravity, so its Wobbe index is far lower. 7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.00</mn><mo>×</mo><msqrt><mn>1.25</mn></msqrt><mo>=</mo><mn>1.12</mn></mrow><annotation encoding="application/x-tex">1.00 \times \sqrt{1.25} = 1.12</annotation></semantics></math>
+USgph. 8. So only one fuel can fire at a time, with a purge and the
+right air setting before the other fuel lights.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the alternate fuels (oil, biogas,
+digester and landfill gas, propane-air, manufactured gas) and their
+hazards, the Wobbe index and interchangeability, the parts of an oil
+burner and how nozzle flow changes with pressure, fuel conditioning,
+filters, pumps and blowers, and the codes, valves, controls and
+changeover interlocks of a dual-fuel installation.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-h.html">← Line H · Install refrigeration and air conditioning systems</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
