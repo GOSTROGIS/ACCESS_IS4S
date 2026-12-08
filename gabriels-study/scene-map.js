@@ -63,8 +63,16 @@
     return engine;
   };
   const webgl = (() => { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } })();
+  // the generated calculation drills go by topic
+  const TOPIC = {
+    'temperature': 'c1-heating-curve', 'sensible and latent heat': 'c1-heating-curve',
+    'gauge and absolute pressure': 'c1-pressure-scales', 'gas laws': 'c1-pressure-scales',
+    'pressure and force': 'b5-bourdon-tube', 'piping offsets': 'c1-offsets', 'Pythagoras': 'c1-offsets',
+    'series and parallel resistance': 'e1-series-parallel', 'Ohm’s law and power': 'e1-series-parallel',
+    'heat energy units': 'c1-heat-transfer',
+  };
   function button(card, q) {
-    const scene = pick(q);
+    const scene = typeof q === 'string' ? q : pick(q);
     if (!scene || !webgl) return null;
     const host = document.createElement('div'); host.className = 'tb3d-host live3d study-3d'; host.hidden = true;
     const b = document.createElement('button'); b.type = 'button'; b.className = 'btn ghost study-3d-btn'; b.textContent = 'See it in 3D';
@@ -78,5 +86,5 @@
     card.append(b, host);
     return b;
   }
-  window.Study3D = { pick, button, map: M };
+  window.Study3D = { pick, button, map: M, topic: t => TOPIC[t] || null };
 })();

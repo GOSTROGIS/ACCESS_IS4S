@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="../brand/site.css">
 <link rel="stylesheet" href="../brand/access-project.css">
 <link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="textbook/3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "./textbook/vendor/three/three.module.min.js", "three/addons/": "./textbook/vendor/three/addons/" } }</script>
 </head>
 <body>
 <header class="site-head">
@@ -67,6 +69,8 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('drills').append(el('div', { class: 'drill' }, [
       el('p', { class: 'section-note', text: p.topic }), el('p', { class: 'prompt', text: p.prompt }),
       inp, el('span', { text: ' ' + p.unit + ' ' }), go, res, work]));
+    const card = document.getElementById('drills').lastElementChild, sc = window.Study3D && window.Study3D.topic(p.topic);
+    if (sc) window.Study3D.button(card, sc);
   }
   document.getElementById('more').addEventListener('click', () => { for (let i = 0; i < 5; i++) add(); });
   for (let i = 0; i < 5; i++) add();
@@ -80,6 +84,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </footer>
 <script src="levels.js"></script>
 <script src="study.js"></script>
+<script src="scene-map.js"></script>
 <script src="drills.js"></script>
 </body>
 </html>
