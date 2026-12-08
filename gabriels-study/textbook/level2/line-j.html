@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line J · Install gas-fired systems · RAC Mechanic Level 2 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=2">← Gabriel’s Study, Level 2</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 2 textbook</p>
+      <h1>Line J · Install gas-fired systems</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line J · Install gas-fired systems</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-j" class="level1">
+<h1>Line J · Install gas-fired systems</h1>
+<p>Line I explained how gas burns, how the products leave the building
+and what protects pressure vessels. Line J turns to installation: how
+gas is delivered through piping and tubing to the appliance, and how to
+recognize and select the gas-fired appliances you will meet in the
+trade.</p>
+<p>This chapter covers J3 (gas piping and tubing) and J9 (gas-fired
+appliances of 400 MBH or less). Together they carry 6% of the Level 2
+exam.</p>
+<div class="safety box">
+<p><strong>Scope.</strong> Installing gas piping and appliances is
+regulated gas work in BC (I1). You must hold the gas fitter certificate
+that covers the work and work under a licensed contractor and a permit,
+following CSA B149.1. Sizing tables, materials and installation rules on
+the job come from the edition of B149.1 in force, not from this
+textbook.</p>
+</div>
+<section id="j3" class="level2">
+<h2>J3 · Install gas piping and tubing systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe laminar and turbulent flow and what affects pressure drop
+in gas piping</li>
+<li>explain how specific gravity, velocity and pipe size affect
+capacity</li>
+<li>size a gas piping system by the longest length method</li>
+<li>describe the piping and tubing materials and fittings used for
+gas</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> laminar flow, turbulent flow, specific
+gravity, pressure drop, velocity, capacity, equivalent length, longest
+length method, schedule 40 steel pipe, copper tubing, CSST, polyethylene
+pipe, malleable iron fittings, flare fittings</p>
+</div>
+<section id="j3-flow" class="level3">
+<h3>How gas flows in a pipe</h3>
+<p><strong>Laminar flow.</strong> At low velocity, gas moves in smooth
+parallel layers. The layer touching the pipe wall barely moves and the
+centre moves fastest. There is little mixing between layers.</p>
+<p><strong>Turbulent flow.</strong> At higher velocity, the flow breaks
+into eddies and swirls that mix across the pipe. Turbulent flow has more
+friction for the same average velocity. Most gas piping operates in
+turbulent or nearly turbulent flow, which is why the sizing formulas and
+tables are built for it.</p>
+<p><strong>Pressure drop.</strong> Gas loses pressure as it flows,
+because of friction against the pipe wall and the turbulence at every
+fitting. The pressure drop increases with:</p>
+<ul>
+<li>the flow rate (more gas, more drop, and much faster than in
+proportion)</li>
+<li>the length of pipe (more length, more drop)</li>
+<li>the number and type of fittings (each adds an equivalent length of
+pipe)</li>
+<li>smaller pipe size</li>
+</ul>
+<p>Gas piping is sized so that the pressure drop from the meter or
+regulator to the farthest appliance stays within an allowed limit. That
+way every appliance still receives the inlet pressure its regulator
+needs. Sizing tables are built for a stated inlet pressure and a stated
+allowed drop (for low pressure natural gas systems a drop of 0.5 in.
+w.c. is common). Use the table that matches the system.</p>
+<p><strong>Velocity.</strong> For a given flow, a smaller pipe means a
+higher velocity. High velocity raises the pressure drop sharply and can
+make noise. Sizing tables keep velocity in a sensible range without you
+calculating it.</p>
+<p><strong>Specific gravity.</strong> A heavier gas flows less freely
+through the same pipe at the same pressure drop. Sizing tables are made
+for a particular gas (natural gas at about 0.6, propane at about 1.52).
+Use the table for the gas being installed. Propane flows less volume
+through a given pipe than natural gas, but each cubic foot carries about
+two and a half times the heat, so a given pipe actually carries more
+Btu/h of propane.</p>
+<p><strong>Size.</strong> Pipe size is the main thing you control.
+Capacity rises steeply with diameter: a 1 in pipe carries roughly twice
+as much gas as a 3/4 in pipe over the same length.</p>
+<figure id="fig:j3-capacity-chart">
+<img src="figs/j3-capacity-chart.svg" style="width:95.0%"
+alt="Capacity of schedule 40 steel pipe for natural gas, computed with a published low pressure flow formula for a 0.5 in. w.c. drop. Capacity falls as length grows, and rises steeply with size." />
+<figcaption aria-hidden="true">Capacity of schedule 40 steel pipe for
+natural gas, computed with a published low pressure flow formula for a
+0.5 in. w.c. drop. Capacity falls as length grows, and rises steeply
+with size.</figcaption>
+</figure>
+</section>
+<section id="j3-sizing" class="level3">
+<h3>Sizing by the longest length method</h3>
+<p>B149.1 provides capacity tables and a method for using them. The
+common method for a simple system is the <strong>longest length
+method</strong>:</p>
+<ol type="1">
+<li>Find the gas input of every appliance from its rating plate, and
+convert to flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mtext mathvariant="normal">ft</mtext><mn>3</mn></msup><mi>/</mi><mtext mathvariant="normal">h</mtext><mo>=</mo><mtext mathvariant="normal">Btu/h</mtext><mo>÷</mo><mtext mathvariant="normal">heating value</mtext></mrow><annotation encoding="application/x-tex">\text{ft}^3/\text{h} = \text{Btu/h} \div \text{heating value}</annotation></semantics></math>.</li>
+<li>Measure the length of pipe from the meter (or the point of delivery)
+to the <strong>farthest</strong> appliance. This is the longest length.
+Add fitting allowances if the method you are using requires it.</li>
+<li>For <strong>every</strong> section of pipe, use the table column for
+that <strong>longest length</strong> (or the next longer column), even
+for short branches.</li>
+<li>Size each section for the <strong>total load it carries</strong>:
+the sum of every appliance downstream of it.</li>
+<li>Pick the smallest size whose capacity in that column is at least the
+load.</li>
+</ol>
+<p>Using the longest length for every section is deliberately
+conservative: it makes sure the pressure at the farthest appliance is
+still adequate.</p>
+<p>The table below is an <strong>example</strong> capacity table for the
+worked example. It was computed from the low pressure gas flow formula
+published in US fuel gas codes, for schedule 40 steel pipe, natural gas
+of specific gravity 0.60 and a 0.5 in. w.c. drop. B149.1 publishes its
+own tables, and those are the ones to use in Canada.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Length (ft)</th>
+<th>1/2 in</th>
+<th>3/4 in</th>
+<th>1 in</th>
+<th>1-1/4 in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>10</td>
+<td>172</td>
+<td>360</td>
+<td>678</td>
+<td>1392</td>
+</tr>
+<tr class="even">
+<td>20</td>
+<td>118</td>
+<td>247</td>
+<td>466</td>
+<td>957</td>
+</tr>
+<tr class="odd">
+<td>30</td>
+<td>95</td>
+<td>199</td>
+<td>374</td>
+<td>768</td>
+</tr>
+<tr class="even">
+<td>40</td>
+<td>81</td>
+<td>170</td>
+<td>320</td>
+<td>657</td>
+</tr>
+<tr class="odd">
+<td>50</td>
+<td>72</td>
+<td>151</td>
+<td>284</td>
+<td>583</td>
+</tr>
+<tr class="even">
+<td>60</td>
+<td>65</td>
+<td>137</td>
+<td>257</td>
+<td>528</td>
+</tr>
+</tbody>
+</table>
+<p>Capacities in ft³/h of natural gas (example table).</p>
+<div class="example box">
+<p><strong>Worked example 1: longest length sizing.</strong> A house has
+a 100 MBH furnace, a 40 MBH water heater and a 65 MBH range on natural
+gas (1000 Btu/ft³). The piping runs from the meter 10 ft (section A) to
+a tee. One branch runs 15 ft to the furnace (B). The main continues 20
+ft (C) to a second tee, which feeds the water heater 10 ft away (D) and
+the range 5 ft away (E). Size each section using the example table.</p>
+<p>Step 1. Loads in ft³/h: furnace 100, water heater 40, range 65.<br />
+Step 2. Longest length, meter to the farthest outlet (the water heater):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>+</mo><mi>C</mi><mo>+</mo><mi>D</mi><mo>=</mo><mn>10</mn><mo>+</mo><mn>20</mn><mo>+</mo><mn>10</mn><mo>=</mo><mn>40</mn></mrow><annotation encoding="application/x-tex">A + C + D = 10 + 20 + 10 = 40</annotation></semantics></math>
+ft. Use the 40 ft row for every section.<br />
+Step 3. Section loads: A carries everything,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>+</mo><mn>40</mn><mo>+</mo><mn>65</mn><mo>=</mo><mn>205</mn></mrow><annotation encoding="application/x-tex">100 + 40 + 65 = 205</annotation></semantics></math>.
+B carries 100. C carries
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>+</mo><mn>65</mn><mo>=</mo><mn>105</mn></mrow><annotation encoding="application/x-tex">40 + 65 = 105</annotation></semantics></math>.
+D carries 40. E carries 65.<br />
+Step 4. Sizes from the 40 ft row (1/2 in = 81, 3/4 in = 170, 1 in =
+320):<br />
+A: 205 needs <strong>1 in</strong>. B: 100 needs <strong>3/4
+in</strong>. C: 105 needs <strong>3/4 in</strong>. D: 40 needs
+<strong>1/2 in</strong>. E: 65 needs <strong>1/2 in</strong>.</p>
+<p><strong>Answer:</strong> A 1 in, B 3/4 in, C 3/4 in, D 1/2 in, E 1/2
+in. Note that the furnace branch is only 25 ft from the meter, but it is
+still sized from the 40 ft row.</p>
+</div>
+<figure id="fig:j3-longest-length">
+<img src="figs/j3-longest-length.svg" style="width:95.0%"
+alt="The layout from worked example 1. Every section is sized from the 40 ft row, using the load that section carries." />
+<figcaption aria-hidden="true">The layout from worked example 1. Every
+section is sized from the 40 ft row, using the load that section
+carries.</figcaption>
+</figure>
+</section>
+<section id="j3-materials" class="level3">
+<h3>Piping materials and fittings</h3>
+<p><strong>Piping material.</strong> B149.1 lists the materials allowed
+for gas piping and where each may be used. The common ones are:</p>
+<ul>
+<li><strong>Steel pipe</strong>, usually schedule 40, joined by
+threading or welding. The traditional material for gas piping indoors
+and above ground.</li>
+<li><strong>Copper tubing</strong>, joined with flare fittings or other
+approved methods, where the gas supplier confirms the gas is suitable
+for copper.</li>
+<li><strong>Corrugated stainless steel tubing (CSST)</strong>, a
+certified, jacketed tubing system run in continuous lengths with the
+manufacturer’s fittings. Each CSST system must be installed and bonded
+exactly as its manufacturer’s instructions and the code require.</li>
+<li><strong>Polyethylene (PE) pipe</strong>, used underground outside
+buildings, with a tracer wire and approved risers where it comes above
+ground.</li>
+</ul>
+<p><strong>Fittings.</strong></p>
+<ul>
+<li><strong>Malleable iron</strong> threaded fittings for steel pipe,
+with a thread sealant approved for gas on the male threads only.</li>
+<li><strong>Welded</strong> fittings on larger steel systems.</li>
+<li><strong>Flare fittings</strong> for copper tubing.</li>
+<li><strong>Manufacturer’s fittings</strong> for CSST and PE systems,
+and certified press fittings where the code allows them.</li>
+</ul>
+<p>Every material and fitting must be certified for gas, used within its
+pressure rating, protected from damage and corrosion, supported at the
+intervals the code sets, and tested for leaks before the gas is turned
+on. Appliance connectors (the short connector between the piping and the
+appliance) must be certified and are limited in length.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What is the difference between laminar and turbulent flow?</li>
+<li>Name four things that increase pressure drop in a gas pipe.</li>
+<li>Why must every section be sized from the longest length?</li>
+<li>An appliance is rated at 150 000 Btu/h on 1000 Btu/ft³ natural gas.
+What is its gas flow?</li>
+<li>Using the example table, a 30 ft longest length system has a section
+carrying 180 ft³/h. What size is needed?</li>
+<li>Where is PE pipe allowed?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Laminar flow moves in smooth layers at
+low velocity. Turbulent flow swirls and mixes at higher velocity and has
+more friction. 2. Any four of: more flow, more length, more fittings, a
+smaller pipe, a heavier gas. 3. To make sure the farthest appliance
+still gets enough pressure. 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>1000</mn><mo>=</mo><mn>150</mn></mrow><annotation encoding="application/x-tex">150\,000 \div 1000 = 150</annotation></semantics></math>
+ft³/h. 5. In the 30 ft row, 3/4 in carries 199, so 3/4 in. 6.
+Underground, outside buildings.</p>
+</details>
+</section>
+</section>
+<section id="j9" class="level2">
+<h2>J9 · Install gas-fired appliances and ancillary equipment</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>identify the types of gas-fired appliances rated at 400 MBH or
+less</li>
+<li>describe their characteristics: appliance design, direct fired and
+indirect fired</li>
+<li>match an appliance to its application</li>
+<li>identify the approval agencies and certification marks for gas
+appliances</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> MBH, boiler, high mass, low mass,
+condensing, direct fired, indirect fired, direct vent, make-up air
+heater, radiant heater, unit heater, rooftop unit, tankless water
+heater, storage water heater, absorption refrigerator, certification
+mark, approval agency</p>
+</div>
+<section id="j9-size" class="level3">
+<h3>Size: 400 MBH or less</h3>
+<p><strong>MBH</strong> means thousands of Btu per hour. 400 MBH is 400
+000 Btu/h, which is about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>3412</mn><mo>=</mo><mn>117</mn></mrow><annotation encoding="application/x-tex">400\,000 \div 3412 = 117</annotation></semantics></math>
+kW of input. This range covers residential appliances and most light
+commercial ones: furnaces, boilers for houses and small buildings,
+rooftop units on stores and offices, unit heaters, water heaters and
+commercial cooking equipment.</p>
+</section>
+<section id="j9-types" class="level3">
+<h3>Types of appliance</h3>
+<p><strong>Boilers</strong> heat water or make steam for heating:</p>
+<ul>
+<li><strong>Hot water</strong> boilers heat water that is pumped through
+radiators, baseboards, in-floor tubing or coils. Most heating boilers
+are hot water boilers.</li>
+<li><strong>Steam</strong> boilers make low pressure steam that rises to
+radiators and returns as condensate. Mostly found in older
+buildings.</li>
+<li><strong>High mass</strong> boilers (cast iron sections, or steel
+firetube) hold a lot of water and metal. They heat up and cool down
+slowly, tolerate low flow and are forgiving of system design, but
+respond slowly and lose more heat when idle.</li>
+<li><strong>Low mass</strong> boilers (copper finned tube, stainless or
+aluminium heat exchangers) hold little water. They heat up quickly and
+are efficient, but need a minimum flow through them, usually guaranteed
+by primary and secondary piping or a dedicated boiler pump. Many modern
+low mass boilers are <strong>condensing</strong>: they cool the flue gas
+below its dew point to recover the latent heat of the water vapour, need
+low return water temperatures to condense, and drain acidic
+condensate.</li>
+</ul>
+<p><strong>Direct fired make-up air heaters</strong> heat large volumes
+of outdoor air brought in to replace air exhausted from kitchens,
+warehouses and workshops. The burner sits in the airstream, so the
+products of combustion go into the building with the air. They are
+certified and controlled to strict limits and are used only where there
+is a large amount of ventilation.</p>
+<p><strong>Direct vent appliances</strong> take all their combustion air
+from outdoors and send all their products outdoors through their own
+sealed pipes. They do not use room air, so they are not affected by
+house pressure (I2). Many furnaces, boilers, water heaters and
+fireplaces are direct vent.</p>
+<p><strong>Decorative appliances: fireplaces and fire pits.</strong> Gas
+fireplaces, inserts, log sets and fire pits are designed mainly for
+appearance. They have their own certification standards, clearances and
+venting rules. Outdoor fire pits must be certified for outdoor use and
+kept clear of combustibles and overhead covers as their instructions
+require.</p>
+<p><strong>Furnaces</strong> heat air with an indirect fired heat
+exchanger and a blower. Types include mid efficiency (non-condensing,
+natural or induced draft) and high efficiency condensing furnaces with
+plastic venting and a condensate drain. A furnace is often paired with
+an air conditioning coil or a heat pump.</p>
+<p><strong>Radiant heaters</strong> heat people and objects directly,
+rather than the air, which suits high, drafty spaces such as warehouses,
+garages and loading docks:</p>
+<ul>
+<li><strong>Low intensity</strong> (tube) heaters burn gas in a long
+steel tube that radiates heat downward from a reflector. They are
+vented.</li>
+<li><strong>High intensity</strong> heaters burn gas on a ceramic or
+metal surface that glows at a high temperature. Many are unvented and
+are used only in spaces with enough ventilation, as their certification
+requires.</li>
+</ul>
+<p><strong>Ranges and commercial cooking equipment.</strong> Ranges,
+ovens, fryers, griddles and broilers. Commercial cooking equipment is
+usually installed under an exhaust hood, which affects building pressure
+and make-up air (I2).</p>
+<p><strong>Rooftop units</strong> are packaged units with a gas heat
+section (an indirect fired heat exchanger), a cooling section, and a
+supply fan, all in one cabinet on the roof. They are the most common
+light commercial unit a refrigeration mechanic services.</p>
+<p><strong>Unit heaters</strong> are suspended heaters with a fan
+blowing across an indirect fired heat exchanger, used in garages, shops
+and warehouses. They may be natural draft, power vented or separated
+combustion.</p>
+<p><strong>Water heaters:</strong></p>
+<ul>
+<li><strong>Storage type:</strong> a tank of water heated by a burner
+under it (with a flue through the tank) or by a power vented or
+condensing burner. Simple and can supply a large draw for a short
+time.</li>
+<li><strong>Tankless</strong> (instantaneous): heats water only as it
+flows. No standby loss and unlimited hot water at its rated flow, but it
+needs a large gas input and correct gas pipe sizing, and it is sensitive
+to scale in hard water.</li>
+</ul>
+<p><strong>Gas-fired refrigerators</strong> use the
+<strong>absorption</strong> cycle: heat from a small gas flame drives a
+solution of ammonia, water and hydrogen around a sealed circuit with no
+compressor. They are used in RVs, cabins and off-grid locations. They
+must be vented and installed as their certification requires because
+they burn gas continuously.</p>
+</section>
+<section id="j9-characteristics" class="level3">
+<h3>Characteristics</h3>
+<p><strong>Appliance design.</strong> Each appliance is designed around
+its burner, its heat exchanger (if any), its venting and its controls.
+The rating plate gives the gas type, input, manifold pressure, minimum
+and maximum inlet pressure, electrical data, venting category and
+clearances.</p>
+<p><strong>Direct fired.</strong> The burner heats the air or product
+directly, and the products of combustion go into the space or the
+process. Examples: direct fired make-up air heaters, high intensity
+radiant heaters, ranges.</p>
+<p><strong>Indirect fired.</strong> A heat exchanger keeps the products
+of combustion separate from the air or water being heated, and the
+products leave through a vent. Examples: furnaces, unit heaters, rooftop
+units, boilers. A cracked heat exchanger in an indirect fired appliance
+can let products of combustion into the air stream, so heat exchanger
+inspection is part of servicing.</p>
+<figure id="fig:j9-direct-indirect">
+<img src="figs/j9-direct-indirect.svg" style="width:95.0%"
+alt="Direct fired appliances put the products into the heated air. Indirect fired appliances keep them separate with a heat exchanger. Direct vent appliances take air from and vent to the outdoors." />
+<figcaption aria-hidden="true">Direct fired appliances put the products
+into the heated air. Indirect fired appliances keep them separate with a
+heat exchanger. Direct vent appliances take air from and vent to the
+outdoors.</figcaption>
+</figure>
+</section>
+<section id="j9-applications" class="level3">
+<h3>Applications</h3>
+<p>Choosing the right appliance means matching it to the job:</p>
+<ul>
+<li><strong>What is being heated:</strong> air (furnace, unit heater,
+make-up air heater, rooftop unit), water (boiler, water heater), people
+and surfaces (radiant), food (cooking equipment).</li>
+<li><strong>The space:</strong> a tight house suits a direct vent
+appliance. A tall warehouse suits radiant heat. A restaurant kitchen
+needs make-up air to match its hood exhaust.</li>
+<li><strong>The fuel:</strong> natural gas where available, propane
+elsewhere, with the appliance built or converted for that gas.</li>
+<li><strong>Efficiency and venting:</strong> condensing appliances need
+plastic venting and a drain. Natural draft appliances need a proper
+chimney or vent and are affected by building pressure.</li>
+<li><strong>The load:</strong> sized from a heat loss calculation (B8),
+not from the old appliance’s nameplate.</li>
+</ul>
+</section>
+<section id="j9-approval" class="level3">
+<h3>Approval agencies</h3>
+<p>In Canada, gas appliances and components must be
+<strong>certified</strong> to the applicable CSA standards before they
+are installed. Certification is done by testing and certification
+organizations accredited by the <strong>Standards Council of
+Canada</strong>, such as CSA Group, Intertek (ETL mark), UL Solutions
+(ULC and cUL marks) and others. A certified appliance carries the
+certifier’s <strong>mark</strong>, with an indication that it is
+certified for Canada (for example a small “c” beside the mark). The mark
+on the rating plate tells you, and the inspector, that the appliance
+meets the Canadian standard.</p>
+<p>An appliance without an acceptable certification mark must not be
+installed unless the authority having jurisdiction accepts it through a
+special or field approval process. In BC that authority for gas is
+Technical Safety BC. Check the mark before you install anything,
+especially equipment bought online or imported.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>How many kilowatts is 400 MBH?</li>
+<li>Give one advantage and one requirement of a low mass boiler.</li>
+<li>What makes a boiler or furnace “condensing”?</li>
+<li>What is the difference between direct fired and indirect fired?</li>
+<li>Why is a direct vent appliance unaffected by house
+depressurization?</li>
+<li>Where are high intensity radiant heaters used, and why must the
+space be ventilated?</li>
+<li>What heat source drives a gas refrigerator?</li>
+<li>What does a certification mark on a rating plate tell you?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. About 117 kW. 2. Advantage: fast
+response and high efficiency. Requirement: a minimum flow through it,
+usually by primary and secondary piping. 3. It cools the flue gas below
+its dew point to recover the latent heat of the water vapour. 4. Direct
+fired puts the products of combustion into the heated air or product.
+Indirect fired keeps them separate with a heat exchanger and vents them.
+5. It takes its combustion air from outdoors and vents to outdoors
+through sealed pipes, without using room air. 6. In large, high, well
+ventilated spaces such as warehouses and loading docks. Many are
+unvented, so the products enter the space. 7. A small gas flame driving
+an absorption cycle. 8. That an accredited certification body has
+certified the appliance to the applicable Canadian standard.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> For J3 know laminar versus turbulent
+flow, what increases pressure drop, the effect of specific gravity and
+size, and how to size by the longest length method (use the longest
+length for every section and the load each section carries). Know the
+gas piping materials and where each may be used. For J9 know each
+appliance type, high versus low mass and condensing boilers, direct
+fired versus indirect fired versus direct vent, tankless versus storage
+water heaters, and certification marks.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-i.html">← Line I · Apply gas utilization theory</a><span></span><a class="btn" href="line-l.html">Line L · Service refrigeration and air conditioning systems →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

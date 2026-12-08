@@ -1,0 +1,1364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line E · Apply electrical concepts · RAC Mechanic Level 2 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=2">← Gabriel’s Study, Level 2</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 2 textbook</p>
+      <h1>Line E · Apply electrical concepts</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line E · Apply electrical concepts</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-e" class="level1">
+<h1>Line E · Apply electrical concepts</h1>
+<p>Level 1 gave you Ohm’s law, series and parallel circuits, basic
+components and simple diagrams. Level 2 builds on that with the circuits
+you meet in commercial refrigeration and gas heating: the control
+transformer that powers them, the millivolt circuits on gas appliances,
+the sensors that tell a controller what is happening, the logic that
+decides what runs, and the full control circuit of a walk-in freezer.
+The next chapter carries on with motors, motor controls, control system
+selection and wiring practices.</p>
+<p>This chapter covers E1 and E2. Line E as a whole carries 12% of the
+Level 2 exam, and nearly every electrical question asks you to reason
+through a circuit: what is energized, what should be, and where the
+fault must be.</p>
+<div class="safety box">
+<p><strong>Live circuits.</strong> Refrigeration equipment commonly has
+three voltages in one cabinet: 208 V or 230 V for the compressor and
+condenser fans, 120 V for the evaporator, and 24 V for controls. A 24 V
+circuit is not dangerous to touch, but the 230 V terminal beside it is.
+Treat every terminal as live until you have tested it with a meter you
+have proved on a known source.</p>
+</div>
+<section id="e1" class="level2">
+<h2>E1 · Use the principles of electricity and electronics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>size and select a single-phase control transformer</li>
+<li>describe millivolt circuits and how to wire and test them
+safely</li>
+<li>explain proportional control and the power, switches and loads in
+it</li>
+<li>identify fixed and variable resistors and their ratings</li>
+<li>describe thermistors, RTDs, pressure transducers, anticipators and
+potentiometers</li>
+<li>read a simple PLC ladder logic diagram</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> control transformer, volt-ampere (VA),
+Class 2 circuit, NEMA rating, millivolt, thermocouple, thermopile,
+proportional control, throttling range, resistor, rheostat,
+potentiometer, thermistor (NTC, PTC), RTD, pressure transducer, heat
+anticipator, programmable logic controller (PLC), ladder logic, rung</p>
+</div>
+<section id="e1-transformers" class="level3">
+<h3>Single-phase control transformers</h3>
+<p>A <strong>control transformer</strong> steps line voltage (120 V, 208
+V or 240 V) down to the low voltage, usually 24 V AC, that runs
+thermostats, relays, contactor coils, solenoid valves and gas valves.
+Control at 24 V is safer for the people who touch thermostats and allows
+smaller wire.</p>
+<p><strong>Electrical load.</strong> The load on a transformer is
+everything connected to its secondary: every coil, valve, relay and
+electronic control that can be on at the same time. Each one draws a
+certain current at 24 V.</p>
+<p><strong>Ratings: VA.</strong> A transformer is rated in
+<strong>volt-amperes (VA)</strong>, the secondary voltage multiplied by
+the current it can supply:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>A</mi><mo>=</mo><mi>V</mi><mo>×</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">VA = V \times I</annotation></semantics></math></p>
+<p>A 40 VA, 24 V transformer can supply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67</annotation></semantics></math>
+A. Coils draw more current for an instant when they first pull in
+(<strong>inrush</strong>) than when they hold (<strong>sealed</strong>
+or holding VA). Coil data sheets give both. Add the holding VA of every
+load that can be on together, then allow margin for inrush.</p>
+<p><strong>Sizing.</strong> Add the loads, then choose the next standard
+size above the total with margin. Common sizes for residential and light
+commercial equipment are 40 VA, 50 VA and 75 VA. An undersized
+transformer runs hot, its voltage sags so contactors chatter, and it
+eventually fails.</p>
+<figure id="fig:e1-transformer-va">
+<img src="figs/e1-transformer-va.svg" style="width:95.0%"
+alt="Add the VA of every load that can be energized at the same time, then choose a transformer above the total. The current on each side follows from VA divided by voltage." />
+<figcaption aria-hidden="true">Add the VA of every load that can be
+energized at the same time, then choose a transformer above the total.
+The current on each side follows from VA divided by
+voltage.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: sizing a control transformer.</strong> A
+condensing unit’s control circuit has a contactor coil (8 VA holding), a
+liquid line solenoid (10 VA), a fan relay (5 VA) and an electronic
+thermostat (3 VA). What size transformer is needed, and what currents
+flow? (Example coil values.)</p>
+<p>Step 1. Total load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>+</mo><mn>10</mn><mo>+</mo><mn>5</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>26</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">VA</mtext></mrow><annotation encoding="application/x-tex">8 + 10 + 5 + 3 = 26\ \text{VA}</annotation></semantics></math><br />
+Step 2. Choose the next standard size with margin: 40 VA.<br />
+Step 3. Secondary current at full rating:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67\ \text{A}</annotation></semantics></math><br />
+Step 4. Primary current at full rating on 120 V:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>120</mn><mo>=</mo><mn>0.33</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">40 \div 120 = 0.33\ \text{A}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> a 40 VA transformer. It can supply 1.67 A at
+24 V and draws 0.33 A at 120 V when fully loaded.</p>
+</div>
+<p><strong>Ratings: NEMA.</strong> NEMA (the National Electrical
+Manufacturers Association) publishes the standards that much North
+American control equipment is built to. On the job you will mostly meet
+NEMA ratings on <strong>enclosures</strong>, which tell you where a box
+may be used. For example, NEMA 1 is a general purpose indoor enclosure,
+NEMA 3R is for outdoor use where rain falls on it, and NEMA 4 is
+watertight against hose-directed water. A transformer or control mounted
+outdoors must be in an enclosure rated for the location. Transformers
+sold for HVAC controls are often listed as <strong>Class 2</strong>,
+which means their output is limited so the secondary wiring can be
+installed as a Class 2 circuit (see E5).</p>
+<p><strong>Fusing and protection.</strong> Many control transformers
+have a fuse or circuit breaker on the secondary. A blown fuse means a
+short somewhere in the 24 V wiring or a failed coil. Find the fault
+before you replace the fuse.</p>
+</section>
+<section id="e1-millivolt" class="level3">
+<h3>Millivolt circuits</h3>
+<p>Some gas appliances, such as older furnaces, fireplaces, wall heaters
+and pool heaters, generate their own control power from the pilot flame.
+These <strong>millivolt</strong> systems need no outside electricity at
+all.</p>
+<p>A <strong>thermocouple</strong> is two wires of different metals
+joined at one end (the hot junction). Heat at the junction produces a
+small DC voltage, measured in millivolts (mV). In a standing pilot
+system the thermocouple sits in the pilot flame and powers a small
+electromagnet in the gas valve. While the pilot burns, the magnet holds
+the pilot safety valve open. If the pilot goes out, the voltage
+disappears and the valve closes. A single thermocouple produces a few
+tens of millivolts.</p>
+<p>A <strong>thermopile</strong> (or powerpile) is many thermocouples
+connected in series. It produces several hundred millivolts, enough to
+operate a millivolt gas valve through a millivolt thermostat. Read the
+expected output in the manufacturer’s literature for the exact
+device.</p>
+<figure id="fig:e1-millivolt">
+<img src="figs/e1-millivolt.svg" style="width:95.0%"
+alt="A thermocouple holds the pilot valve open. A thermopile has many junctions in series and makes enough power to run the whole millivolt control circuit." />
+<figcaption aria-hidden="true">A thermocouple holds the pilot valve
+open. A thermopile has many junctions in series and makes enough power
+to run the whole millivolt control circuit.</figcaption>
+</figure>
+<p>The outline lists the points to know about millivolt circuits:</p>
+<ul>
+<li><strong>Safety.</strong> The circuit cannot shock you, but it
+controls gas. A failed thermocouple or thermopile is a safety device
+doing its job. Replace it with the correct part and never bypass
+it.</li>
+<li><strong>Codes.</strong> Gas appliance controls are covered by CSA
+B149.1 and the appliance’s certification. Replace parts with the ones
+listed by the appliance manufacturer.</li>
+<li><strong>Manufacturer’s documentation.</strong> Gives the expected
+millivolt output open circuit and under load, and the test
+procedure.</li>
+<li><strong>Phasing.</strong> In this context, phasing means
+<strong>polarity</strong>. Thermocouples and thermopiles produce DC, and
+their leads must connect the right way round. Reversed connections give
+no useful output.</li>
+<li><strong>Grounding.</strong> The circuit is not grounded the way line
+voltage is. Keep the leads away from line voltage wiring and do not use
+a millivolt circuit lead as a ground path.</li>
+<li><strong>Wiring.</strong> The voltage is so small that any extra
+resistance matters. Keep the wire runs short, use the wire size the
+manufacturer specifies, and use a thermostat rated for millivolt use. A
+long run to a distant thermostat can drop so much voltage that the valve
+will not open.</li>
+<li><strong>Terminations.</strong> Clean, tight connections. A
+thermocouple is tightened only finger tight plus a small turn with a
+wrench at the valve, as the manufacturer directs, because overtightening
+damages the contact.</li>
+<li><strong>Testing.</strong> Test with a DC millivolt meter. Measure
+the open circuit output (disconnected from the valve) and the closed
+circuit output (under load, using an adapter that lets the valve stay
+connected). Compare both with the manufacturer’s values. A thermocouple
+that gives a good open circuit reading but drops too low under load is
+weak and should be replaced.</li>
+</ul>
+</section>
+<section id="e1-proportional" class="level3">
+<h3>Proportional control</h3>
+<p>A simple thermostat is <strong>two-position</strong>: the load is
+either fully on or fully off. <strong>Proportional control</strong>
+varies the output in proportion to how far the controlled condition is
+from the set point. If the room is slightly cool, a proportional
+controller opens the hot water valve a little. If it is very cool, it
+opens the valve wide.</p>
+<ul>
+<li><strong>Set point:</strong> the condition the controller aims
+for.</li>
+<li><strong>Throttling range:</strong> the change in the controlled
+condition that moves the output from fully closed to fully open. A
+narrow range responds strongly. Too narrow and the system hunts.</li>
+<li><strong>Offset:</strong> pure proportional control settles a little
+away from the set point under load. Controllers that add an integral
+(reset) action remove this offset.</li>
+</ul>
+<p>The outline lists the parts of a control system that proportional
+control uses:</p>
+<ul>
+<li><strong>Power generation.</strong> Some controls generate their own
+signal. A thermocouple or thermopile produces a voltage that grows with
+temperature, which a controller can read as a measure of temperature as
+well as use as power.</li>
+<li><strong>Switches.</strong> Two-position devices (thermostats,
+pressure switches, relays) that make or break a circuit.</li>
+<li><strong>Loads.</strong> The devices the controller drives: valves,
+dampers, variable speed motors and heaters.</li>
+<li><strong>Application.</strong> Proportional control suits loads that
+can be varied smoothly: modulating gas valves, hot water and chilled
+water valves, damper motors and variable speed fans. Two-position
+control suits loads that are simply on or off, such as a small
+compressor.</li>
+</ul>
+</section>
+<section id="e1-resistors" class="level3">
+<h3>Resistors</h3>
+<p>A <strong>resistor</strong> limits current or sets a voltage in a
+circuit. Fixed resistors in electronic controls are made in standard
+values from a published series (the E-series, for example E12 and E24),
+so you see the same values again and again. Their value is marked with
+coloured bands or printed numbers, and they are rated in ohms, tolerance
+(how close to the marked value) and power (watts). A resistor run above
+its power rating overheats and fails.</p>
+<p><strong>Method of control.</strong> Controls can work by moving air
+or by electricity. In <strong>pneumatic</strong> control systems, a
+controller varies an air pressure signal (in many buildings in the range
+of about 3 to 15 psi) to move valves and dampers. In
+<strong>electric</strong> and electronic control systems, a controller
+varies a voltage, current or resistance. Many controllers measure a
+resistance from a sensor, and many actuators accept a standard signal
+such as 0 to 10 V DC or 4 to 20 mA. Buildings often have both, joined by
+transducers that turn an electric signal into an air signal or the
+reverse.</p>
+</section>
+<section id="e1-variable" class="level3">
+<h3>Variable resistors</h3>
+<p>A <strong>variable resistor</strong> has a resistance you can
+change.</p>
+<ul>
+<li><strong>Types.</strong> A <strong>rheostat</strong> has two
+terminals and is used to vary current, for example in some older fan
+speed controls. A <strong>potentiometer</strong> has three terminals:
+the two ends of a resistance track and a wiper that slides along it.
+Between one end and the wiper the resistance changes as the shaft turns,
+so it acts as a voltage divider.</li>
+<li><strong>Ratings.</strong> Total resistance, power rating, and
+whether the track is linear or tapered.</li>
+<li><strong>Applications.</strong> Set point adjustments on controllers,
+the position feedback in damper and valve actuators, and older speed
+controls.</li>
+</ul>
+</section>
+<section id="e1-sensors" class="level3">
+<h3>Sensors and devices a controller reads</h3>
+<p>Electronic controllers and PLCs read the system through sensors. The
+outline lists these:</p>
+<ul>
+<li><strong>Thermistors.</strong> A semiconductor whose resistance
+changes strongly with temperature. An <strong>NTC</strong> (negative
+temperature coefficient) thermistor’s resistance <strong>falls</strong>
+as it warms. NTC thermistors are the usual temperature sensors in
+electronic controls, rated by their resistance at 25°C (for example 10
+kΩ). A <strong>PTC</strong> (positive temperature coefficient)
+thermistor’s resistance <strong>rises</strong>, often sharply above a
+set temperature. PTCs are used as start devices on small motors (E3) and
+as overheat sensors.</li>
+<li><strong>Resistance temperature device (RTD).</strong> A precise
+sensor made of a metal, usually platinum, whose resistance rises in a
+steady, nearly straight line with temperature. A <strong>Pt100</strong>
+RTD has 100 Ω at 0°C and rises about 0.385 Ω per °C. RTDs are used where
+accuracy matters, such as large chillers and process systems.</li>
+<li><strong>Pressure transducers.</strong> Turn a pressure into an
+electrical signal. Common outputs are a voltage that rises with pressure
+(for example 0.5 to 4.5 V DC from a 5 V supply) or a current (4 to 20
+mA). Electronic expansion valve controllers, rack controllers and
+digital gauges use them.</li>
+<li><strong>Anticipators.</strong> In a mechanical (bimetal) heating
+thermostat, the <strong>heat anticipator</strong> is a small resistance
+heater inside the thermostat, in series with the heating control
+circuit. It warms the bimetal slightly during the heating cycle so the
+thermostat shuts off a little early. This prevents the room overshooting
+the set point while the furnace heat exchanger cools down. An adjustable
+heat anticipator is set to the current drawn by the gas valve or heating
+relay, measured with an ammeter. A <strong>cooling anticipator</strong>
+is a fixed resistor that warms the bimetal during the off cycle, so
+cooling starts a little early. Electronic thermostats do the same job in
+software.</li>
+<li><strong>Potentiometers.</strong> Used as set point inputs and as
+position feedback, described above.</li>
+</ul>
+<figure id="fig:e1-sensor-curves">
+<img src="figs/e1-sensor-curves.svg" style="width:95.0%"
+alt="The three temperature sensors respond differently. Read the actual resistance from the manufacturer’s table when you test one." />
+<figcaption aria-hidden="true">The three temperature sensors respond
+differently. Read the actual resistance from the manufacturer’s table
+when you test one.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2: checking a sensor.</strong> A walk-in
+freezer controller reads a Pt100 RTD. With the box at −20°C, what
+resistance should you measure? What would an example 10 kΩ NTC
+thermistor (beta 3950) read at the same temperature?</p>
+<p>Step 1. RTD:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>100</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.00385</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>20</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>100</mn><mo>×</mo><mn>0.923</mn><mo>=</mo><mn>92.3</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">R = 100 \times (1 + 0.00385 \times (-20)) = 100 \times 0.923 = 92.3\ \Omega</annotation></semantics></math><br />
+Step 2. NTC: the thermistor’s table (or its beta equation) gives about
+105 kΩ at −20°C.</p>
+<p><strong>Answer:</strong> about 92 Ω for the RTD and about 105 kΩ for
+the example NTC. A reading far from the table value means a faulty
+sensor or a poor connection.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 3: reading a transducer.</strong> A 0 to 500
+psig pressure transducer gives 0.5 V at 0 psig and 4.5 V at 500 psig. It
+reads 2.1 V. What is the pressure?</p>
+<p>Step 1. The span is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>−</mo><mn>0.5</mn><mo>=</mo><mn>4.0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">4.5 - 0.5 = 4.0\ \text{V}</annotation></semantics></math>
+for 500 psi.<br />
+Step 2. Pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="true"><mrow><mn>2.1</mn><mo>−</mo><mn>0.5</mn></mrow><mn>4.0</mn></mfrac><mo>×</mo><mn>500</mn><mo>=</mo><mn>0.4</mn><mo>×</mo><mn>500</mn><mo>=</mo><mn>200</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">psig</mtext></mrow><annotation encoding="application/x-tex">\dfrac{2.1 - 0.5}{4.0} \times 500 = 0.4 \times 500 = 200\ \text{psig}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 200 psig. If the controller shows a
+different pressure, compare with a gauge to decide whether the
+transducer or the controller is wrong.</p>
+</div>
+</section>
+<section id="e1-ladder" class="level3">
+<h3>PLC ladder logic</h3>
+<p>A <strong>programmable logic controller (PLC)</strong> is a rugged
+industrial computer that reads inputs (switches, sensors), runs a
+program, and switches outputs (contactors, valves, alarms). Large
+refrigeration plants, supermarket racks and building systems use PLCs or
+similar controllers.</p>
+<p>PLC programs are usually written as <strong>ladder logic</strong>,
+because it looks like the relay wiring diagrams electricians already
+knew. The two vertical lines are the power rails. Each horizontal line
+is a <strong>rung</strong>. On the left of each rung are
+<strong>contacts</strong>, which represent inputs or conditions. On the
+right is a <strong>coil</strong>, which represents an output. If there
+is a path through the closed contacts from left rail to right rail, the
+output turns on.</p>
+<ul>
+<li>A normally open contact (two short vertical lines) is closed when
+its input is on.</li>
+<li>A normally closed contact (the same with a slash) is closed when its
+input is off.</li>
+<li>Contacts in series on a rung mean AND: all must be closed.</li>
+<li>Contacts in parallel branches mean OR: any one closed is
+enough.</li>
+</ul>
+<p>The PLC scans the program over and over, many times a second: it
+reads all inputs, works through every rung, then updates all
+outputs.</p>
+<figure id="fig:e1-ladder">
+<img src="figs/e1-ladder.svg" style="width:95.0%"
+alt="Three rungs for a freezer. The compressor rung needs the low pressure control, the high pressure control and the oil safety all closed. Read each rung as a sentence." />
+<figcaption aria-hidden="true">Three rungs for a freezer. The compressor
+rung needs the low pressure control, the high pressure control and the
+oil safety all closed. Read each rung as a sentence.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>A 75 VA transformer has a 24 V secondary. What is its rated
+secondary current?</li>
+<li>Why must you allow margin above the total holding VA?</li>
+<li>What does a NEMA 3R enclosure rating mean?</li>
+<li>How does a thermocouple keep a standing pilot safe?</li>
+<li>Why must millivolt wiring runs be short?</li>
+<li>What is the difference between two-position and proportional
+control?</li>
+<li>Which sensor’s resistance falls as it warms: NTC, PTC or RTD?</li>
+<li>What resistance does a Pt100 RTD have at 25°C?</li>
+<li>What does a heat anticipator prevent?</li>
+<li>In ladder logic, what do two contacts in series on a rung mean?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>3.1</mn></mrow><annotation encoding="application/x-tex">75 \div 24 = 3.1</annotation></semantics></math>
+A. 2. Coils draw more current when they first pull in (inrush). 3. It is
+suitable outdoors where rain falls on it. 4. Its millivolt output holds
+the pilot safety valve open only while the pilot heats it. If the pilot
+goes out, the valve closes. 5. The voltage is so small that the
+resistance of a long run drops too much of it. 6. Two-position is fully
+on or fully off. Proportional varies the output with the distance from
+set point. 7. NTC. 8.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>0.00385</mn><mo>×</mo><mn>25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>109.6</mn></mrow><annotation encoding="application/x-tex">100 \times (1 + 0.00385 \times 25) = 109.6</annotation></semantics></math>
+Ω. 9. The room overshooting the set point after the burner shuts off.
+10. AND: both must be closed for the output to turn on.</p>
+</details>
+</section>
+</section>
+<section id="e2" class="level2">
+<h2>E2 · Use electrical wiring diagrams and schematics</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>interpret the electrical diagrams for coolers, freezers and HVAC
+equipment</li>
+<li>identify the symbols, components and their functions</li>
+<li>trace the sequence of operation of a walk-in freezer</li>
+<li>troubleshoot walk-in freezer circuits and multiple-voltage HVAC/R
+circuits</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> schematic (ladder) diagram, wiring
+(connection) diagram, sequence of operation, defrost timer, defrost
+termination switch, fan delay switch, oil safety switch, pump down,
+voltage test, amperage test, resistance test, continuity</p>
+</div>
+<section id="e2-diagrams" class="level3">
+<h3>Reading the diagrams</h3>
+<p><strong>Types.</strong> Equipment comes with two kinds of diagram,
+often on the same sheet inside the panel door:</p>
+<ul>
+<li>A <strong>wiring diagram</strong> (connection or pictorial diagram)
+shows where each wire physically goes, with terminal numbers and wire
+colours. Use it to find a component and its connections.</li>
+<li>A <strong>schematic</strong> or <strong>ladder diagram</strong>
+shows how the circuit works, with each load on its own rung between the
+supply lines. Use it to understand the sequence and to
+troubleshoot.</li>
+</ul>
+<p>Coolers, freezers and HVAC units each have their own typical layout,
+but they share symbols.</p>
+<p><strong>Symbols.</strong> Contacts, coils, switches, motors, heaters,
+transformers and fuses all have standard symbols. A switch’s symbol is
+drawn in its <strong>normal</strong> position: de-energized, or at the
+condition stated on the diagram. A pressure switch drawn closed is
+closed at normal pressure, for example. Each diagram has a legend: read
+it, because makers differ.</p>
+<p><strong>Components and functions.</strong> Identify each component
+and ask what it does: is it a load (it uses power to do work) or a
+control (it opens or closes a path)? Every rung has at least one load. A
+rung with two loads in series is almost always a mistake.</p>
+</section>
+<section id="e2-freezer" class="level3">
+<h3>The walk-in freezer circuit</h3>
+<p>A walk-in freezer has more controls than a cooler because it must
+defrost with heat. The components the outline names are:</p>
+<ul>
+<li><strong>Condensing unit:</strong> the compressor, condenser and
+condenser fan, often with its own controls such as the high and low
+pressure switches and, on larger compressors, the oil safety
+switch.</li>
+<li><strong>Evaporator:</strong> the unit cooler in the box, with its
+fans, defrost heaters, defrost termination switch and fan delay
+switch.</li>
+<li><strong>Time clocks:</strong> a <strong>defrost timer</strong>
+starts defrost at set times of day and ends it when the termination
+switch tells it to, or after a fail-safe time. It has two sets of
+contacts: one closed for normal cooling, one closed for defrost.</li>
+<li><strong>Defrost termination switch:</strong> a temperature switch on
+the coil that senses when the coil is warm enough to be clear of frost.
+It ends defrost early so the coil is not heated longer than needed.</li>
+<li><strong>Fan delay:</strong> a temperature switch that keeps the
+evaporator fans off after defrost until the coil is cold again. This
+stops the fans blowing warm, wet air and water droplets into the box,
+where they would freeze on the product.</li>
+<li><strong>Oil safety switch:</strong> stops the compressor if net oil
+pressure stays low too long (C6).</li>
+</ul>
+<p>These devices are often combined: a single <strong>defrost
+termination and fan delay</strong> (DTFD) switch is common, with one
+pole for each job. The settings depend on the make, so read the part’s
+data.</p>
+<figure id="fig:e2-walkin-freezer">
+<img src="figs/e2-walkin-freezer.svg" style="width:95.0%"
+alt="A simplified walk-in freezer control circuit. Read each line as a rung: in normal mode the thermostat opens the liquid line solenoid and the fans run once the coil is cold. In defrost the heaters run until the coil warms and the termination switch returns the timer to normal." />
+<figcaption aria-hidden="true">A simplified walk-in freezer control
+circuit. Read each line as a rung: in normal mode the thermostat opens
+the liquid line solenoid and the fans run once the coil is cold. In
+defrost the heaters run until the coil warms and the termination switch
+returns the timer to normal.</figcaption>
+</figure>
+</section>
+<section id="e2-sequence" class="level3">
+<h3>Sequence of operation</h3>
+<p>Most walk-in freezers use <strong>pump down</strong> control. Follow
+it through one full cycle:</p>
+<ol type="1">
+<li><strong>Cooling.</strong> The box thermostat calls for cooling and
+opens the liquid line solenoid valve. Refrigerant flows, suction
+pressure rises, the low pressure control closes, and the compressor
+starts. The fan delay switch is closed because the coil is cold, so the
+fans run.</li>
+<li><strong>Satisfied.</strong> The thermostat opens and the liquid line
+solenoid closes. The compressor keeps running and pumps the refrigerant
+out of the evaporator and suction line into the condenser and receiver.
+When suction pressure falls to the low pressure control’s cut-out, the
+compressor stops. The low side now holds little refrigerant, so none can
+migrate to the compressor during the off cycle.</li>
+<li><strong>Defrost starts.</strong> The timer opens its normal contacts
+and closes its defrost contacts. The liquid line solenoid closes, the
+compressor pumps down and stops, the fans stop, and the defrost heaters
+come on.</li>
+<li><strong>Defrost ends.</strong> When the coil warms to the
+termination setting, the termination switch energizes the timer’s
+termination solenoid (or the timer reaches its fail-safe time). The
+timer returns to normal. The heaters stop.</li>
+<li><strong>Fan delay.</strong> The liquid line solenoid opens and the
+compressor starts, but the fan delay switch keeps the fans off until the
+coil is cold again. Then the fans start and normal cooling resumes.</li>
+</ol>
+</section>
+<section id="e2-trouble" class="level3">
+<h3>Troubleshooting walk-in freezer circuits</h3>
+<p>Work from the complaint and the sequence. For example:</p>
+<ul>
+<li><strong>Box warm, coil a solid block of ice.</strong> Defrost is not
+happening or not finishing: the timer motor has stopped, the heaters
+have failed, the termination switch ends defrost too early, or the
+defrost is not scheduled often enough.</li>
+<li><strong>Box warm, compressor not running, no defrost.</strong>
+Follow the compressor rung: low pressure control open (lost charge or
+the solenoid never opened), high pressure or oil safety tripped,
+contactor coil open.</li>
+<li><strong>Fans never start after defrost.</strong> The fan delay
+switch has failed open, or the coil never gets cold.</li>
+<li><strong>Ice on the ceiling and product near the evaporator.</strong>
+The fans start before the coil is cold, so they throw water: a failed or
+misplaced fan delay switch.</li>
+</ul>
+</section>
+<section id="e2-multi" class="level3">
+<h3>Troubleshooting multiple-voltage circuits</h3>
+<p>A typical commercial system has line voltage (208 V or 230 V, single
+or three phase) for the compressor and condenser, 120 V for the
+evaporator, and 24 V or 120 V for the controls. The outline lists the
+steps:</p>
+<ul>
+<li><strong>Safety.</strong> Use lock-out when the circuit does not need
+to be live. Wear the PPE the site requires for live testing. Prove your
+meter on a known source before and after testing.</li>
+<li><strong>Sequence of operation.</strong> Know what should happen
+before you test. Read the schematic and decide which rung should be
+energized at this moment.</li>
+<li><strong>Component location.</strong> Use the wiring diagram to find
+the component and its terminals in the cabinet.</li>
+<li><strong>Testing.</strong>
+<ul>
+<li><strong>Voltage:</strong> with power on, measure across a load. If
+the load has full voltage and does not run, the load is faulty. If it
+has no voltage, the fault is in the controls feeding it. Then measure
+across each control on that rung: an open control shows full voltage
+across it, a closed control shows near zero.</li>
+<li><strong>Amperage:</strong> with a clamp meter, measure the current a
+load draws and compare it with the nameplate. High current points to a
+mechanical overload or a shorted winding. Low current points to an
+unloaded motor or a problem with the supply.</li>
+<li><strong>Resistance:</strong> with power <strong>off</strong> and the
+component isolated, measure coil and winding resistance. An infinite
+reading means an open coil. A very low reading may mean a short.</li>
+<li><strong>Continuity:</strong> with power off, check that a switch,
+fuse or wire forms a complete path.</li>
+</ul></li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 4: finding an open control.</strong> On the
+compressor rung of a freezer, the contactor coil has no voltage. With
+the meter across the low pressure control you read 24 V. Across the high
+pressure control you read 0 V. What is open?</p>
+<p>The low pressure control has full control voltage across it, so it is
+open. The high pressure control has no voltage across it, so it is
+closed.</p>
+<p><strong>Answer:</strong> the low pressure control is open. Next, find
+out why: read the suction pressure. Low pressure because the liquid
+solenoid did not open, a lost refrigerant charge, or a blocked coil.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Which diagram shows how the circuit works, and which shows where the
+wires go?</li>
+<li>In what position is a switch drawn on a schematic?</li>
+<li>What does the defrost termination switch do?</li>
+<li>Why does a freezer need a fan delay after defrost?</li>
+<li>Describe how pump down control stops the compressor.</li>
+<li>On a rung, you measure full voltage across a closed contactor’s coil
+but the contactor does not pull in. What is wrong?</li>
+<li>Why must resistance tests be done with the power off?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The schematic (ladder) diagram shows how
+it works. The wiring (connection) diagram shows where the wires go. 2.
+In its normal position, de-energized or at the condition stated on the
+diagram. 3. It ends defrost when the coil is warm enough to be free of
+frost. 4. To stop the fans blowing warm, wet air and water into the box
+until the coil is cold. 5. The thermostat closes the liquid line
+solenoid, the compressor pumps the low side down, and the low pressure
+control stops it at its cut-out. 6. The coil is faulty (open winding) or
+the contactor is mechanically stuck. 7. The meter supplies its own small
+current and can be damaged by circuit voltage, and the reading would be
+meaningless.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>A</mi><mo>=</mo><mi>V</mi><mo>×</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">VA = V \times I</annotation></semantics></math>
+and how to size a control transformer, how a thermocouple and thermopile
+work and how to test them, NTC versus PTC versus RTD, how to read a
+transducer signal, what a heat anticipator does, how to read ladder
+logic, the walk-in freezer components and sequence (timer, termination,
+fan delay, pump down), and the voltage across an open switch.</p>
+</div>
+</section>
+</section>
+<section id="e3" class="level2">
+<h2>E3 · Apply motor and motor control theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>compare a motor’s operating conditions with its design
+conditions</li>
+<li>identify the symptoms and common causes of motor failure</li>
+<li>maintain and replace semi-hermetic and hermetic compressors</li>
+<li>test motor starting and protection devices, and deal with a locked
+compressor</li>
+<li>explain how potential relays, current relays, PTC devices,
+capacitors and motor protectors work</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> rated load amps (RLA), locked rotor amps
+(LRA), voltage imbalance, run winding, start winding, common, potential
+relay, current relay, PTC starting device, run capacitor, start
+capacitor, bleed resistor, internal (inherent) protector, thermal
+overload, magnetic overload, test cord, hard start kit</p>
+</div>
+<section id="e3-design" class="level3">
+<h3>Design operating conditions</h3>
+<p>A motor lasts for many years when it runs inside the conditions it
+was designed for. Most motor failures start with a condition outside
+that range. The outline lists the ones to check:</p>
+<ul>
+<li><strong>Rating of motor.</strong> The nameplate gives the voltage,
+phase, frequency, horsepower, full load or rated load current, locked
+rotor current, service factor and insulation class. For a compressor,
+<strong>RLA (rated load amps)</strong> and <strong>LRA (locked rotor
+amps)</strong> are on the nameplate or the compressor label. RLA is a
+rating used to size the circuit, not the current the compressor should
+always draw.</li>
+<li><strong>Amperage and voltage.</strong> Measure both with the
+compressor running under load. Voltage should be within the range the
+manufacturer allows, commonly within about 10% of the nameplate voltage
+(for a 230 V rating, about 207 to 253 V). Low voltage makes the motor
+draw more current and run hot. High voltage over-saturates the iron and
+also makes heat.</li>
+<li><strong>Imbalance (three phase).</strong> The three line voltages of
+a three-phase supply should be almost equal. A small voltage imbalance
+causes a much larger current imbalance, and the extra current heats the
+windings. Many compressor manufacturers limit voltage imbalance to about
+2%. Calculate it as shown in the worked example below.</li>
+<li><strong>Motor efficiency.</strong> An efficient motor turns more of
+its input into work and less into heat. A motor running far below its
+rated load runs at poor efficiency and power factor. A motor running
+above its rating wastes energy and overheats.</li>
+<li><strong>Motor heat.</strong> Heat is what kills motor insulation.
+Hermetic compressor motors are cooled by the suction gas flowing over
+them. Anything that reduces suction gas flow (a low charge, a
+restriction, a failed evaporator fan, a very low suction pressure) lets
+the motor overheat even though its current may look normal or low.</li>
+<li><strong>Application.</strong> The motor must suit its job: the right
+temperature range for a compressor (C8), the right enclosure for the
+location, the right starting torque for the load.</li>
+</ul>
+<figure id="fig:e3-imbalance">
+<img src="figs/e3-imbalance.svg" style="width:90.0%"
+alt="Three line voltages that look close can still be out of limits. The imbalance is the largest deviation from the average, as a percentage of the average." />
+<figcaption aria-hidden="true">Three line voltages that look close can
+still be out of limits. The imbalance is the largest deviation from the
+average, as a percentage of the average.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: voltage imbalance.</strong> A three-phase
+compressor measures 230 V, 236 V and 224 V between its three pairs of
+lines. What is the voltage imbalance?</p>
+<p>Step 1. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>230</mn><mo>+</mo><mn>236</mn><mo>+</mo><mn>224</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>230</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">(230 + 236 + 224) \div 3 = 230\ \text{V}</annotation></semantics></math><br />
+Step 2. Largest deviation:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>236</mn><mo>−</mo><mn>230</mn><mo>=</mo><mn>6</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">236 - 230 = 6\ \text{V}</annotation></semantics></math>
+(and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>230</mn><mo>−</mo><mn>224</mn><mo>=</mo><mn>6</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">230 - 224 = 6\ \text{V}</annotation></semantics></math>)<br />
+Step 3. Imbalance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mo>÷</mo><mn>230</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">6 \div 230 \times 100 = 2.6\%</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 2.6%. This is above the 2% that many
+compressor makers allow. Report it: the cause is in the supply (uneven
+single-phase loads, a poor connection or a failing transformer), not in
+the compressor.</p>
+</div>
+</section>
+<section id="e3-symptoms" class="level3">
+<h3>Symptoms and causes of motor failure</h3>
+<p>The outline lists four symptoms. Each has a short list of likely
+causes. Work through them in order, starting with the cheapest and
+easiest to test.</p>
+<ul>
+<li><strong>Fails to start.</strong> No power (fuse, breaker,
+disconnect), an open control or safety, a failed contactor, low voltage,
+a failed start device or capacitor, an open internal protector (the
+compressor is hot), an open winding, or a mechanically locked
+compressor.</li>
+<li><strong>Fails to run continuously</strong> (starts then stops). The
+protector is tripping because of overload or overheating, a safety
+control is opening (high pressure, low pressure, oil), or the start
+device is not dropping out so the start winding stays in circuit.</li>
+<li><strong>Trips protector.</strong> High current from low voltage,
+high head pressure (dirty condenser, failed condenser fan, overcharge,
+non-condensables), a failed run capacitor, a start device stuck closed,
+a shorted winding, or low suction gas cooling. A protector that trips is
+doing its job. Find out why it tripped.</li>
+<li><strong>Short cycles.</strong> The compressor starts and stops too
+often. Causes include a thermostat with too small a differential or in a
+poor location, a low pressure control set too close, a low refrigerant
+charge (low pressure control cycling), a high pressure control cycling
+on a dirty condenser, or an oversized system. Short cycling overheats
+the motor because starting current is many times running current.</li>
+</ul>
+<p><strong>Common causes: relay failures and capacitor
+failures.</strong> In single-phase compressors, the start relay and the
+capacitors fail far more often than the motor itself. A relay with
+burned or welded contacts either never energizes the start winding (the
+compressor hums and trips) or never drops it out (the start winding and
+start capacitor overheat). A capacitor that has lost its capacitance,
+swelled, leaked or shorted stops the motor starting or makes it run hot.
+Always test these before you condemn a compressor.</p>
+</section>
+<section id="e3-windings" class="level3">
+<h3>Windings and the resistance test</h3>
+<p>A single-phase compressor has three terminals: <strong>common
+(C)</strong>, <strong>start (S)</strong> and <strong>run (R)</strong>.
+The run winding is made of heavier wire and has the lower resistance.
+The start winding has more turns of finer wire and a higher resistance.
+With power off and the wires removed, measure the resistance between
+each pair of terminals:</p>
+<ul>
+<li>the lowest reading is between C and R (the run winding)</li>
+<li>the middle reading is between C and S (the start winding)</li>
+<li>the highest reading is between R and S (both windings in
+series)</li>
+</ul>
+<p>The two smaller readings should add up to the largest. Also test each
+terminal to the compressor shell (ground): any reading other than an
+open circuit means the winding is grounded. A megohmmeter gives a better
+ground test, as it tests the insulation at a higher voltage.</p>
+<figure id="fig:e3-windings">
+<img src="figs/e3-windings.svg" style="width:95.0%"
+alt="Measure all three pairs. The lowest is run, the middle is start, the highest is both in series. An open reading on a hot compressor may only be the internal protector." />
+<figcaption aria-hidden="true">Measure all three pairs. The lowest is
+run, the middle is start, the highest is both in series. An open reading
+on a hot compressor may only be the internal protector.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2: identifying terminals.</strong> The
+terminal markings on a compressor are missing. You read 1.5 Ω between
+terminals 1 and 3, 3.5 Ω between 1 and 2, and 5.0 Ω between 2 and 3.
+Which terminal is common?</p>
+<p>The highest reading (5.0 Ω, terminals 2 and 3) is start to run, so
+the terminal not in that pair is common: terminal 1. The lowest reading
+from common (1 to 3, 1.5 Ω) is run, so terminal 3 is run and terminal 2
+is start. Check:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>+</mo><mn>3.5</mn><mo>=</mo><mn>5.0</mn><mspace width="0.222em"></mspace><mi>Ω</mi></mrow><annotation encoding="application/x-tex">1.5 + 3.5 = 5.0\ \Omega</annotation></semantics></math>.</p>
+<p><strong>Answer:</strong> 1 is common, 2 is start, 3 is run. (Example
+values.)</p>
+</div>
+</section>
+<section id="e3-compressors" class="level3">
+<h3>Maintaining semi-hermetic and hermetic compressors</h3>
+<p>A <strong>hermetic</strong> compressor is welded shut, motor and
+compressor together. If it fails, it is replaced. A
+<strong>semi-hermetic</strong> compressor is bolted together, so valve
+plates, gaskets, oil pumps and sometimes motors can be serviced, and the
+oil can be checked through a sight glass and changed.</p>
+<p>The outline lists the steps for maintaining or replacing one:</p>
+<ul>
+<li><strong>Examine the system.</strong> A compressor rarely fails on
+its own. Before you replace one, find what killed it: liquid floodback,
+overheating from low charge or high head pressure, lack of oil, a bad
+electrical supply, or acid. Otherwise the new compressor fails the same
+way.</li>
+<li><strong>Oil testing.</strong> Test the oil for acid (C6). On a
+semi-hermetic, check the oil level in the sight glass with the
+compressor running and the oil warm. Dark, burnt-smelling oil means a
+burnout.</li>
+<li><strong>Correct replacement.</strong> Replace with a compressor of
+the same refrigerant, temperature range, capacity, voltage and phase,
+and the same or an approved equivalent model. Fit the new start
+components that come with it or that the manufacturer specifies. Old
+start relays and capacitors are a common cause of a second failure.</li>
+<li><strong>System clean up.</strong> After a burnout, clean up the
+system as described in C6: driers, evacuation, oil and acid tests.</li>
+<li><strong>Rating of the compressor in Btu/h.</strong> A compressor’s
+capacity is published in Btu/h (or watts) at stated evaporating and
+condensing temperatures. A compressor does not have one capacity. Read
+the capacity at your system’s conditions from the manufacturer’s
+data.</li>
+<li><strong>Horsepower.</strong> The nominal horsepower is a rough size
+only. Two compressors of the same horsepower can have different
+capacities, so select by capacity at conditions, not by horsepower.</li>
+<li><strong>Amperage and voltage.</strong> After replacement, measure
+the running current and voltage at normal operating conditions and
+record them. Compare the current with the manufacturer’s performance
+data at those conditions.</li>
+</ul>
+</section>
+<section id="e3-testing" class="level3">
+<h3>Testing starting and protection devices</h3>
+<p><strong>Tools and equipment.</strong> A multimeter with resistance
+and capacitance ranges, a clamp-on ammeter, a megohmmeter for insulation
+tests, and a test cord.</p>
+<p><strong>Techniques for testing.</strong></p>
+<ul>
+<li><strong>Capacitors.</strong> Turn off the power, remove the
+capacitor and <strong>discharge</strong> it through a resistor (around
+20 kΩ, 2 W is commonly used) before you touch the terminals. Measure the
+capacitance with a meter and compare it with the rating printed on the
+case, which includes a tolerance (for example ±6%). Look for bulging,
+leaking or a burnt case. A capacitor can also be tested in a running
+circuit by measuring the current through it and the voltage across it
+(see worked example 3).</li>
+<li><strong>Relays.</strong> Check the contacts for continuity in their
+normal position: closed for a potential relay, open for a current relay.
+Measure the coil resistance. Look for burnt or welded contacts.</li>
+<li><strong>PTC devices.</strong> Measure the resistance cold. It should
+be low (a few ohms to tens of ohms, check the data). A PTC that reads
+open is failed.</li>
+<li><strong>Protectors.</strong> An external protector should show
+continuity when cool. An internal protector that is open will make the
+compressor read open between common and the other terminals until it
+cools. On a large compressor this can take an hour or more.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 3: checking a run capacitor in
+service.</strong> A run capacitor rated 35 µF ±6% is tested while
+running. The current through it is 3.8 A and the voltage across it is
+380 V. Using the 60 Hz rule of thumb
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mi>F</mi><mo>=</mo><mfrac displaystyle="true"><mrow><mn>2652</mn><mo>×</mo><mi>I</mi></mrow><mi>V</mi></mfrac></mrow><annotation encoding="application/x-tex">\mu F = \dfrac{2652 \times I}{V}</annotation></semantics></math>,
+is it within tolerance?</p>
+<p>Step 1. Measured:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="true"><mrow><mn>2652</mn><mo>×</mo><mn>3.8</mn></mrow><mn>380</mn></mfrac><mo>=</mo><mn>26.5</mn><mspace width="0.222em"></mspace><mi>μ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">\dfrac{2652 \times 3.8}{380} = 26.5\ \mu F</annotation></semantics></math><br />
+Step 2. Allowed range:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>35</mn><mo>×</mo><mn>0.94</mn><mo>=</mo><mn>32.9</mn></mrow><annotation encoding="application/x-tex">35 \times 0.94 = 32.9</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>35</mn><mo>×</mo><mn>1.06</mn><mo>=</mo><mn>37.1</mn><mspace width="0.222em"></mspace><mi>μ</mi><mi>F</mi></mrow><annotation encoding="application/x-tex">35 \times 1.06 = 37.1\ \mu F</annotation></semantics></math></p>
+<p><strong>Answer:</strong> 26.5 µF is well below 32.9 µF, so the
+capacitor has failed and must be replaced with one of the same
+capacitance and the same or higher voltage rating.</p>
+</div>
+<p><strong>Locked units.</strong> A compressor that hums, draws locked
+rotor current and trips its protector without turning may be
+<strong>locked</strong> (stuck mechanically) or may simply be failing to
+start electrically. First check voltage at the compressor while it tries
+to start (low voltage at start is common on long runs), then the
+capacitors and relay. Some compressors can be freed by a <strong>hard
+start kit</strong>, which adds a start capacitor and relay to give more
+starting torque. A compressor that remains locked must be replaced.</p>
+<p><strong>Test cords and instruments.</strong> A <strong>test
+cord</strong> (start cord) is a set of leads with fuses and a switch
+that lets you start a single-phase compressor directly, bypassing its
+own controls and start components, to prove whether the motor itself can
+run. Connect it exactly as the instructions say, with a start capacitor
+in the start leg, and hold the start switch only for a second or two.
+Use it only with the compressor’s wiring disconnected and the system
+able to pump safely.</p>
+<div class="safety box">
+<p><strong>Capacitors bite.</strong> A capacitor can hold a dangerous
+charge after the power is off. Discharge it through a resistor, never
+with a screwdriver blade across the terminals, which can weld the
+screwdriver and damage the capacitor.</p>
+</div>
+</section>
+<section id="e3-relays" class="level3">
+<h3>Starting devices: relays and PTC</h3>
+<p>A single-phase motor needs its start winding energized only while it
+starts. Something must take the start winding (and its start capacitor)
+out of the circuit once the motor is up to speed.</p>
+<figure id="fig:e3-start-devices">
+<img src="figs/e3-start-devices.svg" style="width:95.0%"
+alt="Three devices that do the same job in different ways: a potential relay senses voltage, a current relay senses current, and a PTC device heats up and limits the start winding current." />
+<figcaption aria-hidden="true">Three devices that do the same job in
+different ways: a potential relay senses voltage, a current relay senses
+current, and a PTC device heats up and limits the start winding
+current.</figcaption>
+</figure>
+<p><strong>Potential relays.</strong></p>
+<ul>
+<li><em>Principle of operation.</em> The coil is connected across the
+start winding (usually between relay terminals 2 and 5). The contacts
+(usually terminals 1 and 2) are <strong>normally closed</strong> and in
+series with the start capacitor. When the motor starts, it speeds up and
+the start winding generates a rising voltage (back EMF). At a set pickup
+voltage the coil pulls the contacts open, removing the start capacitor.
+The contacts stay open while the motor runs.</li>
+<li><em>Wiring diagrams.</em> Start capacitor in series with the relay
+contacts, between run and start. Coil across start and common. Follow
+the terminal numbers on the diagram that comes with the relay.</li>
+<li><em>Applications.</em> Capacitor start, capacitor run (CSCR)
+compressors, from about one horsepower up. Potential relays are matched
+to the compressor by pickup and dropout voltage. Use the exact
+replacement.</li>
+</ul>
+<p><strong>Current relays.</strong></p>
+<ul>
+<li><em>Principle of operation.</em> The coil is a few turns of heavy
+wire in series with the run winding. The contacts are <strong>normally
+open</strong>. At start, the high locked rotor current pulls the
+contacts closed and energizes the start winding. As the motor speeds up,
+the current falls and the contacts drop open by gravity or spring.</li>
+<li><em>Wiring diagrams.</em> Coil between line and run. Contacts
+between line and start (with a start capacitor if fitted).</li>
+<li><em>Applications.</em> Small fractional horsepower compressors in
+domestic refrigerators, freezers and small commercial units. Many
+current relays rely on gravity, so they must be mounted in the correct
+position.</li>
+</ul>
+<p><strong>PTC devices.</strong></p>
+<ul>
+<li><em>Principle of operation.</em> A PTC (positive temperature
+coefficient) thermistor is wired in series with the start winding. Cold,
+it has low resistance and the start winding is energized. Current heats
+it in a fraction of a second, its resistance rises sharply, and the
+start winding current drops to almost nothing.</li>
+<li><em>Wiring diagrams.</em> PTC in series with the start winding,
+usually with a run capacitor across run and start (a PSC motor with PTC
+start assist).</li>
+<li><em>Applications.</em> Small compressors and some PSC motors.
+Because the PTC must cool before it can start the motor again, it needs
+a few minutes of off time between starts. It cannot restart a compressor
+after a brief power interruption.</li>
+</ul>
+</section>
+<section id="e3-capacitors" class="level3">
+<h3>Capacitors</h3>
+<p><strong>Run capacitors</strong> stay in the circuit all the time the
+motor runs. They improve running efficiency and power factor and give a
+PSC motor its running torque. They are oil-filled, usually in a metal
+can, rated in microfarads (µF) with a tight tolerance, and rated for
+continuous voltage (commonly 370 V or 440 V AC). A dual run capacitor
+serves both the compressor and the fan motor, with three terminals
+marked C (common), HERM (compressor) and FAN.</p>
+<p><strong>Start capacitors</strong> are in the circuit only for the
+second or so while the motor starts. They give high starting torque.
+They are electrolytic, usually in a plastic case, have a large
+capacitance range (for example 88 to 108 µF) and are rated for short
+duty only. If one stays in the circuit it overheats and can burst. A
+<strong>bleed resistor</strong> across the terminals discharges it after
+each start, which protects the relay contacts.</p>
+<p>Replace a capacitor with one of the same capacitance and the
+<strong>same or higher</strong> voltage rating. A lower voltage rating
+will fail.</p>
+</section>
+<section id="e3-protectors" class="level3">
+<h3>Motor protectors</h3>
+<p>Protectors stop a motor before heat damages its windings.</p>
+<ul>
+<li><strong>Thermal</strong> protectors respond to heat. A bimetal disc
+or a heater element warms with motor current (or motor temperature) and
+opens the circuit. Thermal overload relays in motor starters use heaters
+matched to the motor’s current.</li>
+<li><strong>Magnetic</strong> protectors respond to current. A coil
+carrying motor current pulls a trip mechanism when current rises too
+high. Some protectors and circuit breakers combine thermal (for
+sustained overloads) and magnetic (for high current faults) action.</li>
+<li><strong>Inherent</strong> (internal) protectors are built into the
+motor windings of hermetic compressors. Some open the line current
+inside the compressor (line break). Others are thermostats embedded in
+the windings that open a control circuit (pilot duty). They sense the
+actual winding temperature, which is the best protection, but they
+cannot be reset by hand and can take a long time to cool.</li>
+<li><strong>External</strong> protectors are mounted on the outside of
+the compressor shell or in the control panel. Small compressors often
+have a bimetal disc protector clipped to the shell near the terminals.
+Larger compressors use electronic protection modules that read
+thermistors in the windings.</li>
+</ul>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What do RLA and LRA mean?</li>
+<li>Three line voltages are 460 V, 470 V and 450 V. What is the
+imbalance?</li>
+<li>Why can a hermetic compressor overheat even though its current is
+normal?</li>
+<li>A compressor hums and trips on its protector. Name four things to
+check before you condemn it.</li>
+<li>You read 2 Ω, 6 Ω and 8 Ω across three unmarked terminals. Which
+pair is start to run?</li>
+<li>What is a potential relay’s normal contact position, and what makes
+it open?</li>
+<li>Why must a PTC start device have off time between starts?</li>
+<li>A start capacitor is rated 88 to 108 µF at 250 V. Can you replace it
+with one rated 88 to 108 µF at 330 V?</li>
+<li>What is the difference between an inherent and an external
+protector?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Rated load amps and locked rotor amps.
+2. Average 460 V, largest deviation 10 V, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>÷</mo><mn>460</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>2.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">10 \div 460 \times 100 = 2.2\%</annotation></semantics></math>.
+3. It is cooled by suction gas, so a low charge or low suction flow lets
+it overheat. 4. Any four of: voltage at the compressor while starting,
+the run and start capacitors, the start relay, the protector, the
+winding resistances, high head pressure. 5. The 8 Ω pair. 6. Normally
+closed. It opens when the back EMF across the start winding reaches
+pickup voltage as the motor speeds up. 7. It must cool to low resistance
+before it can energize the start winding again. 8. Yes. Same capacitance
+and a higher voltage rating is acceptable. 9. An inherent protector is
+built into the windings and senses winding temperature. An external
+protector is mounted outside the motor.</p>
+</details>
+</section>
+</section>
+<section id="e4" class="level2">
+<h2>E4 · Select control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the refrigeration control applications: pump down, defrost,
+air-side capacity, staging, lock-out, latching and hand-off-auto</li>
+<li>select pressure and temperature safeties and operating controls</li>
+<li>choose line duty or pilot duty controls and locate them
+correctly</li>
+<li>apply codes, manufacturer’s specifications, engineering
+specifications and limitations</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> pump down, hot gas defrost, electric
+defrost, compressor staging, lock-out relay, latching circuit,
+hand-off-auto switch, high pressure control, low pressure control, loss
+of charge switch, fan cycling control, oil safety switch, discharge
+temperature control, anti-ice control, low ambient control, box
+thermostat, line duty, pilot duty</p>
+</div>
+<section id="e4-applications" class="level3">
+<h3>Refrigeration control applications</h3>
+<p><strong>Pump down systems.</strong> In a pump down system, the
+thermostat controls the liquid line solenoid valve, and the low pressure
+control starts and stops the compressor (E2). When the box is satisfied,
+the compressor pumps the refrigerant out of the low side before it
+stops. Pump down prevents refrigerant migrating to the compressor
+crankcase during the off cycle and liquid slugging at start-up. A
+<strong>single pump down</strong> cycle stops the compressor once. A
+<strong>continuous</strong> (recycling) pump down restarts the
+compressor whenever a leaky solenoid lets suction pressure rise.</p>
+<p><strong>Defrost.</strong></p>
+<ul>
+<li><strong>Electric defrost:</strong> heaters in or on the evaporator
+coil and drain pan, controlled by the defrost timer and termination
+switch. Simple and common on walk-in freezers.</li>
+<li><strong>Hot gas defrost:</strong> hot discharge gas is sent into the
+evaporator so it melts the frost from inside. Faster and uses heat that
+is already available, but the piping and controls are more complex: a
+hot gas solenoid, check valves around the metering device, and a way to
+deal with the liquid that condenses in the coil (a re-evaporator, an
+accumulator or a system that sends it to other evaporators).</li>
+</ul>
+<p><strong>Air-side capacity.</strong> Capacity can be controlled on the
+air side: cycling or slowing evaporator fans, or cycling or slowing
+condenser fans to hold head pressure. Variable speed fans (EC motors or
+drives) are now common.</p>
+<p><strong>Compressor staging.</strong> A system with more than one
+compressor (or a compressor with unloaders or a digital scroll) matches
+its capacity to the load by running more or fewer stages. A rack
+controller stages compressors on suction pressure. Staging must include
+minimum on and off times to prevent short cycling.</p>
+<p><strong>Lock-out relay.</strong> A <strong>lock-out relay</strong>
+stops a compressor after a safety control opens and keeps it off until
+someone resets it, usually by turning the thermostat or the power off
+and on. Its high resistance coil is wired across the safety controls.
+While the safeties are closed they short out the coil. If a safety
+opens, the lock-out coil and the contactor coil end up in series. The
+lock-out coil takes nearly all the voltage, the contactor drops out, and
+the lock-out relay opens its own contact in the contactor circuit. The
+safety closing again does not restart the compressor. This prevents a
+compressor from short cycling on a high pressure control, which would
+hide the fault and damage the compressor.</p>
+<p><strong>Latching circuit.</strong> A <strong>latching</strong>
+(seal-in or holding) circuit keeps a load running after a momentary
+start signal. An auxiliary contact on the contactor closes when the coil
+pulls in and is wired around the start button. The latch is broken by
+the stop button or by a power failure, so the motor does not restart on
+its own when power returns. Manual reset controls use the same
+principle.</p>
+<p><strong>Hand-off-auto.</strong> A <strong>hand-off-auto
+(HOA)</strong> switch lets a technician run a load continuously (hand),
+stop it (off), or return it to its controller (auto). Use hand mode for
+testing only, because it bypasses the operating controls. Always return
+the switch to auto when you leave.</p>
+<figure id="fig:e4-lockout-latch">
+<img src="figs/e4-lockout-latch.svg" style="width:95.0%"
+alt="A lock-out relay holds a compressor off after a safety trips, and a latching circuit holds a motor on after a momentary start. Both stop the equipment from restarting by itself." />
+<figcaption aria-hidden="true">A lock-out relay holds a compressor off
+after a safety trips, and a latching circuit holds a motor on after a
+momentary start. Both stop the equipment from restarting by
+itself.</figcaption>
+</figure>
+</section>
+<section id="e4-select" class="level3">
+<h3>Selecting refrigeration controls</h3>
+<p><strong>Safeties and operating controls: pressure.</strong></p>
+<ul>
+<li><strong>High pressure control (high pressure cut-out):</strong>
+opens on high discharge pressure to protect the system and the
+compressor. Usually manual reset on commercial systems. B52 requires
+pressure limiting devices on many systems. Set it below the pressure
+relief device setting and the system’s design pressure, using the
+manufacturer’s setting.</li>
+<li><strong>Low pressure control:</strong> starts and stops the
+compressor on suction pressure in pump down systems, and protects
+against loss of charge and freezing coils. Usually automatic reset.</li>
+<li><strong>Oil safety (oil pressure failure control):</strong> see
+C6.</li>
+<li><strong>Fan cycling control:</strong> a pressure control that cycles
+condenser fans on head pressure for low ambient operation.</li>
+<li><strong>Loss of charge switch:</strong> a low pressure switch, often
+fixed setting and automatic reset, that stops the compressor if the
+charge is lost. Common on packaged and split air conditioning units and
+heat pumps.</li>
+</ul>
+<p><strong>Safeties and operating controls: temperature.</strong></p>
+<ul>
+<li><strong>Discharge temperature control:</strong> opens if the
+discharge line gets too hot, which protects the oil and the compressor
+valves. Common on heat pumps and low temperature compressors.</li>
+<li><strong>Anti-ice (freeze stat) control:</strong> on the evaporator
+of an air conditioning coil, stops the compressor if the coil starts to
+freeze, for example with low airflow.</li>
+<li><strong>Low ambient control:</strong> keeps head pressure up or
+prevents compressor start in very cold outdoor temperatures. Includes
+fan cycling, fan speed, crankcase heater controls and low ambient
+lock-outs.</li>
+<li><strong>Box (space) thermostat:</strong> the operating control that
+sets the box temperature.</li>
+</ul>
+<p><strong>Location.</strong> A control only works if it senses the
+right thing in the right place. A high pressure control connects to the
+discharge side before any service valve that can isolate it. A low
+pressure control connects to the suction side. A box thermostat senses
+return air to the evaporator, not the discharge air blast and not the
+door. A discharge temperature sensor goes on the discharge line close to
+the compressor. Follow the manufacturer’s mounting instructions.</p>
+<p><strong>Line duty and pilot duty.</strong> A <strong>line
+duty</strong> control has contacts heavy enough to carry the motor’s
+current directly. It is rated in amps and horsepower and is used on
+small motors. A <strong>pilot duty</strong> control switches only a
+relay or contactor coil, and the contactor carries the load. It is rated
+in VA. Most compressor safeties are pilot duty. Never use a pilot duty
+control to switch a motor directly: its contacts will burn.</p>
+<figure id="fig:e4-line-pilot">
+<img src="figs/e4-line-pilot.svg" style="width:95.0%"
+alt="A line duty control carries the motor current itself. A pilot duty control switches a contactor coil, and the contactor carries the current." />
+<figcaption aria-hidden="true">A line duty control carries the motor
+current itself. A pilot duty control switches a contactor coil, and the
+contactor carries the current.</figcaption>
+</figure>
+<p><strong>Codes.</strong> B52 requires certain safety controls (for
+example pressure limiting devices) and sets requirements for their
+settings. The CEC covers the wiring of controls. Gas appliance controls
+come under B149.1.</p>
+<p><strong>Manufacturer specifications.</strong> The equipment
+manufacturer sets the control settings, differentials and which safeties
+are required. Settings outside the manufacturer’s range can void the
+warranty and damage equipment.</p>
+<p><strong>Engineering specifications.</strong> On engineered projects,
+the specifications list the controls, their sequence of operation,
+alarms and connection to a building automation system. Follow them, and
+ask the engineer before you change anything.</p>
+<p><strong>Limitations.</strong> Every control has limits: its range,
+its differential, its contact rating, its temperature and pressure
+rating, and its enclosure rating. Choose a control whose limits cover
+the application with margin.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>In a pump down system, what does the thermostat control and what
+starts and stops the compressor?</li>
+<li>Give one advantage and one complication of hot gas defrost.</li>
+<li>How does a lock-out relay keep a compressor off after the high
+pressure control trips and resets?</li>
+<li>What breaks a latching circuit?</li>
+<li>Where should a box thermostat sense temperature?</li>
+<li>Can a pilot duty control switch a fan motor directly? Why or why
+not?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The thermostat controls the liquid line
+solenoid. The low pressure control starts and stops the compressor. 2.
+Advantage: fast defrost using heat already in the system. Complication:
+more piping and valves, and condensed liquid must be handled. 3. Its own
+contact in the contactor circuit opens when it energizes, and stays open
+until the control circuit power is interrupted. 4. The stop button (or
+another normally closed control in the circuit) or a power failure. 5.
+In the return air to the evaporator, away from the discharge air and the
+door. 6. No. Its contacts are rated only for a coil (VA) and would burn
+carrying motor current.</p>
+</details>
+</section>
+</section>
+<section id="e5" class="level2">
+<h2>E5 · Apply wiring practices</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>install electrical components to the Canadian Electrical Code</li>
+<li>support, colour code and label wiring correctly</li>
+<li>install Class 2 circuits and conduit</li>
+<li>choose the right tools for the job</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> Canadian Electrical Code (CEC), Class 2
+circuit, bonding, colour coding, conduit, raceway, wire labelling,
+strain relief</p>
+</div>
+<section id="e5-cec" class="level3">
+<h3>The CEC and your scope</h3>
+<p>Electrical installations in Canada follow the <strong>Canadian
+Electrical Code, Part I (CEC)</strong>, adopted in BC by the Electrical
+Safety Regulation under the Safety Standards Act. What electrical work a
+refrigeration and air conditioning mechanic may do depends on the
+provincial rules, your certification and your employer’s licence.
+Control wiring on the equipment you install is normally part of the
+trade. Power supply wiring to the disconnect is usually done by an
+electrician under an electrical permit. Know where your scope ends and
+work within it.</p>
+</section>
+<section id="e5-supports" class="level3">
+<h3>Supports</h3>
+<p>Cables and conduit must be supported at the intervals the CEC sets
+for the wiring method, and within a set distance of boxes and fittings.
+Supports stop the wiring sagging, being pulled out of terminals or
+chafing on sharp edges and vibrating equipment. Use proper straps, clips
+and cable ties rated for the location (UV rated ties outdoors). Where a
+cable enters a box or a cabinet, use an approved connector with
+<strong>strain relief</strong>, and a bushing where it passes through
+sheet metal.</p>
+</section>
+<section id="e5-colour" class="level3">
+<h3>Colour coding</h3>
+<p>The CEC sets colours for conductors:</p>
+<ul>
+<li><strong>Identified (neutral) conductor:</strong> white or grey.</li>
+<li><strong>Bonding (grounding) conductor:</strong> green, green with a
+yellow stripe, or bare.</li>
+<li><strong>Ungrounded (hot) conductors:</strong> other colours,
+typically black, red and blue.</li>
+</ul>
+<p>Never use a white, grey or green conductor as a hot conductor unless
+the code permits it and it is re-identified as the code requires.
+Control wiring in equipment often uses many colours (thermostat cable is
+the familiar example: R, C, W, Y, G and so on). Follow the
+manufacturer’s colour scheme and the wiring diagram.</p>
+</section>
+<section id="e5-class2" class="level3">
+<h3>Class 2 circuits</h3>
+<p>A <strong>Class 2 circuit</strong> is a low energy circuit, supplied
+from a Class 2 power source such as a listed Class 2 transformer, whose
+power is limited so that it presents little fire or shock risk.
+Thermostat wiring and most 24 V control wiring in residential and light
+commercial equipment are Class 2. Class 2 circuits may be wired with
+lighter cable and fewer restrictions than power circuits, but they must
+be <strong>kept separate</strong> from power and lighting conductors:
+not in the same raceway or box unless separated by a barrier as the code
+allows. A Class 2 circuit supplied from a transformer that is not Class
+2 rated is not a Class 2 circuit.</p>
+</section>
+<section id="e5-conduit" class="level3">
+<h3>Conduit</h3>
+<p><strong>Conduit</strong> is a tube that protects wires. Common types
+are rigid metal conduit, electrical metallic tubing (EMT), rigid PVC,
+and liquid-tight conduit with a soft jacket used for the final
+connection to vibrating equipment such as a condensing unit. The CEC
+sets the fill (how many wires of what size may go in a given conduit),
+the number of bends between pull points, support spacing, and where each
+type may be used (indoors, outdoors, wet locations, exposed to damage).
+Use liquid-tight fittings outdoors and seal conduits that pass from a
+warm space into a cold one, so moist air does not travel inside the
+conduit and condense in the equipment. This matters for walk-in coolers
+and freezers.</p>
+</section>
+<section id="e5-labels" class="level3">
+<h3>Wire labelling</h3>
+<p>Label both ends of every control wire with its terminal or wire
+number from the diagram, using printed sleeves or tags. Label
+disconnects with the equipment they serve. Labelled wiring makes the
+next service call faster and safer, and it is required on many
+engineered projects.</p>
+</section>
+<section id="e5-tools" class="level3">
+<h3>Tools</h3>
+<p>Wire strippers and cutters sized for the wire, crimpers matched to
+the terminals in use, screwdrivers and nut drivers with insulated
+handles, a conduit bender and reamer for EMT, a fish tape, a hole saw or
+knockout punch for enclosures, and a multimeter, clamp meter and
+non-contact voltage tester. Crimp terminals with the tool the terminal
+maker specifies. A poorly crimped terminal heats up and fails.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Which code governs electrical installations in Canada?</li>
+<li>What colours identify the neutral and the bonding conductors?</li>
+<li>What makes a circuit a Class 2 circuit, and how must it be kept from
+power conductors?</li>
+<li>Why seal a conduit that runs from a warm room into a freezer?</li>
+<li>Why label both ends of a control wire?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. The Canadian Electrical Code, Part I
+(adopted in BC by the Electrical Safety Regulation). 2. Neutral: white
+or grey. Bonding: green, green with yellow stripe, or bare. 3. It is
+supplied by a Class 2 power source whose output is limited. It must be
+kept separate from power and lighting conductors, not in the same
+raceway or box unless separated as the code allows. 4. Warm moist air
+would travel inside the conduit and condense or freeze in the cold
+equipment. 5. So anyone servicing the equipment can match the wire to
+the diagram quickly and safely.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> For E3 to E5 know: voltage imbalance
+calculation and limits, the four failure symptoms and their causes, the
+C, S and R resistance test, how potential relays, current relays and PTC
+devices work and where each is used, run versus start capacitors and
+replacement rules, capacitor testing and discharging, thermal, magnetic
+and inherent protectors, pump down, defrost types, lock-out and latching
+circuits, HOA switches, the pressure and temperature safeties, line duty
+versus pilot duty, CEC colour coding and Class 2 circuits.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-c.html">← Line C · Perform routine trade activities</a><span></span><a class="btn" href="line-f.html">Line F · Apply refrigeration and air conditioning theory →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

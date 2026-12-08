@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line F · Apply refrigeration and air conditioning theory · RAC Mechanic Level 2 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=2">← Gabriel’s Study, Level 2</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 2 textbook</p>
+      <h1>Line F · Apply refrigeration and air conditioning theory</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line F · Apply refrigeration and air conditioning theory</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-f" class="level1">
+<h1>Line F · Apply refrigeration and air conditioning theory</h1>
+<p>Level 1 taught the refrigeration cycle and how to read it on a
+pressure enthalpy chart. Level 2 widens the view in two directions.
+First, to <strong>air</strong>: what air is made of, how it holds water,
+how to read the psychrometric chart, and how fans, ducts, outlets,
+filters and heat exchangers move and treat it. Second, to
+<strong>systems</strong>: how the parts of a refrigeration system
+balance each other, how one compressor serves boxes at different
+temperatures, how chilled water systems work, and why food storage sets
+the temperatures and loads that the whole system is built around.</p>
+<p>This chapter covers F1, F2 and F3. Line F carries 12% of the Level 2
+exam, and the psychrometric chart is in the practical outcomes, so
+expect to read values and plot points.</p>
+<p>All psychrometric and refrigerant values in this chapter were
+calculated with the CoolProp property library at sea level pressure
+(101.325 kPa). Printed charts at other altitudes and from other
+publishers will differ slightly in the last digit.</p>
+<section id="f1" class="level2">
+<h2>F1 · Analyze heat pumps and air conditioning systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the composition of air, its quantity, water vapour content
+and heat content</li>
+<li>read values from a psychrometric chart and plot points and processes
+on it</li>
+<li>describe the comfort zone</li>
+<li>describe fan types, the fan laws and fan curves</li>
+<li>describe duct design methods, layout, sizing and noise control</li>
+<li>describe air outlets, room air distribution, balancing and
+K-factor</li>
+<li>describe air filtration and purification, including electronic air
+cleaners and UV purifiers</li>
+<li>describe fixed plate, heat wheel and heat pipe air-to-air heat
+exchangers</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> dry bulb, wet bulb, dew point, relative
+humidity, humidity ratio, enthalpy, specific volume, psychrometric
+chart, sensible heat, latent heat, sensible heat ratio, comfort zone,
+fan laws, fan curve, system curve, equal friction, static regain,
+K-factor, throw, MERV, HEPA, electronic air cleaner, UV-C, HRV, ERV,
+heat wheel, heat pipe</p>
+</div>
+<section id="f1-air" class="level3">
+<h3>Properties of air</h3>
+<p><strong>Composition of air.</strong> Dry air is a mixture of gases:
+about 78% nitrogen, 21% oxygen, just under 1% argon, and small amounts
+of carbon dioxide and other gases. Real air also holds <strong>water
+vapour</strong>, anywhere from almost none to a few percent by mass. Air
+conditioning is largely about controlling that water vapour, as well as
+the temperature.</p>
+<p><strong>Air quantities.</strong> Air has weight. At room conditions a
+cubic metre of air has a mass of about 1.2 kg (about 0.075 lb per cubic
+foot). Turned the other way round, one kilogram of air takes up about
+0.83 to 0.86 m³ at room temperature. This <strong>specific
+volume</strong> gets larger as air gets warmer or more humid.
+Psychrometric calculations work per kilogram (or pound) of <strong>dry
+air</strong>, because the amount of dry air passing through a system
+stays the same while the water in it changes.</p>
+<p><strong>Water vapour content.</strong> The amount of water in air is
+described several ways:</p>
+<ul>
+<li><strong>Humidity ratio</strong> (moisture content): grams of water
+per kilogram of dry air (g/kg), or grains of water per pound of dry air
+in imperial units (7000 grains = 1 lb).</li>
+<li><strong>Relative humidity (RH):</strong> how much water the air
+holds compared with the most it could hold at that temperature, as a
+percentage. Warm air can hold more water than cold air, so the same
+humidity ratio gives a lower RH when the air is warmed.</li>
+<li><strong>Dew point:</strong> the temperature at which the air, cooled
+with no change in its water content, becomes saturated and starts to
+condense water. Any surface colder than the dew point gets wet: a cold
+water pipe, a window, or a cooling coil.</li>
+<li><strong>Wet bulb temperature:</strong> the temperature read by a
+thermometer with a wet wick in moving air. Water evaporating from the
+wick cools it. The drier the air, the more it cools. At 100% RH dry
+bulb, wet bulb and dew point are all the same.</li>
+</ul>
+<p><strong>Heat content.</strong> The total heat in air, its
+<strong>enthalpy</strong>, is measured in kJ per kg of dry air (or Btu
+per lb). It has two parts: <strong>sensible heat</strong>, which shows
+on a thermometer, and <strong>latent heat</strong>, held in the water
+vapour. When a cooling coil condenses water out of the air, it removes
+latent heat as well as sensible heat.</p>
+</section>
+<section id="f1-psych" class="level3">
+<h3>The psychrometric chart</h3>
+<p><strong>Structure.</strong> A psychrometric chart plots all the
+properties of moist air on one sheet, so that knowing any two properties
+gives you all the others. Each property has its own family of lines:</p>
+<ul>
+<li><strong>Dry bulb</strong> temperature: vertical lines, read along
+the bottom.</li>
+<li><strong>Humidity ratio:</strong> horizontal lines, read up the right
+side.</li>
+<li><strong>Relative humidity:</strong> curved lines. The top curve is
+100% RH, the <strong>saturation curve</strong>.</li>
+<li><strong>Wet bulb</strong> temperature: straight lines sloping down
+to the right, read where they meet the saturation curve.</li>
+<li><strong>Dew point:</strong> read by going horizontally left from a
+point to the saturation curve.</li>
+<li><strong>Enthalpy:</strong> read on a scale along the saturation
+curve, with lines running almost parallel to the wet bulb lines.</li>
+<li><strong>Specific volume:</strong> steep lines sloping up to the
+left.</li>
+</ul>
+<figure id="fig:f1-psych-chart">
+<img src="figs/f1-psych-chart.svg" style="width:100.0%"
+alt="A psychrometric chart computed for sea level. A cooling coil takes air from A to B: the temperature falls and the humidity ratio falls, because the coil condenses water." />
+<figcaption aria-hidden="true">A psychrometric chart computed for sea
+level. A cooling coil takes air from A to B: the temperature falls and
+the humidity ratio falls, because the coil condenses water.</figcaption>
+</figure>
+<p><strong>Reading values.</strong> Find the point where the two known
+properties cross, then read the others along their own lines.</p>
+<div class="example box">
+<p><strong>Worked example 1: reading a point.</strong> Room air is 24°C
+dry bulb and 50% RH. Find the humidity ratio, dew point, wet bulb,
+enthalpy and specific volume.</p>
+<p>Step 1. Plot the point where the 24°C vertical line meets the 50% RH
+curve.<br />
+Step 2. Read across to the right: humidity ratio about 9.3 g/kg.<br />
+Step 3. Read left along the horizontal line to the saturation curve: dew
+point about 12.9°C.<br />
+Step 4. Follow the wet bulb line up to the saturation curve: wet bulb
+about 17.1°C.<br />
+Step 5. Enthalpy about 47.9 kJ/kg of dry air, and specific volume about
+0.854 m³/kg.</p>
+<p><strong>Answer:</strong> 9.3 g/kg, dew point 12.9°C, wet bulb 17.1°C,
+47.9 kJ/kg, 0.854 m³/kg. Any surface in this room colder than about 13°C
+will sweat.</p>
+</div>
+<p><strong>Plotting points and processes.</strong> Each air conditioning
+process moves the point in a particular direction:</p>
+<ul>
+<li><strong>Sensible heating:</strong> horizontally to the right.
+Temperature rises, humidity ratio is unchanged, RH falls.</li>
+<li><strong>Sensible cooling</strong> (above the dew point):
+horizontally to the left.</li>
+<li><strong>Cooling and dehumidifying:</strong> down and to the left, as
+in the coil process on the chart.</li>
+<li><strong>Humidifying:</strong> upward. Steam humidifying goes nearly
+straight up. Evaporative cooling follows a wet bulb line up and to the
+left.</li>
+<li><strong>Mixing</strong> two air streams: the mixed point lies on the
+straight line joining them, closer to the stream with more air.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 2: a cooling coil.</strong> 1000 L/s of air
+enters a coil at 26°C and 50% RH (point A) and leaves at 13°C and 90% RH
+(point B). Find the total, sensible and latent cooling and the water
+removed.</p>
+<p>Step 1. From the chart: at A,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>53.0</mn></mrow><annotation encoding="application/x-tex">h = 53.0</annotation></semantics></math>
+kJ/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>10.54</mn></mrow><annotation encoding="application/x-tex">W = 10.54</annotation></semantics></math>
+g/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>0.862</mn></mrow><annotation encoding="application/x-tex">v = 0.862</annotation></semantics></math>
+m³/kg. At B,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>34.3</mn></mrow><annotation encoding="application/x-tex">h = 34.3</annotation></semantics></math>
+kJ/kg,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mn>8.42</mn></mrow><annotation encoding="application/x-tex">W = 8.42</annotation></semantics></math>
+g/kg.<br />
+Step 2. Mass of dry air:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m</mtext><mn>3</mn></msup><mi>/</mi><mtext mathvariant="normal">s</mtext><mo>÷</mo><mn>0.862</mn><mo>=</mo><mn>1.16</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">1.0\ \text{m}^3/\text{s} \div 0.862 = 1.16\ \text{kg/s}</annotation></semantics></math><br />
+Step 3. Total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.0</mn><mo>−</mo><mn>34.3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>21.7</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (53.0 - 34.3) = 21.7\ \text{kW}</annotation></semantics></math><br />
+Step 4. Sensible part (cooling to 13°C at A’s moisture content,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>h</mi><mo>=</mo><mn>39.7</mn></mrow><annotation encoding="application/x-tex">h = 39.7</annotation></semantics></math>
+kJ/kg):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>53.0</mn><mo>−</mo><mn>39.7</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>15.5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (53.0 - 39.7) = 15.5\ \text{kW}</annotation></semantics></math>.
+Latent part:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>21.7</mn><mo>−</mo><mn>15.5</mn><mo>=</mo><mn>6.2</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">21.7 - 15.5 = 6.2\ \text{kW}</annotation></semantics></math><br />
+Step 5. Water removed:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.16</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>10.54</mn><mo>−</mo><mn>8.42</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>1000</mn><mo>×</mo><mn>3600</mn><mo>=</mo><mn>8.9</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/h</mtext></mrow><annotation encoding="application/x-tex">1.16 \times (10.54 - 8.42) \div 1000 \times 3600 = 8.9\ \text{kg/h}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> about 21.7 kW total, 15.5 kW sensible, 6.2
+kW latent, and about 8.9 L of condensate per hour. The <strong>sensible
+heat ratio</strong> is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15.5</mn><mo>÷</mo><mn>21.7</mn><mo>=</mo><mn>0.71</mn></mrow><annotation encoding="application/x-tex">15.5 \div 21.7 = 0.71</annotation></semantics></math>.</p>
+</div>
+<p><strong>Comfort zone.</strong> Most people are comfortable within a
+range of temperature and humidity marked on many charts as the comfort
+zone. ASHRAE Standard 55 defines it in detail. As a rough guide for
+people in normal indoor clothing and light activity, it covers
+temperatures in the low to mid twenties °C and relative humidity between
+about 30% and 60%. Air movement, clothing, activity and radiant surfaces
+all shift it. Very dry air dries out skin and causes static. Very humid
+air feels sticky and encourages mould.</p>
+</section>
+<section id="f1-fans" class="level3">
+<h3>Fans</h3>
+<p><strong>Types.</strong></p>
+<ul>
+<li><strong>Axial</strong> fans move air along the line of the shaft.
+<strong>Propeller</strong> fans are the simplest axial fans, used for
+condensers and exhaust where there is little resistance. Tube axial and
+vane axial fans in a housing handle more pressure.</li>
+<li><strong>Centrifugal</strong> fans draw air into the centre of a
+wheel and throw it out at right angles. <strong>Forward curved</strong>
+(forward inclined) wheels have many small blades that curve toward the
+direction of rotation. They are quiet and compact and are used in
+furnaces and small air handlers. Their power rises as flow rises, so if
+the duct resistance drops (for example a door left off), the motor can
+overload. <strong>Backward curved</strong> (backward inclined) wheels
+have fewer, larger blades curved away from rotation. They are more
+efficient and <strong>non-overloading</strong>: their power peaks and
+then falls as flow increases. They are used in larger air handlers.</li>
+</ul>
+<p><strong>Fan laws.</strong> For a given fan in a given system, when
+the speed changes:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>Q</mi><mn>2</mn></msub><msub><mi>Q</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac><mspace width="2.0em"></mspace><mfrac><msub><mi>P</mi><mn>2</mn></msub><msub><mi>P</mi><mn>1</mn></msub></mfrac><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mspace width="2.0em"></mspace><mfrac><msub><mi>W</mi><mn>2</mn></msub><msub><mi>W</mi><mn>1</mn></msub></mfrac><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><msub><mi>N</mi><mn>2</mn></msub><msub><mi>N</mi><mn>1</mn></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\frac{Q_2}{Q_1} = \frac{N_2}{N_1} \qquad \frac{P_2}{P_1} = \left(\frac{N_2}{N_1}\right)^2 \qquad \frac{W_2}{W_1} = \left(\frac{N_2}{N_1}\right)^3</annotation></semantics></math></p>
+<p>Airflow varies with speed, pressure with the square of speed, and
+power with the cube of speed. A small speed increase costs a lot of
+power.</p>
+<div class="example box">
+<p><strong>Worked example 3: fan laws.</strong> A fan moves 2000 cfm at
+800 rpm against 0.5 in. w.c. and uses 0.75 hp. The speed is raised to
+1000 rpm. Find the new airflow, pressure and power.</p>
+<p>Ratio:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>÷</mo><mn>800</mn><mo>=</mo><mn>1.25</mn></mrow><annotation encoding="application/x-tex">1000 \div 800 = 1.25</annotation></semantics></math><br />
+Airflow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2000</mn><mo>×</mo><mn>1.25</mn><mo>=</mo><mn>2500</mn></mrow><annotation encoding="application/x-tex">2000 \times 1.25 = 2500</annotation></semantics></math>
+cfm<br />
+Pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.5</mn><mo>×</mo><msup><mn>1.25</mn><mn>2</mn></msup><mo>=</mo><mn>0.78</mn></mrow><annotation encoding="application/x-tex">0.5 \times 1.25^2 = 0.78</annotation></semantics></math>
+in. w.c.<br />
+Power:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.75</mn><mo>×</mo><msup><mn>1.25</mn><mn>3</mn></msup><mo>=</mo><mn>1.46</mn></mrow><annotation encoding="application/x-tex">0.75 \times 1.25^3 = 1.46</annotation></semantics></math>
+hp</p>
+<p><strong>Answer:</strong> 2500 cfm, 0.78 in. w.c. and 1.46 hp. A 25%
+speed increase nearly doubles the power, so check the motor before you
+change a pulley.</p>
+</div>
+<p><strong>Performance curves.</strong> A <strong>fan curve</strong>
+shows the static pressure a fan can develop at each airflow, at a given
+speed. A <strong>system curve</strong> shows the pressure the duct
+system needs at each airflow. Because duct resistance rises with the
+square of airflow, the system curve is a parabola. The fan runs where
+the two curves cross: the <strong>operating point</strong>. A dirty
+filter or a closed damper makes the system curve steeper, and the
+operating point moves to less air. Changing the fan speed moves the fan
+curve.</p>
+<figure id="fig:f1-fan-system-curve">
+<img src="figs/f1-fan-system-curve.svg" style="width:95.0%"
+alt="The fan settles where its curve crosses the system curve. Anything that adds resistance moves the operating point to lower airflow." />
+<figcaption aria-hidden="true">The fan settles where its curve crosses
+the system curve. Anything that adds resistance moves the operating
+point to lower airflow.</figcaption>
+</figure>
+</section>
+<section id="f1-ducts" class="level3">
+<h3>Ducting</h3>
+<p><strong>Design and layout.</strong> A duct system carries the right
+amount of air to each room with acceptable noise and fan power. Good
+layout uses short, straight runs, gentle turns, and fittings with low
+resistance. Every elbow, transition and takeoff adds resistance, usually
+expressed as an <strong>equivalent length</strong> of straight duct.</p>
+<p><strong>Sizing.</strong> Duct size is chosen from the airflow and
+either a target velocity or a target friction rate, using a duct
+calculator, chart or software.</p>
+<ul>
+<li><strong>Low velocity</strong> systems run at modest velocities and
+are used in most residential and commercial work. They are quiet and use
+less fan power.</li>
+<li><strong>High velocity</strong> systems use smaller ducts at much
+higher velocity to save space. They need sound attenuation and careful
+design, and they cost more fan power.</li>
+</ul>
+<p><strong>Design methods.</strong></p>
+<ul>
+<li><strong>Equal friction:</strong> every section is sized for the same
+friction loss per unit length (for example the same pressure loss per
+100 ft or per metre). Simple and common in low velocity systems. Runs
+close to the fan may need balancing dampers to stop them taking too much
+air.</li>
+<li><strong>Static regain:</strong> each section after a branch is sized
+so that the drop in velocity (and therefore velocity pressure) is
+converted into static pressure that makes up for the friction in the
+next section. The static pressure stays nearly the same at each outlet,
+which makes balancing easier. Used in larger and high velocity
+systems.</li>
+</ul>
+<p><strong>Noise control.</strong> Noise comes from the fan, from high
+velocity, and from turbulence at fittings and dampers. Keep velocities
+sensible, especially near outlets, use lined duct or sound attenuators
+where needed, use fabric (canvas) connectors between the fan and the
+duct so vibration does not travel along the duct, and avoid dampers
+close to outlets.</p>
+</section>
+<section id="f1-outlets" class="level3">
+<h3>Air intakes and outlets</h3>
+<p><strong>Types.</strong> A <strong>grille</strong> is a cover with
+fixed or adjustable bars. A <strong>register</strong> is a grille with a
+damper behind it. A <strong>diffuser</strong> spreads the air in several
+directions, usually from a ceiling. Linear slot diffusers suit long runs
+along windows. Return grilles and outdoor air intakes collect air
+back.</p>
+<p><strong>Room air distribution.</strong> An outlet is chosen for its
+<strong>throw</strong> (how far the air travels before it slows to a set
+velocity), <strong>spread</strong> and <strong>drop</strong>. Good
+distribution mixes supply air with room air before it reaches people, so
+they feel no draft. Heating outlets work best low on outside walls under
+windows. Cooling outlets work best high, because cool air falls.</p>
+<p><strong>Balancing.</strong> Balancing sets the airflow at each outlet
+to the design value, using dampers in the branch ducts (better than
+dampers at the outlet, which make noise). Measure with a flow hood or an
+anemometer and K-factor (B5), then adjust, working from the outlets
+nearest the fan outward, and recheck.</p>
+<p><strong>K-factor.</strong> The manufacturer’s
+<strong>K-factor</strong> (or Ak factor) is the effective area of an
+outlet. Flow equals the measured face velocity times K:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>K</mi><mo>×</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">Q = K \times V</annotation></semantics></math></p>
+<div class="example box">
+<p><strong>Worked example 4: K-factor.</strong> A diffuser has a
+K-factor of 0.8 ft². The average velocity measured as the manufacturer
+specifies is 450 fpm. What is the airflow?</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>450</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">Q = 0.8 \times 450 = 360</annotation></semantics></math>
+cfm</p>
+<p><strong>Answer:</strong> 360 cfm.</p>
+</div>
+</section>
+<section id="f1-filters" class="level3">
+<h3>Air filtration and purification</h3>
+<p><strong>Purpose.</strong> Filters protect people (health and comfort)
+and protect equipment (a dirty coil loses capacity and a dirty fan loses
+airflow).</p>
+<p><strong>Contaminants.</strong> Dust, lint, pollen, mould spores,
+bacteria and viruses, smoke, and gases and odours.</p>
+<p><strong>Filters.</strong></p>
+<ul>
+<li><strong>Types:</strong> fibreglass panel filters (protect equipment,
+catch only large particles), pleated media filters, bag filters, high
+efficiency (HEPA) filters, and activated carbon filters for gases and
+odours.</li>
+<li><strong>Degrees of filtration:</strong> media filters are rated on
+the <strong>MERV</strong> scale (minimum efficiency reporting value,
+from ASHRAE Standard 52.2), from 1 (coarse) to 16 (very fine). A
+<strong>HEPA</strong> filter captures at least 99.97% of particles of
+0.3 µm.</li>
+<li><strong>Sizes of particles:</strong> measured in micrometres (µm). A
+human hair is roughly 50 to 100 µm across. Pollen is mostly in the tens
+of micrometres. Bacteria are around 1 µm. Smoke particles are below 1
+µm. The finer the particle, the higher the filter rating needed to catch
+it.</li>
+<li><strong>Principles of operation:</strong> media filters catch
+particles by straining (too big to pass), impaction (heavy particles
+cannot follow the air around a fibre), interception (particles touching
+a fibre stick) and diffusion (very small particles wander into
+fibres).</li>
+<li><strong>Maintenance:</strong> change filters on schedule or when the
+pressure drop across them reaches the limit (a differential gauge on the
+filter bank shows this). A high efficiency filter has more resistance.
+Fitting one in a system not designed for it reduces airflow.</li>
+</ul>
+<p><strong>Electronic air cleaners.</strong></p>
+<ul>
+<li><em>Operation:</em> an ionizing section gives particles an electric
+charge, then a collector section of charged plates attracts them. They
+catch fine particles with little pressure drop.</li>
+<li><em>Maintenance:</em> wash the collector cells regularly as the
+maker directs, and keep the prefilter clean.</li>
+<li><em>Troubleshooting:</em> arcing or snapping noises mean dirty or
+bent plates or a broken wire. No operation means a failed power pack, an
+open door interlock or a tripped switch. Some units produce a small
+amount of ozone.</li>
+</ul>
+<p><strong>UV air purifiers.</strong></p>
+<ul>
+<li><em>Operation:</em> ultraviolet C (UV-C) lamps, commonly at a
+wavelength of about 254 nm, damage the DNA of microorganisms. They are
+mounted to shine on the cooling coil and drain pan to stop mould and
+bacteria growing, or across the airstream.</li>
+<li><em>Maintenance:</em> lamp output falls with age even while the lamp
+still glows, so replace lamps on the maker’s schedule, and keep them
+clean.</li>
+<li><em>Troubleshooting:</em> check the ballast and lamp. Never look at
+a lit UV-C lamp: it damages eyes and skin. Units have door interlocks to
+turn them off when the cabinet is opened.</li>
+</ul>
+</section>
+<section id="f1-hx" class="level3">
+<h3>Air-to-air heat exchangers</h3>
+<p><strong>Application.</strong> Buildings need fresh outdoor air, and
+exhausting stale air throws away heat (or coolness). An air-to-air heat
+exchanger moves heat from the exhaust stream to the incoming fresh air.
+A <strong>heat recovery ventilator (HRV)</strong> recovers sensible
+heat. An <strong>energy recovery ventilator (ERV)</strong> also moves
+moisture.</p>
+<p><strong>Operation.</strong> The two streams pass through the
+exchanger without mixing (or with very little mixing). Its
+<strong>effectiveness</strong> is the fraction of the possible
+temperature change it achieves.</p>
+<p><strong>Types.</strong></p>
+<ul>
+<li><strong>Fixed plate:</strong> thin plates separate the streams. No
+moving parts. Common in residential HRVs. Cold climates need frost
+protection.</li>
+<li><strong>Heat wheel:</strong> a rotating wheel absorbs heat (and
+moisture, if desiccant coated) from one stream and gives it up to the
+other. High effectiveness, but some leakage between streams.</li>
+<li><strong>Heat pipe:</strong> sealed finned tubes containing a
+refrigerant. It evaporates at the warm end and condenses at the cool
+end, carrying heat with no pump. Streams stay completely separate.</li>
+</ul>
+<figure id="fig:f1-air-to-air">
+<img src="figs/f1-air-to-air.svg" style="width:95.0%"
+alt="Three ways to recover heat from exhaust air. Plates and heat pipes keep the streams apart. A wheel carries heat, and sometimes moisture, around on its surface." />
+<figcaption aria-hidden="true">Three ways to recover heat from exhaust
+air. Plates and heat pipes keep the streams apart. A wheel carries heat,
+and sometimes moisture, around on its surface.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 5: HRV supply temperature.</strong> Outdoor
+air is −10°C and room exhaust is 21°C. The HRV has a sensible
+effectiveness of 70%. What temperature does the fresh air reach?</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>s</mi><mi>u</mi><mi>p</mi><mi>p</mi><mi>l</mi><mi>y</mi></mrow></msub><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>0.70</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>21</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>−</mo><mn>10</mn><mo>+</mo><mn>0.70</mn><mo>×</mo><mn>31</mn><mo>=</mo><mn>11.7</mn><mi>°</mi><mi>C</mi></mrow><annotation encoding="application/x-tex">T_{supply} = -10 + 0.70 \times (21 - (-10)) = -10 + 0.70 \times 31 = 11.7°C</annotation></semantics></math></p>
+<p><strong>Answer:</strong> about 11.7°C. The heating system only has to
+warm the fresh air the rest of the way.</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Air at 24°C has a dew point of 13°C. Will a cold water pipe at 10°C
+sweat?</li>
+<li>On the chart, which direction does sensible heating move a
+point?</li>
+<li>A fan’s speed is increased by 10%. By how much do its airflow,
+pressure and power change?</li>
+<li>Why can a forward curved fan overload its motor when the duct
+resistance drops?</li>
+<li>What is the difference between equal friction and static regain duct
+design?</li>
+<li>An outlet has a K-factor of 1.2 ft² and a velocity of 300 fpm. What
+is the flow?</li>
+<li>What does a HEPA filter capture?</li>
+<li>Why should you never look at a lit UV-C lamp?</li>
+<li>What is the difference between an HRV and an ERV?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Yes, the pipe is below the dew point. 2.
+Horizontally to the right. 3. Airflow +10%, pressure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.1</mn><mn>2</mn></msup><mo>=</mo><mn>1.21</mn></mrow><annotation encoding="application/x-tex">1.1^2 = 1.21</annotation></semantics></math>
+(+21%), power
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>1.1</mn><mn>3</mn></msup><mo>=</mo><mn>1.33</mn></mrow><annotation encoding="application/x-tex">1.1^3 = 1.33</annotation></semantics></math>
+(+33%). 4. Its power rises with airflow, so less resistance means more
+air and more power. 5. Equal friction uses the same friction loss per
+length everywhere. Static regain sizes each section so the velocity
+pressure recovered makes up the friction to the next outlet, keeping
+static pressure nearly constant. 6.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>300</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">1.2 \times 300 = 360</annotation></semantics></math>
+cfm. 7. At least 99.97% of particles of 0.3 µm. 8. UV-C damages the eyes
+and skin. 9. An HRV recovers sensible heat only. An ERV also transfers
+moisture.</p>
+</details>
+</section>
+</section>
+<section id="f2" class="level2">
+<h2>F2 · Analyze refrigeration systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>use a pressure enthalpy chart to analyze a cycle and balance system
+components</li>
+<li>explain how load, evaporator, compressor and condenser performance
+interact</li>
+<li>describe single and multi-temperature systems and their valves and
+controls</li>
+<li>describe the characteristics, applications and operation of chilled
+water systems</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> component balance, balance point, load
+factor, refrigerating effect, heat of compression, coefficient of
+performance (COP), mass flow, multi-temperature system, evaporator
+pressure regulator (EPR), chiller, chilled water, two-way and three-way
+valve</p>
+</div>
+<section id="f2-balance" class="level3">
+<h3>Component balancing</h3>
+<p>A refrigeration system has no fixed pressures. Its pressures settle
+wherever the components balance each other.</p>
+<ul>
+<li><strong>Load factors.</strong> The load is the heat the system must
+remove. It changes with product, door openings, outdoor temperature and
+time of day.</li>
+<li><strong>Evaporator performance.</strong> An evaporator’s capacity
+depends on its size, airflow and the <strong>TD</strong> (box
+temperature minus evaporating temperature). A larger TD gives more
+capacity.</li>
+<li><strong>Compressor performance.</strong> A compressor’s capacity
+depends on its suction and discharge pressures. Lower suction pressure
+means thinner gas, less mass flow and <strong>less</strong> capacity.
+Higher discharge pressure also reduces capacity.</li>
+<li><strong>Condenser performance.</strong> A condenser’s capacity
+depends on its size, airflow and the difference between condensing
+temperature and ambient. A dirty condenser forces the condensing
+temperature up.</li>
+<li><strong>Performance diagrams.</strong> Manufacturers publish
+capacity curves and tables. Plot the evaporator’s capacity and the
+compressor’s capacity against suction temperature on the same graph.
+They cross at the <strong>balance point</strong>, the suction
+temperature at which the system will actually run.</li>
+</ul>
+<figure id="fig:f2-balance-point">
+<img src="figs/f2-balance-point.svg" style="width:95.0%"
+alt="The compressor’s capacity rises with suction temperature and the evaporator’s falls. The system runs where they are equal. If the evaporator is too small for the compressor, the balance point is at a low suction temperature, the box runs dry and the compressor runs inefficiently." />
+<figcaption aria-hidden="true">The compressor’s capacity rises with
+suction temperature and the evaporator’s falls. The system runs where
+they are equal. If the evaporator is too small for the compressor, the
+balance point is at a low suction temperature, the box runs dry and the
+compressor runs inefficiently.</figcaption>
+</figure>
+<p>If the components are mismatched, the balance point lands in the
+wrong place. An undersized evaporator gives a low suction temperature, a
+large TD, a dry box and poor efficiency. An oversized compressor does
+the same. That is why components are selected as a matched set (C8).</p>
+</section>
+<section id="f2-pe" class="level3">
+<h3>Plotting the cycle on a P-h chart</h3>
+<p>The pressure enthalpy chart (Level 1, F2) shows the whole cycle. Plot
+it from four points:</p>
+<ol type="1">
+<li><strong>Point 1, compressor inlet:</strong> the evaporating
+pressure, with the measured superheat.</li>
+<li><strong>Point 2, compressor outlet:</strong> the condensing
+pressure, following the constant entropy line from point 1 for ideal
+compression (real compressors end a little further right).</li>
+<li><strong>Point 3, metering device inlet:</strong> the condensing
+pressure, with the measured subcooling.</li>
+<li><strong>Point 4, evaporator inlet:</strong> straight down from point
+3, because the enthalpy does not change through the metering
+device.</li>
+</ol>
+<p>From the chart:</p>
+<ul>
+<li><strong>Refrigerating effect</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">= h_1 - h_4</annotation></semantics></math>,
+the heat each kilogram absorbs in the evaporator.</li>
+<li><strong>Heat of compression</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><annotation encoding="application/x-tex">= h_2 - h_1</annotation></semantics></math>,
+the work added by the compressor.</li>
+<li><strong>Heat rejected</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">= h_2 - h_3</annotation></semantics></math>,
+which is the two added together.</li>
+<li><strong>COP</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mfrac displaystyle="true"><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">= \dfrac{h_1 - h_4}{h_2 - h_1}</annotation></semantics></math></li>
+<li><strong>Mass flow</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mfrac displaystyle="true"><mtext mathvariant="normal">capacity</mtext><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">= \dfrac{\text{capacity}}{h_1 - h_4}</annotation></semantics></math></li>
+</ul>
+<figure id="fig:f2-pe-r404a">
+<img src="figs/f2-pe-r404a.svg" style="width:100.0%"
+alt="An R-404A freezer cycle plotted from calculated properties: −30°C evaporating, 40°C condensing, 5 K superheat and 5 K subcooling." />
+<figcaption aria-hidden="true">An R-404A freezer cycle plotted from
+calculated properties: −30°C evaporating, 40°C condensing, 5 K superheat
+and 5 K subcooling.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 6: analyzing a freezer cycle.</strong> An
+R-404A freezer system evaporates at −30°C and condenses at 40°C, with 5
+K superheat and 5 K subcooling. The required capacity is 5 kW. Using the
+property values, find the refrigerating effect, heat of compression,
+COP, mass flow and condenser load. (Ideal compression.)</p>
+<p>From the chart (CoolProp values):
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>=</mo><mn>353.6</mn></mrow><annotation encoding="application/x-tex">h_1 = 353.6</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>399.2</mn></mrow><annotation encoding="application/x-tex">h_2 = 399.2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mn>3</mn></msub><mo>=</mo><msub><mi>h</mi><mn>4</mn></msub><mo>=</mo><mn>251.8</mn></mrow><annotation encoding="application/x-tex">h_3 = h_4 = 251.8</annotation></semantics></math>
+kJ/kg. Evaporating pressure 202 kPa abs, condensing pressure 1830 kPa
+abs.</p>
+<p>Refrigerating effect:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>353.6</mn><mo>−</mo><mn>251.8</mn><mo>=</mo><mn>101.8</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ/kg</mtext></mrow><annotation encoding="application/x-tex">353.6 - 251.8 = 101.8\ \text{kJ/kg}</annotation></semantics></math><br />
+Heat of compression:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>399.2</mn><mo>−</mo><mn>353.6</mn><mo>=</mo><mn>45.6</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ/kg</mtext></mrow><annotation encoding="application/x-tex">399.2 - 353.6 = 45.6\ \text{kJ/kg}</annotation></semantics></math><br />
+COP:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>101.8</mn><mo>÷</mo><mn>45.6</mn><mo>=</mo><mn>2.23</mn></mrow><annotation encoding="application/x-tex">101.8 \div 45.6 = 2.23</annotation></semantics></math><br />
+Mass flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>÷</mo><mn>101.8</mn><mo>=</mo><mn>0.049</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kg/s</mtext></mrow><annotation encoding="application/x-tex">5 \div 101.8 = 0.049\ \text{kg/s}</annotation></semantics></math><br />
+Condenser load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.049</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>101.8</mn><mo>+</mo><mn>45.6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.049</mn><mo>×</mo><mn>147.4</mn><mo>=</mo><mn>7.24</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">0.049 \times (101.8 + 45.6) = 0.049 \times 147.4 = 7.24\ \text{kW}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> refrigerating effect about 102 kJ/kg,
+compression about 46 kJ/kg, COP about 2.2, mass flow 0.049 kg/s, and the
+condenser must reject about 7.2 kW to provide 5 kW of cooling.</p>
+</div>
+</section>
+<section id="f2-multi" class="level3">
+<h3>Multi-temperature systems</h3>
+<p><strong>Single temperature systems</strong> have one evaporator (or
+several at the same temperature) on one compressor.
+<strong>Multi-temperature systems</strong> use one compressor, or one
+rack of compressors, to serve evaporators at different temperatures,
+such as a cooler and a freezer, or the many display cases in a
+supermarket.</p>
+<p>The compressor must run at the suction pressure of the
+<strong>coldest</strong> evaporator. Without control, every evaporator
+would run at that pressure and the warmer boxes would get too cold and
+too dry.</p>
+<p><strong>Flow control valves.</strong></p>
+<ul>
+<li>An <strong>evaporator pressure regulating valve (EPR)</strong> in
+the suction line of each warmer evaporator holds that evaporator’s
+pressure at or above a set value, however low the common suction falls.
+The evaporator therefore stays at the right temperature and TD.</li>
+<li>A <strong>check valve</strong> in the suction line of the coldest
+evaporator stops warmer, higher pressure gas from the other evaporators
+flowing back into it when it is idle.</li>
+<li>Each evaporator has its own metering device and usually its own
+liquid line solenoid.</li>
+</ul>
+<figure id="fig:f2-multitemp-epr">
+<img src="figs/f2-multitemp-epr.svg" style="width:95.0%"
+alt="One compressor, two box temperatures. The EPR keeps the cooler coil from getting as cold as the freezer coil, and the check valve keeps warm gas out of the idle freezer coil." />
+<figcaption aria-hidden="true">One compressor, two box temperatures. The
+EPR keeps the cooler coil from getting as cold as the freezer coil, and
+the check valve keeps warm gas out of the idle freezer
+coil.</figcaption>
+</figure>
+<p><strong>System control.</strong> Each box has its own thermostat
+controlling its liquid line solenoid. The compressor (or rack) runs on
+suction pressure. Rack systems stage several compressors to match the
+total load (E4), and electronic case controllers often replace
+mechanical EPRs.</p>
+</section>
+<section id="f2-chilled" class="level3">
+<h3>Water chilled systems</h3>
+<p><strong>Characteristics.</strong> A <strong>chiller</strong> is a
+refrigeration system whose evaporator cools water (or a water and glycol
+mix) instead of air. The chilled water is pumped through pipes to coils
+in air handlers, fan coils or process equipment, where it absorbs heat,
+then returns to the chiller. A typical comfort cooling design supplies
+water at about 7°C and returns it about 5 K warmer (44°F supply and 54°F
+return in imperial terms), but the actual design temperatures are set by
+the engineer.</p>
+<p><strong>Applications.</strong> Large buildings, campuses, hospitals
+and industrial processes. Water carries far more heat per unit volume
+than air, so piping is much smaller than ductwork, and only water (not
+refrigerant) circulates through the building. That keeps the refrigerant
+charge in one place, in the mechanical room.</p>
+<p><strong>Operation.</strong> The chiller may be air-cooled or
+water-cooled (with a cooling tower). Its compressor may be scroll, screw
+or centrifugal. Each coil has a control valve. A <strong>two-way
+valve</strong> throttles flow through the coil, so total flow varies
+(variable flow systems with variable speed pumps). A <strong>three-way
+valve</strong> sends unused water around the coil, so total flow stays
+constant. Glycol is added where coils or piping could freeze.</p>
+<p>The heat a water loop carries is:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>q</mi><mrow><mi>k</mi><mi>W</mi></mrow></msub><mo>=</mo><mn>4.19</mn><mo>×</mo><msub><mi>Q</mi><mrow><mi>L</mi><mi>/</mi><mi>s</mi></mrow></msub><mo>×</mo><mi>Δ</mi><msub><mi>T</mi><mi>K</mi></msub><mspace width="2.0em"></mspace><msub><mi>q</mi><mrow><mi>B</mi><mi>t</mi><mi>u</mi><mi>/</mi><mi>h</mi></mrow></msub><mo>=</mo><mn>500</mn><mo>×</mo><mi>g</mi><mi>p</mi><mi>m</mi><mo>×</mo><mi>Δ</mi><msub><mi>T</mi><mrow><mi>°</mi><mi>F</mi></mrow></msub></mrow><annotation encoding="application/x-tex">q_{kW} = 4.19 \times Q_{L/s} \times \Delta T_K \qquad q_{Btu/h} = 500 \times gpm \times \Delta T_{°F}</annotation></semantics></math></p>
+<p>The 4.19 is the specific heat of water in kJ/(kg·K), with 1 L of
+water taken as 1 kg. The 500 comes from 8.33 lb per US gallon × 60 min/h
+× 1 Btu/(lb·°F). Glycol mixtures carry less heat per litre, so the
+constants are smaller for them.</p>
+<figure id="fig:f2-chilled-water">
+<img src="figs/f2-chilled-water.svg" style="width:95.0%"
+alt="A chilled water loop. The chiller cools the water, the pump moves it to coils in the building, and the control valves at each coil decide how much water each one gets." />
+<figcaption aria-hidden="true">A chilled water loop. The chiller cools
+the water, the pump moves it to coils in the building, and the control
+valves at each coil decide how much water each one gets.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 7: chilled water capacity.</strong> A loop
+circulates 10 L/s of water with a 5 K rise across the coils. How much
+cooling is it delivering? In imperial: 100 US gpm with a 10°F rise?</p>
+<p>Metric:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.19</mn><mo>×</mo><mn>10</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>209.5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">4.19 \times 10 \times 5 = 209.5\ \text{kW}</annotation></semantics></math><br />
+Imperial:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>100</mn><mo>×</mo><mn>10</mn><mo>=</mo><mn>500</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">Btu/h</mtext></mrow><annotation encoding="application/x-tex">500 \times 100 \times 10 = 500\,000\ \text{Btu/h}</annotation></semantics></math>,
+which is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>12</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>41.7</mn></mrow><annotation encoding="application/x-tex">500\,000 \div 12\,000 = 41.7</annotation></semantics></math>
+tons</p>
+<p><strong>Answer:</strong> about 210 kW, and 500 000 Btu/h (41.7
+tons).</p>
+</div>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What happens to compressor capacity as suction pressure falls?</li>
+<li>What is the balance point?</li>
+<li>What happens to the box humidity if the evaporator is too small for
+the compressor?</li>
+<li>Write the formula for COP from P-h chart enthalpies.</li>
+<li>A system has a refrigerating effect of 150 kJ/kg and must provide 12
+kW. What is the mass flow?</li>
+<li>Why does a multi-temperature system need an EPR on the warmer
+evaporator?</li>
+<li>Why is a check valve fitted in the suction line of the coldest
+evaporator?</li>
+<li>A chilled water coil has 4 L/s flowing and a 6 K rise. What is its
+load?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. It falls, because the gas is thinner and
+less mass is pumped. 2. The suction temperature at which compressor
+capacity equals evaporator capacity, where the system actually runs. 3.
+It falls: the balance point is at a low suction temperature, the TD is
+large and the coil removes too much moisture. 4.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">COP = (h_1 - h_4) \div (h_2 - h_1)</annotation></semantics></math>.
+5.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>÷</mo><mn>150</mn><mo>=</mo><mn>0.08</mn></mrow><annotation encoding="application/x-tex">12 \div 150 = 0.08</annotation></semantics></math>
+kg/s. 6. To stop that evaporator going down to the common low suction
+pressure, which would make it too cold and dry. 7. To stop warmer gas
+from the other evaporators flowing back into it. 8.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.19</mn><mo>×</mo><mn>4</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>100.6</mn></mrow><annotation encoding="application/x-tex">4.19 \times 4 \times 6 = 100.6</annotation></semantics></math>
+kW.</p>
+</details>
+</section>
+</section>
+<section id="f3" class="level2">
+<h2>F3 · Apply food storage theory</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe food preservation, the causes of spoilage and how
+refrigeration prevents it</li>
+<li>describe storage life and product safety</li>
+<li>describe the storage requirements of fresh food and fresh meat, and
+insulation for cold rooms</li>
+<li>describe the methods of freezing and the properties of foods that
+affect them</li>
+<li>calculate a cooler or freezer load</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> spoilage, microorganism, enzyme,
+oxidation, dehydration, ethylene, respiration, storage life, danger
+zone, chilling injury, quick freezing, sharp freezing, immersion
+freezing, contact freezing, freezing point, transmission load, air
+change load, product load, miscellaneous load, run time</p>
+</div>
+<section id="f3-why" class="level3">
+<h3>Why we refrigerate food</h3>
+<p><strong>Applications.</strong> Refrigeration keeps food safe and
+saleable from harvest or slaughter to the table: in field coolers and
+packing houses, cold storage warehouses, trucks and containers,
+supermarket coolers, freezers and display cases, and restaurant walk-ins
+and reach-ins. Each application has its own temperature, humidity and
+air movement needs.</p>
+<p><strong>Causes of spoilage.</strong></p>
+<ul>
+<li><strong>Microorganisms:</strong> bacteria, yeasts and moulds grow on
+food, causing spoilage and, with some bacteria, food poisoning. They
+multiply fastest at warm temperatures.</li>
+<li><strong>Enzymes:</strong> natural chemicals in the food keep working
+after harvest, softening and ripening it and changing colour and
+flavour.</li>
+<li><strong>Respiration and ripening:</strong> fruits and vegetables are
+still alive and breathing. They give off heat (the <strong>heat of
+respiration</strong>) and some give off <strong>ethylene</strong>, a gas
+that speeds ripening in nearby produce.</li>
+<li><strong>Oxidation:</strong> oxygen reacts with fats (rancidity) and
+colours.</li>
+<li><strong>Dehydration:</strong> food loses water to dry air, wilts,
+loses weight and, in a freezer, gets <strong>freezer burn</strong>.</li>
+</ul>
+<p><strong>Spoilage prevention.</strong> Low temperature slows all of
+these. Correct <strong>humidity</strong> stops dehydration without
+encouraging mould. Gentle, even <strong>air circulation</strong> removes
+heat without drying the product. Sanitation, packaging, and keeping
+incompatible products apart (for example ethylene producers away from
+sensitive produce) all help.</p>
+<p><strong>Storage life.</strong> Every product has a storage life at
+given conditions. Lower temperature extends it, but only down to the
+product’s limits: some fresh produce suffers <strong>chilling
+injury</strong> if it is kept too cold. Storage tables (from ASHRAE and
+from food agencies) list recommended temperatures, humidities and
+approximate storage lives.</p>
+<p><strong>Product safety.</strong> Health Canada advises keeping cold
+food at 4°C (40°F) or colder and frozen food at −18°C (0°F) or colder.
+Between 4°C and 60°C (40°F and 140°F) is the <strong>danger
+zone</strong>, where bacteria multiply quickly. A refrigeration failure
+that lets product sit in the danger zone is a food safety problem, not
+just an equipment problem. Product that has been in the danger zone too
+long must be assessed by the owner or a health inspector, not by the
+mechanic.</p>
+</section>
+<section id="f3-storage" class="level3">
+<h3>Storage requirements</h3>
+<p><strong>Fresh food: classification by storage requirements.</strong>
+Fresh produce falls into broad groups:</p>
+<ul>
+<li>Most vegetables and many fruits keep best just above freezing with
+high humidity (around 90 to 95% RH), to stop wilting.</li>
+<li>Chilling-sensitive produce (for example bananas, tomatoes, cucumbers
+and some tropical fruits) must be kept warmer, often around 10 to 13°C,
+or it is damaged.</li>
+<li>Some products (for example onions and garlic) prefer dry
+storage.</li>
+</ul>
+<p><strong>Fresh food: properties of food products.</strong> The
+properties that matter for refrigeration are the <strong>freezing
+point</strong> (just below 0°C for most fresh food, because of dissolved
+sugars and salts), the <strong>specific heat</strong> above and below
+freezing, the <strong>latent heat</strong> of freezing (higher for foods
+with more water), and the heat of respiration for produce. Tables give
+these for each product.</p>
+<p><strong>Fresh meat: storage requirements.</strong> Fresh meat is kept
+just above its freezing point, roughly −1 to 2°C, at fairly high
+humidity (around 85 to 90% RH) to limit shrinkage, with gentle air
+movement. Carcasses are first chilled quickly to remove body heat.</p>
+<p><strong>Fresh meat: display storage.</strong> Display cases keep meat
+cold while it is on show. They have lights and open fronts, so they
+carry heavy loads, and the product surface can dry and discolour.
+Product should be rotated and the case kept at its design temperature,
+not overloaded past its load line.</p>
+<p><strong>Insulation requirements.</strong> Coolers and freezers are
+built of insulated panels, usually foamed polyurethane between metal
+skins. Freezers need thicker insulation or better insulating panels than
+coolers for the same heat gain, because the temperature difference is
+larger. The warm side of the insulation must have a continuous
+<strong>vapour barrier</strong>, because water vapour driven into the
+insulation condenses or freezes and destroys its value. A freezer built
+on a slab needs an insulated floor, and where the ground beneath could
+freeze, a way to keep it from freezing (for example a heated or
+ventilated sub-floor), or frost heave will lift the floor. Door gaskets,
+heated door frames on freezers, and strip curtains or air curtains
+reduce infiltration.</p>
+</section>
+<section id="f3-freezing" class="level3">
+<h3>Methods of freezing</h3>
+<p>How fast food is frozen affects its quality. Slow freezing grows
+large ice crystals that damage cells, so the thawed food leaks juice and
+loses texture. Fast freezing grows small crystals.</p>
+<ul>
+<li><strong>Quick freezing:</strong> freezing rapidly by any means, for
+example blast freezers that drive very cold air at high velocity over
+the product. Gives the best quality.</li>
+<li><strong>Sharp freezing:</strong> freezing in a cold room with little
+air movement. Simple but slow, used mainly for large items such as
+carcasses.</li>
+<li><strong>Immersion freezing:</strong> immersing the packaged product
+in a very cold liquid (brine, glycol, or a cryogenic liquid such as
+liquid nitrogen). Very fast heat transfer.</li>
+<li><strong>Contact freezing:</strong> pressing the product between
+metal plates cooled by refrigerant (a plate freezer). Fast, used for
+flat packages and blocks.</li>
+</ul>
+<p><strong>Properties of food products.</strong></p>
+<ul>
+<li><strong>Freezing temperatures:</strong> most foods begin to freeze a
+little below 0°C, typically between about −1 and −3°C, because of
+dissolved substances.</li>
+<li><strong>Storage temperatures:</strong> frozen foods are stored at
+−18°C (0°F) or colder. Colder storage gives longer life.</li>
+<li><strong>Life of frozen foods:</strong> months rather than days. It
+varies by product, packaging and temperature. Fatty foods have shorter
+frozen life because fats oxidize. Temperature swings shorten storage
+life and cause freezer burn and frost inside packages.</li>
+</ul>
+</section>
+<section id="f3-loads" class="level3">
+<h3>Calculating cooler and freezer loads</h3>
+<p>A box load is the heat that must be removed in 24 hours. It has four
+parts:</p>
+<ul>
+<li><strong>Transmission load:</strong> heat conducted through walls,
+ceiling and floor,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mi>U</mi><mo>×</mo><mi>A</mi><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q = U \times A \times \Delta T</annotation></semantics></math>
+for each surface (B8), plus solar gain on outdoor walls and roofs.</li>
+<li><strong>Air change (infiltration) load:</strong> warm, moist air
+that enters when doors open must be cooled and dried. Busy doors make
+this a large part of a small walk-in’s load.</li>
+<li><strong>Product load:</strong> the heat to cool the product from its
+entering temperature, plus (for freezing) the latent heat of freezing
+and the heat to cool it below its freezing point, plus the heat of
+respiration of produce.</li>
+<li><strong>Miscellaneous (supplementary) loads:</strong> people working
+in the box, lights, evaporator fan motors, defrost heaters,
+forklifts.</li>
+</ul>
+<figure id="fig:f3-box-load">
+<img src="figs/f3-box-load.svg" style="width:95.0%"
+alt="The four parts of a box load. Add them for 24 hours, then divide by the hours the system can run." />
+<figcaption aria-hidden="true">The four parts of a box load. Add them
+for 24 hours, then divide by the hours the system can run.</figcaption>
+</figure>
+<p>For a product being frozen, the product load has three steps:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>a</mi><mi>b</mi><mi>o</mi><mi>v</mi><mi>e</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>h</mi><mrow><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow></msub><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>b</mi><mi>e</mi><mi>l</mi><mi>o</mi><mi>w</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q = m\,c_{above}\,(T_{in} - T_{freeze}) + m\,h_{latent} + m\,c_{below}\,(T_{freeze} - T_{final})</annotation></semantics></math></p>
+<div class="example box">
+<p><strong>Worked example 8: freezer load.</strong> A freezer receives
+1000 kg of beef a day at 5°C and must bring it to −18°C. Example product
+properties: freezing point −2°C, specific heat 3.1 kJ/(kg·K) above
+freezing and 1.7 kJ/(kg·K) below, latent heat 230 kJ/kg. The box’s other
+loads for 24 hours are: transmission 600 W continuously, air change 40
+000 kJ, miscellaneous 30 000 kJ. The system is designed to run 18 hours
+a day to allow for defrost. What capacity is needed? (Example values.
+Use published product tables for real jobs.)</p>
+<p>Step 1. Cool to freezing:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>3.1</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>5</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>21</mn><mspace width="0.167em"></mspace><mn>700</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">1000 \times 3.1 \times (5 - (-2)) = 21\,700\ \text{kJ}</annotation></semantics></math><br />
+Step 2. Freeze:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>230</mn><mo>=</mo><mn>230</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">1000 \times 230 = 230\,000\ \text{kJ}</annotation></semantics></math><br />
+Step 3. Cool below freezing:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1000</mn><mo>×</mo><mn>1.7</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>2</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>18</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>27</mn><mspace width="0.167em"></mspace><mn>200</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">1000 \times 1.7 \times (-2 - (-18)) = 27\,200\ \text{kJ}</annotation></semantics></math><br />
+Step 4. Product total:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>278</mn><mspace width="0.167em"></mspace><mn>900</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">278\,900\ \text{kJ}</annotation></semantics></math><br />
+Step 5. Transmission:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.6</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext><mo>×</mo><mn>86</mn><mspace width="0.167em"></mspace><mn>400</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext><mo>=</mo><mn>51</mn><mspace width="0.167em"></mspace><mn>840</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">0.6\ \text{kW} \times 86\,400\ \text{s} = 51\,840\ \text{kJ}</annotation></semantics></math><br />
+Step 6. Total 24-hour load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>278</mn><mspace width="0.167em"></mspace><mn>900</mn><mo>+</mo><mn>51</mn><mspace width="0.167em"></mspace><mn>840</mn><mo>+</mo><mn>40</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>+</mo><mn>30</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>=</mo><mn>400</mn><mspace width="0.167em"></mspace><mn>740</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kJ</mtext></mrow><annotation encoding="application/x-tex">278\,900 + 51\,840 + 40\,000 + 30\,000 = 400\,740\ \text{kJ}</annotation></semantics></math><br />
+Step 7. Capacity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mspace width="0.167em"></mspace><mn>740</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>18</mn><mo>×</mo><mn>3600</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>6.18</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">400\,740 \div (18 \times 3600) = 6.18\ \text{kW}</annotation></semantics></math></p>
+<p><strong>Answer:</strong> about 6.2 kW of refrigeration capacity at
+the freezer’s design conditions. Note that the latent heat of freezing
+is by far the largest part of the product load.</p>
+</div>
+<p><strong>Run time.</strong> The 24-hour load is divided by the hours
+the system is expected to run, not by 24, because the system must have
+time off for defrost and spare capacity for peak periods. A common
+practice is about 16 hours of run time for coolers using off-cycle
+defrost and about 18 to 20 hours for freezers with electric or hot gas
+defrost. Use the method your company or the equipment manufacturer’s
+load calculation guide specifies. Manufacturers’ quick-select tables and
+software (B8) do this calculation, but you should be able to check it by
+hand.</p>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Name four causes of food spoilage.</li>
+<li>What temperature range is the food safety danger zone?</li>
+<li>Why are bananas not stored with lettuce at 1°C?</li>
+<li>Why must a freezer’s vapour barrier be on the warm side of the
+insulation?</li>
+<li>Which freezes faster and gives better quality: sharp freezing or
+quick freezing? Why?</li>
+<li>Name the four parts of a box load.</li>
+<li>500 kg of product enters at 10°C and is cooled to 2°C. Its specific
+heat is 3.6 kJ/(kg·K). What is the product load?</li>
+<li>A cooler’s 24-hour load is 172 800 kJ and it runs 16 hours a day.
+What capacity is needed?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Any four of: microorganisms, enzymes,
+respiration and ripening, oxidation, dehydration. 2. 4°C to 60°C (40°F
+to 140°F). 3. Bananas suffer chilling injury at that temperature, and
+they give off ethylene that ripens other produce. 4. Water vapour moves
+from warm to cold. A barrier on the warm side stops it entering the
+insulation, where it would condense or freeze. 5. Quick freezing. It
+forms small ice crystals that do less damage to the cells. 6.
+Transmission, air change, product and miscellaneous. 7.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>500</mn><mo>×</mo><mn>3.6</mn><mo>×</mo><mn>8</mn><mo>=</mo><mn>14</mn><mspace width="0.167em"></mspace><mn>400</mn></mrow><annotation encoding="application/x-tex">500 \times 3.6 \times 8 = 14\,400</annotation></semantics></math>
+kJ. 8.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>172</mn><mspace width="0.167em"></mspace><mn>800</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>16</mn><mo>×</mo><mn>3600</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3.0</mn></mrow><annotation encoding="application/x-tex">172\,800 \div (16 \times 3600) = 3.0</annotation></semantics></math>
+kW.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Practise reading the psychrometric chart
+(dew point, wet bulb, RH, humidity ratio, enthalpy) and identifying
+processes. Know the fan laws (Q with N, P with N², power with N³),
+forward versus backward curved fans, equal friction versus static
+regain, K-factor, MERV and HEPA, and HRV versus ERV. For F2 know the
+balance point, how to read refrigerating effect, compression heat and
+COP from a P-h chart, the EPR and check valve in multi-temperature
+systems, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>4.19</mn><mo>×</mo><mi>L</mi><mi>/</mi><mi>s</mi><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">q = 4.19 \times L/s \times \Delta T</annotation></semantics></math>.
+For F3 know the causes of spoilage, the danger zone, freezing methods,
+the four parts of a box load and why the load is divided by run
+time.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-e.html">← Line E · Apply electrical concepts</a><span></span><a class="btn" href="line-g.html">Line G · Plan refrigeration and air conditioning installations →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>
