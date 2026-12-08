@@ -437,3 +437,65 @@ vibration isolation	Fabric connectors or mounts that stop equipment vibration re
 water treatment	Chemical or filter treatment of system water to control corrosion, scale and oxygen.
 zero governor	A regulator that holds its outlet at atmospheric pressure.
 zoning	Dividing a heating or cooling system into areas each with its own control.
+0-10 VDC	An analog control signal that varies from 0 to 10 volts DC across the range of the measured or controlled value.
+4-20 mA	The standard analog current signal for instruments, with 4 mA at the bottom of the range and 20 mA at the top.
+Brix	A refractometer scale, originally for sugar content, also used on glycol refractometers.
+Class 2 circuit	A low-energy control circuit supplied by a listed Class 2 source, with its own wiring rules.
+Cv	The flow coefficient of a valve in US units: the flow in US gpm at a pressure drop of 1 psi.
+I/P transducer	A device that converts an electric current signal to a pneumatic pressure signal.
+Kv	The flow coefficient of a valve in metric units: the flow in m³/h at a pressure drop of 1 bar.
+balancing valve	A valve with a calibrated opening and pressure test ports, used to set the flow in a branch.
+belt deflection	The distance a belt is pushed down at the middle of its span when checking its tension.
+branch pressure	The output air pressure from a pneumatic controller to its controlled device.
+brine	A solution of salt in water used as a secondary refrigerant.
+burst protection	A glycol concentration that lets the fluid turn to slush without expanding enough to split pipes.
+calibration	Comparing an instrument with a reference and adjusting it so its reading is correct.
+charging chart	The manufacturer's chart giving the target superheat or subcooling for the operating conditions.
+circuit setter	A balancing valve with a calibrated setting and pressure ports.
+commissioning	The process of checking, starting, adjusting and documenting a system so it works as designed.
+condenser temperature split	The difference between the condensing temperature and the air entering the condenser.
+control system	The sensors, controllers, actuators and wiring that operate equipment automatically.
+current imbalance	The largest deviation of the three phase currents from their average, as a percentage of the average.
+damper pre-check	Checking that dampers move freely and are in the right position before the fans start.
+differential	The gap between the on and off points of an on-off control.
+dipswitch	A small switch on a circuit board used to set options such as airflow or timing.
+eutectic plate	A sealed tank of solution that freezes at a chosen temperature, used to hold a refrigerated box cold.
+eutectic point	The concentration of a solution with the lowest freezing point, and that freezing point.
+evaporator temperature difference	The difference between the return air and supply air temperatures across the evaporator coil.
+fan drive	The motor, sheaves and belt that turn a belt-driven fan.
+flow coefficient	A number that relates the flow through a valve to the pressure drop across it.
+flow switch	A switch that proves flow of air or water before equipment is allowed to run.
+freeze stat	A low-temperature safety control that protects a coil from freezing.
+high pressure cut-out	A safety control that stops the compressor if the discharge pressure rises too high.
+hold-down bolts	Bolts that secure a compressor to its mounts, often tightened for shipping.
+holding charge	A small charge of refrigerant or dry nitrogen in a unit to keep air and moisture out in shipping.
+hydrometer	A float instrument that measures the specific gravity of a liquid.
+low pressure cut-out	A safety control that stops the compressor if the suction pressure falls too low.
+main air	The compressed air supply to pneumatic controllers.
+minimum outdoor air	The least outdoor air a unit must bring in while the building is occupied.
+negative sequence voltage	The part of an unbalanced three-phase supply that sets up a field rotating against the motor.
+phase rotation	The order in which the three phases reach their peaks, which sets a three-phase motor's direction.
+phase rotation meter	An instrument that shows the phase sequence of a three-phase supply.
+pitch diameter	The effective diameter of a sheave where the belt rides, used to calculate speeds.
+pneumatic signal	A control signal carried as air pressure, standard range 20 to 100 kPa (3 to 15 psig).
+point list	A list of every input and output point in a control system with its name, type and range.
+point-to-point check	Following each control wire from device to controller against the wiring diagram and point list.
+pre-start-up checklist	The list of checks made before a system is energized for the first time.
+rated load amps	The current a compressor motor draws at its rated load conditions.
+rated voltage	The voltage on a nameplate that equipment is designed to operate at.
+refractive index	How much a liquid bends light, which changes with its concentration.
+refractometer	An instrument that measures refractive index to give the concentration or freeze point of a fluid.
+safety control	A control that stops equipment to protect people or the equipment from an unsafe condition.
+secondary refrigerant	A fluid such as glycol or brine that carries heat between the refrigeration system and the load.
+sheave	A grooved pulley for a V-belt.
+sheave alignment	Setting the motor and fan sheaves in line so the belt runs straight.
+shipping bolts	Bolts or brackets that hold a compressor or fan rigid for shipping and are loosened or removed at start-up.
+start-up	The first energizing and running of a system, with its checks and adjustments.
+subcooling	The temperature of a liquid below its saturation (bubble) temperature at the same pressure.
+superheat	The temperature of a vapour above its saturation (dew) temperature at the same pressure.
+transformer primary tap	One of several primary connections on a transformer, chosen to match the supply voltage.
+transformer secondary	The output winding of a transformer.
+two-point calibration	Calibrating an instrument at the low and high ends of its range.
+utilization voltage	The voltage at the terminals of the equipment using it.
+volt-ampere	The unit of apparent power, used to rate transformers.
+voltage imbalance	The largest deviation of the three line voltages from their average, as a percentage of the average.

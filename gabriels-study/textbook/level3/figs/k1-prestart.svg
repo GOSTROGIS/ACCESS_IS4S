@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Pre-start-up checks on a packaged rooftop unit</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Pre-start-up checklist: packaged rooftop unit</text>
+<rect x="150" y="90" width="420" height="230" rx="4" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<rect x="160" y="100" width="130" height="100" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="225" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">control box</text>
+<rect x="175" y="128" width="46" height="30" rx="2" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="198" y="147" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#1A1512">XFMR</text>
+<text x="198" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#D2181F">208 / 240 tap</text>
+<rect x="232" y="128" width="46" height="30" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="255" y="147" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#1A1512">board</text>
+<text x="255" y="172" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">dipswitches</text>
+<rect x="300" y="100" width="120" height="100" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">compressor</text>
+<circle cx="360" cy="160" r="26" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<rect x="324" y="186" width="12" height="8" rx="1" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<rect x="384" y="186" width="12" height="8" rx="1" fill="#FFBC00" stroke="#1A1512" stroke-width="2"/>
+<text x="360" y="212" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#D2181F">shipping bolts relaxed</text>
+<rect x="430" y="100" width="130" height="100" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="495" y="118" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">blower and drive</text>
+<circle cx="470" cy="160" r="22" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<circle cx="535" cy="165" r="10" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<line x1="470" y1="138" x2="535" y2="155" stroke="#1A1512" stroke-width="2"/>
+<line x1="470" y1="182" x2="535" y2="175" stroke="#1A1512" stroke-width="2"/>
+<text x="495" y="212" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">belt, pulleys, alignment</text>
+<rect x="160" y="230" width="200" height="80" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="260" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">evaporator coil and pan</text>
+<rect x="172" y="262" width="30" height="38" rx="1" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="225" y="285" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">filter</text>
+<rect x="370" y="230" width="190" height="80" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="465" y="248" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">outdoor air damper</text>
+<line x1="390" y1="265" x2="404" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="415" y1="265" x2="429" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="440" y1="265" x2="454" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="465" y1="265" x2="479" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="490" y1="265" x2="504" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="515" y1="265" x2="529" y2="290" stroke="#1A1512" stroke-width="3"/>
+<line x1="540" y1="265" x2="554" y2="290" stroke="#1A1512" stroke-width="3"/>
+<text x="465" y="303" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">damper pre-check</text>
+<path d="M 300 320 L 300 350 Q 300 365 315 365 Q 330 365 330 350 L 330 340 L 360 345" stroke="#16338C" stroke-width="4" fill="none"/>
+<text x="315" y="385" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#16338C">trap primed</text>
+<line x1="360" y1="345" x2="420" y2="355" stroke="#16338C" stroke-width="2" marker-end="url(#arr16338C)"/>
+<text x="470" y="360" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#16338C">drain sloped</text>
+<rect x="40" y="150" width="70" height="90" rx="2" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<text x="75" y="170" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">disconnect</text>
+<line x1="110" y1="195" x2="150" y2="195" stroke="#1A1512" stroke-width="3"/>
+<text x="75" y="200" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">L1-L2</text>
+<text x="75" y="214" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">L2-L3</text>
+<text x="75" y="228" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">L1-L3</text>
+<text x="75" y="262" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#D2181F">voltage vs</text>
+<text x="75" y="276" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#D2181F">nameplate</text>
+<rect x="580" y="60" width="135" height="300" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="647" y="78" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">also check</text>
+<path d="M 586 100 L 591 105 L 599 94" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="104" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Test equipment</text>
+<text x="604" y="116" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">rated and calibrated</text>
+<path d="M 586 130 L 591 135 L 599 124" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="134" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Voltage at</text>
+<text x="604" y="146" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">disconnect vs rating</text>
+<path d="M 586 160 L 591 165 L 599 154" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="164" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Connections tight,</text>
+<text x="604" y="176" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">wire and OCPD sized</text>
+<path d="M 586 190 L 591 195 L 599 184" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="194" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Holding charge</text>
+<text x="604" y="206" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">present</text>
+<path d="M 586 220 L 591 225 L 599 214" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="224" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Crankcase heater,</text>
+<text x="604" y="236" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">oil level</text>
+<path d="M 586 250 L 591 255 L 599 244" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="254" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Packaging and</text>
+<text x="604" y="266" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">manuals removed</text>
+<path d="M 586 280 L 591 285 L 599 274" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="284" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Thermostat set</text>
+<text x="604" y="296" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">up, battery in</text>
+<path d="M 586 310 L 591 315 L 599 304" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="314" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Schematics, labels,</text>
+<text x="604" y="326" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">permits</text>
+<path d="M 586 340 L 591 345 L 599 334" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="604" y="344" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">Sequence of</text>
+<text x="604" y="356" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#625D58">operation read</text>
+<text x="40" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">The manufacturer's start-up sheet is the controlling checklist. Do not energize until every item is done.</text>
+<text x="40" y="440" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">A 208 V supply on the 240 V transformer tap gives only 20.8 V of control voltage (worked example 9).</text>
+</svg>

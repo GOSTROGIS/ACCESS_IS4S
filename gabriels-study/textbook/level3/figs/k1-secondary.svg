@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Balancing valve, belt drive set-up and glycol refractometer check</title><defs><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Setting up the secondary system</text>
+<rect x="20" y="50" width="220" height="330" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="130" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Balancing valve (ex. 7)</text>
+<line x1="30" y1="200" x2="230" y2="200" stroke="#16338C" stroke-width="14"/>
+<polygon points="100,180 160,220 160,180 100,220" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<rect x="124" y="130" width="12" height="50" rx="1" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<circle cx="130" cy="125" r="16" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="130" y="108" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#1A1512">setting: Kv 4.0</text>
+<rect x="85" y="208" width="10" height="22" rx="1" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<rect x="165" y="208" width="10" height="22" rx="1" fill="#D2181F" stroke="#1A1512" stroke-width="2"/>
+<line x1="90" y1="230" x2="90" y2="260" stroke="#1A1512" stroke-width="2"/>
+<line x1="170" y1="230" x2="170" y2="260" stroke="#1A1512" stroke-width="2"/>
+<rect x="80" y="260" width="100" height="36" rx="3" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="130" y="283" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">12 kPa</text>
+<text x="130" y="316" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">Q = Kv x sqrt(dP in bar)</text>
+<text x="130" y="336" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#625D58">4.0 x sqrt(0.12)</text>
+<text x="130" y="358" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">1.39 m3/h = 0.385 L/s</text>
+<rect x="250" y="50" width="220" height="330" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Belt drive (ex. 6)</text>
+<circle cx="300" cy="160" r="22" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="300" y="200" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">motor</text>
+<text x="300" y="214" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">4.0 in, 1740 rpm</text>
+<circle cx="420" cy="160" r="48" fill="#CFC8C1" stroke="#1A1512" stroke-width="2"/>
+<text x="420" y="228" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">fan</text>
+<text x="420" y="242" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">9.0 in, 773 rpm</text>
+<line x1="300" y1="138" x2="420" y2="112" stroke="#1A1512" stroke-width="3"/>
+<line x1="300" y1="182" x2="420" y2="208" stroke="#1A1512" stroke-width="3"/>
+<line x1="360" y1="95" x2="360" y2="120" stroke="#D2181F" stroke-width="2" marker-end="url(#arrD2181F)"/>
+<text x="360" y="90" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#D2181F">force</text>
+<text x="360" y="270" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">span 24 in</text>
+<text x="360" y="288" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">deflect 1/64 in per in</text>
+<text x="360" y="306" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">= 3/8 in (9.5 mm)</text>
+<line x1="275" y1="335" x2="455" y2="335" stroke="#FFBC00" stroke-width="3"/>
+<text x="365" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">straightedge touches both sheave faces</text>
+<rect x="480" y="50" width="220" height="330" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="590" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Glycol check (ex. 8)</text>
+<circle cx="590" cy="175" r="76" fill="#FFFFFF" stroke="#1A1512" stroke-width="2"/>
+<path d="M 520 175 A 70 70 0 0 1 660 175 L 520 175 Z" stroke="none" stroke-width="2" fill="#F7F4F1"/>
+<line x1="560" y1="125" x2="575" y2="125" stroke="#1A1512" stroke-width="2"/>
+<text x="556" y="129" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">20%</text>
+<text x="580" y="129" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">-7.1 °C</text>
+<line x1="560" y1="153" x2="575" y2="153" stroke="#1A1512" stroke-width="2"/>
+<text x="556" y="157" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">29.4%</text>
+<text x="580" y="157" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">-12.7 °C</text>
+<line x1="560" y1="181" x2="575" y2="181" stroke="#1A1512" stroke-width="2"/>
+<text x="556" y="185" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">39.6%</text>
+<text x="580" y="185" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">-21.1 °C</text>
+<line x1="560" y1="209" x2="575" y2="209" stroke="#1A1512" stroke-width="2"/>
+<text x="556" y="213" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">49.9%</text>
+<text x="580" y="213" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" font-weight="normal" fill="#1A1512">-33.5 °C</text>
+<line x1="530" y1="175" x2="650" y2="175" stroke="#16338C" stroke-width="2"/>
+<text x="590" y="268" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">reads 29.4 % vol, -12.7 °C</text>
+<text x="590" y="288" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">need -21 °C: 39.6 % vol</text>
+<text x="590" y="312" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">drain and add</text>
+<text x="590" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#16338C">400 x 10.2 / 70.6 = 57.8 L</text>
+<text x="590" y="358" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">Dow DOWFROST data</text>
+<text x="40" y="410" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Brine eutectic points: sodium chloride about 23.3 % at about -21 °C, calcium chloride about 29.8 % at about -51 °C.</text>
+<text x="40" y="430" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#625D58">Past the eutectic concentration the freeze point rises again. Set glycol at least 3 °C below the coldest fluid temperature.</text>
+<text x="40" y="452" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">Example values. Use the valve chart, the belt table and the fluid supplier's table on the job.</text>
+</svg>

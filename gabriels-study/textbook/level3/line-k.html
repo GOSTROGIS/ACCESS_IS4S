@@ -1,0 +1,1482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Line K · Commission systems · RAC Mechanic Level 3 textbook · Gabriel’s Study</title>
+<link rel="icon" href="../../../brand/is4s-badge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../brand/site.css">
+<link rel="stylesheet" href="../../../brand/access-project.css">
+<link rel="stylesheet" href="../textbook.css">
+<link rel="stylesheet" href="../3d/tb3d.css">
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.min.js", "three/addons/": "../vendor/three/addons/" } }</script>
+<script type="module">import { upgradePage } from '../3d/tb3d.js'; upgradePage();</script>
+<script src="../vendor/calc-kit.js" defer></script>
+<script src="../calc/live.js" defer></script>
+</head>
+<body class="textbook">
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a href="../../../index.html"><img class="lockup" src="../../../brand/is4s-badge.svg" alt="ACCESS Indigenous Skills4Success" width="92" height="84"></a>
+    <div class="head-text">
+      <p class="crumb"><a href="../../index.html?lv=3">← Gabriel’s Study, Level 3</a> · <a href="index.html">Textbook contents</a></p>
+      <p class="eyebrow">Refrigeration and Air Conditioning Mechanic · Level 3 textbook</p>
+      <h1>Line K · Commission systems</h1>
+    </div>
+  </div>
+</header>
+<div class="wrap tb-layout">
+<nav class="tb-toc" aria-label="In this chapter"><p class="tb-toc-h">Line K · Commission systems</p><ol></ol><p><a href="index.html">All chapters</a></p></nav>
+<main class="tb-main">
+<section id="line-k" class="level1">
+<h1>Line K · Commission systems</h1>
+<p>Commissioning is the bridge between an installed system and a working
+one. The equipment is set, the piping is tested, the wiring is landed,
+and now someone has to prove that it all runs the way the designer and
+the manufacturer intended. Line K covers that work for two kinds of
+system: the HVAC/R system itself (K1), and the control system that runs
+it (K2). Line K is all theory at Level 3, and it carries 10 questions on
+the exam (6 for K1 and 4 for K2).</p>
+<p>Commissioning follows the same pattern every time:</p>
+<ol type="1">
+<li><strong>Check before power.</strong> Walk the installation with a
+checklist. Confirm that everything the start-up depends on is in place,
+and that nothing left over from shipping will damage the equipment when
+it starts.</li>
+<li><strong>Start and measure.</strong> Energize, watch the first
+minutes closely, and take a full set of readings: voltages, currents,
+rotation, pressures, temperatures, superheat, subcooling, airflow and
+water flow.</li>
+<li><strong>Adjust.</strong> Set the charge, the controls, the secondary
+system and the balancing to the manufacturer’s specifications and the
+design.</li>
+<li><strong>Document.</strong> Record what you found and what you set,
+so the next technician has a baseline to compare against.</li>
+</ol>
+<p>The manufacturer’s start-up sheet is the controlling document for
+each piece of equipment. Where this chapter gives a typical value, it is
+a typical value only. The installation and start-up instructions, the
+nameplate and the design documents always govern.</p>
+<section id="k1" class="level2">
+<h2>K1 · Commission HVAC/R systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the pre-start-up checklist for HVAC/R equipment</li>
+<li>describe how to perform a system start-up</li>
+<li>calculate voltage imbalance and current imbalance</li>
+<li>check superheat, subcooling and temperature differences and adjust
+the charge</li>
+<li>describe how to set up secondary system components, including
+balancing valves, pumps, fans and flow controls</li>
+<li>describe the eutectic test for secondary fluids, using a
+refractometer and specific gravity</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> commissioning, start-up, pre-start-up
+checklist, start-up sheet, rated voltage, utilization voltage, voltage
+imbalance, current imbalance, negative sequence voltage, phase rotation,
+phase rotation meter, holding charge, shipping bolts, hold-down bolts,
+transformer primary tap, dipswitch, damper pre-check, sequence of
+operation, rated load amps, superheat, subcooling, charging chart,
+evaporator temperature difference, condenser temperature split, minimum
+outdoor air, balancing valve, flow coefficient, Kv, Cv, circuit setter,
+pump curve, fan drive, pitch diameter, sheave, belt deflection, sheave
+alignment, secondary refrigerant, glycol, brine, eutectic point,
+eutectic plate, refractometer, refractive index, Brix, hydrometer,
+specific gravity, freeze protection, burst protection</p>
+</div>
+<section id="k1-prestart" class="level3">
+<h3>The pre-start-up checklist</h3>
+<p>Most start-up failures are found before the power goes on, or not at
+all. A pre-start-up checklist turns the inspection into a routine that
+does not depend on memory. The manufacturer’s start-up sheet is the
+starting point. Many contractors add their own items to it.</p>
+<p><strong>Apply test equipment.</strong> Before anything else, check
+that the test equipment is right for the job and in calibration. The
+usual kit is:</p>
+<ul>
+<li>a digital multimeter rated for the circuit voltage (CAT III or
+better on distribution equipment), with a clamp-on ammeter</li>
+<li>a phase rotation meter for three-phase equipment</li>
+<li>a refrigerant gauge manifold or digital analyzer with the right
+pressure-temperature data for the refrigerant</li>
+<li>clamp-on or strap-on temperature probes for the suction and liquid
+lines</li>
+<li>air temperature probes and a psychrometer or a hygrometer</li>
+<li>a manometer for static pressure, and an anemometer or flow hood for
+airflow</li>
+<li>a hydronic differential pressure gauge or balancing meter for water
+systems</li>
+<li>a refractometer or hydrometer for secondary fluids</li>
+</ul>
+<p><strong>Supply voltage.</strong> Read the voltage at the disconnect,
+line to line on every pair of conductors, and compare it with the
+nameplate.</p>
+<p><strong>Actual voltage against rated voltage.</strong> Nameplate
+voltage is a rating, not a promise about the supply. The common field
+rule is that the supply may vary by 10% either way from the nameplate
+rating. NEMA MG-1 allows motors a variation of plus or minus 10% from
+rated voltage. A unit rated 208/230 V can be run from 10% below 208 V to
+10% above 230 V, so from about 187 V to 253 V (worked example 1). Some
+compressors are tighter than that. Copeland’s application guidelines say
+that its single-phase scrolls rated 208-230 V must start at 187 V or
+higher and must not drop below 197 V once running under load. Always
+check the manufacturer’s limits for the compressor in the unit.</p>
+<p><strong>Utilities and connections.</strong></p>
+<ul>
+<li><strong>Electrical connections.</strong> Check every factory and
+field connection for tightness, including the ones you did not make.
+Terminals loosen in shipping. A loose lug on a compressor contactor will
+overheat and burn. Check that the conductors and the overcurrent
+protection match the nameplate’s minimum circuit ampacity and maximum
+overcurrent protection.</li>
+<li><strong>Water connections.</strong> On water-cooled and hydronic
+equipment, check that the supply and return are connected the right way
+round, that the isolation valves are open, that strainers are clean and
+that the system is filled, vented and at the right pressure.</li>
+</ul>
+<p><strong>Condensate drain line slope.</strong> The drain must fall
+toward its outlet at the slope the manufacturer and the plumbing code
+require (Line G2 used 1 in 100 as an example). A flat or back-sloped
+drain holds water, grows slime and overflows.</p>
+<p><strong>Condensate trap primed.</strong> A drain on the negative
+pressure side of a blower needs a trap, and the trap must be full of
+water before the unit starts. A dry trap lets the blower pull air up the
+drain, so the condensate cannot leave the pan and it overflows or blows
+into the duct. Pour water into the pan and watch it run out of the
+drain.</p>
+<p><strong>Air filter.</strong> Check that the filters are installed,
+the right size and rating, facing the right way (the airflow arrow
+points into the unit), and clean. Construction dust loads filters
+quickly. Many contractors run temporary filters during construction and
+install the final set at start-up.</p>
+<p><strong>Belts, pulleys and alignment.</strong> On belt-driven fans,
+check the belt tension, the sheave alignment and the set screws on both
+sheaves (see the fan drive section below and worked example 6).</p>
+<p><strong>Oil levels.</strong> On compressors with a sight glass, check
+the oil level before start-up. Semi-hermetic and open compressors with
+crankcase heaters need the heater energized for the time the
+manufacturer specifies before the first start. The heater drives
+refrigerant out of the oil. A cold crankcase full of liquid refrigerant
+foams the oil on start-up and can wash out the bearings.</p>
+<p><strong>Confirm the unit is evacuated and has its holding
+charge.</strong> Factory units ship with either a full operating charge
+or a holding charge of refrigerant or dry nitrogen. Check that the
+holding charge is still there. A unit that arrives with no pressure in
+it has a leak, and moisture and air may have entered. Split systems
+field-piped on site must have passed the pressure test and the
+evacuation described in Line H2 before any refrigerant is released.</p>
+<p><strong>Compressor hold-down bolts relaxed.</strong> Many compressors
+ride on spring or rubber isolators. For shipping, the manufacturer
+tightens the hold-down bolts (shipping bolts) so the compressor cannot
+bounce on its springs. These must be loosened or removed as the
+manufacturer instructs before start-up, or the compressor’s vibration
+goes straight into the frame and the piping. Some units use shipping
+brackets or blocks that must be removed. Read the instructions, because
+on some units the bolts are meant to stay tight.</p>
+<p><strong>Shipping packaging.</strong> Remove all shipping material:
+blocks under fan scrolls and blowers, straps, foam, cardboard inside
+cabinets and plastic over coils. Packaging left inside a unit can block
+airflow, jam a fan or catch fire on a heater.</p>
+<p><strong>Transformer primary tap.</strong> Control transformers on
+208/230 V equipment usually have two primary taps. They ship connected
+to the 230 V (or 240 V) tap. On a 208 V supply, the transformer
+secondary will be about 13% low unless the tap is moved to 208 V (worked
+example 9). Low control voltage makes contactors chatter and electronic
+boards misbehave.</p>
+<p><strong>Shipping manuals removed.</strong> Manuals, warranty cards
+and parts bags are often shipped inside the cabinet or in the control
+box. Remove them, keep the documentation for the owner, and install any
+loose parts.</p>
+<p><strong>Damper pre-check.</strong> Before the fans start, check that
+outdoor air, return air, relief and fire or smoke dampers move freely
+and are in the right position, and that their linkages are tight. A fan
+started against a closed damper can collapse ductwork or trip on high
+static.</p>
+<p><strong>Dipswitch settings.</strong> Furnace boards, air handlers,
+heat pump controls and many thermostats use dipswitches or jumpers to
+set the blower speed, the heating and cooling airflow, the defrost
+interval and similar functions. Set them from the installation
+instructions and the design airflow, not the factory defaults.</p>
+<p><strong>Battery in the thermostat.</strong> Many thermostats need
+batteries for their clock or as a backup. Check that they are installed
+and fresh, and that the thermostat is set up for the equipment type
+(heat pump or conventional, number of stages, fuel type).</p>
+<p><strong>Apply correct schematics and labels.</strong> The unit’s
+wiring diagram must match the unit, and field wiring changes must be
+marked on it. Disconnects, breakers and valves must be labelled.</p>
+<p><strong>Permits.</strong> The work must be covered by the right
+permits before start-up. In BC, refrigeration work is regulated by
+Technical Safety BC under the Safety Standards Act. Electrical and gas
+work need their own permits.</p>
+<p><strong>Codes and regulations.</strong> The installation must meet
+the codes that apply to it. For refrigeration systems the main code is
+CSA B52, the Mechanical Refrigeration Code. Gas appliances follow CSA
+B149.1, and electrical work follows the electrical code as adopted in
+the province. Check the editions in force where you work.</p>
+<p><strong>System approval.</strong> Some systems need an inspection and
+approval before they can be operated. Check whether the authority having
+jurisdiction must inspect before start-up.</p>
+<p><strong>Manufacturer’s documentation.</strong> Have the installation
+manual, the start-up sheet, the wiring diagram, the charging chart and
+the service literature on site.</p>
+<p><strong>Sequence of operation.</strong> Read the sequence of
+operation before you start. It tells you what the unit should do on a
+call for cooling, heating or ventilation, and in what order. You cannot
+recognize wrong operation if you do not know what right operation looks
+like.</p>
+<figure id="fig:k1-prestart">
+<img src="figs/k1-prestart.svg" style="width:95.0%"
+alt="A pre-start-up check of a packaged rooftop unit: supply voltage at the disconnect, tight connections, transformer primary tap, shipping bolts relaxed, packaging removed, filter, belt and pulleys, condensate trap primed and drain sloped, dampers, dipswitches and documentation." />
+<figcaption aria-hidden="true">A pre-start-up check of a packaged
+rooftop unit: supply voltage at the disconnect, tight connections,
+transformer primary tap, shipping bolts relaxed, packaging removed,
+filter, belt and pulleys, condensate trap primed and drain sloped,
+dampers, dipswitches and documentation.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 1: acceptable voltage range.</strong> A split
+system condensing unit is rated 208/230 V, single phase, 60 Hz. The
+supply measures 201 V at the disconnect with the unit off. Find the
+acceptable range on the 10% rule. Is 201 V acceptable? (Example values.
+Check the compressor manufacturer’s own limits.)</p>
+<p>Step 1. Low limit:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>208</mn><mo>×</mo><mn>0.9</mn><mo>=</mo><mn>187.2</mn></mrow><annotation encoding="application/x-tex">208 \times 0.9 = 187.2</annotation></semantics></math>
+V<br />
+Step 2. High limit:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>230</mn><mo>×</mo><mn>1.1</mn><mo>=</mo><mn>253</mn></mrow><annotation encoding="application/x-tex">230 \times 1.1 = 253</annotation></semantics></math>
+V<br />
+Step 3. 201 V is between 187.2 V and 253 V.</p>
+<div class="keys" data-seq="208 × .9 =" data-label="low limit, V">
+<p><strong>On the calculator: low limit, V</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">208</span> <span
+class="k">×</span> <span class="k">.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">187.2</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">208</span> <span
+class="k">×</span> <span class="k">0.9</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">187.2</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the range is about 187 V to 253 V, and 201 V
+is within it. Check the voltage again with the unit running under load,
+because the voltage drops when the compressor starts and runs. If the
+compressor is a Copeland single-phase scroll with the PFV voltage code,
+it must not drop below 197 V while running, which leaves only 4 V of
+margin here. Report a low supply to the customer and the electrical
+contractor.</p>
+</div>
+</section>
+<section id="k1-startup" class="level3">
+<h3>Perform system start-up</h3>
+<p><strong>Energize the unit.</strong> Close the disconnect with the
+thermostat off, so the unit has power but no call. This energizes the
+crankcase heater, the control transformer and the controls without
+starting the compressor.</p>
+<p><strong>Check control voltage.</strong> Measure the transformer
+secondary. A 24 V control circuit should read close to 24 V with the
+controls energized. Read it again with all loads on, because a small or
+overloaded transformer sags under load.</p>
+<p><strong>Check voltage imbalance.</strong> On three-phase equipment,
+read all three line-to-line voltages at the unit and calculate the
+imbalance. NEMA MG-1 defines the percent voltage unbalance as:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>%</mi><mspace width="0.167em"></mspace><mtext mathvariant="normal">voltage unbalance</mtext><mo>=</mo><mn>100</mn><mo>×</mo><mfrac><mtext mathvariant="normal">maximum deviation from the average voltage</mtext><mtext mathvariant="normal">average voltage</mtext></mfrac></mrow><annotation encoding="application/x-tex">\%\,\text{voltage unbalance} = 100 \times \frac{\text{maximum deviation from the average voltage}}{\text{average voltage}}</annotation></semantics></math></p>
+<p>NEMA MG-1 says that three-phase motors will operate successfully at
+rated load when the voltage unbalance at the motor terminals does not
+exceed 1%. Above 1% the motor must be derated, and NEMA does not
+recommend operating a motor above 5% unbalance. Many technicians and
+voltage monitors use 2% as the practical limit for compressors. Check
+the compressor manufacturer’s limit.</p>
+<p>An unbalanced supply behaves as if a small <strong>negative sequence
+voltage</strong> were added. It sets up a magnetic field that rotates
+against the rotor and drives up the winding currents. NEMA estimates
+that the percentage increase in winding temperature rise is about twice
+the square of the percent voltage unbalance:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>%</mi><mspace width="0.167em"></mspace><mtext mathvariant="normal">increase in temperature rise</mtext><mo>≈</mo><mn>2</mn><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>%</mi><mspace width="0.167em"></mspace><mtext mathvariant="normal">voltage unbalance</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\%\,\text{increase in temperature rise} \approx 2 \times (\%\,\text{voltage unbalance})^2</annotation></semantics></math></p>
+<p>So 2% unbalance gives about 8% more temperature rise, and 4% gives
+about 32%. Copeland notes that the unbalance in running currents can be
+4 to 10 times the voltage unbalance, depending on the load.</p>
+<p><strong>Check current imbalance.</strong> With the compressor
+running, read the current in each of the three legs and calculate the
+current imbalance the same way, using the currents. A current imbalance
+with balanced voltages points to a winding or connection problem in the
+motor. Copeland’s application guidelines for their scroll compressors
+say that a current imbalance of more than 15% or 20% of the average,
+depending on the model, should be investigated further. Check the limit
+for the compressor you are commissioning.</p>
+<p><strong>Rolling the leads.</strong> If the voltage imbalance is high,
+one test is to rotate all three supply leads one position at the motor
+(L1 to L2, L2 to L3, L3 to L1). Rolling all three keeps the rotation the
+same. If the high current follows the supply, the problem is the supply.
+If it stays on the same motor terminal, the problem is the motor.</p>
+<div class="example box">
+<p><strong>Worked example 2: voltage imbalance.</strong> A 208 V,
+three-phase rooftop unit reads L1-L2 = 211 V, L2-L3 = 204 V and L1-L3 =
+207 V. Find the percent voltage imbalance and the estimated increase in
+winding temperature rise. (Example values.)</p>
+<p>Step 1. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>211</mn><mo>+</mo><mn>204</mn><mo>+</mo><mn>207</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>622</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>207.33</mn></mrow><annotation encoding="application/x-tex">(211 + 204 + 207) \div 3 = 622 \div 3 = 207.33</annotation></semantics></math>
+V<br />
+Step 2. Deviations:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>211</mn><mo>−</mo><mn>207.33</mn><mo>=</mo><mn>3.67</mn></mrow><annotation encoding="application/x-tex">211 - 207.33 = 3.67</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>207.33</mn><mo>−</mo><mn>204</mn><mo>=</mo><mn>3.33</mn></mrow><annotation encoding="application/x-tex">207.33 - 204 = 3.33</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>207.33</mn><mo>−</mo><mn>207</mn><mo>=</mo><mn>0.33</mn></mrow><annotation encoding="application/x-tex">207.33 - 207 = 0.33</annotation></semantics></math>.
+The largest is 3.67 V.<br />
+Step 3. Imbalance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>3.67</mn><mo>÷</mo><mn>207.33</mn><mo>=</mo><mn>1.77</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">100 \times 3.67 \div 207.33 = 1.77\%</annotation></semantics></math><br />
+Step 4. Temperature rise:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>1.77</mn><mn>2</mn></msup><mo>=</mo><mn>6.3</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 1.77^2 = 6.3\%</annotation></semantics></math>
+more than with balanced voltage</p>
+<div class="keys"
+data-seq="( 211 × 3 ÷ ( 211 + 204 + 207 ) − 1 ) × 100 ="
+data-label="imbalance, %">
+<p><strong>On the calculator: imbalance, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">211</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">211</span> <span class="k">+</span> <span class="k">204</span>
+<span class="k">+</span> <span class="k">207</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.768488746</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">211</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">211</span> <span class="k">+</span> <span class="k">204</span>
+<span class="k">+</span> <span class="k">207</span> <span
+class="k">)</span> <span class="k">−</span> <span class="k">1</span>
+<span class="k">)</span> <span class="k">×</span> <span
+class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.768488746</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1.8% voltage imbalance, giving about
+6% more winding temperature rise. That is above NEMA’s 1% and below the
+common 2% field limit for compressors. Record it, report it to the
+customer, and recheck under full building load, when single-phase loads
+on the same supply may make it worse.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 3: current imbalance.</strong> The compressor
+in the same unit draws 14.2 A, 13.1 A and 13.6 A. Find the current
+imbalance. (Example values.)</p>
+<p>Step 1. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>14.2</mn><mo>+</mo><mn>13.1</mn><mo>+</mo><mn>13.6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>40.9</mn><mo>÷</mo><mn>3</mn><mo>=</mo><mn>13.63</mn></mrow><annotation encoding="application/x-tex">(14.2 + 13.1 + 13.6) \div 3 = 40.9 \div 3 = 13.63</annotation></semantics></math>
+A<br />
+Step 2. Deviations:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14.2</mn><mo>−</mo><mn>13.63</mn><mo>=</mo><mn>0.57</mn></mrow><annotation encoding="application/x-tex">14.2 - 13.63 = 0.57</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13.63</mn><mo>−</mo><mn>13.1</mn><mo>=</mo><mn>0.53</mn></mrow><annotation encoding="application/x-tex">13.63 - 13.1 = 0.53</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13.63</mn><mo>−</mo><mn>13.6</mn><mo>=</mo><mn>0.03</mn></mrow><annotation encoding="application/x-tex">13.63 - 13.6 = 0.03</annotation></semantics></math>.
+The largest is 0.57 A.<br />
+Step 3. Imbalance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>×</mo><mn>0.57</mn><mo>÷</mo><mn>13.63</mn><mo>=</mo><mn>4.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">100 \times 0.57 \div 13.63 = 4.2\%</annotation></semantics></math></p>
+<div class="keys"
+data-seq="( 14.2 × 3 ÷ ( 14.2 + 13.1 + 13.6 ) − 1 ) × 100 ="
+data-label="imbalance, %">
+<p><strong>On the calculator: imbalance, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">14.2</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">14.2</span> <span class="k">+</span> <span
+class="k">13.1</span> <span class="k">+</span> <span
+class="k">13.6</span> <span class="k">)</span> <span class="k">−</span>
+<span class="k">1</span> <span class="k">)</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.156479218</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">14.2</span> <span class="k">×</span> <span class="k">3</span>
+<span class="k">÷</span> <span class="k">(</span> <span
+class="k">14.2</span> <span class="k">+</span> <span
+class="k">13.1</span> <span class="k">+</span> <span
+class="k">13.6</span> <span class="k">)</span> <span class="k">−</span>
+<span class="k">1</span> <span class="k">)</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.156479218</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 4.2%, which is between two and three
+times the 1.8% voltage imbalance, as expected. It is well under the 15%
+to 20% that Copeland says should be investigated. The motor and its
+connections are fine. The supply is the thing to watch.</p>
+</div>
+<p><strong>Check rotation.</strong></p>
+<ul>
+<li><strong>Compressor.</strong> Three-phase scroll and screw
+compressors pump in one direction only. A scroll running backwards does
+not pump. It is noisy, the suction pressure does not drop and the
+discharge pressure does not rise, and the current is low. Copeland’s
+guidelines say that if the pressures do not move to normal values,
+reverse any two of the compressor power leads and try again. Do not let
+it run backwards, because the internal protector may trip and reverse
+running can damage the compressor. Check the rotation with a phase
+rotation meter before the first start, and set the phase monitor if the
+unit has one.</li>
+<li><strong>Fans.</strong> Check that every fan turns the right way. A
+centrifugal blower running backwards still moves some air, so it can be
+missed. Check against the arrow on the housing. On three-phase units the
+compressor and the fans may be wired so that one supply change reverses
+all of them. If the factory wiring is correct and the compressor runs
+backwards, swap two supply leads at the unit disconnect, not at the
+compressor, so everything in the unit stays in step.</li>
+</ul>
+<p><strong>Install unit covers.</strong> Take the readings that need the
+panels off, then reinstall the covers before taking the operating
+readings. A unit running with its panels off bypasses air around the
+coils and gives false pressures and temperatures.</p>
+<p><strong>Confirm fan amperage draw.</strong> Measure the running
+current of each fan motor and compare it with the motor nameplate full
+load amps. On an evaporator blower, a current well below nameplate can
+mean low airflow (dirty filter, closed dampers) on a forward-curved
+blower, because a forward-curved blower draws less power when it moves
+less air. A current above nameplate can mean too much airflow, too low a
+static pressure, or a wrong speed tap.</p>
+<p><strong>Check suction pressure and discharge pressure.</strong>
+Connect the gauges or the digital analyzer. Let the system run for 10 to
+15 minutes, or as long as the manufacturer says, until the pressures
+settle. Convert the pressures to saturation temperatures using the
+refrigerant’s pressure-temperature data. For a zeotropic blend, use the
+dew point for the suction (low side) and the bubble point for the liquid
+(high side), as described in Line H2.</p>
+<p><strong>Check superheat.</strong> Superheat is the temperature of the
+suction vapour above its saturation (dew) temperature at the same
+pressure. Measure the suction line temperature near the outdoor unit
+service valve (or as the charging chart specifies), and subtract the
+saturation temperature at the suction pressure.</p>
+<p><strong>Check subcooling.</strong> Subcooling is the temperature of
+the liquid below its saturation (bubble) temperature at the same
+pressure. Measure the liquid line temperature near the liquid service
+valve, and subtract it from the saturation temperature at the liquid
+pressure.</p>
+<p><strong>Adjust the charge level to meet the manufacturer’s
+specifications.</strong></p>
+<ul>
+<li>A system with a <strong>fixed metering device</strong> (capillary
+tube or piston) is charged by <strong>superheat</strong>. The target
+superheat depends on the indoor wet bulb and the outdoor dry bulb, and
+comes from the manufacturer’s charging chart. Too much superheat usually
+means too little charge. Too little superheat means too much charge,
+with a risk of liquid reaching the compressor.</li>
+<li>A system with a <strong>thermostatic or electronic expansion
+valve</strong> is charged by <strong>subcooling</strong>, because the
+valve holds the superheat constant whatever the charge. The target
+subcooling is on the unit’s rating plate or in the installation
+instructions. Too little subcooling means too little charge. Too much
+subcooling means too much charge backed up in the condenser.</li>
+<li>Before you blame the charge, check the airflow across both coils.
+Low indoor airflow lowers the suction pressure and the superheat and
+looks like an overcharge on a fixed orifice system. A dirty condenser
+raises the head pressure and the subcooling.</li>
+<li>Add refrigerant slowly, as liquid for blends, throttled into the
+suction side, and let the system settle after each addition. Remove
+refrigerant into a recovery cylinder, never to the atmosphere.</li>
+</ul>
+<p><strong>Verify condenser fan operation.</strong> Check that the
+condenser fans run, turn the right way and draw no more than nameplate
+current. On units with head pressure control or fan cycling, check that
+the fans stage on and off at the set pressures.</p>
+<p><strong>Check the temperature differences (∆Ts) and note the ambient
+temperature.</strong></p>
+<ul>
+<li><strong>Evaporator temperature difference.</strong> The difference
+between the return air and the supply air across the indoor coil. There
+is no single correct value. It depends on the airflow, the indoor
+humidity and the load, so compare it with the manufacturer’s data for
+the measured conditions. A ∆T that is too large often means low airflow.
+A ∆T that is too small can mean low charge, high airflow or a high
+latent load.</li>
+<li><strong>Condenser temperature split.</strong> The difference between
+the condensing temperature and the outdoor air entering the condenser.
+Manufacturers give a design split for each unit, and high-efficiency
+units with large condensers run a smaller split. A high split means a
+dirty or blocked condenser, low airflow, or non-condensables.</li>
+<li><strong>Note the ambient temperature.</strong> All these readings
+depend on the outdoor and indoor conditions. Record the outdoor dry bulb
+and the indoor dry and wet bulb with every set of readings, or the
+numbers mean nothing later.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 4: superheat and subcooling.</strong> An
+R-410A split system with a TXV is running at a steady state. The suction
+pressure is 820 kPa(g) and the suction line temperature at the outdoor
+unit is 12°C. The liquid pressure is 2700 kPa(g) and the liquid line
+temperature is 38°C. The rating plate calls for 8 K subcooling, plus or
+minus 1 K. Find the superheat and the subcooling. Is the charge correct?
+(Example values. Saturation temperatures from CoolProp, using
+atmospheric pressure of 101.3 kPa.)</p>
+<p>Step 1. Suction absolute pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>820</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>921.3</mn></mrow><annotation encoding="application/x-tex">820 + 101.3 = 921.3</annotation></semantics></math>
+kPa. Saturation (dew) temperature: 4.6°C<br />
+Step 2. Superheat:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>−</mo><mn>4.6</mn><mo>=</mo><mn>7.4</mn></mrow><annotation encoding="application/x-tex">12 - 4.6 = 7.4</annotation></semantics></math>
+K<br />
+Step 3. Liquid absolute pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2700</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>2801.3</mn></mrow><annotation encoding="application/x-tex">2700 + 101.3 = 2801.3</annotation></semantics></math>
+kPa. Saturation (bubble) temperature: 46.0°C<br />
+Step 4. Subcooling:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>46.0</mn><mo>−</mo><mn>38</mn><mo>=</mo><mn>8.0</mn></mrow><annotation encoding="application/x-tex">46.0 - 38 = 8.0</annotation></semantics></math>
+K</p>
+<div class="keys" data-seq="46 − 38 =" data-label="subcooling, K">
+<p><strong>On the calculator: subcooling, K</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">46</span> <span
+class="k">−</span> <span class="k">38</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">46</span> <span
+class="k">−</span> <span class="k">38</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 7.4 K superheat and 8.0 K subcooling. The
+subcooling matches the rating plate, so the charge is correct for a TXV
+system. The superheat shows the TXV is controlling normally. Record the
+charge, the pressures, the temperatures and the indoor and outdoor
+conditions on the start-up sheet.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 5: sensible capacity from the air
+side.</strong> The indoor blower of the same system moves 425 L/s. The
+return air is 24°C and the supply air is 12.5°C. Find the evaporator ∆T
+and the sensible cooling. (Example values. The factor 1.21 is for
+standard air, as used in Line B.)</p>
+<p>Step 1. ∆T:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>−</mo><mn>12.5</mn><mo>=</mo><mn>11.5</mn></mrow><annotation encoding="application/x-tex">24 - 12.5 = 11.5</annotation></semantics></math>
+K<br />
+Step 2. Sensible cooling:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.21</mn><mo>×</mo><mn>425</mn><mo>×</mo><mn>11.5</mn><mo>=</mo><mn>5914</mn></mrow><annotation encoding="application/x-tex">1.21 \times 425 \times 11.5 = 5914</annotation></semantics></math>
+W</p>
+<div class="keys" data-seq="1.21 × 425 × ( 24 − 12.5 ) ="
+data-label="sensible cooling, W">
+<p><strong>On the calculator: sensible cooling, W</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1.21</span> <span
+class="k">×</span> <span class="k">425</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">24</span> <span
+class="k">−</span> <span class="k">12.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5913.875</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1.21</span> <span
+class="k">×</span> <span class="k">425</span> <span class="k">×</span>
+<span class="k">(</span> <span class="k">24</span> <span
+class="k">−</span> <span class="k">12.5</span> <span class="k">)</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">5’913.875</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> an 11.5 K ∆T and about 5.9 kW of sensible
+cooling. The latent cooling is on top of that and needs the wet bulb
+readings (Line B). Compare the total with the manufacturer’s capacity
+data at the measured conditions.</p>
+</div>
+<p><strong>Set to minimum position for outdoor air.</strong> Units with
+an economizer or an outdoor air damper must bring in at least the
+minimum outdoor air the ventilation design calls for, whenever the
+building is occupied. Set the minimum position as the design and the
+test and balance report require, and check that the damper closes when
+the unit is off, if the design calls for that.</p>
+<p><strong>All panels and doors secured.</strong> Before you leave,
+every panel, door and access cover must be fastened, with all screws in
+place. A loose panel rattles, leaks air and lets rain into electrical
+compartments.</p>
+<p><strong>Documentation: record the charge level.</strong> Record on
+the start-up sheet and on the unit how much refrigerant the system
+holds, including the factory charge and every gram added or removed. The
+charge is needed for leak checks, for recovery and for the regulatory
+records required for refrigeration systems. Record the readings from the
+start-up too, so the next technician has a baseline.</p>
+<figure id="fig:k1-startup">
+<img src="figs/k1-startup.svg" style="width:95.0%"
+alt="A start-up readings sheet for a cooling system: line-to-line voltages and imbalance, leg currents and imbalance, rotation, suction and liquid pressures with saturation temperatures, superheat and subcooling, air ∆T and the ambient conditions. Worked examples 2 to 5 values." />
+<figcaption aria-hidden="true">A start-up readings sheet for a cooling
+system: line-to-line voltages and imbalance, leg currents and imbalance,
+rotation, suction and liquid pressures with saturation temperatures,
+superheat and subcooling, air ∆T and the ambient conditions. Worked
+examples 2 to 5 values.</figcaption>
+</figure>
+</section>
+<section id="k1-secondary" class="level3">
+<h3>Set up secondary system components</h3>
+<p>The <strong>secondary system</strong> is everything that carries the
+heat between the refrigeration equipment and the load: water or glycol
+loops with their pumps and valves, and air systems with their fans,
+ducts and dampers. A refrigeration system can be perfect and still fail
+to cool the building if the secondary system is not set up.</p>
+<p><strong>Tools and equipment.</strong> Differential pressure gauges
+and balancing meters for hydronic systems, a manometer and a flow hood
+or pitot traverse for air systems, a tachometer for fan and pump speeds,
+a belt tension tester and a straightedge, a clamp-on ammeter,
+thermometers, and a refractometer or hydrometer for secondary
+fluids.</p>
+<p><strong>Controls, valves and regulators adjustments.</strong> Set the
+controls in the secondary system to the design: supply water
+temperature, differential pressure set points for variable speed pumps,
+static pressure set points for variable air volume fans, and the setting
+of pressure regulating and pressure relief valves.</p>
+<p><strong>System readings.</strong> Take a full set of readings: flows,
+pressures and temperatures in and out of each heat exchanger, pump and
+fan speeds and currents, and the ∆T across each coil.</p>
+<p><strong>Component adjustments and balancing.</strong> Balancing sets
+the flow to each coil, branch or outlet to the design flow. It is
+normally done by a test and balance contractor working from the design
+flows, but the refrigeration mechanic sets up and adjusts the equipment
+the balance depends on.</p>
+<p><strong>Balancing valves.</strong> A balancing valve (circuit setter)
+is a valve with a calibrated opening and two pressure test ports. The
+flow through it follows its <strong>flow coefficient</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><msub><mi>K</mi><mi>v</mi></msub><msqrt><mrow><mi>Δ</mi><mi>P</mi></mrow></msqrt></mrow><annotation encoding="application/x-tex">Q = K_v \sqrt{\Delta P}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+is the flow in m³/h,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">\Delta P</annotation></semantics></math>
+is the pressure drop across the valve in bar, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>v</mi></msub><annotation encoding="application/x-tex">K_v</annotation></semantics></math>
+is the flow coefficient at the valve’s setting, from the manufacturer’s
+chart. In US units the flow coefficient is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mi>v</mi></msub><annotation encoding="application/x-tex">C_v</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+in US gpm and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">\Delta P</annotation></semantics></math>
+in psi, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>v</mi></msub><mo>≈</mo><mn>1.156</mn><mo>×</mo><msub><mi>K</mi><mi>v</mi></msub></mrow><annotation encoding="application/x-tex">C_v \approx 1.156 \times K_v</annotation></semantics></math>.
+Read the differential pressure across the ports with a balancing meter,
+find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>v</mi></msub><annotation encoding="application/x-tex">K_v</annotation></semantics></math>
+for the handwheel setting, and calculate the flow (worked example 7).
+Adjust the setting until the flow matches the design. Then lock the
+setting with the memory stop so the valve can be closed for service and
+reopened to the same position.</p>
+<p><strong>Pumps.</strong> Before a pump runs: the system is filled and
+vented, the pump is primed, and the isolation valves are open. Check the
+rotation by bumping the motor. Check the shaft alignment on base-mounted
+pumps. Then measure the differential pressure across the pump, and use
+the pump curve to find the flow, and compare the current with the
+nameplate. A pump running far out on its curve (high flow, low head) can
+overload its motor.</p>
+<p><strong>Fans.</strong> On direct drive fans, set the speed tap or the
+electronic speed to give the design airflow. On belt-driven fans, the
+fan speed depends on the sheave sizes:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">fan rpm</mtext><mo>=</mo><mtext mathvariant="normal">motor rpm</mtext><mo>×</mo><mfrac><mtext mathvariant="normal">motor sheave pitch diameter</mtext><mtext mathvariant="normal">fan sheave pitch diameter</mtext></mfrac></mrow><annotation encoding="application/x-tex">\text{fan rpm} = \text{motor rpm} \times \frac{\text{motor sheave pitch diameter}}{\text{fan sheave pitch diameter}}</annotation></semantics></math></p>
+<p>An adjustable motor sheave changes its pitch diameter as it is opened
+or closed, which changes the fan speed. Open it to slow the fan, close
+it to speed the fan up.</p>
+<ul>
+<li><strong>Belt tension.</strong> Belt manufacturers such as Gates give
+a force-deflection method. Press on the belt at the middle of its span
+with a tension tester, and measure the force needed to deflect it 1/64
+in per inch of span length (1 mm per 100 mm). Compare the force with the
+belt manufacturer’s table for the belt type and sheave size. Too little
+tension makes the belt slip, squeal and glaze. Too much overloads the
+bearings. New belts are tensioned to a higher value and checked again
+after they run in.</li>
+<li><strong>Sheave alignment.</strong> Lay a straightedge or a tight
+string across the faces of both sheaves. It must touch both edges of
+each sheave face. A gap shows the sheaves are offset or angled. Correct
+it by moving the sheave on its shaft or by moving the motor.
+Misalignment wears belts and sheaves quickly.</li>
+</ul>
+<p><strong>Flow controls.</strong> Automatic flow limiting valves, flow
+switches and differential pressure bypass valves must be checked and
+set. A flow switch on a chiller or a boiler proves that water is flowing
+before the equipment can run. Test it by closing a valve or stopping the
+pump and confirming that the equipment stops.</p>
+<p><strong>Temperature controls.</strong> Set and check the supply water
+and supply air set points, mixing valve settings and outdoor reset
+curves as the design requires.</p>
+<div class="example box">
+<p><strong>Worked example 6: fan speed and belt deflection.</strong> A
+belt-driven air handler fan has a 1740 rpm motor with a 4.0 in pitch
+diameter motor sheave and a 9.0 in fan sheave. The belt span is 24 in.
+Find the fan speed and the deflection for checking the belt tension.
+(Example values.)</p>
+<p>Step 1. Fan speed:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1740</mn><mo>×</mo><mn>4.0</mn><mo>÷</mo><mn>9.0</mn><mo>=</mo><mn>773</mn></mrow><annotation encoding="application/x-tex">1740 \times 4.0 \div 9.0 = 773</annotation></semantics></math>
+rpm<br />
+Step 2. Deflection:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>÷</mo><mn>64</mn><mo>=</mo><mn>0.375</mn></mrow><annotation encoding="application/x-tex">24 \div 64 = 0.375</annotation></semantics></math>
+in, or 3/8 in (about 9.5 mm)</p>
+<div class="keys" data-seq="1740 × 4 ÷ 9 =" data-label="fan speed, rpm">
+<p><strong>On the calculator: fan speed, rpm</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1740</span> <span
+class="k">×</span> <span class="k">4</span> <span class="k">÷</span>
+<span class="k">9</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">773.3333333</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1740</span> <span
+class="k">×</span> <span class="k">4</span> <span class="k">÷</span>
+<span class="k">9</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">773.3333333</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 773 rpm. Press the belt down 3/8 in at
+the middle of the span and compare the force on the tension tester with
+the belt manufacturer’s table. Check the fan speed with a tachometer,
+because belt slip makes the actual speed lower than the calculated
+one.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 7: flow through a balancing valve.</strong> A
+balancing valve on a coil branch is set to a position with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>K</mi><mi>v</mi></msub><mo>=</mo><mn>4.0</mn></mrow><annotation encoding="application/x-tex">K_v = 4.0</annotation></semantics></math>.
+The balancing meter reads 12 kPa across the valve ports. Find the flow.
+(Example values. Use the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>K</mi><mi>v</mi></msub><annotation encoding="application/x-tex">K_v</annotation></semantics></math>
+from the valve manufacturer’s chart for the setting.)</p>
+<p>Step 1. Pressure drop in bar:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>÷</mo><mn>100</mn><mo>=</mo><mn>0.12</mn></mrow><annotation encoding="application/x-tex">12 \div 100 = 0.12</annotation></semantics></math>
+bar<br />
+Step 2. Flow:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.0</mn><mo>×</mo><msqrt><mn>0.12</mn></msqrt><mo>=</mo><mn>4.0</mn><mo>×</mo><mn>0.3464</mn><mo>=</mo><mn>1.386</mn></mrow><annotation encoding="application/x-tex">4.0 \times \sqrt{0.12} = 4.0 \times 0.3464 = 1.386</annotation></semantics></math>
+m³/h<br />
+Step 3. In L/s:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.386</mn><mo>÷</mo><mn>3.6</mn><mo>=</mo><mn>0.385</mn></mrow><annotation encoding="application/x-tex">1.386 \div 3.6 = 0.385</annotation></semantics></math>
+L/s</p>
+<div class="keys" data-seq=".12 √x × 4 =" data-label="flow, m³/h">
+<p><strong>On the calculator: flow, m³/h</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">.12</span> <span
+class="k">√x</span> <span class="k">×</span> <span class="k">4</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.385640646</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">√</span> <span
+class="k">0.12</span> <span class="k">×</span> <span class="k">4</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.385640646</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1.39 m³/h, or 0.385 L/s. If the design
+flow is 0.42 L/s (1.51 m³/h), the valve must be opened, or the branches
+upstream throttled, until the meter shows the design flow.</p>
+</div>
+<p><strong>Eutectic test for secondary fluids.</strong> A secondary
+fluid such as glycol or brine must stay liquid at the lowest temperature
+it will see, or it freezes in the evaporator and can split the heat
+exchanger. The concentration is what sets the freeze point, so it must
+be measured at commissioning and checked at every service.</p>
+<ul>
+<li><strong>Eutectic point.</strong> A solution of a salt in water
+freezes at a lower temperature as the concentration rises, until it
+reaches the <strong>eutectic</strong> concentration, where it has its
+lowest freezing point. Above that concentration the freezing point rises
+again as salt crystals start to come out of solution. For sodium
+chloride brine the eutectic point is about 23.3% salt by mass at about
+−21°C. For calcium chloride it is about 29.8% at about −51°C (US Federal
+Highway Administration data). So adding salt beyond the eutectic
+concentration makes the protection worse, not better.</li>
+<li><strong>Eutectic plates.</strong> Refrigerated trucks and some
+display cases use <strong>eutectic plates</strong> (hold-over plates).
+These are sealed tanks filled with a solution made to freeze at a chosen
+temperature. The refrigeration system freezes the plates while the truck
+is parked and plugged in. On the road, the plates melt and hold the box
+cold. The solution’s concentration sets the temperature at which the
+plate holds the box, so it must be right.</li>
+<li><strong>Concentration.</strong> Glycol is mixed by volume or by mass
+(the supplier’s table gives both). Dow’s data for DOWFROST propylene
+glycol give a freeze point of about −12.7°C at 29.4% by volume, and
+about −21.1°C at 39.6% by volume. Ethylene glycol gives more protection
+at the same concentration, but it is toxic and is not used where it
+could reach food or drinking water.</li>
+<li><strong>Level.</strong> Check the fluid level in the expansion tank
+or the reservoir. A low level means a leak or that water has been added
+without glycol, which dilutes the mix.</li>
+<li><strong>Freeze point.</strong> Dow recommends that the fluid’s
+freeze point be at least 3°C (5°F) below the lowest temperature the
+fluid will be exposed to. In a chiller, that includes the refrigerant
+temperature in the evaporator, which is colder than the leaving fluid,
+not just the outdoor temperature.</li>
+<li><strong>Freeze protection and burst protection.</strong> Freeze
+protection keeps the fluid pumpable. Burst protection is a lower
+concentration that lets the fluid turn to slush without expanding enough
+to split pipes, for systems that sit idle in the cold. A system that
+must run in the cold needs freeze protection.</li>
+<li><strong>Specific gravity and the hydrometer.</strong> The density of
+a glycol or brine solution rises with its concentration. A
+<strong>hydrometer</strong> floats in a sample and reads its specific
+gravity, which is converted to concentration with the fluid’s table.
+Specific gravity readings must be corrected for the sample’s
+temperature. The US Federal Highway Administration’s table gives a
+density of about 1169 kg/m³ for a 23% salt brine made from commercial
+salt, a specific gravity of about 1.17.</li>
+<li><strong>Refractometer.</strong> A refractometer measures how much
+the fluid bends light (its <strong>refractive index</strong>). A few
+drops on the prism give a reading on a scale made for the fluid, in
+freeze point, percent or <strong>Brix</strong>. Use a refractometer
+scaled for the fluid in the system, because propylene and ethylene
+glycol read differently. Most handheld refractometers compensate for the
+sample temperature. Take the sample after the fluid has circulated, so
+it is mixed.</li>
+</ul>
+<div class="example box">
+<p><strong>Worked example 8: raising the glycol concentration.</strong>
+A 400 L chilled fluid loop for a process cooler holds propylene glycol.
+The refractometer shows 29.4% by volume, a freeze point of about −12.7°C
+on Dow’s table. The lowest fluid temperature expected is −18°C. Dow
+recommends a freeze point at least 3°C lower, so the loop needs
+protection to −21°C, which is about 39.6% by volume (freeze point
+−21.1°C). Dow gives the volume of fluid to drain and replace with glycol
+as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo>−</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>−</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">A = V(D - P) \div (100 - P)</annotation></semantics></math>.
+Find how much to drain and replace. (Example values. Use the supplier’s
+tables and formula for the fluid in the system.)</p>
+<p>Step 1. Values:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mn>400</mn></mrow><annotation encoding="application/x-tex">V = 400</annotation></semantics></math>
+L,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mn>29.4</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">P = 29.4\%</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mn>39.6</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">D = 39.6\%</annotation></semantics></math><br />
+Step 2. Volume:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>39.6</mn><mo>−</mo><mn>29.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>100</mn><mo>−</mo><mn>29.4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>400</mn><mo>×</mo><mn>10.2</mn><mo>÷</mo><mn>70.6</mn><mo>=</mo><mn>57.8</mn></mrow><annotation encoding="application/x-tex">400 \times (39.6 - 29.4) \div (100 - 29.4) = 400 \times 10.2 \div 70.6 = 57.8</annotation></semantics></math>
+L</p>
+<div class="keys" data-seq="400 × ( 39.6 − 29.4 ) ÷ ( 100 − 29.4 ) ="
+data-label="drain and add, L">
+<p><strong>On the calculator: drain and add, L</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">400</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">39.6</span>
+<span class="k">−</span> <span class="k">29.4</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">(</span>
+<span class="k">100</span> <span class="k">−</span> <span
+class="k">29.4</span> <span class="k">)</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">57.79036827</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">400</span> <span
+class="k">×</span> <span class="k">(</span> <span class="k">39.6</span>
+<span class="k">−</span> <span class="k">29.4</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">(</span>
+<span class="k">100</span> <span class="k">−</span> <span
+class="k">29.4</span> <span class="k">)</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">57.79036827</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> drain about 58 L of the existing mix and
+replace it with 58 L of concentrated inhibited propylene glycol.
+Circulate, take a new sample and check it with the refractometer.
+Dispose of the drained fluid as the local rules require. Do not pour
+glycol down a storm drain.</p>
+</div>
+<figure id="fig:k1-secondary">
+<img src="figs/k1-secondary.svg" style="width:95.0%"
+alt="Setting up the secondary system: a balancing valve with its test ports and Kv, a belt drive with sheave alignment and 1/64 in per inch deflection, and a refractometer reading glycol concentration against Dow’s freeze points. Worked examples 6 to 8 values." />
+<figcaption aria-hidden="true">Setting up the secondary system: a
+balancing valve with its test ports and Kv, a belt drive with sheave
+alignment and 1/64 in per inch deflection, and a refractometer reading
+glycol concentration against Dow’s freeze points. Worked examples 6 to 8
+values.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>Why must a condensate trap be primed before start-up?</li>
+<li>What are shipping bolts on a compressor, and what must you do with
+them?</li>
+<li>Why does a 208 V supply need the control transformer moved to its
+208 V tap?</li>
+<li>How is percent voltage imbalance calculated?</li>
+<li>About how much extra winding temperature rise does 3% voltage
+imbalance cause?</li>
+<li>How can you tell that a three-phase scroll compressor is running
+backwards?</li>
+<li>Which systems are charged by superheat, and which by
+subcooling?</li>
+<li>What is the eutectic point of a brine?</li>
+<li>Why is the freeze point of a glycol loop set below the lowest fluid
+temperature, not the lowest outdoor temperature?</li>
+<li>What does a refractometer measure?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. A dry trap lets the blower pull air up
+the drain, so condensate cannot leave the pan and overflows. 2. Bolts
+tightened so the compressor cannot bounce on its isolators in shipping.
+Loosen or remove them as the manufacturer instructs. 3. The transformer
+secondary would be about 13% low, around 20.8 V instead of 24 V. 4. 100
+times the largest deviation from the average voltage, divided by the
+average voltage. 5. About
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>18</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 3^2 = 18\%</annotation></semantics></math>.
+6. It is noisy, the suction pressure does not drop, the discharge
+pressure does not rise and the current is low. 7. Fixed metering device
+systems by superheat, TXV and EEV systems by subcooling. 8. The
+concentration with the lowest freezing point. 9. The fluid in the
+evaporator is colder than the outdoor air and colder than the leaving
+fluid. 10. The refractive index of the fluid, read as concentration,
+freeze point or Brix.</p>
+</details>
+</section>
+</section>
+<section id="k2" class="level2">
+<h2>K2 · Commission control systems</h2>
+<div class="objectives box">
+<p><strong>After this section you can:</strong></p>
+<ul>
+<li>describe the start-up checks for a control system</li>
+<li>describe how to verify the operating parameters of a control
+system</li>
+<li>describe how to adjust set points, calibrate controls and test
+safety controls</li>
+<li>calculate a control transformer’s secondary voltage and load</li>
+<li>convert 4-20 mA and pneumatic signals to the measured value</li>
+</ul>
+</div>
+<div class="keyterms box">
+<p><strong>Key terms:</strong> control system, point-to-point check,
+Class 2 circuit, volt-ampere, transformer secondary, 4-20 mA, live zero,
+0-10 VDC, pneumatic signal, branch pressure, main air, I/P transducer,
+set point, differential, offset, proportional band, calibration,
+two-point calibration, safety control, high pressure cut-out, low
+pressure cut-out, freeze stat, flow switch, alarm, trend log, point
+list</p>
+</div>
+<section id="k2-startup" class="level3">
+<h3>Perform start-up checks</h3>
+<p><strong>Tools and equipment.</strong> A multimeter with a mA range or
+a loop calibrator, a reference thermometer, a reference manometer or
+pressure gauge, a hygrometer, a pneumatic test gauge for pneumatic
+systems, and a laptop or service tool with the software for the
+controller. All reference instruments must be in calibration, and more
+accurate than the device they check.</p>
+<p><strong>Electrical connections.</strong></p>
+<ul>
+<li><strong>Tightness.</strong> Check every terminal. Low voltage
+controls are sensitive to loose connections, because a loose connection
+adds resistance and drops voltage, and an intermittent connection makes
+faults that come and go.</li>
+<li><strong>Voltage.</strong> Check the supply voltage to each
+controller and actuator, and that 24 V AC and 24 V DC devices are on the
+right supply. Many controllers will be damaged by connecting an AC
+supply where DC is expected, or the reverse.</li>
+<li><strong>Codes.</strong> Control wiring must meet the electrical code
+for its class. Class 2 circuits (such as the secondary of a listed Class
+2 control transformer) have their own wiring rules and must be kept
+separate from power conductors unless the cable is rated for it.</li>
+<li><strong>Wiring diagrams.</strong> Do a <strong>point-to-point
+check</strong>: follow each wire from the device to the controller
+against the wiring diagram and the point list. Confirm polarity on DC
+and analog signals and that shields are grounded at one end only, as the
+manufacturer specifies.</li>
+</ul>
+<p><strong>Pneumatic connections.</strong> Check the main air supply
+pressure at the controls, that the air is clean and dry, and that every
+connection and tube is tight. Leaks in pneumatic tubing make controllers
+drift and waste compressed air. Check the compressor, dryer and filters
+on the air supply. The standard pneumatic control signal is 20 to 100
+kPa (3 to 15 psig), set out in IEC 60382. Main air for the controllers
+is supplied at a higher pressure set by the system design.</p>
+<p><strong>Electronic connections.</strong> Check the communication
+network: the right cable, the right termination resistors at the ends of
+an RS-485 trunk, unique addresses on each controller, and the network
+settings the controls contractor specified.</p>
+<p><strong>Energize the system.</strong> Energize one section at a time.
+Watch for smoke, heat or a blown fuse, and that each controller powers
+up and shows a normal status.</p>
+<p><strong>Transformer output.</strong> Measure the transformer
+secondary voltage with the full control load on. Check the transformer’s
+load against its VA rating. The rated secondary current is the VA rating
+divided by the secondary voltage. A 40 VA transformer at 24 V can supply
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67</annotation></semantics></math>
+A.</p>
+<p><strong>Transformer primary taps.</strong> As in K1, the primary tap
+must match the actual supply. A transformer on the wrong tap gives a
+secondary voltage that is low (or high) by the ratio of the supply to
+the tap voltage (worked example 9).</p>
+<p><strong>Voltage and current imbalance.</strong> On three-phase
+control panels and motor control centres, check the voltage imbalance at
+the panel as in K1. Unbalanced supplies also upset variable frequency
+drives, which typically allow only a small input imbalance (ABB gives up
+to about 3% for its drives). Check the drive manufacturer’s limit.</p>
+<div class="example box">
+<p><strong>Worked example 9: control transformer tap and load.</strong>
+A 40 VA control transformer with 208 V and 240 V primary taps is wired
+on the 240 V tap. The unit is on a 208 V supply. The control loads total
+1.2 A at 24 V once the tap is corrected. Find the secondary voltage on
+the wrong tap, the rated secondary current, and how loaded the
+transformer is. (Example values.)</p>
+<p>Step 1. Secondary on the 240 V tap:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>×</mo><mn>208</mn><mo>÷</mo><mn>240</mn><mo>=</mo><mn>20.8</mn></mrow><annotation encoding="application/x-tex">24 \times 208 \div 240 = 20.8</annotation></semantics></math>
+V<br />
+Step 2. Rated secondary current:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">40 \div 24 = 1.67</annotation></semantics></math>
+A<br />
+Step 3. Load:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>24</mn><mo>=</mo><mn>28.8</mn></mrow><annotation encoding="application/x-tex">1.2 \times 24 = 28.8</annotation></semantics></math>
+VA, which is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>28.8</mn><mo>÷</mo><mn>40</mn><mo>=</mo><mn>72</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">28.8 \div 40 = 72\%</annotation></semantics></math>
+of the rating</p>
+<div class="keys" data-seq="24 × 208 ÷ 240 =" data-label="secondary, V">
+<p><strong>On the calculator: secondary, V</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">24</span> <span
+class="k">×</span> <span class="k">208</span> <span class="k">÷</span>
+<span class="k">240</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">20.8</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">24</span> <span
+class="k">×</span> <span class="k">208</span> <span class="k">÷</span>
+<span class="k">240</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">20.8</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 20.8 V on the wrong tap, which is low enough
+to make contactors chatter. Move the tap to 208 V. The transformer is
+rated for 1.67 A and the load is 1.2 A (72%), so it has margin left.
+Measure the secondary voltage again with all loads on after moving the
+tap.</p>
+</div>
+</section>
+<section id="k2-verify" class="level3">
+<h3>Verify operating parameters</h3>
+<p><strong>Tools and equipment.</strong> The same reference instruments,
+plus the controller’s software for reading and setting points, trends
+and alarms.</p>
+<p><strong>Manufacturer’s specifications.</strong> Each controller,
+sensor and actuator has published ranges, accuracies and settings. The
+sequence of operation from the design says how they work together.
+Commissioning checks that the installed system does both.</p>
+<p><strong>Parameters.</strong> A control system watches and controls
+these values. Each one is checked against a reference and its alarm
+limits are tested:</p>
+<ul>
+<li><strong>Alarm.</strong> Every alarm point must be tested by forcing
+the condition (or simulating it) and confirming that the alarm appears
+where it should, at the operator workstation, by text or email, or on a
+local panel. An alarm that never arrives is worse than none, because
+people trust it.</li>
+<li><strong>Humidity.</strong> Humidity sensors drift more than
+temperature sensors. Check them against a calibrated reference
+hygrometer.</li>
+<li><strong>Temperature.</strong> Check each sensor against a reference
+thermometer placed beside it, in the same air or water.</li>
+<li><strong>Pressures.</strong> Check static pressure and differential
+pressure transmitters against a reference manometer at the same tubing
+connections.</li>
+<li><strong>Flow.</strong> Check air and water flow readings against the
+test and balance readings or a reference instrument.</li>
+<li><strong>Levels.</strong> Check level sensors and switches in tanks,
+sumps and reservoirs by raising and lowering the level.</li>
+</ul>
+<p><strong>Programming.</strong> Load or check the control program
+against the sequence of operation. Check schedules, occupied and
+unoccupied set points, holidays, time zone and daylight time, and the
+start-stop logic of each piece of equipment.</p>
+<p><strong>Set point adjustments.</strong> Set each controller’s set
+point to the design. Understand the terms:</p>
+<ul>
+<li>the <strong>set point</strong> is the value the controller is trying
+to hold</li>
+<li>the <strong>differential</strong> of an on-off control is the gap
+between its on and off points</li>
+<li><strong>offset</strong> is the steady difference between the set
+point and the actual value that a proportional-only controller
+leaves</li>
+<li>the <strong>proportional band</strong> is the change in the
+controlled value that moves the output from 0% to 100%</li>
+</ul>
+<p><strong>Load requirements.</strong> Check that the controls respond
+to the load as the design intends. Raise the load (or simulate it by
+changing the set point) and confirm that the equipment stages up, the
+valves open and the fans speed up. Then lower it and confirm the
+reverse.</p>
+<p><strong>Operating controls adjustments.</strong> Operating controls
+run the equipment in normal service: thermostats, humidistats, pressure
+controls for head pressure and fan cycling, and the like. Adjust them to
+the design values and confirm that they cycle the equipment at those
+values.</p>
+<p><strong>Calibrate controls.</strong> Compare each sensor’s reading
+with a reference. If they differ by more than the device’s accuracy,
+apply an offset (a one-point correction) in the controller, or for
+transmitters with zero and span adjustments, do a <strong>two-point
+calibration</strong> at the low and high ends of the range. Analog
+signals map linearly onto the measured range:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">value</mtext><mo>=</mo><mtext mathvariant="normal">range low</mtext><mo>+</mo><mfrac><mrow><mtext mathvariant="normal">signal</mtext><mo>−</mo><mtext mathvariant="normal">signal low</mtext></mrow><mtext mathvariant="normal">signal span</mtext></mfrac><mo>×</mo><mtext mathvariant="normal">range span</mtext></mrow><annotation encoding="application/x-tex">\text{value} = \text{range low} + \frac{\text{signal} - \text{signal low}}{\text{signal span}} \times \text{range span}</annotation></semantics></math></p>
+<p>For a 4-20 mA signal the signal low is 4 mA and the span is 16 mA.
+The 4 mA <strong>live zero</strong> lets the controller tell a reading
+of zero (4 mA) from a broken wire (0 mA). For a 0-10 V signal the low is
+0 V and the span is 10 V. For a standard pneumatic signal the low is 20
+kPa and the span is 80 kPa. ISA-50.00.01 sets out 4-20 mA as the
+standard analog signal range.</p>
+<p><strong>Test safety controls.</strong> Safety controls protect people
+and equipment. Every one of them must be tested by making it trip, not
+by looking at its setting.</p>
+<ul>
+<li><strong>High pressure cut-out.</strong> On refrigeration systems,
+raise the head pressure (for example by blocking the condenser airflow
+or stopping the condenser fan) and confirm that the compressor stops at
+the set pressure. Record the cut-out and cut-in pressures. Some high
+pressure controls must be manually reset.</li>
+<li><strong>Low pressure cut-out.</strong> Pump the system down or close
+the liquid line and confirm that the compressor stops at the set
+pressure.</li>
+<li><strong>Freeze stat.</strong> Cool the sensing element with a cold
+spray or ice water and confirm that the fan stops and the outdoor
+dampers close, as the sequence says.</li>
+<li><strong>Flow switches.</strong> Stop the flow and confirm that the
+equipment it protects stops.</li>
+<li><strong>Fire and smoke shutdowns, high limits, oil pressure and
+motor overloads</strong> are tested as the manufacturer and the design
+specify.</li>
+</ul>
+<p>Do not leave a safety control jumpered out after a test. Record every
+test, with the setting and the actual trip value.</p>
+<p><strong>Documentation.</strong> Record every point checked, its
+reference reading and its final calibration, every set point, every
+safety trip value, and every alarm test, in the commissioning report.
+Hand over the as-built control drawings, the point list, the sequence of
+operation, and backups of the control program.</p>
+<div class="example box">
+<p><strong>Worked example 10: calibrating a 4-20 mA
+transmitter.</strong> A duct static pressure transmitter has a range of
+0 to 500 Pa and a 4-20 mA output. The loop reads 10.4 mA. A reference
+manometer at the same pickup reads 196 Pa. Find the pressure the
+transmitter is reporting, and its error as a percentage of span.
+(Example values.)</p>
+<p>Step 1. Reported pressure:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>10.4</mn><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>16</mn><mo>×</mo><mn>500</mn><mo>=</mo><mn>200</mn></mrow><annotation encoding="application/x-tex">(10.4 - 4) \div 16 \times 500 = 200</annotation></semantics></math>
+Pa<br />
+Step 2. Error:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mo>−</mo><mn>196</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">200 - 196 = 4</annotation></semantics></math>
+Pa<br />
+Step 3. Error as a percentage of span:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>÷</mo><mn>500</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>0.8</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">4 \div 500 \times 100 = 0.8\%</annotation></semantics></math></p>
+<div class="keys" data-seq="( 10.4 − 4 ) ÷ 16 × 500 ="
+data-label="pressure, Pa">
+<p><strong>On the calculator: pressure, Pa</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">10.4</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">500</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">200.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">10.4</span> <span class="k">−</span> <span class="k">4</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">16</span> <span class="k">×</span> <span class="k">500</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">200.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the transmitter reports 200 Pa, 4 Pa high,
+an error of 0.8% of span. Compare that with the transmitter’s stated
+accuracy. If it is outside, apply a 4 Pa offset in the controller or
+recalibrate the transmitter’s zero, then check again at a second point
+near the top of the range.</p>
+</div>
+<div class="example box">
+<p><strong>Worked example 11: reading a pneumatic signal.</strong> A
+pneumatic thermostat controls a valve on a standard 20 to 100 kPa
+signal. The branch line gauge reads 44 kPa. What percentage of its
+signal range is the thermostat calling for? (Example values. The valve’s
+own spring range sets where it actually strokes.)</p>
+<p>Step 1. Signal above the low end:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>44</mn><mo>−</mo><mn>20</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">44 - 20 = 24</annotation></semantics></math>
+kPa<br />
+Step 2. Percentage:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>÷</mo><mn>80</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>30</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">24 \div 80 \times 100 = 30\%</annotation></semantics></math></p>
+<div class="keys" data-seq="( 44 − 20 ) ÷ 80 × 100 ="
+data-label="signal, %">
+<p><strong>On the calculator: signal, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">44</span> <span class="k">−</span> <span class="k">20</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">80</span> <span class="k">×</span> <span class="k">100</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">30.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">44</span> <span class="k">−</span> <span class="k">20</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">80</span> <span class="k">×</span> <span class="k">100</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">30.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 30% of the signal range. Whether the valve
+is 30% open depends on its spring range. A valve with a 20 to 100 kPa
+spring would be about 30% stroked. A valve with a 55 to 90 kPa spring
+would not have started to move. Checking the valve’s movement against
+the branch pressure is part of the commissioning.</p>
+</div>
+<figure id="fig:k2-controls">
+<img src="figs/k2-controls.svg" style="width:95.0%"
+alt="Commissioning a control system: control transformer with its primary taps and VA rating, a 4-20 mA transmitter loop with the live zero, a pneumatic branch line with its 20-100 kPa signal, and the safety controls tested by tripping them. Worked examples 9 to 11 values." />
+<figcaption aria-hidden="true">Commissioning a control system: control
+transformer with its primary taps and VA rating, a 4-20 mA transmitter
+loop with the live zero, a pneumatic branch line with its 20-100 kPa
+signal, and the safety controls tested by tripping them. Worked examples
+9 to 11 values.</figcaption>
+</figure>
+<div class="check box">
+<p><strong>Check your understanding</strong></p>
+<ol type="1">
+<li>What is a point-to-point check?</li>
+<li>How much current can a 75 VA, 24 V transformer supply?</li>
+<li>Why does a 4-20 mA signal start at 4 mA instead of 0 mA?</li>
+<li>What is the standard pneumatic control signal range?</li>
+<li>A 4-20 mA temperature transmitter has a range of −40 to 60°C. What
+temperature does 12 mA represent?</li>
+<li>What is offset in a proportional controller?</li>
+<li>How should a high pressure cut-out be tested?</li>
+<li>What goes into the commissioning documentation for a control
+system?</li>
+</ol>
+</div>
+<details class="box answers"><summary>Show answers</summary>
+<p><strong>Answers:</strong> 1. Following each wire from the device to
+the controller against the wiring diagram and point list. 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>3.1</mn></mrow><annotation encoding="application/x-tex">75 \div 24 = 3.1</annotation></semantics></math>
+A. 3. So a reading of zero (4 mA) can be told apart from a broken wire
+or failed loop (0 mA). 4. 20 to 100 kPa (3 to 15 psig). 5.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>40</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>16</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">-40 + (12 - 4) \div 16 \times 100 = 10</annotation></semantics></math>°C.
+6. The steady difference between the set point and the actual value. 7.
+By raising the head pressure until it trips, and recording the cut-out
+and cut-in pressures. 8. Every point checked with its reference reading
+and calibration, set points, safety trip values, alarm tests, as-built
+drawings, the point list, the sequence of operation and program
+backups.</p>
+</details>
+<div class="exam box">
+<p><strong>Exam focus.</strong> Know the pre-start-up checklist items
+and why each matters (test equipment, voltage against rating,
+connections, condensate trap and slope, filters, belts and alignment,
+oil and crankcase heat, holding charge, shipping bolts and packaging,
+transformer tap, dampers, dipswitches, thermostat, schematics and
+labels, permits, codes, approval, documentation, sequence of operation),
+the start-up order, how to calculate voltage and current imbalance and
+the 1% NEMA limit, rotation of scrolls and fans, superheat and
+subcooling charging and which systems use which, evaporator and
+condenser temperature differences, minimum outdoor air, recording the
+charge, balancing valves and Kv, pumps and fans with the drive ratio,
+belt deflection and sheave alignment, the eutectic point, glycol
+concentration and freeze point with refractometers and hydrometers,
+control start-up checks, transformer taps and VA, 4-20 mA, 0-10 V and
+20-100 kPa signals, calibration, testing safety controls by tripping
+them, and commissioning documentation.</p>
+</div>
+</section>
+</section>
+</section>
+
+<nav class="tb-pn"><a class="btn" href="line-j.html">← Line J · Install gas-fired systems</a><span></span><a class="btn" href="glossary.html">Glossary and formulas →</a></nav>
+</main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Gabriel’s Study textbook. Written for the SkilledTradesBC harmonized program outline. Check current codes and manufacturer instructions on the job.</p></div></footer>
+</body>
+</html>

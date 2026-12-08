@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470"><title>Control transformer taps, 4-20 mA loop, pneumatic branch signal and safety control tests</title><rect width="720" height="470" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle" font-weight="bold" fill="#1A1512">Commissioning the control system</text>
+<rect x="20" y="50" width="220" height="300" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="130" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Transformer (ex. 9)</text>
+<rect x="70" y="95" width="120" height="90" rx="3" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="130" y="145" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">40 VA</text>
+<text x="60" y="108" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">COM</text>
+<text x="60" y="135" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="bold" fill="#1D5E2C">208</text>
+<text x="60" y="162" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="bold" fill="#D2181F">240</text>
+<line x1="62" y1="105" x2="70" y2="105" stroke="#1A1512" stroke-width="2"/>
+<line x1="62" y1="132" x2="70" y2="132" stroke="#1A1512" stroke-width="2"/>
+<line x1="62" y1="159" x2="70" y2="159" stroke="#1A1512" stroke-width="2"/>
+<line x1="190" y1="115" x2="210" y2="115" stroke="#1A1512" stroke-width="2"/>
+<line x1="190" y1="165" x2="210" y2="165" stroke="#1A1512" stroke-width="2"/>
+<text x="215" y="145" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">24 V</text>
+<text x="130" y="215" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">240 tap on 208 V supply:</text>
+<text x="130" y="233" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">24 x 208 / 240 = 20.8 V</text>
+<text x="130" y="263" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">rated current</text>
+<text x="130" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1A1512">40 / 24 = 1.67 A</text>
+<text x="130" y="311" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1A1512">load 1.2 A = 28.8 VA</text>
+<text x="130" y="329" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1D5E2C">72 % of rating</text>
+<rect x="250" y="50" width="220" height="300" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="360" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">4-20 mA loop (ex. 10)</text>
+<rect x="270" y="90" width="80" height="50" rx="3" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="310" y="112" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#1A1512">transmitter</text>
+<text x="310" y="127" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">0-500 Pa</text>
+<rect x="380" y="90" width="75" height="50" rx="3" fill="#F7F4F1" stroke="#1A1512" stroke-width="2"/>
+<text x="417" y="118" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="bold" fill="#1A1512">controller</text>
+<line x1="350" y1="105" x2="380" y2="105" stroke="#D2181F" stroke-width="2"/>
+<line x1="350" y1="125" x2="380" y2="125" stroke="#1A1512" stroke-width="2"/>
+<text x="365" y="160" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#D2181F">10.4 mA</text>
+<line x1="280" y1="290" x2="450" y2="290" stroke="#1A1512" stroke-width="2"/>
+<line x1="280" y1="290" x2="280" y2="180" stroke="#1A1512" stroke-width="2"/>
+<line x1="280" y1="290" x2="450" y2="190" stroke="#16338C" stroke-width="2"/>
+<text x="280" y="305" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">4 mA</text>
+<text x="450" y="305" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">20 mA</text>
+<text x="274" y="293" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">0</text>
+<text x="274" y="193" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="end" font-weight="normal" fill="#1A1512">500 Pa</text>
+<circle cx="348.0" cy="250.0" r="5" fill="#D2181F" stroke="#D2181F" stroke-width="2"/>
+<text x="358.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="bold" fill="#D2181F">200 Pa</text>
+<text x="360" y="325" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">reference 196 Pa: error 0.8 % of span</text>
+<text x="360" y="342" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#625D58">live zero: 0 mA = broken loop</text>
+<rect x="480" y="50" width="220" height="300" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<text x="590" y="70" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">Pneumatic (ex. 11)</text>
+<circle cx="540" cy="120" r="30" fill="#FFF8E6" stroke="#1A1512" stroke-width="2"/>
+<text x="540" y="118" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1A1512">44</text>
+<text x="540" y="134" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#1A1512">kPa</text>
+<text x="620" y="108" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="normal" fill="#1A1512">branch line</text>
+<text x="620" y="124" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" font-weight="bold" fill="#1A1512">20-100 kPa</text>
+<text x="620" y="140" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" font-weight="normal" fill="#625D58">(3-15 psig)</text>
+<text x="590" y="172" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#16338C">(44 - 20) / 80 = 30 % signal</text>
+<line x1="495" y1="190" x2="685" y2="190" stroke="#CFC8C1" stroke-width="2"/>
+<text x="590" y="210" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#D2181F">Test safeties by tripping them</text>
+<path d="M 499 231 L 504 236 L 512 225" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="518" y="235" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">High pressure cut-out</text>
+<path d="M 499 253 L 504 258 L 512 247" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="518" y="257" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Low pressure cut-out</text>
+<path d="M 499 275 L 504 280 L 512 269" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="518" y="279" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Freeze stat</text>
+<path d="M 499 297 L 504 302 L 512 291" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="518" y="301" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Flow switch</text>
+<path d="M 499 319 L 504 324 L 512 313" stroke="#1D5E2C" stroke-width="3" fill="none"/>
+<text x="518" y="323" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#1A1512">Alarms reach operator</text>
+<text x="40" y="385" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Signal value = range low + (signal - signal low) / signal span x range span.</text>
+<text x="40" y="405" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#625D58">Check every sensor against a reference instrument and record the reading and the correction.</text>
+<text x="40" y="430" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">Never leave a safety control jumpered out after a test. Example values.</text>
+</svg>
