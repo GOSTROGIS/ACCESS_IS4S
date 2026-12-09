@@ -790,3 +790,7 @@ groove gauge	A gauge that checks the shape of a sheave groove for wear.
 volt-ampere (VA)	The unit a transformer is rated in: volts times amperes, used instead of watts because it feeds inductive loads such as coils.
 sealed VA	The VA a relay or contactor coil draws once its armature has pulled in and sealed, used to add up a running control load.
 coil voltage range	The range of applied voltage, 85 to 110 % of rated by NEMA, over which a relay or contactor coil must operate properly.
+anchor	The component that connects a fall protection system to an anchorage. A temporary fall arrest anchor needs at least 22 kN or two times the maximum arrest force (OHS Regulation s.11.6).
+fall clearance	The clear distance needed below the anchor connection for a fall arrest system to stop a worker: lanyard, absorber deployment, harness stretch, the worker below the D-ring and a safety margin.
+bottoming out	Striking the ground or an object below before a fall arrest system has finished stopping the fall.
+fall protection plan	A written plan for a workplace, required in BC where a fall of 7.5 m or more may occur without permanent guardrails (OHS Regulation s.11.3).
