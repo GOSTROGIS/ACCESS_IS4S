@@ -764,3 +764,12 @@ ferrule	A small metal sleeve crimped over the strands of a stranded conductor so
 strip length	The length of insulation removed from a conductor end. It should let the insulation reach the clamp with no bare conductor showing.
 stray strand	A strand of a stranded conductor left outside the terminal clamp, which can short to a neighbouring terminal.
 tug test	Pulling firmly on a terminated conductor to confirm it does not move.
+predicted reading	The meter reading you expect from the sequence of operation, the nameplate and earlier readings, worked out before you measure.
+high resistance connection	A contact, lug or terminal that still conducts but has extra resistance, so it drops voltage and makes heat under load.
+pitted contact	A contact whose surface is eroded by arcing, which raises its resistance.
+phase voltage	The voltage across one winding or one load of a three phase connection.
+line current	The current in a supply line feeding a three phase load.
+phase current	The current in one winding or one load of a three phase connection.
+star point	The common junction of the three windings in a wye connection.
+wye-delta starting	Starting a delta run motor with its windings in wye, which cuts the starting current to one third, then switching to delta to run.
+dual voltage motor	A motor with two windings per phase, connected in series for the higher voltage and in parallel for the lower voltage.
