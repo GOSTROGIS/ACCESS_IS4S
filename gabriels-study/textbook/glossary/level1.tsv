@@ -698,3 +698,14 @@ Interference fit	A fit in which the shaft is always larger than the hole, so the
 Clearance fit	A fit in which there is always a gap between the shaft and the hole.
 Comparator	An instrument that shows how a part differs from a standard or from one point to another.
 Fit	The way a shaft and hole go together: clearance, transition or interference.
+First angle projection	An orthographic layout used mainly in Europe with the top view below the front and the right side view on the left.
+Third angle projection	The orthographic layout used in North America with the top view above the front and the right side view on the right.
+Glass box	A way of picturing orthographic views by tracing the object on the faces of a glass box around it and unfolding the box.
+Key view	The main view that the others are placed around, normally the front view.
+Leader line	A thin line leading a note or dimension to a feature, ending in an arrow, dot or tilde.
+Cutting plane line	A thick line with end arrows that shows where a section or view was taken and the direction of viewing.
+Unidirectional dimensioning	Dimensioning with all numbers reading from the bottom of the sheet.
+Aligned dimensioning	Dimensioning with each number lined up with its dimension line.
+Perspective	A pictorial drawing whose lines run to vanishing points, as the eye sees.
+Pictorial	A drawing that shows an object in one three dimensional view, such as isometric, oblique or perspective.
+Vanishing point	The point a perspective drawing's parallel lines appear to meet at.
