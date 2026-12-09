@@ -586,3 +586,19 @@ snub line	A rope wrapped around a post or beam and paid out by hand to hold a lo
 dog everything	The hand signal to stop all movement of the crane or hoist: the thumb and forefinger crooks of both hands interlocked in front of the body.
 machinery moving rollers	Heavy-duty rollers placed under each corner of a machine so it can be moved in any direction on a hard floor. Also called Hillman rollers or cat tracks.
 headroom	The height available for a lift: the hook fully raised less the hook height with the load rigged tight. It must exceed the landing height.
+cap screw	A high tensile screw made to close standards that threads into a tapped part, often with a hex or hex socket head.
+stud	A rod threaded on both ends. The metal end screws tightly into the part and the nut end takes a nut.
+set screw	A headless screw that holds a hub, collar or gear on a shaft, with a cup, flat, oval, cone or dog point.
+machine screw	A small screw, under 3/4 in and usually under 1/4 in, with a slotted or recessed drive. Sizes below 1/4 in are numbered.
+pitch	Of a screw thread, the distance from a point on one thread to the same point on the next. For Unified threads it is 1 divided by the threads per inch.
+lead	Of a screw thread, how far a nut advances in one turn. It equals the pitch times the number of starts.
+major diameter	The largest diameter of a screw thread, the outside diameter of a bolt.
+minor diameter	The smallest diameter of a screw thread, across the roots of a bolt.
+pitch diameter	The diameter at which the thread and the space between threads are equally thick, about halfway between the major and minor diameters.
+tap drill	The drill for a hole that is to be tapped, sized to leave about 75% of full thread. Roughly the major diameter less the pitch.
+UNC	Unified National Coarse, the thread series used on most commercial fasteners.
+UNF	Unified National Fine, a finer thread series for short engagement or thin walls.
+NPTF	Dryseal National Pipe Taper Fuel thread, a pipe thread whose crests crush into the mating roots to seal without sealant.
+thread class	The Unified fit of a thread: 1A/1B loose, 2A/2B general, 3A/3B close. A is external, B internal.
+property class	The number marked on a metric bolt or nut, such as 8.8, that shows its strength.
+thread insert	A coil or solid insert fitted in an oversize tapped hole to restore a stripped thread or give a strong thread in soft metal.
