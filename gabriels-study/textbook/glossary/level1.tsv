@@ -506,3 +506,6 @@ head pressure	The high side (discharge) pressure, the saturation pressure at the
 memo	A short written message used inside a company, with TO, FROM, DATE and SUBJECT headings. Short for memorandum.
 subject line	The short title of a memo or email that tells the reader what it is about and whether action is needed.
 cc	The copy line of a memo or email, listing people who are informed but do not need to act.
+preventive maintenance	Regularly scheduled inspections and lubrication, plus the adjustments, minor part replacements and minor repairs that keep equipment in good operating condition.
+log sheet	A record of temperatures, pressures and other readings taken at set times every operating day, used to spot changes in a system.
+net oil pressure	Oil pump discharge pressure minus suction pressure, the pressure the oil pump actually develops.
