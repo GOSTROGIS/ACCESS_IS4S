@@ -12754,13 +12754,16 @@ cycle and its COP</li>
 <li>explain how superheat, subcooling, heat exchangers, pressure drops,
 suction and discharge pressure, and volumetric efficiency change the
 cycle</li>
+<li>predict normal evaporating and condensing temperatures from the
+temperature differences across the coils</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> refrigeration, open cycle, expendable
 refrigerant, closed cycle, vapour compression, simple saturated cycle,
 useful superheat, liquid suction heat exchanger, pressure drop, flash
-gas, volumetric efficiency</p>
+gas, volumetric efficiency, evaporator temperature difference,
+condensing temperature difference, head pressure</p>
 </div>
 <section id="f2-definition" class="level3">
 <h3>What refrigeration is</h3>
@@ -13204,6 +13207,148 @@ a low subcooling each moves a point on the P-h diagram. When you learn
 to picture the chart while reading your gauges, diagnosis becomes
 logical rather than guesswork.</p>
 </div>
+</section>
+<section id="f2-operating" class="level3">
+<h3>What the temperatures should be</h3>
+<p>To judge whether a system is working you have to know what its gauges
+should read and why. The Power Engineering 4th Class text (Part B, Book
+4, chapter 118) builds this up from the two heat transfers in the cycle.
+Heat only flows from hot to cold, so the refrigerant must always be
+colder than what it cools and hotter than what it rejects heat to.</p>
+<p><strong>The low side.</strong> The evaporating temperature, and so
+the suction pressure, is set by two things.</p>
+<ul>
+<li><strong>What is being cooled.</strong> The text gives a span from
+about −30 °C (−22 °F) for deep freeze storage up to about 13 °C (55 °F)
+for cool supply air in air conditioning.</li>
+<li><strong>The temperature difference across the evaporator.</strong>
+For heat to move into the refrigerant fast enough, it must boil well
+below the temperature of the medium. The text’s general rule is an
+evaporating temperature 5 to 10 °C (9 to 18 °F) below the cooled
+medium.</li>
+<li><strong>Evaporator size.</strong> For the same heat transfer, an
+undersized evaporator needs a lower evaporating temperature, and an
+oversized one can run warmer. A smaller coil, a dirty coil or low
+airflow all push the suction pressure down.</li>
+</ul>
+<p><strong>The high side.</strong> The head pressure is the saturation
+pressure at the condensing temperature, and that is set by the cooling
+medium (outdoor air or water) and the size and type of condenser. The
+refrigerant must condense hotter than the air or water it gives its heat
+to. For a water cooled condenser, the text’s general rule is a
+condensing temperature about 15 to 20 °C (27 to 36 °F) above the water
+temperature. A hotter day, a dirty condenser or a failed fan raises the
+condensing temperature, and the head pressure rises with it.</p>
+<div class="example box">
+<p><strong>Worked example: an air cooled walk-in cooler.</strong> This
+is the text’s own example, given here by temperatures only because its
+pressures are for R-12, a refrigerant no longer used. The cooler is held
+at 2 °C. Outdoor air enters the condenser at 24 °C. The refrigerant
+evaporates at −6 °C and condenses at 40 °C. Find the evaporator and
+condenser temperature differences.</p>
+<p>Step 1. Evaporator:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2 - (-6) = 8</annotation></semantics></math>
+K, inside the 5 to 10 K rule.<br />
+Step 2. Condenser:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>40</mn><mo>−</mo><mn>24</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">40 - 24 = 16</annotation></semantics></math>
+K above the entering air.</p>
+<div class="keys" data-seq="2 − 6 +⇄− ="
+data-label="evaporator temperature difference, K">
+<p><strong>On the calculator: evaporator temperature difference,
+K</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">−</span> <span class="k">6</span> <span class="k">+⇄−</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">−</span> <span class="k">+/−</span> <span class="k">6</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">8.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="40 − 24 ="
+data-label="condenser temperature difference, K">
+<p><strong>On the calculator: condenser temperature difference,
+K</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">−</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">16.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">−</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">16.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> The coil runs 8 K below the box and the
+condenser 16 K above the outdoor air. On a real system you would read
+the suction and head pressures, convert them to saturation temperatures
+with a P-T chart for that refrigerant, and compare them with the box and
+the outdoor air the same way.</p>
+</div>
+<p>The same idea works in reverse when you troubleshoot. A suction
+saturation temperature much further below the box than usual points to a
+low side problem, such as low airflow, a dirty or iced coil, a
+restriction or a low charge. A condensing temperature much further above
+the outdoor air than usual points to a high side problem, such as a
+dirty condenser, a failed fan, non-condensables or an overcharge. Level
+2, Line L works through each of these on the gauges. The normal
+differences for a particular unit come from its manufacturer, so treat
+the text’s rules as a starting point.</p>
+<figure id="fig:f2-op">
+<img src="figs/f2-operating-temps.svg" style="width:95.0%"
+alt="The two temperature differences that set a system’s pressures. The evaporator must run colder than the box, and the condenser hotter than the outdoor air. Example values from the walk-in cooler." />
+<figcaption aria-hidden="true">The two temperature differences that set
+a system’s pressures. The evaporator must run colder than the box, and
+the condenser hotter than the outdoor air. Example values from the
+walk-in cooler.</figcaption>
+</figure>
+<figure id="fig:f2-op-3d">
+<img src="figs3d/f2-operating-temps-normal.jpg" style="width:100.0%"
+data-scene="f2-operating-temps" data-mode="normal"
+alt="The walk-in cooler in 3D with live thermometers. Switch from normal operation to a dirty condenser, which raises the condensing temperature, or to an iced evaporator, which drops the evaporating temperature." />
+<figcaption aria-hidden="true">The walk-in cooler in 3D with live
+thermometers. Switch from normal operation to a dirty condenser, which
+raises the condensing temperature, or to an iced evaporator, which drops
+the evaporating temperature.</figcaption>
+</figure>
 <div class="exam box">
 <p><strong>Exam focus.</strong> Know the definition of refrigeration,
 open versus closed cycles, the four components and processes, the
@@ -13231,6 +13376,11 @@ and
 kJ/kg. Find RE, HOC and COP.</li>
 <li>What does a liquid suction heat exchanger do to the liquid and to
 the suction vapour?</li>
+<li>A box is held at 3 °C. Using the 5 to 10 °C rule, what range of
+evaporating temperature would you expect?</li>
+<li>Why does a dirty condenser raise the head pressure?</li>
+<li>Why does an undersized evaporator run at a lower suction
+pressure?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -13247,7 +13397,12 @@ kJ/kg,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>H</mi><mi>O</mi><mi>C</mi><mo>=</mo><mn>430</mn><mo>−</mo><mn>395</mn><mo>=</mo><mn>35</mn></mrow><annotation encoding="application/x-tex">HOC = 430 - 395 = 35</annotation></semantics></math>
 kJ/kg,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mn>145</mn><mo>÷</mo><mn>35</mn><mo>=</mo><mn>4.14</mn></mrow><annotation encoding="application/x-tex">COP = 145 \div 35 = 4.14</annotation></semantics></math>.
-8. It subcools the liquid and superheats the suction vapour.</p>
+8. It subcools the liquid and superheats the suction vapour. 9. From −7
+°C to −2 °C. 10. It transfers heat less well, so the refrigerant must
+condense at a higher temperature to reject the same heat, and the
+saturation pressure rises with that temperature. 11. With less surface,
+the refrigerant must boil colder to move the same heat, and a colder
+boiling temperature means a lower pressure.</p>
 </div>
 <div class="example box">
 <p><strong>Worked example: what subcooling buys.</strong> From the
@@ -14199,6 +14354,8 @@ and plastic piping and tubing</li>
 corrosion and mechanical damage</li>
 <li>describe how pipe and tube are prepared and the jointing methods
 used in the trade</li>
+<li>lay out tube bends by the measure-bend method, work out offsets, and
+allow for springback and gain</li>
 <li>describe the factors and methods for penetrating structures and fire
 separations</li>
 <li>describe pre-installation inspection and the installation of piping
@@ -14209,7 +14366,8 @@ and tubing</li>
 <p><strong>Key terms:</strong> schedule, nominal pipe size, Type K, L,
 M, ACR tubing, DWV, PVC, CPVC, PEX, polypropylene, dielectric union,
 cathodic protection, heat trace, press fit, flare, swage, compression
-fitting, NPT, firestop, sleeve</p>
+fitting, NPT, firestop, sleeve, vertex, bend mark, offset bend,
+springback, gain</p>
 </div>
 <section id="h1-types" class="level3">
 <h3>Piping and tubing</h3>
@@ -14359,6 +14517,218 @@ commonly to 37.5°, so the weld penetrates the full wall.</li>
 <li><strong>Grooving.</strong> Steel pipe for grooved couplings is roll
 grooved near the end to the coupling manufacturer’s dimensions.</li>
 </ul>
+</section>
+<section id="h1-bending" class="level3">
+<h3>Bending tube</h3>
+<p>A good bend saves two fittings, two joints and two places to leak.
+Swagelok’s <em>Hand Tube Bender Manual</em> sets out a layout method
+that works for any lever bender, whatever the tube. The manual is
+written for steel and stainless instrument tubing, and its own note on
+softer tubing such as copper is quoted below. Always use the marks and
+minimum radius of the bender in your hand.</p>
+<p><strong>The measure-bend method.</strong> All measurements run to the
+<strong>vertex</strong> of each bend, the point where the centre lines
+of the two straight legs would meet if the bend were sharp.</p>
+<ol type="1">
+<li>Add up the lengths of all the sections to estimate the tube you
+need.</li>
+<li>Put a <strong>reference mark</strong> at the end you measure
+from.</li>
+<li>Measure the first leg length from the reference mark and put a
+<strong>bend mark</strong> there. The bend mark is the vertex.</li>
+<li>Make the bend, lining the bend mark up with the bender’s mark for
+that angle.</li>
+<li>For the next bend, measure from the vertex of the bend you just
+made, and repeat.</li>
+</ol>
+<p>Make every mark all the way around the tube, so you can see it from
+any side. Before a bend that changes direction, put a
+<strong>directional mark</strong> on the heel (outside) of the coming
+bend so it goes the right way.</p>
+<p><strong>Offset bends.</strong> An offset moves the centre line of a
+run sideways, usually to clear an obstruction. Choose the offset angle,
+then multiply the offset dimension (how far the run must move) by the
+allowance for that angle. The answer is the distance between the two
+bend marks.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>O</mi><mo>×</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">L = O \times A</annotation></semantics></math></p>
+<table>
+<thead>
+<tr class="header">
+<th>Offset angle</th>
+<th>Allowance A</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>22½°</td>
+<td>2.613</td>
+</tr>
+<tr class="even">
+<td>30°</td>
+<td>2.000</td>
+</tr>
+<tr class="odd">
+<td>45°</td>
+<td>1.414</td>
+</tr>
+<tr class="even">
+<td>60°</td>
+<td>1.154</td>
+</tr>
+</tbody>
+</table>
+<p>The allowances are the lengths of the slanted leg for each unit of
+offset. A shallow angle needs a longer run between the bends to move the
+same distance, but it is easier on the tube and on the refrigerant
+flow.</p>
+<div class="example box">
+<p><strong>Worked example 1.</strong> The manual’s example: a 45° offset
+must move the run 6.75 in. How far apart are the bend marks?</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mn>6.75</mn><mo>×</mo><mn>1.414</mn><mo>=</mo><mn>9.54</mn></mrow><annotation encoding="application/x-tex">L = 6.75 \times 1.414 = 9.54</annotation></semantics></math>
+in.</p>
+<div class="keys" data-seq="6.75 × 1.414 ="
+data-label="distance between bend marks">
+<p><strong>On the calculator: distance between bend marks</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">6.75</span> <span
+class="k">×</span> <span class="k">1.414</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.5445</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">6.75</span> <span
+class="k">×</span> <span class="k">1.414</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.5445</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> About 9.54 in. The manual rounds this to
+about 9 9/16 in. (9.56 in.) for marking with a tape.</p>
+</div>
+<p><strong>Springback.</strong> Every tube springs back a little when
+the bender lets go. The amount depends on the bend angle, the bend
+radius, the tube material and the wall thickness. The manual says to
+expect to allow 1 to 3° of compensation and to check the finished angle
+against a protractor, a template or a known angle. Its note on soft
+tube: do not bend all the way to the bend mark when bending softer
+tubing such as copper or aluminum. Soft tube follows the die closely and
+can be overbent.</p>
+<p><strong>Gain.</strong> A radiused bend uses less tube than a sharp
+corner. The manual calls the difference the adjustment, or
+<strong>gain</strong>, and uses it as another way to lay out bends. For
+a 90° bend with a 1 in. radius, a sharp corner measured to the vertex is
+1 in. plus 1 in., or 2 in. The curve itself is a quarter circle,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>×</mo><mn>2</mn><mo>×</mo><mn>1</mn><mo>÷</mo><mn>4</mn><mo>=</mo><mn>1.57</mn></mrow><annotation encoding="application/x-tex">\pi \times 2 \times 1 \div 4 = 1.57</annotation></semantics></math>
+in. The gain is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>−</mo><mn>1.57</mn><mo>=</mo><mn>0.43</mn></mrow><annotation encoding="application/x-tex">2 - 1.57 = 0.43</annotation></semantics></math>
+in. If you lay out several bends by adding up vertex lengths, take the
+gain off for each bend or the finished piece comes out long.</p>
+<div class="keys" data-seq="π × 2 × 1 ÷ 4 ="
+data-label="length of a 90 degree bend, 1 in radius">
+<p><strong>On the calculator: length of a 90 degree bend, 1 in
+radius</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">π</span> <span
+class="k">×</span> <span class="k">2</span> <span class="k">×</span>
+<span class="k">1</span> <span class="k">÷</span> <span
+class="k">4</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.570796327</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">π</span> <span
+class="k">×</span> <span class="k">2</span> <span class="k">×</span>
+<span class="k">1</span> <span class="k">÷</span> <span
+class="k">4</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.570796327</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="2 − 1.5708 ="
+data-label="gain for that bend">
+<p><strong>On the calculator: gain for that bend</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">−</span> <span class="k">1.5708</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.4292</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">−</span> <span class="k">1.5708</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.4292</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure id="fig:h1-bending">
+<img src="figs/h1-tube-bending.svg" style="width:95.0%"
+alt="Bend layout. Top: the measure-bend method, with every length measured to the vertex. Middle: an offset, where the distance between the bend marks is the offset times the allowance. Bottom: gain, the length saved by a radiused bend compared with a sharp corner." />
+<figcaption aria-hidden="true">Bend layout. Top: the measure-bend
+method, with every length measured to the vertex. Middle: an offset,
+where the distance between the bend marks is the offset times the
+allowance. Bottom: gain, the length saved by a radiused bend compared
+with a sharp corner.</figcaption>
+</figure>
+<figure id="fig:h1-bending-3d">
+<img src="figs3d/h1-tube-bender-set.jpg" style="width:100.0%"
+data-scene="h1-tube-bender" data-mode="set"
+alt="A lever bender in 3D. Step from the tube set in the die with the bend mark lined up, to a finished 90° bend, to a 45° offset that moves the run around an obstruction." />
+<figcaption aria-hidden="true">A lever bender in 3D. Step from the tube
+set in the die with the bend mark lined up, to a finished 90° bend, to a
+45° offset that moves the run around an obstruction.</figcaption>
+</figure>
 </section>
 <section id="h1-joints" class="level3">
 <h3>Jointing methods</h3>
@@ -14560,7 +14930,7 @@ isolators where needed to stop vibration and chafing (C9).</li>
 <li><strong>Penetrations</strong> sleeved and sealed as above.</li>
 </ul>
 <div class="example box">
-<p><strong>Worked example 1. Supports for a run.</strong> A straight
+<p><strong>Worked example 2. Supports for a run.</strong> A straight
 horizontal run of copper is 18 m long. The specification calls for a
 support at each end and supports at no more than 2.4 m spacing. How many
 supports are needed?</p>
@@ -14653,6 +15023,13 @@ refrigerant lines.</li>
 <li>What standard are firestop systems tested to in Canada?</li>
 <li>A 13 m run needs supports at each end and no more than 1.8 m apart.
 How many supports?</li>
+<li>In the measure-bend method, where is every length measured to?</li>
+<li>A 30° offset must move a run 4 in. How far apart are the bend
+marks?</li>
+<li>Why do you stop short of the bend mark when bending soft
+copper?</li>
+<li>Why does laying out several bends by vertex lengths alone make the
+finished piece too long?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -14665,7 +15042,13 @@ turbulence and can catch debris. 6. On male threads, starting back from
 the end, never on a flare face. 7. Refrigerant rated press fit (also
 flare or compression fittings where allowed). 8. CAN/ULC-S115. 9.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>13</mn><mo>÷</mo><mn>1.8</mn><mo>=</mo><mn>7.2</mn></mrow><annotation encoding="application/x-tex">13 \div 1.8 = 7.2</annotation></semantics></math>,
-round up to 8 spaces, so 9 supports.</p>
+round up to 8 spaces, so 9 supports. 10. To the vertex of each bend,
+where the centre lines of the two legs would meet. 11.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>×</mo><mn>2.000</mn><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">4 \times 2.000 = 8</annotation></semantics></math>
+in. 12. Soft tube follows the die closely and can be overbent, so leave
+room for springback and check the angle. 13. A radiused bend uses less
+tube than a sharp corner. Each bend has a gain that must be taken
+off.</p>
 </div>
 </section>
 </section>
@@ -16145,6 +16528,11 @@ is the usual check of belt tension. (<a href="#l1">L1</a>)
 A fixed reference point with a known elevation, set by a surveyor. (<a
 href="#c1">C1</a>)
 </dd>
+<dt><strong>bend mark</strong></dt>
+<dd>
+A mark on a tube at the vertex of a bend, lined up with the bender’s
+mark for the angle. (<a href="#h1">H1</a>)
+</dd>
 <dt><strong>bimetallic strip relay</strong></dt>
 <dd>
 A thermal overload relay in which the heater bends a strip of two
@@ -16369,6 +16757,11 @@ that carries condensed water away from the coil. (<a href="#g2">G2</a>)
 <dd>
 Tablets placed in a condensate pan to slow the growth of algae and slime
 that block drains. (<a href="#l1">L1</a>)
+</dd>
+<dt><strong>condensing temperature difference</strong></dt>
+<dd>
+How far the condensing temperature sits above the air or water that
+cools the condenser. (<a href="#f2">F2</a>)
 </dd>
 <dt><strong>conductor</strong></dt>
 <dd>
@@ -16678,6 +17071,11 @@ The difference between the air temperature entering the evaporator
 (often the box temperature) and the saturated evaporating temperature.
 (<a href="#c8">C8</a>)
 </dd>
+<dt><strong>evaporator temperature difference</strong></dt>
+<dd>
+How far the evaporating temperature sits below the medium being cooled.
+A general rule is 5 to 10 degrees C. (<a href="#f2">F2</a>)
+</dd>
 <dt><strong>expendable refrigerant</strong></dt>
 <dd>
 A refrigerant used once and released, as in an open cycle, rather than
@@ -16840,6 +17238,11 @@ polyethylene. (<a href="#b2">B2</a>)
 The thermostat terminal that calls for the indoor fan. (<a
 href="#h3">H3</a>)
 </dd>
+<dt><strong>gain</strong></dt>
+<dd>
+The length saved by a radiused bend compared with a sharp corner, taken
+off when laying out bends. (<a href="#h1">H1</a>)
+</dd>
 <dt><strong>galvanic corrosion</strong></dt>
 <dd>
 Corrosion that happens when two different metals, such as copper and
@@ -16922,6 +17325,11 @@ href="#a1">A1</a>)
 Hydrochlorofluorocarbon: a refrigerant such as R-22 that contains
 hydrogen, so it breaks down sooner in the atmosphere and has a lower,
 but not zero, ozone depletion potential. (<a href="#c6">C6</a>)
+</dd>
+<dt><strong>head pressure</strong></dt>
+<dd>
+The high side (discharge) pressure, the saturation pressure at the
+condensing temperature. (<a href="#f2">F2</a>)
 </dd>
 <dt><strong>head pressure control</strong></dt>
 <dd>
@@ -17445,6 +17853,11 @@ called delay on de-energize. (<a href="#e4">E4</a>)
 <dd>
 A change in the direction of a pipe run so it can pass an obstruction
 and continue parallel to its original line. (<a href="#c1">C1</a>)
+</dd>
+<dt><strong>offset bend</strong></dt>
+<dd>
+Two equal bends that move the centre line of a run sideways, usually to
+clear an obstruction. (<a href="#h1">H1</a>)
 </dd>
 <dt><strong>ohm</strong></dt>
 <dd>
@@ -18193,6 +18606,11 @@ pipe. (<a href="#c9">C9</a>)
 A bar that holds sling legs apart above a load so the slings pull
 straight down and do not crush the equipment. (<a href="#b7">B7</a>)
 </dd>
+<dt><strong>springback</strong></dt>
+<dd>
+The small amount a tube springs back after bending. Allow for it and
+check the finished angle. (<a href="#h1">H1</a>)
+</dd>
 <dt><strong>spring isolator</strong></dt>
 <dd>
 A spring mount or hanger that keeps equipment vibration from passing
@@ -18525,6 +18943,11 @@ testing with a meter, before work begins. (<a href="#a3">A3</a>)
 A sliding scale that lets you read between the main scale divisions,
 commonly to 0.001 in or 0.02 mm. (<a href="#b5">B5</a>)
 </dd>
+<dt><strong>vertex</strong></dt>
+<dd>
+The point where the centre lines of the two straight legs of a bend
+would meet. Bend lengths are measured to it. (<a href="#h1">H1</a>)
+</dd>
 <dt><strong>viscosity</strong></dt>
 <dd>
 A fluid’s resistance to flow. (<a href="#c1">C1</a>)
@@ -18765,6 +19188,10 @@ href="#e3-imbalance">E3</a>)</p>
 <p><strong>The closed vapour compression cycle</strong> (<a
 href="#f2-closed">F2</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mfrac><mrow><msub><mi>h</mi><mn>1</mn></msub><mo>−</mo><msub><mi>h</mi><mn>4</mn></msub></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">COP = \frac{h_1 - h_4}{h_2 - h_1}</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Bending tube</strong> (<a href="#h1-bending">H1</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>O</mi><mo>×</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">L = O \times A</annotation></semantics></math></p>
 </div>
 </section>
 </section>

@@ -495,3 +495,11 @@ time closing	A timed contact that is delayed as it closes. Marked TC.
 time opening	A timed contact that is delayed as it opens. Marked TO.
 timing relay	A relay whose timed contacts wait a set time before changing state.
 wire number	A number given to every point that is connected together on a schematic, used to label terminals and wires.
+vertex	The point where the centre lines of the two straight legs of a bend would meet. Bend lengths are measured to it.
+bend mark	A mark on a tube at the vertex of a bend, lined up with the bender's mark for the angle.
+offset bend	Two equal bends that move the centre line of a run sideways, usually to clear an obstruction.
+springback	The small amount a tube springs back after bending. Allow for it and check the finished angle.
+gain	The length saved by a radiused bend compared with a sharp corner, taken off when laying out bends.
+evaporator temperature difference	How far the evaporating temperature sits below the medium being cooled. A general rule is 5 to 10 degrees C.
+condensing temperature difference	How far the condensing temperature sits above the air or water that cools the condenser.
+head pressure	The high side (discharge) pressure, the saturation pressure at the condensing temperature.
