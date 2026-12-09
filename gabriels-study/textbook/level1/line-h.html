@@ -26,7 +26,7 @@
   </div>
 </header>
 <div class="wrap tb-layout">
-<nav class="tb-toc" aria-label="In this chapter"><details class="tb-toc-d" open><summary>Contents</summary><p class="tb-toc-h">Line H · Install HVAC/R systems</p><ol><li><a href="#h1">H1 · Install HVAC/R piping and tubing</a><ol><li><a href="#h1-types">Piping and tubing</a></li><li><a href="#h1-protect">Protecting piping and tubing</a></li><li><a href="#h1-prepare">Preparing pipe and tube</a></li><li><a href="#h1-bending">Bending tube</a></li><li><a href="#h1-joints">Jointing methods</a></li><li><a href="#h1-joining">Joining pipe and tube</a></li><li><a href="#h1-penetrations">Structure penetrations</a></li><li><a href="#h1-inspection">Pre-installation inspection</a></li><li><a href="#h1-install">Installing piping and tubing</a></li><li><a href="#h1-slope">Slope and supporting refrigerant lines in the field</a></li></ol></li><li><a href="#h2">H2 · Install HVAC/R systems</a><ol><li><a href="#h2-before">Before you start</a></li><li><a href="#h2-supports">Supports and piping</a></li><li><a href="#h2-assembly">Assembly and wiring</a></li><li><a href="#h2-testing">Testing</a></li><li><a href="#h2-evacuation">Evacuation</a></li><li><a href="#h2-charging">Charging</a></li><li><a href="#h2-pumpdown">Pumping down and purging</a></li><li><a href="#h2-efficiency">Efficiency ratings</a></li></ol></li><li><a href="#h3">H3 · Install control systems</a><ol><li><a href="#h3-planning">Planning the installation</a></li><li><a href="#h3-assembly">Assembly</a></li><li><a href="#h3-wiring">Field wiring</a></li><li><a href="#h3-terminations">Terminations</a></li><li><a href="#h3-verification">Verification</a></li></ol></li></ol><p><a href="index.html">All chapters</a> · <a href="../index.html">All levels</a></p></details></nav>
+<nav class="tb-toc" aria-label="In this chapter"><details class="tb-toc-d" open><summary>Contents</summary><p class="tb-toc-h">Line H · Install HVAC/R systems</p><ol><li><a href="#h1">H1 · Install HVAC/R piping and tubing</a><ol><li><a href="#h1-types">Piping and tubing</a></li><li><a href="#h1-protect">Protecting piping and tubing</a></li><li><a href="#h1-prepare">Preparing pipe and tube</a></li><li><a href="#h1-bending">Bending tube</a></li><li><a href="#h1-joints">Jointing methods</a></li><li><a href="#h1-joining">Joining pipe and tube</a></li><li><a href="#h1-penetrations">Structure penetrations</a></li><li><a href="#h1-inspection">Pre-installation inspection</a></li><li><a href="#h1-install">Installing piping and tubing</a></li><li><a href="#h1-slope">Slope and supporting refrigerant lines in the field</a></li></ol></li><li><a href="#h2">H2 · Install HVAC/R systems</a><ol><li><a href="#h2-before">Before you start</a></li><li><a href="#h2-supports">Supports and piping</a></li><li><a href="#h2-assembly">Assembly and wiring</a></li><li><a href="#h2-testing">Testing</a></li><li><a href="#h2-evacuation">Evacuation</a></li><li><a href="#h2-charging">Charging</a></li><li><a href="#h2-pumpdown">Pumping down and purging</a></li><li><a href="#h2-efficiency">Efficiency ratings</a></li></ol></li><li><a href="#h3">H3 · Install control systems</a><ol><li><a href="#h3-planning">Planning the installation</a></li><li><a href="#h3-assembly">Assembly</a></li><li><a href="#h3-wiring">Field wiring</a></li><li><a href="#h3-terminations">Terminations</a></li><li><a href="#h3-verification">Verification</a></li><li><a href="#h3-transformer">Sizing the 24 V control transformer</a></li></ol></li></ol><p><a href="index.html">All chapters</a> · <a href="../index.html">All levels</a></p></details></nav>
 <script>(function(){var d=document.querySelector('.tb-toc-d');if(d&&window.matchMedia('(max-width:768px)').matches)d.removeAttribute('open');})();</script>
 <main class="tb-main">
 <section id="line-h" class="level1">
@@ -1509,13 +1509,15 @@ and
 controls, including cooler, freezer and residential thermostats</li>
 <li>describe wire termination methods and the verification of control
 operating ranges</li>
+<li>check that a 24 V control transformer can carry its connected load,
+and verify coil voltage under load</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> line voltage, extra-low voltage, Class 2
 circuit, R, C, W, Y, G, O/B terminals, defrost timer, wire nut, crimp
 connector, terminal strip, lug, torque, setpoint, differential, cut in,
-cut out</p>
+cut out, volt-ampere (VA), sealed VA, coil voltage range</p>
 </div>
 <section id="h3-planning" class="level3">
 <h3>Planning the installation</h3>
@@ -1681,12 +1683,195 @@ overshoot.</p>
 <p><strong>Answer:</strong> Cut in at 4°C. The product sees roughly 2 to
 4°C.</p>
 </div>
+</section>
+<section id="h3-transformer" class="level3">
+<h3>Sizing the 24 V control transformer</h3>
+<p>Every 24 V coil and thermostat on a control circuit is fed by one
+small transformer. When you add a control, a relay or an accessory,
+check that the transformer can carry the extra load before you
+leave.</p>
+<p>A transformer is rated in <strong>volt-amperes (VA)</strong>, not
+watts, because it feeds inductive loads such as relay and contactor
+coils (Herman, <em>Industrial Motor Control</em>, chapter 6). The most
+current it can supply is its VA rating divided by its secondary
+voltage:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mrow><mi>V</mi><mi>A</mi></mrow><mi>E</mi></mfrac></mrow><annotation encoding="application/x-tex">I = \frac{VA}{E}</annotation></semantics></math></p>
+<p><strong>Checking the load.</strong></p>
+<ul>
+<li><strong>Add up the connected VA.</strong> Read the coil VA on each
+contactor, relay, solenoid and the thermostat from its nameplate or data
+sheet, and add them. Use the sealed (holding) rating for the running
+load.</li>
+<li><strong>Compare with the nameplate.</strong> The total must stay
+under the transformer rating. A transformer run over its rating
+overheats, and its secondary voltage sags.</li>
+<li><strong>Check the voltage under load.</strong> NEMA requires
+contactors and relays to work properly between 85 % and 110 % of their
+rated coil voltage (Herman, chapter 5). For a 24 V coil that is 20.4 V
+to 26.4 V. Measure at the coil with everything energized. A coil below
+its range may pick up but not seal, so it chatters and overheats, and
+the contacts pit.</li>
+<li><strong>Fix an overload properly.</strong> Fit a transformer with a
+higher VA rating, or feed the added accessory from its own transformer.
+Keep it Class 2 where the controls are wired as Class 2 (see the field
+wiring rules above and the CEC).</li>
+</ul>
+<figure id="fig:h3-va">
+<img src="figs/h3-transformer-va.svg" style="width:95.0%"
+alt="Adding up the 24 V control load against a 40 VA transformer, the available current, and the 85 to 110 % coil voltage window. The coil VA values and the 40 VA rating are illustrative." />
+<figcaption aria-hidden="true">Adding up the 24 V control load against a
+40 VA transformer, the available current, and the 85 to 110 % coil
+voltage window. The coil VA values and the 40 VA rating are
+illustrative.</figcaption>
+</figure>
+<p>The model shows the same control panel. Switch to overloaded to add a
+25 VA accessory: the bar runs past the 40 VA mark, the windings glow and
+the contactor chatters.</p>
+<figure id="fig:h3-va-3d">
+<img src="figs3d/h3-transformer-va-over.jpg" style="width:100.0%"
+data-scene="h3-transformer-va" data-mode="over"
+alt="A 40 VA control transformer feeding four 24 V loads, then overloaded with a 25 VA accessory so the connected load reaches 47 VA. The VA figures are illustrative." />
+<figcaption aria-hidden="true">A 40 VA control transformer feeding four
+24 V loads, then overloaded with a 25 VA accessory so the connected load
+reaches 47 VA. The VA figures are illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2. Is the transformer big enough?</strong> A
+heat pump control uses a 40 VA, 24 V transformer. The connected load is
+a 7 VA contactor coil, a 4 VA fan relay coil, a 9 VA reversing valve
+solenoid and a 2 VA thermostat. Find the current the transformer can
+supply, the load current and the percentage loading. The VA values are
+illustrative.</p>
+<p>Step 1. Maximum current
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>40</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>1.67</mn></mrow><annotation encoding="application/x-tex">= 40 \div 24 = 1.67</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="40 ÷ 24 ="
+data-label="Transformer current, A">
+<p><strong>On the calculator: Transformer current, A</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">÷</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.666666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">40</span> <span
+class="k">÷</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1.666666667</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. Connected load
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>7</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">= 7 + 4 + 9 + 2 = 22</annotation></semantics></math>
+VA, so the load current
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>22</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>0.92</mn></mrow><annotation encoding="application/x-tex">= 22 \div 24 = 0.92</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="( 7 + 4 + 9 + 2 ) ÷ 24 ="
+data-label="Load current, A">
+<p><strong>On the calculator: Load current, A</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">7</span> <span class="k">+</span> <span class="k">4</span>
+<span class="k">+</span> <span class="k">9</span> <span
+class="k">+</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">÷</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.916666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">7</span> <span class="k">+</span> <span class="k">4</span>
+<span class="k">+</span> <span class="k">9</span> <span
+class="k">+</span> <span class="k">2</span> <span class="k">)</span>
+<span class="k">÷</span> <span class="k">24</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.916666666</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Loading
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>22</mn><mo>÷</mo><mn>40</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>55</mn></mrow><annotation encoding="application/x-tex">= 22 \div 40 \times 100 = 55</annotation></semantics></math>
+%</p>
+<div class="keys" data-seq="22 ÷ 40 × 100 ="
+data-label="Percent of rating">
+<p><strong>On the calculator: Percent of rating</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">22</span> <span
+class="k">÷</span> <span class="k">40</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">55.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">22</span> <span
+class="k">÷</span> <span class="k">40</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">55.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the transformer can supply about 1.67 A and
+the load draws about 0.92 A, 55 % of its rating. Adding a 25 VA
+accessory would bring it to 47 VA, over the 40 VA rating.</p>
+</div>
 <div class="exam box">
 <p><strong>Exam focus.</strong> Know thermostat mounting rules,
 separation of line and extra-low voltage wiring, the residential
 terminal letters, how cooler and freezer controls differ, crimp
 connector colours and how setpoint, differential, cut in and cut out
-relate.</p>
+relate. Be able to add up the 24 V load in VA, find I = VA ÷ E and state
+the 85 to 110 % coil voltage range.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -1699,6 +1884,13 @@ air?</li>
 <li>How do you know how tight a lug should be?</li>
 <li>A thermostat cuts out at -20°C with a 3 K differential. Where does
 it cut in?</li>
+<li>Why is a control transformer rated in VA rather than watts?</li>
+<li>A 75 VA, 24 V transformer: what is the most current it can
+supply?</li>
+<li>Coils on a 40 VA transformer total 34 VA. Can you add a 9 VA damper
+actuator?</li>
+<li>What voltage range should a 24 V contactor coil see under load, and
+what happens if it is too low?</li>
 </ol>
 </div>
 <details class="box answers"><summary>Show answers</summary>
@@ -1706,7 +1898,15 @@ it cut in?</li>
 temperature, not drafts or supply air. 2. The compressor (cooling, or
 heating on a heat pump). 3. The liquid line solenoid valve. 4. Blue. 5.
 From the torque value marked on the equipment or in its instructions. 6.
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>20</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo>−</mo><mn>17</mn><mi>°</mi><mtext mathvariant="normal">C</mtext></mrow><annotation encoding="application/x-tex">-20 + 3 = -17°\text{C}</annotation></semantics></math>.</p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>20</mn><mo>+</mo><mn>3</mn><mo>=</mo><mo>−</mo><mn>17</mn><mi>°</mi><mtext mathvariant="normal">C</mtext></mrow><annotation encoding="application/x-tex">-20 + 3 = -17°\text{C}</annotation></semantics></math>.
+7. It feeds inductive loads such as coils, so its current is set by
+volt-amperes, not by true power. 8.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>75</mn><mo>÷</mo><mn>24</mn><mo>=</mo><mn>3.13</mn></mrow><annotation encoding="application/x-tex">75 \div 24 = 3.13</annotation></semantics></math>
+A. 9.
+No. <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>34</mn><mo>+</mo><mn>9</mn><mo>=</mo><mn>43</mn></mrow><annotation encoding="application/x-tex">34 + 9 = 43</annotation></semantics></math>
+VA, over the 40 VA rating. Fit a larger transformer or a separate one.
+10. 20.4 V to 26.4 V (85 to 110 % of 24 V). Too low and the armature may
+not seal, so the coil chatters and overheats and the contacts pit.</p>
 </details>
 </section>
 </section>

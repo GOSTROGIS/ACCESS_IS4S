@@ -787,3 +787,6 @@ adjustable pitch sheave	A motor pulley whose groove width can be changed to set 
 offset misalignment	Two sheaves whose faces are parallel but not in the same plane.
 angular misalignment	Two sheaves whose shafts are not parallel, so the faces meet at an angle.
 groove gauge	A gauge that checks the shape of a sheave groove for wear.
+volt-ampere (VA)	The unit a transformer is rated in: volts times amperes, used instead of watts because it feeds inductive loads such as coils.
+sealed VA	The VA a relay or contactor coil draws once its armature has pulled in and sealed, used to add up a running control load.
+coil voltage range	The range of applied voltage, 85 to 110 % of rated by NEMA, over which a relay or contactor coil must operate properly.
