@@ -777,3 +777,9 @@ slope	The fall of a line over its length, such as 1/4 in per foot, so oil and li
 fall	The drop in height from one end of a sloped line to the other.
 sag	A low spot in a line between supports, where oil or liquid collects.
 line set	A pair of refrigerant lines, liquid and suction, connecting the indoor and outdoor sections of a split system.
+pilot tube	A small tube on a reversing valve that carries pressure from the pilot solenoid valve to one end of the slide.
+bleeder hole	A small hole in a reversing valve piston that lets pressure equalize. Dirt in it can stop the valve shifting.
+mid-stroke	A reversing valve slide stopped partway between its two positions, which lets discharge gas pass into suction.
+hot gas bypass	In a faulty reversing valve, discharge gas leaking straight into the suction side. In capacity control, a deliberate bypass of hot gas.
+clearance volume	The space left above a piston at the top of its stroke, holding gas that is not discharged.
+re-expansion	The expansion of clearance gas to suction pressure on the downstroke, before the suction valve can open.

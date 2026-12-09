@@ -20518,12 +20518,15 @@ a heat pump fail to heat or cool</li>
 <li>describe the cooling, heating and defrost cycles of an air to air
 heat pump</li>
 <li>draw a flow diagram of a heat pump in heating and cooling mode</li>
+<li>troubleshoot a reversing valve by symptom and by line
+temperatures</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> heat pump, reverse cycle, reversing
 valve, pilot solenoid, check valve, indoor coil, outdoor coil, defrost,
-balance point, supplementary heat, COP, HSPF, SEER</p>
+balance point, supplementary heat, COP, HSPF, SEER, pilot tube, bleeder
+hole, mid-stroke, hot gas bypass</p>
 </div>
 <section id="f1-terms" class="level3">
 <h3>Terminology</h3>
@@ -20756,12 +20759,111 @@ through the reversing valve to the compressor.</li>
 <li>Add arrows for flow and label each coil with its function in that
 mode.</li>
 </ol>
+</section>
+<section id="f1-rv-troubleshoot" class="level3">
+<h3>Troubleshooting a reversing valve</h3>
+<p>A heat pump that will not heat or will not cool often has a sound
+reversing valve and a fault somewhere else, so test before you condemn
+it. The troubleshooting table in Audel HVAC Fundamentals (Brumbaugh,
+table 10-1) sorts the faults by symptom.</p>
+<p><strong>Valve will not shift.</strong> Possible causes, roughly from
+the easiest to check:</p>
+<ul>
+<li>no control voltage to the solenoid coil, or a defective coil,</li>
+<li>low refrigerant charge, so there is too little pressure difference
+to move the slide,</li>
+<li>dirt in a pilot bleeder hole or a clogged pilot tube,</li>
+<li>a leaking piston cup or a defective pilot.</li>
+</ul>
+<p>The book’s remedies for a dirty pilot all start the same way: raise
+the head pressure and cycle the solenoid to break the dirt loose. If the
+valve still will not move, it is replaced, with a strainer added to the
+discharge tube.</p>
+<p><strong>Valve starts to shift but stops partway.</strong> There is
+not enough pressure difference or flow to finish the stroke, often from
+a low charge, or the body is damaged. A valve hung at mid-stroke lets
+discharge gas pass straight to the suction port.</p>
+<p><strong>Valve leaks in one position.</strong> A worn needle on the
+slide or pilot lets hot gas bypass into the suction side. The book
+suggests shifting the valve several times and checking again before
+replacing it.</p>
+<p><strong>Checking by temperature.</strong> With the system running and
+stable, compare the line temperatures at the valve. The suction port to
+the compressor should be only a little warmer than the line coming from
+the evaporating coil. A large rise across the valve on the suction side
+means hot gas is leaking into suction. Coil voltage, charge and
+operating pressures are checked as well, before the valve is
+condemned.</p>
+<figure id="fig:f1-rvcheck">
+<img src="figs/f1-reversing-valve-check.svg" style="width:95.0%"
+alt="Line temperatures at a reversing valve in heating mode. In a good valve the suction port is close to the outdoor coil line. A leaking valve heats the suction port. Temperatures are illustrative." />
+<figcaption aria-hidden="true">Line temperatures at a reversing valve in
+heating mode. In a good valve the suction port is close to the outdoor
+coil line. A leaking valve heats the suction port. Temperatures are
+illustrative.</figcaption>
+</figure>
+<p>Switch the model between heating, cooling and a slide stuck at
+mid-stroke, and watch which tubes run hot.</p>
+<figure id="fig:f1-rv-3d">
+<img src="figs3d/f1-reversing-valve-stuck.jpg" style="width:100.0%"
+data-scene="f1-reversing-valve" data-mode="stuck"
+alt="A reversing valve with a see-through body, its slide stuck at mid-stroke. The suction tube runs warm because hot discharge gas leaks into it." />
+<figcaption aria-hidden="true">A reversing valve with a see-through
+body, its slide stuck at mid-stroke. The suction tube runs warm because
+hot discharge gas leaks into it.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2. Is the valve bypassing?</strong> A heat
+pump in heating mode is short of capacity. At the reversing valve you
+read 75 °C on the discharge tube, 66 °C on the tube to the indoor coil,
+2 °C on the tube from the outdoor coil and 26 °C on the suction tube to
+the compressor. On a good valve the suction tube runs only a few kelvin
+warmer than the line from the outdoor coil. The temperatures are
+illustrative.</p>
+<p>Step 1. Temperature rise on the suction side of the valve:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>26</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>24</mn></mrow><annotation encoding="application/x-tex">26 - 2 = 24</annotation></semantics></math>
+K</p>
+<div class="keys" data-seq="26 - 2 =" data-label="Suction side rise, K">
+<p><strong>On the calculator: Suction side rise, K</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">26</span> <span
+class="k">−</span> <span class="k">2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">24.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">26</span> <span
+class="k">−</span> <span class="k">2</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">24.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> a 24 K rise across the valve on the suction
+side means hot gas is bypassing into suction. Check the charge and the
+coil voltage, then shift the valve several times and recheck before
+replacing it.</p>
+</div>
 <div class="exam box">
 <p><strong>Exam focus.</strong> Know which coil is the condenser in each
 mode, what the check valves do, the three things that happen during
 defrost (valve to cooling, outdoor fan off, supplementary heat on), and
 the symptoms of a reversing valve stuck partway (warm suction, poor
-capacity). The balance point and COP are also common questions.</p>
+capacity). The balance point and COP are also common questions. Know the
+causes of a valve that will not shift, and how a warm suction tube at
+the valve shows a bypass.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -20777,6 +20879,12 @@ cooling mode?</li>
 deliver?</li>
 <li>A heat pump heats when cooling is called for. Name two possible
 causes.</li>
+<li>A reversing valve starts to shift but stops partway. What is the
+usual cause?</li>
+<li>At a reversing valve the line from the evaporating coil reads 5 °C
+and the suction tube to the compressor reads 30 °C. What does it tell
+you?</li>
+<li>What do the book’s remedies for a dirty pilot all start with?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -20789,7 +20897,11 @@ output equals the building’s heat loss. 6.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><mn>4</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">2.5 \times 4 = 10</annotation></semantics></math>
 kW. 7. Any two: failed solenoid coil, no control voltage to the coil,
 stuck slide, low pressure difference from low charge, wrong thermostat
-setting for O or B.</p>
+setting for O or B. 8. Not enough pressure difference or flow to finish
+the stroke, often from a low charge. 9. A
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>30</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">30 - 5 = 25</annotation></semantics></math>
+K rise means hot gas is leaking into the suction. 10. Raising the head
+pressure and cycling the solenoid to break the dirt loose.</p>
 </div>
 </section>
 </section>
@@ -20807,6 +20919,8 @@ suction and discharge pressure, and volumetric efficiency change the
 cycle</li>
 <li>predict normal evaporating and condensing temperatures from the
 temperature differences across the coils</li>
+<li>explain clearance and re-expansion, and calculate volumetric
+efficiency and capacity</li>
 </ul>
 </div>
 <div class="keyterms box">
@@ -20814,7 +20928,8 @@ temperature differences across the coils</li>
 refrigerant, closed cycle, vapour compression, simple saturated cycle,
 useful superheat, liquid suction heat exchanger, pressure drop, flash
 gas, volumetric efficiency, evaporator temperature difference,
-condensing temperature difference, head pressure</p>
+condensing temperature difference, head pressure, displacement,
+clearance volume, re-expansion</p>
 </div>
 <section id="f2-definition" class="level3">
 <h3>What refrigeration is</h3>
@@ -21400,6 +21515,175 @@ thermometers. Switch from normal operation to a dirty condenser, which
 raises the condensing temperature, or to an iced evaporator, which drops
 the evaporating temperature.</figcaption>
 </figure>
+</section>
+<section id="f2-volumetric" class="level3">
+<h3>Volumetric efficiency and capacity</h3>
+<p>The <strong>displacement</strong> of a reciprocating compressor is
+the volume its pistons sweep each second. It never pumps that much
+suction vapour. At the top of each stroke a small <strong>clearance
+volume</strong> of high pressure gas stays above the piston, because the
+valves and the head need room. On the downstroke that gas has to
+re-expand to suction pressure before the suction valve can open, so part
+of every stroke draws nothing in. <strong>Volumetric efficiency</strong>
+is the volume of suction vapour actually pumped divided by the
+displacement.</p>
+<ul>
+<li>A <strong>higher compression ratio</strong> leaves denser gas in the
+clearance, which takes more of the stroke to re-expand, so volumetric
+efficiency falls.</li>
+<li><strong>Worn or broken valves</strong> and worn rings let gas leak
+back, which lowers it further.</li>
+<li><strong>Superheated suction vapour</strong> is less dense, so the
+same volume carries less refrigerant. Volumetric efficiency counts
+volume, so capacity falls with density even when the efficiency does not
+change.</li>
+</ul>
+<p>Capacity is the mass flow of refrigerant times the refrigeration
+effect, and the mass flow is the actual volume pumped divided by the
+specific volume of the suction vapour. That is why a compressor with
+failing valves loses capacity although the cycle drawn on the P-h chart
+looks the same.</p>
+<figure id="fig:f2-ve">
+<img src="figs/f2-volumetric-efficiency.svg" style="width:95.0%"
+alt="On each downstroke the clearance gas re-expands before the suction valve opens. At a higher compression ratio more of the stroke is lost. The stroke fractions are illustrative." />
+<figcaption aria-hidden="true">On each downstroke the clearance gas
+re-expands before the suction valve opens. At a higher compression ratio
+more of the stroke is lost. The stroke fractions are
+illustrative.</figcaption>
+</figure>
+<p>The model runs one cylinder. Watch the suction valve: it opens only
+after the clearance gas has re-expanded. Switch to a high compression
+ratio and it opens later in the stroke.</p>
+<figure id="fig:f2-ve-3d">
+<img src="figs3d/f2-volumetric-high.jpg" style="width:100.0%"
+data-scene="f2-volumetric" data-mode="high"
+alt="A compressor cylinder at a high compression ratio. The bar shows the part of the stroke that draws in vapour." />
+<figcaption aria-hidden="true">A compressor cylinder at a high
+compression ratio. The bar shows the part of the stroke that draws in
+vapour.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 2. Volumetric efficiency and
+capacity.</strong> A compressor has a displacement of 0.0020 m³/s. On
+the R-134a cycle of Worked example 1 (suction specific volume 0.0996
+m³/kg, refrigeration effect 136.3 kJ/kg) it actually pumps 0.0150 kg/s.
+Find the actual volume pumped, the volumetric efficiency and the
+capacity. The displacement and mass flow are illustrative.</p>
+<p>Step 1. Actual volume:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0150</mn><mo>×</mo><mn>0.0996</mn><mo>=</mo><mn>0.001494</mn></mrow><annotation encoding="application/x-tex">0.0150 \times 0.0996 = 0.001494</annotation></semantics></math>
+m³/s</p>
+<div class="keys" data-seq="0.0150 × 0.0996 ="
+data-label="Actual volume, m³/s">
+<p><strong>On the calculator: Actual volume, m³/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.0150</span> <span
+class="k">×</span> <span class="k">0.0996</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.001494</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.0150</span> <span
+class="k">×</span> <span class="k">0.0996</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.001494</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. Volumetric efficiency:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.001494</mn><mo>÷</mo><mn>0.0020</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>74.7</mn></mrow><annotation encoding="application/x-tex">0.001494 \div 0.0020 \times 100 = 74.7</annotation></semantics></math>
+percent</p>
+<div class="keys" data-seq="0.001494 ÷ 0.0020 × 100 ="
+data-label="Volumetric efficiency, %">
+<p><strong>On the calculator: Volumetric efficiency, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.001494</span> <span
+class="k">÷</span> <span class="k">0.0020</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">74.7</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.001494</span> <span
+class="k">÷</span> <span class="k">0.0020</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">74.7</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Capacity:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0150</mn><mo>×</mo><mn>136.3</mn><mo>=</mo><mn>2.04</mn></mrow><annotation encoding="application/x-tex">0.0150 \times 136.3 = 2.04</annotation></semantics></math>
+kW</p>
+<div class="keys" data-seq="0.0150 × 136.3 =" data-label="Capacity, kW">
+<p><strong>On the calculator: Capacity, kW</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.0150</span> <span
+class="k">×</span> <span class="k">136.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.0445</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.0150</span> <span
+class="k">×</span> <span class="k">136.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.0445</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 0.001494 m³/s, a volumetric efficiency of
+about 75 percent, and 2.04 kW of cooling.</p>
+</div>
 <div class="exam box">
 <p><strong>Exam focus.</strong> Know the definition of refrigeration,
 open versus closed cycles, the four components and processes, the
@@ -21407,7 +21691,8 @@ assumptions of a simple saturated cycle, and the direction of each
 variation: subcooling raises RE and COP, lower suction pressure lowers
 capacity and COP and raises the compression ratio, higher head pressure
 lowers RE and COP. Questions may give enthalpies and ask for RE, HOC or
-COP.</p>
+COP. Know why volumetric efficiency falls with a higher compression
+ratio or worn valves.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -21432,6 +21717,12 @@ evaporating temperature would you expect?</li>
 <li>Why does a dirty condenser raise the head pressure?</li>
 <li>Why does an undersized evaporator run at a lower suction
 pressure?</li>
+<li>Why can a reciprocating compressor never pump its full displacement
+of suction vapour?</li>
+<li>What happens to volumetric efficiency as the compression ratio
+rises?</li>
+<li>A compressor displaces 0.0030 m³/s and actually pumps 0.0024 m³/s.
+What is its volumetric efficiency?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -21453,7 +21744,11 @@ kJ/kg,
 condense at a higher temperature to reject the same heat, and the
 saturation pressure rises with that temperature. 11. With less surface,
 the refrigerant must boil colder to move the same heat, and a colder
-boiling temperature means a lower pressure.</p>
+boiling temperature means a lower pressure. 12. Gas left in the
+clearance volume must re-expand to suction pressure before the suction
+valve opens, so part of each stroke draws nothing in. 13. It falls. 14.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.0024</mn><mo>÷</mo><mn>0.0030</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">0.0024 \div 0.0030 \times 100 = 80</annotation></semantics></math>
+percent.</p>
 </div>
 <div class="example box">
 <p><strong>Worked example: what subcooling buys.</strong> From the
@@ -25250,6 +25545,11 @@ href="#b7">B7</a>)
 <dd>
 The number of saw teeth per inch of blade. (<a href="#b1">B1</a>)
 </dd>
+<dt><strong>bleeder hole</strong></dt>
+<dd>
+A small hole in a reversing valve piston that lets pressure equalize.
+Dirt in it can stop the valve shifting. (<a href="#f1">F1</a>)
+</dd>
 <dt><strong>bleeder resistor</strong></dt>
 <dd>
 The part of a voltage divider connected in parallel with the load. (<a
@@ -25508,6 +25808,11 @@ and some insulation. (<a href="#a4">A4</a>)
 <dt><strong>Clearance fit</strong></dt>
 <dd>
 A fit in which there is always a gap between the shaft and the hole.
+</dd>
+<dt><strong>clearance volume</strong></dt>
+<dd>
+The space left above a piston at the top of its stroke, holding gas that
+is not discharged. (<a href="#f2">F2</a>)
 </dd>
 <dt><strong>clevis hanger</strong></dt>
 <dd>
@@ -26484,6 +26789,12 @@ An imperial unit of power equal to 746 W. (<a href="#c1">C1</a>)
 Contacts rated to safely make and break a motor’s locked rotor current
 at a stated voltage. (<a href="#e3">E3</a>)
 </dd>
+<dt><strong>hot gas bypass</strong></dt>
+<dd>
+In a faulty reversing valve, discharge gas leaking straight into the
+suction side. In capacity control, a deliberate bypass of hot gas. (<a
+href="#f1">F1</a>)
+</dd>
 <dt><strong>hot work permit</strong></dt>
 <dd>
 A permit that authorizes work with flame, sparks or heat and records the
@@ -27022,6 +27333,11 @@ mercury, used to measure deep vacuum. (<a href="#b4">B4</a>)
 A small computer on a chip that runs the program in an electronic
 control. (<a href="#b8">B8</a>)
 </dd>
+<dt><strong>mid-stroke</strong></dt>
+<dd>
+A reversing valve slide stopped partway between its two positions, which
+lets discharge gas pass into suction. (<a href="#f1">F1</a>)
+</dd>
 <dt><strong>migration</strong></dt>
 <dd>
 The movement of refrigerant to the coldest part of the system during the
@@ -27435,6 +27751,11 @@ The small solenoid valve on a reversing valve that directs pressure to
 one end of the slide so the discharge to suction pressure difference
 moves it. (<a href="#f1">F1</a>)
 </dd>
+<dt><strong>pilot tube</strong></dt>
+<dd>
+A small tube on a reversing valve that carries pressure from the pilot
+solenoid valve to one end of the slide. (<a href="#f1">F1</a>)
+</dd>
 <dt><strong>Pinning</strong></dt>
 <dd>
 A metal chip wedged in a file’s teeth that scratches the work. (<a
@@ -27752,6 +28073,11 @@ through filter driers. (<a href="#b4">B4</a>)
 <dd>
 Threading rope through the sheaves of a set of blocks. (<a
 href="#b7">B7</a>)
+</dd>
+<dt><strong>re-expansion</strong></dt>
+<dd>
+The expansion of clearance gas to suction pressure on the downstroke,
+before the suction valve can open. (<a href="#f2">F2</a>)
 </dd>
 <dt><strong>refrigerant log</strong></dt>
 <dd>
