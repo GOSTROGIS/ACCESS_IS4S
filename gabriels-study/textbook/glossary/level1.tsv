@@ -738,3 +738,14 @@ tare weight	The weight of an empty cylinder with its permanently attached fittin
 service pressure	The pressure a cylinder is designed to hold in service, stamped with its specification.
 foot ring	The reinforced ring welded to the bottom of a cylinder that keeps it upright and protects the bottom.
 valve protection cap	The screw-on cap that protects a cylinder valve when the cylinder is not in use.
+series-parallel circuit	A circuit that combines series and parallel connections.
+equivalent resistance	The single resistance that could replace a group of resistors and draw the same current from the same voltage.
+product over sum	The formula for two resistors in parallel: their product divided by their sum.
+voltage divider	Resistors in series that divide the supply voltage in proportion to their resistances.
+loaded voltage divider	A voltage divider with a load connected across part of it, making it a series-parallel circuit.
+bleeder resistor	The part of a voltage divider connected in parallel with the load.
+voltage regulation	How much the output voltage of a supply or divider changes as its load changes.
+cell	A single unit that turns chemical energy into electrical energy.
+primary cell	A cell that cannot be recharged, such as a dry cell.
+secondary cell	A cell that can be recharged many times, such as a lead-acid cell.
+ampere-hour	The charge delivered by 1 A flowing for 1 hour, used to rate battery capacity.
