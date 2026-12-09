@@ -503,3 +503,6 @@ gain	The length saved by a radiused bend compared with a sharp corner, taken off
 evaporator temperature difference	How far the evaporating temperature sits below the medium being cooled. A general rule is 5 to 10 degrees C.
 condensing temperature difference	How far the condensing temperature sits above the air or water that cools the condenser.
 head pressure	The high side (discharge) pressure, the saturation pressure at the condensing temperature.
+memo	A short written message used inside a company, with TO, FROM, DATE and SUBJECT headings. Short for memorandum.
+subject line	The short title of a memo or email that tells the reader what it is about and whether action is needed.
+cc	The copy line of a memo or email, listing people who are informed but do not need to act.
