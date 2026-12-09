@@ -391,3 +391,5 @@ wiring (connection) diagram	A diagram that shows where the wires go.
 zeotropic	Describes a blend with temperature glide, which must be charged as liquid.
 thermistor (NTC, PTC)	A resistor whose resistance changes with temperature. NTC resistance falls as temperature rises and PTC resistance rises.
 temperature correction	Adjusting a standing pressure test reading for the change in gas temperature, using absolute pressure and kelvin: P2 = P1 × T2 ÷ T1.
+heat of rejection	The heat a condenser must remove: the refrigeration capacity plus the heat of compression.
+water regulating valve	A valve that sets the condenser water flow from the head pressure, holding the condensing pressure as load and water temperature change.

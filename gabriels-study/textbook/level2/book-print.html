@@ -6834,6 +6834,8 @@ properties</li>
 and how it operates</li>
 <li>select low temperature equipment from the load calculation and the
 documentation</li>
+<li>find the heat of rejection and condenser water flow for a
+water-cooled unit</li>
 <li>plan the placement of equipment</li>
 <li>create a material take-off</li>
 </ul>
@@ -6841,8 +6843,9 @@ documentation</li>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> low temperature, compression ratio,
 discharge temperature, air-cooled, water-cooled, unit cooler, defrost,
-accumulator, liquid line solenoid, load calculation, submittal,
-clearance, insulated floor, levelling, material take-off</p>
+accumulator, liquid line solenoid, load calculation, heat of rejection,
+heat of compression, water regulating valve, submittal, clearance,
+insulated floor, levelling, material take-off</p>
 </div>
 <section id="g2-lowtemp" class="level3">
 <h3>Low temperature refrigeration systems</h3>
@@ -7146,6 +7149,175 @@ with the clearances it needs (see below). Check the line lengths and
 lift between the condensing unit and the evaporator against the
 manufacturer’s limits. Long lines and large lifts reduce capacity and
 can cause oil return problems.</p>
+</section>
+<section id="g2-water" class="level3">
+<h3>Water-cooled units: heat of rejection and water flow</h3>
+<p>When you select a water-cooled condensing unit, you must also confirm
+the site can supply enough condenser water. The condenser has to reject
+more heat than the box load. It carries away the heat picked up in the
+evaporator <strong>plus</strong> the heat the compressor adds while
+compressing the vapour. The sum is the <strong>heat of
+rejection</strong>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">heat of rejection</mtext><mo>=</mo><mtext mathvariant="normal">refrigeration capacity</mtext><mo>+</mo><mtext mathvariant="normal">heat of compression</mtext></mrow><annotation encoding="application/x-tex">\text{heat of rejection} = \text{refrigeration capacity} + \text{heat of compression}</annotation></semantics></math></p>
+<p>The water flow that carries it away follows the water heat formula
+from F2:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>4.19</mn><mo>×</mo><mtext mathvariant="normal">L/s</mtext><mo>×</mo><mi>Δ</mi><mi>T</mi><mspace width="2.0em"></mspace><mtext mathvariant="normal">so</mtext><mspace width="2.0em"></mspace><mtext mathvariant="normal">L/s</mtext><mo>=</mo><mfrac><mi>q</mi><mrow><mn>4.19</mn><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">q = 4.19 \times \text{L/s} \times \Delta T \qquad \text{so} \qquad \text{L/s} = \frac{q}{4.19 \times \Delta T}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+is in kW and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\Delta T</annotation></semantics></math>
+is the rise in water temperature through the condenser in kelvin.</p>
+<ul>
+<li><strong>Use the manufacturer’s figures.</strong> Condensing unit
+data gives the heat of rejection, or the compressor power to add, at the
+design suction and condensing temperatures. The design water
+temperatures come from the tower, loop or fluid cooler.</li>
+<li><strong>Less water, higher head.</strong> Halve the flow and the
+same heat raises the water twice as much, so the condensing temperature
+and head pressure climb. The <strong>water regulating valve</strong>
+opens and closes on head pressure to hold the condensing pressure as the
+water temperature and load change.</li>
+<li><strong>Verify the utilities.</strong> The water supply, the piping
+size, the return path, freeze protection and the drain all have to be
+there before the unit is ordered (Selecting, above).</li>
+</ul>
+<figure id="fig:g2-water">
+<img src="figs/g2-water-cooled.svg" style="width:95.0%"
+alt="The heat of rejection of a water-cooled condenser, made of the box load and the compressor heat, and the water flow needed to carry it away. The compressor heat and water temperatures are illustrative." />
+<figcaption aria-hidden="true">The heat of rejection of a water-cooled
+condenser, made of the box load and the compressor heat, and the water
+flow needed to carry it away. The compressor heat and water temperatures
+are illustrative.</figcaption>
+</figure>
+<p>The model shows the condenser at its design flow. Switch to half flow
+to see the water temperature rise double.</p>
+<figure id="fig:g2-water-3d">
+<img src="figs3d/g2-water-cooled-design.jpg" style="width:100.0%"
+data-scene="g2-water-cooled" data-mode="design"
+alt="A shell and tube water-cooled condenser rejecting 9.18 kW at a design flow of 0.398 L/s, with the water warming 5.5 K. The values are illustrative." />
+<figcaption aria-hidden="true">A shell and tube water-cooled condenser
+rejecting 9.18 kW at a design flow of 0.398 L/s, with the water warming
+5.5 K. The values are illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example: condenser water flow.</strong> The freezer in
+Worked example 8 (F3) needs 6.18 kW of refrigeration. It is to use a
+water-cooled condensing unit. Take the compressor heat at the design
+conditions as 3.0 kW and the condenser water rise as 5.5 K, from 29.5°C
+to 35°C. These two values are illustrative. Find the heat of rejection
+and the water flow.</p>
+<p>Step 1. Heat of rejection
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>6.18</mn><mo>+</mo><mn>3.0</mn><mo>=</mo><mn>9.18</mn></mrow><annotation encoding="application/x-tex">= 6.18 + 3.0 = 9.18</annotation></semantics></math>
+kW</p>
+<div class="keys" data-seq="6.18 + 3.0 ="
+data-label="Heat of rejection, kW">
+<p><strong>On the calculator: Heat of rejection, kW</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">6.18</span> <span
+class="k">+</span> <span class="k">3.0</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.18</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">6.18</span> <span
+class="k">+</span> <span class="k">3.0</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.18</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. Flow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>9.18</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4.19</mn><mo>×</mo><mn>5.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.398</mn></mrow><annotation encoding="application/x-tex">= 9.18 \div (4.19 \times 5.5) = 0.398</annotation></semantics></math>
+L/s</p>
+<div class="keys" data-seq="9.18 ÷ ( 4.19 × 5.5 ) ="
+data-label="Water flow, L/s">
+<p><strong>On the calculator: Water flow, L/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">9.18</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4.19</span>
+<span class="k">×</span> <span class="k">5.5</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.398351052</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">9.18</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">4.19</span>
+<span class="k">×</span> <span class="k">5.5</span> <span
+class="k">)</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.398351052</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. In litres per minute,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.398</mn><mo>×</mo><mn>60</mn><mo>=</mo><mn>23.9</mn></mrow><annotation encoding="application/x-tex">0.398 \times 60 = 23.9</annotation></semantics></math>
+L/min</p>
+<div class="keys" data-seq="0.398 × 60 ="
+data-label="Water flow, L/min">
+<p><strong>On the calculator: Water flow, L/min</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.398</span> <span
+class="k">×</span> <span class="k">60</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">23.88</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.398</span> <span
+class="k">×</span> <span class="k">60</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">23.88</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the condenser must reject about 9.18 kW,
+which needs about 0.4 L/s (24 L/min) of water at a 5.5 K rise. Confirm
+the site can supply it before ordering.</p>
+</div>
 </section>
 <section id="g2-place" class="level3">
 <h3>Equipment placement</h3>
@@ -7456,6 +7628,11 @@ condensing unit?</li>
 take-off?</li>
 <li>You need 22 m of tube with a 10% allowance, sold in 6.1 m lengths.
 How many lengths?</li>
+<li>Why must a condenser reject more heat than the box load?</li>
+<li>A unit has 10 kW of refrigeration and 4 kW of compressor heat. The
+water rises 6 K. What flow is needed?</li>
+<li>What happens to the head pressure if the condenser water flow is cut
+in half?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -7474,7 +7651,11 @@ early so it does not hold up the job. 10.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>22</mn><mo>×</mo><mn>1.1</mn><mo>=</mo><mn>24.2</mn></mrow><annotation encoding="application/x-tex">22 \times 1.1 = 24.2</annotation></semantics></math>
 m,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24.2</mn><mo>÷</mo><mn>6.1</mn><mo>=</mo><mn>3.97</mn></mrow><annotation encoding="application/x-tex">24.2 \div 6.1 = 3.97</annotation></semantics></math>,
-so 4 lengths.</p>
+so 4 lengths. 11. It also rejects the heat the compressor adds to the
+vapour. 12.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>14</mn><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>4.19</mn><mo>×</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.557</mn></mrow><annotation encoding="application/x-tex">14 \div (4.19 \times 6) = 0.557</annotation></semantics></math>
+L/s, about 33 L/min. 13. The water warms twice as much, so the
+condensing temperature and head pressure rise.</p>
 </div>
 <div class="exam box">
 <p><strong>Exam focus.</strong> G2 carries 11 Level 2 questions. Know
@@ -7483,8 +7664,13 @@ discharge temperature, the low temperature components and accessories
 and what each does, the refrigerants and their safety groups, how
 equipment is selected from the load and the documentation, what to
 verify on site, placement rules (clearances, access, indoor and outdoor,
-insulated floor, level), and how to build a material take-off. For G1
-know what an FLRA covers and when to update it.</p>
+insulated floor, level), and how to build a material take-off. For
+water-cooled units, know that the heat of rejection is the capacity plus
+the compressor heat, and find the water flow with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>4.19</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">q = 4.19 \times</annotation></semantics></math>
+L/s
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\times \Delta T</annotation></semantics></math>.
+For G1 know what an FLRA covers and when to update it.</p>
 </div>
 </section>
 </section>
@@ -12691,6 +12877,11 @@ href="#b8">B8</a>)
 The work the compressor adds to the refrigerant, h2 minus h1 on the P-h
 chart. (<a href="#f2">F2</a>)
 </dd>
+<dt><strong>heat of rejection</strong></dt>
+<dd>
+The heat a condenser must remove: the refrigeration capacity plus the
+heat of compression. (<a href="#g2">G2</a>)
+</dd>
 <dt><strong>heat pipe</strong></dt>
 <dd>
 A sealed tube containing a refrigerant that moves heat from a warm end
@@ -13957,6 +14148,12 @@ href="#e1">E1</a>)
 <dd>
 A condenser that rejects heat to water. (<a href="#g2">G2</a>)
 </dd>
+<dt><strong>water regulating valve</strong></dt>
+<dd>
+A valve that sets the condenser water flow from the head pressure,
+holding the condensing pressure as load and water temperature change.
+(<a href="#g2">G2</a>)
+</dd>
 <dt><strong>wear</strong></dt>
 <dd>
 The gradual loss of material from moving parts. (<a href="#l1">L1</a>)
@@ -14037,6 +14234,12 @@ href="#f2-chilled">F2</a>)</p>
 <p><strong>Calculating cooler and freezer loads</strong> (<a
 href="#f3-loads">F3</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>a</mi><mi>b</mi><mi>o</mi><mi>v</mi><mi>e</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>h</mi><mrow><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow></msub><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>b</mi><mi>e</mi><mi>l</mi><mi>o</mi><mi>w</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q = m\,c_{above}\,(T_{in} - T_{freeze}) + m\,h_{latent} + m\,c_{below}\,(T_{freeze} - T_{final})</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Water-cooled units: heat of rejection and water flow</strong>
+(<a href="#g2-water">G2</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">heat of rejection</mtext><mo>=</mo><mtext mathvariant="normal">refrigeration capacity</mtext><mo>+</mo><mtext mathvariant="normal">heat of compression</mtext></mrow><annotation encoding="application/x-tex">\text{heat of rejection} = \text{refrigeration capacity} + \text{heat of compression}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mn>4.19</mn><mo>×</mo><mtext mathvariant="normal">L/s</mtext><mo>×</mo><mi>Δ</mi><mi>T</mi><mspace width="2.0em"></mspace><mtext mathvariant="normal">so</mtext><mspace width="2.0em"></mspace><mtext mathvariant="normal">L/s</mtext><mo>=</mo><mfrac><mi>q</mi><mrow><mn>4.19</mn><mo>×</mo><mi>Δ</mi><mi>T</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">q = 4.19 \times \text{L/s} \times \Delta T \qquad \text{so} \qquad \text{L/s} = \frac{q}{4.19 \times \Delta T}</annotation></semantics></math></p>
 </div>
 <div class="gl-form">
 <p><strong>Reading a standing pressure test</strong> (<a
