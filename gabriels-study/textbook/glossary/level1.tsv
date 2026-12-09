@@ -727,3 +727,14 @@ power	The rate of doing work, measured in watts.
 horsepower	An imperial unit of power equal to 746 W.
 potential energy	Energy a body has because of its position, equal to mass times g times height.
 kinetic energy	Energy a body has because of its motion, equal to one half of mass times velocity squared.
+normal boiling point	The saturation temperature of a liquid at standard atmospheric pressure, 101.3 kPa absolute.
+standard conditions	The conditions used to compare refrigerants: evaporating at −15°C (5°F) and condensing at 30°C (86°F), with 30°C liquid supplied to the metering device.
+specific volume	The volume taken up by one unit of mass of a substance, in m³/kg or ft³/lb.
+latent heat of vaporization	The heat needed to turn a unit mass of saturated liquid into saturated vapour at the same temperature, equal to the vapour enthalpy minus the liquid enthalpy.
+net refrigerating effect	The heat a unit mass of refrigerant actually absorbs from the load between the condensing and evaporating conditions, less than the latent heat because of flash gas.
+miscibility	The ability of a refrigerant and an oil to dissolve into each other.
+leakage tendency	How readily a refrigerant escapes through small openings, set by its pressure, viscosity, density and molecular mass.
+tare weight	The weight of an empty cylinder with its permanently attached fittings, stamped TW on the cylinder.
+service pressure	The pressure a cylinder is designed to hold in service, stamped with its specification.
+foot ring	The reinforced ring welded to the bottom of a cylinder that keeps it upright and protects the bottom.
+valve protection cap	The screw-on cap that protects a cylinder valve when the cylinder is not in use.
