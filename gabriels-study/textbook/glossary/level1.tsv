@@ -709,3 +709,21 @@ Aligned dimensioning	Dimensioning with each number lined up with its dimension l
 Perspective	A pictorial drawing whose lines run to vanishing points, as the eye sees.
 Pictorial	A drawing that shows an object in one three dimensional view, such as isometric, oblique or perspective.
 Vanishing point	The point a perspective drawing's parallel lines appear to meet at.
+moment	The turning effect of a force about a point, equal to the force times its perpendicular distance from the point, in N·m.
+equilibrium	The state of a body that does not move because the forces and moments on it balance.
+simply supported beam	A beam resting on supports that let it bend freely without restraint.
+point load	A load on a beam that can be treated as acting at a single point.
+reaction	The force a support pushes back with to hold a beam or lever in equilibrium.
+effort	The force applied to a machine to move its load.
+velocity ratio	The distance moved by the effort divided by the distance moved by the load in a machine.
+efficiency	Work or power output divided by work or power input, often given as a percentage.
+ideal mechanical advantage	The mechanical advantage a machine would have with no losses, equal to its velocity ratio.
+block and tackle	A lifting machine of two pulley blocks with a rope threaded over their sheaves. Its velocity ratio equals the number of rope parts supporting the bottom block.
+wheel and axle	A simple machine where the effort turns a large wheel and the load hangs from a smaller axle on the same shaft. Its velocity ratio is the wheel diameter divided by the axle diameter.
+inclined plane	A sloping surface such as a ramp, used to raise a load with less force over a longer distance.
+work	Force times the distance moved in the direction of the force, measured in joules.
+joule	The SI unit of work and energy, equal to one newton metre.
+power	The rate of doing work, measured in watts.
+horsepower	An imperial unit of power equal to 746 W.
+potential energy	Energy a body has because of its position, equal to mass times g times height.
+kinetic energy	Energy a body has because of its motion, equal to one half of mass times velocity squared.
