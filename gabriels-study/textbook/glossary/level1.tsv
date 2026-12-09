@@ -749,3 +749,7 @@ cell	A single unit that turns chemical energy into electrical energy.
 primary cell	A cell that cannot be recharged, such as a dry cell.
 secondary cell	A cell that can be recharged many times, such as a lead-acid cell.
 ampere-hour	The charge delivered by 1 A flowing for 1 hour, used to rate battery capacity.
+pump down control	A control arrangement that closes a liquid line solenoid and lets the compressor pump the low side down before it stops on low pressure each off cycle.
+noncondensable gas	A gas such as air or nitrogen that will not condense at system conditions, collecting in the condenser and raising head pressure.
+EER	Energy Efficiency Ratio: cooling in BTU/h divided by power input in watts at set peak conditions.
+coefficient of performance	Useful heat moved divided by the energy put in, in the same units. For cooling, COP = EER ÷ 3.412.

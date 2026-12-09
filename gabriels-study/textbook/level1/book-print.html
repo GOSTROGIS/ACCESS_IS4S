@@ -22494,13 +22494,17 @@ temperature system installation</li>
 system</li>
 <li>describe evacuation and charging, including zeotropic and azeotropic
 refrigerants</li>
+<li>pump a system down and explain how noncondensables are removed
+without venting refrigerant</li>
+<li>explain EER, SEER and COP, and calculate EER and COP</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> seismic restraint, pipe identification,
 standing pressure test, triple evacuation, decay test, zeotropic,
 temperature glide, azeotropic, liquid charging, weighed in charge,
-superheat, subcooling</p>
+superheat, subcooling, pump down, king valve, pump down control,
+purging, noncondensable gas, EER, SEER, coefficient of performance</p>
 </div>
 <section id="h2-before" class="level3">
 <h3>Before you start</h3>
@@ -22795,6 +22799,240 @@ class="k">22</span> <span class="k">=</span></td>
 <p><strong>Answer:</strong> Add 253 g, weighed in, then confirm with
 superheat and subcooling.</p>
 </div>
+</section>
+<section id="h2-pumpdown" class="level3">
+<h3>Pumping down and purging</h3>
+<p><strong>Pumping down.</strong> Before part of a system is opened for
+service or repair, the refrigerant must be removed from that part. On a
+system with a receiver and a liquid line stop valve (king valve), you
+can save the charge by <strong>pumping down</strong>: the refrigerant is
+moved into the condenser and receiver and held there, so the low side
+can be opened without recovering the whole charge.</p>
+<ol type="1">
+<li>Connect a gauge to the suction service valve.</li>
+<li>Close the liquid line stop valve at the receiver outlet.</li>
+<li>Run the compressor. It draws vapour from the evaporator and suction
+line, compresses it and condenses it in the condenser, but the closed
+liquid line valve stops it going any further. The charge collects as
+liquid in the condenser and receiver.</li>
+<li>Stop when the suction pressure holds steady at about 2 to 5 psig
+(roughly 14 to 34 kPa). The Audel text warns not to pull the low side
+into a vacuum: when the system is opened, air and moisture would be
+drawn in.</li>
+<li>Isolate the low side as the manufacturer’s procedure requires before
+opening it.</li>
+</ol>
+<p>The manufacturer’s instructions usually give the exact pump down
+procedure, and they come first. Some systems pump down automatically
+every off cycle under <strong>pump down control</strong>, which also
+helps prevent refrigerant migrating to the crankcase (C6).</p>
+<p><strong>Purging.</strong> Purging means removing air and other
+<strong>noncondensable gases</strong>. Noncondensables collect at the
+top of the condenser and receiver, raise the head pressure and reduce
+capacity. Older texts, including the Audel book, describe purging by
+releasing gas from the top of the receiver, or sweeping air out of a new
+connection by letting refrigerant blow through it. Both release
+refrigerant to the atmosphere. Under today’s environmental regulations
+(C3) refrigerant must never be vented: noncondensables are removed by
+recovering the contaminated charge, or with a purge unit where one is
+fitted, and new piping is swept with dry nitrogen, not refrigerant.
+Prevent noncondensables in the first place with a nitrogen purge while
+brazing and a deep evacuation before charging.</p>
+<figure id="fig:h2-pumpdown">
+<img src="figs/h2-pump-down.svg" style="width:95.0%"
+alt="Pumping down. The liquid line valve is closed, the compressor empties the low side, and the charge is stored as liquid in the condenser and receiver." />
+<figcaption aria-hidden="true">Pumping down. The liquid line valve is
+closed, the compressor empties the low side, and the charge is stored as
+liquid in the condenser and receiver.</figcaption>
+</figure>
+<figure id="fig:h2-pumpdown-3d">
+<img src="figs3d/h2-pump-down-running.jpg" style="width:100.0%"
+data-scene="h2-pump-down" data-mode="running"
+alt="A system running and then pumped down. In the web version, pick Pump down: the liquid line valve closes, the refrigerant in the low side is drawn through the compressor into the receiver, and the suction reading falls until it holds." />
+<figcaption aria-hidden="true">A system running and then pumped down. In
+the web version, pick Pump down: the liquid line valve closes, the
+refrigerant in the low side is drawn through the compressor into the
+receiver, and the suction reading falls until it holds.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 3. Pump down holding pressure.</strong> A pump
+down procedure calls for the suction to hold between 2 and 5 psig. Your
+gauges read in kPa. What range should you stop in?</p>
+<p>Step 1. 1 psi = 6.895 kPa. Low end:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>6.895</mn><mo>=</mo><mn>13.8</mn></mrow><annotation encoding="application/x-tex">2 \times 6.895 = 13.8</annotation></semantics></math>
+kPa</p>
+<div class="keys" data-seq="2 × 6.895 =" data-label="2 psig in kPa">
+<p><strong>On the calculator: 2 psig in kPa</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">6.895</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">13.79</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">6.895</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">13.79</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. High end:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mo>×</mo><mn>6.895</mn><mo>=</mo><mn>34.5</mn></mrow><annotation encoding="application/x-tex">5 \times 6.895 = 34.5</annotation></semantics></math>
+kPa</p>
+<div class="keys" data-seq="5 × 6.895 =" data-label="5 psig in kPa">
+<p><strong>On the calculator: 5 psig in kPa</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">×</span> <span class="k">6.895</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">34.475</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">5</span> <span
+class="k">×</span> <span class="k">6.895</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">34.475</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> Stop when the suction holds between about 14
+and 34 kPa gauge, still above atmospheric pressure, never in a
+vacuum.</p>
+</div>
+</section>
+<section id="h2-efficiency" class="level3">
+<h3>Efficiency ratings</h3>
+<p>Customers and specifications compare air conditioners by how much
+cooling they deliver for the electricity they use. The Audel text
+describes two ratings, both in BTU per hour of cooling for each watt of
+power drawn:</p>
+<ul>
+<li><strong>EER (Energy Efficiency Ratio)</strong>: cooling in BTU/h
+divided by power in watts at one set of peak conditions. The Audel text
+uses it for room air conditioners.</li>
+<li><strong>SEER (Seasonal Energy Efficiency Ratio)</strong>: the same
+ratio averaged over a typical cooling season, used for residential and
+light commercial central systems.</li>
+</ul>
+<p>A higher number means less electricity for the same cooling. The
+ratings are on the equipment’s energy guide label, and ENERGY STAR
+labelled equipment has high ratings. Newer test procedures (EER2 and
+SEER2) now apply to many units, and minimum efficiencies are set by
+regulation and raised over time, so check the current federal and
+provincial requirements and the manufacturer’s data rather than an older
+book’s figures.</p>
+<p>Because 1 W = 3.412 BTU/h, an EER converts to a <strong>coefficient
+of performance</strong> (COP, cooling out ÷ power in, both in the same
+units) by dividing by 3.412. Installing the equipment correctly, with
+the right charge, airflow and clean coils, is what lets a system reach
+its rated efficiency.</p>
+<div class="example box">
+<p><strong>Worked example 4. EER and COP.</strong> At its rating
+conditions, a unit delivers 24 000 BTU/h of cooling and draws 2400 W.
+What are its EER and COP? The values are illustrative.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>E</mi><mi>R</mi><mo>=</mo><mn>24</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>2400</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">EER = 24\,000 \div 2400 = 10</annotation></semantics></math></p>
+<div class="keys" data-seq="24000 ÷ 2400 =" data-label="EER">
+<p><strong>On the calculator: EER</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">24000</span> <span
+class="k">÷</span> <span class="k">2400</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">10.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">24000</span> <span
+class="k">÷</span> <span class="k">2400</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">10.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>O</mi><mi>P</mi><mo>=</mo><mn>10</mn><mo>÷</mo><mn>3.412</mn><mo>=</mo><mn>2.93</mn></mrow><annotation encoding="application/x-tex">COP = 10 \div 3.412 = 2.93</annotation></semantics></math></p>
+<div class="keys" data-seq="10 ÷ 3.412 =" data-label="COP">
+<p><strong>On the calculator: COP</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">÷</span> <span class="k">3.412</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.930832356</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">10</span> <span
+class="k">÷</span> <span class="k">3.412</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">2.930832356</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> EER 10 and COP 2.93: each watt of
+electricity moves about 2.9 watts of heat.</p>
+</div>
 <div class="exam box">
 <p><strong>Exam focus.</strong> Know the installation sequence, why only
 dry nitrogen is used for pressure testing, what a decay test shows,
@@ -22817,6 +23055,15 @@ mean?</li>
 -2°C. What is the superheat?</li>
 <li>A line set is 25 m long, the unit is charged for 7.5 m and the rate
 is 22 g/m. How much refrigerant is added?</li>
+<li>Which valve is closed to pump a system down, and where does the
+charge end up?</li>
+<li>Why should a pump down stop above 0 psig rather than in a
+vacuum?</li>
+<li>Why is the old method of purging air through the top of the receiver
+no longer acceptable?</li>
+<li>What is the difference between EER and SEER?</li>
+<li>A unit delivers 18 000 BTU/h and draws 1500 W. What is its EER and
+its COP?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -22829,7 +23076,16 @@ drawing vapour changes the composition. 6. R-507A. 7.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>−</mo><mn>2</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">-2 - (-10) = 8</annotation></semantics></math>
 K. 8.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>25</mn><mo>−</mo><mn>7.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>22</mn><mo>=</mo><mn>385</mn></mrow><annotation encoding="application/x-tex">(25 - 7.5) \times 22 = 385</annotation></semantics></math>
-g.</p>
+g. 9. The liquid line (king) valve at the receiver outlet. The charge is
+stored as liquid in the condenser and receiver. 10. A vacuum would draw
+air and moisture in when the system is opened. 11. It vents refrigerant
+to the atmosphere, which is not allowed. Noncondensables are removed by
+recovery or a purge unit, and new piping is swept with nitrogen. 12. EER
+is measured at one set of peak conditions, SEER is averaged over a
+cooling season. 13.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>18</mn><mspace width="0.167em"></mspace><mn>000</mn><mo>÷</mo><mn>1500</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">18\,000 \div 1500 = 12</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>÷</mo><mn>3.412</mn><mo>=</mo><mn>3.52</mn></mrow><annotation encoding="application/x-tex">12 \div 3.412 = 3.52</annotation></semantics></math>.</p>
 </div>
 </section>
 </section>
@@ -24516,6 +24772,11 @@ The Environmental Code of Practice for the Elimination of Fluorocarbon
 Emissions from Refrigeration and Air Conditioning Systems, published by
 Environment and Climate Change Canada. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>coefficient of performance</strong></dt>
+<dd>
+Useful heat moved divided by the energy put in, in the same units. For
+cooling, COP = EER ÷ 3.412. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>Coil thread insert</strong></dt>
 <dd>
 A stainless steel wire coil fitted into a specially tapped hole to
@@ -24888,6 +25149,11 @@ drainage and venting and never for refrigerant. (<a href="#h1">H1</a>)
 <section id="glossary-e" class="level3">
 <h3>E</h3>
 <dl>
+<dt><strong>EER</strong></dt>
+<dd>
+Energy Efficiency Ratio: cooling in BTU/h divided by power input in
+watts at set peak conditions. (<a href="#h2">H2</a>)
+</dd>
 <dt><strong>EEV</strong></dt>
 <dd>
 Electronic expansion valve: a metering device driven by a stepper motor
@@ -26057,6 +26323,12 @@ close when it is. (<a href="#e1">E1</a>)
 The trade size by which steel pipe is ordered, which is not its actual
 outside or inside diameter. (<a href="#h1">H1</a>)
 </dd>
+<dt><strong>noncondensable gas</strong></dt>
+<dd>
+A gas such as air or nitrogen that will not condense at system
+conditions, collecting in the condenser and raising head pressure. (<a
+href="#h2">H2</a>)
+</dd>
 <dt><strong>Nonreturn stop valve</strong></dt>
 <dd>
 A boiler outlet stop valve with a disc free of the spindle, so reverse
@@ -26532,6 +26804,12 @@ href="#b1">B1</a>)
 <dd>
 A control method where the thermostat closes the liquid solenoid and the
 low pressure control stops the compressor. (<a href="#g2">G2</a>)
+</dd>
+<dt><strong>pump down control</strong></dt>
+<dd>
+A control arrangement that closes a liquid line solenoid and lets the
+compressor pump the low side down before it stops on low pressure each
+off cycle. (<a href="#h2">H2</a>)
 </dd>
 <dt><strong>purchase order</strong></dt>
 <dd>
