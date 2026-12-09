@@ -753,3 +753,14 @@ pump down control	A control arrangement that closes a liquid line solenoid and l
 noncondensable gas	A gas such as air or nitrogen that will not condense at system conditions, collecting in the condenser and raising head pressure.
 EER	Energy Efficiency Ratio: cooling in BTU/h divided by power input in watts at set peak conditions.
 coefficient of performance	Useful heat moved divided by the energy put in, in the same units. For cooling, COP = EER ÷ 3.412.
+range adjustment	The control adjustment that sets the level at which a control cuts in and cuts out, without changing the differential.
+differential adjustment	The control adjustment that sets the gap between cut in and cut out.
+short cycling	Equipment starting and stopping too often, for example because a control differential is set too narrow.
+open on rise	Contact action of a control that opens its contacts when the measured value rises, such as a high pressure control or a heating thermostat.
+open on fall	Contact action of a control that opens its contacts when the measured value falls, such as a low pressure control or a cooling thermostat.
+snap action	A magnet or over centre spring that makes control contacts open and close quickly, so they do not arc.
+humidistat	A control that senses relative humidity and switches a humidifier or dehumidifier.
+ferrule	A small metal sleeve crimped over the strands of a stranded conductor so they all stay inside a terminal clamp.
+strip length	The length of insulation removed from a conductor end. It should let the insulation reach the clamp with no bare conductor showing.
+stray strand	A strand of a stranded conductor left outside the terminal clamp, which can short to a neighbouring terminal.
+tug test	Pulling firmly on a terminated conductor to confirm it does not move.
