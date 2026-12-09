@@ -24385,13 +24385,17 @@ conditions that call for repair or replacement</li>
 tablets, grease and lubricants</li>
 <li>describe a preventive maintenance program, its log sheets and its
 weekly to annual tasks</li>
+<li>calculate pulley and belt speeds, and check a belt drive’s
+alignment, tension and wear</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> planned maintenance, schedule, error
 code, contactor points, ΔT (temperature split), crankcase heater, belt
 deflection, filter, MERV, condensate treatment, return to service,
-documentation, preventive maintenance, log sheet, net oil pressure</p>
+documentation, preventive maintenance, log sheet, net oil pressure,
+pitch diameter, adjustable pitch sheave, offset misalignment, angular
+misalignment, groove gauge</p>
 </div>
 <section id="l1-safety" class="level3">
 <h3>Safety and schedules</h3>
@@ -24805,6 +24809,154 @@ class="k">=</span></td>
 the span, measured with the force the belt manufacturer specifies.</p>
 </div>
 </section>
+<section id="l1-drives" class="level3">
+<h3>Mechanical drives: speed and alignment</h3>
+<p>Most belt driven blowers, fans and pumps in the trade are V-belt
+drives. A belt drive passes the motor’s power to the driven pulley by
+friction between the belt and the pulleys. The 4th Class Power
+Engineering text (Part A, Book 1, chapter 17) gives the rule for speeds.
+If the belt does not slip, a point on the rim of each pulley moves at
+the belt’s speed, so the speeds are inversely proportional to the
+diameters:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>×</mo><msub><mi>N</mi><mn>1</mn></msub><mo>=</mo><msub><mi>D</mi><mn>2</mn></msub><mo>×</mo><msub><mi>N</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">D_1 \times N_1 = D_2 \times N_2</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+is the pulley diameter and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+its speed in r/min, with 1 for the driver and 2 for the driven pulley. A
+small motor pulley driving a large blower pulley slows the blower down.
+For V-belts, use the pitch diameter, where the belt rides in the groove,
+not the outside diameter. The belt speed in m/s is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>×</mo><mi>π</mi><mo>×</mo><mi>D</mi><mo>÷</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">N \times \pi \times D \div 60</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math>
+in metres.</p>
+<p><strong>Changing speed.</strong> Many blowers have an
+<strong>adjustable pitch</strong> motor sheave, whose groove width sets
+how deep the belt rides. Opening the sheave lowers the pitch diameter
+and slows the blower. Closing it speeds the blower up and raises the
+motor current, so check the amps against the nameplate full load amps
+after any speed change.</p>
+<p><strong>Maintaining a drive.</strong></p>
+<ul>
+<li><strong>Alignment.</strong> Both sheaves must be in one plane. Lay a
+straightedge or string across the faces of both sheaves. It should touch
+each face evenly. A gap at one sheave means offset. A gap at one edge
+only means the shafts are at an angle. Misalignment wears one side of
+the belt and the sheave grooves and loads the bearings.</li>
+<li><strong>Tension.</strong> Check deflection as in Worked example 3. A
+belt that is too loose slips and glazes. One that is too tight overloads
+the motor and blower bearings.</li>
+<li><strong>Wear.</strong> Check the sheave grooves with a groove gauge.
+Worn grooves let the belt ride low and slip, so replace worn sheaves
+with new belts.</li>
+<li><strong>Guards.</strong> Lock out the motor before checking a drive,
+and put the belt guard back before returning to service.</li>
+</ul>
+<figure id="fig:l1-drive">
+<img src="figs/l1-belt-drive.svg" style="width:95.0%"
+alt="A motor pulley driving a blower pulley, with the speed rule, and a top view of a straightedge across both sheaves: aligned, offset and angular. Drive sizes are illustrative." />
+<figcaption aria-hidden="true">A motor pulley driving a blower pulley,
+with the speed rule, and a top view of a straightedge across both
+sheaves: aligned, offset and angular. Drive sizes are
+illustrative.</figcaption>
+</figure>
+<p>The model runs the drive at the speed ratio of Worked example 4.
+Switch to offset and look along the straightedge: the motor sheave
+stands out of line.</p>
+<figure id="fig:l1-drive-3d">
+<img src="figs3d/l1-belt-drive-offset.jpg" style="width:100.0%"
+data-scene="l1-belt-drive" data-mode="offset"
+alt="A belt drive seen from above with the motor sheave out of line. The straightedge across the blower sheave face shows the offset." />
+<figcaption aria-hidden="true">A belt drive seen from above with the
+motor sheave out of line. The straightedge across the blower sheave face
+shows the offset.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 4. Blower speed and belt speed.</strong> A
+motor turning at 1725 r/min has a 100 mm pitch diameter pulley. It
+drives a blower pulley of 225 mm pitch diameter. Find the blower speed
+and the belt speed. The drive sizes are illustrative.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mn>2</mn></msub><mo>=</mo><msub><mi>D</mi><mn>1</mn></msub><mo>×</mo><msub><mi>N</mi><mn>1</mn></msub><mo>÷</mo><msub><mi>D</mi><mn>2</mn></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>1725</mn><mo>÷</mo><mn>225</mn><mo>=</mo><mn>767</mn></mrow><annotation encoding="application/x-tex">N_2 = D_1 \times N_1 \div D_2 = 100 \times 1725 \div 225 = 767</annotation></semantics></math>
+r/min</p>
+<div class="keys" data-seq="100 × 1725 ÷ 225 ="
+data-label="Blower speed, r/min">
+<p><strong>On the calculator: Blower speed, r/min</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">100</span> <span
+class="k">×</span> <span class="k">1725</span> <span class="k">÷</span>
+<span class="k">225</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">766.6666667</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">100</span> <span
+class="k">×</span> <span class="k">1725</span> <span class="k">÷</span>
+<span class="k">225</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">766.6666667</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. Belt speed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1725</mn><mo>×</mo><mi>π</mi><mo>×</mo><mn>0.1</mn><mo>÷</mo><mn>60</mn><mo>=</mo><mn>9.03</mn></mrow><annotation encoding="application/x-tex">= 1725 \times \pi \times 0.1 \div 60 = 9.03</annotation></semantics></math>
+m/s</p>
+<div class="keys" data-seq="1725 × π × 0.1 ÷ 60 ="
+data-label="Belt speed, m/s">
+<p><strong>On the calculator: Belt speed, m/s</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1725</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">0.1</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.032078879</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1725</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">0.1</span> <span class="k">÷</span> <span
+class="k">60</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">9.032078879</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> the blower turns at about 767 r/min and the
+belt moves at about 9.0 m/s.</p>
+</div>
+</section>
 <section id="l1-documentation" class="level3">
 <h3>Documentation</h3>
 <p>Record what you found and what you did: date, equipment, readings
@@ -24823,7 +24975,8 @@ what a high or low ΔT suggests, the conditions for repair or
 replacement, the list of consumables and how each is maintained, the
 belt deflection rule and why records matter. Know what preventive
 maintenance is, why daily logs matter, and how net oil pressure is
-found.</p>
+found. Expect D1 × N1 = D2 × N2 pulley calculations and the signs of
+offset and angular misalignment.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -24842,6 +24995,13 @@ way?</li>
 <li>Give two weekly and two annual PM tasks.</li>
 <li>Oil pressure reads 480 kPa and suction 300 kPa. What is the net oil
 pressure, and is it inside the range the text gives?</li>
+<li>A 1140 r/min motor with a 150 mm pulley drives a 300 mm blower
+pulley. How fast does the blower turn?</li>
+<li>You close an adjustable pitch motor sheave a turn. What happens to
+blower speed and motor amps?</li>
+<li>A straightedge across two sheaves shows a gap at one edge of one
+sheave only. What kind of misalignment is it?</li>
+<li>Why are worn sheaves replaced along with the belts?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -24866,7 +25026,12 @@ two: service motors, clean the condensing system, replace worn belts,
 check starters and contactors, recalibrate controls, clean condenser
 surfaces. 12.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>480</mn><mo>−</mo><mn>300</mn><mo>=</mo><mn>180</mn></mrow><annotation encoding="application/x-tex">480 - 300 = 180</annotation></semantics></math>
-kPa, inside 140 to 245 kPa.</p>
+kPa, inside 140 to 245 kPa. 13.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mo>×</mo><mn>1140</mn><mo>÷</mo><mn>300</mn><mo>=</mo><mn>570</mn></mrow><annotation encoding="application/x-tex">150 \times 1140 \div 300 = 570</annotation></semantics></math>
+r/min. 14. The pitch diameter grows, so the blower speeds up and the
+motor amps rise. Check them against the nameplate. 15. Angular: the
+shafts are not parallel. 16. Worn grooves let a new belt ride low and
+slip.</p>
 </div>
 </section>
 </section>
@@ -25332,6 +25497,11 @@ href="#d1">D1</a>)
 A product that bonds two surfaces together, such as insulation glue or
 pipe cement. (<a href="#c7">C7</a>)
 </dd>
+<dt><strong>adjustable pitch sheave</strong></dt>
+<dd>
+A motor pulley whose groove width can be changed to set its pitch
+diameter and so the driven speed. (<a href="#l1">L1</a>)
+</dd>
 <dt><strong>air proving switch</strong></dt>
 <dd>
 A pressure switch that senses the pressure difference made by a blower
@@ -25362,6 +25532,11 @@ metal parts.
 <dd>
 A bow shaped shackle with a screw, round or safety pin, sized by the
 diameter of its bow. Also called a bow shackle. (<a href="#b7">B7</a>)
+</dd>
+<dt><strong>angular misalignment</strong></dt>
+<dd>
+Two sheaves whose shafts are not parallel, so the faces meet at an
+angle. (<a href="#l1">L1</a>)
 </dd>
 <dt><strong>Annealing</strong></dt>
 <dd>
@@ -26641,6 +26816,11 @@ The slope of a pipe, given as a drop per unit length or a percentage.
 An endless sling with no eyes, made as a continuous loop. Also called an
 endless sling. (<a href="#b7">B7</a>)
 </dd>
+<dt><strong>groove gauge</strong></dt>
+<dd>
+A gauge that checks the shape of a sheave groove for wear. (<a
+href="#l1">L1</a>)
+</dd>
 <dt><strong>ground fault</strong></dt>
 <dd>
 An unintended path from a live conductor to ground. (<a
@@ -27559,6 +27739,11 @@ and continue parallel to its original line. (<a href="#c1">C1</a>)
 Two equal bends that move the centre line of a run sideways, usually to
 clear an obstruction. (<a href="#h1">H1</a>)
 </dd>
+<dt><strong>offset misalignment</strong></dt>
+<dd>
+Two sheaves whose faces are parallel but not in the same plane. (<a
+href="#l1">L1</a>)
+</dd>
 <dt><strong>ohm</strong></dt>
 <dd>
 The unit of electrical resistance. (<a href="#e1">E1</a>)
@@ -27775,7 +27960,8 @@ per inch.
 <dt><strong>pitch diameter</strong></dt>
 <dd>
 The diameter at which the thread and the space between threads are
-equally thick, about halfway between the major and minor diameters.
+equally thick, about halfway between the major and minor diameters. (<a
+href="#l1">L1</a>)
 </dd>
 <dt><strong>pitch gauge</strong></dt>
 <dd>
@@ -29552,6 +29738,11 @@ href="#f2-closed">F2</a>)</p>
 <div class="gl-form">
 <p><strong>Bending tube</strong> (<a href="#h1-bending">H1</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>O</mi><mo>×</mo><mi>A</mi></mrow><annotation encoding="application/x-tex">L = O \times A</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Mechanical drives: speed and alignment</strong> (<a
+href="#l1-drives">L1</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>D</mi><mn>1</mn></msub><mo>×</mo><msub><mi>N</mi><mn>1</mn></msub><mo>=</mo><msub><mi>D</mi><mn>2</mn></msub><mo>×</mo><msub><mi>N</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">D_1 \times N_1 = D_2 \times N_2</annotation></semantics></math></p>
 </div>
 </section>
 </section>

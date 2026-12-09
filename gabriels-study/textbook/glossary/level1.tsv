@@ -783,3 +783,7 @@ mid-stroke	A reversing valve slide stopped partway between its two positions, wh
 hot gas bypass	In a faulty reversing valve, discharge gas leaking straight into the suction side. In capacity control, a deliberate bypass of hot gas.
 clearance volume	The space left above a piston at the top of its stroke, holding gas that is not discharged.
 re-expansion	The expansion of clearance gas to suction pressure on the downstroke, before the suction valve can open.
+adjustable pitch sheave	A motor pulley whose groove width can be changed to set its pitch diameter and so the driven speed.
+offset misalignment	Two sheaves whose faces are parallel but not in the same plane.
+angular misalignment	Two sheaves whose shafts are not parallel, so the faces meet at an angle.
+groove gauge	A gauge that checks the shape of a sheave groove for wear.
