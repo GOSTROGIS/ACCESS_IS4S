@@ -390,3 +390,4 @@ wire labelling	Marking both ends of every control wire with its terminal or wire
 wiring (connection) diagram	A diagram that shows where the wires go.
 zeotropic	Describes a blend with temperature glide, which must be charged as liquid.
 thermistor (NTC, PTC)	A resistor whose resistance changes with temperature. NTC resistance falls as temperature rises and PTC resistance rises.
+temperature correction	Adjusting a standing pressure test reading for the change in gas temperature, using absolute pressure and kelvin: P2 = P1 × T2 ÷ T1.

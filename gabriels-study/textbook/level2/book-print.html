@@ -7514,6 +7514,8 @@ including seismic restraint</li>
 <li>design, size, slope, trap, insulate and identify the piping</li>
 <li>assemble and wire the system</li>
 <li>pressure test, vacuum test and electrically test it</li>
+<li>correct a standing pressure test for the change in pipe
+temperature</li>
 <li>evacuate it to the manufacturer’s and code requirements</li>
 <li>charge zeotropic and azeotropic refrigerants correctly</li>
 </ul>
@@ -7521,9 +7523,10 @@ including seismic restraint</li>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> placement, seismic restraint, ACR tube,
 line sizing, trap, riser, velocity, slope, closed cell insulation, pipe
-identification, pressure test, standing pressure test, evacuation,
-micron, decay test, triple evacuation, zeotropic, azeotropic, glide,
-bubble point, dew point, liquid charging</p>
+identification, pressure test, standing pressure test, temperature
+correction, evacuation, micron, decay test, triple evacuation,
+zeotropic, azeotropic, glide, bubble point, dew point, liquid
+charging</p>
 </div>
 <section id="h2-codes" class="level3">
 <h3>Codes, drawings and site requirements</h3>
@@ -7915,6 +7918,142 @@ it is in a deep vacuum, as the insulation can break down).</li>
 scroll that runs backwards makes noise, does not pump and can be damaged
 within a short time.</li>
 </ul>
+</section>
+<section id="h2-pressure-temp" class="level3">
+<h3>Reading a standing pressure test</h3>
+<p>A standing pressure test on a long line set often starts in the cool
+morning and is read in the afternoon. Nitrogen in a closed pipe follows
+Gay-Lussac’s law (Level 1, C1): at a fixed volume, its absolute pressure
+rises in proportion to its absolute temperature. A gauge that has gone
+up since morning has not proved the system tight, and a gauge that has
+gone down on a cooling evening has not proved a leak. Correct the
+starting pressure to the new temperature, then compare.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>×</mo><mfrac><msub><mi>T</mi><mn>2</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">P_2 = P_1 \times \frac{T_2}{T_1}</annotation></semantics></math></p>
+<p>Use <strong>absolute</strong> pressure (gauge + 101.3 kPa) and
+<strong>kelvin</strong> (°C + 273.15), then convert back to gauge.
+Measure the pipe temperature, not the air temperature, and read the test
+at a time when the whole system is at one temperature where you can.
+Small differences are within the accuracy of the gauge and the
+thermometer. A loss beyond that means a leak search with soap solution
+or an approved detector before the test is accepted (B52 sets the test,
+H2 testing above).</p>
+<figure id="fig:h2-ptest">
+<img src="figs/h2-pressure-test-temp.svg" style="width:95.0%"
+alt="Correcting a nitrogen standing pressure test for a rise in pipe temperature. The gauge reading rose, but less than the temperature alone accounts for. All values are illustrative." />
+<figcaption aria-hidden="true">Correcting a nitrogen standing pressure
+test for a rise in pipe temperature. The gauge reading rose, but less
+than the temperature alone accounts for. All values are
+illustrative.</figcaption>
+</figure>
+<p>The model holds a line set under nitrogen in the afternoon sun.
+Switch between the test holding and a leak at a flare joint.</p>
+<figure id="fig:h2-ptest-3d">
+<img src="figs3d/h2-pressure-test-temp-leak.jpg" style="width:100.0%"
+data-scene="h2-pressure-test-temp" data-mode="leak"
+alt="A line set under a nitrogen standing test in the sun. The gauge reads 1520 kPa, 65 kPa below the 1585 kPa the warmer pipe should show, and soap bubbles form at a flare joint. All values are illustrative." />
+<figcaption aria-hidden="true">A line set under a nitrogen standing test
+in the sun. The gauge reads 1520 kPa, 65 kPa below the 1585 kPa the
+warmer pipe should show, and soap bubbles form at a flare joint. All
+values are illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example: correcting a pressure test for
+temperature.</strong> A freezer line set is pressured with dry nitrogen
+to 1500 kPa gauge at 8 a.m. when the pipe is at 10°C. At 3 p.m. the pipe
+is at 25°C and the gauge reads 1520 kPa. Did the test hold? The values
+are illustrative.</p>
+<p>Step 1. Starting absolute pressure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1500</mn><mo>+</mo><mn>101.3</mn><mo>=</mo><mn>1601.3</mn></mrow><annotation encoding="application/x-tex">= 1500 + 101.3 = 1601.3</annotation></semantics></math>
+kPa abs, at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>283.15</mn></mrow><annotation encoding="application/x-tex">10 + 273.15 = 283.15</annotation></semantics></math>
+K. The afternoon pipe is at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><mo>+</mo><mn>273.15</mn><mo>=</mo><mn>298.15</mn></mrow><annotation encoding="application/x-tex">25 + 273.15 = 298.15</annotation></semantics></math>
+K.</p>
+<p>Step 2. Expected pressure
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1601.3</mn><mo>×</mo><mn>298.15</mn><mo>÷</mo><mn>283.15</mn><mo>=</mo><mn>1686.1</mn></mrow><annotation encoding="application/x-tex">= 1601.3 \times 298.15 \div 283.15 = 1686.1</annotation></semantics></math>
+kPa abs</p>
+<div class="keys" data-seq="1601.3 × 298.15 ÷ 283.15 ="
+data-label="Expected absolute pressure, kPa">
+<p><strong>On the calculator: Expected absolute pressure,
+kPa</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1601.3</span> <span
+class="k">×</span> <span class="k">298.15</span> <span
+class="k">÷</span> <span class="k">283.15</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1686.129596</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1601.3</span> <span
+class="k">×</span> <span class="k">298.15</span> <span
+class="k">÷</span> <span class="k">283.15</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span
+class="lcd">1’686.129596</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Back to gauge
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>1686.1</mn><mo>−</mo><mn>101.3</mn><mo>=</mo><mn>1584.8</mn></mrow><annotation encoding="application/x-tex">= 1686.1 - 101.3 = 1584.8</annotation></semantics></math>
+kPa, about 1585 kPa gauge</p>
+<div class="keys" data-seq="1686.13 − 101.3 ="
+data-label="Expected gauge pressure, kPa">
+<p><strong>On the calculator: Expected gauge pressure, kPa</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">1686.13</span> <span
+class="k">−</span> <span class="k">101.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1584.83</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">1686.13</span> <span
+class="k">−</span> <span class="k">101.3</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1’584.83</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 4. Compare
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1585</mn><mo>−</mo><mn>1520</mn><mo>=</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">1585 - 1520 = 65</annotation></semantics></math>
+kPa below the corrected value.</p>
+<p><strong>Answer:</strong> no. The gauge rose 20 kPa, but the warmer
+nitrogen should have raised it 85 kPa. About 65 kPa has been lost, so
+find the leak before going on.</p>
+</div>
 </section>
 <section id="h2-evac" class="level3">
 <h3>Evacuation</h3>
@@ -8310,6 +8449,11 @@ is isolated mean?</li>
 superheat and which for subcooling?</li>
 <li>A unit’s charge includes 5 m of line. The actual line is 12 m and
 the table gives 0.04 kg/m. What is the extra charge?</li>
+<li>Why must a standing pressure test be corrected for temperature?</li>
+<li>A test is set at 1000 kPa gauge with the pipe at 5°C. Next morning
+the pipe is at 5°C again and the gauge reads 1000 kPa. Did it hold?</li>
+<li>A test set at 1200 kPa gauge at 20°C is read at 0°C. What should the
+gauge show if the system is tight?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -8326,7 +8470,12 @@ boil at different rates, so the vapour in the cylinder has a different
 composition from the liquid. 9. Dew point for superheat, bubble point
 for subcooling. 10.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>12</mn><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>0.04</mn><mo>=</mo><mn>0.28</mn></mrow><annotation encoding="application/x-tex">(12 - 5) \times 0.04 = 0.28</annotation></semantics></math>
-kg.</p>
+kg. 11. The nitrogen pressure rises and falls with the pipe temperature,
+so a change in reading can come from temperature alone and hide or fake
+a leak. 12. Yes. At the same temperature the pressure should be
+unchanged. 13.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1200</mn><mo>+</mo><mn>101.3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>273.15</mn><mo>÷</mo><mn>293.15</mn><mo>=</mo><mn>1212.5</mn></mrow><annotation encoding="application/x-tex">(1200 + 101.3) \times 273.15 \div 293.15 = 1212.5</annotation></semantics></math>
+kPa abs, so about 1111 kPa gauge.</p>
 </div>
 </section>
 </section>
@@ -13623,6 +13772,12 @@ valve</strong></dt>
 A relief valve on a water heater that opens on either high temperature
 or high pressure. (<a href="#i4">I4</a>)
 </dd>
+<dt><strong>temperature correction</strong></dt>
+<dd>
+Adjusting a standing pressure test reading for the change in gas
+temperature, using absolute pressure and kelvin: P2 = P1 × T2 ÷ T1. (<a
+href="#h2">H2</a>)
+</dd>
 <dt><strong>temperature difference (TD)</strong></dt>
 <dd>
 The difference between the air entering an evaporator and the
@@ -13882,6 +14037,11 @@ href="#f2-chilled">F2</a>)</p>
 <p><strong>Calculating cooler and freezer loads</strong> (<a
 href="#f3-loads">F3</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>a</mi><mi>b</mi><mi>o</mi><mi>v</mi><mi>e</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>i</mi><mi>n</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>h</mi><mrow><mi>l</mi><mi>a</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi></mrow></msub><mo>+</mo><mi>m</mi><mspace width="0.167em"></mspace><msub><mi>c</mi><mrow><mi>b</mi><mi>e</mi><mi>l</mi><mi>o</mi><mi>w</mi></mrow></msub><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>r</mi><mi>e</mi><mi>e</mi><mi>z</mi><mi>e</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>f</mi><mi>i</mi><mi>n</mi><mi>a</mi><mi>l</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Q = m\,c_{above}\,(T_{in} - T_{freeze}) + m\,h_{latent} + m\,c_{below}\,(T_{freeze} - T_{final})</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Reading a standing pressure test</strong> (<a
+href="#h2-pressure-temp">H2</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>2</mn></msub><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mo>×</mo><mfrac><msub><mi>T</mi><mn>2</mn></msub><msub><mi>T</mi><mn>1</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">P_2 = P_1 \times \frac{T_2}{T_1}</annotation></semantics></math></p>
 </div>
 <div class="gl-form">
 <p><strong>Combustion air and products of combustion</strong> (<a
