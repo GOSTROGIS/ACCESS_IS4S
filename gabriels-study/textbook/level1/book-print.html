@@ -16586,6 +16586,8 @@ insulators and resistance</li>
 <li>solve circuit problems with Ohm’s Law, the power formula and
 Kirchhoff’s laws</li>
 <li>describe magnetism, inductance and AC measurements</li>
+<li>calculate inductive reactance and explain why AC coils draw high
+pull in current and burn out on DC</li>
 <li>describe single phase and three phase power, and fuses and
 breakers</li>
 <li>identify transformers and their windings and taps</li>
@@ -16598,12 +16600,13 @@ parallel, and use ampere-hour ratings</li>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> electron, valence, conductor, insulator,
 voltage, current, resistance, ohm, Ohm’s Law, watt, kilowatt hour,
-series, parallel, Kirchhoff, AC, DC, RMS, inductance, permeability,
-single phase, three phase, wye, delta, wattmeter, two-wattmeter method,
-transformer, primary, secondary, tap, relay, NO, NC, pole, throw,
-series-parallel circuit, equivalent resistance, product over sum,
-voltage divider, loaded voltage divider, bleeder resistor, voltage
-regulation, cell, primary cell, secondary cell, ampere-hour</p>
+series, parallel, Kirchhoff, AC, DC, RMS, inductance, henry, inductive
+reactance, pull in current, holding current, permeability, single phase,
+three phase, wye, delta, wattmeter, two-wattmeter method, transformer,
+primary, secondary, tap, relay, NO, NC, pole, throw, series-parallel
+circuit, equivalent resistance, product over sum, voltage divider,
+loaded voltage divider, bleeder resistor, voltage regulation, cell,
+primary cell, secondary cell, ampere-hour</p>
 </div>
 <section id="e1-safety" class="level3">
 <h3>Safety first</h3>
@@ -17409,6 +17412,190 @@ together.</li>
 <p>The combination of resistance and reactance means that in a motor
 circuit, volts times amps (apparent power, VA) is larger than the real
 power in watts. The ratio is the power factor.</p>
+</section>
+<section id="e1-inductance" class="level3">
+<h3>Inductance and inductive reactance</h3>
+<p>When current flows through a coil, it builds a magnetic field. When
+the current changes, the changing field induces a voltage in the coil
+that opposes the change. This property is <strong>inductance</strong>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>),
+measured in <strong>henries</strong> (H). An iron core raises the
+inductance a great deal, because iron carries the magnetic field far
+more easily than air (permeability, above).</p>
+<p>On DC the current is steady once it has built up, so inductance has
+no lasting effect and only the wire’s resistance limits the current. On
+AC the current changes direction 120 times a second at 60 Hz, so the
+coil opposes it all the time. That opposition is <strong>inductive
+reactance</strong>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>L</mi></msub><annotation encoding="application/x-tex">X_L</annotation></semantics></math>),
+measured in ohms:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">X_L = 2 \pi f L</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>
+is the frequency in hertz and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+the inductance in henries (Herman, <em>Industrial Motor Control</em>,
+chapter 46). Reactance rises with frequency and with inductance. In a
+relay or contactor coil, the reactance is much larger than the
+resistance, so it is the reactance that sets the current.</p>
+<p><strong>What this means on the job.</strong></p>
+<ul>
+<li><strong>Never put an AC coil on DC.</strong> The same coil that
+draws a fraction of an ampere on AC has only its resistance on DC and
+draws many times the current, so it overheats and burns out.</li>
+<li><strong>Pull in current and holding current.</strong> Herman
+(chapter 5) explains that an AC relay or contactor draws more current to
+pull the armature in than to hold it. With the armature open the large
+air gap makes a poor magnetic circuit and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>L</mi></msub><annotation encoding="application/x-tex">X_L</annotation></semantics></math>
+is low. Once the armature seals against the pole piece,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mi>L</mi></msub><annotation encoding="application/x-tex">X_L</annotation></semantics></math>
+rises and the current falls. That is why control transformers are sized
+on sealed VA (H3) with headroom for pull in.</li>
+<li><strong>A coil that will not seal burns out.</strong> Dirt, a bent
+armature or low voltage that stops the armature sealing keeps the
+current high, and the coil overheats. A humming or chattering contactor
+is a warning.</li>
+<li><strong>Motors are inductive loads.</strong> The current lags the
+voltage, which is why a motor’s volt-amperes are larger than its watts
+(power factor, below).</li>
+</ul>
+<figure id="fig:e1-xl">
+<img src="figs/e1-inductive-reactance.svg" style="width:95.0%"
+alt="The same coil on DC and on 60 Hz AC, and how the air gap in a relay changes its current. The coil values are illustrative." />
+<figcaption aria-hidden="true">The same coil on DC and on 60 Hz AC, and
+how the air gap in a relay changes its current. The coil values are
+illustrative.</figcaption>
+</figure>
+<p>The model shows a relay coil on its laminated core. Pick armature
+open, sealed or on DC to compare the three cases.</p>
+<figure id="fig:e1-xl-3d">
+<img src="figs3d/e1-inductive-reactance-pickup.jpg"
+style="width:100.0%" data-scene="e1-inductive-reactance"
+data-mode="pickup"
+alt="A relay coil on a laminated E core with its armature pulled away. The large air gap gives low reactance and a high pull in current. The coil values are illustrative." />
+<figcaption aria-hidden="true">A relay coil on a laminated E core with
+its armature pulled away. The large air gap gives low reactance and a
+high pull in current. The coil values are illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 10. A relay coil on AC and on DC.</strong> A
+120 V relay coil has a resistance of 40 Ω and, with its armature sealed,
+an inductance of 3 H. These values are illustrative. Find its reactance
+and current on 120 V, 60 Hz AC, and its current if it is wrongly
+connected to 120 V DC.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mo>×</mo><mi>π</mi><mo>×</mo><mn>60</mn><mo>×</mo><mn>3</mn><mo>=</mo><mn>1131</mn></mrow><annotation encoding="application/x-tex">X_L = 2 \times \pi \times 60 \times 3 = 1131</annotation></semantics></math>
+Ω</p>
+<div class="keys" data-seq="2 × π × 60 × 3 ="
+data-label="Inductive reactance, Ω">
+<p><strong>On the calculator: Inductive reactance, Ω</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">60</span> <span class="k">×</span> <span
+class="k">3</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1130.973355</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">60</span> <span class="k">×</span> <span
+class="k">3</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span
+class="lcd">1’130.973355</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. The reactance is far larger than the 40 Ω resistance, so on
+AC
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>≈</mo><mn>120</mn><mo>÷</mo><mn>1131</mn><mo>=</mo><mn>0.11</mn></mrow><annotation encoding="application/x-tex">I \approx 120 \div 1131 = 0.11</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="120 ÷ 1130.97 =" data-label="AC current, A">
+<p><strong>On the calculator: AC current, A</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">120</span> <span
+class="k">÷</span> <span class="k">1130.97</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.10610361</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">120</span> <span
+class="k">÷</span> <span class="k">1130.97</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">0.10610361</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. On DC only the resistance limits the current:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mn>120</mn><mo>÷</mo><mn>40</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">I = 120 \div 40 = 3</annotation></semantics></math>
+A</p>
+<div class="keys" data-seq="120 ÷ 40 =" data-label="DC current, A">
+<p><strong>On the calculator: DC current, A</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">120</span> <span
+class="k">÷</span> <span class="k">40</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">120</span> <span
+class="k">÷</span> <span class="k">40</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1131 Ω and 0.11 A on AC, but 3 A on
+DC, nearly 30 times as much. The coil would overheat and burn out on
+DC.</p>
+</div>
 </section>
 <section id="e1-single-phase" class="level3">
 <h3>Single phase power</h3>
@@ -18403,7 +18590,10 @@ equipment needs.</p>
 series and parallel rules, Kirchhoff’s two laws, the 1.732 relationship
 in wye systems, transformer ratio and current calculations, and the
 meaning of NO and NC. A classic trap: “normally” means de-energized, not
-“the way it usually runs”.</p>
+“the way it usually runs”. Know
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">X_L = 2 \pi f L</annotation></semantics></math>,
+that reactance rises with frequency, and why an AC coil burns out on DC
+or when its armature will not seal.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -18433,6 +18623,13 @@ cell?</li>
 <li>Three 1.5 V cells are connected in series. What is the battery
 voltage?</li>
 <li>What is an ampere-hour?</li>
+<li>What is the formula for inductive reactance, and what happens to it
+if the frequency doubles?</li>
+<li>A coil has an inductance of 0.5 H. What is its reactance at 60
+Hz?</li>
+<li>Why does an AC contactor coil draw more current while pulling in
+than while holding?</li>
+<li>Why will a 120 V AC coil burn out on 120 V DC?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -18466,7 +18663,15 @@ so the combined resistance is lower and takes a smaller share of the
 supply voltage. 14. A primary cell cannot be recharged. A secondary cell
 can be recharged many times. 15.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>×</mo><mn>1.5</mn><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">3 \times 1.5 = 4.5</annotation></semantics></math>
-V. 16. The charge delivered by 1 A flowing for 1 hour.</p>
+V. 16. The charge delivered by 1 A flowing for 1 hour. 17.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">X_L = 2 \pi f L</annotation></semantics></math>.
+It doubles. 18.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mi>π</mi><mo>×</mo><mn>60</mn><mo>×</mo><mn>0.5</mn><mo>=</mo><mn>188.5</mn></mrow><annotation encoding="application/x-tex">2 \times \pi \times 60 \times 0.5 = 188.5</annotation></semantics></math>
+Ω. 19. With the armature open the large air gap makes a poor magnetic
+circuit, so the reactance is low and the current high. When the armature
+seals, the reactance rises and the current falls. 20. DC has no
+reactance, so only the coil’s low resistance limits the current, which
+is many times the AC current.</p>
 </div>
 </section>
 </section>
@@ -27515,6 +27720,10 @@ href="#h1">H1</a>)
 A gauge standing on a surface plate that lays out lines and measures
 heights. (<a href="#b5">B5</a>)
 </dd>
+<dt><strong>henry</strong></dt>
+<dd>
+The unit of inductance, symbol H. (<a href="#e1">E1</a>)
+</dd>
 <dt><strong>hermetic</strong></dt>
 <dd>
 A compressor with the motor and compressor sealed in a welded steel
@@ -27550,6 +27759,11 @@ href="#g2">G2</a>)
 <dd>
 An auxiliary contact on a starter that keeps the coil energized after
 the START button is released. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>holding current</strong></dt>
+<dd>
+The lower current an AC relay or contactor coil draws once its armature
+has sealed against the pole piece. (<a href="#e1">E1</a>)
 </dd>
 <dt><strong>Hook tooth</strong></dt>
 <dd>
@@ -27647,6 +27861,11 @@ henries. (<a href="#e1">E1</a>)
 <dd>
 An AC motor in which the rotating magnetic field of the stator induces
 current in the rotor, which turns it. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>inductive reactance</strong></dt>
+<dd>
+The opposition of an inductance to alternating current, in ohms: XL =
+2πfL. It rises with frequency and inductance. (<a href="#e1">E1</a>)
 </dd>
 <dt><strong>inherent protector</strong></dt>
 <dd>
@@ -28759,6 +28978,11 @@ until the vapour flow carries it up the riser. (<a href="#g2">G2</a>)
 <dd>
 A tool that draws a wheel, pulley or gear off a shaft. (<a
 href="#b1">B1</a>)
+</dd>
+<dt><strong>pull in current</strong></dt>
+<dd>
+The higher current an AC relay or contactor coil draws while its
+armature is open and the air gap is large. (<a href="#e1">E1</a>)
 </dd>
 <dt><strong>pump down</strong></dt>
 <dd>
@@ -30351,6 +30575,11 @@ href="#e1-conductors">E1</a>)</p>
 <p><strong>Ohm’s Law</strong> (<a href="#e1-ohms-law">E1</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>I</mi><mo>×</mo><mi>R</mi><mspace width="2.0em"></mspace><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mspace width="2.0em"></mspace><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac></mrow><annotation encoding="application/x-tex">E = I \times R \qquad I = \frac{E}{R} \qquad R = \frac{E}{I}</annotation></semantics></math></p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>E</mi><mo>×</mo><mi>I</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mo>×</mo><mi>R</mi><mo>=</mo><mfrac><msup><mi>E</mi><mn>2</mn></msup><mi>R</mi></mfrac></mrow><annotation encoding="application/x-tex">P = E \times I = I^2 \times R = \frac{E^2}{R}</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Inductance and inductive reactance</strong> (<a
+href="#e1-inductance">E1</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>L</mi></msub><mo>=</mo><mn>2</mn><mi>π</mi><mi>f</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">X_L = 2 \pi f L</annotation></semantics></math></p>
 </div>
 <div class="gl-form">
 <p><strong>Three phase power</strong> (<a
