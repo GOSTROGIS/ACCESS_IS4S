@@ -773,3 +773,7 @@ phase current	The current in one winding or one load of a three phase connection
 star point	The common junction of the three windings in a wye connection.
 wye-delta starting	Starting a delta run motor with its windings in wye, which cuts the starting current to one third, then switching to delta to run.
 dual voltage motor	A motor with two windings per phase, connected in series for the higher voltage and in parallel for the lower voltage.
+slope	The fall of a line over its length, such as 1/4 in per foot, so oil and liquid drain the right way.
+fall	The drop in height from one end of a sloped line to the other.
+sag	A low spot in a line between supports, where oil or liquid collects.
+line set	A pair of refrigerant lines, liquid and suction, connecting the indoor and outdoor sections of a split system.
