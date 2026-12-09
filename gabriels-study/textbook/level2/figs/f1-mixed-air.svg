@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430"><title>Outdoor and return air mixing in an air handler, and the mixed air temperature</title><defs><marker id="arr16338C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16338C"/></marker><marker id="arr1D5E2C" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1D5E2C"/></marker><marker id="arrD2181F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D2181F"/></marker></defs><rect width="720" height="430" fill="#FFFFFF"/>
+<text x="360" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" font-weight="bold" fill="#1A1512">Mixing outdoor and return air</text>
+<rect x="20" y="46" width="680" height="230" rx="4" fill="#FFFFFF" stroke="#CFC8C1" stroke-width="2"/>
+<rect x="300" y="90" width="150" height="140" rx="4" fill="#D9D4CE" stroke="#1A1512" stroke-width="2"/>
+<text x="375" y="150" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1A1512">mixing box</text>
+<text x="375" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#1A1512">and dampers</text>
+<line x1="60" y1="120" x2="296" y2="120" stroke="#16338C" stroke-width="4" marker-end="url(#arr16338C)"/>
+<text x="60" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#16338C">outdoor air 500 L/s at −5°C</text>
+<line x1="60" y1="200" x2="296" y2="200" stroke="#D2181F" stroke-width="4" marker-end="url(#arrD2181F)"/>
+<text x="60" y="222" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#D2181F">return air 1500 L/s at 22°C</text>
+<line x1="454" y1="160" x2="680" y2="160" stroke="#1D5E2C" stroke-width="5" marker-end="url(#arr1D5E2C)"/>
+<text x="560" y="148" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#1D5E2C">mixed air 2000 L/s</text>
+<text x="560" y="182" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1D5E2C">about 15.3°C</text>
+<rect x="20" y="290" width="680" height="130" rx="4" fill="#F7F4F1" stroke="#CFC8C1" stroke-width="2"/>
+<text x="40" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">OA% = 500 ÷ 2000 × 100 = 25%, so RA% = 75%</text>
+<text x="40" y="342" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Mixed air ≈ 0.25 × (−5) + 0.75 × 22 = 15.25°C</text>
+<text x="40" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">Measured backwards: OA% = (RA − MA) ÷ (RA − OA) × 100</text>
+<text x="40" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#1A1512">All flows and temperatures are illustrative.</text>
+</svg>

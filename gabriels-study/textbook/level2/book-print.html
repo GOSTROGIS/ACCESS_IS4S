@@ -4672,6 +4672,8 @@ publishers will differ slightly in the last digit.</p>
 and heat content</li>
 <li>read values from a psychrometric chart and plot points and processes
 on it</li>
+<li>calculate the outdoor air percentage and the mixed air temperature,
+and measure outdoor air with a thermometer</li>
 <li>describe the comfort zone</li>
 <li>describe fan types, the fan laws and fan curves</li>
 <li>describe duct design methods, layout, sizing and noise control</li>
@@ -4687,9 +4689,9 @@ exchangers</li>
 <p><strong>Key terms:</strong> dry bulb, wet bulb, dew point, relative
 humidity, humidity ratio, enthalpy, specific volume, psychrometric
 chart, sensible heat, latent heat, sensible heat ratio, comfort zone,
-fan laws, fan curve, system curve, equal friction, static regain,
-K-factor, throw, MERV, HEPA, electronic air cleaner, UV-C, HRV, ERV,
-heat wheel, heat pipe</p>
+outdoor air percentage, mixed air, stratification, fan laws, fan curve,
+system curve, equal friction, static regain, K-factor, throw, MERV,
+HEPA, electronic air cleaner, UV-C, HRV, ERV, heat wheel, heat pipe</p>
 </div>
 <section id="f1-air" class="level3">
 <h3>Properties of air</h3>
@@ -5066,6 +5068,179 @@ temperatures in the low to mid twenties °C and relative humidity between
 about 30% and 60%. Air movement, clothing, activity and radiant surfaces
 all shift it. Very dry air dries out skin and causes static. Very humid
 air feels sticky and encourages mould.</p>
+</section>
+<section id="f1-mixing" class="level3">
+<h3>Mixing outdoor and return air</h3>
+<p>Most air handlers bring in some outdoor air for ventilation and mix
+it with air returning from the building. Dampers set the proportions.
+The SkilledTradesBC formula sheet gives the two relationships:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">outdoor air flow</mtext><mtext mathvariant="normal">total supply flow</mtext></mfrac><mo>×</mo><mn>100</mn><mspace width="2.0em"></mspace><mtext mathvariant="normal">OA%</mtext><mo>+</mo><mtext mathvariant="normal">RA%</mtext><mo>=</mo><mn>100</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{OA\%} = \frac{\text{outdoor air flow}}{\text{total supply flow}} \times 100 \qquad \text{OA\%} + \text{RA\%} = 100\%</annotation></semantics></math></p>
+<p>The mixed air temperature is close to the flow weighted average of
+the two dry bulb temperatures:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub><mo>≈</mo><mfrac><mtext mathvariant="normal">OA%</mtext><mn>100</mn></mfrac><mo>×</mo><msub><mi>T</mi><mrow><mi>O</mi><mi>A</mi></mrow></msub><mo>+</mo><mfrac><mtext mathvariant="normal">RA%</mtext><mn>100</mn></mfrac><mo>×</mo><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub></mrow><annotation encoding="application/x-tex">T_{mix} \approx \frac{\text{OA\%}}{100} \times T_{OA} + \frac{\text{RA\%}}{100} \times T_{RA}</annotation></semantics></math></p>
+<p>On the psychrometric chart the mixed point lies on the straight line
+joining the two air states, closer to the larger stream (above). The
+weighting by temperature is an approximation, close enough for checking
+a system on the job.</p>
+<p>Turned around, the same idea lets you <strong>measure</strong> the
+outdoor air percentage with a thermometer when the flows are hard to
+read:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mfrac><mrow><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub></mrow><mrow><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>O</mi><mi>A</mi></mrow></msub></mrow></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\text{OA\%} = \frac{T_{RA} - T_{mix}}{T_{RA} - T_{OA}} \times 100</annotation></semantics></math></p>
+<p>It works best when the outdoor and return temperatures are far apart.
+When they are within a few degrees, small reading errors give large
+errors in the percentage. Take the mixed air reading across the whole
+plenum, because the two streams <strong>stratify</strong> and a single
+probe can read one stream more than the other.</p>
+<figure id="fig:f1-mixed">
+<img src="figs/f1-mixed-air.svg" style="width:95.0%"
+alt="Outdoor and return air mixing in an air handler at 25% outdoor air, and the mixed air temperature. The values are illustrative." />
+<figcaption aria-hidden="true">Outdoor and return air mixing in an air
+handler at 25% outdoor air, and the mixed air temperature. The values
+are illustrative.</figcaption>
+</figure>
+<p>The model shows the mixing box. Switch the dampers between 25% and
+10% outdoor air and watch the mixed air temperature change.</p>
+<figure id="fig:f1-mixed-3d">
+<img src="figs3d/f1-mixed-air-25.jpg" style="width:100.0%"
+data-scene="f1-mixed-air" data-mode="25"
+alt="The mixing box at 25% outdoor air. Blue outdoor air at −5°C and red return air at 22°C meet behind their dampers and leave as mixed air at about 15.3°C. The values are illustrative." />
+<figcaption aria-hidden="true">The mixing box at 25% outdoor air. Blue
+outdoor air at −5°C and red return air at 22°C meet behind their dampers
+and leave as mixed air at about 15.3°C. The values are
+illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example: mixed air.</strong> An air handler supplies
+2000 L/s, of which 500 L/s is outdoor air at −5°C. The return air is at
+22°C. Find the outdoor air percentage and the mixed air temperature.
+Then, on another day, the dampers are set unknown and you read return
+air 22°C, outdoor air −5°C and mixed air 16°C. What is the outdoor air
+percentage? The values are illustrative.</p>
+<p>Step 1.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mn>500</mn><mo>÷</mo><mn>2000</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>25</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{OA\%} = 500 \div 2000 \times 100 = 25\%</annotation></semantics></math>,
+so RA% = 75%</p>
+<div class="keys" data-seq="500 ÷ 2000 × 100 ="
+data-label="Outdoor air, %">
+<p><strong>On the calculator: Outdoor air, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">500</span> <span
+class="k">÷</span> <span class="k">2000</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">25.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">500</span> <span
+class="k">÷</span> <span class="k">2000</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">25.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub><mo>≈</mo><mn>0.25</mn><mo>×</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>0.75</mn><mo>×</mo><mn>22</mn><mo>=</mo><mn>15.25</mn></mrow><annotation encoding="application/x-tex">T_{mix} \approx 0.25 \times (-5) + 0.75 \times 22 = 15.25</annotation></semantics></math>°C</p>
+<div class="keys" data-seq="0.25 × 5 +⇄− + 0.75 × 22 ="
+data-label="Mixed air, °C">
+<p><strong>On the calculator: Mixed air, °C</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.25</span> <span
+class="k">×</span> <span class="k">5</span> <span class="k">+⇄−</span>
+<span class="k">+</span> <span class="k">0.75</span> <span
+class="k">×</span> <span class="k">22</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15.25</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.25</span> <span
+class="k">×</span> <span class="k">+/−</span> <span class="k">5</span>
+<span class="k">+</span> <span class="k">0.75</span> <span
+class="k">×</span> <span class="k">22</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">15.25</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. On the other day,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>22</mn><mo>−</mo><mn>16</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>22</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>100</mn><mo>=</mo><mn>22.2</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{OA\%} = (22 - 16) \div (22 - (-5)) \times 100 = 22.2\%</annotation></semantics></math></p>
+<div class="keys" data-seq="( 22 − 16 ) ÷ ( 22 + 5 ) × 100 ="
+data-label="Outdoor air, %">
+<p><strong>On the calculator: Outdoor air, %</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">22</span> <span class="k">−</span> <span class="k">16</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">(</span> <span class="k">22</span> <span class="k">+</span>
+<span class="k">5</span> <span class="k">)</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">22.22222222</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">22</span> <span class="k">−</span> <span class="k">16</span>
+<span class="k">)</span> <span class="k">÷</span> <span
+class="k">(</span> <span class="k">22</span> <span class="k">+</span>
+<span class="k">5</span> <span class="k">)</span> <span
+class="k">×</span> <span class="k">100</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">22.22222222</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 25% outdoor air gives a mixed air
+temperature of about 15.3°C. The readings on the other day show about
+22% outdoor air.</p>
+</div>
 </section>
 <section id="f1-fans" class="level3">
 <h3>Fans</h3>
@@ -5562,6 +5737,12 @@ is the flow?</li>
 <li>What does a HEPA filter capture?</li>
 <li>Why should you never look at a lit UV-C lamp?</li>
 <li>What is the difference between an HRV and an ERV?</li>
+<li>An air handler supplies 3000 L/s with 600 L/s of outdoor air. What
+are the OA% and RA%?</li>
+<li>Return air is 21°C, outdoor air 1°C and mixed air 17°C. What is the
+outdoor air percentage?</li>
+<li>Why is the thermometer method poor when outdoor and return
+temperatures are close?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -5578,7 +5759,12 @@ static pressure nearly constant. 6.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.2</mn><mo>×</mo><mn>300</mn><mo>=</mo><mn>360</mn></mrow><annotation encoding="application/x-tex">1.2 \times 300 = 360</annotation></semantics></math>
 cfm. 7. At least 99.97% of particles of 0.3 µm. 8. UV-C damages the eyes
 and skin. 9. An HRV recovers sensible heat only. An ERV also transfers
-moisture.</p>
+moisture. 10.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>600</mn><mo>÷</mo><mn>3000</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">600 \div 3000 \times 100 = 20\%</annotation></semantics></math>
+OA, so 80% RA. 11.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>21</mn><mo>−</mo><mn>17</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>21</mn><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>×</mo><mn>100</mn><mo>=</mo><mn>20</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">(21 - 17) \div (21 - 1) \times 100 = 20\%</annotation></semantics></math>.
+12. The difference in the denominator is small, so a small reading error
+makes a large error in the percentage.</p>
 </div>
 </section>
 </section>
@@ -13291,6 +13477,11 @@ space. (<a href="#f3">F3</a>)
 <dd>
 How well an oil mixes with a refrigerant. (<a href="#c6">C6</a>)
 </dd>
+<dt><strong>mixed air</strong></dt>
+<dd>
+The air leaving the mixing box of an air handler, a blend of outdoor and
+return air. (<a href="#f1">F1</a>)
+</dd>
 <dt><strong>model number</strong></dt>
 <dd>
 The number that identifies a product and its options, used to find its
@@ -13393,6 +13584,11 @@ The range of values within which a control or system operates correctly.
 <dd>
 The manufacturer’s instructions for operating equipment. (<a
 href="#c4">C4</a>)
+</dd>
+<dt><strong>outdoor air percentage</strong></dt>
+<dd>
+The share of the total supply air that is outdoor air: OA flow divided
+by total flow, times 100. (<a href="#f1">F1</a>)
 </dd>
 <dt><strong>output schedule</strong></dt>
 <dd>
@@ -13906,6 +14102,11 @@ href="#j9">J9</a>)
 A connector feature that grips a cable so pulling on it does not strain
 the terminations. (<a href="#e5">E5</a>)
 </dd>
+<dt><strong>stratification</strong></dt>
+<dd>
+Layering of two air streams that have not fully mixed, so a single
+temperature probe can misread the mixed air. (<a href="#f1">F1</a>)
+</dd>
 <dt><strong>subcooling</strong></dt>
 <dd>
 The saturated condensing temperature minus the actual liquid line
@@ -14215,6 +14416,13 @@ href="#b5-pressures">B5</a>)</p>
 <p><strong>Single-phase control transformers</strong> (<a
 href="#e1-transformers">E1</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mi>A</mi><mo>=</mo><mi>V</mi><mo>×</mo><mi>I</mi></mrow><annotation encoding="application/x-tex">VA = V \times I</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Mixing outdoor and return air</strong> (<a
+href="#f1-mixing">F1</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mfrac><mtext mathvariant="normal">outdoor air flow</mtext><mtext mathvariant="normal">total supply flow</mtext></mfrac><mo>×</mo><mn>100</mn><mspace width="2.0em"></mspace><mtext mathvariant="normal">OA%</mtext><mo>+</mo><mtext mathvariant="normal">RA%</mtext><mo>=</mo><mn>100</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">\text{OA\%} = \frac{\text{outdoor air flow}}{\text{total supply flow}} \times 100 \qquad \text{OA\%} + \text{RA\%} = 100\%</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub><mo>≈</mo><mfrac><mtext mathvariant="normal">OA%</mtext><mn>100</mn></mfrac><mo>×</mo><msub><mi>T</mi><mrow><mi>O</mi><mi>A</mi></mrow></msub><mo>+</mo><mfrac><mtext mathvariant="normal">RA%</mtext><mn>100</mn></mfrac><mo>×</mo><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub></mrow><annotation encoding="application/x-tex">T_{mix} \approx \frac{\text{OA\%}}{100} \times T_{OA} + \frac{\text{RA\%}}{100} \times T_{RA}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">OA%</mtext><mo>=</mo><mfrac><mrow><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>m</mi><mi>i</mi><mi>x</mi></mrow></msub></mrow><mrow><msub><mi>T</mi><mrow><mi>R</mi><mi>A</mi></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>O</mi><mi>A</mi></mrow></msub></mrow></mfrac><mo>×</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">\text{OA\%} = \frac{T_{RA} - T_{mix}}{T_{RA} - T_{OA}} \times 100</annotation></semantics></math></p>
 </div>
 <div class="gl-form">
 <p><strong>Fans</strong> (<a href="#f1-fans">F1</a>)</p>

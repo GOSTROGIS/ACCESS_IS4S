@@ -393,3 +393,6 @@ thermistor (NTC, PTC)	A resistor whose resistance changes with temperature. NTC 
 temperature correction	Adjusting a standing pressure test reading for the change in gas temperature, using absolute pressure and kelvin: P2 = P1 × T2 ÷ T1.
 heat of rejection	The heat a condenser must remove: the refrigeration capacity plus the heat of compression.
 water regulating valve	A valve that sets the condenser water flow from the head pressure, holding the condensing pressure as load and water temperature change.
+outdoor air percentage	The share of the total supply air that is outdoor air: OA flow divided by total flow, times 100.
+mixed air	The air leaving the mixing box of an air handler, a blend of outdoor and return air.
+stratification	Layering of two air streams that have not fully mixed, so a single temperature probe can misread the mixed air.
