@@ -602,3 +602,12 @@ NPTF	Dryseal National Pipe Taper Fuel thread, a pipe thread whose crests crush i
 thread class	The Unified fit of a thread: 1A/1B loose, 2A/2B general, 3A/3B close. A is external, B internal.
 property class	The number marked on a metric bolt or nut, such as 8.8, that shows its strength.
 thread insert	A coil or solid insert fitted in an oversize tapped hole to restore a stripped thread or give a strong thread in soft metal.
+taper tap	A hand tap with 5 or 6 tapered threads at the tip that starts a thread straight and can thread a through hole completely.
+plug tap	A hand tap with about 3 tapered threads, for short blind holes and through holes.
+bottoming tap	A hand tap with only a short chamfer, used after the taper and plug taps to thread to the bottom of a blind hole.
+fluteless tap	A forming tap that cold forms a thread without chips. Its hole is drilled to the thread's pitch diameter.
+chase nut	A solid die used only to clean and recondition existing threads.
+thread rolling	Forming an external thread by pressing a die into the blank, so no metal is removed and the thread is stronger.
+three wire method	Measuring a thread's pitch diameter with a micrometer over three wires seated in the thread.
+go and no-go gauges	A pair of thread gauges. The go gauge must fit a finished thread and the no-go gauge must not.
+pitch gauge	A set of toothed blades used to find the pitch of a thread.
