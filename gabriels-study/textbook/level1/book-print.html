@@ -12849,12 +12849,19 @@ multipliers.</p>
 <li>describe the common valve types, their seats, materials and
 limits</li>
 <li>install valves in the right orientation and position</li>
+<li>explain how each valve design works and where it fits, including
+boiler stop and nonreturn valves</li>
+<li>lay out a pressure reducing valve station and explain how a spring
+and diaphragm PRV holds pressure</li>
+<li>read valve markings and carry out routine valve maintenance</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> gate, globe, ball, butterfly, plug,
 needle, check, solenoid, pressure reducing, regulating, seat, full port,
-flow arrow, normally closed</p>
+flow arrow, normally closed, wiredrawing, outside screw and yoke,
+nonrising stem, nonreturn stop valve, dashpot, valve trim, bypass
+valve</p>
 </div>
 <section id="c10-types" class="level3">
 <h3>Valve types and applications</h3>
@@ -12943,6 +12950,293 @@ the metering device. Isolation valves go on both sides of components
 that will need service, such as a filter drier or a pump. Leave access
 for handles, coil removal and maintenance.</li>
 </ul>
+</section>
+<section id="c10-selection" class="level3">
+<h3>Choosing a valve, and how each design works</h3>
+<p>This section follows the Power Engineering 4th Class text, Part A
+Book 2, chapter 50, <em>Introduction to Valves</em>. Valves are a large
+part of a piping system’s cost, so they are chosen with care. Consider
+the working pressure and temperature, the fluid (corrosive or erosive),
+the flow rate, how the flow should change as the valve opens, whether
+the valve only isolates (wide open or shut), and the cost of installing
+and maintaining it. A valve can be worked by hand or by an actuator that
+is pneumatic, hydraulic or electric.</p>
+<ul>
+<li><strong>Gate</strong>: a gate-like disc moves at right angles to the
+flow and seals against two faces. Fully open, the flow runs straight
+through with very little pressure drop. Throttling causes
+<strong>wiredrawing</strong>, erosion of the gate and seats by fast
+fluid, so gates are stop (isolating) valves only.</li>
+<li><strong>Globe</strong>: the flow changes direction twice and the
+disc moves onto a seat parallel to the flow. It throttles well with
+little wiredrawing and costs less to make, but resists flow far more
+than a gate. The PE text notes the single unbalanced disc type is seldom
+used above 12 in (305 mm), because it is hard to open and close against
+the pressure.</li>
+<li><strong>Needle</strong>: a sharp pointed disc in a matching, usually
+reduced, seat, with fine stem threads so the handwheel turns a long way
+for a small change. Used for precise control such as continuous blowdown
+and chemical feed.</li>
+<li><strong>Butterfly</strong>: a body (often a ring between flanges), a
+one piece disc, a shaft, packing and bushings. A <strong>lug
+body</strong> has threaded lugs for the flange bolts, a <strong>wafer
+body</strong> is clamped between the flanges. The disc turns 90° from
+open to shut. It must be aligned so the swinging disc does not bind, and
+large sizes need a power actuator because of the pressure difference
+across the disc. Light, easy to work, self cleaning, with very little
+pressure drop when open.</li>
+<li><strong>Ball</strong>: a ball with a bored passage turns a quarter
+turn, with the lever showing open or shut. It shuts off tightly, needs
+no internal lubrication and little torque. Large, high pressure balls
+have two stems and bearings. Ball valves handle slurries and fluids with
+solids.</li>
+<li><strong>Plug</strong>: a tapered or straight plug with a port turns
+a quarter turn. A tapered plug can jam and score, so most are lubricated
+through the stem or use a smooth liner. Low pressure drop, self
+cleaning, used as quick opening valves on gas lines and low pressure
+steam.</li>
+<li><strong>Check</strong>: flow holds it open, gravity and reverse flow
+shut it. A <strong>swing check</strong> has a disc hinged at the top and
+an almost straight flow path. A <strong>lift check</strong> turns the
+flow twice, and its disc may have a <strong>dashpot</strong> to cushion
+it.</li>
+<li><strong>Rising and nonrising stems</strong>: an <strong>outside
+screw and yoke (OS&amp;Y)</strong> valve has its stem threads outside
+the body, away from the fluid, where they can be lubricated, and the
+rising stem shows from a distance whether the valve is open. On a gate
+valve the handwheel stays on the yoke, on a globe it can rise with the
+stem. Where headroom is short, a <strong>nonrising stem</strong> (inside
+screw) gate climbs up the threaded stem inside the body.</li>
+</ul>
+<p><strong>Boiler valves.</strong> A heating or power boiler’s outlets
+(other than safety valve connections) each have a stop valve as close to
+the boiler as practical, usually a gate valve because it stays wide
+open. The PE text recommends an OS&amp;Y rising stem valve on outlets of
+2 in and over. Where several boilers feed one header, the outlet has a
+<strong>nonreturn stop valve</strong> (stop and check). Its disc is not
+fixed to the spindle, so steam pressure lifts it, and if a boiler loses
+pressure, for example from a burst tube, header steam shuts it. Screwing
+the spindle down holds it closed. The usual arrangement is the nonreturn
+valve nearest the boiler, a stop valve at the header, and a drain
+between them. These rules come from the ASME boiler code, Section I, as
+applied by the local boiler authority, which in BC is Technical Safety
+BC.</p>
+</section>
+<section id="c10-prv" class="level3">
+<h3>Pressure reducing valve stations</h3>
+<p>City water, natural gas and compressed air often arrive at a higher
+pressure than equipment needs. A <strong>pressure reducing valve
+(PRV)</strong> lowers it and holds it steady.</p>
+<p>In the <strong>spring operated, internal diaphragm</strong> type, a
+diaphragm separates the valve body from a bonnet open to the air. A
+spring pushes down on the diaphragm to open the valve. The outlet (low
+pressure) fluid under the diaphragm pushes up. When the two forces
+balance, the valve sits at one opening. If demand rises, outlet pressure
+dips, the spring wins and opens the valve further, and pressure
+recovers. Less demand does the reverse. <strong>Turning the adjusting
+screw down compresses the spring and raises the outlet
+pressure</strong>, turning it up lowers it, and a locknut holds the
+setting. The <strong>external diaphragm</strong> type works the same way
+with the spring and diaphragm on a yoke outside the body, worked through
+an extended stem and sensing outlet pressure through a control line, so
+hot fluid cannot damage the diaphragm. On steam the line and casing fill
+with condensate.</p>
+<p>A PRV station needs:</p>
+<ol type="1">
+<li>an <strong>isolating valve on each side</strong> of the PRV, gate
+valves because they are only ever wide open or shut,</li>
+<li>a <strong>bypass line with a globe valve</strong>, which throttles
+the flow by hand while the PRV is out for repair,</li>
+<li>a <strong>pressure gauge and a safety (relief) valve on the low
+pressure side</strong>, so a failed PRV cannot overpressure the
+downstream equipment.</li>
+</ol>
+<div class="example box">
+<p><strong>Worked example 1 (illustrative values).</strong> A simplified
+spring and diaphragm PRV has a diaphragm with an effective diameter of 4
+in. Ignoring the small forces on the valve disc, the outlet pressure is
+where the outlet pressure times the diaphragm area equals the spring
+force. (a) What outlet pressure does a spring force of 750 lb hold? (b)
+What spring force is needed for 70 psi, and which way is the screw
+turned?</p>
+<p>Diaphragm area
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mo>=</mo><mi>π</mi><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>12.57</mn></mrow><annotation encoding="application/x-tex">A = \pi \times 2^2 = 12.57</annotation></semantics></math>
+in².</p>
+<ol type="a">
+<li><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>F</mi><mo>÷</mo><mi>A</mi><mo>=</mo><mn>750</mn><mo>÷</mo><mn>12.57</mn><mo>=</mo><mn>59.7</mn></mrow><annotation encoding="application/x-tex">P = F \div A = 750 \div 12.57 = 59.7</annotation></semantics></math>
+psi.</p></li>
+<li><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>A</mi><mo>=</mo><mn>70</mn><mo>×</mo><mn>12.57</mn><mo>=</mo><mn>880</mn></mrow><annotation encoding="application/x-tex">F = P \times A = 70 \times 12.57 = 880</annotation></semantics></math>
+lb. That is more spring force, so the adjusting screw is turned down
+(in).</p></li>
+</ol>
+</div>
+<div class="keys" data-seq="750 ÷ ( π × 2 x² ) ="
+data-label="outlet pressure in psi">
+<p><strong>On the calculator: outlet pressure in psi</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">750</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">π</span>
+<span class="k">×</span> <span class="k">2</span> <span
+class="k">x²</span> <span class="k">)</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">59.68310366</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">750</span> <span
+class="k">÷</span> <span class="k">(</span> <span class="k">π</span>
+<span class="k">×</span> <span class="k">2</span> <span
+class="k">x²</span> <span class="k">)</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">59.68310366</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="70 × π × 2 x² ="
+data-label="spring force in lb">
+<p><strong>On the calculator: spring force in lb</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">70</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">2</span> <span class="k">x²</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">879.645943</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">70</span> <span
+class="k">×</span> <span class="k">π</span> <span class="k">×</span>
+<span class="k">2</span> <span class="k">x²</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">879.645943</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figure id="fig:c10-prv">
+<img src="figs/c10-prv.svg" style="width:95.0%"
+alt="A pressure reducing valve station: isolating gate valves on both sides of the PRV, a globe valve bypass, and a gauge and relief valve on the low pressure side. Right: the diaphragm force balance, spring force down against outlet pressure times diaphragm area up. Values illustrative." />
+<figcaption aria-hidden="true">A pressure reducing valve station:
+isolating gate valves on both sides of the PRV, a globe valve bypass,
+and a gauge and relief valve on the low pressure side. Right: the
+diaphragm force balance, spring force down against outlet pressure times
+diaphragm area up. Values illustrative.</figcaption>
+</figure>
+<figure id="fig:c10-prv-3d">
+<img src="figs3d/c10-prv-normal.jpg" style="width:100.0%"
+data-scene="c10-prv" data-mode="normal"
+alt="The same PRV station in 3D. Normal mode: flow runs through the open isolating valves and the PRV while the bypass globe stays shut. Bypass mode: the isolating valves are shut for PRV repair and the flow is throttled by hand through the globe valve. The gauge and relief valve stay on the low pressure side in both modes." />
+<figcaption aria-hidden="true">The same PRV station in 3D. Normal mode:
+flow runs through the open isolating valves and the PRV while the bypass
+globe stays shut. Bypass mode: the isolating valves are shut for PRV
+repair and the flow is throttled by hand through the globe valve. The
+gauge and relief valve stay on the low pressure side in both
+modes.</figcaption>
+</figure>
+</section>
+<section id="c10-maintenance" class="level3">
+<h3>Materials, markings and maintenance</h3>
+<p><strong>Body materials</strong> in the PE text, chosen mainly by
+pressure, temperature and fluid:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Material</th>
+<th>Typical service</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cast iron</td>
+<td>Low pressure and temperature</td>
+</tr>
+<tr class="even">
+<td>Bronze</td>
+<td>Moderate pressure, up to 280 °C</td>
+</tr>
+<tr class="odd">
+<td>Carbon steel</td>
+<td>Up to 425 °C</td>
+</tr>
+<tr class="even">
+<td>Alloy steel</td>
+<td>High pressure, up to 650 °C</td>
+</tr>
+<tr class="odd">
+<td>Special alloy steels</td>
+<td>Above 650 °C</td>
+</tr>
+<tr class="even">
+<td>Stainless steel</td>
+<td>Corrosive service</td>
+</tr>
+</tbody>
+</table>
+<p>Ends can be screwed, flanged or welded. The <strong>trim</strong>
+(disc, seat ring, stem and guide bushings) is bronze, mild steel, alloy
+or stainless steel. Stem packing is PTFE, graphite or semimetallic. The
+PE text also lists asbestos packings, which are found in old valves only
+and must be handled under asbestos procedures.</p>
+<p><strong>Markings.</strong> A valve of the wrong material has caused
+accidents. Every valve must be marked, legibly, with at least the
+<strong>manufacturer’s name or trademark</strong>, the <strong>service
+designation</strong> (the pressure and temperature it is rated for) and
+the <strong>material designation</strong> (such as steel, cast iron or
+an ASTM number). Reject any valve that is not clearly marked.</p>
+<p><strong>Maintenance.</strong></p>
+<ul>
+<li><strong>Stem leaks</strong>: tighten the packing nut or gland a
+little, and tighten bolted glands evenly so the gland does not bind the
+stem. Tighten only enough to stop the leak, because more adds friction
+and wear. If too little packing is left, repack. A few drops of oil on
+the stem help old packing.</li>
+<li><strong>Bonnet and flange leaks</strong>: tighten the bolts without
+overstressing them. If that fails, replace the gasket soon. A leak left
+running wiredraws deep grooves across the flange faces.</li>
+<li><strong>Lubricate</strong> the external stem threads, and grease the
+yoke bushing where there is a fitting.</li>
+<li><strong>Inspect inside</strong>: most valves let the bonnet and disc
+come out with the body left in the line. Check the disc and seat for
+grooving and wiredrawing. Replace a globe valve’s composition disc as
+soon as the seat leaks.</li>
+<li><strong>Reface globe seats</strong>: lap light damage by grinding
+the disc on the seat with compound. For heavier damage, reface the seat
+with a reseating tool, true the disc by filing or a light cut, and lap
+the pair together. Where the seat is renewable and both are badly
+damaged, replace them. Gate seats need special equipment, and large or
+badly damaged valves go to a valve repair shop.</li>
+</ul>
 <div class="safety box">
 <p><strong>Safety.</strong> A closed valve can trap liquid refrigerant
 between two shut points. As the liquid warms it expands with enormous
@@ -12967,6 +13261,20 @@ energized?</li>
 in a liquid line?</li>
 <li>What should you do to a soft seated valve before brazing it in?</li>
 <li>What is a back seat on a refrigeration service valve?</li>
+<li>What is wiredrawing, and which valve suffers it when used to
+throttle?</li>
+<li>How does an OS&amp;Y rising stem valve show whether it is open?</li>
+<li>Why must the disc of a nonreturn stop valve not be fixed to the
+spindle?</li>
+<li>Name the parts of a pressure reducing valve station and the valve
+type used for each.</li>
+<li>Which way do you turn a spring PRV’s adjusting screw to raise the
+outlet pressure?</li>
+<li>A PRV diaphragm has an effective area of 12.57 in². What spring
+force holds 50 psi? (Illustrative.)</li>
+<li>What three markings must every valve carry?</li>
+<li>How do you fix a valve stem leak, and why should you not overtighten
+the gland?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -12975,7 +13283,18 @@ causes vibration. 2. A full port ball valve. 3. It opens. 4. Filter
 drier, then sight glass, then solenoid valve, then the metering device.
 5. Remove the internals or protect the body from heat with a wet rag or
 heat sink paste. 6. A seat that seals the stem packing when the stem is
-turned fully out.</p>
+turned fully out. 7. Erosion of the seat and disc by fast fluid
+squeezing through a small opening. A gate valve. 8. The stem rises as it
+opens, so its height shows the position from a distance. 9. So steam
+pressure can lift it and reverse flow can shut it on its own, even with
+the spindle open. 10. Isolating gate valves on both sides, a globe valve
+bypass, and a gauge and relief valve downstream. 11. Down (in), to
+compress the spring. 12.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>×</mo><mn>12.57</mn><mo>=</mo><mn>629</mn></mrow><annotation encoding="application/x-tex">50 \times 12.57 = 629</annotation></semantics></math>
+lb. 13. The manufacturer’s name or trademark, the service (pressure and
+temperature) designation and the material designation. 14. Tighten the
+packing nut or gland a little and evenly, and repack if needed.
+Overtightening adds friction, wear and operating effort.</p>
 </div>
 </section>
 </section>
@@ -20853,6 +21172,11 @@ fluid it displaces (Archimedes’ principle). (<a href="#c1">C1</a>)
 A quarter turn valve with a disc that turns in the flow path, used
 mostly on large water lines. (<a href="#c10">C10</a>)
 </dd>
+<dt><strong>Bypass valve</strong></dt>
+<dd>
+A valve in a line around a component, used to keep flow going while the
+component is out of service. (<a href="#c10">C10</a>)
+</dd>
 </dl>
 </section>
 <section id="glossary-c" class="level3">
@@ -21169,6 +21493,11 @@ The value at which a control opens its contacts and stops the equipment.
 Class D fires burn combustible metals such as magnesium. Class K fires
 burn cooking oils and fats in commercial kitchens. (<a
 href="#a4">A4</a>)
+</dd>
+<dt><strong>Dashpot</strong></dt>
+<dd>
+A damper that cushions the movement of a valve disc. (<a
+href="#c10">C10</a>)
 </dd>
 <dt><strong>DC</strong></dt>
 <dd>
@@ -22114,6 +22443,10 @@ voltage. Manual starters do not give it. (<a href="#e3">E3</a>)
 A terminal that clamps a larger conductor, used at disconnects and
 contactors. (<a href="#e5">E5</a>)
 </dd>
+<dt><strong>Lug body</strong></dt>
+<dd>
+A butterfly valve body with threaded lugs for the flange bolts.
+</dd>
 </dl>
 </section>
 <section id="glossary-m" class="level3">
@@ -22319,6 +22652,16 @@ close when it is. (<a href="#e1">E1</a>)
 The trade size by which steel pipe is ordered, which is not its actual
 outside or inside diameter. (<a href="#h1">H1</a>)
 </dd>
+<dt><strong>Nonreturn stop valve</strong></dt>
+<dd>
+A boiler outlet stop valve with a disc free of the spindle, so reverse
+flow from a common header shuts it. (<a href="#c10">C10</a>)
+</dd>
+<dt><strong>Nonrising stem</strong></dt>
+<dd>
+A gate valve whose gate climbs an inside threaded stem, used where
+headroom is short. (<a href="#c10">C10</a>)
+</dd>
 <dt><strong>non-rotating rope</strong></dt>
 <dd>
 A wire rope with two layers of strands of opposite lay that cancel each
@@ -22469,6 +22812,12 @@ and the evaporator in heating. (<a href="#f1">F1</a>)
 <dd>
 An arm that extends from a scaffold or lift to widen its base for
 stability. (<a href="#b6">B6</a>)
+</dd>
+<dt><strong>Outside screw and yoke</strong></dt>
+<dd>
+A valve whose stem threads sit outside the body on a yoke, away from the
+fluid. Its rising stem shows whether the valve is open. (<a
+href="#c10">C10</a>)
 </dd>
 <dt><strong>overload</strong></dt>
 <dd>
@@ -23765,6 +24114,11 @@ A unit of capacity equal to 3.785 L, smaller than the imperial gallon of
 The outer shell of an atom. Its electrons decide how a material behaves
 electrically. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>Valve trim</strong></dt>
+<dd>
+The working inner parts of a valve: disc, seat ring, stem and guide
+bushings. (<a href="#c10">C10</a>)
+</dd>
 <dt><strong>vapour compression</strong></dt>
 <dd>
 The refrigeration cycle that evaporates refrigerant at low pressure,
@@ -23834,6 +24188,11 @@ displacement. (<a href="#c8">C8</a>)
 <dd>
 The thermostat terminal that calls for heat. (<a href="#h3">H3</a>)
 </dd>
+<dt><strong>Wafer body</strong></dt>
+<dd>
+A butterfly valve body clamped between two pipe flanges by the flange
+bolts.
+</dd>
 <dt><strong>warranty</strong></dt>
 <dd>
 The manufacturer’s promise to repair or replace failed parts for a set
@@ -23881,6 +24240,11 @@ not fray or unlay.
 A label on a hazardous product, either a supplier label or a workplace
 label, that identifies the product and its hazards and refers to the
 SDS. (<a href="#g1">G1</a>)
+</dd>
+<dt><strong>Wiredrawing</strong></dt>
+<dd>
+Erosion of valve seats, discs or flange faces by fluid forced at high
+speed through a small gap. (<a href="#c10">C10</a>)
 </dd>
 <dt><strong>wire number</strong></dt>
 <dd>
