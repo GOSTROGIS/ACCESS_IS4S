@@ -10687,12 +10687,15 @@ symbols</li>
 <li>describe common electrical faults</li>
 <li>troubleshoot a simple circuit with a meter, following the sequence
 of operation</li>
+<li>read held closed and held open switch symbols, and number a
+schematic to wire it</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> ladder diagram, schematic, pictorial
 diagram, wiring diagram, rung, line side, load side, sequence of
-operation, continuity, voltage drop, open, short, ground fault</p>
+operation, continuity, voltage drop, open, short, ground fault, normally
+open held closed, normally closed held open, wire number</p>
 </div>
 <section id="e2-types" class="level3">
 <h3>Types of diagrams</h3>
@@ -10767,6 +10770,100 @@ of operation.</p>
 <p>Each contact carries the same designation as the coil that operates
 it. When coil C is energized, every contact marked C changes state,
 wherever it appears in the diagram.</p>
+<p><strong>Held closed and held open switches.</strong> Herman’s
+<em>Industrial Motor Control</em> (7th edition) explains how to read the
+switch symbols used for sensing devices such as pressure, float and
+temperature switches. There are four, and the trick is where the moving
+contact sits.</p>
+<ul>
+<li><strong>Normally open (NO)</strong>: the moving contact is drawn
+below the stationary contact and not touching it.</li>
+<li><strong>Normally closed (NC)</strong>: the moving contact is drawn
+above the stationary contact and touching it.</li>
+<li><strong>Normally open, held closed (NOHC)</strong>: the moving
+contact is below, so the switch is normally open, but it is drawn
+touching. Something in the running system is holding it closed.</li>
+<li><strong>Normally closed, held open (NCHO)</strong>: the moving
+contact is above, so the switch is normally closed, but it is drawn
+apart. Something is holding it open.</li>
+</ul>
+<p>The book’s own example is our trade’s low pressure switch. On a
+charged system the refrigerant pressure holds the switch closed, so the
+schematic shows it closed and current reaches the compressor contactor
+coil. If the refrigerant leaks out, the pressure falls, the switch goes
+back to its normal open state, and the coil drops out. On the bench,
+with no pressure on it, the same switch reads open, and it is wired
+between its common and normally open terminals. The book’s NCHO example
+is a low water alarm on a steam boiler: the float is held open by the
+water and closes the buzzer circuit when the level drops.</p>
+<figure id="fig:e2-held">
+<img src="figs/e2-held-contacts.svg" style="width:95.0%"
+alt="The four switch symbols. Where the moving contact is drawn, above or below the stationary contact, tells you its normal state. Whether it touches tells you how the running system holds it." />
+<figcaption aria-hidden="true">The four switch symbols. Where the moving
+contact is drawn, above or below the stationary contact, tells you its
+normal state. Whether it touches tells you how the running system holds
+it.</figcaption>
+</figure>
+<figure id="fig:e2-held-3d">
+<img src="figs3d/e2-held-contacts-charged.jpg" style="width:100.0%"
+data-scene="e2-held-contacts" data-mode="charged"
+alt="A low pressure switch held closed by the refrigerant. On a charged system the contact is held closed and the contactor coil is energized. After a leak the pressure falls, the switch returns to normally open and the coil drops out." />
+<figcaption aria-hidden="true">A low pressure switch held closed by the
+refrigerant. On a charged system the contact is held closed and the
+contactor coil is energized. After a leak the pressure falls, the switch
+returns to normally open and the coil drops out.</figcaption>
+</figure>
+</section>
+<section id="e2-wire-numbers" class="level3">
+<h3>Numbering a schematic into a wiring diagram</h3>
+<p>A ladder schematic shows how a circuit works. A wiring diagram shows
+where each wire actually lands on the terminals of real parts.
+<em>Industrial Motor Control</em> turns one into the other with a simple
+numbering system. Write the numbers on the schematic first, then use the
+same numbers on the terminals of the real components. Three rules do all
+the work.</p>
+<ol type="1">
+<li><strong>Each time you cross a component, the number
+changes.</strong> A switch, contact, coil or lamp always has a different
+number on each side.</li>
+<li><strong>Every point that is connected together gets the same
+number.</strong> If one wire joins a switch, a contact and a lamp, all
+three ends carry that number.</li>
+<li><strong>Never use a number for two different connection
+points.</strong></li>
+</ol>
+<p>When the schematic is numbered, every number is one wire (or one set
+of jumpered terminals) in the panel. Connect every terminal marked 2
+together, every terminal marked 3 together, and so on. Pilot devices
+often have three terminals: common (C), normally open (NO) and normally
+closed (NC). The schematic tells you which pair to use. A switch drawn
+normally open, or normally open held closed, goes on C and NO.</p>
+<figure id="fig:e2-numbers">
+<img src="figs/e2-wire-numbers.svg" style="width:95.0%"
+alt="Numbering a schematic. A compressor contactor rung with a low pressure switch, a high pressure switch and a pilot lamp, numbered with the three rules. The same numbers then mark the terminals of the real parts, so each number is one wire." />
+<figcaption aria-hidden="true">Numbering a schematic. A compressor
+contactor rung with a low pressure switch, a high pressure switch and a
+pilot lamp, numbered with the three rules. The same numbers then mark
+the terminals of the real parts, so each number is one
+wire.</figcaption>
+</figure>
+<p>The same circuit on a trainer board. Switch to <strong>Wire
+numbers</strong> to see the four tags. Every terminal that shares a
+number is joined by one wire, and each part sits between two different
+numbers.</p>
+<figure id="fig:e2-numbers-3d">
+<img src="figs3d/e2-held-contacts-numbers.jpg" style="width:100.0%"
+data-scene="e2-held-contacts" data-mode="numbers"
+alt="The example rung wired on a trainer board with its wire numbers. Wire 1 runs from L1 to the LP switch, wire 2 from the LP to the HP switch, wire 3 from the HP switch to the coil and the pilot lamp, and wire 4 back to L2." />
+<figcaption aria-hidden="true">The example rung wired on a trainer board
+with its wire numbers. Wire 1 runs from L1 to the LP switch, wire 2 from
+the LP to the HP switch, wire 3 from the HP switch to the coil and the
+pilot lamp, and wire 4 back to L2.</figcaption>
+</figure>
+<p>Labelling the actual wires with the same numbers, at both ends, makes
+the panel match the drawing and makes troubleshooting much faster. A
+meter reading between two numbers tells you which component sits between
+them.</p>
 </section>
 <section id="e2-function" class="level3">
 <h3>Function of the circuit</h3>
@@ -10951,6 +11048,13 @@ switch?</li>
 <li>What effect does low supply voltage have on a motor?</li>
 <li>Name three causes of heat at an electrical connection.</li>
 <li>What should you do before replacing a blown fuse?</li>
+<li>A low pressure switch is drawn with its moving contact below the
+stationary contact and touching it. What does that tell you?</li>
+<li>Which terminals of a C, NO, NC pressure switch do you use for that
+switch?</li>
+<li>State the three rules for numbering a schematic.</li>
+<li>On a numbered schematic, one side of a switch is 4. Can the other
+side also be 4?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -10959,7 +11063,12 @@ each circuit works and the order of devices. 2. The wiring (connection)
 diagram. 3. About 0 V. 4. So any one of them can open the circuit and
 stop the load. 5. It draws more current, runs hot and may not start. 6.
 Any three: loose terminations, corrosion, dirty or pitted contacts,
-undersized conductors. 7. Find and fix the cause of the overcurrent.</p>
+undersized conductors. 7. Find and fix the cause of the overcurrent. 8.
+It is normally open, held closed by the refrigerant pressure on a
+charged system. 9. C and NO. 10. The number changes each time you cross
+a component, every connected point gets the same number, and no number
+is used twice. 11. No. The number must change across a component, unless
+the switch is shorted out.</p>
 </div>
 </section>
 </section>
@@ -10985,7 +11094,9 @@ protection, drum switch, induction motor, stator, rotor, squirrel cage,
 synchronous speed, slip, start winding, run winding, centrifugal switch,
 PSC, shaded pole, current relay, potential relay, PTC, wound rotor,
 synchronous motor, voltage imbalance, inherent protector, overload,
-contactor, starter, holding contact, HOA</p>
+contactor, starter, holding contact, HOA, dual element fuse, magnetic
+overload relay, electronic overload relay, single phasing, phase
+reversal, phase monitoring relay</p>
 </div>
 <section id="e3-theory" class="level3">
 <h3>AC motor theory</h3>
@@ -11407,6 +11518,136 @@ class="k">÷</span> <span class="k">231</span> <span class="k">×</span>
 guideline. Report it so the supply can be checked before the motor is
 damaged.</p>
 </div>
+<p><strong>How hot does the imbalance make the motor?</strong>
+<em>Industrial Motor Control</em> gives a rule: the percentage
+temperature rise in the winding with the highest current is about two
+times the square of the percentage voltage imbalance. It also cites a
+NEMA recommendation that voltage unbalance not exceed 1 percent.
+Guidelines differ between sources, so check the motor and equipment
+manufacturer’s limit.</p>
+<div class="example box">
+<p><strong>Worked example 4.</strong> The book’s example: line voltages
+read 496 V, 460 V and 472 V. Find the imbalance and the temperature rise
+in the hottest winding.</p>
+<p>Step 1. Average:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>496</mn><mo>+</mo><mn>460</mn><mo>+</mo><mn>472</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>÷</mo><mn>3</mn><mo>=</mo><mn>476</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">(496 + 460 + 472) \div 3 = 476\ \text{V}</annotation></semantics></math><br />
+Step 2. Largest deviation:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>496</mn><mo>−</mo><mn>476</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">496 - 476 = 20</annotation></semantics></math>
+V<br />
+Step 3. Imbalance:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>20</mn><mo>÷</mo><mn>476</mn><mo>×</mo><mn>100</mn><mo>=</mo><mn>4.2</mn><mspace width="0.222em"></mspace><mi>%</mi></mrow><annotation encoding="application/x-tex">20 \div 476 \times 100 = 4.2\ \%</annotation></semantics></math><br />
+Step 4. Temperature rise:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>4.2</mn><mn>2</mn></msup><mo>=</mo><mn>35.28</mn><mspace width="0.222em"></mspace><mi>%</mi></mrow><annotation encoding="application/x-tex">2 \times 4.2^2 = 35.28\ \%</annotation></semantics></math></p>
+<div class="keys" data-seq="( 496 + 460 + 472 ) ÷ 3 ="
+data-label="average voltage">
+<p><strong>On the calculator: average voltage</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">496</span> <span class="k">+</span> <span class="k">460</span>
+<span class="k">+</span> <span class="k">472</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">3</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">476.</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">(</span> <span
+class="k">496</span> <span class="k">+</span> <span class="k">460</span>
+<span class="k">+</span> <span class="k">472</span> <span
+class="k">)</span> <span class="k">÷</span> <span class="k">3</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">476.</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="20 ÷ 476 × 100 ="
+data-label="imbalance in percent">
+<p><strong>On the calculator: imbalance in percent</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">20</span> <span
+class="k">÷</span> <span class="k">476</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.201680672</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">20</span> <span
+class="k">÷</span> <span class="k">476</span> <span class="k">×</span>
+<span class="k">100</span> <span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">4.201680672</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="keys" data-seq="2 × 4.2 x² ="
+data-label="temperature rise in percent">
+<p><strong>On the calculator: temperature rise in percent</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">4.2</span> <span class="k">x²</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.28</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">2</span> <span
+class="k">×</span> <span class="k">4.2</span> <span class="k">x²</span>
+<span class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">35.28</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> 4.2 percent imbalance, which heats the
+hottest winding about 35 percent more. A small voltage imbalance does a
+lot of damage.</p>
+</div>
 <p><strong>Current imbalance</strong> is calculated the same way using
 the three line currents. If the current imbalance follows the supply
 leads when you roll them one position at the motor, the problem is in
@@ -11504,6 +11745,99 @@ normal running to an overload and watch the heaters glow, the solder
 release the ratchet, the bimetal strip bend and both n.c. contacts
 open.</figcaption>
 </figure>
+<p><strong>What every overload device must do.</strong> Stephen Herman’s
+<em>Industrial Motor Control</em> (7th edition) explains why a breaker
+alone does not protect a motor. A breaker sized for the circuit lets a
+motor run at 150 percent of its full load current all day, and that much
+overload cooks the windings. The book lists three properties every
+overload relay needs.</p>
+<ol type="1">
+<li><strong>It must sense motor current</strong>, either as heat (a
+heater carrying the current) or as the strength of a magnetic
+field.</li>
+<li><strong>It must have a time delay.</strong> The book gives starting
+(locked rotor) current as 300 to 800 percent of full load current, while
+overload relays are set to trip at about 115 to 125 percent. Without a
+delay the motor could never start.</li>
+<li><strong>It has two separate sections.</strong> The current sensing
+section is in series with the motor, at motor voltage. The contact
+section is in the control circuit, at control voltage.</li>
+</ol>
+<p><strong>Dual element time delay fuses</strong> do both jobs in one
+cartridge. One section is an ordinary fuse link that opens fast on a
+short circuit or ground fault. The other is a solder joint held by a
+spring. A sustained overload heats the solder until it melts and the
+spring pulls the link apart. A normal starting surge passes before the
+solder gets hot enough, so the motor can start.</p>
+<figure id="fig:e3-dual-fuse">
+<img src="figs/e3-dual-element-fuse.svg" style="width:95.0%"
+alt="A dual element time delay fuse. The short circuit link opens almost at once on a fault. The spring and solder link opens only after a sustained overload has heated the solder." />
+<figcaption aria-hidden="true">A dual element time delay fuse. The short
+circuit link opens almost at once on a fault. The spring and solder link
+opens only after a sustained overload has heated the
+solder.</figcaption>
+</figure>
+<figure id="fig:e3-dual-fuse-3d">
+<img src="figs3d/e3-dual-element-fuse-normal.jpg"
+style="width:100.0%" data-scene="e3-dual-element-fuse"
+data-mode="normal"
+alt="The dual element fuse in 3D. Switch between normal running, a sustained overload, which melts the solder so the spring pulls the link apart, and a short circuit, which burns open the fast link." />
+<figcaption aria-hidden="true">The dual element fuse in 3D. Switch
+between normal running, a sustained overload, which melts the solder so
+the spring pulls the link apart, and a short circuit, which burns open
+the fast link.</figcaption>
+</figure>
+<p><strong>Other overload relays.</strong> Thermal overloads react to
+heat, so they trip faster in a warm room and slower in a cold one. The
+book describes types that avoid this.</p>
+<ul>
+<li><strong>Magnetic overload relays</strong> sense the strength of the
+magnetic field made by the motor current. They are not affected by
+ambient temperature.</li>
+<li><strong>Dashpot overload relays</strong> are an older magnetic type.
+A coil in series with the motor pulls an iron shaft up against a piston
+in a pot of special oil. A normal starting surge fades before the shaft
+travels far enough to open the contact. A sustained overload keeps
+pulling until it does. The shaft length is adjusted for the motor’s
+current.</li>
+<li><strong>Electronic overload relays</strong> pass each motor
+conductor through a toroid (doughnut) current transformer, the same idea
+as a clamp-on ammeter. Electronics supply the starting delay. Many can
+be programmed for full load current, overload percentage and voltage
+limits.</li>
+</ul>
+<p>A three phase overload relay has a sensing element in each of the
+three lines but only one normally closed contact, so an overload on any
+phase drops the starter out.</p>
+<p><strong>Overload contacts.</strong> Every overload relay has a
+normally closed contact in series with the starter coil. Some also have
+a normally open contact, either as a separate contact or as a single
+pole double throw set with common (C), NC and NO terminals. The normally
+open side can light an “overload tripped” lamp or send a signal to a
+controller. The book shows interposing relays between a starter and a
+programmable controller, so the two separate power sources never meet in
+either panel. That protects anyone working on one of them while the
+other is still live.</p>
+<p><strong>Phase failure and phase reversal.</strong> The same book
+gives these points.</p>
+<ul>
+<li>NEMA rated motors are designed to run within plus or minus 10
+percent of their nameplate voltage. At 110 percent voltage, starting
+current rises about 10 to 12 percent. At 90 percent it falls about 10 to
+12 percent.</li>
+<li><strong>Single phasing</strong> is losing one line to a three phase
+motor. The motor keeps running, and the two lines left carry an average
+of 173 percent of their normal current. Correctly sized overloads should
+trip it.</li>
+<li><strong>Phase reversal</strong> is swapping two of the three lines.
+The motor runs backward. The book’s examples are sheared gear teeth,
+broken chains and a submersible pump impeller unscrewing itself off the
+shaft.</li>
+<li>A <strong>phase monitoring relay</strong> (phase failure relay)
+watches the supply and opens its contact on voltage unbalance, phase
+loss or phase reversal. The solid state relay in the book resets itself
+when the supply comes back right.</li>
+</ul>
 </section>
 <section id="e3-contactors" class="level3">
 <h3>Magnetic contactors and starters</h3>
@@ -11603,6 +11937,15 @@ imbalance?</li>
 <li>What is the purpose of the holding contact in a start-stop
 circuit?</li>
 <li>What are overload heaters sized to?</li>
+<li>Why must every overload relay have a time delay?</li>
+<li>A dual element fuse has two sections. Which one opens on a short
+circuit, and which on a sustained overload?</li>
+<li>Why is a magnetic or electronic overload a good choice in a hot
+mechanical room?</li>
+<li>A three phase motor loses one line while running. What happens to
+the current in the other two lines?</li>
+<li>What can happen if two supply lines to a pump motor are
+swapped?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -11614,7 +11957,15 @@ the coil pulls it in. 5. The internal overload may be open. Let the
 compressor cool and test again. 6. Swap any two supply leads. 7. Average
 18.27 A, maximum deviation 0.73 A, so about 4.0 percent. 8. It keeps the
 coil energized after the start button is released. 9. The motor’s full
-load current.</p>
+load current. 10. Starting current is several times full load current,
+so an instant trip would stop every motor from starting. 11. The fuse
+link opens on a short circuit. The spring and solder link opens on a
+sustained overload. 12. Thermal overloads trip early in a hot room.
+Magnetic and electronic overloads sense current directly and are not
+affected by ambient temperature. 13. It rises to an average of 173
+percent of normal, and the overloads should trip. 14. The motor runs
+backward, which can shear gears, break chains or unscrew an
+impeller.</p>
 </div>
 </section>
 </section>
@@ -11629,13 +11980,16 @@ senses</li>
 range</li>
 <li>explain where controls are applied and how location affects
 them</li>
+<li>tell an on-delay timer from an off-delay timer by its symbol and its
+timing</li>
 </ul>
 </div>
 <div class="keyterms box">
 <p><strong>Key terms:</strong> operating control, safety control,
 setpoint, cut in, cut out, differential, range, anticipator, manual
 reset, automatic reset, interlock, air proving switch, float switch,
-defrost timer, anti short cycle</p>
+defrost timer, anti short cycle, timing relay, on-delay, off-delay, time
+closing, time opening, instantaneous contact</p>
 </div>
 <section id="e4-terms" class="level3">
 <h3>Control terminology</h3>
@@ -11783,6 +12137,110 @@ break timers keep a compressor off for a few minutes after it stops, so
 pressures can equalize before restart.</li>
 </ul>
 </section>
+<section id="e4-timing-relays" class="level3">
+<h3>Timing relays</h3>
+<p>A <strong>timing relay</strong> (time delay relay) is built like any
+control relay: a coil operates a set of contacts. The difference is that
+its <strong>timed contacts</strong> wait for a set time before they
+change state. Stephen Herman’s <em>Industrial Motor Control</em> (7th
+edition) sorts every timing relay into one of two classes, and the rest
+of this section follows it.</p>
+<ul>
+<li><strong>On-delay</strong> timers are also called
+<strong>DOE</strong>, delay on energize. When the coil is energized, the
+timed contacts wait out the delay and then change state. When the coil
+is de-energized, they go back to normal at once. Set to 10 s, a normally
+open on-delay contact closes 10 s after the coil is energized and opens
+the instant the coil drops out.</li>
+<li><strong>Off-delay</strong> timers are also called
+<strong>DODE</strong>, delay on de-energize. When the coil is energized,
+the timed contacts change state at once. When the coil is de-energized,
+they hold that changed state for the delay and then go back to normal.
+Set to 10 s, a normally open off-delay contact closes the instant the
+coil is energized and stays closed for 10 s after the coil drops
+out.</li>
+</ul>
+<p>The quick test is to ask which edge is delayed. On-delay delays the
+change when power arrives. Off-delay delays the return when power
+leaves.</p>
+<p><strong>Reading timed contacts on a schematic.</strong> A timed
+contact is drawn as a switch with a stem below its moving blade. On the
+NEMA symbol for an on-delay contact the stem ends in a fork that opens
+downward, and on an off-delay contact it ends in an arrowhead that
+points down. Some schematics use letters instead.</p>
+<ul>
+<li><strong>TC</strong> means <strong>time closing</strong>: the contact
+is delayed as it closes. A normally open contact marked TC must be on an
+on-delay timer. Written in full this is <strong>NOTC</strong>, normally
+open time closing.</li>
+<li><strong>TO</strong> means <strong>time opening</strong>: the contact
+is delayed as it opens. A normally open contact marked TO must be on an
+off-delay timer. Written in full this is <strong>NOTO</strong>, normally
+open time opening.</li>
+<li>A normally closed contact follows the same logic. On an on-delay
+timer it opens after the delay, so it is time opening. On an off-delay
+timer it closes again after the delay, so it is time closing.</li>
+<li><strong>Instantaneous contacts</strong> are extra contacts on many
+timers that change with the coil, with no delay at all. They are marked
+<strong>inst.</strong> beneath the contact.</li>
+</ul>
+<figure id="fig:e4-timers">
+<img src="figs/e4-timing-relays.svg" style="width:95.0%"
+alt="On-delay and off-delay timing relays. The NEMA contact symbols are at the top. Below each one, the timing chart shows the coil and a normally open timed contact against time for a 10 s setting." />
+<figcaption aria-hidden="true">On-delay and off-delay timing relays. The
+NEMA contact symbols are at the top. Below each one, the timing chart
+shows the coil and a normally open timed contact against time for a 10 s
+setting.</figcaption>
+</figure>
+<p>In the live version below, press the coil button and watch the trace.
+On-delay puts the 10 s wait after the coil turns on. Off-delay puts it
+after the coil turns off. The timer in the model is a generic plug-in
+relay. Its dial and labels are illustrative, not a particular
+product.</p>
+<figure id="fig:e4-timers-3d">
+<img src="figs3d/e4-timing-relay-on.jpg" style="width:100.0%"
+data-scene="e4-timing-relay" data-mode="on"
+alt="A plug-in timing relay with a live timing chart. In on-delay mode the contact closes 10 s after the coil is energized. In off-delay mode it opens 10 s after the coil is de-energized." />
+<figcaption aria-hidden="true">A plug-in timing relay with a live timing
+chart. In on-delay mode the contact closes 10 s after the coil is
+energized. In off-delay mode it opens 10 s after the coil is
+de-energized.</figcaption>
+</figure>
+<p><strong>Kinds of timer.</strong> The same text describes five ways of
+making the delay.</p>
+<ul>
+<li><strong>Pneumatic timers</strong> let air bleed through a small
+orifice into a bellows or diaphragm. A needle valve sets how fast the
+air enters, and so sets the time. They are unaffected by changes in
+ambient temperature and atmospheric pressure, adjust over a wide range,
+repeat well, and come in many contact arrangements. Some can be
+converted between on-delay and off-delay in the field.</li>
+<li><strong>Clock timers</strong> are driven by a small synchronous
+motor like a wall clock. The gear train sets the full range, so the same
+motor can time 0 to 5 s or 0 to 5 h. They repeat very accurately and are
+quick to readjust.</li>
+<li><strong>Motor driven (cam) timers</strong> turn a set of cams on one
+shaft so that several contacts open and close in a sequence. They suit
+processes that run through steps, like a washing machine cycle.</li>
+<li><strong>Capacitor time limit relays</strong> are used on dc control.
+A capacitor charged across the line discharges through the relay coil,
+and the coil holds in until the current falls to its release point. An
+adjustable resistor sets the time.</li>
+<li><strong>Electronic timers</strong> make the delay with solid state
+parts, using a resistor and capacitor or a quartz clock. Many plug into
+an 8 pin or 11 pin relay socket. The book notes that 8 pin plug-in
+timers are usually on-delay only. 11 pin timers can often be set as
+on-delay, off-delay, <strong>pulse</strong> (on and off at regular
+intervals) or <strong>one shot</strong> (on for one period only).</li>
+</ul>
+<p><strong>Wiring an off-delay electronic timer.</strong> An electronic
+timer needs power to keep its timing circuit running. So when an 11 pin
+timer is set to off-delay, its supply terminals stay powered all the
+time, and a separate start (trigger) input does the job a coil would do.
+Closing the trigger changes the contacts. Opening it starts the delay.
+Pin numbers and trigger terminals vary between makers, so always wire
+from the manufacturer’s diagram for the timer in your hand.</p>
+</section>
 <section id="e4-application" class="level3">
 <h3>Applications, functions, characteristics and location</h3>
 <ul>
@@ -11805,7 +12263,8 @@ they sense, then insulate them.</li>
 <p><strong>Exam focus.</strong> Know cut in, cut out and differential,
 the thermostat terminal letters (R, C, Y, G, W), the difference between
 an operating and a safety control, manual versus automatic reset, what
-an air proving switch proves, and good thermostat locations.</p>
+an air proving switch proves, good thermostat locations, and which edge
+an on-delay and an off-delay timer delay.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -11818,6 +12277,13 @@ typical system?</li>
 <li>What does an end switch on a damper motor prove?</li>
 <li>Name two poor locations for a room thermostat.</li>
 <li>What does an anti short cycle timer do?</li>
+<li>A normally open contact is marked TC. Which kind of timer must
+operate it?</li>
+<li>An off-delay timer is set to 30 s. Its coil is energized for 2
+minutes, then de-energized. When does its normally open contact close,
+and when does it open?</li>
+<li>Why does an electronic timer set to off-delay need power on its
+supply terminals all the time?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -11828,7 +12294,12 @@ should find the cause before the system restarts. 4. That the damper is
 fully open. 5. Any two: on an outside wall, in direct sun, near a supply
 diffuser, near a lamp or appliance, in a draft. 6. Keeps the compressor
 off for a set time after it stops, so pressures equalize before it
-restarts.</p>
+restarts. 7. An on-delay timer. TC means time closing, and a normally
+open contact is delayed as it closes only on an on-delay timer. 8. It
+closes the instant the coil is energized and opens 30 s after the coil
+is de-energized. 9. The timing circuit is electronic and needs power to
+count the delay after the trigger opens, so a separate start input, not
+the supply, starts and stops it.</p>
 </div>
 </section>
 </section>
@@ -16117,6 +16588,12 @@ A rotary selector switch with horsepower-rated contacts, used to control
 motor speed and direction. It has no overload protection. (<a
 href="#e3">E3</a>)
 </dd>
+<dt><strong>dual element fuse</strong></dt>
+<dd>
+A time delay fuse with a fast link that opens on a short circuit and a
+spring and solder link that opens on a sustained overload. (<a
+href="#e3">E3</a>)
+</dd>
 <dt><strong>DWV</strong></dt>
 <dd>
 Drain, waste and vent copper tube, marked in yellow, used only for
@@ -16137,6 +16614,11 @@ to hold superheat. (<a href="#c8">C8</a>)
 <dd>
 A negatively charged particle that orbits the nucleus of an atom. Moving
 electrons make an electric current. (<a href="#e1">E1</a>)
+</dd>
+<dt><strong>electronic overload relay</strong></dt>
+<dd>
+An overload relay that senses motor current with a current transformer
+and uses electronics for the starting delay. (<a href="#e3">E3</a>)
 </dd>
 <dt><strong>elevation</strong></dt>
 <dd>
@@ -16559,6 +17041,11 @@ or current. (<a href="#e3">E3</a>)
 The manufacturer’s directions for installing equipment, including
 clearances, wiring, piping and start-up. (<a href="#c4">C4</a>)
 </dd>
+<dt><strong>instantaneous contact</strong></dt>
+<dd>
+A contact on a timing relay that changes state with the coil, with no
+delay. Marked inst. on a schematic. (<a href="#e4">E4</a>)
+</dd>
 <dt><strong>insulator</strong></dt>
 <dd>
 A material whose electrons are tightly held, so it resists the flow of
@@ -16749,6 +17236,12 @@ A diaphragm gauge with a magnetic linkage that reads low differential
 pressures, such as across a filter or between a duct and a room. (<a
 href="#b5">B5</a>)
 </dd>
+<dt><strong>magnetic overload relay</strong></dt>
+<dd>
+An overload relay that senses the strength of the magnetic field made by
+the motor current. It is not affected by ambient temperature. (<a
+href="#e3">E3</a>)
+</dd>
 <dt><strong>manometer</strong></dt>
 <dd>
 An instrument for low pressures and pressure differences. A U-tube
@@ -16894,6 +17387,17 @@ A valve that is closed when its coil is not energized and opens when
 energized. Most refrigeration solenoids are normally closed. (<a
 href="#c10">C10</a>)
 </dd>
+<dt><strong>normally closed held open</strong></dt>
+<dd>
+A switch that is normally closed but is held open by the running system,
+such as a float held open by water. (<a href="#e2">E2</a>)
+</dd>
+<dt><strong>normally open held closed</strong></dt>
+<dd>
+A switch that is normally open but is held closed by the running system,
+such as a low pressure switch held closed by refrigerant. (<a
+href="#e2">E2</a>)
+</dd>
 <dt><strong>NPT</strong></dt>
 <dd>
 National Pipe Taper: the tapered thread cut on steel pipe, which seals
@@ -16931,6 +17435,12 @@ refrigerant quantity allowed. (<a href="#c3">C3</a>)
 Ozone depletion potential: how much a substance damages the ozone layer
 compared with R-11, which is rated 1. (<a href="#c6">C6</a>)
 </dd>
+<dt><strong>off-delay</strong></dt>
+<dd>
+A timing relay whose contacts change at once when the coil is energized
+and return to normal after the delay when it is de-energized. Also
+called delay on de-energize. (<a href="#e4">E4</a>)
+</dd>
 <dt><strong>offset</strong></dt>
 <dd>
 A change in the direction of a pipe run so it can pass an obstruction
@@ -16950,6 +17460,12 @@ href="#e1">E1</a>)
 Bringing the oil that leaves the compressor back to it, by keeping
 refrigerant velocity high enough and pitching lines correctly. (<a
 href="#g2">G2</a>)
+</dd>
+<dt><strong>on-delay</strong></dt>
+<dd>
+A timing relay whose contacts change after the delay when the coil is
+energized and return to normal at once when it is de-energized. Also
+called delay on energize. (<a href="#e4">E4</a>)
 </dd>
 <dt><strong>open</strong></dt>
 <dd>
@@ -17046,6 +17562,16 @@ including radiant floors. (<a href="#h1">H1</a>)
 <dd>
 Process flow diagram: a drawing of the main process flow and major
 equipment, without every valve and instrument. (<a href="#c2">C2</a>)
+</dd>
+<dt><strong>phase monitoring relay</strong></dt>
+<dd>
+A relay that watches a three phase supply and opens its contact on phase
+loss, voltage unbalance or phase reversal. (<a href="#e3">E3</a>)
+</dd>
+<dt><strong>phase reversal</strong></dt>
+<dd>
+Two of the three supply lines swapped, so a three phase motor runs
+backward. (<a href="#e3">E3</a>)
 </dd>
 <dt><strong>P-h chart</strong></dt>
 <dd>
@@ -17571,6 +18097,11 @@ starting point for analysis. (<a href="#f2">F2</a>)
 AC power supplied by one alternating voltage, such as 120/240 V for
 homes. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>single phasing</strong></dt>
+<dd>
+The loss of one line to a three phase motor. It keeps running but
+overheats unless the overloads trip. (<a href="#e3">E3</a>)
+</dd>
 <dt><strong>sleeve</strong></dt>
 <dd>
 A short length of pipe set through a wall or floor so a pipe can pass
@@ -17850,6 +18381,21 @@ commercial equipment. (<a href="#e1">E1</a>)
 <dd>
 A position that each pole of a switch can close. (<a href="#e1">E1</a>)
 </dd>
+<dt><strong>time closing</strong></dt>
+<dd>
+A timed contact that is delayed as it closes. Marked TC. (<a
+href="#e4">E4</a>)
+</dd>
+<dt><strong>time opening</strong></dt>
+<dd>
+A timed contact that is delayed as it opens. Marked TO. (<a
+href="#e4">E4</a>)
+</dd>
+<dt><strong>timing relay</strong></dt>
+<dd>
+A relay whose timed contacts wait a set time before changing state. (<a
+href="#e4">E4</a>)
+</dd>
 <dt><strong>title block</strong></dt>
 <dd>
 The box on a drawing that gives the title, drawing number, scale, date,
@@ -18055,6 +18601,11 @@ href="#h2">H2</a>)
 A label on a hazardous product, either a supplier label or a workplace
 label, that identifies the product and its hazards and refers to the
 SDS. (<a href="#g1">G1</a>)
+</dd>
+<dt><strong>wire number</strong></dt>
+<dd>
+A number given to every point that is connected together on a schematic,
+used to label terminals and wires. (<a href="#e2">E2</a>)
 </dd>
 <dt><strong>wire nut</strong></dt>
 <dd>

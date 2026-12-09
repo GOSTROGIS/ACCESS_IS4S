@@ -480,3 +480,18 @@ melting alloy relay	A thermal overload relay, also called a solder pot relay, in
 overload relay	The part of a motor starter that senses too much motor current for too long and opens a normally closed contact in the control circuit.
 two-wattmeter method	Measuring three phase power with two wattmeters, current coils in two lines and potential coils to the third line. Total power is the sum of the two readings.
 wattmeter	An instrument that measures true power, with a current coil in series with the load and a potential coil across the voltage.
+dual element fuse	A time delay fuse with a fast link that opens on a short circuit and a spring and solder link that opens on a sustained overload.
+electronic overload relay	An overload relay that senses motor current with a current transformer and uses electronics for the starting delay.
+instantaneous contact	A contact on a timing relay that changes state with the coil, with no delay. Marked inst. on a schematic.
+magnetic overload relay	An overload relay that senses the strength of the magnetic field made by the motor current. It is not affected by ambient temperature.
+normally closed held open	A switch that is normally closed but is held open by the running system, such as a float held open by water.
+normally open held closed	A switch that is normally open but is held closed by the running system, such as a low pressure switch held closed by refrigerant.
+off-delay	A timing relay whose contacts change at once when the coil is energized and return to normal after the delay when it is de-energized. Also called delay on de-energize.
+on-delay	A timing relay whose contacts change after the delay when the coil is energized and return to normal at once when it is de-energized. Also called delay on energize.
+phase monitoring relay	A relay that watches a three phase supply and opens its contact on phase loss, voltage unbalance or phase reversal.
+phase reversal	Two of the three supply lines swapped, so a three phase motor runs backward.
+single phasing	The loss of one line to a three phase motor. It keeps running but overheats unless the overloads trip.
+time closing	A timed contact that is delayed as it closes. Marked TC.
+time opening	A timed contact that is delayed as it opens. Marked TO.
+timing relay	A relay whose timed contacts wait a set time before changing state.
+wire number	A number given to every point that is connected together on a schematic, used to label terminals and wires.

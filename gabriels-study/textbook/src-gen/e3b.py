@@ -68,3 +68,38 @@ f.text(405, 356, 'opens the contact. Reset after cooling.', 11)
 f.text(360, 404, 'The heater carries the motor current. The n.c. contact is in series with the starter coil.', 12, 'middle')
 f.text(360, 424, 'Size the heater from the manufacturer\'s table by the motor full load current.', 11, 'middle', fill=MUTED)
 f.save()
+
+# ---------------------------------------------------------------- dual element time delay fuse
+# Content from Herman, Industrial Motor Control, 7th ed., chapter 4.
+f = Fig('e3-dual-element-fuse', 'A dual element time delay fuse: fast short circuit link and slow spring and solder overload link', 400)
+f.text(360, 28, 'Dual element time delay fuse', 19, 'middle', 'bold')
+f.rect(60, 70, 600, 130, fill=TINT, stroke=INK, r=14)
+f.rect(30, 105, 34, 60, fill=GOLD, stroke=INK, r=4)
+f.rect(656, 105, 34, 60, fill=GOLD, stroke=INK, r=4)
+f.text(47, 190, 'cap', 11, 'middle', fill=MUTED)
+f.text(673, 190, 'cap', 11, 'middle', fill=MUTED)
+# fast link: thin strip with narrow necks
+f.path('M64 135 L120 135 L130 128 L140 135 L170 135 L180 128 L190 135 L240 135', stroke=RED, sw=4)
+f.rect(90, 108, 170, 54, fill='none', stroke=RED, sw=1.5, r=4, dash='5 4')
+f.text(175, 98, 'short circuit section', 13, 'middle', 'bold', fill=RED)
+# solder joint and spring
+f.line(240, 135, 380, 135, stroke=INK, sw=4)
+f.rect(380, 122, 30, 26, fill=MUTED, stroke=INK, r=3)
+f.text(395, 182, 'solder', 12, 'middle', 'bold')
+f.line(410, 135, 440, 135, stroke=INK, sw=4)
+pts = 'M440 135 ' + ' '.join(f'L{450 + i * 12} {125 if i % 2 == 0 else 145}' for i in range(14)) + ' L640 135 L656 135'
+f.path(pts, stroke=BLUE, sw=3)
+f.text(540, 182, 'spring (pulls to the right)', 12, 'middle', 'bold', fill=BLUE)
+f.rect(300, 108, 345, 54, fill='none', stroke=BLUE, sw=1.5, r=4, dash='5 4')
+f.text(470, 98, 'overload section', 13, 'middle', 'bold', fill=BLUE)
+f.text(360, 228, 'Motor current flows through both sections in series.', 13, 'middle')
+for i, (title, col, rows) in enumerate([
+        ('Short circuit or ground fault', RED, ['Huge current melts the thin', 'necks almost at once.']),
+        ('Sustained overload', BLUE, ['The solder heats slowly, melts,', 'and the spring pulls the link apart.']),
+        ('Starting surge', GREEN, ['Passes before the solder gets', 'hot enough to melt. Fuse holds.'])]):
+    x = 20 + i * 232
+    f.rect(x, 250, 220, 100, fill='#FFFFFF', stroke=col, r=6)
+    f.text(x + 110, 276, title, 13, 'middle', 'bold', fill=col)
+    f.lines(x + 14, 306, rows, 12)
+f.text(360, 385, 'One cartridge gives short circuit protection and time delayed overload protection.', 12, 'middle', fill=MUTED)
+f.save()
