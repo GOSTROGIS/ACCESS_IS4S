@@ -804,3 +804,15 @@ henry	The unit of inductance, symbol H.
 inductive reactance	The opposition of an inductance to alternating current, in ohms: XL = 2πfL. It rises with frequency and inductance.
 pull in current	The higher current an AC relay or contactor coil draws while its armature is open and the air gap is large.
 holding current	The lower current an AC relay or contactor coil draws once its armature has sealed against the pole piece.
+stress	The internal resistance of a material to a load, measured as load divided by area, in pascals or MPa.
+strain	The change in length of a part divided by its original length. It has no units.
+tensile stress	Stress in a part that is being pulled apart, such as a hanger rod or tie.
+compressive stress	Stress in a part that is being pushed together, such as a column or strut.
+shear stress	Stress from forces that act across a part, trying to slide one section past another, as in a bolt joining two plates.
+double shear	A bolt or pin loaded across two planes, so twice its cross sectional area resists the load.
+ultimate stress	The stress at which a material breaks, based on the breaking load and the original area.
+elastic limit	The highest stress a material can take and still return to its original size and shape when the load is removed.
+allowable stress	The working stress a part is allowed to carry, kept well inside the elastic limit.
+factor of safety	The ratio of ultimate stress to allowable stress.
+ductility	The ability of a material to stretch and reduce in cross section without breaking.
+brittleness	The tendency of a material to break with little deformation.
