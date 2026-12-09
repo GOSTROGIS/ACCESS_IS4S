@@ -8362,6 +8362,8 @@ solve gas law problems</li>
 <li>calculate thermal expansion and sensible and latent heat</li>
 <li>take moments about a point and find the support reactions of a
 simply supported beam</li>
+<li>state the laws of friction and use the coefficient of friction to
+find the force to move a load</li>
 <li>calculate the mechanical advantage, velocity ratio and efficiency of
 simple machines</li>
 <li>calculate work, power, potential energy and kinetic energy</li>
@@ -8375,9 +8377,10 @@ density, specific gravity, buoyancy, viscosity, laminar, turbulent,
 sensible heat, latent heat, specific heat, BTU, moment, fulcrum,
 equilibrium, simply supported beam, point load, reaction, effort,
 mechanical advantage, velocity ratio, efficiency, ideal mechanical
-advantage, block and tackle, wheel and axle, inclined plane, work,
-joule, power, watt, horsepower, kilowatt hour, potential energy, kinetic
-energy</p>
+advantage, friction, static friction, kinetic friction, rolling
+friction, coefficient of friction, normal reaction, block and tackle,
+wheel and axle, inclined plane, work, joule, power, watt, horsepower,
+kilowatt hour, potential energy, kinetic energy</p>
 </div>
 <section id="c1-calculator" class="level3">
 <h3>Calculator skills</h3>
@@ -10778,6 +10781,187 @@ class="k">=</span></td>
 carries more because the heaviest load sits closest to it.</p>
 </div>
 </section>
+<section id="c1-friction" class="level3">
+<h3>Friction</h3>
+<p><strong>Friction</strong> is the force that opposes the motion of one
+surface over another. It comes from the roughness of the two surfaces
+and always acts against the push or the motion. The 4th Class Power
+Engineering text (Part A, Book 1, chapter 15) names four kinds:
+<strong>static</strong> friction resists the start of motion,
+<strong>kinetic</strong> (sliding) friction resists continued motion,
+<strong>rolling</strong> friction resists a wheel or roller, and
+<strong>fluid</strong> friction acts between layers of a fluid. Friction
+can be a liability, as in a dry bearing, or an asset, as in a belt
+gripping its pulley (L1).</p>
+<p>The same chapter gives the laws found by experiment:</p>
+<ul>
+<li>Friction is proportional to the force pressing the surfaces
+together. Double the load and the friction doubles.</li>
+<li>Static friction is always greater than kinetic friction. It takes
+more force to start a load than to keep it moving.</li>
+<li>Contact area does not change friction. The same load on a bigger
+skid has the same friction.</li>
+<li>Within reasonable limits, kinetic friction does not change with
+speed.</li>
+<li>Rougher surfaces give more friction.</li>
+<li>Sliding friction is greater than rolling friction, which is why
+rollers and roller bearings are used.</li>
+</ul>
+<p>The <strong>coefficient of friction</strong>
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>)
+is the ratio of the friction force to the normal reaction. It has no
+units:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><msub><mi>F</mi><mi>F</mi></msub><msub><mi>R</mi><mi>N</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\mu = \frac{F_F}{R_N}</annotation></semantics></math></p>
+<p>On a level floor with a level push, the normal reaction equals the
+weight,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><mi>m</mi><mo>×</mo><mi>g</mi></mrow><annotation encoding="application/x-tex">R_N = m \times g</annotation></semantics></math>.
+Typical coefficients are metal on metal 0.15 to 0.65, greased metal on
+metal 0.02 to 0.06, and rubber on concrete 0.60 to 0.95 (PE Table 1).
+That is why a load slides on greased skids or rollers and grips on
+rubber pads.</p>
+<p>On the job this tells you how hard it is to skid a condensing unit, a
+compressor or a tank into place, and why the first push is the hardest.
+Use rollers or dollies, a pry bar for the start, and enough people or a
+winch, and never stand where a load can slide onto you.</p>
+<figure id="fig:c1-friction">
+<img src="figs/c1-friction.svg" style="width:95.0%"
+alt="The forces on a skid pushed across a floor, and the typical coefficients of friction from the Power Engineering text." />
+<figcaption aria-hidden="true">The forces on a skid pushed across a
+floor, and the typical coefficients of friction from the Power
+Engineering text.</figcaption>
+</figure>
+<p>The model puts a 350 kg condensing unit on a steel skid. With a 900 N
+push it does not move. Switch to sliding to see the smaller push that
+keeps it moving.</p>
+<figure id="fig:c1-friction-3d">
+<img src="figs3d/c1-friction-hold.jpg" style="width:100.0%"
+data-scene="c1-friction" data-mode="hold"
+alt="A 350 kg condensing unit on a steel skid. A 900 N push is less than the 1030 N of static friction, so the skid holds still. The mass and coefficients are illustrative." />
+<figcaption aria-hidden="true">A 350 kg condensing unit on a steel skid.
+A 900 N push is less than the 1030 N of static friction, so the skid
+holds still. The mass and coefficients are illustrative.</figcaption>
+</figure>
+<div class="example box">
+<p><strong>Worked example 24. Skidding a condensing unit.</strong> A 350
+kg condensing unit on a steel skid sits on a concrete floor. Take the
+coefficient of static friction as 0.30 and of kinetic friction as 0.25.
+These coefficients are illustrative. What level push starts it moving,
+and what push keeps it moving?</p>
+<p>Step 1. Normal reaction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><mi>m</mi><mo>×</mo><mi>g</mi><mo>=</mo><mn>350</mn><mo>×</mo><mn>9.81</mn><mo>=</mo><mn>3434</mn></mrow><annotation encoding="application/x-tex">R_N = m \times g = 350 \times 9.81 = 3434</annotation></semantics></math>
+N</p>
+<div class="keys" data-seq="350 × 9.81 ="
+data-label="Normal reaction, N">
+<p><strong>On the calculator: Normal reaction, N</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">350</span> <span
+class="k">×</span> <span class="k">9.81</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3433.5</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">350</span> <span
+class="k">×</span> <span class="k">9.81</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">3’433.5</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 2. Force to start
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>F</mi></msub><mo>=</mo><msub><mi>μ</mi><mi>s</mi></msub><mo>×</mo><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><mn>0.30</mn><mo>×</mo><mn>3433.5</mn><mo>=</mo><mn>1030</mn></mrow><annotation encoding="application/x-tex">F_F = \mu_s \times R_N = 0.30 \times 3433.5 = 1030</annotation></semantics></math>
+N</p>
+<div class="keys" data-seq="0.30 × 3433.5 ="
+data-label="Starting force, N">
+<p><strong>On the calculator: Starting force, N</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.30</span> <span
+class="k">×</span> <span class="k">3433.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1030.05</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.30</span> <span
+class="k">×</span> <span class="k">3433.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">1’030.05</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Step 3. Force to keep it moving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>0.25</mn><mo>×</mo><mn>3433.5</mn><mo>=</mo><mn>858</mn></mrow><annotation encoding="application/x-tex">= 0.25 \times 3433.5 = 858</annotation></semantics></math>
+N</p>
+<div class="keys" data-seq="0.25 × 3433.5 ="
+data-label="Sliding force, N">
+<p><strong>On the calculator: Sliding force, N</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Calculator</th>
+<th style="text-align: left;">Keys</th>
+<th style="text-align: right;">Display</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">TI-30Xa</td>
+<td style="text-align: left;"><span class="k">0.25</span> <span
+class="k">×</span> <span class="k">3433.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">858.375</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sharp EL-531XT</td>
+<td style="text-align: left;"><span class="k">0.25</span> <span
+class="k">×</span> <span class="k">3433.5</span> <span
+class="k">=</span></td>
+<td style="text-align: right;"><span class="lcd">858.375</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Answer:</strong> about 1030 N to start it and about 858 N to
+keep it sliding.</p>
+</div>
+</section>
 <section id="c1-machines" class="level3">
 <h3>Simple machines</h3>
 <p>A machine takes in energy from a source and uses it to do work. A
@@ -11156,7 +11340,8 @@ BTU/h, tons, gauge to absolute, °C to K), pipe cut lengths using fitting
 allowances, 45° offset travel (offset × 1.414), gas law problems where
 the trap is forgetting to use absolute values, and sensible and latent
 heat problems. Know that latent heat changes state at constant
-temperature.</p>
+temperature. Be able to find a friction force from μ = FF ÷ RN, and know
+that static friction is greater than kinetic.</p>
 </div>
 <div class="check box">
 <p><strong>Check your understanding</strong></p>
@@ -11198,6 +11383,14 @@ there were no friction?</li>
 and in MJ?</li>
 <li>What is the kinetic energy of a 1200 kg vehicle moving at 10
 m/s?</li>
+<li>Which is greater, static or kinetic friction, and what does that
+mean when you move a load?</li>
+<li>A 100 kg box needs a 460 N level push to start moving on a concrete
+floor. What is the coefficient of static friction?</li>
+<li>A pump and skid have a mass of 2000 kg, and the coefficient of
+static friction is 0.26. What level force starts them moving?</li>
+<li>A load is moved onto a skid with twice the contact area. What
+happens to the friction?</li>
 </ol>
 </div>
 <div class="box answers">
@@ -11249,7 +11442,14 @@ kWh, and
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>×</mo><mn>3.6</mn><mo>=</mo><mn>54</mn></mrow><annotation encoding="application/x-tex">15 \times 3.6 = 54</annotation></semantics></math>
 MJ. 20.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mo>×</mo><mn>1200</mn><mo>×</mo><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mn>60</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">\tfrac{1}{2} \times 1200 \times 10^2 = 60\,000</annotation></semantics></math>
-J = 60 kJ.</p>
+J = 60 kJ. 21. Static friction. It takes more force to start a load than
+to keep it moving, so the first push is the hardest. 22.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><mn>100</mn><mo>×</mo><mn>9.81</mn><mo>=</mo><mn>981</mn></mrow><annotation encoding="application/x-tex">R_N = 100 \times 9.81 = 981</annotation></semantics></math>
+N, and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>μ</mi><mi>s</mi></msub><mo>=</mo><mn>460</mn><mo>÷</mo><mn>981</mn><mo>=</mo><mn>0.47</mn></mrow><annotation encoding="application/x-tex">\mu_s = 460 \div 981 = 0.47</annotation></semantics></math>.
+23.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.26</mn><mo>×</mo><mn>2000</mn><mo>×</mo><mn>9.81</mn><mo>=</mo><mn>5101</mn></mrow><annotation encoding="application/x-tex">0.26 \times 2000 \times 9.81 = 5101</annotation></semantics></math>
+N. 24. Nothing. Friction does not depend on contact area.</p>
 </div>
 </section>
 </section>
@@ -26395,6 +26595,11 @@ The Environmental Code of Practice for the Elimination of Fluorocarbon
 Emissions from Refrigeration and Air Conditioning Systems, published by
 Environment and Climate Change Canada. (<a href="#c3">C3</a>)
 </dd>
+<dt><strong>coefficient of friction</strong></dt>
+<dd>
+The ratio of the friction force to the normal reaction, μ = FF ÷ RN. It
+has no units. (<a href="#c1">C1</a>)
+</dd>
 <dt><strong>coefficient of performance</strong></dt>
 <dd>
 Useful heat moved divided by the energy put in, in the same units. For
@@ -27107,6 +27312,11 @@ while a joint is heated. (<a href="#b3">B3</a>)
 The reinforced ring welded to the bottom of a cylinder that keeps it
 upright and protects the bottom. (<a href="#c6">C6</a>)
 </dd>
+<dt><strong>friction</strong></dt>
+<dd>
+The force that opposes the motion of one surface over another, caused by
+the roughness of the surfaces. (<a href="#c1">C1</a>)
+</dd>
 <dt><strong>fulcrum</strong></dt>
 <dd>
 The point on which a boom or lever pivots. (<a href="#b6">B6</a>)
@@ -27555,6 +27765,11 @@ href="#c1">C1</a>)
 <dd>
 Energy a body has because of its motion, equal to one half of mass times
 velocity squared. (<a href="#c1">C1</a>)
+</dd>
+<dt><strong>kinetic friction</strong></dt>
+<dd>
+Sliding friction: the friction that resists the continued motion of a
+body that is already moving. (<a href="#c1">C1</a>)
 </dd>
 <dt><strong>king valve</strong></dt>
 <dd>
@@ -28066,6 +28281,11 @@ such as a float held open by water. (<a href="#e2">E2</a>)
 A switch that is normally open but is held closed by the running system,
 such as a low pressure switch held closed by refrigerant. (<a
 href="#e2">E2</a>)
+</dd>
+<dt><strong>normal reaction</strong></dt>
+<dd>
+The force a surface pushes back with, at right angles to the surface. On
+a level floor it equals the weight of the load. (<a href="#c1">C1</a>)
 </dd>
 <dt><strong>NPT</strong></dt>
 <dd>
@@ -28788,6 +29008,11 @@ href="#b8">B8</a>)
 A tool that forms a groove near the end of steel pipe for grooved
 mechanical couplings. (<a href="#b2">B2</a>)
 </dd>
+<dt><strong>rolling friction</strong></dt>
+<dd>
+The resistance to a wheel or roller rolling along a surface. It is less
+than sliding friction. (<a href="#c1">C1</a>)
+</dd>
 <dt><strong>rolling scaffold</strong></dt>
 <dd>
 A scaffold on lockable casters that can be moved along the floor between
@@ -29296,6 +29521,11 @@ href="#e3">E3</a>)
 <dd>
 The document that reports completed regulated work to the authority
 having jurisdiction. (<a href="#c5">C5</a>)
+</dd>
+<dt><strong>static friction</strong></dt>
+<dd>
+The friction that resists the start of motion of a body at rest. It is
+always greater than kinetic friction. (<a href="#c1">C1</a>)
 </dd>
 <dt><strong>stationary</strong></dt>
 <dd>
@@ -30095,6 +30325,10 @@ heat</strong> (<a href="#c1-heat-calc">C1</a>)</p>
 <p><strong>Moments and equilibrium</strong> (<a
 href="#c1-moments">C1</a>)</p>
 <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">moment</mtext><mo>=</mo><mtext mathvariant="normal">force</mtext><mo>×</mo><mtext mathvariant="normal">perpendicular distance</mtext></mrow><annotation encoding="application/x-tex">\text{moment} = \text{force} \times \text{perpendicular distance}</annotation></semantics></math></p>
+</div>
+<div class="gl-form">
+<p><strong>Friction</strong> (<a href="#c1-friction">C1</a>)</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>μ</mi><mo>=</mo><mfrac><msub><mi>F</mi><mi>F</mi></msub><msub><mi>R</mi><mi>N</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\mu = \frac{F_F}{R_N}</annotation></semantics></math></p>
 </div>
 <div class="gl-form">
 <p><strong>Work, power and energy</strong> (<a

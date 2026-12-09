@@ -794,3 +794,9 @@ anchor	The component that connects a fall protection system to an anchorage. A t
 fall clearance	The clear distance needed below the anchor connection for a fall arrest system to stop a worker: lanyard, absorber deployment, harness stretch, the worker below the D-ring and a safety margin.
 bottoming out	Striking the ground or an object below before a fall arrest system has finished stopping the fall.
 fall protection plan	A written plan for a workplace, required in BC where a fall of 7.5 m or more may occur without permanent guardrails (OHS Regulation s.11.3).
+friction	The force that opposes the motion of one surface over another, caused by the roughness of the surfaces.
+static friction	The friction that resists the start of motion of a body at rest. It is always greater than kinetic friction.
+kinetic friction	Sliding friction: the friction that resists the continued motion of a body that is already moving.
+rolling friction	The resistance to a wheel or roller rolling along a surface. It is less than sliding friction.
+coefficient of friction	The ratio of the friction force to the normal reaction, μ = FF ÷ RN. It has no units.
+normal reaction	The force a surface pushes back with, at right angles to the surface. On a level floor it equals the weight of the load.
