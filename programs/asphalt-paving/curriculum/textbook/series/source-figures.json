@@ -148,7 +148,7 @@
       "file": "../assets/site-plan.svg",
       "title": "Cedar Learning Access  /  P-01 revision B",
       "alt": "Fictional non-georeferenced plan. An entrance, boundary, utility record and site point have different meanings.",
-      "credit": "ACCESS IS4S. (2026). Cedar Learning Access  /  P-01 revision B [Original instructional SVG]. Informed by GOSTROGIS. (2026). Site planner, parcel site planner, map symbology and utility-network documentation (commit 9e409ba). All geometry is fictional and not georeferenced.",
+      "credit": "ACCESS IS4S. (2026). Cedar Learning Access  /  P-01 revision B [Original instructional SVG]. Informed by GOSTROGIS. (2026). Site planner, parcel site planner, map symbology and utility-network documentation. All geometry is fictional and not georeferenced.",
       "source_link": null,
       "sha256": "76d5c1cd186ccf11015193f25ee849be6f8e985da872894c3e4aea32cc590cc7",
       "provenance": {
@@ -701,7 +701,7 @@
       "file": "../assets/plan-desk-screen.png",
       "title": "Inspect the record behind the map symbol",
       "alt": "Screenshot of the actual Cedar plan desk showing revision B, fictional map layers and the entrance record.",
-      "credit": "ACCESS IS4S. (2026). Cedar Learning Access plan desk [Actual interface screenshot]. Fictional classroom geometry. Map-reading concepts adapted from GOSTROGIS CONSULTING documentation, commit 9e409ba, with owner authorization.",
+      "credit": "ACCESS IS4S. (2026). Cedar Learning Access plan desk [Actual interface screenshot]. Fictional classroom geometry. Map-reading concepts adapted from GOSTROGIS documentation, with owner authorization.",
       "source_link": "../plan-desk.html",
       "sha256": "eb97100167391e169872d894c2edc9ae895d2e3702d41b7b982e9cd8dd13941b",
       "provenance": {

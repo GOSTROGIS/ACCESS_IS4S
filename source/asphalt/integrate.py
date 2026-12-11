@@ -45,3 +45,11 @@ for rel in sorted(kept):
     else:
         shutil.copy2(src, dst)
 print(len(kept), 'files copied,', changed, 'links pointed at Business')
+
+# The public site must not show build notes, AI-tool names or GitHub links:
+# clean the copied pages, captions and PDFs straight after every sync.
+import subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+subprocess.run([sys.executable, os.path.join(HERE, 'purge.py')], check=True)
+subprocess.run([sys.executable, os.path.join(HERE, 'strip_pdf_links.py')], check=True)
+print('Re-print changed PDFs from their HTML with: node source/asphalt/reprint.cjs <pdf paths>')

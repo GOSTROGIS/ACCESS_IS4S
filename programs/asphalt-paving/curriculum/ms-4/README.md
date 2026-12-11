@@ -2,9 +2,9 @@
 
 **Primary asphalt textbook · full source collection · accessed 30 October 2026**
 
-[Open the complete HTML reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4) · [Learn the illustrated concepts](concepts/index.html) · [Learner PDF](concepts/learner-workbook.pdf) · [Teaching and answer guide](concepts/teaching-guide.pdf) · [Verified chapter map](chapter-map.md)
+Open the complete HTML reader · [Learn the illustrated concepts](concepts/index.html) · [Learner PDF](concepts/learner-workbook.pdf) · [Teaching and answer guide](concepts/teaching-guide.pdf) · [Verified chapter map](chapter-map.md)
 
-The complete supplied scan is now in this repository as **834 preserved source pages**, **62 linked HTML reading sections**, **834 page images and editable text records**, and **34 small source PDFs**. The source has 15 chapters, with front matter, contents, illustration/table lists, contributor credits, index and end matter retained. The six ACCESS SVG redraws and twelve concept activities connect selected verified passages to the SkilledTradesBC outline and all nine Skills for Success.
+The complete supplied scan is now in this collection as **834 preserved source pages**, **62 linked HTML reading sections**, **834 page images and editable text records**, and **34 small source PDFs**. The source has 15 chapters, with front matter, contents, illustration/table lists, contributor credits, index and end matter retained. The six ACCESS SVG redraws and twelve concept activities connect selected verified passages to the SkilledTradesBC outline and all nine Skills for Success.
 
 ## Source identity
 
@@ -21,11 +21,11 @@ The complete supplied scan is now in this repository as **834 preserved source p
 | Edition evidence | Original cover/title/publication pages, PDF 1, 3 and 4; back cover PDF 834 |
 | Contents evidence | Source PDF 9–19; actual chapter opening pages verified against this sequence |
 
-The publisher's earlier catalogue listing of 832 pages is not the page count of this supplied scan. Use **834** for this file. The original 180 MB download exceeds GitHub's per-file limit, so its page content is preserved without resampling in the 34 PDFs under `pdf/`. [Source-parts metadata](source-parts.json) records the original identity, every range and each part's hash. The largest part is 11,682,239 bytes. The unsplit download remains unchanged in the acquisition workspace; everyday editing does not require it.
+The publisher's earlier catalogue listing of 832 pages is not the page count of this supplied scan. Use **834** for this file. The original 180 MB download is too large for one file, so its page content is preserved without resampling in the 34 PDFs under `pdf/`. [Source-parts metadata](source-parts.json) records the original identity, every range and each part's hash. The largest part is 11,682,239 bytes. The unsplit download remains unchanged in the acquisition workspace; everyday editing does not require it.
 
 ## Read, search and inspect
 
-Open `index.html` in a browser, or serve the repository with `python -m http.server 8000`. The reader has chapter navigation, previous/next section links, page jumps, full-book search, and text/scan/both reading views. Search and chapter reading use local files, with no external API or account requirement. Select a page image to enlarge it, or open its linked original PDF part for the full-resolution source. The page link already includes the correct part-local page number.
+Open `index.html` in a browser. The reader has chapter navigation, previous/next section links, page jumps, full-book search, and text/scan/both reading views. Search and chapter reading use local files, with no external API or account requirement. Select a page image to enlarge it, or open its linked original PDF part for the full-resolution source. The page link already includes the correct part-local page number.
 
 The source scan contains no text layer. Tesseract produced **244,217 OCR words** across all 834 pages. The transcription is **not fully proofread**: it can misread numbers, symbols, table columns and faint headings. The source images and native PDF pages retain the original figures, tables and layout. Check those before using a technical value. Seven pages yielded no OCR words; this includes the faint cover, whose publication text has a separately recorded editorial transcription. Do not interpret a no-word result as proof that a page is blank.
 
@@ -43,17 +43,10 @@ The displayed images are lossless WebP encodings of 150 dpi grayscale page rende
 - `concepts/`: complete ACCESS learner/teaching books, six SVG redraws, exact figure provenance and twelve activities with answers.
 - `manifest.json`: complete inventory, page locations, extraction coverage and confidence flags.
 
-To correct a transcription, copy the corresponding `text/pNNNN.txt` to `edits/pNNNN.txt`, edit while comparing with the scan, and record the change in `edits/README.md`. Then rebuild the reader. Edit the concept teaching prose in `concepts/learner.md` and `concepts/instructor.md`; figure placeholders resolve from `concepts/figure-manifest.json` and their reproducible SVG generator.
+To correct a transcription, copy the corresponding `text/pNNNN.txt` to `edits/pNNNN.txt`, edit while comparing with the scan, and record the change in `edits/README.md`. Edit the concept teaching prose in `concepts/learner.md` and `concepts/instructor.md`; figure placeholders resolve from `concepts/figure-manifest.json` and their reproducible SVG generator.
 
-```sh
-python -m pip install -r curriculum/asphalt-paving/ms-4/tools/requirements.txt
-python curriculum/asphalt-paving/ms-4/tools/build_reader.py
-python curriculum/asphalt-paving/ms-4/tools/build_concepts.py
-python curriculum/asphalt-paving/ms-4/tools/verify_reader.py
-python curriculum/asphalt-paving/tools/build_context.py
-```
 
-Tesseract with English language data is needed only to rerun OCR. Chromium is required for concept PDF export. To recreate extraction from the original download, run `tools/extract_book.py /path/to/original.pdf --workers 4` and `tools/split_source.py /path/to/original.pdf` before rebuilding. Existing verified OCR pages are reused. These tools never modify the original download.
+
 
 ## Curriculum and figure review
 
@@ -63,6 +56,6 @@ The occupational outline sets the training scope; the handbook supplies technica
 
 ## APA reference
 
-Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). ISBN 978-1-934154-27-4. [Local complete reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4).
+Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). ISBN 978-1-934154-27-4. Local complete reader.
 
-[Validation and known limitations](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4/VALIDATION.md) · [Return to asphalt curriculum](../README.md)
+Validation and known limitations · [Return to asphalt curriculum](../README.md)

@@ -183,8 +183,8 @@ Give feedback that connects an action with its effect: “You kept the old ticke
 
 ## References and figure credits
 
-British Columbia Ministry of Transportation, Construction and Maintenance Branch. (2006). *2006 design build standard specifications for highway construction*. [Complete supplied edition](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf).
+British Columbia Ministry of Transportation, Construction and Maintenance Branch. (2006). *2006 design build standard specifications for highway construction*. Complete supplied edition.
 
-SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). [Supplied outline](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/asphalt-paving-laydown-technician-program-outline-august-2016.pdf).
+SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). Supplied outline.
 
 Figures S1 and S2 reproduce cropped regions of the 2006 specification. Each caption records the clause or table and both page-number systems. The five explanatory SVGs are original ACCESS IS4S curriculum illustrations (2026); their captions distinguish historical source identifiers or limits from invented practice data. [Crop coordinates and integrity record](crop-manifest.json).

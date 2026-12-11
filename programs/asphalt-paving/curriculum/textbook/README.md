@@ -7,7 +7,6 @@ A standalone illustrated study volume for ACCESS IS4S: **roadbuilding foundation
 - **[Interactive Cedar plan desk](plan-desk.html)** — inspect fictional map records, switch revisions, check quantities and export a study note.
 - [Chapter coverage and delivery record](coverage.html)
 - [Figure credits](figure-register.html) · [Figure data](figures.json) · [Complete image inventory](image-inventory.json)
-- [CONSULTING reuse record](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/provenance/consulting.json) · [Verification](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/VALIDATION.md)
 
 This is the 30 October 2026 classroom development edition. Qualified technical review and classroom pilot are pending. B2–L6 remain to be authored in later study volumes; the [68-competency source audit](../readiness/coverage.html) and [remaining acquisition requirements](../readiness/gaps.html) track that work.
 
@@ -22,12 +21,3 @@ This is the 30 October 2026 classroom development edition. Qualified technical r
 7. [Recognize hazards and prepare for safe work](07-safe-work.html)
 
 The editable Markdown chapters are the teaching source. All nine Skills for Success are integrated with individual evidence. Visuals include MS-4 source crops and redraws, manufacturer component pictures, official WHMIS symbols, original SVGs and an actual screenshot of the offline plan desk. Every figure carries a source or original-art credit.
-
-## Build and maintain
-
-Use the repository's Python requirements and Chromium. From the repository root, run the scripts in `curriculum/asphalt-paving/textbook/tools/`: `draw.py`, `build_desk.py`, `export.py --desk-only`, `prepare_figures.py`, `build.py`, `export.py`, then `verify.py`. Keep figure captions with the artwork. The source/library paths remain relative to this folder so the complete repository can be used offline.
-
-The five imported CONSULTING documentation snapshots are unchanged, pinned by commit and Git blob identity. The learning desk and illustrations use entirely fictional geometry; no real property, utility, student or client dataset is included.
-
-
-Continue with [Volumes 2–8](series/index.html): all B2–L6 chapters, named practice tasks, manual/MS-4 figures, worked answers and integrated nine-skill cases.

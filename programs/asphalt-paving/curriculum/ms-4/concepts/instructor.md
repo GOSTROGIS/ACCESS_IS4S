@@ -6,7 +6,7 @@
 
 The learner book is a complete classroom sequence with six illustrated concepts, worked teaching, twelve activities and a revised explanation task. Use a selected section where it fits the learner's current trade work, or deliver the sequence across several supported sessions. Agree time and access arrangements locally; these activities are not a prescribed allocation of technical-training hours.
 
-Read the diagram title, locate its terms, model one evidence-based explanation, allow an individual attempt, then use a partner check. Have the source image available when a technical term or interpretation needs checking. The full 834-page book is available in the [MS-4 reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4). The source is the seventh edition, published in 2007; current contracts and machine-specific documentation determine actual applications.
+Read the diagram title, locate its terms, model one evidence-based explanation, allow an individual attempt, then use a partner check. Have the source image available when a technical term or interpretation needs checking. The full 834-page book is available in the MS-4 reader. The source is the seventh edition, published in 2007; current contracts and machine-specific documentation determine actual applications.
 
 The new SVGs simplify identified source figures. They deliberately omit dimensions, control settings and operational directions where these are not part of the introductory concept. The picture-reading work supports understanding before technical instruction; it does not authorize design, adjustment or operation.
 
@@ -108,4 +108,4 @@ Before a technical-delivery claim, obtain qualified review of the simplified fig
 
 ## Source record
 
-Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). [Complete HTML reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4). Visually checked teaching sources: printed pp. 13–14 (PDF 47–48), 309–312 (PDF 343–346), 377–378 (PDF 411–412), 383–384 (PDF 417–418), and 416 (PDF 450). Contributor credits: printed pp. 769–770 (PDF 803–804). The [figure manifest](figure-manifest.json) records each adaptation and its exact source.
+Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). Complete HTML reader. Visually checked teaching sources: printed pp. 13–14 (PDF 47–48), 309–312 (PDF 343–346), 377–378 (PDF 411–412), 383–384 (PDF 417–418), and 416 (PDF 450). Contributor credits: printed pp. 769–770 (PDF 803–804). The [figure manifest](figure-manifest.json) records each adaptation and its exact source.

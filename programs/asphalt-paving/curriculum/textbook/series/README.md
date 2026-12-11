@@ -8,4 +8,4 @@ The books use plain-language task names, original SVG explanations, verified man
 
 Qualified technical review, actual fleet/site matching, local pilot and observed qualification remain separate from completed classroom authoring. No practical achievement is claimed without observation.
 
-Editable chapter content is in `content/*.json`; readable Markdown and HTML are generated. `volumes.json` contains complete integrated cases. `outline/` retains the exact task wording and source-page record. Build with `PYTHONPATH=/workspace/.is4s-python python tools/build.py` from a configured environment, then use `tools/export.py` and `tools/verify.py`. Source and original figure builders preserve provenance and deterministic SVGs.
+Editable chapter content is in `content/*.json`; readable Markdown and HTML are generated. `volumes.json` contains complete integrated cases. `outline/` retains the exact task wording and source-page record. Source and original figure builders preserve provenance and deterministic SVGs.

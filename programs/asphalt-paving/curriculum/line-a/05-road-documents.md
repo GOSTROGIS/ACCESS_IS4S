@@ -33,7 +33,7 @@ A **plan** looks down on a project and shows its horizontal arrangement. A **pro
 <figure class="learning-figure" id="figure-la-2">
 <p class="figure-number">Figure LA-2</p>
 <p class="figure-title"><em>See how the layers work together</em></p>
-<img src="https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/assets/diagrams/edition3-road-cross-section.svg" alt="Conceptual cross-section showing a crown, outward surface-water arrows, shoulders, an open ditch, asphalt course, aggregate base and prepared subgrade.">
+<img src="../../../../textbook/assets/diagrams/edition3-road-cross-section.svg" alt="Conceptual cross-section showing a crown, outward surface-water arrows, shoulders, an open ditch, asphalt course, aggregate base and prepared subgrade.">
 <figcaption><strong>Note.</strong> An original ACCESS IS4S instructional illustration. Layer depths are exaggerated. Curb-and-gutter and superelevation alternatives are discussed in the text, not drawn here. No design dimensions or acceptance standards are supplied. By ACCESS IS4S (2026b); see the figure references in the working reference section.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ A **base** and **subbase** are supporting layers where the design includes them.
 <p class="figure-number">Figure LA-6</p>
 <p class="figure-title"><em>Name the layers</em></p>
 <a href="../ms-4/concepts/assets/pavement-layers.svg"><img src="../ms-4/concepts/assets/pavement-layers.svg" alt="Four labelled layers: asphalt surface, granular base, optional subbase where specified, and prepared subgrade. The first three are above the prepared ground. This is one example, not every road structure."></a>
-<figcaption><strong>Note.</strong> Adapted from <em>The asphalt handbook</em> (7th ed., MS-4; <a href="https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4/reader/chapter-01-01.html#page-0048">Figure 1.6, p. 14 / PDF 48</a>), by Asphalt Institute, 2007. Selected the unbound-base example, separated its layers and added functional descriptions. Other structures and design dimensions are not implied.  Copyright 2007 by Asphalt Institute; original contributor credits retained.</figcaption>
+<figcaption><strong>Note.</strong> Adapted from <em>The asphalt handbook</em> (7th ed., MS-4; Figure 1.6, p. 14 / PDF 48), by Asphalt Institute, 2007. Selected the unbound-base example, separated its layers and added functional descriptions. Other structures and design dimensions are not implied.  Copyright 2007 by Asphalt Institute; original contributor credits retained.</figcaption>
 </figure>
 
 **P-01 revision B · Complete fictional drawing data.** The rectangle extends from chainage 0 m to 50 m. Its constant width is 6 m. The new uniform layer is 40 mm thick for this calculation exercise. No widening, taper, overlap, waste allowance or material loss is included. The exercise asks for geometric volume only. Use the written dimensions; a screen image is not a measuring scale.

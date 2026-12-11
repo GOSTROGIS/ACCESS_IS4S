@@ -31,4 +31,4 @@ The chapter tables connect learning tasks to practice; the complete outline word
 
 The six existing roadbuilding chapters and their worked answers have been brought into this study volume and expanded. Activity identifiers remain in authoring records and HTML metadata; reading editions use descriptive task names. The six inherited LA figures keep their existing credits; the additional figure register supplies machine-readable provenance and source/crop hashes.
 
-CONSULTING contributes authored map-reading and source-quality workflows, pinned to a verified commit. The lesson adapts these to fictional practice geometry. The original documentation snapshots are retained for audit, while the learner chapter explains the concepts directly.
+Map-reading and source-quality workflows are adapted from GOSTROGIS documentation, with owner authorization. The lesson adapts these to fictional practice geometry. The learner chapter explains the concepts directly.

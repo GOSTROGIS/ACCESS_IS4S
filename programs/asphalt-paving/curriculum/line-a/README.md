@@ -16,7 +16,7 @@ Read the industry, understand the process, work with a team and check a road-doc
 
 The classroom teaching edition contains 37 activities, complete cases and separate answer guidance. Qualified technical review and classroom pilot are pending. Current public facts and invented teaching inputs are distinguished in the lessons.
 
-For delivery planning, use the [68-competency status map](competency-status.md), [technical review and pathway record](technical-handoff.md), and [curated research register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md). Rebuild with `python tools/build_line_a.py` from the asphalt-paving directory, or use the script's absolute path from elsewhere.
+For delivery planning, use the [68-competency status map](competency-status.md), [technical review and pathway record](technical-handoff.md), and curated research register.
 
 ## Read the trade language and the pictures
 
@@ -24,4 +24,4 @@ The learner book opens each unit with the exact SkilledTradesBC competency and l
 
 Two original SVG teaching diagrams have numbered figure notes and APA 7 references. A cropped LeeBoy 8680 machine photograph retains the manufacturer’s numbered component callouts; selected names, plain-language explanations, model/serial scope and the full source-page link stay together. LA3-07 now asks learners to keep a checkable source record with two component explanations. The visual supports equipment vocabulary and later I2 study; it does not establish machine-operation competence.
 
-Three MS-4 redraws now appear inside Units 3 and 5: batch/continuous production, the paver material route and supporting pavement layers. LA3-02, LA3-07 and LA5-03 connect those drawings to an explanation and matching answer guidance. The [Understanding asphalt books](../ms-4/concepts/index.html) add six credited SVGs and twelve complete concept activities across all nine Skills for Success. The [complete MS-4 reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4) preserves all 834 source pages in searchable HTML and small PDFs.
+Three MS-4 redraws now appear inside Units 3 and 5: batch/continuous production, the paver material route and supporting pavement layers. LA3-02, LA3-07 and LA5-03 connect those drawings to an explanation and matching answer guidance. The [Understanding asphalt books](../ms-4/concepts/index.html) add six credited SVGs and twelve complete concept activities across all nine Skills for Success. The complete MS-4 reader preserves all 834 source pages in searchable HTML and small PDFs.

@@ -11,13 +11,6 @@ Four faithful manufacturer-page crops support the visual practices in the [learn
 
 [Figure manifest](figure-manifest.json) records source and image hashes, crop rectangles, original page labels, publication/serial scope, source URLs, alt text, copyright attribution and APA-style reference text. Full formatted APA-style notes accompany each figure in the lesson. Credits identify the source; they do not assert publisher permission or an open licence.
 
-Reproduce the crops from unchanged local source PDFs:
-
-```sh
-python -m pip install -r curriculum/asphalt-paving/manuals/tools/requirements-figures.txt
-python curriculum/asphalt-paving/manuals/tools/extract_figures.py
-python curriculum/asphalt-paving/manuals/tools/build_pack.py
-```
 
 The extractor uses PDF coordinates measured from the top-left page corner and renders at 216 dpi. It checks each source checksum before rendering. It does not edit an original, generate missing equipment detail, remove a label or recolour a photograph. The full source pages remain linked beside the crops so readers can recover all surrounding context.
 

@@ -20,13 +20,13 @@ Open files through the pack's index. Their identifiers remain the same in the ma
 
 | Pack ID | What the original file covers | First place to check |
 |---|---|---|
-| [OEM-01](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/leeboy-8680-safety-operations-1033428-sop.pdf#page=1) | LeeBoy 8680 Commercial Paver, Safety and Operations Manual 1033428-SOP | Cover, PDF page 1; introduction, PDF page 3 |
-| [OEM-02](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/multiquip-mrh800gs-operation-rev10-2020.pdf#page=1) | Multiquip MRH800GS walk-behind vibratory roller, Revision 10 | Cover, PDF page 1; contents, PDF page 4 |
-| [OEM-03](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/multiquip-ar13ha-ar13har-sn110301-up-rev1-2021.pdf#page=1) | Multiquip AR13HA/AR13HAR ride-on roller, Revision 1 | Cover and serial range, PDF page 1; contents, PDF page 3 |
-| [OEM-04](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/multiquip-ar13ha-ar13har-sn100901-below-rev10-2021.pdf#page=1) | Multiquip AR13HA/AR13HAR ride-on roller, Revision 10 | Cover and serial range, PDF page 1; contents, PDF page 3 |
-| [OEM-05](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/cat-c3-6-c2-8-engines-m0108394-08-2022.pdf#page=1) | Caterpillar C3.6/C2.8 industrial engines, M0108394-08 | Cover, PDF page 1; product-identification section, PDF page 47 |
-| [OEM-06](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/cat-machine-fluids-sebu6250-30-2020.pdf#page=1) | Caterpillar Machine Fluids Recommendations, SEBU6250-30 | Cover, PDF page 1; foreword, PDF page 4 |
-| [OEM-07](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/deere-410g-omt166701-d1/OMT166701_19.htm) | John Deere 410G Backhoe Loader Operator Manual, OMT166701 D1 | Original HTML contents; follow its identification links |
+| OEM-01 | LeeBoy 8680 Commercial Paver, Safety and Operations Manual 1033428-SOP | Cover, PDF page 1; introduction, PDF page 3 |
+| OEM-02 | Multiquip MRH800GS walk-behind vibratory roller, Revision 10 | Cover, PDF page 1; contents, PDF page 4 |
+| OEM-03 | Multiquip AR13HA/AR13HAR ride-on roller, Revision 1 | Cover and serial range, PDF page 1; contents, PDF page 3 |
+| OEM-04 | Multiquip AR13HA/AR13HAR ride-on roller, Revision 10 | Cover and serial range, PDF page 1; contents, PDF page 3 |
+| OEM-05 | Caterpillar C3.6/C2.8 industrial engines, M0108394-08 | Cover, PDF page 1; product-identification section, PDF page 47 |
+| OEM-06 | Caterpillar Machine Fluids Recommendations, SEBU6250-30 | Cover, PDF page 1; foreword, PDF page 4 |
+| OEM-07 | John Deere 410G Backhoe Loader Operator Manual, OMT166701 D1 | Original HTML contents; follow its identification links |
 
 The CAT documents are included for their actual engine and fluids scope. The pack does not say those engines are fitted to the LeeBoy or Multiquip machines. The historical B.C. specification and John Deere reference, where listed in the index, have separate document records. Neither changes the scope of the six OEM PDFs above. The Deere reference is a full HTML manual, with its images and styles retained locally. Its model is roadbuilding support equipment rather than a paving machine.
 
@@ -57,7 +57,7 @@ Use this reading routine: **look at the whole view → find a callout → read i
 <figcaption><strong>Figure 1</strong><br><em>Locate the paver components.</em><br><em>Note.</em> Cropped from Figure 3-1, “Machine Overview,” in <em>LeeBoy model 8680 commercial paver: Safety and operations manual</em> (Manual No. 1033428-SOP, p. 3-7; PDF p. 43), by LeeBoy, 2026 (<a href="https://www.leeboy.com/wp-content/uploads/2024/03/1033428-SOP-MANUAL-8680-REV-A_WEB.pdf">manufacturer PDF</a>). Copyright 2026 by LeeBoy. Original numbered callouts retained; the surrounding page and function table are outside the crop. Component names appear below. This manual applies to serial number 365152 and above.</figcaption>
 </figure>
 
-[Open the larger figure](assets/crops/leeboy-8680-machine-overview.png) · [Read the complete source page](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/leeboy-8680-safety-operations-1033428-sop.pdf#page=43)
+[Open the larger figure](assets/crops/leeboy-8680-machine-overview.png) · Read the complete source page
 
 | Callout | Name printed in the manual | Callout | Name printed in the manual |
 |---|---|---|---|
@@ -81,7 +81,7 @@ Find **7, 10, 11 and 12**. Write or dictate one name-and-function sentence for e
 <figcaption><strong>Figure 2</strong><br><em>Look at the auger area.</em><br><em>Note.</em> Cropped from the unnumbered photograph above “Augers,” in <em>LeeBoy model 8680 commercial paver: Safety and operations manual</em> (Manual No. 1033428-SOP, p. 3-6; PDF p. 42), by LeeBoy, 2026 (<a href="https://www.leeboy.com/wp-content/uploads/2024/03/1033428-SOP-MANUAL-8680-REV-A_WEB.pdf">manufacturer PDF</a>). Copyright 2026 by LeeBoy. The complete photograph is retained; its surrounding explanation is available in the linked source page.</figcaption>
 </figure>
 
-[Open the larger figure](assets/crops/leeboy-8680-augers.png) · [Read “Augers” and “Hopper and Conveyors” together](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/leeboy-8680-safety-operations-1033428-sop.pdf#page=42)
+[Open the larger figure](assets/crops/leeboy-8680-augers.png) · Read “Augers” and “Hopper and Conveyors” together
 
 **Read in everyday words.** The hopper holds the delivered mixture. Conveyors move material towards the rear. Augers move material across towards the screed. The screed works on the placed layer. *Hopper*, *conveyor*, *auger* and *screed* name different components; they are not four words for the same thing.
 
@@ -96,7 +96,7 @@ Try the card arrangement with a partner who has not seen your first arrangement.
 <figcaption><strong>Figure 3</strong><br><em>Read a roller component diagram.</em><br><em>Note.</em> Cropped from Figure 4, “Roller Components,” in <em>AR13HA/AR13HAR ride-on tandem drum roller: Operation manual</em> (Rev. 1, p. 14), by Multiquip Inc., 2021 (<a href="https://service.multiquip.com/pdfs/AR13HA-R-rev-1-SN-110301-and-above-ops-manual.pdf">manufacturer PDF</a>). Copyright 2021 by Multiquip Inc. All callouts and the original figure caption are retained. The component descriptions follow on p. 15. Serial scope: 110301 and above.</figcaption>
 </figure>
 
-[Open the larger figure](assets/crops/multiquip-ar13-roller-components.png) · [Open the diagram and following component descriptions](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/multiquip-ar13ha-ar13har-sn110301-up-rev1-2021.pdf#page=14)
+[Open the larger figure](assets/crops/multiquip-ar13-roller-components.png) · Open the diagram and following component descriptions
 
 | Selected callout | Name from the source legend on page 15 | What to notice in document reading |
 |---|---|---|
@@ -120,7 +120,7 @@ Now review a fictional draft label: “All compaction rollers are diesel powered
 <figcaption><strong>Figure 4</strong><br><em>Connect a dimension letter to its value.</em><br><em>Note.</em> Cropped from Figure 1, “MRH800GS Dimensions,” and Table 3, “Dimensions,” in <em>MRH800GS vibratory roller: Operation manual</em> (Rev. 10, p. 12), by Multiquip Inc., 2020 (<a href="https://www.multiquip.com/multiquip/pdfs/MRH800GS_rev_10_ops_manual.pdf">manufacturer PDF</a>). Copyright 2020 by Multiquip Inc. The complete diagram and its associated table are retained together; page header and footer are omitted.</figcaption>
 </figure>
 
-[Open the larger figure](assets/crops/multiquip-mrh800gs-dimensions.png) · [Read the full dimensions page](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/manuals/pdfs/multiquip-mrh800gs-operation-rev10-2020.pdf#page=12)
+[Open the larger figure](assets/crops/multiquip-mrh800gs-dimensions.png) · Read the full dimensions page
 
 **Metric reading table.** The following values are transcribed from Table 3 so the dimensions can also be read as text. Use the drawing to identify each letter's endpoints.
 

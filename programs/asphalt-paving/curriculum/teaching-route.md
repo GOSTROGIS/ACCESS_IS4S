@@ -15,13 +15,13 @@ Use the SkilledTradesBC outline to choose the occupational outcome. Teach the wo
 
 [Open all eight volumes](textbook/series/index.html). Volume 1 develops foundations and safe work; seven further volumes complete B2–L6 with 61 chapters, 218 learning tasks, 183 named chapter activities, seven integrated nine-skill cases and full worked answers. The books include 42 new SVGs and 84 unique teaching figures across 131 chapter placements, with manual/MS-4 page credits.
 
-- **People, tools and safe work:** [study PDF](textbook/series/volume-2.pdf), [teaching and answers](textbook/series/volume-2-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-2-print-pack.zip).
-- **Materials, plants and quality evidence:** [study PDF](textbook/series/volume-3.pdf), [teaching and answers](textbook/series/volume-3-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-3-print-pack.zip).
-- **Road geometry and acceptance:** [study PDF](textbook/series/volume-4.pdf), [teaching and answers](textbook/series/volume-4-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-4-print-pack.zip).
-- **Milling and reclaiming:** [study PDF](textbook/series/volume-5.pdf), [teaching and answers](textbook/series/volume-5-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-5-print-pack.zip).
-- **Paver operation:** [study PDF](textbook/series/volume-6.pdf), [teaching and answers](textbook/series/volume-6-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-6-print-pack.zip).
-- **Screed control and handwork:** [study PDF](textbook/series/volume-7.pdf), [teaching and answers](textbook/series/volume-7-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-7-print-pack.zip).
-- **Compaction and final handover:** [study PDF](textbook/series/volume-8.pdf), [teaching and answers](textbook/series/volume-8-answers.pdf), [both PDFs in a ZIP](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/series/volume-8-print-pack.zip).
+- **People, tools and safe work:** [study PDF](textbook/series/volume-2.pdf), [teaching and answers](textbook/series/volume-2-answers.pdf).
+- **Materials, plants and quality evidence:** [study PDF](textbook/series/volume-3.pdf), [teaching and answers](textbook/series/volume-3-answers.pdf).
+- **Road geometry and acceptance:** [study PDF](textbook/series/volume-4.pdf), [teaching and answers](textbook/series/volume-4-answers.pdf).
+- **Milling and reclaiming:** [study PDF](textbook/series/volume-5.pdf), [teaching and answers](textbook/series/volume-5-answers.pdf).
+- **Paver operation:** [study PDF](textbook/series/volume-6.pdf), [teaching and answers](textbook/series/volume-6-answers.pdf).
+- **Screed control and handwork:** [study PDF](textbook/series/volume-7.pdf), [teaching and answers](textbook/series/volume-7-answers.pdf).
+- **Compaction and final handover:** [study PDF](textbook/series/volume-8.pdf), [teaching and answers](textbook/series/volume-8-answers.pdf).
 
 All classroom chapters are authored. Qualified technical review, fleet/site matching, local pilot and observed practical qualification remain separate. [Task-by-task coverage](textbook/series/coverage.html) records all 218 later learning tasks.
 
@@ -57,17 +57,17 @@ These are complete teaching chapters with their own practice. Select a relevant 
 
 | Skill and teaching chapter | Asphalt return task | What to keep |
 |---|---|---|
-| [Reading](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/01-reading.html) | MAN-01; SP-01–SP-03; LA3-01 | Exact label or cell located and interpreted; reading support recorded. |
-| [Writing](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/02-writing.html) | MAN-04; SP-14 | Learner-controlled wording that preserves identity, units, limits and requested action. |
-| [Numeracy](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/03-numeracy.html) | A1-Q11; MAN-03; SP-04–SP-13 | Method, units, check and interpretation. A right number alone does not show the reasoning. |
-| [Digital](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/04-digital.html) | MAN-02; LA3-07; SP-12 | Actual navigation, entry, save, close and reopen actions by that learner. |
-| [Problem solving](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/05-problem-solving.html) | MAN-05; SP-07; LA6-05 | Issue, available evidence, missing information and a justified next step. |
-| [Communication](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/06-communication.html) | A1-Q07; MAN-06; SP-15 | Message, listener restatement, clarification and confirmation in an accessible communication mode. |
-| [Collaboration](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/07-collaboration.html) | MAN-07; SP-16 | Each person's check, contribution and response to another person's information. |
-| [Adaptability](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/08-adaptability.html) | A1-Q16; MAN-08; SP-17 | First version, changed condition, adjusted approach and revised product. |
-| [Creativity and innovation](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/learner/09-creativity-innovation.html) | A1-Q15–Q17; MAN-09; SP-18 | Alternatives, reason for selection, a real reader trial and a justified improvement. |
+| Reading | MAN-01; SP-01–SP-03; LA3-01 | Exact label or cell located and interpreted; reading support recorded. |
+| Writing | MAN-04; SP-14 | Learner-controlled wording that preserves identity, units, limits and requested action. |
+| Numeracy | A1-Q11; MAN-03; SP-04–SP-13 | Method, units, check and interpretation. A right number alone does not show the reasoning. |
+| Digital | MAN-02; LA3-07; SP-12 | Actual navigation, entry, save, close and reopen actions by that learner. |
+| Problem solving | MAN-05; SP-07; LA6-05 | Issue, available evidence, missing information and a justified next step. |
+| Communication | A1-Q07; MAN-06; SP-15 | Message, listener restatement, clarification and confirmation in an accessible communication mode. |
+| Collaboration | MAN-07; SP-16 | Each person's check, contribution and response to another person's information. |
+| Adaptability | A1-Q16; MAN-08; SP-17 | First version, changed condition, adjusted approach and revised product. |
+| Creativity and innovation | A1-Q15–Q17; MAN-09; SP-18 | Alternatives, reason for selection, a real reader trial and a justified improvement. |
 
-Use the [practitioner guide](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/practitioner-guide.html) for teaching sequences and feedback. The [delivery and review tools](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/practitioner/14-delivery-and-review.html) provide observation and follow-up records. Keep writing evidence as learner-authored text and digital evidence as actual device use; alternative response modes can support other outcomes without being relabelled as either of those skills.
+Use the practitioner guide for teaching sequences and feedback. The delivery and review tools provide observation and follow-up records. Keep writing evidence as learner-authored text and digital evidence as actual device use; alternative response modes can support other outcomes without being relabelled as either of those skills.
 
 ## Make local learning relevant
 
@@ -77,7 +77,7 @@ At the end of a lesson, keep the activity ID, version, learner contribution, sup
 
 ## Teach the verified MS-4 concepts
 
-The complete [MS-4 Seventh Edition reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4) contains all 834 source pages, 15 chapters and 62 short HTML reading sections. Searchable OCR sits beside each preserved scan; use the scan for exact figures, symbols and technical values. The [chapter map](ms-4/chapter-map.md) records actual titles and source-page ranges.
+The complete MS-4 Seventh Edition reader contains all 834 source pages, 15 chapters and 62 short HTML reading sections. Searchable OCR sits beside each preserved scan; use the scan for exact figures, symbols and technical values. The [chapter map](ms-4/chapter-map.md) records actual titles and source-page ranges.
 
 Use the complete [Understanding asphalt learner book](ms-4/concepts/index.html) and [teaching/answer guide](ms-4/concepts/teaching-guide.html) at these points:
 

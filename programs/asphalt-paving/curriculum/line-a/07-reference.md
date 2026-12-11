@@ -47,7 +47,7 @@ The research register provides public titles, issuers, dates, URLs, retained sho
 
 ## Supplied technical document
 
-British Columbia Ministry of Transportation, Construction and Maintenance Branch. *2006 Design Build Standard Specifications for Highway Construction*, adopted 20 February 2006. [Section 502.03.01, PDF 297 / printed 1 of 22](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=297), defines End Product Specification (EPS). The supplied historical document is distinct from the current public specifications page below; its presence does not establish current contract applicability.
+British Columbia Ministry of Transportation, Construction and Maintenance Branch. *2006 Design Build Standard Specifications for Highway Construction*, adopted 20 February 2006. Section 502.03.01, PDF 297 / printed 1 of 22, defines End Product Specification (EPS). The supplied historical document is distinct from the current public specifications page below; its presence does not establish current contract applicability.
 
 ## Public reference list
 
@@ -70,15 +70,15 @@ British Columbia Ministry of Transportation, Construction and Maintenance Branch
 - MMCD Association. [Master Municipal Construction Documents Association](https://www.mmcd.net/). Publisher overview retrieved 29 October 2026.
 - Statistics Canada. [Canadian Business Counts, with employees, December 2025](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310109501). Published table period December 2025; release 13 February 2026; REF_DATE 2025-07 retained. Retrieved 29 October 2026.
 
-The [curated evidence register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md) gives the teaching use and limits; [exact selected excerpts and hashes](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/public-evidence.json) support checking. The [road-industry table extract](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/statcan-road-businesses.csv) preserves the nine source rows.
+The curated evidence register gives the teaching use and limits; exact selected excerpts and hashes support checking. The road-industry table extract preserves the nine source rows.
 
 ## Trade-outline and figure references (APA 7)
 
-SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). [Program outline, Line A, printed pp. 20–25 / PDF pp. 22–27](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/asphalt-paving-laydown-technician-program-outline-august-2016.pdf#page=22).
+SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). Program outline, Line A, printed pp. 20–25 / PDF pp. 22–27.
 
-ACCESS IS4S. (2026a). *Follow the material, step by step* [SVG instructional illustration]. [Local illustration](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/assets/diagrams/edition3-material-flow.svg).
+ACCESS IS4S. (2026a). *Follow the material, step by step* [SVG instructional illustration].
 
-ACCESS IS4S. (2026b). *See how the layers work together* [SVG instructional illustration]. [Local illustration](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/assets/diagrams/edition3-road-cross-section.svg).
+ACCESS IS4S. (2026b). *See how the layers work together* [SVG instructional illustration].
 
 Figures LA-1 and LA-2 are original ACCESS IS4S teaching illustrations. Figure LA-3 retains the manufacturer’s component callouts and is accompanied by a selected text legend. The trade terms are connected to the supplied outline; source-specific technical claims retain their evidence cards and reference entries.
 
@@ -86,6 +86,6 @@ LeeBoy. (2026). *LeeBoy model 8680 commercial paver: Safety and operations manua
 
 Figure LA-3 uses Figure 3-1, printed p. 3-7 / PDF p. 43. The manufacturer names shown beside the crop are a selected subset of the complete legend. The [image provenance manifest](../manuals/assets/figure-manifest.json) records the original PDF hash, page and crop boundary.
 
-Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). [Complete local reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4).
+Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4).
 
 Figures LA-4–LA-6 are ACCESS redraws of verified MS-4 figures. LA-4 uses Figures 7.2 and 7.4 (pp. 310, 312 / PDF 344, 346; original contributors Terex Roadbuilding and National Highway Institute). LA-5 uses Figure 8.11 and component descriptions (pp. 377–378 / PDF 411–412; original figure contributor Volvo Construction Equipment). LA-6 uses one unbound-base arrangement from Figure 1.6 (p. 14 / PDF 48). Each caption identifies the simplification. The [figure provenance manifest](../ms-4/concepts/figure-manifest.json) retains the source identity, asset hash and contributor-credit page. The [chapter map](../ms-4/chapter-map.md) connects the verified book contents to the occupational outline.

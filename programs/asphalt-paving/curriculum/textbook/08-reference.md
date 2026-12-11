@@ -47,7 +47,7 @@ The research register provides public titles, issuers, dates, URLs, retained sho
 
 ## Supplied technical document
 
-British Columbia Ministry of Transportation, Construction and Maintenance Branch. *2006 Design Build Standard Specifications for Highway Construction*, adopted 20 February 2006. [Section 502.03.01, PDF 297 / printed 1 of 22](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=297), defines End Product Specification (EPS). The supplied historical document is distinct from the current public specifications page below; its presence does not establish current contract applicability.
+British Columbia Ministry of Transportation, Construction and Maintenance Branch. *2006 Design Build Standard Specifications for Highway Construction*, adopted 20 February 2006. Section 502.03.01, PDF 297 / printed 1 of 22, defines End Product Specification (EPS). The supplied historical document is distinct from the current public specifications page below; its presence does not establish current contract applicability.
 
 ## Public reference list
 
@@ -70,15 +70,15 @@ British Columbia Ministry of Transportation, Construction and Maintenance Branch
 - MMCD Association. [Master Municipal Construction Documents Association](https://www.mmcd.net/). Publisher overview retrieved 29 October 2026.
 - Statistics Canada. [Canadian Business Counts, with employees, December 2025](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310109501). Published table period December 2025; release 13 February 2026; REF_DATE 2025-07 retained. Retrieved 29 October 2026.
 
-The [curated evidence register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md) gives the teaching use and limits; [exact selected excerpts and hashes](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/public-evidence.json) support checking. The [road-industry table extract](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/statcan-road-businesses.csv) preserves the nine source rows.
+The curated evidence register gives the teaching use and limits; exact selected excerpts and hashes support checking. The road-industry table extract preserves the nine source rows.
 
 ## Trade-outline and figure references (APA 7)
 
-SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). [Program outline, Line A, printed pp. 20–25 / PDF pp. 22–27](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/asphalt-paving-laydown-technician-program-outline-august-2016.pdf#page=22).
+SkilledTradesBC. (2016). *Asphalt paving/laydown technician program outline* (August 2016). Program outline, Line A, printed pp. 20–25 / PDF pp. 22–27.
 
-ACCESS IS4S. (2026a). *Follow the material, step by step* [SVG instructional illustration]. [Local illustration](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/assets/diagrams/edition3-material-flow.svg).
+ACCESS IS4S. (2026a). *Follow the material, step by step* [SVG instructional illustration].
 
-ACCESS IS4S. (2026b). *See how the layers work together* [SVG instructional illustration]. [Local illustration](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/assets/diagrams/edition3-road-cross-section.svg).
+ACCESS IS4S. (2026b). *See how the layers work together* [SVG instructional illustration].
 
 Figures LA-1 and LA-2 are original ACCESS IS4S teaching illustrations. Figure LA-3 retains the manufacturer’s component callouts and is accompanied by a selected text legend. The trade terms are connected to the supplied outline; source-specific technical claims retain their evidence cards and reference entries.
 
@@ -86,31 +86,31 @@ LeeBoy. (2026). *LeeBoy model 8680 commercial paver: Safety and operations manua
 
 Figure LA-3 uses Figure 3-1, printed p. 3-7 / PDF p. 43. The manufacturer names shown beside the crop are a selected subset of the complete legend. The [image provenance manifest](../manuals/assets/figure-manifest.json) records the original PDF hash, page and crop boundary.
 
-Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). [Complete local reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4).
+Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4).
 
 Figures LA-4–LA-6 are ACCESS redraws of verified MS-4 figures. LA-4 uses Figures 7.2 and 7.4 (pp. 310, 312 / PDF 344, 346; original contributors Terex Roadbuilding and National Highway Institute). LA-5 uses Figure 8.11 and component descriptions (pp. 377–378 / PDF 411–412; original figure contributor Volvo Construction Equipment). LA-6 uses one unbound-base arrangement from Figure 1.6 (p. 14 / PDF 48). Each caption identifies the simplification. The [figure provenance manifest](../ms-4/concepts/figure-manifest.json) retains the source identity, asset hash and contributor-credit page. The [chapter map](../ms-4/chapter-map.md) connects the verified book contents to the occupational outline.
 
 ## Safety and map-reading references
 
-WorkSafeBC. (2026, retrieved October 30). *Occupational Health and Safety Regulation*, Parts [3](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-03.html), [5](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-05.html), [7](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-07.html), [8](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-08.html), [10](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-10.html), [14](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-14.html), [15](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-15.html), [16](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-16.html), [18](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-18.html), [19](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-19.html) and [20](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness/web/ohs-20.html). Retained full-text publisher articles; retrieval date identifies the consolidation consulted, not the date each rule was enacted.
+WorkSafeBC. (2026, retrieved October 30). *Occupational Health and Safety Regulation*, Parts 3, 5, 7, 8, 10, 14, 15, 16, 18, 19 and 20. Retained full-text publisher articles; retrieval date identifies the consolidation consulted, not the date each rule was enacted.
 
-WorkSafeBC. (n.d.). *Hand signals for hoist and crane operations* (TG07-29). [Retained two-page publication](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness#wsbc-crane-signals).
+WorkSafeBC. (n.d.). *Hand signals for hoist and crane operations* (TG07-29).
 
-WorkSafeBC. (2026). *Preventing heat stress at work*. [Complete retained publication](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness#wsbc-heat-stress).
+WorkSafeBC. (2026). *Preventing heat stress at work*.
 
 Canadian Centre for Occupational Health and Safety. (2026). *WHMIS: Pictograms; General; Labels; Safety data sheets*. [Retained current fact sheets and official symbol kit](../whmis/index.html). Revision dates and downloaded-file hashes are recorded in the local manifest. Symbols are reproduced unchanged; the environmental symbol is not mandatory under WHMIS.
 
-BC 1 Call. (n.d.). *Six steps to safe digging*. [Retained publication](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness#bc1call-six-steps). Follow actual utility-owner responses and the applicable excavation procedure.
+BC 1 Call. (n.d.). *Six steps to safe digging*. Follow actual utility-owner responses and the applicable excavation procedure.
 
-Canadian Centre for Occupational Health and Safety. (2026 retrieved editions). *Hand tool ergonomics; Shovelling; Powered hand tools—Pneumatic tools; Fatigue*. [Complete source catalogue](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness). The catalogue records the individual publication dates where supplied.
+Canadian Centre for Occupational Health and Safety. (2026 retrieved editions). *Hand tool ergonomics; Shovelling; Powered hand tools—Pneumatic tools; Fatigue*. The catalogue records the individual publication dates where supplied.
 
-Seymour Midwest. (2026 publisher download). *Partner resource guide*. [Retained complete catalogue](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/readiness#seymour-tool-catalogue-2026). Product examples illustrate names and configurations; match actual product identifiers before use.
+Seymour Midwest. (2026 publisher download). *Partner resource guide*. Product examples illustrate names and configurations; match actual product identifiers before use.
 
-Caterpillar. (2016). *Guide to asphalt paving* (QEBQ1888). [Complete retained guide](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/caterpillar#CAT-01).
+Caterpillar. (2016). *Guide to asphalt paving* (QEBQ1888). Complete retained guide.
 
-Caterpillar. (2022). *CB2.5 GC, CB2.7 GC, CC2.7 GC utility compactors: Operation and maintenance manual* (M0130633-02). [Manual catalogue](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/caterpillar). The figure register and original catalogue retain publication, model and serial-range applicability for every selected machine illustration.
+Caterpillar. (2022). *CB2.5 GC, CB2.7 GC, CC2.7 GC utility compactors: Operation and maintenance manual* (M0130633-02). Manual catalogue. The figure register and original catalogue retain publication, model and serial-range applicability for every selected machine illustration.
 
-GOSTROGIS. (2026). *Site planner; Parcel site planner; Map symbology; Utility-network coverage; Project areas* [Repository documentation, commit 9e409ba9d5bc28e7da3d400671ec6e7707615613]. [Pinned reuse record](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/textbook/provenance/consulting.json). Concepts adapted with the repository owner's express authorization. Five authored documentation snapshots are retained locally; no real cadastral, utility, client or student dataset was imported. The Cedar case is fictional.
+GOSTROGIS. (2026). *Site planner; Parcel site planner; Map symbology; Utility-network coverage; Project areas* [Documentation]. Pinned reuse record. Concepts adapted with the owner's express authorization. No real cadastral, utility, client or student dataset was imported. The Cedar case is fictional.
 
 ## Additional trade words for safe work
 

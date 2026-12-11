@@ -1,6 +1,6 @@
 # Asphalt paving curriculum and learning route
 
-[Asphalt curriculum](README.md) · [Roadbuilding foundations](line-a/README.md) · [Source library](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/README.md) · [Nine-skills teaching map](skills-map.md)
+[Asphalt curriculum](README.md) · [Roadbuilding foundations](line-a/README.md) · [Nine-skills teaching map](skills-map.md)
 
 **ACCESS IS4S classroom edition · 29 October 2026**
 
@@ -62,4 +62,4 @@ The six new units propose **555 minutes, or 9 hours 15 minutes**, including supp
 
 The supplied November 2014 profile records **120 technical-training hours**. The outline's 3% share gives **3.6 hours for all A1–A6**, not for A1 alone. The IUOE Local 115 public page's statement of **140 accumulated hours** was retrieved and verified as a published statement on 29 October 2026. Its relationship to the historical profile and the ACCESS delivery agreement remains a pathway question. The [technical handoff](line-a/technical-handoff.md) keeps these records separate and provides review and pilot fields.
 
-The [research register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md) records public evidence and limits. The [specifications validation record](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/specifications/VALIDATION.md) and [manual access-status record](manuals/access-status.md) document the acquired editions, checks and remaining gaps. A download or link alone does not establish technical approval or project applicability.
+The research register records public evidence and limits. The specifications validation record and [manual access-status record](manuals/access-status.md) document the acquired editions, checks and remaining gaps. A download or link alone does not establish technical approval or project applicability.

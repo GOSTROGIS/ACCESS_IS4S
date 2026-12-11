@@ -125,6 +125,6 @@ Keep the activity ID, your own work, any support, one check, feedback and your n
 
 ## Figure references
 
-Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). [Complete local HTML reader](https://github.com/GOSTROGIS/Business/tree/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4).
+Asphalt Institute. (2007). *The asphalt handbook* (7th ed., MS-4). Complete local HTML reader.
 
-The handbook credits Terex Roadbuilding for Figure 7.2; National Highway Institute for Figure 7.4; and Volvo Construction Equipment for Figures 8.11 and 8.16. These original contributor credits appear on printed pages 769–770, [source PDF pages 803–804](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/ms-4/reader/back-matter-01.html#page-0803). All six ACCESS redraws identify their specific source figures and changes in the adjacent note and [figure record](figure-manifest.json).
+The handbook credits Terex Roadbuilding for Figure 7.2; National Highway Institute for Figure 7.4; and Volvo Construction Equipment for Figures 8.11 and 8.16. These original contributor credits appear on printed pages 769–770, source PDF pages 803–804. All six ACCESS redraws identify their specific source figures and changes in the adjacent note and [figure record](figure-manifest.json).

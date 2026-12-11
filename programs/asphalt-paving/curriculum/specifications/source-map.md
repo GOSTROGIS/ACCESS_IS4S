@@ -1,6 +1,6 @@
 # Technical source map and edition boundaries
 
-The original document is [2006 Design Build Standard Specifications for Highway Construction](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf), adopted **20 February 2006**, published by the **British Columbia Ministry of Transportation, Construction and Maintenance Branch**. The user supplied this 441-page file on 29 October 2026. The original PDF bytes are preserved; [source-metadata.json](source-metadata.json) and the [source-library manifest](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/manifest.json) record its hash, size and metadata.
+The original document is 2006 Design Build Standard Specifications for Highway Construction, adopted **20 February 2006**, published by the **British Columbia Ministry of Transportation, Construction and Maintenance Branch**. The user supplied this 441-page file on 29 October 2026. The original PDF bytes are preserved; [source-metadata.json](source-metadata.json) and the source-library manifest record its hash, size and metadata.
 
 The cover is the edition authority used here. The catalogue page describes an ongoing annual publication and is not evidence that this file is a different year's edition. The cover's month spelling is normalized to February in authored prose. No current public edition, project adoption or amendments have been verified for this file.
 
@@ -10,17 +10,17 @@ PDF page numbers are one-based file-viewer pages. Printed pages restart within s
 
 | Selected content | Exact location | PDF page | Printed footer | Curriculum use |
 |---|---|---:|---|---|
-| Title and adoption date | Cover | [1](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=1) | Unnumbered | SP-01 edition and provenance |
-| General Description of Work | 501.02 | [284](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=284) | Section 501, 1 of 13 | SP-02 high-level descriptions |
-| Gradation Limits | 501.15.01; Table 501-E | [286](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=286) | Section 501, 3 of 13 | SP-03–05 Medium Asphalt Mix selected rows |
-| Grading Curve and four-test mean | 501.15.03, continuing onto next page; Table 501-F and following paragraph | [286–287](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=286) | Section 501, 3–4 of 13 | SP-06–07 moving mean and both constraints |
-| Sample Mean definition | 502.03.05 | [297](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=297) | Section 502, 1 of 22 | Arithmetic vocabulary; no transfer of Section 501 acceptance rules |
-| Lot definition | 502.03.07, continuing onto next page | [297–298](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=297) | Section 502, 1–2 of 22 | Distinguish ten-load monitoring from an acceptance Lot |
-| Sub-Lot definition | 502.03.08 | [298](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=298) | Section 502, 2 of 22 | Additional context only; no sampling exercise |
-| Quality Management Records | 502.04.04 and continued five-item list | [299–300](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=299) | Section 502, 3–4 of 22 | SP-08–09 delivery fields and ten-load calculation frequency |
-| Determination of Material Application Rate | 502.14.01 | [309](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=309) | Section 502, 13 of 22 | SP-10–13 delivered mass divided by covered area |
-| Base Preparation | 503.01, opening sentence | [319](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=319) | Section 503, 1 of 1 | SP-02 high-level description only |
-| Cold Milling Scope | 511.01 | [339](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/design_build_standard_specs_2006.pdf#page=339) | Section 511, 1 of 1 | SP-02 high-level description only |
+| Title and adoption date | Cover | 1 | Unnumbered | SP-01 edition and provenance |
+| General Description of Work | 501.02 | 284 | Section 501, 1 of 13 | SP-02 high-level descriptions |
+| Gradation Limits | 501.15.01; Table 501-E | 286 | Section 501, 3 of 13 | SP-03–05 Medium Asphalt Mix selected rows |
+| Grading Curve and four-test mean | 501.15.03, continuing onto next page; Table 501-F and following paragraph | 286–287 | Section 501, 3–4 of 13 | SP-06–07 moving mean and both constraints |
+| Sample Mean definition | 502.03.05 | 297 | Section 502, 1 of 22 | Arithmetic vocabulary; no transfer of Section 501 acceptance rules |
+| Lot definition | 502.03.07, continuing onto next page | 297–298 | Section 502, 1–2 of 22 | Distinguish ten-load monitoring from an acceptance Lot |
+| Sub-Lot definition | 502.03.08 | 298 | Section 502, 2 of 22 | Additional context only; no sampling exercise |
+| Quality Management Records | 502.04.04 and continued five-item list | 299–300 | Section 502, 3–4 of 22 | SP-08–09 delivery fields and ten-load calculation frequency |
+| Determination of Material Application Rate | 502.14.01 | 309 | Section 502, 13 of 22 | SP-10–13 delivered mass divided by covered area |
+| Base Preparation | 503.01, opening sentence | 319 | Section 503, 1 of 1 | SP-02 high-level description only |
+| Cold Milling Scope | 511.01 | 339 | Section 511, 1 of 1 | SP-02 high-level description only |
 
 ## Keep the technical boundaries intact
 

@@ -48,4 +48,4 @@ Our Cedar Learning Access case is fictional. Its community facility gives the wo
 
 A figure may be an original teaching diagram, a redraw, a manufacturer crop or a screenshot. Its credit identifies the edition and page where relevant. Match a machine's model and serial range before using its operating instructions. General process pictures explain functions; actual equipment procedures and site conditions govern practical work.
 
-Use the [worked answers](answers.html) after your attempt. The [figure register](figure-register.html) gives every image's credit and provenance. The [interactive plan desk](plan-desk.html) supports Chapter 5 and works offline with this repository.
+Use the [worked answers](answers.html) after your attempt. The [figure register](figure-register.html) gives every image's credit and provenance. The [interactive plan desk](plan-desk.html) supports Chapter 5 and works offline.

@@ -35,7 +35,7 @@ By the end, learners can explain a basic process and equipment functions, connec
 | 9. Discuss environmental friendliness | Asphalt versus concrete | **Opening practice:** reading section 12, C1–C3 and A1-Q14 introduce conditional comparison and evidence gaps. Continue with [LA1-05–LA1-06](../line-a/01-industry-evidence.md#la1-05-make-the-strongest-supported-comparison): sourced asphalt/concrete recovery pathways and a complete comparison case with stated boundaries. The sources do not establish a matched B.C. whole-life emissions ranking. |
 | A1 objective: history and governing-body/contractor relationship | Objective above the nine tasks | A1-Q02 history; A1-Q09 owner/contractor/funder distinctions; A1-Q13 and final sheet show transfer. |
 
-**Coverage and progression:** This opening sequence introduces and practises all nine A1 content tasks. The [industry-evidence unit](../line-a/01-industry-evidence.md) supplies the dated public evidence and further activities for tasks 6, 8 and 9; its [source register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md) records publishers, retrieval dates and limits. Collect that work separately from the fictional A1-Q01–A1-Q18 practice. Check the current [competency status and technical-review record](../line-a/competency-status.md) before making a trade-completion claim.
+**Coverage and progression:** This opening sequence introduces and practises all nine A1 content tasks. The [industry-evidence unit](../line-a/01-industry-evidence.md) supplies the dated public evidence and further activities for tasks 6, 8 and 9; its source register records publishers, retrieval dates and limits. Collect that work separately from the fictional A1-Q01–A1-Q18 practice. Check the current [competency status and technical-review record](../line-a/competency-status.md) before making a trade-completion claim.
 
 ## Prepare the room and materials
 
@@ -167,9 +167,9 @@ For the A1 occupational-content record, separately mark each of the nine tasks *
 
 ## Trade alignment and teaching resources
 
-Use the [ACCESS IS4S practitioner guide](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/skills-for-success/practitioner-guide.html) for teaching routines and individual evidence records, and the [Skills for Success map](../skills-map.md) for this workbook’s question-to-skill alignment. The [Line A teaching guide](../line-a/teaching-guide.html) supports the continuing six-unit sequence. Trade references are the [program outline](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/asphalt-paving-laydown-technician-program-outline-august-2016.pdf#page=22) and [program profile](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/sources/asphalt-paving-laydown-technician-program-profile-nov-2014.pdf#page=2).
+Use the ACCESS IS4S practitioner guide for teaching routines and individual evidence records, and the [Skills for Success map](../skills-map.md) for this workbook’s question-to-skill alignment. The [Line A teaching guide](../line-a/teaching-guide.html) supports the continuing six-unit sequence. Trade references are the program outline and program profile.
 
-The trade references below identify **PDF page and printed page**. Use the [public evidence register](https://github.com/GOSTROGIS/Business/blob/f3cb24c7a234ed78d839edd325d37f455ca3630f/curriculum/asphalt-paving/line-a/research/source-ledger.md) for the dated sources used in the continuing classroom units.
+The trade references below identify **PDF page and printed page**. Use the public evidence register for the dated sources used in the continuing classroom units.
 
 | Source | Exact location | Decision used here |
 |---|---|---|

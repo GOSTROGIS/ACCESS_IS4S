@@ -24,6 +24,6 @@ The instructor's mapping was checked against the supplied trade outline: A1 PDF 
 - Both PDF link sets were checked for temporary localhost addresses; none remained.
 - The learner, instructor and index pages were checked at **320, 390 and 1280 pixels**. All nine page/viewport cases had no document-width overflow, failed image loads or JavaScript errors. Every image had alternative text and every learner figure had its credit immediately beneath it.
 - Figure pages and the mobile paver figure were visually inspected for readable labels, complete crops and intact captions. A larger-image link and complete-source-page link accompany each picture; the portrait dimension image also has a text table.
-- All local links in the three generated reading/index pages resolved. The rebuilt ZIP passed CRC/path checks, and every packaged file was compared byte-for-byte with its repository counterpart.
+- All local links in the three generated reading/index pages resolved. The rebuilt ZIP passed CRC/path checks, and every packaged file was compared byte-for-byte with its original.
 
 The tests check faithful extraction, page rendering, navigation, calculations and authored answer consistency. They do not establish manufacturer approval, equipment applicability, external assessment validity or completed technical competence.
