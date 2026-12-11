@@ -142,7 +142,7 @@ def load():
         if lb:
             m['named'][d['rel']].append(lb)
             fig = FIG.get(lb.strip().lower())
-            if fig and fig not in {c['img'] for c in m['cards']}:
+            if fig and fig + '.svg' not in {c['img'] for c in m['cards']}:
                 m['cards'].append({'img': fig + '.svg', 'label': lb, 'src': '%s p.%d' % (nice(d['rel']), f['page'])})
     for t in stel['terms']:
         mid = STEL_BLOCK.get(t['block'])

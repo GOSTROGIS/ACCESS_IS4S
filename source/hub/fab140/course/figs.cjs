@@ -9,6 +9,7 @@ const path = require('path');
 const WELD = path.join(__dirname, '..', '..', 'weld143');
 const BASE = require(path.join(WELD, 'wm-draw.js'));
 const Q = require(path.join(WELD, 'decks', 'deck-figs.js'))(BASE);
+const TOOLS = require('./tools.cjs');
 
 const D = Math.PI / 180;
 const f = v => String(+(+v).toFixed(2));
@@ -127,6 +128,7 @@ const FIGS = {
   bridle: () => Q.qsling(k => ({ a: 30, lw: '', la: '', lt: ' ', note: '' })[k]),
   intermittent
 };
+for (const k of Object.keys(TOOLS)) if (typeof TOOLS[k] === 'function') FIGS[k] = TOOLS[k];
 
 /* course picture names → drawing; a name not listed here becomes text */
 const MATCH = [
@@ -140,13 +142,13 @@ const MATCH = [
   [/^fire triangle$/, 'fire-triangle'], [/^types of flame$/, 'flames'], [/^welding positions for butt joints$/, 'positions'], [/^isometric axes$/, 'iso-axes'],
   [/^three types of slings$/, 'hitches'], [/^(pair of choker hitches|double choker hitches)$/, 'choker'], [/^double basket hitch$/, 'basket'],
   [/^bridle hitches$/, 'bridle'], [/^intermittent welds$/, 'intermittent']
-];
+].concat(TOOLS.MATCH);
 const match = label => { const l = label.trim().toLowerCase(); const m = MATCH.find(r => r[0].test(l)); return m ? m[1] : null; };
 
 const STYLE = '<style>svg{--ink:#1A1512;--slate:#4A4E54;--red:#D2181F;--red-text:#B5141B;--gold:#FFBC00;--gold-tint:#FFF8E6;--line:#E5E0DA;--muted:#625D58;--bg:#F7F4F1;--surface:#FFFFFF;--font-body:Arial,Helvetica,sans-serif}' +
   '.wd-ln,.wd-leg{stroke:var(--ink);stroke-width:2.5;fill:none}.wd-ext{stroke:var(--muted);stroke-width:1}.wd-dim{stroke:var(--slate);stroke-width:1.2}.wd-cl{stroke:var(--red);stroke-width:1.5;stroke-dasharray:8 4 2 4}.wd-arc{stroke:var(--red-text);stroke-width:1.5;fill:none}' +
   '.wd-steel{fill:var(--slate);stroke:var(--ink);stroke-width:1}.wd-plate{fill:var(--gold);stroke:var(--ink);stroke-width:1}.wd-sheet{fill:var(--gold-tint);stroke:var(--ink);stroke-width:1.5}.wd-weld{fill:var(--red);stroke:var(--ink);stroke-width:1}.wd-hole{fill:var(--surface)}.wd-hook{fill:none;stroke:var(--ink);stroke-width:3}' +
-  '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-badm{fill:var(--red)}.wd-ink{fill:var(--ink);stroke:var(--ink);stroke-width:1}' +
+  '.wd-throat{stroke:var(--gold);stroke-width:3}.wd-band{fill:var(--gold-tint);stroke:var(--gold);stroke-width:2}.wd-badm{fill:var(--red)}.wd-pipe{fill:none;stroke:var(--slate);stroke-width:12;stroke-linecap:round;stroke-linejoin:round}.wd-ink{fill:var(--ink);stroke:var(--ink);stroke-width:1}' +
   '.wd-tx,.wd-dt{font:600 14px var(--font-body);fill:var(--ink)}.wd-dt{font-size:13px;fill:var(--red-text)}.wd-sm{font-size:12px;font-weight:400}.wd-big{font-size:16px;font-weight:700}.wd-on{fill:var(--surface)}</style>';
 
 /* a white card behind the drawing, the shared style inside it */
