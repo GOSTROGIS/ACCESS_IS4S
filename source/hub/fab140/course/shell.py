@@ -11,7 +11,7 @@ TEXT_GAMES = ALL_GAMES[2:]
 
 
 def page(title, crumb_href, crumb, body, eyebrow):
-    return build_guides.page(title, crumb_href, crumb, body, eyebrow, ('../study-guides/guide.css', 'course.css'), ' data-img="img/"', FOOT)
+    return build_guides.page(title, crumb_href, crumb, body, eyebrow, ('../study-guides/guide.css', 'course.css'), ' data-img="fig/"', FOOT)
 
 
 def terms(pairs, src):

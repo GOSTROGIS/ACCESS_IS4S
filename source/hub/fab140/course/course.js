@@ -3,7 +3,7 @@
 (function () {
   'use strict'
   var D = JSON.parse(document.getElementById('cd').textContent)
-  var IMG = document.body.getAttribute('data-img') || 'img/'
+  var IMG = document.body.getAttribute('data-img') || 'fig/'
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e }
   function shuffle(a) { a = a.slice(); a.forEach(function (_, i) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t }); return a }
   function pick(a, n) { return shuffle(a).slice(0, n) }
@@ -21,7 +21,7 @@
     return { body: body, score: s, fb: f }
   }
   function again(root, label, fn) { var b = el('button', 'g-btn g-next', label); b.type = 'button'; b.onclick = fn; root.appendChild(b); b.focus() }
-  function img(c) { var i = el('img', 'g-img'); i.src = IMG + c.img; i.alt = 'Picture from the course: which one is this?'; i.loading = 'lazy'; return i }
+  function img(c) { var i = el('img', 'g-img'); i.src = IMG + c.img; i.alt = 'Drawing: which one is this?'; i.loading = 'lazy'; return i }
 
   /* 1. Picture match: one picture, four names */
   function match(root) {
