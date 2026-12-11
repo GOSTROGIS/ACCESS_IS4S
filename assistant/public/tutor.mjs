@@ -7,7 +7,7 @@ const send = byId('send'), stop = byId('stop'), log = byId('conversation');
 const root = new URL('../../', import.meta.url);
 const lesson = new URL(location.href).searchParams.get('lesson');
 const history = [];
-let nextId = 0, active, worker, corpus, lastConversion = false;
+let nextId = 0, active, corpus, lastConversion = false;
 
 function bubble(label, text, role) {
   const box = document.createElement('section'), heading = document.createElement('h2');
@@ -50,42 +50,11 @@ function remember(question, answer) {
   if (history.length > 6) history.splice(0, 2);
 }
 
-function discardWorker() {
-  worker?.terminate();
-  worker = undefined;
-}
-
 function fail(message) {
   if (!active) return;
   active.body.textContent = message;
   input.value = active.question;
-  discardWorker();
   finish('You can edit your question and try again.');
-}
-
-function modelWorker() {
-  if (worker) return worker;
-  worker = new Worker(new URL('./worker.mjs?v=2', import.meta.url), {type: 'module'});
-  worker.onerror = () => fail('The language model could not start in this browser. Try a current browser with WebAssembly enabled.');
-  worker.onmessage = ({data}) => {
-    if (!active || data.id !== active.id) return;
-    if (data.type === 'progress') {
-      status.textContent = data.total && data.loaded < data.total ?
-        'Loading the language model… ' + Math.floor(100 * data.loaded / data.total) + '%' : 'Preparing your answer…';
-    } else if (data.type === 'token') {
-      active.body.append(document.createTextNode(data.text));
-      status.textContent = 'Writing the answer…';
-    } else if (data.type === 'done') {
-      if (!data.text?.trim()) return fail('The model returned an empty answer.');
-      active.body.textContent = data.text;
-      remember(active.question, data.text);
-      showSources(active.body, active.sources);
-      finish('Answer ready.');
-    } else if (data.type === 'error') {
-      fail(data.message || 'The model could not finish this answer.');
-    }
-  };
-  return worker;
 }
 
 async function lessons() {
@@ -137,15 +106,20 @@ form.addEventListener('submit', async event => {
       finish('Answer ready.');
       return;
     }
-    status.textContent = 'Loading the language model…';
-    modelWorker().postMessage({type: 'ask', id, question, sources: active.sources, history:previous});
+    const reply = active.sources.length ?
+      'These ACCESS lessons cover your question. Open one to read it.' :
+      'No ACCESS lesson matches that question. Try other words, or name the skill or topic.';
+    body.textContent = reply;
+    remember(question, reply);
+    showSources(body, active.sources);
+    if (active.sources.length) body.nextElementSibling.open = true;
+    finish('Answer ready.');
   } catch (error) {
     if (active?.id === id) fail(error.message || 'Could not open the assistant.');
   }
 });
 stop.addEventListener('click', () => {
   if (!active) return;
-  discardWorker();
   if (!active.body.textContent) active.body.textContent = 'Stopped.';
   input.value = active.question;
   finish('Stopped. You can edit your question and ask again.');
