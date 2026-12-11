@@ -112,7 +112,6 @@ form.addEventListener('submit', async event => {
     body.textContent = reply;
     remember(question, reply);
     showSources(body, active.sources);
-    if (active.sources.length) body.nextElementSibling.open = true;
     finish('Answer ready.');
   } catch (error) {
     if (active?.id === id) fail(error.message || 'Could not open the assistant.');

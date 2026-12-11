@@ -24,7 +24,7 @@ async function run() {
     const page = await context.newPage();
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(site.href);
-    await page.getByRole('link', {name:'AI assistant',exact:true}).click();
+    await page.getByRole('link', {name:'Learning guide',exact:true}).click();
     assert.equal(page.url(), new URL('assistant/public/', site).href);
     const input = page.getByLabel('Your question');
     const ask = page.getByRole('button', {name:'Ask',exact:true});
@@ -45,7 +45,7 @@ async function run() {
     assert.match(await submit('What about 3/8?'), /^3\/8 is 37\.5%\./);
     assert.match(await submit('What are 1/5 and 1/3 as percentages?'), /^1\/5 is 20%\.\n1\/3 is approximately 33\.3333%\./);
     assert.equal(requests.some(path => path.endsWith('.gguf')), false);
-    console.log('PASS exact learner question and follow-up, before downloading a language model');
+    console.log('PASS exact learner question and follow-up');
 
     const answer = await submit('What is the difference between gross pay and net pay?');
     assert.match(answer, /gross pay is .*before .*taken off/i);
@@ -55,19 +55,14 @@ async function run() {
     assert.ok(await link.isVisible(), 'retrieved the pay stub learner lesson');
     const source = await link.getAttribute('href');
     assert.equal(new URL(source).origin, site.origin);
-    const question = 'Our meeting is in Room 42 on Friday. Which room should I go to?';
-    await input.fill(question);
-    await ask.click();
-    await page.getByRole('button', {name:'Stop'}).click();
-    assert.equal(await input.inputValue(), question);
-    const generated = await submit(question);
-    assert.match(generated, /room 42\b/i);
-    assert.ok(requests.some(path => path.endsWith('.gguf')), 'fetched the real model');
+    const unmatched = await submit('zzqx qqzv');
+    assert.match(unmatched, /^No ACCESS lesson matches that question\./);
+    assert.equal(requests.some(path => path.endsWith('.gguf')), false);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
     assert.deepEqual(outside, []);
     assert.deepEqual(errors, []);
-    console.log('PASS cancellation, real CPU model answer, learner source, mobile width and same-origin requests');
-    console.log(JSON.stringify({answer,source,generated}));
+    console.log('PASS learner source, unmatched question, mobile width and same-origin requests');
+    console.log(JSON.stringify({answer,source,unmatched}));
   } finally { await browser.close(); }
 }
 run().catch(error => { console.error(error); process.exitCode = 1; });
