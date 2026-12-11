@@ -1,7 +1,9 @@
 'use strict';
 /* Builds the Welder Foundation Intake 143 daily math decks in the style of the Carpentry Intake 142 decks:
    programs/welding/intake-143/PowerPoint/Day-NN_YYYY-MM-DD_Week-N.pptx (PDFs are made from these with LibreOffice).
-   Every key sequence is played on the TI-30Xa engine first; every figure is drawn by wm-draw.js.
+   Every key sequence is played on the TI-30Xa engine first. Worked examples use the drawings in wm-draw.js; every recall, mistake,
+   guided, practice and check slide gets its own drawing from question-figs.cjs (drawn by deck-figs.js, never showing the answer).
+   Blocks whose lesson is marked noDeck (the practice quiz and the final quiz) get no slides, and a day with no other block gets no deck.
    Run from the repo root: node source/hub/weld143/decks/build-decks.cjs [dayNumber ...] */
 const fs = require('fs');
 const path = require('path');
@@ -10,8 +12,10 @@ const ROOT = path.resolve(__dirname, '../../../..');
 global.TI30 = require(path.join(ROOT, 'source/calc2/ti30.js'));
 const { SCHEDULE, LESSONS } = require('./lessons.cjs');
 const { renderFigs, key: figKey } = require('./render-figs.cjs');
+require('./question-figs.cjs')(LESSONS);
 const OUT = path.join(ROOT, 'programs/welding/intake-143/PowerPoint');
-const LOGO = (() => { const f = '/tmp/weld-deck-logo.png'; if (!fs.existsSync(f)) require('child_process').execFileSync('python3', ['-c', "from PIL import Image;i=Image.open('" + path.join(ROOT, 'brand/is4s-badge-1024.png') + "');i.thumbnail((180,180));i.save('" + f + "',optimize=True)"]); return f; })();
+const TMP = process.env.WELD_TMP || require('os').tmpdir();
+const LOGO = (() => { const f = path.join(TMP, 'weld-deck-logo.png'); if (!fs.existsSync(f)) require('child_process').execFileSync('python3', ['-c', "from PIL import Image;i=Image.open('" + path.join(ROOT, 'brand/is4s-badge-1024.png') + "');i.thumbnail((180,180));i.save('" + f + "',optimize=True)"]); return f; })();
 
 const C = { dark: '111218', light: 'F7F8FC', white: 'FFFFFF', red: 'D2181F', deep: '940010', gold: 'FFBC00', slate: '4A4E54', line: 'D9DCE3', muted: '5B6068', panel: '2A1418' };
 const W = 13.333, H = 7.5, M = 0.45;
@@ -110,8 +114,10 @@ function blockSlides(pres, ctx, blk, L, figs) {
 
   /* RECALL */
   s = add('RECALL', 'Recall and reconnect');
-  panel(pres, s, M, 1.55, 12.4, 1.9, L.recall.q, { size: 26, valign: 'middle' });
-  gold(pres, s, M, 3.7, 12.4, 0.8, 'Answer on your own first. Then explain your method to the person beside you.', 16);
+  const rf = fig(L.recall.fig), rw = rf ? 7.4 : 12.4;
+  panel(pres, s, M, 1.55, rw, 1.9, L.recall.q, { size: 26, valign: 'middle' });
+  gold(pres, s, M, 3.7, rw, 0.8, 'Answer on your own first. Then explain your method to the person beside you.', 16);
+  if (rf) { card(pres, s, 8.1, 1.55, 4.8, 2.95); picture(s, rf, 8.2, 1.63, 4.6, 2.79, 'Drawing for the recall question'); }
   numbered(pres, s, L.teach.map(t => 'Today: ' + t[0]).concat(['Then practise and check on your own']), M, 4.75, 12.4, 1.75, 3);
   s.addNotes('Recall (5 min). Answer: ' + L.recall.a);
 
@@ -135,10 +141,12 @@ function blockSlides(pres, ctx, blk, L, figs) {
 
   /* MISTAKE */
   s = add('TEACH', 'Spot the mistake. Explain the correction.');
-  panel(pres, s, M, 1.55, 12.4, 2.0, L.mistake.q, { size: 22, valign: 'middle' });
-  s.addText('Discuss the method before showing the correction.', { x: M, y: 3.7, w: 12, h: 0.35, fontFace: 'Arial', fontSize: 14, color: C.muted, margin: 0, isTextBox: true });
-  card(pres, s, M, 4.15, 12.4, 2.2);
-  s.addText([{ text: 'Correction\n', options: { bold: true, color: C.red, fontSize: 14 } }, { text: L.mistake.a, options: { bold: true } }], { x: M + 0.25, y: 4.3, w: 11.9, h: 1.9, fontFace: 'Arial', fontSize: 20, color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
+  const mf = fig(L.mistake.fig), mw = mf ? 7.4 : 12.4;
+  panel(pres, s, M, 1.55, mw, 2.0, L.mistake.q, { size: mf ? 20 : 22, valign: 'middle' });
+  s.addText('Discuss the method before showing the correction.', { x: M, y: 3.7, w: mw - 0.4, h: 0.35, fontFace: 'Arial', fontSize: 14, color: C.muted, margin: 0, isTextBox: true });
+  card(pres, s, M, 4.15, mw, 2.2);
+  s.addText([{ text: 'Correction\n', options: { bold: true, color: C.red, fontSize: 14 } }, { text: L.mistake.a, options: { bold: true } }], { x: M + 0.25, y: 4.3, w: mw - 0.5, h: 1.9, fontFace: 'Arial', fontSize: mf ? 18 : 20, color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
+  if (mf) { card(pres, s, 8.1, 1.55, 4.8, 4.8); picture(s, mf, 8.2, 1.65, 4.6, 4.6, 'Drawing for the mistake'); }
   s.addNotes('Spot the mistake. Let the pairs find it before revealing. ' + L.mistake.a);
 
   /* TOGETHER */
@@ -147,7 +155,7 @@ function blockSlides(pres, ctx, blk, L, figs) {
   gold(pres, s, M, 4.2, 12.4, 0.9, 'Estimate first. If the calculator answer is far from the estimate, find out why before moving on.', 16);
   s.addNotes('Together (15 min). Circulate. Ask each pair for their estimate first.');
   s = add('TOGETHER', 'Guided practice');
-  const tfig = fig(L.together.fig);
+  const afig = fig(L.together.fig), tfig = fig(L.together.qfig) || afig; /* guided slide: the question drawing; compare slide: the answer drawing */
   card(pres, s, M, 1.55, tfig ? 6.4 : 12.4, 4.9);
   s.addText(L.together.q, { x: M + 0.25, y: 1.75, w: (tfig ? 6.4 : 12.4) - 0.5, h: 3.0, fontFace: 'Arial', fontSize: 24, color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
   s.addText('Work with a partner. Take turns explaining the next step.', { x: M + 0.25, y: 5.8, w: 6, h: 0.4, fontFace: 'Arial', fontSize: 13, color: C.muted, margin: 0, isTextBox: true });
@@ -156,9 +164,11 @@ function blockSlides(pres, ctx, blk, L, figs) {
   s = add('TOGETHER', 'Compare your method');
   card(pres, s, M, 1.55, 12.4, 1.4);
   s.addText(L.together.q, { x: M + 0.25, y: 1.65, w: 11.9, h: 1.2, fontFace: 'Arial', fontSize: 20, color: C.dark, valign: 'middle', fit: 'shrink', margin: 0, isTextBox: true });
-  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y: 3.2, w: 12.4, h: 3.1, rectRadius: 0.1, fill: { color: C.gold }, line: { color: C.gold } });
-  s.addText([{ text: 'CHECK TOGETHER\n', options: { fontSize: 12, bold: true } }, { text: L.together.a, options: { fontSize: 26, bold: true } }], { x: M + 0.25, y: 3.3, w: 11.9, h: 1.4, fontFace: 'Arial', color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
-  if (L.together.k) keycaps(pres, s, L.together.k, L.together.v, M + 0.25, 4.85, 11.9, true);
+  const cfig = afig || tfig, gw = cfig ? 7.4 : 12.4;
+  s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: M, y: 3.2, w: gw, h: 3.1, rectRadius: 0.1, fill: { color: C.gold }, line: { color: C.gold } });
+  s.addText([{ text: 'CHECK TOGETHER\n', options: { fontSize: 12, bold: true } }, { text: L.together.a, options: { fontSize: cfig ? 22 : 26, bold: true } }], { x: M + 0.25, y: 3.3, w: gw - 0.5, h: 1.4, fontFace: 'Arial', color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
+  if (L.together.k) keycaps(pres, s, L.together.k, L.together.v, M + 0.25, 4.85, gw - 0.5, true);
+  if (cfig) { card(pres, s, 8.1, 3.2, 4.8, 3.1); picture(s, cfig, 8.2, 3.28, 4.6, 2.94, 'Drawing for the guided question'); }
   s.addNotes('Compare. ' + L.together.a + (L.together.k ? '. Keys: ' + L.together.k : ''));
 
   /* PRACTISE */
@@ -174,9 +184,10 @@ function blockSlides(pres, ctx, blk, L, figs) {
   s.addNotes('Learners open the unit page and the hub from the footer links.');
   L.practise.forEach((q, i) => {
     s = add('PRACTISE', 'Practise  |  Q' + (i + 1));
-    card(pres, s, M, 1.55, wf ? 7.4 : 12.4, 4.0);
-    if (wf) { card(pres, s, 8.1, 1.55, 4.8, 4.0); picture(s, wf, 8.2, 1.65, 4.6, 3.45, 'Model from the worked example'); s.addText('Model: the worked example', { x: 8.2, y: 5.15, w: 4.6, h: 0.3, fontFace: 'Arial', fontSize: 11, color: C.muted, align: 'center', margin: 0, isTextBox: true }); }
-    s.addText(q.q, { x: M + 0.3, y: 1.8, w: (wf ? 7.4 : 12.4) - 0.6, h: 3.5, fontFace: 'Arial', fontSize: 28, color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
+    const pf = fig(q.fig); /* each question has its own drawing: what is given, with the unknown marked ? */
+    card(pres, s, M, 1.55, pf ? 7.4 : 12.4, 4.0);
+    if (pf) { card(pres, s, 8.1, 1.55, 4.8, 4.0); picture(s, pf, 8.2, 1.65, 4.6, 3.8, 'Drawing for practice question ' + (i + 1)); }
+    s.addText(q.q, { x: M + 0.3, y: 1.8, w: (pf ? 7.4 : 12.4) - 0.6, h: 3.5, fontFace: 'Arial', fontSize: 28, color: C.dark, valign: 'top', fit: 'shrink', margin: 0, isTextBox: true });
     s.addText('Write the operation, working and units before checking.', { x: M, y: 5.75, w: 12, h: 0.35, fontFace: 'Arial', fontSize: 13, color: C.muted, margin: 0, isTextBox: true });
     s.addNotes('Answer: ' + q.a + (q.k ? '. Keys: ' + q.k + ' shows ' + show(q.v) : ''));
   });
@@ -188,8 +199,10 @@ function blockSlides(pres, ctx, blk, L, figs) {
   s.addNotes('Check (10 min). Collect or self-mark with the answers in the notes.');
   L.check.forEach((q, i) => {
     s = add('CHECK', 'Independent check  |  Q' + (i + 1));
-    card(pres, s, M, 1.55, 12.4, 4.0);
-    s.addText(q.q, { x: M + 0.3, y: 1.8, w: 11.8, h: 3.5, fontFace: 'Arial', fontSize: 28, color: C.dark, valign: 'middle', fit: 'shrink', margin: 0, isTextBox: true });
+    const kf = fig(q.fig);
+    card(pres, s, M, 1.55, kf ? 7.4 : 12.4, 4.0);
+    if (kf) { card(pres, s, 8.1, 1.55, 4.8, 4.0); picture(s, kf, 8.2, 1.65, 4.6, 3.8, 'Drawing for check question ' + (i + 1)); }
+    s.addText(q.q, { x: M + 0.3, y: 1.8, w: (kf ? 7.4 : 12.4) - 0.6, h: 3.5, fontFace: 'Arial', fontSize: 28, color: C.dark, valign: 'middle', fit: 'shrink', margin: 0, isTextBox: true });
     s.addText('Answer independently. Keep worked solutions closed.', { x: M, y: 5.75, w: 12, h: 0.35, fontFace: 'Arial', fontSize: 13, color: C.muted, margin: 0, isTextBox: true });
     s.addNotes('Answer: ' + q.a + (q.k ? '. Keys: ' + q.k + ' shows ' + show(q.v) : ''));
   });
@@ -204,7 +217,8 @@ function blockSlides(pres, ctx, blk, L, figs) {
 
 /* ---------- a whole day ---------- */
 async function buildDay(dayNo, row, figs) {
-  const [date, week, blocks] = row;
+  const [date, week, all] = row;
+  const blocks = all.filter(b => !LESSONS[b[3]].noDeck), skipped = all.filter(b => LESSONS[b[3]].noDeck); /* quizzes get no slides */
   const d = new Date(date + 'T12:00:00Z'), dow = DAYS[d.getUTCDay()], long = MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear();
   const dd = String(dayNo).padStart(2, '0'), name = 'Day-' + dd + '_' + date + '_Week-' + week;
   const pres = new pptxgen();
@@ -251,13 +265,16 @@ async function buildDay(dayNo, row, figs) {
     s.addTable(rows, { x: x + 0.2, y: 2.6, w: cw - 0.4, colW: [(cw - 0.4) * 0.5, (cw - 0.4) * 0.35, (cw - 0.4) * 0.15], fontFace: 'Arial', color: C.dark, border: { type: 'solid', pt: 0.5, color: C.line }, rowH: 0.36 });
     s.addText(b[2] + '  •  ' + (UNITNAME[L.unit] || ''), { x: x + 0.2, y: 5.75, w: cw - 0.4, h: 0.3, fontFace: 'Arial', fontSize: 10, color: C.muted, margin: 0, isTextBox: true });
   });
-  if (blocks.length > 1) gold(pres, s, M, 6.35, 12.4, 0.45, 'Break: ' + range(mins(blocks[0][1]), mins(blocks[1][0])) + '  •  ' + (mins(blocks[1][0]) - mins(blocks[0][1])) + ' minutes  •  excluded from teaching time', 12);
+  const off = skipped.map(b => LESSONS[b[3]].title + ' ' + range(mins(b[0]), mins(b[1])) + ': not in this deck').join('  •  ');
+  if (blocks.length > 1) gold(pres, s, M, 6.35, 12.4, 0.45, 'Break: ' + range(mins(blocks[0][1]), mins(blocks[1][0])) + '  •  ' + (mins(blocks[1][0]) - mins(blocks[0][1])) + ' minutes  •  excluded from teaching time' + (off ? '  •  ' + off : ''), 12);
+  else if (off) gold(pres, s, M, 6.35, 12.4, 0.45, off, 12);
   s.addNotes('Timetable for the math blocks today.');
 
   blocks.forEach((b, i) => {
     const L = lessons[i], blk = { id: b.id, start: mins(b[0]), end: mins(b[1]) };
     blk.id = b.lid;
     if (L.quiz) return quizSlides(pres, ctx, blk, L);
+    pres.addSection({ title: b.lid + ' ' + L.title });
     blockSlides(pres, ctx, blk, L, figs);
     if (i < blocks.length - 1) {
       const s2 = pres.addSlide({ sectionTitle: b.lid + ' ' + L.title }); ctx.n++;
@@ -298,19 +315,25 @@ async function main() {
   SCHEDULE.forEach(row => row[2].forEach(b => { weekCount[row[1]] = (weekCount[row[1]] || 0) + 1; b.lid = 'W' + String(row[1]).padStart(2, '0') + '-L' + String(weekCount[row[1]]).padStart(2, '0'); if (!LESSONS[b[3]]) throw new Error('no lesson ' + b[3]); }));
   let nk = 0; const specs = [];
   Object.entries(LESSONS).forEach(([id, L]) => {
-    [L.worked, L.together].concat(L.practise || [], L.check || [], L.quiz || []).forEach(x => { if (x && x.k) { checkKeys(x.k, x.v, id); nk++; } if (x && x.fig) specs.push(x.fig); });
+    [L.worked, L.together, L.recall, L.mistake].concat(L.practise || [], L.check || [], L.quiz || []).forEach(x => { if (x && x.k) { checkKeys(x.k, x.v, id); nk++; } if (x && x.fig) specs.push(x.fig); if (x && x.qfig) specs.push(x.qfig); });
   });
-  const figs = await renderFigs(specs, '/tmp/weld-deck-figs');
+  const figs = await renderFigs(specs, path.join(TMP, 'weld-deck-figs'));
   fs.mkdirSync(OUT, { recursive: true });
   const made = [];
-  for (let i = 0; i < SCHEDULE.length; i++) if (!only.length || only.includes(i + 1)) made.push(await buildDay(i + 1, SCHEDULE[i], figs));
+  const DECKS = SCHEDULE.filter(row => row[2].some(b => !LESSONS[b[3]].noDeck)); /* a day with only a quiz has no deck */
+  for (let i = 0; i < DECKS.length; i++) if (!only.length || only.includes(i + 1)) made.push(await buildDay(i + 1, DECKS[i], figs));
   made.forEach(m => console.log(m.name, m.slides, 'slides'));
+  /* remove decks that are no longer on the list (PowerPoint and PDF) */
+  const keep = new Set(DECKS.map((row, i) => 'Day-' + String(i + 1).padStart(2, '0') + '_' + row[0] + '_Week-' + row[1]));
+  [OUT, path.join(ROOT, 'programs/welding/intake-143/PDF')].forEach(dir => { if (fs.existsSync(dir)) fs.readdirSync(dir).forEach(f => { if (/^Day-\d\d_/.test(f) && !keep.has(f.replace(/\.(pptx|pdf)$/, ''))) { fs.unlinkSync(path.join(dir, f)); console.log('removed', f); } }); });
   /* the deck list on the Intake 143 page, between markers */
   const idx = path.join(ROOT, 'programs/welding/intake-143/index.html');
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-  const list = SCHEDULE.map((row, i) => { const nm = 'Day-' + String(i + 1).padStart(2, '0') + '_' + row[0] + '_Week-' + row[1];
-    return '<li><span class="day">Day ' + String(i + 1).padStart(2, '0') + ' · ' + row[0] + '</span><span class="topic">' + esc(row[2].map(b => LESSONS[b[3]].title).join(' · ')) + '</span><span class="get"><a href="PDF/' + nm + '.pdf">PDF</a><a href="PowerPoint/' + nm + '.pptx">PowerPoint</a></span></li>'; }).join('');
-  const sec = '<!-- decks:start --><section id="decks"><h2>Daily math decks</h2><p>One deck for each day with math on the Intake 143 timetable, 28 January to 16 March 2027: every math and calculation-practice block, timed like the Carpentry decks (start, recall, teach, together, practise, check, wrap up), with drawings, the TI-30Xa keys and the answers in the speaker notes. The order follows the Carpentry intake: number, fractions, units and formulas first, then measurement and weight, with angles, Pythagoras and trig in week 6, ahead of fillet throats, pipe offsets and sling angles. Day ' + String(SCHEDULE.length).padStart(2, '0') + ' is the final math quiz.</p><ol class="decks">' + list + '</ol></section><!-- decks:end -->';
+  const list = DECKS.map((row, i) => { const nm = 'Day-' + String(i + 1).padStart(2, '0') + '_' + row[0] + '_Week-' + row[1];
+    return '<li><span class="day">Day ' + String(i + 1).padStart(2, '0') + ' · ' + row[0] + '</span><span class="topic">' + esc(row[2].filter(b => !LESSONS[b[3]].noDeck).map(b => LESSONS[b[3]].title).join(' · ')) + '</span><span class="get"><a href="PDF/' + nm + '.pdf">PDF</a><a href="PowerPoint/' + nm + '.pptx">PowerPoint</a></span></li>'; }).join('');
+  const first = new Date(DECKS[0][0] + 'T12:00:00Z'), last = new Date(DECKS[DECKS.length - 1][0] + 'T12:00:00Z'), dm = d => d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()];
+  const quizzes = SCHEDULE.map(row => row[2].filter(b => LESSONS[b[3]].noDeck).map(b => { const d = new Date(row[0] + 'T12:00:00Z'); return LESSONS[b[3]].title.toLowerCase() + ' on ' + dm(d); })).reduce((a, b) => a.concat(b), []);
+  const sec = '<!-- decks:start --><section id="decks"><h2>Daily math decks</h2><p>' + DECKS.length + ' decks, one for each day with a math lesson on the Intake 143 timetable, ' + dm(first) + ' to ' + dm(last) + ' ' + last.getUTCFullYear() + '. Every block is timed like the Carpentry decks (start, recall, teach, together, practise, check, wrap up). Each recall, mistake, practice and check slide has its own drawing, with the unknown marked “?”. The TI-30Xa keys and the answers are in the speaker notes.</p><p>The order mirrors the Carpentry intake with welding examples: whole numbers and the calculator first, then fractions, decimals, percent, units, ratio, scale and formulas, then perimeter, area, volume and weight. Angles and Pythagoras come in week 5 and trig in week 6, ahead of bevels, fillet throats, pipe offsets and sling angles.' + (quizzes.length ? ' The ' + quizzes.join(' and the ') + ' are not slide decks.' : '') + '</p><ol class="decks">' + list + '</ol></section><!-- decks:end -->';
   let html = fs.readFileSync(idx, 'utf8');
   html = /<!-- decks:start -->[\s\S]*<!-- decks:end -->/.test(html) ? html.replace(/<!-- decks:start -->[\s\S]*<!-- decks:end -->/, sec) : html.replace('<section id="lines">', sec + '<section id="lines">');
   fs.writeFileSync(idx, html);

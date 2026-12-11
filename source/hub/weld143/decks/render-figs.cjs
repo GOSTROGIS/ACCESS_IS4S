@@ -5,7 +5,8 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '../../../..');
-const FIGS = require('../wm-draw.js');
+const BASE = require('../wm-draw.js');
+const FIGS = Object.assign({}, BASE, require('./deck-figs.js')(BASE)); /* worked-example drawings plus the question drawings */
 
 async function renderFigs(specs, outDir) {
   const { chromium } = require('playwright');
@@ -21,6 +22,7 @@ async function renderFigs(specs, outDir) {
     if (out.has(key)) continue;
     if (!FIGS[name]) throw new Error('no figure ' + name);
     const svg = FIGS[name](k => params[k] === undefined ? 0 : params[k]);
+    if (!svg || svg.indexOf('<svg') !== 0) throw new Error('figure ' + key + ' drew nothing');
     if (/NaN|undefined/.test(svg)) throw new Error('figure ' + key + ' has NaN');
     const file = path.join(outDir, name + '-' + crypto.createHash('md5').update(key).digest('hex').slice(0, 10) + '.png');
     await page.setContent('<!doctype html><html><head><style>' + site + css + 'body{margin:0;background:tokens.surface}.wd-svg svg{margin:0;border-radius:0;width:1040px}</style></head><body><div class="wd-svg">' + svg + '</div></body></html>');

@@ -1,5 +1,9 @@
 'use strict';
-/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks). Sequence follows the carpentry intake arc (number, units, measurement, formulas, then angles, Pythagoras and trig late) and SkilledTradesBC Welder A3, A8, I1 and I4; units are numbered in teaching order and rigging comes after weight, angles and trig.
+/* Welder Foundation Intake 143: the daily math decks (timetable as updated 2026-12-04: 29 days, 54 blocks; 28 days and 52 blocks have a deck).
+   The order mirrors the Carpentry Intake 142 decks: whole numbers first, then the calculator, BEDMAS, squares and roots, fractions, decimals,
+   percent, units, ratio, scale, formulas, perimeter, area and volume, and only then angles, Pythagoras and trig. No block uses Pythagoras or trig
+   before the block that teaches it. Welding content follows SkilledTradesBC Welder A3, A8, I1 and I4; rigging comes after weight, angles and trig.
+   Quizzes are not slide decks: the practice quiz (mixD) and the final math quiz (final) stay on the timetable below, marked noDeck.
    SCHEDULE is the math and calculation-practice blocks from the Intake 143 timetable (25 Jan to 19 Mar 2027).
    LESSONS holds one entry per block. Every key sequence (k) is played on the TI-30Xa engine by the builder and must
    show v. Answers to practice and check questions go in the speaker notes, as in the Intake 142 decks.
@@ -9,7 +13,7 @@ const r = (x, dp) => +(+x).toFixed(dp === undefined ? 2 : dp);
 
 /* day: [date, week, [ [start, end, kind, lessonId], ... ] ]  kind: Math | Calculation Practice | Quiz */
 const SCHEDULE = [
-  ['2027-01-28', 1, [['9:00 AM', '10:15 AM', 'Calculation Practice', 'calc'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'whole']]],
+  ['2027-01-28', 1, [['9:00 AM', '10:15 AM', 'Calculation Practice', 'whole'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'calc']]],
   ['2027-01-29', 1, [['9:00 AM', '10:15 AM', 'Math', 'estim'], ['10:30 AM', '12:00 PM', 'Calculation Practice', 'order']]],
   ['2027-02-01', 2, [['12:45 PM', '2:00 PM', 'Math', 'roots'], ['2:15 PM', '3:30 PM', 'Math', 'frac']]],
   ['2027-02-02', 2, [['12:45 PM', '2:00 PM', 'Math', 'fracadd'], ['2:15 PM', '3:30 PM', 'Math', 'fracmul']]],
@@ -24,12 +28,12 @@ const SCHEDULE = [
   ['2027-02-17', 4, [['12:45 PM', '2:00 PM', 'Math', 'deposit'], ['2:15 PM', '3:30 PM', 'Math', 'heat']]],
   ['2027-02-19', 4, [['9:00 AM', '10:15 AM', 'Math', 'wps']]],
   ['2027-02-22', 5, [['12:45 PM', '2:00 PM', 'Math', 'chain'], ['2:15 PM', '3:30 PM', 'Math', 'tol']]],
-  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'pan'], ['2:15 PM', '3:30 PM', 'Math', 'symread']]],
-  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'symint'], ['2:15 PM', '3:30 PM', 'Math', 'angles']]],
-  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'bevel']]],
-  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'gauge']]],
-  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'pyth'], ['2:15 PM', '3:30 PM', 'Math', 'cons']]],
-  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'trig'], ['2:15 PM', '3:30 PM', 'Math', 'fillet']]],
+  ['2027-02-23', 5, [['12:45 PM', '2:00 PM', 'Math', 'symread'], ['2:15 PM', '3:30 PM', 'Math', 'symint']]],
+  ['2027-02-24', 5, [['12:45 PM', '2:00 PM', 'Math', 'angles'], ['2:15 PM', '3:30 PM', 'Math', 'pyth']]],
+  ['2027-02-25', 5, [['2:15 PM', '3:30 PM', 'Math', 'cons']]],
+  ['2027-02-26', 5, [['10:30 AM', '12:00 PM', 'Math', 'pan']]],
+  ['2027-03-01', 6, [['12:45 PM', '2:00 PM', 'Math', 'trig'], ['2:15 PM', '3:30 PM', 'Math', 'bevel']]],
+  ['2027-03-02', 6, [['12:45 PM', '2:00 PM', 'Math', 'gauge'], ['2:15 PM', '3:30 PM', 'Math', 'fillet']]],
   ['2027-03-03', 6, [['12:45 PM', '2:00 PM', 'Math', 'symgroove'], ['2:15 PM', '3:30 PM', 'Math', 'offset']]],
   ['2027-03-04', 6, [['12:45 PM', '2:00 PM', 'Math', 'cg'], ['2:15 PM', '3:30 PM', 'Math', 'sling']]],
   ['2027-03-05', 6, [['12:45 PM', '2:00 PM', 'Math', 'lift'], ['2:15 PM', '3:30 PM', 'Math', 'takeoff']]],
@@ -51,11 +55,11 @@ const LESSONS = {
     recall: { q: 'Without a calculator: 48 rods a box, 6 boxes. About how many rods?', a: '48 × 6 = 288. Estimate 50 × 6 = 300, so about 300.' },
     teach: [['Order of operations', ['Brackets first, then powers and roots.', 'Then × and ÷, left to right.', 'Then + and −, left to right.', 'The TI-30Xa follows this order; key it as written.']],
       ['Check every answer', ['Estimate first with round numbers.', 'Reverse it: undo × with ÷, x² with √.', 'Read the display back against the question.', 'Write the unit beside the number.']]],
-    worked: { title: 'Brackets change the answer', lines: ['3 + 4 × 5 = 23   (× first)', '(3 + 4) × 5 = 35   (brackets first)', '23² = 529, and √529 = 23'], k: '( 3 + 4 ) × 5 =', v: 35, fig: ['tri', { a: 1.2, b: 1.6 }] },
+    worked: { title: 'Brackets change the answer', lines: ['3 + 4 × 5 = 23   (× first)', '(3 + 4) × 5 = 35   (brackets first)', '23² = 529, and √529 = 23'], k: '( 3 + 4 ) × 5 =', v: 35, fig: ['square', { s: 23 }] },
     mistake: { q: 'A learner keys 120 − 20 ÷ 4 and expects 25. The calculator shows 115. Who is right?', a: 'The calculator. ÷ comes before −: 20 ÷ 4 = 5, 120 − 5 = 115. For 25, key ( 120 − 20 ) ÷ 4.' },
-    together: { q: 'A frame is 1.2 m by 1.6 m. Key √(1.2² + 1.6²) to find its diagonal.', a: '2 m. Keys: 1.2 x² + 1.6 x² = √', k: '1.2 x² + 1.6 x² = √', v: 2 },
+    together: { q: 'The crib has 6 boxes of 48 rods. 15 rods are signed out. Key 6 × 48 − 15 to find how many are left.', a: '273 rods. × first: 288, then − 15. Keys: 6 × 48 − 15 =', k: '6 × 48 − 15 =', v: 273 },
     practise: [{ q: 'Work 250 − 3 × 45.', a: '250 − 135 = 115', k: '250 − 3 × 45 =', v: 115 }, { q: 'Work (250 − 3) × 45.', a: '247 × 45 = 11 115', k: '( 250 − 3 ) × 45 =', v: 11115 }, { q: 'Square 14, then take the root of the answer.', a: '196, then 14', k: '14 x²', v: 196 }],
-    check: [{ q: 'Work 36 + 64 ÷ 8.', a: '36 + 8 = 44', k: '36 + 64 ÷ 8 =', v: 44 }, { q: 'Work √(3² + 4²).', a: '5', k: '3 x² + 4 x² = √', v: 5 }] },
+    check: [{ q: 'Work 36 + 64 ÷ 8.', a: '36 + 8 = 44', k: '36 + 64 ÷ 8 =', v: 44 }, { q: 'Work √(4 × 9). Work the bracket first, then take the root.', a: '6', k: '4 × 9 = √', v: 6 }] },
   whole: { unit: 1, title: 'Whole numbers and estimating in the shop', hub: 'basics', page: 'math-curriculum.html#u1',
     goal: 'Add, subtract, multiply and divide whole numbers for counts and lengths, and estimate before keying.',
     recall: { q: 'What is 6 × 45?', a: '270' },
@@ -74,7 +78,7 @@ const LESSONS = {
     worked: { title: 'A size on both scales', lines: ['2 3/8″ = 2 + 3 ÷ 8 = 2.375″', '2.375 × 25.4 = 60.33 mm', 'On the tape: 2″ and 6 sixteenths (6/16 = 3/8)'], k: '2 + 3 ÷ 8 =', v: 2.375, fig: ['tape', { in: 2.375 }] },
     mistake: { q: 'A learner reads 10 sixteenths past 3″ and writes 3 10/16″. Is it finished?', a: 'Reduce it: 10/16 = 5/8, so 3 5/8″.' },
     together: { q: 'Mark 4 11/16″ on the rule. What is it in millimetres?', a: '4.6875 × 25.4 = 119.06 mm', k: '( 4 + 11 ÷ 16 ) × 25.4 =', v: (4 + 11 / 16) * 25.4, fig: ['tape', { in: 4.6875 }] },
-    practise: [{ q: 'Reduce 12/16.', a: '3/4' }, { q: 'Change 1 7/8″ to a decimal.', a: '1.875″', k: '1 + 7 ÷ 8 =', v: 1.875 }, { q: 'How many mm is 5/16″?', a: '7.94 mm', k: '5 ÷ 16 × 25.4 =', v: 5 / 16 * 25.4 }],
+    practise: [{ q: 'Reduce 12/16.', a: '3/4' }, { q: 'Change 1 7/8″ to a decimal.', a: '1.875″', k: '1 + 7 ÷ 8 =', v: 1.875 }, { q: 'How many mm is 5/16″?', a: '7.94 mm', k: '5 ÷ 16 × 25.4 =', v: 5 / 16 * 25.4 }, { q: 'Round 2.6875″ to the nearest 1/8″.', a: '2 3/4″ (0.6875 × 8 = 5.5 eighths, exactly halfway: round up to 6/8 = 3/4)', k: '.6875 × 8 =', v: 5.5 }],
     check: [{ q: 'Reduce 14/16.', a: '7/8' }, { q: 'Change 3 1/4″ to millimetres.', a: '82.55 mm', k: '3.25 × 25.4 =', v: 82.55 }] },
   fracadd: { unit: 1, title: 'Adding and subtracting fractional sizes', hub: 'measure', page: 'math-curriculum.html#u1',
     goal: 'Add and subtract fractional sizes off a drawing, by hand and on the calculator.',
@@ -151,7 +155,7 @@ const LESSONS = {
     recall: { q: 'Area of a 2 m × 3 m plate?', a: '6 m²' },
     teach: [['Perimeter', ['Distance around the edge.', 'Rectangle: 2 × (L + W).', 'Circle: π × D.', 'Perimeter tells you the length of weld or cut.']],
       ['Area', ['Rectangle: L × W.', 'Triangle: base × height ÷ 2.', 'Circle: π × r².', 'mm² ÷ 1 000 000 = m².']]],
-    worked: { title: 'A gusset 300 × 200 mm right triangle', lines: ['Area = 300 × 200 ÷ 2 = 30 000 mm²', '= 0.03 m²', 'Long edge √(300² + 200²) = 360.6 mm'], k: '300 × 200 ÷ 2 =', v: 30000, fig: ['tri', { a: 200, b: 300 }] },
+    worked: { title: 'A gusset 300 × 200 mm right triangle', lines: ['Area = 300 × 200 ÷ 2 = 30 000 mm²', '= 0.03 m²', 'Check: it is half of a 300 × 200 rectangle (60 000 mm²)'], k: '300 × 200 ÷ 2 =', v: 30000, fig: ['qtri', { a: 200, b: 300, la: '200', lb: '300', note: 'Area = 300 × 200 ÷ 2 = 30 000 mm²' }] },
     mistake: { q: 'A learner finds the area of a 600 mm diameter disc as π × 600² . What is wrong?', a: 'Use the radius: π × 300² = 282 743 mm².' },
     together: { q: 'Perimeter and area of a plate 1200 × 800 mm.', a: 'P = 4000 mm; A = 960 000 mm² = 0.96 m²', k: '1.2 × .8 =', v: 0.96, fig: ['plate', { t: 10, w: 800, l: 1200 }] },
     practise: [{ q: 'Circumference of a 168.3 mm pipe (weld length round it)', a: '528.7 mm', k: 'π × 168.3 =', v: Math.PI * 168.3 }, { q: 'Area of a 400 mm disc in m²', a: '0.1257 m²', k: 'π × .2 x² =', v: Math.PI * 0.04 }],
@@ -173,7 +177,7 @@ const LESSONS = {
       ['Bar', ['Round: kg/m = 0.006165 × D².', 'Same as D² ÷ 162.', 'Flat: width × thickness × length × 7850.', 'Weigh the length you actually cut.']]],
     worked: { title: 'PL 12 × 200 × 450', lines: ['0.2 × 0.45 = 0.09 m²', '0.09 × 12 × 7.85 = 8.478 kg'], k: '.2 × .45 × 12 × 7.85 =', v: 8.478, fig: ['plate', { t: 12, w: 200, l: 450 }] },
     mistake: { q: 'A base plate 300 × 300 × 20 is worked as 300 × 300 × 20 × 7850. What is wrong?', a: 'Sizes are in mm. 0.3 × 0.3 × 0.02 × 7850 = 14.13 kg.' },
-    together: { q: 'A 25 mm round bar 6 m long. Weight?', a: '23.1 kg', k: '25 x² × .006165 × 6 =', v: 625 * 0.006165 * 6, fig: ['shape', { shape: 'PL', len: 1 }] },
+    together: { q: 'A 25 mm round bar 6 m long. Weight?', a: '23.1 kg', k: '25 x² × .006165 × 6 =', v: 625 * 0.006165 * 6, fig: ['qcyl', { ld: '25 mm', ll: '6 m', thin: 1, note: 'kg/m = 0.006165 × D²' }] },
     practise: [{ q: 'PL 20 × 300 × 300', a: '14.13 kg', k: '.3 × .3 × 20 × 7.85 =', v: 14.13 }, { q: 'Flat bar 50 × 10, 3 m', a: '11.775 kg', k: '.05 × .01 × 3 × 7850 =', v: 11.775 }],
     check: [{ q: 'A 20 mm round bar, 1.5 m', a: '3.70 kg', k: '20 x² × .006165 × 1.5 =', v: 400 * 0.006165 * 1.5 }, { q: 'PL 10 × 1500 × 3000', a: '353.25 kg', k: '1.5 × 3 × 10 × 7.85 =', v: 353.25 }] },
   wshape: { unit: 6, title: 'Weight of shapes and pipe', hub: 'fab', page: U(6),
@@ -406,11 +410,11 @@ Object.assign(LESSONS, {
     recall: { q: 'How many 450 mm pieces from a 6 m bar?', a: '13, with a 150 mm offcut.' },
     teach: [['Rounding', ['Find the place you are rounding to.', 'Look at the next digit: 5 or more rounds up.', 'Round the final answer, not each step.', 'Material and lifting: round up.']],
       ['Estimating', ['Round each number to one or two digits.', 'Work it in your head.', 'Compare with the calculator.', 'Far apart: check the keys and the units.']]],
-    worked: { title: 'Estimate, then key', lines: ['48 × 21 ≈ 50 × 20 = 1000', 'Keyed: 48 × 21 = 1008', 'Close to the estimate: accept'], k: '48 × 21 =', v: 1008, fig: ['cutbar', { L: 6000, p: 450, kerf: 0 }] },
+    worked: { title: 'Estimate, then key', lines: ['48 × 21 ≈ 50 × 20 = 1000', 'Keyed: 48 × 21 = 1008', 'Close to the estimate: accept'], k: '48 × 21 =', v: 1008, fig: ['qgroups', { n: 21, ln: '21 boxes of 48 rods', ls: '48', lt: '48 × 21 ≈ 50 × 20 = 1000', note: '' }] },
     mistake: { q: 'A plate weighs 271.296 kg. A learner writes 271 kg on the lift plan. What should it say?', a: 'Round up for lifting: 272 kg (or 275 kg for a simple plan).' },
     together: { q: 'Estimate 3.14 × 168.3, then key it.', a: 'Estimate 3 × 170 = 510; keyed 528.46', k: '3.14 × 168.3 =', v: 528.462 },
     practise: [{ q: 'Round 18.437 to one decimal place.', a: '18.4', k: '18.437 =', v: 18.437 }, { q: 'Estimate 612 ÷ 29, then key it.', a: 'Estimate 600 ÷ 30 = 20; keyed 21.1', k: '612 ÷ 29 =', v: 612 / 29 }],
-    check: [{ q: 'Round 2.6875″ to the nearest 1/8″.', a: '2 3/4″ (0.6875 × 8 = 5.5 eighths, exactly halfway: round up to 6/8 = 3/4)', k: '.6875 × 8 =', v: 5.5 }, { q: 'Estimate 7.85 × 0.36 × 12.', a: 'Estimate 8 × 0.4 × 12 = 38; keyed 33.912', k: '7.85 × .36 × 12 =', v: 33.912 }] },
+    check: [{ q: 'Round a travel speed of 152.46 mm/min to the nearest whole number.', a: '152 mm/min (the next digit is 4: round down)' }, { q: 'Estimate 7.85 × 0.36 × 12.', a: 'Estimate 8 × 0.4 × 12 = 38; keyed 33.912', k: '7.85 × .36 × 12 =', v: 33.912 }] },
   metric: { unit: 3, title: 'SI units and prefixes', hub: 'units', page: U(3),
     goal: 'Use the SI prefixes to move between millimetres, metres, grams, kilograms, litres and cubic metres.',
     recall: { q: 'Average of 9.6, 9.8 and 9.7 mm?', a: '9.7 mm' },
@@ -438,7 +442,7 @@ Object.assign(LESSONS, {
       ['A rolled ring', ['Roll on the mean line.', 'MD = ID + t (or OD − t).', 'Stretchout = π × MD.', 'Inside or outside size gives the wrong length.']]],
     worked: { title: 'Ring ID 210, 5 mm plate', lines: ['MD = 210 + 5 = 215', 'Stretchout = π × 215 = 675.4 mm'], k: 'π × 215 =', v: Math.PI * 215, fig: ['ring', { id: 210, t: 5 }] },
     mistake: { q: 'A learner cuts the ring plate π × 220 (the OD). What happens?', a: 'It is 15.7 mm too long: the ends overlap. Use π × MD.' },
-    together: { q: 'Weld length around NPS 6 pipe, OD 168.3 mm.', a: '528.7 mm', k: 'π × 168.3 =', v: Math.PI * 168.3, fig: ['ring', { id: 154.08, t: 7.11 }] },
+    together: { q: 'Weld length around NPS 6 pipe, OD 168.3 mm.', a: '528.7 mm', k: 'π × 168.3 =', v: Math.PI * 168.3, fig: ['qcirc', { ld: 'OD 168.3 mm', inner: 0.9, asks: ['weld length = π × OD', '= 528.7 mm'] }] },
     practise: [{ q: 'Ring ID 500, 10 mm plate. Stretchout?', a: '1602.2 mm', k: 'π × 510 =', v: Math.PI * 510 }, { q: 'Area of a 250 mm disc in mm²', a: '49 087 mm²', k: 'π × 125 x² =', v: Math.PI * 15625 }],
     check: [{ q: 'Ring OD 400, 8 mm plate. Stretchout?', a: '1231.5 mm', k: 'π × ( 400 − 8 ) =', v: Math.PI * 392 }, { q: 'Circumference of a 60.3 mm pipe', a: '189.4 mm', k: 'π × 60.3 =', v: Math.PI * 60.3 }] },
   nest: { unit: 5, title: 'Nesting parts and scrap', hub: 'vlm', page: 'math-curriculum.html#u5',
@@ -580,6 +584,7 @@ LESSONS.mixA = mix('mixA', 'Mixed practice A: numbers and units', 'Work a mixed 
 LESSONS.mixB = mix('mixB', 'Mixed practice B: area, volume and weight', 'Work a mixed set on area, volume and the weight of steel.', ['area', 'vol', 'wplate', 'wshape']);
 LESSONS.mixC = mix('mixC', 'Mixed practice C: symbols, rigging and heat input', 'Work a mixed set on welding symbols, sling angles and heat input.', ['symint', 'symgroove', 'sling', 'heat']);
 LESSONS.mixD = mix('mixD', 'Practice quiz', 'Work a practice quiz across the whole course, then check it in pairs.', ['frac', 'ratio', 'bevel', 'pyth', 'tol', 'takeoff']);
+LESSONS.mixD.noDeck = true; /* a quiz: on the timetable, not a slide deck */
 LESSONS.revA = mix('revA', 'Review: number, units and ratio', 'Review Units 1 to 4 and fix the mistakes that are still coming up.', ['whole', 'fdp', 'ftin', 'ratio']);
 LESSONS.revB = mix('revB', 'Review: angles, triangles and layout', 'Review Units 10 to 8 with the drawings.', ['angles', 'pyth', 'trig', 'chain']);
 LESSONS.revD = mix('revD', 'Review: circles, nesting and weld metal', 'Review the new shop sums: rings, nesting, offsets and weld metal.', ['circ', 'nest', 'offset', 'deposit']);
@@ -598,6 +603,6 @@ const QTEXT = ['Reduce 14/16 to lowest terms.', 'Add 7/8″ + 3/16″. Give the 
   'A load has 100 kg at 0 m and 300 kg at 2 m. Where is its centre of gravity?', 'An 800 kg load hangs on two legs at 40° from vertical, each leg tagged 1000 kg. What is the tension in each leg, and is it within WorkSafeBC Table 15-3?', 'Three angles around a point: 120°, 95° and ?. Find the third.', '16 mm plate, 2 mm land, 30° bevels on both plates (single V), 3 mm root opening. How wide is the groove across the top?',
   'A frame is 900 × 1200 mm. What should each diagonal measure?', 'What is the throat of a 3/8″ equal-leg fillet weld?', 'A size is 320 ± 2 mm. It measures 321.9 mm. Accept or reject?', 'A 2-6 chain intermittent fillet is called for on both sides of a 48″ joint, with a segment at each end. How much weld in total?', 'A V-groove welding symbol shows a 70° groove angle. What bevel angle goes on each plate?', 'Heat input at 28 V, 250 A and 12 in/min, in kJ/in?'];
 QUIZ.forEach((q, i) => { q.q = QTEXT[i]; });
-LESSONS.final = { unit: 0, title: 'Final math quiz', hub: 'exam', page: 'math-curriculum.html', goal: 'Twenty-two questions across all thirteen units. Show the working, the unit and an estimate for each.', quiz: QUIZ };
+LESSONS.final = { unit: 0, title: 'Final math quiz', hub: 'exam', page: 'math-curriculum.html', goal: 'Twenty-two questions across all thirteen units. Show the working, the unit and an estimate for each.', quiz: QUIZ, noDeck: true };
 
 module.exports = { SCHEDULE, LESSONS, r };
