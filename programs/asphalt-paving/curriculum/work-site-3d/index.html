@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D work sites · Asphalt paving | ACCESS IS4S</title>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip to the scenario panel</a>
+<div id="app">
+  <aside id="panel" aria-label="Scenarios and controls">
+    <header class="brand">
+      <p class="eyebrow">ACCESS · Indigenous Skills 4 Success</p>
+      <h1>3D work sites</h1>
+      <p class="sub">Asphalt Paving/Laydown Technician · Metro Vancouver</p>
+      <nav class="tabs" role="tablist">
+        <button role="tab" data-tab="scenarios" aria-selected="true">Scenarios</button>
+        <button role="tab" data-tab="sandbox" aria-selected="false">Place equipment</button>
+        <button role="tab" data-tab="coverage" aria-selected="false">Outline coverage</button>
+      </nav>
+    </header>
+    <section id="tab-scenarios" class="tab"></section>
+    <section id="tab-sandbox" class="tab" hidden></section>
+    <section id="tab-coverage" class="tab" hidden></section>
+    <footer class="note">
+      <p><strong>Simulation.</strong> Real streets and lots, simulated work: no real project, contract, closure or crew is shown. Motion is time-compressed and is not a recommended speed. Competency names: SkilledTradesBC Asphalt Paving/Laydown Technician Program Outline (August 2016). Explanations and answers are quoted from the ACCESS asphalt textbook.</p>
+      <p>Map data © OpenStreetMap contributors, Overture Maps Foundation (ODbL). Machines: ACCESS Trades World models built from SlipCurve site generators, prepared in Blender. <a href="../index.html">Curriculum home</a> · <a href="../textbook/series/index.html">Study series</a></p>
+    </footer>
+  </aside>
+  <main id="stage">
+    <div id="map" aria-label="3D map of the work site"></div>
+    <div id="hud" aria-live="polite"></div>
+    <div id="transport" hidden>
+      <button id="play" class="round" aria-label="Play">▶</button>
+      <button id="restart" class="round" aria-label="Restart">↺</button>
+      <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Scenario time">
+      <span id="clock">0:00</span>
+      <select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    </div>
+    <div id="views">
+      <button data-view="overview">Overview</button>
+      <button data-view="follow">Follow</button>
+      <button data-view="low">Ground level</button>
+      <button data-view="top">Plan view</button>
+    </div>
+    <div id="legend" hidden></div>
+    <div id="loading">Loading the work site…</div>
+  </main>
+</div>
+<dialog id="card"></dialog>
+<script src="lib/maplibre-gl.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

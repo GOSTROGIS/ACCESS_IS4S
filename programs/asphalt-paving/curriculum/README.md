@@ -70,6 +70,10 @@ The WHMIS collection includes the official symbols as SVG, PNG and EPS, seven so
 
 Use these in A1/A3 equipment vocabulary, selected B1 safety-orientation preparation and later I2/J1/L1 identification work. [Exact-machine coverage and remaining manuals](caterpillar/coverage.md) records the model/serial information needed to obtain every part diagram for the training fleet.
 
+## 3D work sites
+
+[Open the 3D work sites](work-site-3d/index.html): fifteen simulated jobs on real Metro Vancouver roads and construction lots, covering paving, truck exchange, milling, transport, traffic control, compaction, handwork, grade preparation, earthworks, pit and plant, night work, shutdown and a patch. Each scenario lists the outline competencies it shows, quotes the matching textbook explanations and ends with practice questions. The equipment tab places and moves machines on any of the nine areas. The work is simulated and time-compressed; streets and lots come from OpenStreetMap and Overture Maps data.
+
 ## Specifications and equipment manuals
 
 - [Specifications workshop](specifications/README.md): work with the 2006 Design Build Standard Specifications through asphalt document-reading and decision exercises.

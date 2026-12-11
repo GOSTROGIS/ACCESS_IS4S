@@ -1,0 +1,143 @@
+{
+ "attribution": [
+  "(c) OpenStreetMap contributors, Overture Maps Foundation (ODbL)",
+  "Contains information licensed under the Open Government Licence - Canada (NRCan CanElevation)"
+ ],
+ "areas": [
+  {
+   "id": "annacis",
+   "title": "Annacis Parkway, Annacis Island (Delta)",
+   "kind": "road",
+   "center": [
+    -122.92425,
+    49.18947
+   ],
+   "bbox": [
+    -122.92947,
+    49.186055,
+    -122.919029,
+    49.192885
+   ]
+  },
+  {
+   "id": "river-road",
+   "title": "River Road, Richmond",
+   "kind": "road",
+   "center": [
+    -122.98066,
+    49.15307
+   ],
+   "bbox": [
+    -122.985872,
+    49.149653,
+    -122.975447,
+    49.156487
+   ]
+  },
+  {
+   "id": "lougheed",
+   "title": "Lougheed Highway, Burnaby",
+   "kind": "road",
+   "center": [
+    -123.01848,
+    49.26597
+   ],
+   "bbox": [
+    -123.023702,
+    49.262551,
+    -123.013258,
+    49.269389
+   ]
+  },
+  {
+   "id": "still-creek",
+   "title": "Still Creek Avenue, Burnaby",
+   "kind": "road",
+   "center": [
+    -122.98981,
+    49.26079
+   ],
+   "bbox": [
+    -122.995033,
+    49.257372,
+    -122.984586,
+    49.264208
+   ]
+  },
+  {
+   "id": "264-street",
+   "title": "264 Street, Langley Township",
+   "kind": "road",
+   "center": [
+    -122.4927,
+    49.06353
+   ],
+   "bbox": [
+    -122.497936,
+    49.060135,
+    -122.487463,
+    49.066925
+   ]
+  },
+  {
+   "id": "portside",
+   "title": "Portside Road, Richmond",
+   "kind": "road",
+   "center": [
+    -123.03382,
+    49.15454
+   ],
+   "bbox": [
+    -123.039029,
+    49.15112,
+    -123.02861,
+    49.15796
+   ]
+  },
+  {
+   "id": "lot-surrey",
+   "title": "Construction lot, Surrey",
+   "kind": "lot",
+   "center": [
+    -122.786998,
+    49.159732
+   ],
+   "bbox": [
+    -122.792225,
+    49.156323,
+    -122.781771,
+    49.163141
+   ]
+  },
+  {
+   "id": "lot-burnaby",
+   "title": "Construction lot, Burnaby",
+   "kind": "lot",
+   "center": [
+    -122.889485,
+    49.258166
+   ],
+   "bbox": [
+    -122.894714,
+    49.254753,
+    -122.884254,
+    49.261579
+   ]
+  },
+  {
+   "id": "lot-langley",
+   "title": "Construction lot, Langley",
+   "kind": "lot",
+   "center": [
+    -122.436166,
+    49.173712
+   ],
+   "bbox": [
+    -122.441418,
+    49.170319,
+    -122.430914,
+    49.177104
+   ]
+  }
+ ]
+}

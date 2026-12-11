@@ -1,0 +1,65 @@
+{
+  "source": "access-trades-world Assets/ACCESS/Slipcurve/Models (exported from SlipCurve site generators); rigs from slipcurve-rigs.json; materials from slipcurve-materials.json",
+  "groups": {
+    "paving": "Paving and milling",
+    "haul": "Haul and support vehicles",
+    "earth": "Earthworks",
+    "plant": "Plant and aggregate",
+    "traffic": "Traffic control",
+    "people": "Crew",
+    "props": "Site props"
+  },
+  "assets": [
+    {"id": "planer-2m", "file": "process2/planer-2m.obj", "label": "Cold planer (milling machine), 2 m drum", "group": "paving"},
+    {"id": "truck-road-sweeper", "file": "trucks2/truck-road-sweeper.obj", "label": "Road sweeper truck", "group": "paving"},
+    {"id": "paver-tracked", "file": "process2/paver-tracked.obj", "label": "Tracked asphalt paver, 2.5–5 m", "group": "paving"},
+    {"id": "paver-wheeled", "file": "process2/paver-wheeled.obj", "label": "Wheeled asphalt paver", "group": "paving"},
+    {"id": "paver-mini", "file": "process2/paver-mini.obj", "label": "Mini paver, footpath", "group": "paving"},
+    {"id": "roller-tandem-cb7", "file": "earth2/roller-tandem-cb7.obj", "label": "Tandem vibratory roller, mid size", "group": "paving"},
+    {"id": "roller-tandem-cb13", "file": "earth2/roller-tandem-cb13.obj", "label": "Tandem vibratory roller, large", "group": "paving"},
+    {"id": "roller-tandem-cb2", "file": "earth2/roller-tandem-cb2.obj", "label": "Tandem roller, small", "group": "paving"},
+    {"id": "trench-roller", "file": "tradeplant/trench-roller.obj", "label": "Trench roller", "group": "paving"},
+    {"id": "plate-compactor", "file": "tradeplant/plate-compactor.obj", "label": "Plate compactor", "group": "paving"},
+
+    {"id": "tipper-26t", "file": "trucks2/tipper-26t.obj", "label": "Tipper truck, 26 t", "group": "haul"},
+    {"id": "tipper-18t", "file": "trucks2/tipper-18t.obj", "label": "Tipper truck, 18 t", "group": "haul"},
+    {"id": "artic-tipper", "file": "artics/artic-tipper.obj", "label": "Articulated tipper", "group": "haul"},
+    {"id": "artic-lowloader", "file": "artics/artic-lowloader.obj", "label": "Low-loader with excavator load", "group": "haul"},
+    {"id": "artic-lowloader-empty", "file": "artics/artic-lowloader-empty.obj", "label": "Low-loader trailer, empty", "group": "haul"},
+    {"id": "truck-tanker-water", "file": "trucks/truck-tanker-water.obj", "label": "Water tanker truck", "group": "haul"},
+    {"id": "pickup-double-cab", "file": "haulage/pickup-double-cab.obj", "label": "Pickup, double cab", "group": "haul"},
+
+    {"id": "excavator-30t", "file": "excav2/excavator-30t.obj", "label": "Hydraulic excavator, 30 t", "group": "earth"},
+    {"id": "excavator-20t", "file": "excavation/excavator-20t.obj", "label": "Hydraulic excavator, 20 t", "group": "earth"},
+    {"id": "excavator-hammer-20t", "file": "ground/excavator-hammer-20t.obj", "label": "Excavator with hydraulic breaker, 20 t", "group": "earth"},
+    {"id": "dozer-d6", "file": "earthmoving/dozer-d6.obj", "label": "Crawler dozer, mid size", "group": "earth"},
+    {"id": "motor-grader-140", "file": "earthmoving/motor-grader-140.obj", "label": "Motor grader", "group": "earth"},
+    {"id": "adt-730", "file": "earth2/adt-730.obj", "label": "Articulated dump truck, 28 t class", "group": "earth"},
+    {"id": "wheel-loader-950", "file": "earth2/wheel-loader-950.obj", "label": "Wheel loader, mid size", "group": "earth"},
+    {"id": "skid-steer-s650", "file": "earth2/skid-steer-s650.obj", "label": "Skid-steer loader", "group": "earth"},
+    {"id": "roller-single-drum", "file": "earthmoving/roller-single-drum.obj", "label": "Single-drum soil compactor", "group": "earth"},
+
+    {"id": "asphalt-plant", "file": "process2/asphalt-plant.obj", "label": "Mobile asphalt plant, 160 t/h", "group": "plant"},
+    {"id": "cone-40t", "file": "process2/cone-40t.obj", "label": "Tracked cone crusher, 40 t", "group": "plant"},
+    {"id": "stockpile-aggregate-15m", "file": "earth3/stockpile-aggregate-15m.obj", "label": "Aggregate stockpile, 15 m", "group": "plant"},
+    {"id": "stockpile-sand", "file": "earth/stockpile-sand.obj", "label": "Sand stockpile", "group": "plant"},
+    {"id": "stockpile-crushed", "file": "earth/stockpile-crushed.obj", "label": "Crushed rock stockpile", "group": "plant"},
+    {"id": "stockpile-spoil", "file": "earth/stockpile-spoil.obj", "label": "Spoil stockpile", "group": "plant"},
+    {"id": "propane-tank-1000", "file": "cwaste/propane-tank-1000.obj", "label": "Propane tank, 1000 L", "group": "plant"},
+    {"id": "propane-cage", "file": "cwaste/propane-cage.obj", "label": "Propane cylinder cage", "group": "plant"},
+
+    {"id": "traffic-cone", "file": "traffic/traffic-cone.obj", "label": "Traffic cone", "group": "traffic"},
+    {"id": "sign-roadwork", "file": "csigns/sign-roadwork.obj", "label": "Roadwork sign", "group": "traffic"},
+    {"id": "traffic-sign-900", "file": "signs/traffic-sign-900.obj", "label": "Temporary sign, 900 mm", "group": "traffic"},
+    {"id": "traffic-light-portable", "file": "street/traffic-light-portable.obj", "label": "Portable traffic signal", "group": "traffic"},
+    {"id": "jersey-barrier-4m", "file": "tempworks2/jersey-barrier-4m.obj", "label": "Concrete barrier, 4 m", "group": "traffic"},
+    {"id": "water-barrier", "file": "general/water-barrier.obj", "label": "Water-filled barrier", "group": "traffic"},
+
+    {"id": "person-groundworker", "file": "people2/person-groundworker.obj", "label": "Labourer / raker", "group": "people"},
+    {"id": "person-banksman", "file": "people2/person-banksman.obj", "label": "Spotter", "group": "people"},
+    {"id": "person-traffic-marshal", "file": "people2/person-traffic-marshal.obj", "label": "Traffic control person", "group": "people"},
+    {"id": "person-engineer-surveying", "file": "people2/person-engineer-surveying.obj", "label": "Grade checker / surveyor", "group": "people"},
+    {"id": "person-supervisor", "file": "people2/person-supervisor.obj", "label": "Supervisor", "group": "people"},
+    {"id": "person-operative", "file": "people2/person-operative.obj", "label": "Crew member", "group": "people"}
+  ]
+}

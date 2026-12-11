@@ -1,0 +1,3388 @@
+{
+ "program": "SkilledTradesBC program (not a Red Seal trade)",
+ "name": "Asphalt Paving/Laydown Technician",
+ "source": "SkilledTradesBC Asphalt Paving/Laydown Technician Program Outline, August 2016 file: time allocation pp. 17-19, learning tasks Section 3",
+ "lines": [
+  {
+   "id": "A",
+   "name": "Road building principles and introduction to paving",
+   "codes": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "Asphalt paving safety",
+   "codes": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "Asphalt production and products",
+   "codes": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+   ]
+  },
+  {
+   "id": "D",
+   "name": "Asphalt environmental considerations",
+   "codes": [
+    "D1",
+    "D2",
+    "D3"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "Asphalt tests and quality control",
+   "codes": [
+    "E1",
+    "E2",
+    "E3",
+    "E4"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "Road structures",
+   "codes": [
+    "F1",
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "End product specifications",
+   "codes": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+   ]
+  },
+  {
+   "id": "H",
+   "name": "Operate milling and reclaiming equipment",
+   "codes": [
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7",
+    "H8"
+   ]
+  },
+  {
+   "id": "I",
+   "name": "Asphalt paver operation",
+   "codes": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I5",
+    "I6",
+    "I7",
+    "I8",
+    "I9"
+   ]
+  },
+  {
+   "id": "J",
+   "name": "Asphalt screed operation",
+   "codes": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6"
+   ]
+  },
+  {
+   "id": "K",
+   "name": "Raking operation",
+   "codes": [
+    "K1",
+    "K2",
+    "K3"
+   ]
+  },
+  {
+   "id": "L",
+   "name": "Compactor operation",
+   "codes": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ]
+  }
+ ],
+ "competencies": {
+  "A1": {
+   "code": "A1",
+   "name": "Introduction to the paving industry and paving equipment",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/01-industry-evidence.html",
+   "sections": [
+    {
+     "heading": "A1 · Introduction to the paving industry and paving equipment",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Start with the purpose of the road",
+     "lead": "An asphalt paving/laydown technician helps turn a prepared site and a specified mixture into a pavement that serves its intended use."
+    },
+    {
+     "heading": "Follow the material and the information",
+     "lead": "Aggregate is mineral material such as sand, gravel or crushed stone."
+    },
+    {
+     "heading": "Name the equipment by what it does",
+     "lead": "FIGURE T02"
+    },
+    {
+     "heading": "Roads have different surfaces and purposes",
+     "lead": "An earth road uses the ground surface, which may be shaped or improved."
+    },
+    {
+     "heading": "Explain why the foundation matters",
+     "lead": "A pavement carries loads through its structure to the prepared ground."
+    },
+    {
+     "heading": "Read a number with its label",
+     "lead": "A statement about an industry needs a measure, geography and period."
+    },
+    {
+     "heading": "Separate law, contract information and funding",
+     "lead": "Evidence card I2 · Workplace orientation."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "A2": {
+   "code": "A2",
+   "name": "Describe history of asphalt pavement",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/02-history.html",
+   "sections": [
+    {
+     "heading": "A2 · Describe history of asphalt pavement",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Ask what a road was built to do",
+     "lead": "Road history is a history of materials, movement, power and relationships with place."
+    },
+    {
+     "heading": "Say what kind of word it is",
+     "lead": "Try the words aloud."
+    },
+    {
+     "heading": "Evidence cards for a timeline",
+     "lead": "H1 · Via Appia."
+    },
+    {
+     "heading": "Materials and methods solve different problems",
+     "lead": "An earth route uses the ground surface, sometimes shaped or improved."
+    },
+    {
+     "heading": "Explain why demand changed",
+     "lead": "War can accelerate road construction, as H2 shows."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "A3": {
+   "code": "A3",
+   "name": "Describe paving technology",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/03-technology.html",
+   "sections": [
+    {
+     "heading": "A3 · Describe paving technology",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Follow the material through the system",
+     "lead": "Paving technology connects material sources, manufacturing, transport and placement."
+    },
+    {
+     "heading": "Read the trade word, then explain its job",
+     "lead": "The outline uses asphalt cement."
+    },
+    {
+     "heading": "Know what the ingredients do",
+     "lead": "Aggregate is mineral material such as processed sand, gravel or crushed stone."
+    },
+    {
+     "heading": "Distinguish batch and drum production",
+     "lead": "A batch plant prepares identifiable batches: aggregate is proportioned and combined with binder in a mixer."
+    },
+    {
+     "heading": "Treat product codes as information to verify",
+     "lead": "A product code can identify a grade system or a product, but it does not supply the whole application instruction."
+    },
+    {
+     "heading": "Separate the recycling routes",
+     "lead": "Reclaimed asphalt pavement (RAP) is asphalt pavement material recovered for possible reuse."
+    },
+    {
+     "heading": "Follow the mixture inside the paver",
+     "lead": "The hopper receives mixture."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "A4": {
+   "code": "A4",
+   "name": "Describe industry expectations of/for workers",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/04-workers.html",
+   "sections": [
+    {
+     "heading": "A4 · Describe industry expectations of/for workers",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Connect the job title to the work",
+     "lead": "Worked language check."
+    },
+    {
+     "heading": "Understand the role and the handover",
+     "lead": "A paving team coordinates people whose tasks depend on one another."
+    },
+    {
+     "heading": "Treat health and safety as a shared system with defined duties",
+     "lead": "Health and safety includes planning, suitable equipment and systems, instruction, supervision, reporting and review."
+    },
+    {
+     "heading": "Check licences and authorization precisely",
+     "lead": "A driver's licence, admission to a training course, equipment competence and site authorization answer different questions."
+    },
+    {
+     "heading": "Practise professionalism through observable actions",
+     "lead": "Professionalism includes preparing for the agreed work, communicating changes, checking information, respecting people and taking care with records and materials."
+    },
+    {
+     "heading": "Plan development without promising job security",
+     "lead": "A worker may develop from entry tasks toward equipment roles, specialist functions, supervision or other pathways through training, experience and appropriate assessment."
+    },
+    {
+     "heading": "Understand organized labour and employment documents",
+     "lead": "A union can represent workers in collective bargaining with an employer."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "A5": {
+   "code": "A5",
+   "name": "Describe basic road and highway profiles",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/05-road-documents.html",
+   "sections": [
+    {
+     "heading": "A5 · Describe basic road and highway profiles",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Identify the project before the specification",
+     "lead": "A project may be described by use—commercial, industrial or residential—or by jurisdiction and delivery, such as a provincial highway project."
+    },
+    {
+     "heading": "Read three views of the same place",
+     "lead": "A plan looks down on a project and shows its horizontal arrangement."
+    },
+    {
+     "heading": "Distinguish the supporting layers",
+     "lead": "A base and subbase are supporting layers where the design includes them."
+    },
+    {
+     "heading": "Point, name and explain",
+     "lead": "Use the drawing and the reading to connect each word to a function."
+    },
+    {
+     "heading": "Calculate a quantity you can check",
+     "lead": "Worked example, P-01 revision B."
+    },
+    {
+     "heading": "Use the applicable version and conditions",
+     "lead": "SP-01 revision B · Teaching specification card, fictional."
+    },
+    {
+     "heading": "Read the map record behind the symbol",
+     "lead": "A point can identify an entrance or a mapped site location."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "A6": {
+   "code": "A6",
+   "name": "Describe future paving/construction trends",
+   "line": "A",
+   "lineName": "Road building principles and introduction to paving",
+   "chapter": "textbook/06-trends.html",
+   "sections": [
+    {
+     "heading": "A6 · Describe future paving/construction trends",
+     "lead": "Read the trade words, use them in a clear explanation, then keep evidence of your own work."
+    },
+    {
+     "heading": "Turn a promising idea into a testable question",
+     "lead": "A trend is useful to investigate when it responds to a defined need."
+    },
+    {
+     "heading": "Keep the outline term and explain the mechanism",
+     "lead": "A trade term helps you find the right subject."
+    },
+    {
+     "heading": "Compare surface and reuse approaches",
+     "lead": "Trend card N1 · Paving stones."
+    },
+    {
+     "heading": "Ask what a material changes",
+     "lead": "Trend card N4 · Epoxy, colour and modified asphalt."
+    },
+    {
+     "heading": "Separate an enhancement from a requirement",
+     "lead": "Trend card N7 · Patterned surfaces."
+    },
+    {
+     "heading": "Apply the evidence to a defined case",
+     "lead": "Fictional project N8 · A learning-centre courtyard."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "B1": {
+   "code": "B1",
+   "name": "Safety orientation",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/07-safe-work.html",
+   "sections": [
+    {
+     "heading": "B1 · Safety orientation",
+     "lead": "Recognize the hazard, understand the control, confirm the responsibility and explain the next step."
+    },
+    {
+     "heading": "Begin with the work and the people affected",
+     "lead": "A hazard is a source or situation with the potential to cause harm."
+    },
+    {
+     "heading": "7.1 · PPE is selected for a hazard and a person",
+     "lead": "Personal protective equipment (PPE) is equipment worn to protect a person against specified hazards."
+    },
+    {
+     "heading": "7.2 · Recognize how exposure happens",
+     "lead": "A hazard assessment identifies the job steps, people exposed, hazards, existing controls and further controls needed."
+    },
+    {
+     "heading": "7.3 · Orientation connects policy to a real workplace",
+     "lead": "A company safety policy states commitments and responsibilities."
+    },
+    {
+     "heading": "7.4 · WHMIS and first aid are working systems",
+     "lead": "WHMIS connects hazard classification, labels, safety data sheets (SDSs), education and workplace training."
+    },
+    {
+     "heading": "7.5 · Rigging starts with qualified people and known information",
+     "lead": "Rigging connects and controls a load for lifting or handling using suitable equipment and arrangements."
+    },
+    {
+     "heading": "7.6 · Recognize the site and machine hazards",
+     "lead": "A paving machine has areas that move, heat, pivot or hold stored energy."
+    }
+   ],
+   "practice": [],
+   "answers": "textbook/answers.html"
+  },
+  "B2": {
+   "code": "B2",
+   "name": "Describe working safely around haul trucks",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B2.html",
+   "sections": [
+    {
+     "heading": "Consequences of lapses in communication",
+     "lead": "Communication fails when a message is unheard, misunderstood or directed at the wrong person."
+    },
+    {
+     "heading": "Equipment specific hazards",
+     "lead": "Study the whole movement envelope, not only the tyre tracks."
+    }
+   ],
+   "worked": {
+    "title": "A missed acknowledgement",
+    "text": [
+     "Fictional sequence: 08:10 the ground worker calls the truck identifier; 08:11 an unrelated driver replies; 08:12 the assigned driver begins backing. The assigned driver has not acknowledged the direction. A pedestrian also approaches the facility entrance.",
+     "The sequence contains no confirmed instruction between the assigned people. Stop the movement through the agreed procedure, protect the pedestrian route and re-establish the identified driver/signaller exchange. The three timestamps show order, not proof of a safe movement. The handover should record the wrong-driver reply and the access conflict; simply repeating the original call leaves the cause unresolved."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B2-01",
+     "question": "Annotate the truck/paver interaction diagram with blind-area, pinch-point, swept-path and overhead-hazard questions. Describe the location a ground worker must avoid and what must be confirmed before choosing a signalling position.",
+     "answer": "Identify the truck/paver gap, reversing/swept path and overhead envelope; choose a position only through the actual plan with visibility and escape. No drawing dimension establishes clearance."
+    },
+    {
+     "id": "B2-02",
+     "question": "Rewrite the three radio messages in the worked case so the intended driver and acknowledgement are unambiguous. Rehearse a lost-contact event with spoken classroom roles only.",
+     "answer": "Messages identify the vehicle/person, intended action/location and confirmation. Loss of contact invokes the agreed stop response; resume only after shared understanding and access control are restored."
+    },
+    {
+     "id": "B2-03",
+     "question": "Create and save a one-page delivery brief for the fictional site. A partner adds a blocked entrance and dirty camera. Revise the brief, reopen the saved version and identify your change.",
+     "answer": "Brief includes participants, route, public access, visibility/inspection, signals and lost-contact response. The revision addresses both changes; record each learner’s contribution and actual file operations."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B2"
+  },
+  "B3": {
+   "code": "B3",
+   "name": "Describe safety working around and operating power brooms",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B3.html",
+   "sections": [
+    {
+     "heading": "Effects of noise and dust",
+     "lead": "Noise can damage hearing and mask a spoken warning."
+    },
+    {
+     "heading": "Dangers associated with vehicle movement",
+     "lead": "Travel and steering can create a collision even when the brush is disengaged."
+    },
+    {
+     "heading": "Dangers associated with moving parts",
+     "lead": "The rotating brush, drive mechanism, hydraulic connections and moving linkages can entangle, strike or pinch."
+    }
+   ],
+   "worked": {
+    "title": "The clean strip and the dusty doorway",
+    "text": [
+     "Fictional observation: a broom produces a visibly clean 80 m strip, but dust travels toward an occupied doorway and its fitted water system has stopped spraying. The operator proposes finishing the last 20 m first.",
+     "The achieved 80 m does not validate the exposure control. The planned run is 100 m; 20% remains, but that arithmetic is irrelevant to accepting an uncontrolled hazard. Stop the affected work under the procedure, protect the doorway and have the dust-control fault assessed. Resume when the task controls are established, not when the inconvenience feels small."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B3-01",
+     "question": "Identify brush, supports, operator position and any dust-control components visible in the RB50 manual image. Separate visible features from optional equipment that must be checked.",
+     "answer": "Use the original labels. Do not infer an option from another model or a brochure. Explain brush rotation, movement envelope and the purpose of dust suppression."
+    },
+    {
+     "id": "B3-02",
+     "question": "Check the worked-case percentage and write a defect/exposure report that distinguishes work completed from safe conditions.",
+     "answer": "80 + 20 = 100 m; 20/100 × 100 = 20% remains. Record water-system failure, dust direction, affected people and interim response; no completion percentage overrides controls."
+    },
+    {
+     "id": "B3-03",
+     "question": "Use a device to locate the manual’s component, safety and sweeping sections. Save three page references, then redesign your brief when the route crosses a public entrance.",
+     "answer": "The record names manual/revision/serial scope and actual page references. Revised brief includes the public route and communication; the learner demonstrates retrieval, save and reopen."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B3"
+  },
+  "B4": {
+   "code": "B4",
+   "name": "Describe safety working around and operating air hammers",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B4.html",
+   "sections": [
+    {
+     "heading": "Noise and vibration hazards",
+     "lead": "Repeated impact produces substantial noise and hand-arm vibration."
+    },
+    {
+     "heading": "Hazards of flying debris",
+     "lead": "Impact breaks material into fragments that can strike the operator or others."
+    },
+    {
+     "heading": "Ergonomics and safe equipment handling",
+     "lead": "A heavy tool can strain the body while carrying, starting, working or stowing."
+    }
+   ],
+   "worked": {
+    "title": "Count exposure honestly",
+    "text": [
+     "Fictional log: 09:00–09:20 setup; 09:20–09:35 tool in use; 09:35–09:45 pause; 09:45–10:05 tool in use. The worker reports “65 minutes of hammer operation.”",
+     "Elapsed time is 65 minutes, while recorded tool-use intervals total 15 + 20 = 35 minutes. The remaining 30 minutes are setup/pause. Keep both values because different exposures may continue during non-trigger time. The log does not calculate a permissible vibration dose; actual assessment needs the relevant exposure data and method."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B4-01",
+     "question": "Label the supply-to-tool diagram, including hose, coupling, retainer and tool. Explain where stored energy remains after a trigger is released.",
+     "answer": "Compressed air remains in the system until the specified isolation/depressurization procedure is completed. Releasing a control is not proof of zero pressure."
+    },
+    {
+     "id": "B4-02",
+     "question": "Recalculate the worked log and propose two columns that prevent elapsed-time and trigger-time confusion.",
+     "answer": "65 minutes elapsed; 35 minutes recorded operation. Keep start/end, action and duration, with exposure assessment recorded separately."
+    },
+    {
+     "id": "B4-03",
+     "question": "Create a short illustrated handling/stowing brief. A partner introduces a damaged coupling; revise the brief and save the corrected record.",
+     "answer": "The defect removes the affected assembly from use for assessment under the procedure. The brief addresses handling, hose route, retained pressure, tool security and individual communication."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B4"
+  },
+  "B5": {
+   "code": "B5",
+   "name": "Describe safety working around and operating propane tanks",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B5.html",
+   "sections": [
+    {
+     "heading": "Potential fire hazards while working around propane tanks",
+     "lead": "Propane is stored under pressure and can form a flammable mixture with air when released."
+    },
+    {
+     "heading": "Proper storage and handling",
+     "lead": "Storage and transport are different contexts."
+    },
+    {
+     "heading": "Proper connection procedures and check for leaks",
+     "lead": "Connection is a supervised procedural skill."
+    }
+   ],
+   "worked": {
+    "title": "The assembly register",
+    "text": [
+     "Fictional teaching sample: the cylinder and torch are identified, but the hose rating is unreadable and the regulator model cannot be matched to the appliance. A learner proposes connecting them because the threads fit.",
+     "The assembly has two unresolved compatibility/condition questions. Matching threads does not establish pressure suitability or the correct sealing design. Keep the assembly out of operation; obtain the appropriate component identification and manufacturer instructions, then have the supervised setup and leak test completed. Record the unknown components rather than replacing unknown values with guesses."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B5-01",
+     "question": "Trace the labelled propane assembly and state the function of each part. Identify which parts must be matched to the actual appliance.",
+     "answer": "Cylinder/valve store and control the supply; connector joins the approved assembly; regulator where required controls pressure; hose conveys fuel; appliance uses it. Ratings, connections and configurations require the actual instructions."
+    },
+    {
+     "id": "B5-02",
+     "question": "Write a connection-and-leak-check preparation record for the worked case. State the rejection conditions and the records required before use.",
+     "answer": "Unreadable hose identification or unverified regulator compatibility prevents acceptance. Use manufacturer-approved testing, never flame; stop/isolate/report a leak under the procedure."
+    },
+    {
+     "id": "B5-03",
+     "question": "Inspect the actual retained torch instructions on a device and save the publication/page identity. Explain to a partner how use, storage and transport questions differ; improve the record after their feedback.",
+     "answer": "The learner locates real instructions and keeps their model scope. A valid explanation distinguishes fuel-use setup from storage location and vehicle/securement requirements."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B5"
+  },
+  "B6": {
+   "code": "B6",
+   "name": "Describe weather effects and precautions",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B6.html",
+   "sections": [
+    {
+     "heading": "The effects of temperature on the body",
+     "lead": "The body produces heat during work and loses heat through exchanges with the surroundings, including evaporation of sweat."
+    },
+    {
+     "heading": "The importance of proper hydration",
+     "lead": "Workers need ready access to appropriate drinking water and the opportunity to drink regularly under the workplace heat plan."
+    },
+    {
+     "heading": "Define effects of exposure to direct sun",
+     "lead": "Ultraviolet exposure can damage skin and eyes, including on days that do not feel extremely hot."
+    }
+   ],
+   "worked": {
+    "title": "A break plan that cannot be used",
+    "text": [
+     "Fictional schedule: a crew is assigned continuous handwork from 10:00 to 12:00. The written heat plan requires planned cool-rest opportunities, but the relief person has been reassigned. A new worker begins making confused replies.",
+     "The plan is not being implemented, and confusion is an emergency warning sign in this context. Stop the affected work, summon emergency/first-aid help and follow the cooling response. Arrange coverage and reassess the work before resuming. The two-hour scheduled block does not establish a safe exposure interval; it reveals a mismatch between the plan and staffing."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B6-01",
+     "question": "List five factors beyond air temperature that influence heat risk, then match each to information the supervisor must consider.",
+     "answer": "Workload, radiant heat, humidity/air movement, clothing/PPE, acclimatization and individual factors are valid. Explain the relationship rather than treating a list as an exposure assessment."
+    },
+    {
+     "id": "B6-02",
+     "question": "Mark the time span in the worked case and identify why the plan failed. Write the first emergency communication with location and observed condition.",
+     "answer": "10:00–12:00 is two hours; no safe limit is inferred. Relief removal prevents planned control. Message reports actual location, confusion/condition, people affected and known hazards, and summons help."
+    },
+    {
+     "id": "B6-03",
+     "question": "Develop a weather check-in card with heat, sun and cold/wet prompts. Test it with a partner, revise it and save a version that leaves medical information private.",
+     "answer": "Card helps workers report conditions/symptoms and find assistance without diagnosis or disclosure demands. Each learner records feedback and performs actual save/reopen actions."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B6"
+  },
+  "B7": {
+   "code": "B7",
+   "name": "Describe safety and traffic control procedures",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B7.html",
+   "sections": [
+    {
+     "heading": "Traffic control procedures (TCP) Certification",
+     "lead": "WorkSafeBC Part 18 defines traffic-control training and responsibilities."
+    },
+    {
+     "heading": "Review TCP training content",
+     "lead": "Traffic-control training develops recognition of hazards, the required plan, setup and removal of devices, safe positioning and escape routes, signs/signals, communication and responses to changing conditions."
+    },
+    {
+     "heading": "Review TCP regulations",
+     "lead": "The number and positioning of people and devices follow the risk assessment, applicable requirements and approved traffic-control arrangement."
+    }
+   ],
+   "worked": {
+    "title": "The plan revision matters",
+    "text": [
+     "Fictional documents: T-02 revision A places the facility entrance outside the work area. Revision B extends the work beyond that entrance. The crew has B, but a traffic briefing still uses A.",
+     "The drawings describe different access conditions. Before work under the changed arrangement, resolve the mismatch through the responsible traffic-control planner/supervisor and brief all affected roles. Record the current approved revision and the entrance provisions. An extra cone added by an unassigned person does not resolve the plan conflict."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B7-01",
+     "question": "Compare TCP and traffic-assistant training requirements using retained Part 18 sections 18.6.2–18.6.3. Identify what qualification this chapter does not issue.",
+     "answer": "TCP training includes the specified program and knowledge/practical assessment; traffic assistants have workplace training addressing their defined tasks. Neither role is conferred by this reading."
+    },
+    {
+     "id": "B7-02",
+     "question": "Annotate the work-zone concept with questions about warning, transition, work area, public route and return to normal traffic. Explain why no spacing can be taken from it.",
+     "answer": "Concept identifies functions, not actual distances or approval. Obtain the road-authority plan/risk assessment and current requirements; address visibility, queues and vulnerable road users."
+    },
+    {
+     "id": "B7-03",
+     "question": "Save a version register for the worked case, then role-play a revision handover. Ask the listener to find the current entrance instruction and improve the brief if they cannot.",
+     "answer": "Register retains A as superseded and B as current only when confirmed by the authorized system. The handover identifies affected people and the changed access provision; digital and individual feedback evidence are retained."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B7"
+  },
+  "B8": {
+   "code": "B8",
+   "name": "Describe plant site and gravel pit safety",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B8.html",
+   "sections": [
+    {
+     "heading": "Define noise hazards and precautions",
+     "lead": "Crushing, screening, engines and material impacts can create sustained or changing noise."
+    },
+    {
+     "heading": "Site specific hazards",
+     "lead": "Crushing and entanglement hazards occur at feed openings, belt/pulley nip points, rotating shafts and moving mechanisms."
+    }
+   ],
+   "worked": {
+    "title": "One stopped belt is not the whole system",
+    "text": [
+     "Fictional process: feeder → crusher → conveyor → screen → stockpile. The conveyor stops and material begins accumulating upstream. A visitor proposes stepping over it while an operator investigates.",
+     "A stopped component does not establish isolation or a safe crossing. Accumulation adds a stored-material hazard and connected equipment may restart. Keep the visitor on the authorized route, report the condition and use the site’s controlled shutdown/isolation response. The process map helps identify connected sources; it does not replace the isolation plan."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B8-01",
+     "question": "Trace the process diagram and identify four different hazard mechanisms, including one that remains when motion stops.",
+     "answer": "Examples: crusher impact/crush, belt nip/entanglement, noise/dust, mobile plant and stored-material collapse. Stopped motion does not remove gravity, pressure or automatic restart."
+    },
+    {
+     "id": "B8-02",
+     "question": "Write a visitor brief for the worked site using only authorized routes and role boundaries. Include the response to an unfamiliar alarm.",
+     "answer": "Brief identifies induction/contact, PPE/noise arrangement, routes, restricted areas and alarm instructions from the site. Learner seeks the actual emergency instruction rather than inventing an alarm meaning."
+    },
+    {
+     "id": "B8-03",
+     "question": "Create a digital process-and-access sketch. A partner removes a guard symbol and blocks a pedestrian route. Record the defects and revise the access plan through the responsible role.",
+     "answer": "Both changes require controlled response; no improvised crossing or work near unguarded machinery. Retain original/revised sketches and each learner’s explanation."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B8"
+  },
+  "B9": {
+   "code": "B9",
+   "name": "Describe light vehicle transporting procedures",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B9.html",
+   "sections": [
+    {
+     "heading": "Procedures for transportation of vehicles under 5000 kg",
+     "lead": "For a light vehicle or combination, identify the manufacturer’s ratings, registration/licensing requirements, trailer/hitch/brake/tyre/axle suitability and the actual loaded condition."
+    },
+    {
+     "heading": "Procedures for transportation of vehicles over 5000 kg",
+     "lead": "Heavier transport adds capacity and planning questions but does not erase the same fundamentals."
+    }
+   ],
+   "worked": {
+    "title": "The trailer rating check",
+    "text": [
+     "Fictional ratings-only exercise: trailer permitted gross mass 3,500 kg; measured empty trailer 900 kg; proposed machine 2,300 kg; tools/ramps 420 kg. Ignore no other real requirement; this is one arithmetic screening check.",
+     "Proposed gross mass = 900 + 2,300 + 420 = 3,620 kg. It exceeds the stated trailer figure by 120 kg, so the proposed loading fails this check. The unused-looking deck space does not change the result. Even a revised load below 3,500 kg would still require axle, tow, hitch, restraint, route and driver checks."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B9-01",
+     "question": "Explain why “under 5,000 kg, therefore only company rules apply” is an inadequate transport decision. Make a document checklist for either size category.",
+     "answer": "Relevant law, ratings, vehicle/driver requirements, inspection, securement and route/permits still apply. Weight alone does not identify the complete regulatory regime."
+    },
+    {
+     "id": "B9-02",
+     "question": "Rework the example if tools/ramps are reduced to 260 kg. State precisely what has and has not passed.",
+     "answer": "900 + 2,300 + 260 = 3,460 kg, 40 kg below the stated gross figure. Only that arithmetic comparison passes; other component, actual-mass, securement and legal requirements remain."
+    },
+    {
+     "id": "B9-03",
+     "question": "Build a versioned load record, ask a partner to add a new attachment and recalculate. Save/reopen the revision and explain who must approve the transport arrangement.",
+     "answer": "Record includes identification, rating basis, actual/estimated masses, additions, configuration and unresolved checks. A changed attachment triggers reassessment, not a copied prior approval."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B9"
+  },
+  "B10": {
+   "code": "B10",
+   "name": "Complete fatigue awareness training",
+   "line": "B",
+   "lineName": "Asphalt paving safety",
+   "chapter": "textbook/series/B10.html",
+   "sections": [
+    {
+     "heading": "Define mental fatigue",
+     "lead": "Sleep debt accumulates when sleep is less than a person’s need."
+    },
+    {
+     "heading": "Define a work schedule that helps reduce fatigue",
+     "lead": "A fatigue-aware schedule considers shift length, timing, consecutive duties, recovery opportunity, travel and workload."
+    },
+    {
+     "heading": "Discuss available training",
+     "lead": "Useful fatigue-awareness training explains causes, signs, work and driving effects, reporting, prevention and the workplace response."
+    }
+   ],
+   "worked": {
+    "title": "Rest interval versus sleep opportunity",
+    "text": [
+     "Fictional shift finishes at 20:00; the next begins at 06:00. Total travel uses 2 hours, meals/personal preparation 1.5 hours and a required call 0.5 hour. Calculate the maximum remaining interval before other interruptions.",
+     "There are 10 hours between shifts. Subtracting 2 + 1.5 + 0.5 leaves at most 6 hours available. That is an opportunity estimate, not proof of six hours of sleep or a universal fitness threshold. The schedule needs review through the workplace fatigue process, especially before safety-critical work or driving."
+    ]
+   },
+   "practice": [
+    {
+     "id": "B10-01",
+     "question": "Explain sleep debt and circadian timing in your own words. Separate observed signs from a diagnosis or a judgement about a person.",
+     "answer": "Sleep debt concerns insufficient recovery over time; circadian rhythms affect timing of alertness. Describe behaviour/concerns and use a respectful support response without diagnosing."
+    },
+    {
+     "id": "B10-02",
+     "question": "Recalculate the worked case if a late task adds 90 minutes. Explain the scheduling implication without declaring an individual fit or unfit from arithmetic alone.",
+     "answer": "Maximum remaining opportunity falls from 6 to 4.5 hours. The change needs prompt planning/fitness-for-task review; actual sleep and individual condition are not known."
+    },
+    {
+     "id": "B10-03",
+     "question": "Compare the retained CCOHS content with your workplace training checklist. Create, peer-test and save a fatigue-reporting flow that includes a safe transport-home question.",
+     "answer": "Checklist covers causes/signs, schedule/recovery, reporting, reassignment/support and travel risk. No personal medical disclosure is required; keep individual feedback and actual digital evidence."
+    }
+   ],
+   "answers": "textbook/series/volume-2-answers.html#chapter-B10"
+  },
+  "C1": {
+   "code": "C1",
+   "name": "Describe crushing process and paving aggregate production",
+   "line": "C",
+   "lineName": "Asphalt production and products",
+   "chapter": "textbook/series/C1.html",
+   "sections": [
+    {
+     "heading": "Gravel pits, quarries",
+     "lead": "A gravel pit extracts deposits that can contain varying proportions of gravel, sand and fines."
+    },
+    {
+     "heading": "Crushing equipment",
+     "lead": "A jaw crusher reduces feed between crushing surfaces using compression."
+    },
+    {
+     "heading": "The screen",
+     "lead": "A screen separates material through openings of stated sizes."
+    },
+    {
+     "heading": "Conveyors",
+     "lead": "A conveyor carries material between stages or to storage."
+    },
+    {
+     "heading": "Feeders",
+     "lead": "A feeder controls how material enters a process."
+    },
+    {
+     "heading": "Explain stockpiling and handling",
+     "lead": "Stockpiles keep identified products separate before use."
+    },
+    {
+     "heading": "Washing procedures",
+     "lead": "Washing separates unwanted fine material through a designed water-and-material process."
+    },
+    {
+     "heading": "Types of aggregate transportation",
+     "lead": "Trucks, rail and barges can move aggregate between source, storage and plant."
+    }
+   ],
+   "worked": {
+    "title": "Find the process change",
+    "text": [
+     "Fictional circuit: a screen sends its oversize back to a cone crusher. A damaged screen allows larger particles into the finished-product pile. The delivery ticket still carries the correct product name.",
+     "The name on the ticket has not verified the physical product. Identify affected production and stockpile records, isolate the questioned product through the quality process, inspect the screen safely and obtain the specified testing. Do not blend the questioned pile into accepted material to hide the difference. The process diagram points to where the change occurred and which records may be affected."
+    ]
+   },
+   "practice": [
+    {
+     "id": "C1-01",
+     "question": "Trace a product through feeder, jaw/cone/impact stage, screen, conveyor, stockpile and transport. Explain which stages change material and which preserve or separate it.",
+     "answer": "Crushers reduce/break material; screens separate size fractions; washing removes specified fines; conveyors/transport move it; stockpile handling preserves identity and limits segregation. Feed controls input."
+    },
+    {
+     "id": "C1-02",
+     "question": "A fictional delivery uses 12 truckloads of 18 t. Two loads are held after the screen fault is discovered. Calculate the recorded total and the quantity held, without calling the remainder accepted.",
+     "answer": "12 × 18 = 216 t recorded; 2 × 18 = 36 t held. The other 180 t still needs the applicable quality decision; arithmetic does not establish its conformity."
+    },
+    {
+     "id": "C1-03",
+     "question": "Create a digital material-route record for the worked case. Ask a partner to trace affected loads back to the pile and production interval; improve any missing identifiers.",
+     "answer": "Record contains source/product/pile, production time, tickets and hold/review status. A successful peer trace uses identifiers rather than memory. Retain the revision and individual explanation."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-C1"
+  },
+  "C2": {
+   "code": "C2",
+   "name": "Describe types and specifications of aggregates",
+   "line": "C",
+   "lineName": "Asphalt production and products",
+   "chapter": "textbook/series/C2.html",
+   "sections": [
+    {
+     "heading": "Aggregate processing",
+     "lead": "Crushing, screening and washing perform different jobs."
+    },
+    {
+     "heading": "Characteristics",
+     "lead": "Permeability describes the ability of a material arrangement to transmit water."
+    },
+    {
+     "heading": "Common products",
+     "lead": "Pit run describes material taken from a deposit with limited processing; its properties can vary."
+    }
+   ],
+   "worked": {
+    "title": "Read a sieve result",
+    "text": [
+     "Fictional dry sample mass is 1,000 g. The measured retained masses on three successive sieves are 150 g, 350 g and 300 g; the pan holds 200 g. Use these values only to practise the arithmetic.",
+     "The masses total 1,000 g. Cumulative retained percentages are 15%, 50% and 80%; cumulative passing values are 85%, 50% and 20%. The pan fraction is 20%. Whether the product conforms cannot be decided without sieve sizes, specified method, product identity and acceptance limits."
+    ]
+   },
+   "practice": [
+    {
+     "id": "C2-01",
+     "question": "Make a product selection table for bedding, drainage, asphalt mixture and concrete sand. Name the information needed before accepting a substitution.",
+     "answer": "Use the intended product specification, grading/quality tests, source and application. Product nicknames or appearance alone are insufficient."
+    },
+    {
+     "id": "C2-02",
+     "question": "Recalculate the example if 20 g is missing from the total. Then calculate PI for fictional LL = 32 and PL = 21. Explain the limits of both results.",
+     "answer": "A 980 g recovery triggers the specified mass-reconciliation check; do not silently normalize an unexplained loss. PI = 11 for the tested fine fraction; it does not determine whole-aggregate suitability alone."
+    },
+    {
+     "id": "C2-03",
+     "question": "Plot the supplied cumulative passing values with clearly labelled sieve positions. Save the chart, let a partner find the missing real sieve sizes, and revise its title to avoid implying acceptance.",
+     "answer": "Chart preserves 85/50/20% and explicitly identifies a fictional arithmetic exercise. Missing sieve sizes prevent a real gradation comparison; actual digital plotting/save is observed."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-C2"
+  },
+  "C3": {
+   "code": "C3",
+   "name": "Describe asphalt plant operation",
+   "line": "C",
+   "lineName": "Asphalt production and products",
+   "chapter": "textbook/series/C3.html",
+   "sections": [
+    {
+     "heading": "The operation of a drum plant",
+     "lead": "In a continuous drum-mix arrangement, cold-feed bins supply identified aggregate fractions."
+    },
+    {
+     "heading": "The operation of a batch plant",
+     "lead": "In a conventional batch arrangement, cold feeds send aggregate to drying/heating."
+    }
+   ],
+   "worked": {
+    "title": "One product, two process records",
+    "text": [
+     "Fictional batch card: 950 kg aggregate plus 50 kg binder, with no other mass included. Fictional continuous record: 19,000 kg aggregate plus 1,000 kg binder over an interval. Compare binder mass percentage on a total-mixture basis.",
+     "Batch total = 1,000 kg; binder = 5%. Continuous total = 20,000 kg; binder = 5%. The same arithmetic ratio does not establish matching gradation, moisture correction, binder grade, temperature or conformity. The records describe different production organizations; both require the approved formula and checks."
+    ]
+   },
+   "practice": [
+    {
+     "id": "C3-01",
+     "question": "Trace both plant diagrams and explain hot elevator, screen deck, hot bin, weigh bin, pug mill, slat conveyor, silo and loadout.",
+     "answer": "Correctly distinguish the conventional batch path from continuous proportioning. The explanation includes material identity and rejects a single universal drum layout."
+    },
+    {
+     "id": "C3-02",
+     "question": "Recalculate the batch if binder is 52 kg while aggregate remains 950 kg. State the denominator and why the result alone cannot approve the product.",
+     "answer": "52/(950+52) × 100 ≈ 5.19% by total mixture mass. Approval also requires the actual accepted formula, method and other properties."
+    },
+    {
+     "id": "C3-03",
+     "question": "Create a saved side-by-side production record. A partner introduces a bin-label mismatch; identify affected records and revise the release status.",
+     "answer": "The mismatch triggers product/process review; do not correct only the label and assume the material is unchanged. Preserve batch/interval and load traceability, with individual digital and collaboration evidence."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-C3"
+  },
+  "C4": {
+   "code": "C4",
+   "name": "Describe asphalt products and uses",
+   "line": "C",
+   "lineName": "Asphalt production and products",
+   "chapter": "textbook/series/C4.html",
+   "sections": [
+    {
+     "heading": "The key elements of the MMCD",
+     "lead": "MMCD means Master Municipal Construction Documents."
+    },
+    {
+     "heading": "The role of the MOT",
+     "lead": "The provincial transportation ministry’s role is established by the project and applicable law/contract."
+    },
+    {
+     "heading": "The role of the DOT",
+     "lead": "DOT is commonly used for a Department of Transportation in other jurisdictions."
+    },
+    {
+     "heading": "Engineer Specs",
+     "lead": "An engineer’s project specifications translate the design into required materials, workmanship, inspection and acceptance criteria."
+    },
+    {
+     "heading": "Role of Architect",
+     "lead": "An architect may coordinate the site and building interface, accessibility, appearance and other project requirements through the design team."
+    },
+    {
+     "heading": "Other asphalt and paving materials",
+     "lead": "Paving blocks/stones, asphalt, concrete and permeable pavement systems have different structures, construction methods and maintenance needs."
+    }
+   ],
+   "worked": {
+    "title": "Resolve the document conflict",
+    "text": [
+     "Fictional register lists drawing P-04 revision C and specification SP-07 revision 2. A delivery note refers to an older project’s MMCD detail. The crew is asked to change the surface material at the entrance.",
+     "The delivery note does not establish the governing design. Identify the current project documents, describe the requested change and obtain the authorized design/contract response. Keep the reason and affected drawing/specification revisions together. Do not treat an acronym or a supplier recommendation as approval."
+    ]
+   },
+   "practice": [
+    {
+     "id": "C4-01",
+     "question": "Create a five-column authority map: owner, designer, contractor QC, owner QA/acceptance and regulator. Place MMCD/ministry/project documents in their actual roles.",
+     "answer": "Roles may be held by different organizations; identify project-specific authority. Standard publishers provide documents, while adoption and decision authority come from the project/legal context."
+    },
+    {
+     "id": "C4-02",
+     "question": "Write a clarification request for the worked case that names the conflict, location, current versions and decision needed.",
+     "answer": "Request states P-04 C/SP-07 2, the old-project reference and proposed entrance substitution; seeks an authorized response before changing work."
+    },
+    {
+     "id": "C4-03",
+     "question": "Build a digital revision register and peer-test whether another learner can find the current entrance requirements. Add a new response and show the superseded record without deleting its history.",
+     "answer": "Current/superseded status, issuer, date, adoption and response are visible. Each learner demonstrates save/reopen and a justified improvement to findability."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-C4"
+  },
+  "D1": {
+   "code": "D1",
+   "name": "Describe environmentally friendly properties",
+   "line": "D",
+   "lineName": "Asphalt environmental considerations",
+   "chapter": "textbook/series/D1.html",
+   "sections": [
+    {
+     "heading": "Define Green properties of asphalt",
+     "lead": "Reclaimed asphalt pavement (RAP) contains recovered aggregate and aged binder."
+    }
+   ],
+   "worked": {
+    "title": "Recycled proportion is not a full impact score",
+    "text": [
+     "Fictional material record: a 240 t proposed mix contains 48 t of approved RAP. A sales note calls it “20% recycled, therefore 20% lower whole-life emissions.” No emissions or service-life data is supplied.",
+     "48/240 × 100 = 20% by mass in this record. That establishes the stated proportion only. Whole-life emissions need comparable quantities, processing/production, transport, construction, maintenance and end-of-life evidence. The proposed reduction is not demonstrated by the recycled percentage."
+    ]
+   },
+   "practice": [
+    {
+     "id": "D1-01",
+     "question": "Rewrite the sales note into one supported statement and three questions needed for a whole-life comparison.",
+     "answer": "Supported: proposed mixture contains 20% RAP by the stated total mass. Ask for common function/service period, production/haul data and maintenance/end-of-life assumptions, among other relevant needs."
+    },
+    {
+     "id": "D1-02",
+     "question": "Calculate the RAP mass for a second fictional 300 t mix at 15%. Explain why comparing 48 t with the second mass does not rank environmental performance.",
+     "answer": "300 ×.15 = 45 t. Different total quantities and proportions do not supply equivalent-service impacts; no ranking follows."
+    },
+    {
+     "id": "D1-03",
+     "question": "Create a visual comparison brief with explicit boundaries. Test it with a partner who asks about runoff or community access, then revise and save it.",
+     "answer": "The brief adds relevant non-carbon concerns and information needs without inventing local impacts or permissions. Individual revision and actual digital actions are recorded."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-D1"
+  },
+  "D2": {
+   "code": "D2",
+   "name": "Describe use of storage areas",
+   "line": "D",
+   "lineName": "Asphalt environmental considerations",
+   "chapter": "textbook/series/D2.html",
+   "sections": [
+    {
+     "heading": "Type 1 storage",
+     "lead": "For this lesson, Type 1 describes a primary storage container with a separate spill-containment arrangement, such as a tank within a designed containment area."
+    },
+    {
+     "heading": "Type 2 storage",
+     "lead": "Type 2 here describes a self-contained storage arrangement, such as equipment with integral secondary containment, where its design provides that function."
+    },
+    {
+     "heading": "Use of recycled materials in hot mix asphalt",
+     "lead": "Using RAP in hot mix can reduce demand for some new material and may offer cost benefits, but the outcome depends on processing, transport, consistency, binder contribution and required performance."
+    },
+    {
+     "heading": "Use of recycled materials in asphalt plant burners",
+     "lead": "A plant burner must use only fuel permitted by its design and applicable environmental authorization."
+    }
+   ],
+   "worked": {
+    "title": "Containment is a working system",
+    "text": [
+     "Fictional inspection record: the containment area is intact, but its drain is open and collected rainwater has not been assessed for contamination. A delivery is due in 30 minutes.",
+     "The record does not establish effective containment for the transfer. Have the responsible person implement the storage/transfer procedure, address the open drain and assess the collected liquid before release or transfer. Delivery timing does not change the product or environmental requirements. Record the condition and resolution rather than ticking “tank intact” as the whole inspection."
+    ]
+   },
+   "practice": [
+    {
+     "id": "D2-01",
+     "question": "Draw the difference between separate containment and an integral self-contained arrangement. Identify five checks both still require.",
+     "answer": "Product identity/compatibility, condition, usable capacity, transfer/overfill controls, permitted location and emergency/waste arrangements are relevant. The teaching Type 1/2 labels are not legal certification."
+    },
+    {
+     "id": "D2-02",
+     "question": "Fictional cost exercise: virgin material supply costs $8,000; recovered feed costs $5,000 plus $2,400 processing and $900 extra transport. Compare only these stated costs.",
+     "answer": "Recovered-route subtotal = $8,300, $300 higher. This bounded estimate does not include every production/performance/life-cycle factor and does not authorize the material."
+    },
+    {
+     "id": "D2-03",
+     "question": "Create a digital storage inspection record and peer-test it with the open-drain case. Revise it to distinguish observation, action, responsible person and verified closure.",
+     "answer": "A useful record captures actual condition and evidence rather than a vague safe/unsafe tick. Each learner saves/reopens the revised version and explains the change."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-D2"
+  },
+  "D3": {
+   "code": "D3",
+   "name": "Describe asphalt plant and placement emissions",
+   "line": "D",
+   "lineName": "Asphalt environmental considerations",
+   "chapter": "textbook/series/D3.html",
+   "sections": [
+    {
+     "heading": "Discuss role of Metro Vancouver (formerly GVRD) in enforcement and regulation of emissions",
+     "lead": "Metro Vancouver has a regional air-quality regulatory program."
+    },
+    {
+     "heading": "Role of MOE in establishing regulations",
+     "lead": "Outside Metro Vancouver, the B.C."
+    },
+    {
+     "heading": "Use of Bag house",
+     "lead": "A baghouse is a fabric-filter dust collection system."
+    },
+    {
+     "heading": "Emission controls",
+     "lead": "Burner operation, aggregate moisture, production rate, material temperature, handling and dust-control performance can influence emissions."
+    }
+   ],
+   "worked": {
+    "title": "Two measurements, different questions",
+    "text": [
+     "Fictional records show a compliant stack sample from last week and a worker complaint about fumes at today’s loadout. The supervisor proposes closing the complaint using the stack result.",
+     "The records differ in location, time and purpose. The stack result does not resolve today’s worker exposure. Apply the workplace reporting/assessment process, control the affected task as required and retain both records with their identities. Investigate the actual loadout conditions and any process change without inventing a concentration."
+    ]
+   },
+   "practice": [
+    {
+     "id": "D3-01",
+     "question": "Trace dirty gas, filtered gas and collected dust through the baghouse drawing. Explain one pollutant-control claim the drawing cannot support.",
+     "answer": "Correctly separate gas and solids paths. Fabric dust collection alone does not prove removal of all gases or compliance with every permit/exposure requirement."
+    },
+    {
+     "id": "D3-02",
+     "question": "Create a jurisdiction-and-record table for a fictional plant inside Metro Vancouver and one outside. Keep environmental and worker-exposure records in separate columns.",
+     "answer": "Inside: current regional air program/actual authorization; outside: applicability of provincial Asphalt Plant Regulation plus other relevant requirements. Workplace exposure control remains a separate question in either case."
+    },
+    {
+     "id": "D3-03",
+     "question": "Save a plume/complaint observation form. A partner adds a change of fuel and a different time interval; revise the questions and explain the missing evidence.",
+     "answer": "Record distinguishes observation from measured result and preserves product/fuel, location/time, operating conditions, response and responsible review. Actual digital/peer evidence is retained."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-D3"
+  },
+  "E1": {
+   "code": "E1",
+   "name": "Determine asphalt mix design",
+   "line": "E",
+   "lineName": "Asphalt tests and quality control",
+   "chapter": "textbook/series/E1.html",
+   "sections": [
+    {
+     "heading": "Asphalt/aggregate composition",
+     "lead": "The aggregate skeleton, binder and air voids form a mixture whose response depends on both materials and compaction."
+    },
+    {
+     "heading": "Types of mix designs",
+     "lead": "Dense-graded, open-graded, gap-graded and other designed mixtures distribute aggregate sizes differently and may serve different functions."
+    },
+    {
+     "heading": "Mix temperature characteristics",
+     "lead": "Hot-mix asphalt is produced and placed under its required elevated-temperature process."
+    }
+   ],
+   "worked": {
+    "title": "Keep the percentage basis",
+    "text": [
+     "Fictional teaching JMF uses 5.2% binder by total mixture mass. A 25.0 t batch is considered for arithmetic only. No production temperature or field design is prescribed.",
+     "Binder model mass = 25.0 ×.052 = 1.30 t; aggregate/other stated remainder = 23.70 t if no other components are separately specified. If the percentage were instead based on aggregate mass, this calculation would be different. Confirm the stated basis before comparing records."
+    ]
+   },
+   "practice": [
+    {
+     "id": "E1-01",
+     "question": "Explain Marshall and Superpave as different specified design/testing frameworks. List five JMF fields needed by a production/placement crew.",
+     "answer": "Identify specimen/compaction and evaluation differences at a conceptual level; fields include formula/version, sources, mixture type, binder grade/content/basis, recovered inputs and governing requirements."
+    },
+    {
+     "id": "E1-02",
+     "question": "Recalculate binder model mass for 32.0 t at 5.2%. Explain why changing the mass percentage in the field is not an authorized design change.",
+     "answer": "32 ×.052 = 1.664 t. A change requires the specified technical/contract process; appearance alone is insufficient."
+    },
+    {
+     "id": "E1-03",
+     "question": "Build a digital JMF-reading card and have a partner swap the version identifier. Revise the delivery check and record what must be confirmed.",
+     "answer": "Card connects the current approved formula with the load and tests. A different identifier triggers clarification/quality disposition rather than silently reusing old values."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-E1"
+  },
+  "E2": {
+   "code": "E2",
+   "name": "Confirm that samples match mix design",
+   "line": "E",
+   "lineName": "Asphalt tests and quality control",
+   "chapter": "textbook/series/E2.html",
+   "sections": [
+    {
+     "heading": "Aggregate sampling",
+     "lead": "Aggregate sampling must follow the specified location, timing, number of increments and method."
+    },
+    {
+     "heading": "Belt sampling",
+     "lead": "Belt sampling can characterize a material stream when performed under the approved method and safe arrangement."
+    },
+    {
+     "heading": "Lab tests",
+     "lead": "Laboratory tests can determine gradation, binder content and mixture volumetric or other specified properties."
+    },
+    {
+     "heading": "The process of taking mix temperature readings",
+     "lead": "Select the temperature instrument and method for the required measurement."
+    }
+   ],
+   "worked": {
+    "title": "A result with a broken chain",
+    "text": [
+     "Fictional bag label says aggregate bin A, 09:15. The sampling log says bin B, 09:15, and the test sheet uses the A label. The test values are within the limits printed on the teaching card.",
+     "The identity conflict prevents a reliable match to the intended material. Preserve all records, hold the interpretation and resolve the sampling chain through the responsible quality role. Passing numbers do not repair identity. If the source cannot be established, the required resampling/disposition process must be used."
+    ]
+   },
+   "practice": [
+    {
+     "id": "E2-01",
+     "question": "Build a sample route from planned location to test report. Identify where representativeness, safety and identity can each fail.",
+     "answer": "Include approved plan/location, safe collection, increments/reduction, container/label, transfer, laboratory receipt and result. Explain distinct failures at relevant points."
+    },
+    {
+     "id": "E2-02",
+     "question": "Convert a fictional recorded 140°C to Fahrenheit using F = 1.8C + 32. Explain why a 140°C surface reading is not proof of the internal temperature.",
+     "answer": "284°F. The conversion preserves the measured surface quantity; internal temperature requires the appropriate method/location. No field temperature requirement is implied."
+    },
+    {
+     "id": "E2-03",
+     "question": "Save a sample register for the worked case. A partner supplies a corrected log with an author/date; retain the original and document the resolution rather than overwriting history.",
+     "answer": "Record preserves the discrepancy, authorized correction, evidence and disposition. Digital versioning and individual peer feedback are observed."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-E2"
+  },
+  "E3": {
+   "code": "E3",
+   "name": "Determine haul truck samples",
+   "line": "E",
+   "lineName": "Asphalt tests and quality control",
+   "chapter": "textbook/series/E3.html",
+   "sections": [
+    {
+     "heading": "Mix sampling",
+     "lead": "Confirm the intended material and sampling purpose: mixture identity, temperature, binder-content/gradation testing or another specified property."
+    },
+    {
+     "heading": "Quality control",
+     "lead": "Random selection reduces the opportunity to choose favourable loads or locations, while the approved plan determines the sampling population and timing."
+    },
+    {
+     "heading": "Bag samples",
+     "lead": "Use the container or bag specified for the sample’s material, temperature, quantity and test."
+    }
+   ],
+   "worked": {
+    "title": "Random selection with traceability",
+    "text": [
+     "Fictional teaching plan identifies loads 1–10 and a recorded random selection of loads 3 and 8. Load 8 is delayed; load 7 is easier to reach. The sampler proposes silently substituting 7.",
+     "The approved selection has changed. Follow the plan’s authorized contingency/rescheduling method and record any change; do not silently substitute a convenient load. Maintain safe coordination while waiting or arranging the approved alternative. Random selection and safe access must both be satisfied."
+    ]
+   },
+   "practice": [
+    {
+     "id": "E3-01",
+     "question": "Prepare the complete label and transfer record for fictional load 3, mix JMF-C revision 2, sampled at 10:25 for binder/gradation testing. Mark any information the case does not supply.",
+     "answer": "Include load/mix/version/time/test and fields for actual location, sampler, method, container/seal and transfer/receipt. Unknown data stays open for confirmation, not invented."
+    },
+    {
+     "id": "E3-02",
+     "question": "Two fictional increments are 6.2 kg and 5.8 kg. Find total mass and explain why this sum alone cannot establish a representative or correctly reduced laboratory sample.",
+     "answer": "12.0 kg total. Representativeness depends on the sampling plan and collection; laboratory preparation/reduction follows the method."
+    },
+    {
+     "id": "E3-03",
+     "question": "Create a digital sampling log, introduce the delayed-load change with a partner and preserve the authorized decision trail.",
+     "answer": "Log retains original selection, reason for change, authority, actual sample identity and result linkage. Each learner contributes and demonstrates saving/reopening the record."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-E3"
+  },
+  "E4": {
+   "code": "E4",
+   "name": "Determine compaction levels",
+   "line": "E",
+   "lineName": "Asphalt tests and quality control",
+   "chapter": "textbook/series/E4.html",
+   "sections": [
+    {
+     "heading": "Two methods to determine compaction",
+     "lead": "A nuclear density gauge uses a radioactive source and detector arrangement to infer a material property through its calibrated method."
+    },
+    {
+     "heading": "Check your understanding of density evidence",
+     "lead": "Five questions, four marks each: 20 marks total."
+    }
+   ],
+   "worked": {
+    "title": "The denominator changes the meaning",
+    "text": [
+     "Fictional in-place density is 2.34 t/m³. Reference A, maximum theoretical density, is 2.50 t/m³. Reference B, a compacted laboratory reference in a different teaching system, is 2.40 t/m³.",
+     "Against A: 2.34/2.50 × 100 = 93.6%. Against B: 2.34/2.40 × 100 = 97.5%. Both calculations use the same numerator; they answer different defined questions. Neither establishes acceptance without the applicable method and criterion. Never relabel 97.5% as percent of maximum theoretical density."
+    ]
+   },
+   "practice": [
+    {
+     "id": "E4-01",
+     "question": "Compare gauge and core methods using columns for measurement principle, identification, checks, access and authorization.",
+     "answer": "Gauge: calibrated indirect measurement with radiation/licensing requirements. Core: physical specimen under approved sampling/lab method. Both need location, traceability, instrument/method checks and safe access."
+    },
+    {
+     "id": "E4-02",
+     "question": "Repeat the worked ratios for an in-place value of 2.30 t/m³. Write each full label.",
+     "answer": "92.0% of reference A; approximately 95.83% of reference B. Different bases must remain explicit; no acceptance threshold is supplied."
+    },
+    {
+     "id": "E4-03",
+     "question": "Build a saved density-result sheet and peer-test whether its denominator, units and test location can be found immediately. Correct any ambiguity.",
+     "answer": "Sheet includes actual method/instrument or core ID, reference basis, location/time, units, checks, result and disposition. Peer test and digital actions are recorded individually."
+    }
+   ],
+   "answers": "textbook/series/volume-3-answers.html#chapter-E4"
+  },
+  "F1": {
+   "code": "F1",
+   "name": "Describe drainage, grade and base",
+   "line": "F",
+   "lineName": "Road structures",
+   "chapter": "textbook/series/F1.html",
+   "sections": [
+    {
+     "heading": "Proper road drainage",
+     "lead": "Surface water follows crossfall, longitudinal grade and low points toward an approved collection route."
+    },
+    {
+     "heading": "Sub grade",
+     "lead": "Subgrade is the prepared soil foundation beneath the pavement structure."
+    },
+    {
+     "heading": "Sub-base",
+     "lead": "Sub-base distributes loading and can provide a working platform or drainage function."
+    },
+    {
+     "heading": "Base",
+     "lead": "Base is the prepared layer directly supporting the asphalt in a typical flexible pavement."
+    }
+   ],
+   "worked": {
+    "title": "Follow the water",
+    "text": [
+     "A 120 m access road has a sound-looking base. A blocked catch basin sits at its low point, and water is pumping through one wheel path. The paving crew is ready.",
+     "Hold the affected work and identify the drainage and support problems. Protect public access and the inlet, document the location, and request the responsible person’s correction and acceptance. Do not treat extra asphalt as a drainage repair. Record the repaired outlet and accepted foundation before release."
+    ]
+   },
+   "practice": [
+    {
+     "id": "F1-01",
+     "question": "Draw the four typical layers from prepared soil to asphalt. Label one check at each interface.",
+     "answer": "From bottom: subgrade—support/moisture; sub-base—approved material and accepted lift; base—grade/crossfall/cleanliness; asphalt—specified mixture and compacted thickness. Actual designs may omit or add layers; use the project section."
+    },
+    {
+     "id": "F1-02",
+     "question": "An approved 80 m × 4 m sub-base lift is 0.15 m compacted thickness. Find its compacted volume. Can you order that many loose cubic metres without further information?",
+     "answer": "80 × 4 × 0.15 = 48 m³ compacted. Loose supply volume requires a justified conversion or project allowance; 48 m³ loose is not automatically enough."
+    },
+    {
+     "id": "F1-03",
+     "question": "A partner proposes opening a ditch toward a nearby creek to remove ponded water. Give a respectful response and a next step.",
+     "answer": "Explain that drainage changes need the approved design and environmental controls. Hold the change, notify the responsible person and obtain an authorized solution that protects the watercourse and neighbouring land."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-F1"
+  },
+  "F2": {
+   "code": "F2",
+   "name": "Verify slopes, crowns and grades",
+   "line": "F",
+   "lineName": "Road structures",
+   "chapter": "textbook/series/F2.html",
+   "sections": [
+    {
+     "heading": "Confirm plans/blueprints",
+     "lead": "Read the title block, north arrow, legend, scale, revision and detail references before measuring."
+    },
+    {
+     "heading": "Define role of Surveyor",
+     "lead": "The surveyor establishes or verifies control and supplies elevations, alignment and construction information within their assigned role."
+    },
+    {
+     "heading": "Define role of Grade Person",
+     "lead": "The grade person transfers authorized control to usable offset stakes, marks and machine references."
+    },
+    {
+     "heading": "Typical calculations",
+     "lead": "For differential levelling, height of instrument (HI) = known elevation + backsight; point elevation = HI − foresight."
+    }
+   ],
+   "worked": {
+    "title": "A level-book entry",
+    "text": [
+     "Benchmark EL 100.000 m; backsight 1.250 m; foresight to prepared base 1.670 m. Target base EL 99.650 m.",
+     "HI = 101.250 m. Existing base = 101.250 − 1.670 = 99.580 m. Target minus existing = +0.070 m: fill 70 mm at this point, subject to the specified material and compaction method. Check against the correct drawing revision and benchmark before directing work."
+    ]
+   },
+   "practice": [
+    {
+     "id": "F2-01",
+     "question": "Use the same benchmark with backsight 1.400 m and foresight 1.600 m. Target EL is 99.650 m. State cut or fill.",
+     "answer": "HI 101.400 m; existing EL 99.800 m; target − existing = −0.150 m, so cut 150 mm at the measured point."
+    },
+    {
+     "id": "F2-02",
+     "question": "A profile uses horizontal 1:500 and vertical 1:50. Explain why measuring its apparent angle is unreliable.",
+     "answer": "The vertical scale is exaggerated ten times relative to horizontal. Calculate actual rise over horizontal run using dimensions and elevations. A screenshot may also be resized."
+    },
+    {
+     "id": "F2-03",
+     "question": "Write a handover for a disturbed offset stake at station 0+080, right side.",
+     "answer": "Identify station, side, stake and observed disturbance; mark the reference as unverified, notify the grade/survey lead and request replacement or verification. Do not continue from an estimated mark."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-F2"
+  },
+  "F3": {
+   "code": "F3",
+   "name": "Describe final grade preparation",
+   "line": "F",
+   "lineName": "Road structures",
+   "chapter": "textbook/series/F3.html",
+   "sections": [
+    {
+     "heading": "Check and raise utilities",
+     "lead": "Locate utility structures using the project information and required locating process."
+    },
+    {
+     "heading": "Fine grading",
+     "lead": "Fine grading removes high spots and fills low areas with the approved material and method."
+    },
+    {
+     "heading": "Boning crown/cross-fall",
+     "lead": "Boning uses aligned sighting references to compare intermediate levels with a defined grade."
+    },
+    {
+     "heading": "Limit of asphalt layout",
+     "lead": "Mark the finished mat limits from approved alignment, width, edge and tie-in details."
+    }
+   ],
+   "worked": {
+    "title": "Width before tonnage",
+    "text": [
+     "A rectangular paving area is 60 m long. The approved width is 4.2 m, but the marked limits measure 4.0 m.",
+     "Approved area = 252 m²; marked area = 240 m². The shortfall is 12 m². Verify the drawing and correct the layout before ordering or placing to the wrong boundary. Extra mix later does not automatically restore the intended edge support and joint quality."
+    ]
+   },
+   "practice": [
+    {
+     "id": "F3-01",
+     "question": "The target casting EL is 102.340 m and its verified current EL is 102.295 m. Find the required elevation change.",
+     "answer": "Raise 0.045 m, or 45 mm, using the approved adjustment system and recheck. This arithmetic does not specify which ring or bedding detail is acceptable."
+    },
+    {
+     "id": "F3-02",
+     "question": "Build a five-item release record for the base.",
+     "answer": "Include drawing/revision and location; grade/crossfall checks; compaction/support acceptance; clean surface and drainage; utilities/edges/access ready. Identify checker, date and unresolved holds."
+    },
+    {
+     "id": "F3-03",
+     "question": "A worker suggests smoothing a pumping area and paving immediately to keep the delivery slot. Respond.",
+     "answer": "Describe the observed pumping, protect the area and request evaluation and correction. Coordinate delivery changes with the crew; schedule pressure does not establish foundation acceptance."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-F3"
+  },
+  "G1": {
+   "code": "G1",
+   "name": "Describe gradation",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G1.html",
+   "sections": [
+    {
+     "heading": "MOT Specs",
+     "lead": "A quality management plan identifies materials, accepted mix design, sampling and testing, production controls, placement checks, records and responsibilities."
+    },
+    {
+     "heading": "The audit process",
+     "lead": "An audit follows evidence: approved procedure, actual activity, dated record, result and corrective action."
+    },
+    {
+     "heading": "Penalty/bonus",
+     "lead": "Payment adjustments are contract calculations tied to defined lots, tests and acceptance rules."
+    },
+    {
+     "heading": "Limit of asphalt layout",
+     "lead": "Define the paving limits, lift, station range, lane and measured area before assigning tickets or samples to a lot."
+    }
+   ],
+   "worked": {
+    "title": "One good result is not full acceptance",
+    "text": [
+     "A fictional 600 t lot qualifies for a +$0.75/t gradation adjustment under the complete applicable table conditions. A separate density result is under review.",
+     "The isolated gradation adjustment is 600 × $0.75 = +$450. Record it as provisional for this parameter. Do not declare the lot accepted or payable until all applicable requirements and the authorized disposition are resolved."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G1-01",
+     "question": "An audit finds sample Q17 on a report but no matching location log. Write a finding and action.",
+     "answer": "Finding: Q17 cannot be traced to a location/lot from the available log. Preserve records, notify the quality lead, investigate original evidence and obtain an authorized disposition; do not invent a location."
+    },
+    {
+     "id": "G1-02",
+     "question": "For a fictional 420 t lot, calculate a −$1.50/t isolated adjustment.",
+     "answer": "420 × −$1.50 = −$630. It is a deduction for the identified parameter only, subject to the actual contract and acceptance process."
+    },
+    {
+     "id": "G1-03",
+     "question": "Compare the 2006 document and the current project document in a digital register. What fields prevent accidental substitution?",
+     "answer": "Record title, issuer, edition/date, amendments, contract adoption, clause/table, file location and approval status. Flag superseded teaching examples separately from project instructions."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G1"
+  },
+  "G2": {
+   "code": "G2",
+   "name": "Describe oil content",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G2.html",
+   "sections": [
+    {
+     "heading": "Define Section 502",
+     "lead": "Section 502.12 of the supplied 2006 specification evaluates actual asphalt content against the approved content."
+    }
+   ],
+   "worked": {
+    "title": "Read the basis before the band",
+    "text": [
+     "Approved binder content is 5.20 kg/100 kg dry aggregate. The three fictional sub-lot results are 5.45, 5.50 and 5.49 on that same basis. Lot mass is 500 t.",
+     "Mean = (5.45 + 5.50 + 5.49)/3 = 5.48. Absolute deviation = 0.28. Under the dated Table 502-F exercise, 0.16–0.30 gives $0/t, so this isolated adjustment is $0. This says nothing about other acceptance parameters."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G2-01",
+     "question": "Approved content is 5.20 and the mean is 4.86, both kg/100 kg dry aggregate. Find deviation and the historical isolated adjustment for 300 t.",
+     "answer": "Absolute deviation = 0.34. Table 502-F band 0.31–0.35 gives −$1/t; 300 t gives −$300. Check lift, reporting and all other contract conditions before disposition."
+    },
+    {
+     "id": "G2-02",
+     "question": "A report says 5.2% but has no basis. Can it be compared directly with 5.2 kg/100 kg dry aggregate?",
+     "answer": "No. Obtain the test report’s basis and method. A percentage of total mixture is not the same as a percentage of dry aggregate."
+    },
+    {
+     "id": "G2-03",
+     "question": "Write a two-line hold note for conflicting sample IDs.",
+     "answer": "Identify lot, lift, sample IDs and conflicting records; preserve both. Request the quality lead’s reconciliation and disposition before changing production or releasing the affected work."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G2"
+  },
+  "G3": {
+   "code": "G3",
+   "name": "Describe application",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G3.html",
+   "sections": [
+    {
+     "heading": "Define Section 502",
+     "lead": "Section 502.14 of the 2006 specification determines application rate from the delivered tonnage assigned to the lot and its covered area, with the specified treatment of entrance letdowns and intersections."
+    }
+   ],
+   "worked": {
+    "title": "Mass over area",
+    "text": [
+     "A fictional lot receives 288 t over 2,400 m². Specified application is 120 kg/m².",
+     "288 t = 288,000 kg. Actual = 288,000/2,400 = 120 kg/m². Ratio = 120/120 × 100 = 100%. In the dated 96.0–103.9% band, isolated adjustment = 288 × $0.50 = +$144, subject to all applicable conditions."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G3-01",
+     "question": "A 200 m × 3.5 m rectangle receives 77 t. Find actual application rate.",
+     "answer": "Area = 700 m². Mass = 77,000 kg. Rate = 110 kg/m². Compare with the specified rate only after checking the lot geometry and ticket allocation."
+    },
+    {
+     "id": "G3-02",
+     "question": "Specified rate is 115 kg/m². What percentage of specified is 110 kg/m²?",
+     "answer": "110/115 × 100 = 95.652…%, approximately 95.65% before applying the contract’s reporting rule. Do not round prematurely to 96% to choose a different band."
+    },
+    {
+     "id": "G3-03",
+     "question": "Design a ticket register that a partner can audit.",
+     "answer": "Include ticket ID, truck, date/time, mass/unit, mix, lane/station, lift, lot, disposition of returned material and checker. Use unique IDs and preserve corrections."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G3"
+  },
+  "G4": {
+   "code": "G4",
+   "name": "Describe segregation",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G4.html",
+   "sections": [
+    {
+     "heading": "Define Section 502",
+     "lead": "Section 502.15 of the 2006 specification calls for a homogeneous mixture and uniform surface texture."
+    }
+   ],
+   "worked": {
+    "title": "Describe before diagnosing",
+    "text": [
+     "A coarse-looking strip appears near the right edge after three truck changes. The surrounding surface has more fine matrix.",
+     "Record the repeated location and timing, photograph from a safe position with a scale and location label, and notify the paving/quality lead. Compare with agreed criteria and inspect the process under authorized conditions. Do not declare severe segregation or choose a repair from appearance alone."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G4-01",
+     "question": "Write three useful observations and one unsupported conclusion for the case.",
+     "answer": "Useful: right-edge location; repeated after three truck changes; reduced visible fine matrix relative to surroundings. Unsupported: “the driver caused it” without investigation."
+    },
+    {
+     "id": "G4-02",
+     "question": "In the dated Table 502-I-2, a 1 lane-km top lift has 4 slight areas, zero moderate and zero severe. What is the isolated adjustment?",
+     "answer": "The row requiring 4–5 slight, 0 moderate and 0 severe gives +$500 per lane-km. All three columns and the clause conditions must apply. This does not remove remediation obligations."
+    },
+    {
+     "id": "G4-03",
+     "question": "Propose a safe digital defect log and a respectful crew discussion.",
+     "answer": "Use location, time, lift, load, image, observed texture and status; avoid personal blame. Ask which process changes occurred and agree who will investigate and report the authorized correction."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G4"
+  },
+  "G5": {
+   "code": "G5",
+   "name": "Describe density",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G5.html",
+   "sections": [
+    {
+     "heading": "Define Section 502",
+     "lead": "Section 502.11 of the supplied 2006 document uses different references for Marshall and Superpave mixtures."
+    }
+   ],
+   "worked": {
+    "title": "Two legitimate references, two different percentages",
+    "text": [
+     "In-place density is 2.340 Mg/m³. A fictional plant briquette result is 2.400 Mg/m³; maximum theoretical density is 2.500 Mg/m³.",
+     "Marshall-style comparison: 2.340/2.400 × 100 = 97.50%. Maximum-theoretical comparison: 2.340/2.500 × 100 = 93.60%. Both calculations are arithmetic examples; use only the reference required for the actual mixture and contract."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G5-01",
+     "question": "For 2.325 Mg/m³ in place and 2.500 Mg/m³ maximum theoretical, calculate percent.",
+     "answer": "2.325/2.500 × 100 = 93.00%. Identify the reference as maximum theoretical density and retain the actual method and lot details."
+    },
+    {
+     "id": "G5-02",
+     "question": "A 400 t fictional Superpave lot average is 93.4%. Find the isolated dated table adjustment, then name two checks still needed.",
+     "answer": "400 × $0.50 = +$200. Still check sub-lot/rejection requirements and all other acceptance parameters; verify the correct edition, reference and valid test results."
+    },
+    {
+     "id": "G5-03",
+     "question": "A spreadsheet divides every test by a fixed 2.400. What should a reviewer do?",
+     "answer": "Check mixture, lot and required reference; replace the unsupported constant with a traceable approved reference for each applicable calculation. Preserve the original record and document the correction."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G5"
+  },
+  "G6": {
+   "code": "G6",
+   "name": "Describe smoothness",
+   "line": "G",
+   "lineName": "End product specifications",
+   "chapter": "textbook/series/G6.html",
+   "sections": [
+    {
+     "heading": "Define Section 502",
+     "lead": "Section 502.16 of the dated 2006 specification measures longitudinal profile with a specified precision rolling instrument and computes the International Roughness Index (IRI)."
+    }
+   ],
+   "worked": {
+    "title": "Prorating an authorized historical adjustment",
+    "text": [
+     "For a fictional exercise, the applicable table and acceptance checks establish a +$800 adjustment for a full 1 km lot. The qualifying auxiliary segment is 565 m.",
+     "Length factor = 565/1,000 = 0.565. Prorated adjustment = 0.565 × $800 = +$452. The $800 is an explicitly supplied exercise value, not a quoted Table 502-J value or a current project entitlement."
+    ]
+   },
+   "practice": [
+    {
+     "id": "G6-01",
+     "question": "A qualifying segment is 240 m and the supplied full-kilometre adjustment is −$1,200. Calculate the exercise adjustment.",
+     "answer": "240/1,000 × −$1,200 = −$288, provided the applicable contract permits this prorating and all conditions are satisfied."
+    },
+    {
+     "id": "G6-02",
+     "question": "A learner says a good density result proves a smooth road. Explain the gap.",
+     "answer": "Density describes compaction relative to a reference. Smoothness describes longitudinal profile. Different measurements and acceptance requirements are needed."
+    },
+    {
+     "id": "G6-03",
+     "question": "Create a handover for a repeated bump near each truck-change location.",
+     "answer": "Record station, lane, lift, time/load sequence and observation; preserve profile/inspection evidence. Ask the paving and quality leads to investigate supply, paver movement, setup and joints without assigning an unverified cause."
+    }
+   ],
+   "answers": "textbook/series/volume-4-answers.html#chapter-G6"
+  },
+  "H1": {
+   "code": "H1",
+   "name": "Describe milling and reclaiming equipment",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H1.html",
+   "sections": [
+    {
+     "heading": "Milling equipment",
+     "lead": "Identify manufacturer, model, serial number, rotor configuration and fitted options before selecting information."
+    },
+    {
+     "heading": "The function of milling equipment",
+     "lead": "A cold planer uses a cutting rotor to remove a controlled depth, producing a milled profile and material for collection."
+    },
+    {
+     "heading": "Major mechanical components",
+     "lead": "Trace power from engine through the drive systems to the rotor and travel system."
+    },
+    {
+     "heading": "Potential failures, symptoms and indicators of failure",
+     "lead": "Unusual noise, vibration, smell, leaks, damaged tools, cracks or warning messages are observations requiring action."
+    }
+   ],
+   "worked": {
+    "title": "A noise with a location",
+    "text": [
+     "A new rhythmic noise and vibration begin at the discharge conveyor after a load change. A learner suggests increasing speed to clear it.",
+     "Report the change and location, stop safely under the machine procedure and protect the area. Have the responsible person arrange inspection under the required isolation. Increasing speed is an unsupported intervention and may worsen the fault."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H1-01",
+     "question": "Match rotor, discharge conveyor, lifting column and grade sensor to their functions.",
+     "answer": "Rotor cuts; discharge conveyor transfers recovered material; lifting column changes/supports machine elevation as designed; grade sensor reads a reference for control. Identify exact configurations on the selected machine."
+    },
+    {
+     "id": "H1-02",
+     "question": "A 90 m × 2 m strip is milled 0.04 m deep. Find its geometric removed volume. Is this its loose truck volume?",
+     "answer": "90 × 2 × 0.04 = 7.2 m³ in place. Loose volume requires a supported swell/conversion factor; it is not automatically 7.2 m³."
+    },
+    {
+     "id": "H1-03",
+     "question": "Make a digital component card with model, image, name, function and hazard.",
+     "answer": "A valid card retains source/manual page and model scope, identifies one visible component accurately and explains its moving/energy hazard without inventing operating settings."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H1"
+  },
+  "H2": {
+   "code": "H2",
+   "name": "Identify milling and reclaiming safety procedures",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H2.html",
+   "sections": [
+    {
+     "heading": "Interpret and follow job plan",
+     "lead": "Read the path, pattern, depth, pass sequence, utilities, obstacles, discharge arrangement and planned stopping points."
+    },
+    {
+     "heading": "Awareness of machine-specific safety",
+     "lead": "Recognize rotor and conveyor entanglement, ejected material, silica-containing dust, exhaust, noise, hot surfaces, pressurized hydraulics, blind areas and raised components."
+    },
+    {
+     "heading": "Traffic Control requirements",
+     "lead": "The traffic-control plan and site assessment determine TCP positions, numbers, signs, devices and communication."
+    },
+    {
+     "heading": "Proper PPE",
+     "lead": "Select PPE through the hazard assessment and current requirements, including suitable footwear, head, eye, hearing and high-visibility protection as applicable."
+    },
+    {
+     "heading": "Lockout procedures",
+     "lead": "Identify every hazardous energy source, including engine/fuel, electrical, hydraulic, gravity, rotating parts and stored pressure."
+    },
+    {
+     "heading": "Secure equipment for safety",
+     "lead": "Park in the designated stable location, lower or support components as instructed, apply parking controls and required chocks, and secure keys and access."
+    }
+   ],
+   "worked": {
+    "title": "A changed discharge route",
+    "text": [
+     "The planned truck position is blocked by a delivery vehicle. Someone proposes swinging the conveyor over a pedestrian route.",
+     "Stop the conflicting movements, preserve the pedestrian boundary and ask the lead to revise the arrangement with traffic control. Check overhead and swept-path hazards. Resume only after the new plan is communicated and controls are in place."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H2-01",
+     "question": "Name four hazardous energies that can remain after engine shutdown.",
+     "answer": "Gravity in raised components, hydraulic pressure, rotating inertia and electrical/stored energy may remain. The actual machine assessment determines all sources and controls."
+    },
+    {
+     "id": "H2-02",
+     "question": "Write a read-back for a revised milling boundary at station 0+120.",
+     "answer": "State station, lane/side, revised limit, discharge route, protected public route, stop signal and person authorizing the change. Ask the lead to confirm the interpretation."
+    },
+    {
+     "id": "H2-03",
+     "question": "A dust-control alarm appears while cutting. What evidence should be retained?",
+     "answer": "Record machine, time, station, alarm and observed conditions; stop or hold as required by the safe procedure and notify the lead. Preserve the fault and correction record before authorized resumption."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H2"
+  },
+  "H3": {
+   "code": "H3",
+   "name": "Describe milling and reclaiming operator roles and responsibilities",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H3.html",
+   "sections": [
+    {
+     "heading": "The role of Milling Machine Operator",
+     "lead": "The machine operator controls assigned travel and working functions from the operator station, monitors warnings and machine response, and maintains awareness of the work area."
+    },
+    {
+     "heading": "The role of ground men",
+     "lead": "Ground crew members may check cut depth/profile, manage assigned grade controls, observe the material route and coordinate truck positioning from approved locations."
+    },
+    {
+     "heading": "Hand signals communication",
+     "lead": "Before work, rehearse a small agreed set of movement and stop signals, radio wording and acknowledgement."
+    }
+   ],
+   "worked": {
+    "title": "Two people signal",
+    "text": [
+     "One ground worker signals a truck forward while another signals stop. The operator sees both.",
+     "Stop the affected movement. Clarify the hazard and designated signaller, confirm the driver and operator understand the revised instruction, and resume only when the area is clear and the communication arrangement is restored."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H3-01",
+     "question": "Assign operator, depth checker, truck coordinator and recorder duties for a simulated pass.",
+     "answer": "A workable allocation names each person, safe position, information needed, communication channel, stop authority and relief arrangement. Roles may be combined only where the plan and workload allow."
+    },
+    {
+     "id": "H3-02",
+     "question": "Depth readings at three authorized checks are 38, 41 and 40 mm against a fictional target 40 mm. Find the mean and explain its limitation.",
+     "answer": "Mean = 119/3 = 39.67 mm. It does not prove every location meets the project tolerance; retain each reading and its location."
+    },
+    {
+     "id": "H3-03",
+     "question": "Rehearse a lost-radio response with a partner, then improve the wording.",
+     "answer": "Stop affected movement, maintain safe positions, restore communication and confirm the instruction before restarting. An improvement uses machine ID, location and explicit acknowledgement."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H3"
+  },
+  "H4": {
+   "code": "H4",
+   "name": "Perform milling and reclaiming equipment maintenance",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H4.html",
+   "sections": [
+    {
+     "heading": "Service lubrication system (greasing)",
+     "lead": "Identify grease points from the machine chart, lubricant specification, interval and required machine position."
+    },
+    {
+     "heading": "Service air intake system as required (air filters / pre cleaners)",
+     "lead": "Check the intake restriction indicator and service the pre-cleaner as instructed."
+    },
+    {
+     "heading": "Drain fuel tank sump, water separator fuel filters if equipped",
+     "lead": "Where fitted, service the fuel sump/water separator using the specified safe conditions and collection method."
+    },
+    {
+     "heading": "Add fluids as required",
+     "lead": "Identify each reservoir and correct fluid before adding anything."
+    },
+    {
+     "heading": "Inspect and clean components as required",
+     "lead": "Inspect radiator and oil-cooler surfaces, plugs, dipsticks, battery condition, hoses and accessible guards."
+    },
+    {
+     "heading": "Housekeeping tasks",
+     "lead": "Remove rubbish and loose items from safe access areas."
+    }
+   ],
+   "worked": {
+    "title": "The wrong grease assumption",
+    "text": [
+     "A chart specifies a particular grease and service interval. A worker brings an unlabelled cartridge and proposes ten strokes at every fitting.",
+     "Do not use the unlabelled product or generic stroke count. Confirm lubricant, points, quantities and safe positions from the matching chart. Obtain the correct product and record any blocked or damaged fitting for action."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H4-01",
+     "question": "A machine meter reads 812 h; the last service was at 786 h and the fictional interval is 25 h. Is it due?",
+     "answer": "812 − 786 = 26 h; it is 1 h beyond the stated exercise interval. Notify the lead and follow the actual maintenance/operating restrictions."
+    },
+    {
+     "id": "H4-02",
+     "question": "Write a useful entry for water found in a separator.",
+     "answer": "Record model/serial, meter, date, component, observed quantity/appearance, action taken under the procedure, waste handling and person notified. Do not diagnose the source without evidence."
+    },
+    {
+     "id": "H4-03",
+     "question": "A partner wants to check a leak with a bare hand. Respond and arrange the next step.",
+     "answer": "Stop the unsafe approach, keep clear, secure the machine as required and refer inspection to authorized personnel using the approved method. Explain the injection hazard respectfully."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H4"
+  },
+  "H5": {
+   "code": "H5",
+   "name": "Comply with markers, grades and stakes",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H5.html",
+   "sections": [
+    {
+     "heading": "Abbreviations used on stakes",
+     "lead": "Common abbreviations include BM or B/M—benchmark; C—cut; CB or C/B—catch basin; SMH—sanitary manhole; EL/Elv—elevation; FG—finished grade; PL—property line; RW—right of way; SAN or S—sanitary; Mon—monument; G—gas; PVC—polyvinyl chloride."
+    },
+    {
+     "heading": "Interpret stakes",
+     "lead": "Read station, side, offset, target/reference mark, cut/fill, grade and slope together."
+    }
+   ],
+   "worked": {
+    "title": "Read an offset",
+    "text": [
+     "A fictional stake says STA 0+125, 2.0 m RT OFFSET, FG EL 102.400, C 0.060. The legend defines cut from the marked reference to the required grade.",
+     "Locate station 125 m on the alignment and interpret the right-side offset using the project convention. The stated cut is 60 mm from the defined reference, not automatically from the top of the stake. FG is 102.400 m in the stated datum. Confirm the target location and mark before using the value."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H5-01",
+     "question": "Expand BM, CB, EL, FG, PL and PVC.",
+     "answer": "Benchmark; catch basin; elevation; finished grade; property line; polyvinyl chloride. Verify project-specific usage."
+    },
+    {
+     "id": "H5-02",
+     "question": "At a verified point, existing EL is 102.455 m and required milled EL is 102.400 m. Find nominal cut depth.",
+     "answer": "102.455 − 102.400 = 0.055 m = 55 mm, subject to the approved milling plan and checks for utilities and layer limits."
+    },
+    {
+     "id": "H5-03",
+     "question": "A digital plan uses a geodetic datum; a loose note says “BM 100 assumed.” What should the crew do?",
+     "answer": "Do not combine them. Ask the survey/grade lead for the verified relationship and controlling reference. Record the clarification and communicate it to everyone using the marks."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H5"
+  },
+  "H6": {
+   "code": "H6",
+   "name": "Operate milling and reclaiming equipment",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H6.html",
+   "sections": [
+    {
+     "heading": "Plan job",
+     "lead": "Review the training or job plan, permitted surface, depth, line, material discharge, weather, utilities and exclusion areas."
+    },
+    {
+     "heading": "Position the machine",
+     "lead": "Position the machine on the approved approach with adequate support and clearance."
+    },
+    {
+     "heading": "Engage teeth",
+     "lead": "Engage and lower the cutting system only through the selected machine’s sequence, with guards and dust controls effective and everyone clear."
+    },
+    {
+     "heading": "Move forward",
+     "lead": "Move along the verified line with smooth control and continuous observation."
+    },
+    {
+     "heading": "Make adjustments",
+     "lead": "Make deliberate, controlled adjustments after identifying the reason."
+    },
+    {
+     "heading": "Control depth",
+     "lead": "Set and verify cut depth against the approved reference."
+    },
+    {
+     "heading": "Set Controls",
+     "lead": "Coordinate travel speed, cut depth, machine attitude and discharge capacity within the OMM and plan."
+    }
+   ],
+   "worked": {
+    "title": "Depth changes across a pass",
+    "text": [
+     "The approved exercise cut is 40 mm. Safe checks show 40, 41 and then 54 mm near a changed reference surface.",
+     "Record each location, notify the lead and hold the affected operation for verification of reference and controls. The 54 mm result should not be concealed by an average. Resume with authorized settings after the cause and required correction are resolved."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H6-01",
+     "question": "Describe a safe supervised sequence for forward–stop–reverse–stop on a flat training pad.",
+     "answer": "Precheck and brief; confirm clear route and signals; use the OMM travel controls; move smoothly; stop; recheck the reverse route and acknowledgement; reverse and stop; apply the specified parking/isolation controls. Exact controls are machine-specific."
+    },
+    {
+     "id": "H6-02",
+     "question": "A 75 m pass takes 15 min of actual travel. Find average travel speed in m/min; explain why this is not a recommended setting.",
+     "answer": "75/15 = 5 m/min. It is a recorded average, not a safe or productive setting for every material, depth, machine or site."
+    },
+    {
+     "id": "H6-03",
+     "question": "Design a one-pass log that helps the next operator understand a sensor-reference change.",
+     "answer": "Include machine, station range, depth target/readings, reference type/change, settings as recorded, time, observed response, stop/action and authorization to resume."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H6"
+  },
+  "H7": {
+   "code": "H7",
+   "name": "Follow shut down procedures",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H7.html",
+   "sections": [
+    {
+     "heading": "Shut down procedures",
+     "lead": "Choose the designated stable parking location with service access and adequate separation from traffic, pedestrians, edges and drainage routes."
+    }
+   ],
+   "worked": {
+    "title": "Service access tomorrow",
+    "text": [
+     "The nearest parking place is level but blocks an emergency access route. Another approved area provides stable ground and service access.",
+     "Use the approved location that preserves emergency access. Follow the machine shutdown procedure, secure components and parking controls, inspect safely and hand over the final state. Convenience does not justify blocking the route."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H7-01",
+     "question": "Name four items in a useful shutdown handover.",
+     "answer": "Machine/serial and meter; parking location/state; defects and isolation/out-of-service status; responsible person and next required action. Include keys/access and any residual hazards as applicable."
+    },
+    {
+     "id": "H7-02",
+     "question": "A checklist has ten equally weighted scored items and a learner earns 16/20. A critical parking check failed. Is the learner released?",
+     "answer": "No. 16/20 is 80%, but every safety-critical item must pass and the unsafe condition must be corrected. The numerical threshold cannot compensate for a critical failure."
+    },
+    {
+     "id": "H7-03",
+     "question": "A colleague wants to inspect beneath a raised conveyor after shutdown. Explain the missing decision.",
+     "answer": "Determine and apply the required machine-specific isolation, stored-energy control and approved support before access. Engine shutdown alone is insufficient."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H7"
+  },
+  "H8": {
+   "code": "H8",
+   "name": "Transport milling and reclaiming equipment",
+   "line": "H",
+   "lineName": "Operate milling and reclaiming equipment",
+   "chapter": "textbook/series/H8.html",
+   "sections": [
+    {
+     "heading": "Roles and responsibilities",
+     "lead": "The carrier/driver checks legal loading, axle and vehicle ratings, route/permit requirements and cargo securement within their role."
+    },
+    {
+     "heading": "Prepare machine for transport",
+     "lead": "Prepare the machine in its specified transport configuration: conveyor, guards, attachments, locks and loose items."
+    },
+    {
+     "heading": "Loading and unloading procedures",
+     "lead": "Inspect the carrier, ramps, approach and ground for capacity, support, alignment and traction."
+    }
+   ],
+   "worked": {
+    "title": "A mass record that excludes attachments",
+    "text": [
+     "The transport plan lists a base machine mass of 19,800 kg. A fitted conveyor option and attachments add 1,250 kg.",
+     "Planned machine load is at least 21,050 kg before any other cargo. Confirm actual configuration, carrier/ramp/axle ratings and route requirements. The base-machine figure is insufficient for release; obtain the transport lead’s verified plan."
+    ]
+   },
+   "practice": [
+    {
+     "id": "H8-01",
+     "question": "A carrier’s fictional available payload is 22,000 kg. Machine plus attachments is 21,050 kg and separate equipment is 1,200 kg. Find the excess.",
+     "answer": "Total 22,250 kg, exceeding available payload by 250 kg. Hold and revise the load plan; also check axle distribution and all other limits."
+    },
+    {
+     "id": "H8-02",
+     "question": "List information needed before selecting tie-downs.",
+     "answer": "Actual machine mass/configuration, designated attachment points, restraint arrangement, rated components and condition, applicable Standard 10/BC requirements, carrier points and manufacturer transport instructions."
+    },
+    {
+     "id": "H8-03",
+     "question": "During loading the guide disappears from view. What happens next?",
+     "answer": "Stop safely, maintain the machine’s controlled state, re-establish the guide’s safe position and communication, then resume only after confirmation. Do not continue from memory of the route."
+    }
+   ],
+   "answers": "textbook/series/volume-5-answers.html#chapter-H8"
+  },
+  "I1": {
+   "code": "I1",
+   "name": "Describe asphalt placement process",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I1.html",
+   "sections": [
+    {
+     "heading": "Place prime and tack coats",
+     "lead": "Prime and tack have different purposes."
+    },
+    {
+     "heading": "Where to position the Paver",
+     "lead": "Position the paver within the planned asphalt train: delivery, placement, handwork and breakdown/intermediate/finish rolling."
+    },
+    {
+     "heading": "Ready the Paving Machine",
+     "lead": "Complete inspection, fluid checks, guards, controls, alarms and the required warm-up."
+    },
+    {
+     "heading": "Lower Screed on to blocks",
+     "lead": "Set the screed on the specified starting support/block arrangement and establish initial thickness, crown and extension alignment."
+    },
+    {
+     "heading": "Place Haul Truck Loads in Hopper",
+     "lead": "Coordinate the haul truck through the designated signal system."
+    },
+    {
+     "heading": "Place the asphalt product",
+     "lead": "Maintain appropriate paving speed and a consistent head of material at the screed."
+    },
+    {
+     "heading": "Compact asphalt",
+     "lead": "Rolling follows the approved pattern while the mixture is within its effective compaction conditions."
+    }
+   ],
+   "worked": {
+    "title": "Convert a trial thickness relationship",
+    "text": [
+     "A fictional trial produced 50 mm compacted thickness from 62 mm loose thickness. The same approved trial relationship is used to estimate a 45 mm compacted target.",
+     "Loose/compacted factor = 62/50 = 1.24. Estimated loose thickness = 45 × 1.24 = 55.8 mm. This is an exercise estimate tied to the stated trial, not a universal setting; confirm with actual placement and compaction checks."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I1-01",
+     "question": "Put surface acceptance, treatment readiness, paver setup, placement and rolling in a useful sequence.",
+     "answer": "Accept and prepare the surface; apply/verify the specified treatment; inspect and set the paver/screed; place consistently; compact through the approved rolling plan. Communication and quality checks continue throughout."
+    },
+    {
+     "id": "I1-02",
+     "question": "A rectangular 50 m × 3 m mat has 0.05 m compacted thickness. Find compacted volume.",
+     "answer": "50 × 3 × 0.05 = 7.5 m³. Tonnage requires an appropriate density; loose thickness and delivered mass are different quantities."
+    },
+    {
+     "id": "I1-03",
+     "question": "Write a call to the roller lead when delivery is interrupted.",
+     "answer": "State paver location, expected interruption, placed area needing attention, known temperature/quality information and proposed coordination. Confirm the rolling plan with the lead rather than inventing new pass counts."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I1"
+  },
+  "I2": {
+   "code": "I2",
+   "name": "Describe paving machine equipment and attachments",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I2.html",
+   "sections": [
+    {
+     "heading": "Types of paving machines",
+     "lead": "Pavers range from compact pathway or shoulder machines to highway-class equipment."
+    },
+    {
+     "heading": "Major components",
+     "lead": "Identify the tractor’s hopper and wings, push rollers/truck interface, slat conveyors or other fitted feed system, augers, engine, hydraulics, undercarriage, operator station and grade/slope controls."
+    },
+    {
+     "heading": "Attachments",
+     "lead": "A pickup machine can collect a windrow placed by an appropriate delivery system and feed the paver."
+    }
+   ],
+   "worked": {
+    "title": "Two sensor jobs",
+    "text": [
+     "A diagram labels one sensor near the auger and another following a reference beside the machine.",
+     "The feed sensor can control the material supply in its assigned zone; a grade sensor follows a reference for elevation control. Confirm the actual model and function from the manual. Similar-looking sensors do not necessarily control the same system."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I2-01",
+     "question": "Label ten parts on the supplied paver figure and state each function.",
+     "answer": "Use hopper, wings, push rollers, conveyors, augers, tracks/wheels, operator station, tow arms, screed plate and end gates or other correctly identified visible parts. Explain functions using the diagram and model scope."
+    },
+    {
+     "id": "I2-02",
+     "question": "Convert nominal 8 ft and 10 ft widths to metres. Do these establish the actual screed settings?",
+     "answer": "8 × 0.3048 = 2.4384 m; 10 × 0.3048 = 3.048 m. These conversions do not establish a particular machine’s working width or setting."
+    },
+    {
+     "id": "I2-03",
+     "question": "Ask an AI to create a component table from the supplied figure and caption. How will you audit it?",
+     "answer": "Require visible labels, functions and source/page references; verify every row against the image/manual. Mark hidden or unclear parts as unconfirmed. Do not accept invented labels or model-specific settings. Save the checked table with its source credit."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I2"
+  },
+  "I3": {
+   "code": "I3",
+   "name": "Apply paver work safety procedures",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I3.html",
+   "sections": [
+    {
+     "heading": "Interpret job plan",
+     "lead": "Brief the path, paving pattern, thickness, crown, joints, obstacles, utilities and public access."
+    },
+    {
+     "heading": "Awareness of machine-specific safety",
+     "lead": "Recognize hopper-wing and truck-interface pinch points, conveyor/auger entanglement, hot mix and heating systems, fumes, noise, hydraulic pressure, blind areas and moving rollers."
+    },
+    {
+     "heading": "Traffic control requirements",
+     "lead": "Use the traffic-control plan for signs, devices, trained personnel and communication."
+    },
+    {
+     "heading": "Use proper PPE",
+     "lead": "Use the required footwear, head, eye, hearing, visibility and heat/chemical protection selected for the task."
+    },
+    {
+     "heading": "Lockout procedures",
+     "lead": "Apply the machine-specific lockout procedure for service, clearing or hazardous access."
+    },
+    {
+     "heading": "Secure machine for safety",
+     "lead": "Park at the designated stable location, position and support the screed/attachments as instructed, apply parking controls and required chocks, and secure access."
+    }
+   ],
+   "worked": {
+    "title": "A stopped auger",
+    "text": [
+     "Material stops moving, and a worker reaches toward the auger to remove a lump.",
+     "Stop the approach and keep clear. A pause in automatic feed does not isolate the auger; it may restart. Use the approved stopping, lockout, stored-energy and clearing procedure with authorized personnel."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I3-01",
+     "question": "Name the safe response when the truck guide’s signal is lost.",
+     "answer": "Stop the affected movement, maintain safe positions and re-establish acknowledged communication before resuming."
+    },
+    {
+     "id": "I3-02",
+     "question": "A revised layout moves the paver edge 0.4 m toward a public route. What must be checked before proceeding?",
+     "answer": "Reassess the actual clearance, barriers, swept paths and access plan with the responsible lead/TCP team. The numerical shift alone does not establish acceptable separation."
+    },
+    {
+     "id": "I3-03",
+     "question": "Prepare a three-field defect note for a damaged hopper guard.",
+     "answer": "Identify machine/location and damage; state held/out-of-service status and immediate controls; name the person notified and required authorized correction/release."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I3"
+  },
+  "I4": {
+   "code": "I4",
+   "name": "Asphalt paver operator roles and responsibilities",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I4.html",
+   "sections": [
+    {
+     "heading": "Position Paver",
+     "lead": "Position the paver to the approved starting line and joint with sufficient working room."
+    },
+    {
+     "heading": "Ready the Paver",
+     "lead": "Complete prechecks, appropriate warm-up and screed preparation."
+    },
+    {
+     "heading": "Follow the line",
+     "lead": "Follow the authorized reference, which may be stringline, a suitable edge, laser or other grade/alignment system."
+    },
+    {
+     "heading": "The transition process",
+     "lead": "Coordinate truck changes before the hopper starves or receives a sudden surge."
+    },
+    {
+     "heading": "Maintain consistent “head”",
+     "lead": "A consistent head of material in front of the screed supports stable operation."
+    },
+    {
+     "heading": "Positioning of haul trucks",
+     "lead": "Guide haul trucks into the approved alignment using the designated signalling arrangement."
+    },
+    {
+     "heading": "Signals/communication",
+     "lead": "Use agreed, deliberate signals that the intended driver can see through the appropriate mirror or communication system."
+    },
+    {
+     "heading": "Obstacles and overhead hazards",
+     "lead": "Scan the route and overhead envelope for utilities, structures, branches, attachments, other machines and people."
+    }
+   ],
+   "worked": {
+    "title": "Hopper level is not the whole story",
+    "text": [
+     "The hopper contains mix, but the right side of the screed has a visibly reduced material head and texture changes.",
+     "Report the side and location, coordinate with the screed operator and inspect the feed-system status from safe positions. A full hopper does not prove uniform delivery across the screed. Use authorized adjustments and record the response; do not reach into the feed system."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I4-01",
+     "question": "Explain the difference between hopper contents and head of material.",
+     "answer": "The hopper receives/stores incoming mix; conveyors and augers deliver/distribute it to the screed. Head refers to the material in front of the screed. One does not guarantee the other is consistent."
+    },
+    {
+     "id": "I4-02",
+     "question": "A 20 t load lasts 8 min at a steady fictional rate. Find t/min; why is it not a universal paver speed?",
+     "answer": "20/8 = 2.5 t/min. Travel speed also depends on width, thickness, density, supply and the approved process; mass rate alone is insufficient."
+    },
+    {
+     "id": "I4-03",
+     "question": "Draft a truck-change handover that includes an access constraint.",
+     "answer": "Identify machine/lane, designated guide, approach/stop point, protected access, overhead concern, communication channel and lost-signal response. Confirm read-back before movement."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I4"
+  },
+  "I5": {
+   "code": "I5",
+   "name": "Perform paving machine maintenance",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I5.html",
+   "sections": [
+    {
+     "heading": "Service lubrication system (greasing)",
+     "lead": "Locate lubrication points on the actual chart, including fitted centralized systems."
+    },
+    {
+     "heading": "Service air intake system as required (air filters/pre cleaners)",
+     "lead": "Read the intake restriction indicator, inspect the pre-cleaner and check housing/seal condition."
+    },
+    {
+     "heading": "Drain fuel tank sump, water separator fuel filters if equipped",
+     "lead": "Service the fuel sump or separator only where fitted and under its prescribed conditions."
+    },
+    {
+     "heading": "Add fluids as required",
+     "lead": "Match fluid to the labelled system and specification."
+    },
+    {
+     "heading": "Inspect and clean components as required",
+     "lead": "Inspect radiator/oil cooler, accessible plugs, dipsticks, battery condition and hoses using safe access and isolation."
+    },
+    {
+     "heading": "Housekeeping tasks",
+     "lead": "Clean hopper, conveyors, augers, screed decks, extensions, steps and commonly missed ledges using the approved procedure."
+    }
+   ],
+   "worked": {
+    "title": "A repeated low level",
+    "text": [
+     "Hydraulic oil is low again after yesterday’s top-up. A fresh wet area is visible beneath the machine.",
+     "Record the repeated loss and safe visual observation, secure/hold the machine as required and notify the responsible person. Do not treat repeated top-up as a repair or touch the suspected leak. Confirm authorized correction before release."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I5-01",
+     "question": "A fictional service interval is 10 operating hours. Last service 1,420 h; current 1,429.5 h. How much remains?",
+     "answer": "9.5 h elapsed; 0.5 h remains under this exercise interval. Calendar, condition and other schedule requirements may make service due sooner."
+    },
+    {
+     "id": "I5-02",
+     "question": "Explain why an unlabelled spray bottle cannot be accepted as a release agent.",
+     "answer": "Its identity, compatibility, hazards and approved use cannot be confirmed. Obtain the labelled approved product and SDS before use."
+    },
+    {
+     "id": "I5-03",
+     "question": "Create a digital maintenance record without claiming checks you did not perform.",
+     "answer": "Include machine/serial, meter, date, actual checks/service, lubricant/fluid identity, defects, status and responsible person. Mark unobserved or not applicable with reason."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I5"
+  },
+  "I6": {
+   "code": "I6",
+   "name": "Comply with markers, grades and stakes",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I6.html",
+   "sections": [
+    {
+     "heading": "Abbreviations used on stakes",
+     "lead": "Read common abbreviations with the project legend: BM benchmark; C cut; CB catch basin; SMH sanitary manhole; EL elevation; FG finished grade; PL property line; RW right of way; SAN/S sanitary; Mon monument; G gas; PVC polyvinyl chloride."
+    },
+    {
+     "heading": "Interpret stakes",
+     "lead": "Identify station, side, offset, reference mark, cut/fill, slope and target work."
+    },
+    {
+     "heading": "Fundamentals of paver operation",
+     "lead": "Follow a verified line with a stable sighting reference and smooth steering."
+    }
+   ],
+   "worked": {
+    "title": "Offset versus edge",
+    "text": [
+     "A stake marked 1.5 m RT OFFSET describes the approved right paving edge at station 0+060. A learner treats the stake itself as the edge.",
+     "Use the project legend and stated offset direction to locate the actual edge; the stake is a reference away from it. Verify the relation with the grade lead before setting the paver line. Do not shift the whole mat to the stake."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I6-01",
+     "question": "At one verified point, base EL is 101.250 m and finished EL is 101.300 m. Find the vertical difference.",
+     "answer": "0.050 m = 50 mm. It is the specified geometric difference at that point, not automatically the loose screed setting."
+    },
+    {
+     "id": "I6-02",
+     "question": "Write a read-back containing station, side, offset and unresolved datum.",
+     "answer": "Example: “Station 0+060, right-side offset stake, marked 1.5 m. I need confirmation of the reference direction and datum before using its elevation.” Include the actual mark and ask the responsible person to confirm."
+    },
+    {
+     "id": "I6-03",
+     "question": "Use an AI to explain the abbreviation list, then identify what it cannot establish from the list alone.",
+     "answer": "It can draft definitions, which must be checked against the project legend. It cannot establish actual utility depth, property boundary, datum relationship or safe machine clearance from abbreviations alone."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I6"
+  },
+  "I7": {
+   "code": "I7",
+   "name": "Operate asphalt paver",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I7.html",
+   "sections": [
+    {
+     "heading": "Standard moves",
+     "lead": "Complete pre-start checks and daily maintenance, identify controls and warnings, and enter using the designated access and three-point contact."
+    },
+    {
+     "heading": "Maneuvering the paver",
+     "lead": "Manoeuvre smoothly within the machine’s operating limits and the instructor’s plan."
+    },
+    {
+     "heading": "Position paver",
+     "lead": "Position the paver for different starting scenarios, confirming line, width, joint, truck approach and screed readiness."
+    },
+    {
+     "heading": "Simulate paving laying down a mat using 5mm crush and sand mixture or similar compact quality material or asphalt",
+     "lead": "For a simulated mat, use only an instructor- and manufacturer-approved training material and method; a sand/crushed-material exercise does not reproduce every hot-mix behaviour."
+    }
+   ],
+   "worked": {
+    "title": "Flat practice is a specific achievement",
+    "text": [
+     "A learner completes a controlled flat-pad pass with simulated material. The next job involves a steep access road and hot mix.",
+     "Record the demonstrated flat-pad skills. Plan the additional machine/site-specific preparation and supervised workplace assessment for grades, slopes and hot-mix conditions. Do not label the first exercise as proof of unrestricted operation."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I7-01",
+     "question": "List five observations an instructor should record during a flat-pad pass.",
+     "answer": "Examples: prechecks; safe entry/exit; surroundings checks; smooth forward/reverse stops; correct parking controls; hopper/feed control; alignment; acknowledged truck/screed communication. Record actual behaviour and help."
+    },
+    {
+     "id": "I7-02",
+     "question": "A fictional 36 m practice pass takes 12 min. Calculate average travel speed and one reason not to compare learners by it alone.",
+     "answer": "3 m/min. Different support, material, interruptions and access needs affect time; safe control and specified quality are the criteria."
+    },
+    {
+     "id": "I7-03",
+     "question": "During the pass, a partner reports a person entering the work area. Demonstrate the response.",
+     "answer": "Stop affected movement safely, communicate the intrusion and maintain control until the area and plan are restored. Resume only after clear acknowledgement."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I7"
+  },
+  "I8": {
+   "code": "I8",
+   "name": "Follow shut down procedures",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I8.html",
+   "sections": [
+    {
+     "heading": "Shut-down procedures",
+     "lead": "Select the designated stable parking location with service access and clear public/emergency routes."
+    }
+   ],
+   "worked": {
+    "title": "An incomplete handover",
+    "text": [
+     "The paver is parked correctly, but the operator noticed a leak and left without recording it.",
+     "The shutdown/handover is incomplete. Record the leak observation, location and machine status, notify the responsible person and arrange the required hold/inspection. The next operator needs the information before starting."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I8-01",
+     "question": "Explain shutdown versus lockout.",
+     "answer": "Shutdown ends operation in the prescribed state. Lockout isolates, secures and verifies hazardous energy for work requiring protection. A shutdown may be part of lockout but is not the whole process."
+    },
+    {
+     "id": "I8-02",
+     "question": "A ten-item assessment gives 17/20 but a required screed-support check failed. State the result.",
+     "answer": "85% numerically, but not released: the safety-critical failure must be corrected and reassessed."
+    },
+    {
+     "id": "I8-03",
+     "question": "Prepare a concise next-shift note.",
+     "answer": "Include machine/meter, location and parking/support state, completed cleaning/service, defects/hold status, keys/access arrangement and person responsible for the next action."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I8"
+  },
+  "I9": {
+   "code": "I9",
+   "name": "Transport paver",
+   "line": "I",
+   "lineName": "Asphalt paver operation",
+   "chapter": "textbook/series/I9.html",
+   "sections": [
+    {
+     "heading": "Compliance with wide load regulations",
+     "lead": "Measure actual transport dimensions and confirm the load, route and applicable BC commercial transport requirements."
+    },
+    {
+     "heading": "Roles and responsibilities",
+     "lead": "Assign a competent machine operator, carrier/driver and ground guide as required."
+    },
+    {
+     "heading": "Prepare machine for transport",
+     "lead": "Follow the OMM transport configuration for screed, extensions, augers, cut-offs, guards and loose equipment."
+    },
+    {
+     "heading": "Loading and unloading procedures",
+     "lead": "Check carrier/ramp capacity, alignment, support, traction and the clear movement envelope."
+    }
+   ],
+   "worked": {
+    "title": "Width changes with configuration",
+    "text": [
+     "A fictional machine measures 2.50 m with transport equipment retracted and 3.10 m with a fitted extension assembly.",
+     "The actual configured width differs by 0.60 m. Verify the required transport configuration and current route/permit conditions with the carrier. The smaller dimension cannot be used on paperwork while the larger configuration remains fitted."
+    ]
+   },
+   "practice": [
+    {
+     "id": "I9-01",
+     "question": "Name four checks before the machine touches the ramp.",
+     "answer": "Correct OMM/configuration and mass; carrier/ramp rating and support; alignment/traction/clear area; designated operator/guide with acknowledged signals. Include route/permit preparation within the transport plan."
+    },
+    {
+     "id": "I9-02",
+     "question": "A base machine is 8,600 kg and fitted items add 740 kg. Find the load before separate cargo.",
+     "answer": "9,340 kg. Verify actual configuration and all carrier, axle, ramp and securement limits; this arithmetic is not a transport approval."
+    },
+    {
+     "id": "I9-03",
+     "question": "Write a handover when loading is delayed by an unidentified tie-down point.",
+     "answer": "Hold loading/securement as appropriate, identify the machine and disputed point, obtain the matching manufacturer information and carrier confirmation, then revise and brief the plan before continuing."
+    }
+   ],
+   "answers": "textbook/series/volume-6-answers.html#chapter-I9"
+  },
+  "J1": {
+   "code": "J1",
+   "name": "Describe paving screed and attachments",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J1.html",
+   "sections": [
+    {
+     "heading": "Screed categories",
+     "lead": "A rigid or fixed-width screed uses its assembled width and approved extensions."
+    },
+    {
+     "heading": "Common attachments",
+     "lead": "Attachments can include bolt-on extensions, hydraulic extensions, end gates, cutoff shoes, curb-forming equipment and grade/slope controls."
+    },
+    {
+     "heading": "Principal functions",
+     "lead": "The tractor pulls the screed through tow arms; the feed system supplies material in front of it."
+    }
+   ],
+   "worked": {
+    "title": "An extension line",
+    "text": [
+     "A visible line follows the inner edge of an extension while the rest of the mat looks consistent.",
+     "Record side, station and conditions. Check the relevant extension setup, plate condition, heating and material distribution through the authorized procedure. A line is a clue; do not assume one control or universal adjustment will fix every model."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J1-01",
+     "question": "Identify tow arm, main plate, extension, end gate and grade sensor on the supplied figures.",
+     "answer": "Tow arm transmits the pull; plate forms the mat; extension changes width as designed; end gate contains/shapes the edge; grade sensor follows its reference. Verify actual labels and model."
+    },
+    {
+     "id": "J1-02",
+     "question": "A fictional main width is 2.4 m with 0.6 m extension on each side. Find total width.",
+     "answer": "2.4 + 0.6 + 0.6 = 3.6 m. This arithmetic does not establish compatible attachments or permissible operating width."
+    },
+    {
+     "id": "J1-03",
+     "question": "Create a checked SVG concept map of the factors affecting a floating screed, using AI if available.",
+     "answer": "Include speed, head of material, tow-point/angle, mixture and screed condition with clearly labelled conceptual connections. Check against the supplied MS-4/CAT explanation, credit sources and omit invented settings."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J1"
+  },
+  "J2": {
+   "code": "J2",
+   "name": "Apply screed work safety procedures",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J2.html",
+   "sections": [
+    {
+     "heading": "Interpret job plan",
+     "lead": "Review path, pattern, thickness, temperature requirements, crown, joints, obstacles and access."
+    },
+    {
+     "heading": "Machine-specific safety hazards",
+     "lead": "Identify hot plates and mix, heater energy, fumes, noise, hydraulic pressure, extension pinch zones and moving machinery."
+    },
+    {
+     "heading": "Traffic-control requirements",
+     "lead": "Use the traffic-control plan and assigned trained personnel."
+    },
+    {
+     "heading": "Proper PPE",
+     "lead": "Use the selected footwear, head, eye, hearing, visibility and heat/chemical protection, with training in use and limitations."
+    },
+    {
+     "heading": "Lockout procedures",
+     "lead": "Before service or hazardous access, apply the machine-specific isolation for electrical/heater, fuel where fitted, hydraulic, gravity and stored energy."
+    },
+    {
+     "heading": "Secure machine for safety",
+     "lead": "At parking or interruption, secure the screed and paver together using the required supports/locks, parking controls and access protection."
+    }
+   ],
+   "worked": {
+    "title": "Width changes beside a walkway",
+    "text": [
+     "The plan calls for widening the mat, but the extension would enter a protected walking route.",
+     "Hold the extension movement, communicate the conflict and have the responsible lead resolve the work/access arrangement. Brief the change with traffic control and the crew before moving. Do not rely on a shouted warning as the only control."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J2-01",
+     "question": "Name three screed hazards that remain after travel stops.",
+     "answer": "Residual heat, stored hydraulic pressure and gravity/unsupported components; electrical/heater energy or automatic functions may also remain. Use the actual energy assessment."
+    },
+    {
+     "id": "J2-02",
+     "question": "A 3.0 m width is widened by 0.45 m on each side. What new width must the crew plan for?",
+     "answer": "3.90 m, plus the actual machine/people movement envelope and required controls. The dimension alone does not define a safe route."
+    },
+    {
+     "id": "J2-03",
+     "question": "Rehearse a stop message when a worker approaches the extension zone.",
+     "answer": "Identify the machine/side and stop request clearly, obtain acknowledgement and maintain safe positions. Resume only after the area and plan are confirmed."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J2"
+  },
+  "J3": {
+   "code": "J3",
+   "name": "Describe asphalt screed operator roles and responsibilities",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J3.html",
+   "sections": [
+    {
+     "heading": "Plan work procedures",
+     "lead": "Read the accepted thickness, width, crown, joint and end-product requirements before setup."
+    },
+    {
+     "heading": "Maintain mat thickness",
+     "lead": "Monitor loose mat thickness and width using approved methods and the trial-based relationship to compacted thickness."
+    },
+    {
+     "heading": "Communication techniques",
+     "lead": "Communicate with the paver operator and handwork crew using short, specific messages: side, station, observation, requested action and acknowledgement."
+    },
+    {
+     "heading": "Problem solving strategies",
+     "lead": "Investigate a symptom before adjusting."
+    },
+    {
+     "heading": "The importance of teamwork",
+     "lead": "The paver operator controls the steady supply/travel process; screed operators control assigned screed functions; rakers manage authorized handwork; quality personnel provide measurements and disposition."
+    },
+    {
+     "heading": "Importance of adhering to standards",
+     "lead": "Meet the specified geometry and quantity without treating either excess or shortage as automatically acceptable."
+    }
+   ],
+   "worked": {
+    "title": "One controlled change",
+    "text": [
+     "A mat check is low after a speed change. One person wants more head, another wants a tow-point change and a third wants a different speed.",
+     "Pause the conflicting instructions, record the observation and changed condition, and have the responsible lead coordinate a controlled response. Recheck after the relevant response distance. Changing everything at once prevents a useful diagnosis."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J3-01",
+     "question": "A 40 m × 3.5 m area at 0.06 m loose thickness has what geometric loose volume?",
+     "answer": "40 × 3.5 × 0.06 = 8.4 m³. It is not a compacted volume or tonnage without the appropriate additional information."
+    },
+    {
+     "id": "J3-02",
+     "question": "Write a message reporting a low right-side loose-depth reading.",
+     "answer": "State station, right side, measured depth/unit, target and observed condition; ask the responsible operator to confirm the next action. Avoid “make it thicker” without location or evidence."
+    },
+    {
+     "id": "J3-03",
+     "question": "Use a shared change log for one setup correction. What fields make it useful?",
+     "answer": "Time/station, original condition, measurement, authorized change, operator, response distance/time, new measurement and decision. AI may format the log, but the crew supplies and verifies actual observations."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J3"
+  },
+  "J4": {
+   "code": "J4",
+   "name": "Perform screed maintenance",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J4.html",
+   "sections": [
+    {
+     "heading": "Service lubrication system (greasing)",
+     "lead": "Identify lubrication points, including thickness-control screws and extension mechanisms where specified."
+    },
+    {
+     "heading": "Inspect and clean components as required",
+     "lead": "Inspect accessible components and the paver systems serving the screed, including hydraulic lines, electrical/heating connections and cooling systems where applicable."
+    },
+    {
+     "heading": "Housekeeping tasks",
+     "lead": "Remove rubbish, buildup and excess grease from safe access surfaces, controls, steps, decks and any fitted cab/windows."
+    },
+    {
+     "heading": "Maintain screed plate",
+     "lead": "Inspect the screed plate and extension plates for wear, damage, distortion and buildup."
+    }
+   ],
+   "worked": {
+    "title": "A recurring streak",
+    "text": [
+     "A streak returns along the same line after surface buildup is removed.",
+     "Record its position and persistence. Have authorized personnel inspect plate wear/flatness, extension alignment, heating and relevant setup under safe conditions. Do not continue scraping a moving or hot hazard area or guess a replacement tolerance."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J4-01",
+     "question": "A fictional wear check shows 8.0 mm initially and 6.5 mm now. Find the loss. Does that establish replacement?",
+     "answer": "Loss = 1.5 mm. Replacement depends on the actual manufacturer’s limit, measurement method and condition; the arithmetic alone is insufficient."
+    },
+    {
+     "id": "J4-02",
+     "question": "Identify which maintenance items belong to the actual screed and which to shared tractor systems.",
+     "answer": "Use the model diagram and schedule. Screed plates, extensions and thickness screws are screed items; engine radiator/battery may be shared tractor items. Record fitted options and do not invent absent components."
+    },
+    {
+     "id": "J4-03",
+     "question": "Draft a safe cleaning handover between two operators.",
+     "answer": "State machine/screed, isolated functions, heat condition, cleaning area/product, people involved, required supports and the person coordinating reinstatement after tools/guards are checked."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J4"
+  },
+  "J5": {
+   "code": "J5",
+   "name": "Operate asphalt screed",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J5.html",
+   "sections": [
+    {
+     "heading": "Set-up screed",
+     "lead": "Inspect the screed and surroundings, identify the fitted heating system and complete daily maintenance."
+    },
+    {
+     "heading": "Maintain proper thickness",
+     "lead": "Coordinate with the paver operator to maintain a suitable steady speed and material head."
+    },
+    {
+     "heading": "Check depth of mat",
+     "lead": "Measure loose depth using the approved probe/tool and safe access method."
+    }
+   ],
+   "worked": {
+    "title": "Loose depth and final thickness",
+    "text": [
+     "A verified trial relationship is loose/compacted = 1.25. Target compacted thickness is 40 mm. A loose-depth check reads 50 mm.",
+     "Estimated loose target = 40 × 1.25 = 50 mm, so the reading matches that exercise target. Final compacted thickness still requires the specified verification; one loose reading does not establish the whole mat’s acceptance."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J5-01",
+     "question": "For the same fictional factor, estimate loose thickness for a 48 mm compacted target.",
+     "answer": "48 × 1.25 = 60 mm. Confirm through the approved setup and actual checks; the factor is not universal."
+    },
+    {
+     "id": "J5-02",
+     "question": "Explain why repeated immediate adjustments after each probe reading can be unhelpful.",
+     "answer": "The screed response develops over travel distance. Repeated changes before the response is measured can create oscillation and obscure the cause. Use coordinated, authorized changes and location-based feedback."
+    },
+    {
+     "id": "J5-03",
+     "question": "Record a supervised setup and two subsequent checks in a digital table.",
+     "answer": "Include model, reference, target/factor source, support/heating readiness, station/side, readings, authorized adjustment and result. Distinguish actual observations from planned settings."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J5"
+  },
+  "J6": {
+   "code": "J6",
+   "name": "Follow shut down procedures",
+   "line": "J",
+   "lineName": "Asphalt screed operation",
+   "chapter": "textbook/series/J6.html",
+   "sections": [
+    {
+     "heading": "Shut down procedures",
+     "lead": "Choose the approved parking position with service access and suitable ground."
+    },
+    {
+     "heading": "Clean screed after use",
+     "lead": "Clean buildup using the manufacturer-approved method, compatible product and SDS controls."
+    }
+   ],
+   "worked": {
+    "title": "Cleaning is delayed",
+    "text": [
+     "The screed remains too hot for the approved cleaning product and procedure when the scheduled shift ends.",
+     "Maintain the safe shutdown state and coordinate the required cooling and cleaning arrangements. Do not spray early to meet the schedule. Record the outstanding task and responsible person so the next shift does not assume cleaning is complete."
+    ]
+   },
+   "practice": [
+    {
+     "id": "J6-01",
+     "question": "Explain three checks before cleaning starts.",
+     "answer": "Actual heat condition/product compatibility; required isolation/support of shared systems; controlled area, PPE and waste containment. Confirm the complete machine procedure."
+    },
+    {
+     "id": "J6-02",
+     "question": "An assessment has 20 possible points and earns 15. What percentage is that, and what follows?",
+     "answer": "75%, below the outline’s 80% threshold for this checklist task. Give specific feedback and repeat the required practice; all critical safety items must also pass."
+    },
+    {
+     "id": "J6-03",
+     "question": "Write a handover stating that cleaning remains incomplete.",
+     "answer": "Identify machine/screed, safe parked/isolated state, reason cleaning is held, residual hazards, required next action and responsible person. Do not mark the task complete."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-J6"
+  },
+  "K1": {
+   "code": "K1",
+   "name": "Describe raker roles and responsibilities",
+   "line": "K",
+   "lineName": "Raking operation",
+   "chapter": "textbook/series/K1.html",
+   "sections": [
+    {
+     "heading": "Typical raker duties",
+     "lead": "Typical duties include preparing small areas, distributing mix around structures, finishing edges, correcting authorized local irregularities and preparing longitudinal or transverse joints."
+    }
+   ],
+   "worked": {
+    "title": "The same hollow returns",
+    "text": [
+     "A small low area appears repeatedly behind the same screed location. The raker has filled it twice.",
+     "Report the repeated location and timing to the screed/quality lead. Complete only authorized hand correction while the underlying cause is investigated. Repeated filling without diagnosis can change texture and compaction and hide a continuing setup issue."
+    ]
+   },
+   "practice": [
+    {
+     "id": "K1-01",
+     "question": "Choose a lute, shovel, tamper and wheelbarrow for four distinct purposes.",
+     "answer": "Lute distributes/finishes as appropriate; shovel transfers/places mix; tamper compacts suitable confined areas through the approved method; wheelbarrow moves manageable quantities on an approved route. Tool choice depends on the task and procedure."
+    },
+    {
+     "id": "K1-02",
+     "question": "A rectangular small area is 2.4 m × 1.5 m. Find area for the work plan.",
+     "answer": "3.6 m². Thickness and suitable density are still needed for volume/mass; do not order from area alone."
+    },
+    {
+     "id": "K1-03",
+     "question": "Prepare a photographed or SVG tool-identification card with AI assistance if available.",
+     "answer": "Show the actual tool, head/edge, handle and attachment/brace; explain its purpose and inspection points. Verify labels against the supplied manufacturer information and credit the image."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-K1"
+  },
+  "K2": {
+   "code": "K2",
+   "name": "Apply raking safety procedures",
+   "line": "K",
+   "lineName": "Raking operation",
+   "chapter": "textbook/series/K2.html",
+   "sections": [
+    {
+     "heading": "Interpret job planning",
+     "lead": "Read the path, work pattern, thickness, temperature requirements, crown, obstacles and sequence."
+    },
+    {
+     "heading": "Raker-specific safety hazards",
+     "lead": "Recognize burns, heat strain, fumes, noise, dust, pressurized systems, blind areas, pinch zones and traffic."
+    },
+    {
+     "heading": "Traffic control requirements",
+     "lead": "Coordinate with trained traffic-control personnel and the designated equipment signallers."
+    },
+    {
+     "heading": "Proper PPE",
+     "lead": "Use task-selected footwear, head, eye, hearing, visibility and heat/chemical protection."
+    }
+   ],
+   "worked": {
+    "title": "A handle reaches into the lane",
+    "text": [
+     "A worker turns with a long lute while watching the mat. Its handle crosses the work-zone boundary.",
+     "Stop and reposition through the safe route. Review the work space, tool orientation and traffic boundary with the lead. A safe stance must account for the whole tool, not only the worker’s feet."
+    ]
+   },
+   "practice": [
+    {
+     "id": "K2-01",
+     "question": "Identify three ergonomic improvements for shovelling a small patch.",
+     "answer": "Use a suitable tool and manageable load; maintain stable footing and turn with the feet; position material to reduce reach and coordinate task variation/rest. Match the actual task and access needs."
+    },
+    {
+     "id": "K2-02",
+     "question": "A practice plan has 40 min of handwork split into four equal periods. How long is each period? Does that prescribe a heat-rest schedule?",
+     "answer": "10 min each. No; the actual heat/work-rest plan depends on assessment and conditions, not this arithmetic example."
+    },
+    {
+     "id": "K2-03",
+     "question": "Rehearse a request for safe access to finish an edge before rolling.",
+     "answer": "Name the location and work needed, ask the roller/crew lead for a controlled access opportunity, obtain acknowledgement and confirm when the area is clear again."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-K2"
+  },
+  "K3": {
+   "code": "K3",
+   "name": "Place asphalt hot mix",
+   "line": "K",
+   "lineName": "Raking operation",
+   "chapter": "textbook/series/K3.html",
+   "sections": [
+    {
+     "heading": "Common hand work crew duties",
+     "lead": "Prepare the road edge, driveway, intersection, trench patch or pothole according to the specified repair detail."
+    },
+    {
+     "heading": "Common techniques",
+     "lead": "“Bumping” in this teaching context means controlled local adjustment of the loose mat with the approved hand tool to bring material into the required line or shape."
+    }
+   ],
+   "worked": {
+    "title": "A small rectangular patch",
+    "text": [
+     "A prepared patch is 1.2 m × 0.8 m with 0.06 m compacted depth.",
+     "Area = 0.96 m²; compacted volume = 0.0576 m³. Material quantity requires an appropriate density and justified allowance. Confirm the repair detail and compaction method; the volume calculation does not establish that a single lift or any particular tool is suitable."
+    ]
+   },
+   "practice": [
+    {
+     "id": "K3-01",
+     "question": "For a 2 m × 0.5 m strip at 0.04 m compacted depth, find geometric volume.",
+     "answer": "2 × 0.5 × 0.04 = 0.04 m³ compacted. Use the specified material and approved quantity conversion for ordering."
+    },
+    {
+     "id": "K3-02",
+     "question": "Explain a safe handwork sequence around a manhole.",
+     "answer": "Verify structure elevation/detail and protected access; prepare support/face treatment; place/distribute suitable mix; check line/crossfall; coordinate compaction and inspect drainage/finish. Use the actual approved method and keep clear of moving equipment."
+    },
+    {
+     "id": "K3-03",
+     "question": "Document a supervised practice using a shovel, lute and tamper, then review with a partner.",
+     "answer": "Record task/site conditions, tools, safe transfer, selected lute edge, placement/transition/joint work, compaction coordination and observed result. Identify actual feedback and a next attempt without claiming unobserved workplace competence."
+    }
+   ],
+   "answers": "textbook/series/volume-7-answers.html#chapter-K3"
+  },
+  "L1": {
+   "code": "L1",
+   "name": "Describe compaction equipment",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L1.html",
+   "sections": [
+    {
+     "heading": "Types of Compaction Rollers",
+     "lead": "Manufacturers such as Caterpillar, Ammann, BOMAG and Dynapac offer different roller families and configurations."
+    },
+    {
+     "heading": "Major components of compaction equipment",
+     "lead": "A steel-drum roller may work statically or with fitted vibration/oscillation."
+    },
+    {
+     "heading": "Basic functions of compaction equipment",
+     "lead": "Breakdown rolling applies early compaction behind the paver within suitable mixture conditions."
+    },
+    {
+     "heading": "Emerging technology",
+     "lead": "Oscillation applies a different dynamic action from conventional vertical vibration."
+    }
+   ],
+   "worked": {
+    "title": "Choose by the task",
+    "text": [
+     "A narrow access area has restricted turning space, while the main road has a high production rate.",
+     "Compare suitable machine dimensions, modes, capacity and support for each area, then coordinate the planned roles and testing. Do not select only by the largest operating mass or assume one roller can maintain both areas without a scheduling conflict."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L1-01",
+     "question": "Identify drum, scraper, spray bar, articulation joint, ROPS and seat belt on the supplied model figures.",
+     "answer": "Use the actual visible labels and explain: drum contacts/compacts; scraper manages buildup; spray system wets as designed; articulation steers; ROPS/seat belt form the fitted protective arrangement. Stay clear of articulation hazards."
+    },
+    {
+     "id": "L1-02",
+     "question": "A fictional effective coverage width is 1.4 m over a 70 m strip. Find area for one full-length coverage strip.",
+     "answer": "1.4 × 70 = 98 m². Actual overlap, pass definitions and rolling pattern must be specified; this is geometry, not a density result."
+    },
+    {
+     "id": "L1-03",
+     "question": "Ask an AI to compare static, vibratory and oscillatory action, then audit its table.",
+     "answer": "Require source-backed definitions and distinguish mechanism from recommended settings. Verify against the supplied guides; reject universal claims about pass counts, frequency or density acceptance."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L1"
+  },
+  "L2": {
+   "code": "L2",
+   "name": "Apply compaction work safety procedures",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L2.html",
+   "sections": [
+    {
+     "heading": "Interpret job planning",
+     "lead": "Review the path, pattern, thickness, temperature conditions, crown, joints, obstacles and coordination of the asphalt train."
+    },
+    {
+     "heading": "Machine-specific safety hazards",
+     "lead": "Recognize blind areas, crush/articulation zones, hot surfaces, noise, fumes, hydraulic pressure, rollover hazards and proximity to pavers/other rollers."
+    },
+    {
+     "heading": "Traffic control requirements",
+     "lead": "Use the traffic-control plan, trained personnel, signs and communication arrangement."
+    },
+    {
+     "heading": "PPE",
+     "lead": "Wear the selected footwear, head, eye, hearing and high-visibility protection and any task-specific items."
+    },
+    {
+     "heading": "Lockout procedures",
+     "lead": "Service and hazardous access require the actual machine’s lockout, stored-energy and support procedure."
+    },
+    {
+     "heading": "Secure machine for safety",
+     "lead": "Park on the approved stable ground, apply the specified parking controls and required chocks, and secure keys/access."
+    }
+   ],
+   "worked": {
+    "title": "A shortcut behind the roller",
+    "text": [
+     "A worker steps behind a roller to shorten the route while the operator is preparing to reverse.",
+     "Stop the affected movement and re-establish the controlled pedestrian route and communication. Review the blind-area conflict with the crew. High-visibility clothing does not authorize crossing an active reversing path."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L2-01",
+     "question": "Explain why “three metres is always safe” is an inadequate rule.",
+     "answer": "Safe separation depends on machine size, movement, visibility, stopping distance, ground conditions and the site plan. Use the actual assessment and instructions; a generic number can be unsafe."
+    },
+    {
+     "id": "L2-02",
+     "question": "A route change reduces available clearance by 0.6 m. What should be recorded?",
+     "answer": "Original and revised geometry, machine/movement envelope, affected people/routes, assessment and authorized decision. The subtraction alone cannot establish safe clearance."
+    },
+    {
+     "id": "L2-03",
+     "question": "Demonstrate a clear stop and read-back with the paver lead.",
+     "answer": "Use machine ID, location and the specific conflict; obtain acknowledgement, maintain safe positions and confirm the restored plan before resuming."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L2"
+  },
+  "L3": {
+   "code": "L3",
+   "name": "Describe asphalt Compaction Roller operator roles and responsibilities",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L3.html",
+   "sections": [
+    {
+     "heading": "Communication techniques",
+     "lead": "Agree machine roles, lane/area, direction-change locations, signal/radio channel and stop response."
+    },
+    {
+     "heading": "Effective rolling pattern",
+     "lead": "A rolling pattern specifies sequence, overlap, operating mode, speed and repetitions for the actual mixture and conditions."
+    },
+    {
+     "heading": "Determine pattern to achieve ride planning",
+     "lead": "Plan for ride quality before the mat cools."
+    },
+    {
+     "heading": "Responsibilities of Compaction Roller operator",
+     "lead": "The operator monitors surroundings, mixture condition, spray/scraper performance, working mode and the planned pattern."
+    }
+   ],
+   "worked": {
+    "title": "Pass count without coverage",
+    "text": [
+     "Two operators each report six passes, but their paths overlap on one side and leave a strip untreated.",
+     "Reconstruct the actual path and coverage map, identify the missed strip and obtain an authorized response while conditions allow. Define pass/coverage consistently for the next run. Twelve reported movements do not establish uniform compaction."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L3-01",
+     "question": "Draw a conceptual coverage map with three labelled strips and a legend for complete/needs check.",
+     "answer": "Use patterns or labels as well as colour, identify direction and boundaries, and record the actual approved sequence separately. Do not present the sketch as a universal rolling pattern."
+    },
+    {
+     "id": "L3-02",
+     "question": "A training record has four strips, each requiring two planned coverages. How many strip-coverages are planned?",
+     "answer": "4 × 2 = 8 strip-coverages. This exercise count is not a recommended field pass requirement or proof of density."
+    },
+    {
+     "id": "L3-03",
+     "question": "Write a handover for a strip awaiting a quality check.",
+     "answer": "Identify lane/station/strip, actual completed treatment, known temperature/time, pending test and person responsible. Confirm where other equipment and people may move."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L3"
+  },
+  "L4": {
+   "code": "L4",
+   "name": "Perform Compaction Roller maintenance",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L4.html",
+   "sections": [
+    {
+     "heading": "Service lubrication systems (greasing)",
+     "lead": "Use the actual lubrication chart and fitted system."
+    },
+    {
+     "heading": "Service air intake system as required (air filters/pre cleaners)",
+     "lead": "Read intake restriction indicators and service the pre-cleaner/filter through the manufacturer’s method."
+    },
+    {
+     "heading": "Drain fuel tank sump, water separator fuel filters is equipped",
+     "lead": "Where fitted, drain the fuel sump/water separator under the prescribed conditions, collect the liquid and report water/debris."
+    },
+    {
+     "heading": "Add fluids as required",
+     "lead": "Identify the correct fluid and reservoir, then use the specified level ground, temperature and engine state for checking."
+    },
+    {
+     "heading": "Inspect and clean components as required",
+     "lead": "Inspect radiator/oil cooler, plugs, dipsticks, batteries, hoses, guards and accessible components."
+    },
+    {
+     "heading": "Housekeeping tasks",
+     "lead": "Remove debris and excess grease from safe access areas."
+    }
+   ],
+   "worked": {
+    "title": "A dry stripe on the drum",
+    "text": [
+     "A drum shows a persistent dry stripe and material begins to pick up in that area.",
+     "Report the pattern, stop/hold as required and inspect the spray/scraper system through the safe procedure. A blocked nozzle or another fault is a possibility, not a confirmed diagnosis. Correct and verify the authorized repair before continuing."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L4-01",
+     "question": "A fictional 120 L tank contains 35 L. How much water reaches the stated 120 L level?",
+     "answer": "85 L, assuming those stated values and no other limits. Use the actual machine filling instructions and do not infer a recommended tank capacity."
+    },
+    {
+     "id": "L4-02",
+     "question": "List four water-system items for a model-specific winterization record.",
+     "answer": "Tank, pump, filters/lines and spray bars/nozzles as fitted, with each actual drain/protection step and verification. Use the complete OMM procedure."
+    },
+    {
+     "id": "L4-03",
+     "question": "Build a maintenance checklist with AI assistance and audit it before use.",
+     "answer": "Give the matching manual/serial scope, ask for page references, verify every item and interval, flag missing access or unread pages, and have the responsible qualified person approve the practical checklist. AI does not supply technical authorization."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L4"
+  },
+  "L5": {
+   "code": "L5",
+   "name": "Operate Compaction Roller",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L5.html",
+   "sections": [
+    {
+     "heading": "Plan work",
+     "lead": "Inspect the grade for edges, support, obstacles and limits."
+    },
+    {
+     "heading": "Test temperature",
+     "lead": "Measure temperature with the specified instrument and method at safe locations."
+    },
+    {
+     "heading": "Test density",
+     "lead": "Density testing provides feedback through the approved method and reference."
+    },
+    {
+     "heading": "Maintain efficient patterns",
+     "lead": "Maintain the approved breakdown, intermediate and finish sequence with smooth direction changes and controlled speed/mode."
+    }
+   ],
+   "worked": {
+    "title": "Density feedback changes the plan",
+    "text": [
+     "A trial strip’s recorded density increases over the first approved passes, then stops improving while the mixture cools.",
+     "Report the measured results with temperature, location and reference. The quality/crew lead evaluates whether settings, timing, equipment or another factor needs adjustment. More passes are not automatically effective and may damage the mat. Preserve the trial record and authorized revised pattern."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L5-01",
+     "question": "In-place density is 2.310 Mg/m³ and the required maximum-theoretical reference is 2.500 Mg/m³. Calculate percent.",
+     "answer": "2.310/2.500 × 100 = 92.4%. Interpretation requires the applicable method, lot and contract limits; it is not a standalone acceptance decision."
+    },
+    {
+     "id": "L5-02",
+     "question": "An infrared reading and probe reading differ. What should be checked before declaring either wrong?",
+     "answer": "Instrument identity/calibration, method, location, timing, surface versus internal measurement, units and specified procedure. Record both and seek the responsible person’s interpretation."
+    },
+    {
+     "id": "L5-03",
+     "question": "Create a rolling record that another operator can continue from.",
+     "answer": "Include machine/role, lane/station/strip, approved pattern/settings, actual coverages, time/temperature, test references, changes/authorization and pending areas. Distinguish observations from assumptions."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L5"
+  },
+  "L6": {
+   "code": "L6",
+   "name": "Follow shut down procedures",
+   "line": "L",
+   "lineName": "Compactor operation",
+   "chapter": "textbook/series/L6.html",
+   "sections": [
+    {
+     "heading": "Shut-down procedures",
+     "lead": "Choose the designated stable parking position with service access, clear emergency/public routes and suitable ground for checks."
+    },
+    {
+     "heading": "Clean equipment",
+     "lead": "Clean drums/tires, scrapers and spray equipment through the approved safe method."
+    },
+    {
+     "heading": "Ensure efficient staging",
+     "lead": "Coordinate staging with the foreperson so the next shift can access the roller without blocking other equipment, deliveries or public routes."
+    },
+    {
+     "heading": "Prepare for transport",
+     "lead": "Prepare for transport using the actual OMM configuration and carrier plan."
+    },
+    {
+     "heading": "Secure machine for safety",
+     "lead": "Secure controls, keys, detachable items and access panels; protect the public and prevent roll-away through the required parking/chocking arrangement."
+    }
+   ],
+   "worked": {
+    "title": "Ready for the next shift",
+    "text": [
+     "A roller is clean and fuelled but parked where a delivery truck must reverse around it beside a public entrance.",
+     "Have the responsible lead arrange a safer approved staging location. Complete the movement and shutdown under the actual procedure, preserve access and communicate the final location/status. “Ready” includes safe placement, not only clean equipment."
+    ]
+   },
+   "practice": [
+    {
+     "id": "L6-01",
+     "question": "State the difference between staging and transport securement.",
+     "answer": "Staging positions equipment safely for site access and the next task. Transport securement restrains the configured load on a carrier under manufacturer and applicable transport rules. Both require planned parking/movement controls, but their arrangements differ."
+    },
+    {
+     "id": "L6-02",
+     "question": "A ten-item checklist has 20 possible points. A learner earns 18 but fails a critical roll-away control. Is the outcome satisfactory?",
+     "answer": "90% numerically, but not satisfactory for release. Correct and reassess the critical control; the 80% outline threshold does not permit an unsafe final state."
+    },
+    {
+     "id": "L6-03",
+     "question": "Write a final shift handover with a pending spray-system repair.",
+     "answer": "Identify roller/meter, parking location and secure state, cleaning/service completed, exact spray defect, hold/out-of-service status and responsible person/next action. Do not describe it as ready for production until authorized."
+    }
+   ],
+   "answers": "textbook/series/volume-8-answers.html#chapter-L6"
+  }
+ }
+}

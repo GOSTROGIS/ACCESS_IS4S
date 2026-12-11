@@ -1,0 +1,34 @@
+{
+ "asphalt-fresh": {
+  "tileM": 2.0,
+  "roughness": 0.55
+ },
+ "asphalt-old": {
+  "tileM": 2.0,
+  "roughness": 0.9
+ },
+ "asphalt-milled": {
+  "tileM": 2.0,
+  "roughness": 0.95
+ },
+ "tack": {
+  "tileM": 2.0,
+  "roughness": 0.2
+ },
+ "base-gravel": {
+  "tileM": 2.0,
+  "roughness": 1.0
+ },
+ "earth": {
+  "tileM": 4.0,
+  "roughness": 1.0
+ },
+ "grass": {
+  "tileM": 4.0,
+  "roughness": 1.0
+ },
+ "concrete": {
+  "tileM": 2.0,
+  "roughness": 0.85
+ }
+}
